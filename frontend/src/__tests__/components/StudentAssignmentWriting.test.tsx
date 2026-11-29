@@ -541,6 +541,26 @@ it('rejects tiny binary files smaller than 1KB (FE-102)', async () => {
   expect(screen.queryByText('tiny.pdf')).not.toBeInTheDocument();
 });
 
+it('rejects docx file with fewer than 20 words (FE-102)', async () => {
+  const { container } = await setup();
+  const shortDocx = new File(['Only five short words here.'], 'short_essay.docx', {
+    type: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+  });
+  fireEvent.change(container.querySelector('input[type="file"]')!, { target: { files: [shortDocx] } });
+  expect(await screen.findByText(/Tệp bài viết chưa đạt độ dài tối thiểu/)).toBeVisible();
+  expect(screen.queryByText('short_essay.docx')).not.toBeInTheDocument();
+});
+
+it('rejects pdf file with fewer than 20 words (FE-102)', async () => {
+  const { container } = await setup();
+  const shortPdf = new File(['Only four words pdf.'], 'short_submission.pdf', {
+    type: 'application/pdf',
+  });
+  fireEvent.change(container.querySelector('input[type="file"]')!, { target: { files: [shortPdf] } });
+  expect(await screen.findByText(/Tệp bài viết chưa đạt độ dài tối thiểu/)).toBeVisible();
+  expect(screen.queryByText('short_submission.pdf')).not.toBeInTheDocument();
+});
+
 describe('FE-94: Rich Text Toolbar and Editor Formatting', () => {
   it('applies bold formatting via bold button and hotkey (Ctrl+B)', async () => {
     const { editor, user } = await setup();
@@ -740,5 +760,97 @@ describe('FE-94: Rich Text Toolbar and Editor Formatting', () => {
     const leftBtn = screen.getByRole('button', { name: /Căn trái/ });
     await user.click(leftBtn);
     expect(editor).toHaveValue('My Whole Essay');
+  });
+
+  it('FE-97: auto-recovers in-progress submission when route query parameter fails initial fetch', async () => {
+    vi.mocked(submissionService.getSubmission)
+      .mockRejectedValueOnce(new Error('First fail'))
+      .mockRejectedValueOnce(new Error('Second fail'))
+      .mockResolvedValueOnce({
+        id: 40,
+        studentId: 5,
+        assignmentId: 12,
+        status: 'IN_PROGRESS',
+        submittedAt: null,
+        createdAt: '2026-10-22T00:00:00Z',
+        modules: [{ id: 50, moduleId: 30, skill: 'WRITING', taskType: 'ESSAY', status: 'IN_PROGRESS', grading: null }],
+        attemptNumber: 1,
+      });
+
+    vi.mocked(submissionService.listSubmissions).mockResolvedValueOnce({
+      data: [{ id: 40, assignmentId: 12, studentId: 5, attemptNumber: 1, status: 'IN_PROGRESS', submittedAt: null, modules: [] }],
+      pagination: { page: 1, limit: 1, total: 1 },
+    });
+
+    renderPage(<StudentAssignmentWriting />, '/student/writing/:id', '/student/writing/12?submissionId=999');
+    expect(await screen.findByText('Describe your city.')).toBeVisible();
+    await waitFor(() => {
+      expect(submissionService.listSubmissions).toHaveBeenCalledWith({
+        assignmentId: 12,
+        studentId: 5,
+        status: 'IN_PROGRESS',
+        limit: 1,
+      });
+    });
+  });
+
+  it('FE-97: auto-recovers active submission on submit when submission state is not loaded', async () => {
+    // Initial fetch fails, leaving submission null
+    vi.mocked(submissionService.getSubmission)
+      .mockRejectedValueOnce(new Error('Load failure'))
+      .mockRejectedValueOnce(new Error('Retry load failure'))
+      .mockResolvedValueOnce({
+        id: 40,
+        studentId: 5,
+        assignmentId: 12,
+        status: 'IN_PROGRESS',
+        submittedAt: null,
+        createdAt: '2026-10-22T00:00:00Z',
+        modules: [{ id: 50, moduleId: 30, skill: 'WRITING', taskType: 'ESSAY', status: 'IN_PROGRESS', grading: null }],
+        attemptNumber: 1,
+      });
+
+    vi.mocked(submissionService.listSubmissions).mockRejectedValueOnce(new Error('No in progress list'));
+
+    renderPage(<StudentAssignmentWriting />, '/student/writing/:id', '/student/writing/12?submissionId=40');
+    expect(await screen.findByText('Describe your city.')).toBeVisible();
+
+    const editor = screen.getByRole('textbox');
+    fireEvent.change(editor, { target: { value: VALID_ESSAY_TEXT } });
+
+    // Now when submitting, submission is null so it calls getSubmission(40) to recover!
+    vi.mocked(submissionService.getSubmission).mockResolvedValueOnce({
+      id: 40,
+      studentId: 5,
+      assignmentId: 12,
+      status: 'IN_PROGRESS',
+      submittedAt: null,
+      createdAt: '2026-10-22T00:00:00Z',
+      modules: [{ id: 50, moduleId: 30, skill: 'WRITING', taskType: 'ESSAY', status: 'IN_PROGRESS', grading: null }],
+      attemptNumber: 1,
+    });
+
+    const submitBtn = screen.getByRole('button', { name: /Nộp bài/ });
+    fireEvent.click(submitBtn);
+
+    await waitFor(() => {
+      expect(submissionService.submitModule).toHaveBeenCalled();
+    });
+  });
+
+  it('FE-102: warns and rejects document upload when extracted text has fewer than minimum words', async () => {
+    const { user } = await setup();
+    const shortFile = new File(['short'], 'short_sample.docx', { type: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document' });
+    Object.defineProperty(shortFile, 'size', { value: 2048 });
+    const fileInput = document.querySelector('input[type="file"]') as HTMLInputElement;
+    await user.upload(fileInput, shortFile);
+    await waitFor(() => {
+      expect(screen.getByText(/Tệp bài viết chưa đạt độ dài tối thiểu/)).toBeVisible();
+    });
+  });
+
+  it('displays error when assignment ID in URL is invalid or <= 0', async () => {
+    renderPage(<StudentAssignmentWriting />, '/student/writing/:id', '/student/writing/invalid');
+    expect(await screen.findByText('Mã bài tập không hợp lệ.')).toBeVisible();
   });
 });
