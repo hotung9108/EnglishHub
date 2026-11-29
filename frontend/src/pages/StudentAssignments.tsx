@@ -244,7 +244,7 @@ const StudentAssignments: React.FC = () => {
     return () => {
       isMounted = false;
     };
-  }, [user?.id, reloadKey]);
+  }, [user?.id, reloadKey, isVi]);
 
 
   // Filtered by class & search query & status filter

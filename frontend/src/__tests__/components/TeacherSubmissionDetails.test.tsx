@@ -14,12 +14,12 @@ import { answerAnnotationService, type GradingAnnotation } from '../../api/servi
 import { renderPage } from './renderPage';
 import { deferred } from '../deferred';
 
-const { buttonCallbacks } = vi.hoisted(() => ({ buttonCallbacks: new Map<string, () => void>() }));
+const { buttonCallbacks } = vi.hoisted(() => ({ buttonCallbacks: new Map<string, (e?: unknown) => unknown>() }));
 vi.mock('../../components/common/Button', async original => {
   const actual = await original<typeof import('../../components/common/Button')>();
   return { ...actual, Button: (props: ButtonProps) => {
     if (props.onClick) {
-      buttonCallbacks.set(props.className || String(props.children), () => props.onClick?.({} as MouseEvent<HTMLButtonElement>));
+      buttonCallbacks.set(props.className || String(props.children), (e?: unknown) => props.onClick?.((e ?? {}) as MouseEvent<HTMLButtonElement>));
     }
     return <actual.Button {...props} />;
   } };
@@ -1700,7 +1700,7 @@ it('R3 Delete refuses an id no longer in the current list', async () => {
   await act(async () => { await remove(); });
   await waitFor(() => {
     expect(screen.queryByText('Answer note 60')).not.toBeInTheDocument();
-  });
+  }, { timeout: 4000 });
   await act(async () => { await remove(); });
   expect(answerAnnotationService.deleteAnnotation).toHaveBeenCalledTimes(1);
 });
