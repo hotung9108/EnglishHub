@@ -2211,8 +2211,11 @@ export const TeacherSubmissionDetails: React.FC = () => {
             const label = m.skill || (isVi ? `Phần ${m.id}` : `Module ${m.id}`);
             const isDone = isModuleGraded(m);
             const maxSc = m.grading?.maxScoreSnapshot ?? (m.id === activeModule?.id ? dynamicMaxScore : 10);
+            const norm10 = m.grading?.finalScore != null && maxSc > 0
+              ? ((m.grading.finalScore / maxSc) * 10).toFixed(1)
+              : null;
             const scoreDisplay = m.grading?.finalScore != null
-              ? ` (${m.grading.finalScore}/${maxSc})`
+              ? ` (${norm10}/10.0 • ${m.grading.finalScore}/${maxSc})`
               : '';
             const hasDraft = Boolean(draftModuleIds[m.id]) && !isDone;
             return (
@@ -2242,16 +2245,18 @@ export const TeacherSubmissionDetails: React.FC = () => {
             <MetricCard
               title={isVi ? 'Điểm AI đề xuất' : 'AI Suggested Score'}
               value={aiSuggestion?.suggestedScore != null
-                ? String(aiSuggestion.suggestedScore)
+                ? `${((aiSuggestion.suggestedScore / (dynamicMaxScore || 10)) * 10).toFixed(1)} / 10.0`
                 : (gradingDetail?.aiFeedback || isAnalyzingAi ? (isVi ? 'Đang phân tích' : 'Analyzing') : '--')}
-              suffix={`/ ${dynamicMaxScore}`}
+              footerText={aiSuggestion?.suggestedScore != null
+                ? `${isVi ? 'Điểm thô' : 'Raw score'}: ${aiSuggestion.suggestedScore}/${dynamicMaxScore}`
+                : undefined}
             />
           )}
           {gradingDetail?.finalScore != null && (
             <MetricCard
               title={isVi ? 'Điểm giáo viên đã chấm' : 'Teacher Score'}
-              value={String(gradingDetail.finalScore)}
-              suffix={`/ ${dynamicMaxScore}`}
+              value={`${((gradingDetail.finalScore / (dynamicMaxScore || 10)) * 10).toFixed(1)} / 10.0`}
+              footerText={`${isVi ? 'Điểm thô' : 'Raw score'}: ${gradingDetail.finalScore}/${dynamicMaxScore}`}
             />
           )}
         </div>
@@ -2437,6 +2442,11 @@ export const TeacherSubmissionDetails: React.FC = () => {
                     className="tsd-score-input"
                   />
                   <span className="tsd-score-scale">/ {dynamicMaxScore}</span>
+                  {finalScoreInput.trim() !== '' && !isNaN(Number(finalScoreInput)) && dynamicMaxScore > 0 && (
+                    <span className="tsd-score-normalized-badge text-xs font-semibold px-2 py-0.5 rounded bg-primary/10 text-primary">
+                      ~ {((Number(finalScoreInput) / dynamicMaxScore) * 10).toFixed(1)} / 10.0
+                    </span>
+                  )}
                 </div>
               </div>
 
@@ -2640,6 +2650,11 @@ export const TeacherSubmissionDetails: React.FC = () => {
                   className="tsd-score-input"
                 />
                 <span className="tsd-score-scale">/ {dynamicMaxScore}</span>
+                {finalScoreInput.trim() !== '' && !isNaN(Number(finalScoreInput)) && dynamicMaxScore > 0 && (
+                  <span className="tsd-score-normalized-badge text-xs font-semibold px-2 py-0.5 rounded bg-primary/10 text-primary">
+                    ~ {((Number(finalScoreInput) / dynamicMaxScore) * 10).toFixed(1)} / 10.0
+                  </span>
+                )}
               </div>
             </div>
 
@@ -2774,6 +2789,11 @@ export const TeacherSubmissionDetails: React.FC = () => {
                   className="tsd-score-input"
                 />
                 <span className="tsd-score-scale">/ {dynamicMaxScore}</span>
+                {finalScoreInput.trim() !== '' && !isNaN(Number(finalScoreInput)) && dynamicMaxScore > 0 && (
+                  <span className="tsd-score-normalized-badge text-xs font-semibold px-2 py-0.5 rounded bg-primary/10 text-primary">
+                    ~ {((Number(finalScoreInput) / dynamicMaxScore) * 10).toFixed(1)} / 10.0
+                  </span>
+                )}
               </div>
             </div>
 
