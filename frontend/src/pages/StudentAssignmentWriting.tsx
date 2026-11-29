@@ -168,8 +168,28 @@ const StudentAssignmentWriting: React.FC = () => {
 
         // 3. Resolve or start submission attempt with Route Guard
         if (urlSubmissionId && Number.isFinite(Number(urlSubmissionId))) {
+          let sub: SubmissionDetail | null = null;
           if (initialSubRes.status === 'fulfilled' && 'id' in initialSubRes.value) {
-            const sub = initialSubRes.value as SubmissionDetail;
+            sub = initialSubRes.value as SubmissionDetail;
+          } else {
+            try {
+              sub = await submissionService.getSubmission(Number(urlSubmissionId));
+            } catch {
+              if (user?.id) {
+                const inProgressRes = await submissionService.listSubmissions({
+                  assignmentId: numericId,
+                  studentId: user.id,
+                  status: 'IN_PROGRESS',
+                  limit: 1,
+                });
+                if (inProgressRes.data?.[0]) {
+                  sub = await submissionService.getSubmission(inProgressRes.data[0].id);
+                }
+              }
+            }
+          }
+
+          if (sub) {
             const redirectRoute = getExamPageRedirectRoute(
               sub,
               'WRITING',
@@ -703,18 +723,43 @@ const StudentAssignmentWriting: React.FC = () => {
         return;
       }
     }
-    if (!submission) {
+    let activeSub = submission;
+    if (!activeSub) {
+      try {
+        const urlSubId = searchParams.get('submissionId');
+        if (urlSubId && Number.isFinite(Number(urlSubId))) {
+          activeSub = await submissionService.getSubmission(Number(urlSubId));
+        } else if (user?.id) {
+          const inProgressRes = await submissionService.listSubmissions({
+            assignmentId: numericId,
+            studentId: user.id,
+            status: 'IN_PROGRESS',
+            limit: 1,
+          });
+          if (inProgressRes.data?.[0]) {
+            activeSub = await submissionService.getSubmission(inProgressRes.data[0].id);
+          }
+        }
+        if (activeSub) {
+          setSubmission(activeSub);
+        }
+      } catch (recoveryErr) {
+        console.error('Failed to auto-recover submission attempt in Writing:', recoveryErr);
+      }
+    }
+
+    if (!activeSub) {
       toastError('Không tìm thấy phiên làm bài hợp lệ. Vui lòng tải lại trang hoặc liên hệ giáo viên.');
       return;
     }
 
-    const subId = submission.id;
+    const subId = activeSub.id;
     const urlModId = Number(searchParams.get('moduleId'));
     const matchedSubMod = urlModId
-      ? submission.modules?.find((m) => m.moduleId === urlModId)
+      ? activeSub.modules?.find((m) => m.moduleId === urlModId)
       : null;
-    const writingSubMod = matchedSubMod || submission.modules?.find((m) => m.skill?.toUpperCase() === 'WRITING');
-    const subModuleId = writingSubMod?.id || submission.modules?.[0]?.id;
+    const writingSubMod = matchedSubMod || activeSub.modules?.find((m) => m.skill?.toUpperCase() === 'WRITING');
+    const subModuleId = writingSubMod?.id || activeSub.modules?.[0]?.id;
 
     if (!subModuleId) {
       toastError('Không tìm thấy thông tin phần làm bài viết trong bài nộp.');
