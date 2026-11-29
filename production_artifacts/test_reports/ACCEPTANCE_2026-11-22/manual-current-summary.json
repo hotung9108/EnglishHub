@@ -1,9 +1,0 @@
-{
-  "counts": {
-    "FAILED": 8,
-    "BLOCKED": 4,
-    "PASSED": 4
-  },
-  "notObserved": [],
-  "interpretation": "Per-case reconciliation across explicitly identified runs, NOT a new execution or a combined full-run PASS rate."
-}

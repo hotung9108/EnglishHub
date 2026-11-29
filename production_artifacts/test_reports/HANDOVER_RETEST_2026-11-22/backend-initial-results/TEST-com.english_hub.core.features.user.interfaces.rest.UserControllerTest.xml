@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.english_hub.core.features.user.interfaces.rest.UserControllerTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-22T10:41:14.588Z" hostname="TUS" time="0.087">
-  <properties/>
-  <testcase name="returnsTheAuthenticatedProfileWithoutThePasswordHash()" classname="com.english_hub.core.features.user.interfaces.rest.UserControllerTest" time="0.07"/>
-  <testcase name="mapsTheOwnProfileUpdateAndReturnsTheContractMessage()" classname="com.english_hub.core.features.user.interfaces.rest.UserControllerTest" time="0.007"/>
-  <testcase name="mapsThePasswordChangeAndReturnsTheContractMessage()" classname="com.english_hub.core.features.user.interfaces.rest.UserControllerTest" time="0.007"/>
-  <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[]]></system-err>
-</testsuite>

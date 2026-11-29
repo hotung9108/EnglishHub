@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.english_hub.core.modules.grading.infrastructure.adapter.GradingJpaAdapterTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-22T10:41:27.802Z" hostname="TUS" time="0.009">
-  <properties/>
-  <testcase name="saveTeacherGradeDoesNotOverwriteExistingSnapshot()" classname="com.english_hub.core.modules.grading.infrastructure.adapter.GradingJpaAdapterTest" time="0.003"/>
-  <testcase name="saveTeacherGradeFillsNullSnapshotFromValidatedDomainValue()" classname="com.english_hub.core.modules.grading.infrastructure.adapter.GradingJpaAdapterTest" time="0.001"/>
-  <testcase name="saveAiSuggestionDoesNotWriteFinalGradeFields()" classname="com.english_hub.core.modules.grading.infrastructure.adapter.GradingJpaAdapterTest" time="0.005"/>
-  <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[]]></system-err>
-</testsuite>

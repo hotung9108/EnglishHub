@@ -1,9 +1,0 @@
-A	frontend/src/__tests__/components/SkillEditorOptionSync.test.tsx
-M	frontend/src/__tests__/components/StudentSubmissionResult.test.tsx
-M	frontend/src/components/assignments/editor/SkillListeningEditor.tsx
-M	frontend/src/components/assignments/editor/SkillReadingEditor.tsx
-M	frontend/src/components/assignments/editor/SkillSpeakingEditor.tsx
-M	frontend/src/components/assignments/editor/SkillWritingEditor.tsx
-M	frontend/src/pages/TeacherCreateAssignment.tsx
-M	frontend/src/pages/TeacherEditAssignment.tsx
-M	frontend/src/styles/teacher-assignment-edit.css

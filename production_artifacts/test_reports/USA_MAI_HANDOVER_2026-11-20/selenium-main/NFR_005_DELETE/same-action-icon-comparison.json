@@ -1,9 +1,0 @@
-{
-  "action": "delete",
-  "matches": [],
-  "notApplicableScreens": [
-    "accounts",
-    "classes",
-    "assignments"
-  ]
-}

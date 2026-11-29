@@ -1,6 +1,0 @@
-{
-  "at": "2026-11-22T19:29:56.006715+07:00",
-  "frontendAssetSetStable": true,
-  "changedAssets": [],
-  "limitation": "Stable sampled frontend bytes do not prove backend/AI identity or absence of deployment during the run."
-}

@@ -1,9 +1,0 @@
-﻿risk,caseIds,observations,limitation
-Phân quyền và lớp không phụ trách,"RBAC_008_TEACHER, RBAC_008_STUDENT, GRD_016","{""RBAC_008_TEACHER"": ""NOT_OBSERVED"", ""RBAC_008_STUDENT"": ""NOT_OBSERVED"", ""GRD_016"": ""NOT_OBSERVED""}","These cases cover only their documented assertions, not every variant of the risk."
-Nộp hai lần và gián đoạn mạng,"DO_015, DO_016","{""DO_015"": ""NOT_OBSERVED"", ""DO_016"": ""NOT_OBSERVED""}","These cases cover only their documented assertions, not every variant of the risk."
-Đóng bài và giới hạn lượt,"ASG_026_BLOCK_EXISTING_ATTEMPT, DO_019_EXHAUSTED","{""ASG_026_BLOCK_EXISTING_ATTEMPT"": ""NOT_OBSERVED"", ""DO_019_EXHAUSTED"": ""NOT_OBSERVED""}","These cases cover only their documented assertions, not every variant of the risk."
-Phiên hết hạn thật,LOGOUT_004,"{""LOGOUT_004"": ""BLOCKED""}","These cases cover only their documented assertions, not every variant of the risk."
-Điểm tự động Reading/Listening,"GRD_013_SCORE_0, GRD_013_SCORE_5, GRD_013_SCORE_10, GRD_018_LISTENING_ZERO, GRD_018_LISTENING_HALF, GRD_018_LISTENING_FULL","{""GRD_013_SCORE_0"": ""NOT_OBSERVED"", ""GRD_013_SCORE_5"": ""NOT_OBSERVED"", ""GRD_013_SCORE_10"": ""NOT_OBSERVED"", ""GRD_018_LISTENING_ZERO"": ""NOT_OBSERVED"", ""GRD_018_LISTENING_HALF"": ""NOT_OBSERVED"", ""GRD_018_LISTENING_FULL"": ""NOT_OBSERVED""}","These cases cover only their documented assertions, not every variant of the risk."
-"AI chậm, lỗi và audio nhiễu","GRD_009, GRD_012","{""GRD_009"": ""NOT_OBSERVED"", ""GRD_012"": ""NOT_OBSERVED""}","These cases cover only their documented assertions, not every variant of the risk."
-Sức chứa lớp vượt giới hạn,MEM_004_ABOVE,"{""MEM_004_ABOVE"": ""FAILED""}","These cases cover only their documented assertions, not every variant of the risk."
-HTTP submit đồng thời từ hai client độc lập,,{},No reviewed independent two-client concurrency procedure executed

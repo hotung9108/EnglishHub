@@ -1,6 +1,0 @@
-M	frontend/src/__tests__/components/ClassDetails.test.tsx
-M	frontend/src/__tests__/components/Login.test.tsx
-M	frontend/src/pages/ClassDetails.tsx
-M	frontend/src/pages/Classes.tsx
-M	frontend/src/pages/Login.tsx
-M	frontend/vite.config.ts

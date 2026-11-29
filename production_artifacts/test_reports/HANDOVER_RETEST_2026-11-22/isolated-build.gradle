@@ -1,3 +1,0 @@
-allprojects {
-    layout.buildDirectory = file('build-handover-20261122')
-}

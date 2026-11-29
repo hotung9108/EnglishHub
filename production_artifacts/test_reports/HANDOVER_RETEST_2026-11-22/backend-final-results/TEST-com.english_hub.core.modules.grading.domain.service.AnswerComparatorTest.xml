@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.english_hub.core.modules.grading.domain.service.AnswerComparatorTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-11-22T10:51:37.877Z" hostname="TUS" time="0.004">
-  <properties/>
-  <testcase name="rejectsEveryNullInput()" classname="com.english_hub.core.modules.grading.domain.service.AnswerComparatorTest" time="0.001"/>
-  <testcase name="coercesANonStringScalarTextBecauseJacksonBindsItAsAString()" classname="com.english_hub.core.modules.grading.domain.service.AnswerComparatorTest" time="0.003"/>
-  <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[]]></system-err>
-</testsuite>

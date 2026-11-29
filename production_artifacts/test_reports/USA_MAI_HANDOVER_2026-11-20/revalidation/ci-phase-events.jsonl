@@ -1,8 +1,0 @@
-{"iteration":"1","phase":"first","calls":1,"deleteButtonDisabled":true}
-{"iteration":"1","phase":"second","calls":2,"deleteButtonDisabled":true}
-{"iteration":"2","phase":"first","calls":1,"deleteButtonDisabled":true}
-{"iteration":"2","phase":"second","calls":2,"deleteButtonDisabled":true}
-{"iteration":"3","phase":"first","calls":1,"deleteButtonDisabled":true}
-{"iteration":"3","phase":"second","calls":2,"deleteButtonDisabled":true}
-{"iteration":"4","phase":"first","calls":0,"deleteButtonDisabled":false}
-{"iteration":"4","phase":"second","calls":1,"deleteButtonDisabled":true}

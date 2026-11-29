@@ -1,7 +1,0 @@
-﻿version,description,type,script,checksum,success
-1,init schema,SQL,V1__init_schema.sql,-784870409,t
-2,update schema to v6,SQL,V2__update_schema_to_v6.sql,-146470743,t
-3,remove legacy v1 columns,SQL,V3__remove_legacy_v1_columns.sql,700566562,t
-4,upgrade jsonb columns,SQL,V4__upgrade_jsonb_columns.sql,-1279249201,t
-5,increase doc mime type length,SQL,V5__increase_doc_mime_type_length.sql,-2103501968,t
-(5 rows)

@@ -1,9 +1,0 @@
-{
-  "exitCode": 1,
-  "sourceCollection": "test/api/collections/assignments/be15.source.postman_collection.json",
-  "backendCommit": "230a50b9be71165794c5020455e037761311cd16",
-  "host": "http://127.0.0.1:18080/api/v1",
-  "rawPrivatePath": "D:\\ki7\\prj1-archive\\test-history-recovery-20261117\\newman-history.raw.json",
-  "finishedAt": "2026-11-17T07:25:02.298122+00:00",
-  "scope": "New execution using preserved legacy collection against isolated historical backend. Does not reproduce original data/build deployment."
-}

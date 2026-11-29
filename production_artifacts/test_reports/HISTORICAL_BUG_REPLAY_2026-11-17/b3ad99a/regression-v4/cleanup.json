@@ -1,8 +1,0 @@
-{
-  "project": "eh-bug-history-regression-v4-b3ad99a",
-  "containers": "STOPPED_RETAINED",
-  "databaseDumpPrivatePath": "D:\\ki7\\prj1-archive\\historical-bug-replay-20261117\\b3ad99a\\regression-v4\\database.dump",
-  "dumpSha256": "b969650300d0ac1a3daaa2cefba608ba8e30dc6975ee6f79817fddb73f22b076",
-  "pgRestoreListVerified": true,
-  "sharedResourcesTouched": false
-}
