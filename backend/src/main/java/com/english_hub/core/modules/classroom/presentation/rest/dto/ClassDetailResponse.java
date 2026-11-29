@@ -6,6 +6,7 @@ import java.time.LocalDate;
 
 public record ClassDetailResponse(
 		Long id,
+		String code,
 		String name,
 		String level,
 		String description,
@@ -19,8 +20,11 @@ public record ClassDetailResponse(
 		TeacherResponse teacher = result.teacher() == null
 				? null
 				: new TeacherResponse(result.teacher().id(), result.teacher().fullName());
+		Long id = result.englishClass().getId();
+		String code = id != null ? "ENG-" + id : null;
 		return new ClassDetailResponse(
-				result.englishClass().getId(),
+				id,
+				code,
 				result.englishClass().getName(),
 				result.englishClass().getLevel(),
 				result.englishClass().getDescription(),
