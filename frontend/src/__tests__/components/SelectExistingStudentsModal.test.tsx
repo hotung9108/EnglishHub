@@ -1,5 +1,5 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
-import { render, screen, fireEvent, waitFor, act } from '@testing-library/react';
+import { render, screen, fireEvent, act } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { SelectExistingStudentsModal } from '../../components/classes/SelectExistingStudentsModal';
 import { classService, type CandidateStudent } from '../../api/services/class.service';
@@ -160,12 +160,8 @@ describe('FE-106 / FE-87: SelectExistingStudentsModal (StudentPicker) Comprehens
       pagination: { page: 1, limit: 50, total: 3 },
     });
     vi.mocked(classService.addMember).mockResolvedValue({
-      id: 1,
-      classId: 1,
-      userId: 1001,
-      role: 'STUDENT',
-      joinedAt: '2026-01-01',
-    } as any);
+      message: 'Added successfully',
+    });
 
     const onSuccess = vi.fn();
     renderModal({ ...defaultProps, onSuccess });
