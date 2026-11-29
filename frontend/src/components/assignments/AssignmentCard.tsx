@@ -201,7 +201,7 @@ export function AssignmentCard({
         <div className="teacher-assignment-card-status">
           {item.submittedCount === 0 ? (
             <span className="teacher-assignment-upcoming-pill">
-              <span className="teacher-assignment-status-dot" style={{ backgroundColor: '#94a3b8' }} />
+              <span className="teacher-assignment-status-dot empty" />
               <span>{isVi ? 'Chưa có bài nộp' : 'No submissions'}</span>
             </span>
           ) : item.pendingGradingCount > 0 ? (

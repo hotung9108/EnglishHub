@@ -510,6 +510,8 @@ export const SelectExistingStudentsModal: React.FC<SelectExistingStudentsModalPr
                 {filteredStudents.map((st) => {
                   const isSelected = selectedIds.includes(st.id);
                   const isLocked = st.status === 'LOCKED';
+                  const isCapacityReached = !isSelected && selectedIds.length >= availableSpots;
+                  const isDisabled = isLocked || isFull || isCapacityReached;
 
                   return (
                     <div
@@ -522,8 +524,8 @@ export const SelectExistingStudentsModal: React.FC<SelectExistingStudentsModalPr
                         padding: '12px 16px',
                         borderBottom: '1px solid var(--outline-variant, #e2e8f0)',
                         backgroundColor: isSelected ? 'var(--eh-primary-subtle, #f2f6f1)' : 'var(--surface, #ffffff)',
-                        cursor: isLocked || (isFull && !isSelected) ? 'not-allowed' : 'pointer',
-                        opacity: isLocked || (isFull && !isSelected) ? 0.6 : 1,
+                        cursor: isDisabled ? 'not-allowed' : 'pointer',
+                        opacity: isDisabled ? 0.6 : 1,
                         transition: 'background-color 0.15s ease'
                       }}
                     >
@@ -531,13 +533,17 @@ export const SelectExistingStudentsModal: React.FC<SelectExistingStudentsModalPr
                         <input
                           type="checkbox"
                           checked={isSelected}
-                          disabled={isLocked}
-                          onChange={() => handleToggleStudent(st.id, isLocked)}
+                          disabled={isDisabled}
+                          onClick={(e) => e.stopPropagation()}
+                          onChange={(e) => {
+                            e.stopPropagation();
+                            handleToggleStudent(st.id, isLocked);
+                          }}
                           style={{
                             width: '17px',
                             height: '17px',
                             accentColor: 'var(--eh-primary, #1B4D3E)',
-                            cursor: isLocked ? 'not-allowed' : 'pointer'
+                            cursor: isDisabled ? 'not-allowed' : 'pointer'
                           }}
                         />
 
