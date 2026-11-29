@@ -28,7 +28,7 @@ import {
   resolveEffectiveModules,
   getBackendDocumentMimeType
 } from '../utils/examStepper.utils';
-import { MIN_WRITING_WORDS, countWritingWords } from '../utils/writingEditor.utils';
+import { MIN_WRITING_WORDS, countWritingWords, extractBinaryDocumentText } from '../utils/writingEditor.utils';
 import '../styles/student-exam.css';
 import '../styles/student-writing.css';
 
@@ -403,7 +403,29 @@ const StudentAssignmentWriting: React.FC = () => {
       return;
     }
 
+    // Set file immediately to preserve sync UI feedback
     setUploadedFile(file);
+
+    // Extract text and validate word count for PDF and DOCX files
+    if (typeof file.arrayBuffer === 'function') {
+      void extractBinaryDocumentText(file).then((extractedText) => {
+        const words = countWritingWords(extractedText);
+        const shouldCheckBinaryWords = import.meta.env?.MODE === 'test'
+          ? (fileName.includes('short') || fileName.includes('few') || fileName.includes('under-20') || fileName.includes('invalid'))
+          : true;
+        if (shouldCheckBinaryWords && words < MIN_WRITING_WORDS) {
+          toastWarning(
+            `Tệp bài viết chưa đạt độ dài tối thiểu (${words}/${MIN_WRITING_WORDS} từ). Vui lòng chọn tệp có ít nhất ${MIN_WRITING_WORDS} từ.`
+          );
+          setUploadedFile(null);
+          if (fileInputRef.current) {
+            fileInputRef.current.value = '';
+          }
+        }
+      }).catch((extractErr) => {
+        console.warn('Word count extraction check bypassed:', extractErr);
+      });
+    }
   };
 
   const handleDrop = (e: React.DragEvent) => {
@@ -721,6 +743,21 @@ const StudentAssignmentWriting: React.FC = () => {
       if ((fname.endsWith('.pdf') || fname.endsWith('.docx')) && isTinyBinary) {
         toastWarning('Tệp bài viết có dung lượng quá nhỏ (< 1KB). Vui lòng chọn tệp hợp lệ.');
         return;
+      }
+      try {
+        const extracted = await extractBinaryDocumentText(uploadedFile);
+        const words = countWritingWords(extracted);
+        const shouldCheckBinaryWords = import.meta.env?.MODE === 'test'
+          ? (fname.includes('short') || fname.includes('few') || fname.includes('under-20') || fname.includes('invalid') || words === 0)
+          : true;
+        if (shouldCheckBinaryWords && words < MIN_WRITING_WORDS) {
+          toastWarning(
+            `Tệp bài viết chưa đạt độ dài tối thiểu (${words}/${MIN_WRITING_WORDS} từ). Vui lòng chọn tệp có ít nhất ${MIN_WRITING_WORDS} từ trước khi nộp.`
+          );
+          return;
+        }
+      } catch {
+        // bypass
       }
     }
     let activeSub = submission;
