@@ -5,6 +5,7 @@ import {
   User, Clock, MapPin, Loader2, AlertCircle, Calendar
 } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
+import { useToast } from '../components/common/ToastContext';
 import { classService } from '../api/services/class.service';
 import { userService } from '../api/services/user.service';
 import type { UserListItem } from '../api/services/user.service';
@@ -15,16 +16,20 @@ export const AddClass: React.FC = () => {
   const navigate = useNavigate();
   const { t, language } = useLanguage();
   const isVi = language === 'vi';
+  const toast = useToast();
 
   const [currentStep, setCurrentStep] = useState<1 | 2 | 3>(1);
   const [teachers, setTeachers] = useState<UserListItem[]>([]);
   const [loadingTeachers, setLoadingTeachers] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
+  const [nameError, setNameError] = useState(false);
+  const [teacherError, setTeacherError] = useState(false);
 
+  const [suggestedClassCode] = useState(() => `ENG-2026-${Math.floor(1000 + Math.random() * 9000)}`);
   const [formData, setFormData] = useState({
     name: '',
-    code: '',
+    code: suggestedClassCode,
     level: 'Trung cấp (B1-B2)',
     room: '',
     startDate: new Date().toISOString().slice(0, 10),
@@ -53,6 +58,7 @@ export const AddClass: React.FC = () => {
                 teacherName: res.data[0].fullName
               };
             });
+            setTeacherError(false);
           }
         }
       } catch {
@@ -77,18 +83,35 @@ export const AddClass: React.FC = () => {
     { num: 3 as const, title: isVi ? 'Sĩ số & Hoàn tất' : 'Capacity & Review' },
   ];
 
+  const validateTeacher = () => {
+    const hasTeacher = Boolean(formData.teacherId);
+    setTeacherError(!hasTeacher);
+    return hasTeacher;
+  };
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!formData.name.trim()) {
-      setSubmitError(isVi ? 'Vui lòng nhập tên lớp học.' : 'Please enter class name.');
+      setNameError(true);
+      setCurrentStep(1);
+      toast.warning(isVi ? 'Tên lớp học không được để trống.' : 'Class name is required.');
       return;
     }
     if (!formData.startDate) {
-      setSubmitError(isVi ? 'Vui lòng chọn ngày bắt đầu.' : 'Please select start date.');
+      const msg = isVi ? 'Vui lòng chọn ngày bắt đầu.' : 'Please select start date.';
+      setSubmitError(msg);
+      toast.warning(msg);
       return;
     }
     if (formData.endDate && formData.endDate < formData.startDate) {
-      setSubmitError(isVi ? 'Ngày kết thúc phải sau ngày bắt đầu.' : 'End date must be after start date.');
+      const msg = isVi ? 'Ngày kết thúc phải sau ngày bắt đầu.' : 'End date must be after start date.';
+      setSubmitError(msg);
+      toast.warning(msg);
+      return;
+    }
+    if (!validateTeacher()) {
+      setCurrentStep(2);
+      toast.warning(isVi ? 'Vui lòng phân công giảng viên cho lớp.' : 'Please assign a teacher.');
       return;
     }
 
@@ -100,16 +123,20 @@ export const AddClass: React.FC = () => {
 
       await classService.create({
         name: formData.name.trim(),
+        code: formData.code.trim() || undefined,
         level: formData.level,
         description,
         startDate: formData.startDate,
         endDate: formData.endDate || undefined,
-        teacherId: formData.teacherId ? Number(formData.teacherId) : undefined
+        teacherId: Number(formData.teacherId)
       });
 
+      toast.success(isVi ? 'Thêm lớp học thành công!' : 'Class created successfully!');
       navigate('/admin/classes');
     } catch (err: unknown) {
-      setSubmitError(err instanceof Error ? err.message : isVi ? 'Không thể khởi tạo lớp học.' : 'Failed to create class.');
+      const msg = err instanceof Error ? err.message : isVi ? 'Không thể khởi tạo lớp học.' : 'Failed to create class.';
+      setSubmitError(msg);
+      toast.error(msg);
     } finally {
       setSubmitting(false);
     }
@@ -200,15 +227,28 @@ export const AddClass: React.FC = () => {
             {currentStep === 1 && (
               <div style={{ display: 'flex', flexDirection: 'column', gap: '18px' }}>
                 <div className="adm-form-group">
-                  <label className="adm-form-label">{isVi ? 'Tên lớp học đầy đủ' : 'Full Class Title'} *</label>
+                  <label className="adm-form-label" htmlFor="class-name">{isVi ? 'Tên lớp học đầy đủ' : 'Full Class Title'} *</label>
                   <input 
+                    id="class-name"
                     type="text"
-                    className="input"
+                    className={nameError ? 'input adm-input-error' : 'input'}
                     placeholder={isVi ? 'Ví dụ: Tiếng Anh Tổng Quát 4 Kỹ Năng K24' : 'e.g., General English 4 Skills K24'}
                     value={formData.name}
-                    onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                    onChange={(e) => {
+                      const name = e.currentTarget.value;
+                      setFormData({ ...formData, name });
+                      if (name.trim()) setNameError(false);
+                    }}
+                    onBlur={(e) => setNameError(!e.currentTarget.value.trim())}
+                    aria-invalid={nameError}
+                    aria-describedby={nameError ? 'class-name-error' : undefined}
                     required
                   />
+                  {nameError && (
+                    <span id="class-name-error" className="adm-form-field-error" role="alert">
+                      {t('addClass.nameRequired')}
+                    </span>
+                  )}
                 </div>
 
                 <div className="adm-form-grid">
@@ -217,10 +257,13 @@ export const AddClass: React.FC = () => {
                     <input 
                       type="text"
                       className="input font-mono"
-                      placeholder={isVi ? 'Tự động tạo hoặc nhập' : 'Auto-generated or custom'}
+                      placeholder="ENG-2026-XXXX"
                       value={formData.code}
                       onChange={(e) => setFormData({ ...formData, code: e.target.value })}
                     />
+                    <span className="adm-form-field-hint">
+                      {isVi ? 'Mã lớp gợi ý tự động theo chuẩn ENG-2026-XXXX (có thể chỉnh sửa)' : 'Suggested class code ENG-2026-XXXX (customizable)'}
+                    </span>
                   </div>
 
                   <div className="adm-form-group">
@@ -298,14 +341,16 @@ export const AddClass: React.FC = () => {
             {/* Step 2: Teacher & Schedule */}
             {currentStep === 2 && (
               <div style={{ display: 'flex', flexDirection: 'column', gap: '18px' }}>
-                <div className="adm-form-group">
-                  <label className="adm-form-label">{isVi ? 'Giáo viên phụ trách chính' : 'Primary Instructor'}</label>
+                <div className="adm-form-group" role="group" aria-labelledby="class-teacher-label"
+                  aria-describedby={teacherError ? 'class-teacher-error' : undefined}>
+                  <label className="adm-form-label" id="class-teacher-label">{isVi ? 'Giáo viên phụ trách chính' : 'Primary Instructor'} *</label>
                   <TeacherPicker
                     teachers={teachers}
                     selectedTeacherId={formData.teacherId}
                     loading={loadingTeachers}
                     isVi={isVi}
                     onSelectTeacher={(tc) => {
+                      if (tc) setTeacherError(false);
                       setFormData({
                         ...formData,
                         teacherId: tc ? String(tc.id) : '',
@@ -313,10 +358,15 @@ export const AddClass: React.FC = () => {
                       });
                     }}
                   />
+                  {teacherError && (
+                    <span id="class-teacher-error" className="adm-form-field-error" role="alert">
+                      {t('addClass.teacherRequired')}
+                    </span>
+                  )}
                 </div>
 
                 <div className="adm-form-group">
-                  <label className="adm-form-label">{isVi ? 'Thời khóa biểu' : 'Class Schedule'} *</label>
+                  <label className="adm-form-label">{isVi ? 'Thời khóa biểu' : 'Class Schedule'}</label>
                   <ScheduleBuilder
                     value={formData.schedule}
                     onChange={(newSchedule) => setFormData({ ...formData, schedule: newSchedule })}
@@ -335,7 +385,9 @@ export const AddClass: React.FC = () => {
                   <button 
                     type="button" 
                     className="btn btn-primary"
-                    onClick={() => setCurrentStep(3)}
+                    onClick={() => {
+                      if (validateTeacher()) setCurrentStep(3);
+                    }}
                     style={{ display: 'flex', alignItems: 'center', gap: '6px' }}
                   >
                     <span>{t('addClass.btnNextStep3')}</span>

@@ -1,7 +1,21 @@
 import React, { useEffect, useState, useMemo } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
-import { ArrowLeft, AlertCircle, RefreshCw } from 'lucide-react';
-import { Button } from '../components/common';
+import {
+  ArrowLeft,
+  AlertCircle,
+  RefreshCw,
+  CheckCircle2,
+  AlertTriangle,
+  FileCheck,
+  Edit3,
+  BookOpen,
+  Headphones,
+  Mic,
+  FileText,
+  Play
+} from 'lucide-react';
+import { Button, ConfirmModal } from '../components/common';
+import { useToast } from '../components/common/ToastContext';
 import { useLanguage } from '../contexts/LanguageContext';
 import { useAuth } from '../contexts/AuthContext';
 import { assignmentService, type AssignmentDetail } from '../api/services/assignment.service';
@@ -19,7 +33,8 @@ import {
   getNextIncompleteModule,
   getSkillLabel,
   resolveEffectiveModules,
-  normalizeSkill
+  normalizeSkill,
+  isAllModulesCompleted
 } from '../utils/examStepper.utils';
 import { notifyAssignmentSubmitted } from '../utils/assignmentEvents.utils';
 import '../styles/student-overview.css';
@@ -38,14 +53,18 @@ interface AttemptRecord {
 const StudentAssignmentOverview: React.FC = () => {
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
+  const isVi = language === 'vi';
   const { user } = useAuth();
+  const toast = useToast();
 
   const [isLoading, setIsLoading] = useState(true);
   const [isStarting, setIsStarting] = useState(false);
+  const [showFinalSubmitModal, setShowFinalSubmitModal] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [assignment, setAssignment] = useState<AssignmentDetail | null>(null);
   const [attempts, setAttempts] = useState<AttemptRecord[]>([]);
+  const [attemptsUsed, setAttemptsUsed] = useState<number | null>(null);
   const [inProgressSub, setInProgressSub] = useState<SubmissionListItem | null>(null);
   const [latestCompletedSub, setLatestCompletedSub] = useState<SubmissionListItem | null>(null);
 
@@ -63,6 +82,10 @@ const StudentAssignmentOverview: React.FC = () => {
     const loadData = async () => {
       setIsLoading(true);
       setError(null);
+      setAttemptsUsed(null);
+      setAttempts([]);
+      setInProgressSub(null);
+      setLatestCompletedSub(null);
       try {
         // Fetch assignment detail and student attempts in parallel
         const [assignmentRes, subRes] = await Promise.allSettled([
@@ -99,6 +122,7 @@ const StudentAssignmentOverview: React.FC = () => {
           const latestCompleted = completedAttemptsList[0] || null;
 
           if (isMounted) {
+            setAttemptsUsed(subRes.value.pagination.total);
             setInProgressSub(activeAttempt);
             setLatestCompletedSub(latestCompleted);
           }
@@ -127,8 +151,8 @@ const StudentAssignmentOverview: React.FC = () => {
           });
 
           if (isMounted) setAttempts(records);
-        } else {
-          if (isMounted) setAttempts([]);
+        } else if (isMounted) {
+          setError('Không thể tải số lượt làm bài. Vui lòng thử lại.');
         }
       } catch (err: unknown) {
         if (!isMounted) return;
@@ -152,10 +176,11 @@ const StudentAssignmentOverview: React.FC = () => {
   const maxSubmissions = assignment?.maxSubmissions !== undefined && assignment?.maxSubmissions !== null
     ? assignment.maxSubmissions
     : 1;
-  const completedAttemptsCount = attempts.filter((a) => a.status !== 'in_progress').length;
-  const remainingAttempts = isUnlimited
+  const remainingAttempts = attemptsUsed === null
     ? null
-    : (getRemainingAttempts(maxSubmissions, completedAttemptsCount) ?? Math.max(0, maxSubmissions - completedAttemptsCount));
+    : getRemainingAttempts(isUnlimited ? null : maxSubmissions, attemptsUsed);
+  const canStartNewAttempt = attemptsUsed !== null && (isUnlimited || (remainingAttempts ?? 0) > 0);
+  const nextAttemptNumber = attemptsUsed === null ? null : attemptsUsed + 1;
 
   const displaySub = inProgressSub || latestCompletedSub;
   const hasActiveAttempt = Boolean(inProgressSub);
@@ -185,6 +210,7 @@ const StudentAssignmentOverview: React.FC = () => {
 
   const handleStartSkill = async (targetSkill: string, targetIndex?: number) => {
     if (isStarting) return;
+    if (!inProgressSub && !canStartNewAttempt) return;
     if (assignment?.status === 'CLOSED') {
       const subMod = inProgressSub?.modules?.find(
         (sm) => sm.skill?.toUpperCase() === targetSkill.toUpperCase()
@@ -219,7 +245,12 @@ const StudentAssignmentOverview: React.FC = () => {
       }
 
       const idParam = id || '1';
-      const targetRoute = getSkillRoute(targetSkill, idParam, submissionId, targetModuleId);
+      const isTargetCompleted = inProgressSub?.modules?.some(
+        (sm) => (targetModuleId ? sm.moduleId === targetModuleId || sm.id === targetModuleId : normalizeSkill(sm.skill) === normalizeSkill(targetSkill)) &&
+                (sm.status === 'SUBMITTED' || sm.status === 'GRADED')
+      );
+      const baseRoute = getSkillRoute(targetSkill, idParam, submissionId, targetModuleId);
+      const targetRoute = isTargetCompleted ? `${baseRoute}&mode=review` : baseRoute;
       navigate(targetRoute);
     } catch (err: unknown) {
       const msg = err instanceof Error ? err.message : 'Không thể khởi tạo bài làm. Vui lòng thử lại.';
@@ -229,22 +260,50 @@ const StudentAssignmentOverview: React.FC = () => {
     }
   };
 
-  const handleFinalizeSubmission = async () => {
+  const [renderTimestamp] = useState(() => Date.now());
+  const isPastDeadline = Boolean(
+    assignment?.closeAt && new Date(assignment.closeAt).getTime() < renderTimestamp
+  );
+  const isClosedOrExpired = assignment?.status === 'CLOSED' || isPastDeadline;
+
+  const handleOpenFinalSubmitModal = () => {
     if (!inProgressSub) return;
-    if (assignment?.status === 'CLOSED') {
-      setError('Bài tập này đã được giáo viên đóng. Không thể nộp toàn bộ bài tập.');
+    if (isClosedOrExpired) {
+      setError(
+        assignment?.status === 'CLOSED'
+          ? (isVi ? 'Bài tập này đã được giáo viên đóng. Không thể nộp toàn bộ bài tập.' : 'This assignment is closed.')
+          : (isVi ? 'Bài tập này đã hết hạn nộp bài. Không thể nộp bài tập.' : 'This assignment submission deadline has passed.')
+      );
       return;
     }
+    setShowFinalSubmitModal(true);
+  };
+
+  const handleConfirmFinalSubmit = async () => {
+    if (!inProgressSub) return;
     setIsStarting(true);
     try {
       await submissionService.submitSubmission(inProgressSub.id);
+      try {
+        localStorage.removeItem(`eh_draft_writing_${numericAssignmentId}`);
+        localStorage.removeItem(`eh_last_writing_${numericAssignmentId}`);
+        if (assignment?.modules) {
+          for (const m of assignment.modules) {
+            localStorage.removeItem(`eh_draft_quiz_${numericAssignmentId}_${m.id}`);
+          }
+        }
+      } catch { /* ignore */ }
       notifyAssignmentSubmitted();
+      toast.success(isVi ? 'Nộp bài thành công!' : 'Assignment submitted successfully!');
+      setShowFinalSubmitModal(false);
       navigate(`/student/submissions/${inProgressSub.id}`);
     } catch (err: unknown) {
       console.warn('Failed to finalize submission:', err);
       const errData = err as { response?: { data?: { message?: string } }; message?: string };
-      const msg = errData?.response?.data?.message || errData?.message || 'Không thể hoàn tất nộp bài.';
+      const msg = errData?.response?.data?.message || errData?.message || (isVi ? 'Không thể hoàn tất nộp bài.' : 'Failed to finalize submission.');
       setError(msg);
+      toast.error(msg);
+      setShowFinalSubmitModal(false);
     } finally {
       setIsStarting(false);
     }
@@ -252,10 +311,15 @@ const StudentAssignmentOverview: React.FC = () => {
 
   const handleStartAttempt = async () => {
     if (isStarting) return;
-    if (assignment?.status === 'CLOSED') {
-      setError('Bài tập này đã được giáo viên đóng. Không thể làm bài hoặc nộp bài.');
+    if (isClosedOrExpired) {
+      const msg = assignment?.status === 'CLOSED'
+        ? (isVi ? 'Bài tập này đã được giáo viên đóng. Không thể làm bài hoặc nộp bài.' : 'This assignment is closed.')
+        : (isVi ? 'Bài tập này đã hết hạn nộp bài. Không thể bắt đầu lượt làm mới.' : 'This assignment submission deadline has passed.');
+      setError(msg);
+      toast.error(msg);
       return;
     }
+    if (!inProgressSub && !canStartNewAttempt) return;
     setIsStarting(true);
     setError(null);
     try {
@@ -272,6 +336,7 @@ const StudentAssignmentOverview: React.FC = () => {
           const errData = startErr as { response?: { data?: { message?: string } }; message?: string };
           const msg = errData?.response?.data?.message || errData?.message || 'Không thể bắt đầu làm bài. Bài tập có thể đã đóng.';
           setError(msg);
+          toast.error(msg);
           setIsStarting(false);
           return;
         }
@@ -287,6 +352,7 @@ const StudentAssignmentOverview: React.FC = () => {
     } catch (err: unknown) {
       const msg = err instanceof Error ? err.message : 'Không thể khởi tạo bài làm. Vui lòng thử lại.';
       setError(msg);
+      toast.error(msg);
     } finally {
       setIsStarting(false);
     }
@@ -296,10 +362,7 @@ const StudentAssignmentOverview: React.FC = () => {
   const nextSkillName = nextIncompleteModule ? getSkillLabel(nextIncompleteModule.skill) : '';
 
   const isAllSubModulesCompleted = Boolean(
-    inProgressSub &&
-    inProgressSub.modules &&
-    inProgressSub.modules.length > 0 &&
-    inProgressSub.modules.every((m) => m.status === 'SUBMITTED' || m.status === 'GRADED')
+    inProgressSub && isAllModulesCompleted(effectiveModules, inProgressSub.modules)
   );
 
   const bestAttempt = attempts.find((a) => a.isBest);
@@ -384,18 +447,19 @@ const StudentAssignmentOverview: React.FC = () => {
             <div className="overview-rule-val">
               {assignment?.status === 'CLOSED'
                 ? 'Đã đóng'
-                : assignment?.closeAt
-                  ? new Date(assignment.closeAt).toLocaleDateString('vi-VN')
-                  : 'Mở trực tuyến'}
+                : isPastDeadline
+                  ? `Đã hết hạn (${assignment?.closeAt ? new Date(assignment.closeAt).toLocaleDateString('vi-VN') : ''})`
+                  : assignment?.closeAt
+                    ? new Date(assignment.closeAt).toLocaleDateString('vi-VN')
+                    : 'Mở trực tuyến'}
             </div>
           </div>
 
           <div className="overview-rule-card">
             <div className="overview-rule-label">Số lượt nộp cho phép</div>
             <div className="overview-rule-val">
-              {isUnlimited 
-                ? `Không giới hạn (Đã nộp ${completedAttemptsCount} lần)` 
-                : `Tối đa ${maxSubmissions} lần (Đã nộp ${completedAttemptsCount}/${maxSubmissions})`}
+              {isUnlimited ? 'Không giới hạn' : `Tối đa ${maxSubmissions} lần`}
+              {attemptsUsed !== null && ` (Đã dùng ${attemptsUsed} lượt)`}
             </div>
           </div>
         </div>
@@ -427,14 +491,118 @@ const StudentAssignmentOverview: React.FC = () => {
                     if (targetSubId) {
                       navigate(`/student/submissions/${targetSubId}`);
                     }
+                  } else {
+                    void handleStartSkill(skill, step.index);
                   }
                   return;
                 }
                 void handleStartSkill(skill, step.index);
               }}
               disabled={isStarting}
-              isClosed={assignment?.status === 'CLOSED'}
+              isClosed={isClosedOrExpired}
             />
+          </div>
+        )}
+
+        {/* Pre-Submit Review Dashboard (UC020 / AD20) */}
+        {hasActiveAttempt && inProgressSub && (
+          <div className="overview-instructions-box" style={{ borderColor: 'var(--primary)', borderWidth: '1.5px', background: 'var(--surface)' }}>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '14px', flexWrap: 'wrap', gap: '8px' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+                <div style={{ padding: '8px', borderRadius: '10px', backgroundColor: 'rgba(27, 77, 62, 0.1)', color: 'var(--primary)' }}>
+                  <FileCheck size={20} />
+                </div>
+                <div>
+                  <h3 style={{ margin: 0, fontSize: '16px', fontWeight: 700, color: 'var(--on-surface)' }}>
+                    {isVi ? 'Kiểm tra và xem lại bài làm trước khi nộp' : 'Review Answers Before Submission'}
+                  </h3>
+                  <p style={{ margin: '2px 0 0 0', fontSize: '13px', color: 'var(--text-muted)' }}>
+                    {isVi
+                      ? 'Rà soát danh sách câu trả lời của các kỹ năng. Bạn có thể nhấn "Sửa câu trả lời" để chỉnh sửa trước khi nộp chính thức.'
+                      : 'Review answers across all skills. You can click "Edit answers" to adjust before final submission.'}
+                  </p>
+                </div>
+              </div>
+              <span className={`badge ${isAllSubModulesCompleted ? 'badge-primary' : 'badge-warning'}`} style={{ padding: '4px 10px', fontSize: '12px', fontWeight: 600 }}>
+                {isAllSubModulesCompleted
+                  ? (isVi ? 'Đã hoàn thành các phần thi' : 'All skills completed')
+                  : (isVi ? 'Còn phần thi chưa hoàn thành' : 'Some skills incomplete')}
+              </span>
+            </div>
+
+            {/* Incomplete Warning Banner (UC020 Dòng phụ) */}
+            {!isAllSubModulesCompleted ? (
+              <div style={{ display: 'flex', alignItems: 'center', gap: '10px', padding: '12px 16px', borderRadius: '8px', backgroundColor: '#fffbeb', border: '1px solid #fef3c7', color: '#92400e', fontSize: '13px', marginBottom: '16px' }}>
+                <AlertTriangle size={18} style={{ flexShrink: 0 }} />
+                <span>
+                  {isVi
+                    ? 'Cảnh báo: Bạn vẫn còn phần thi chưa hoàn thành hoặc câu hỏi đang bị bỏ trống. Bạn có thể bấm "Làm bài ngay" hoặc "Sửa câu trả lời" để hoàn thiện trước khi nộp.'
+                    : 'Warning: Some skills or questions remain unanswered. You can click "Start" or "Edit answers" before final submission.'}
+                </span>
+              </div>
+            ) : (
+              <div style={{ display: 'flex', alignItems: 'center', gap: '10px', padding: '12px 16px', borderRadius: '8px', backgroundColor: '#f0fdf4', border: '1px solid #bbf7d0', color: '#166534', fontSize: '13px', marginBottom: '16px' }}>
+                <CheckCircle2 size={18} style={{ flexShrink: 0 }} />
+                <span>
+                  {isVi
+                    ? 'Bạn đã hoàn thành câu trả lời cho tất cả các phần thi. Vui lòng rà soát lại lần cuối trước khi bấm "Xác nhận nộp toàn bộ bài tập" bên dưới.'
+                    : 'All skills have been answered. Please perform a final review before clicking "Final Submit" below.'}
+                </span>
+              </div>
+            )}
+
+            {/* Module Breakdown Grid */}
+            <div className="overview-sections-grid" style={{ marginBottom: '8px' }}>
+              {effectiveModules.map((mod, idx) => {
+                const subMod = inProgressSub?.modules?.find(
+                  (sm) => sm.moduleId === mod.id || (sm.skill && normalizeSkill(sm.skill) === normalizeSkill(mod.skill))
+                );
+                const isCompleted = subMod?.status === 'SUBMITTED' || subMod?.status === 'GRADED';
+                const skillCode = normalizeSkill(mod.skill);
+
+                const SkillIcon = skillCode === 'reading' ? BookOpen : skillCode === 'listening' ? Headphones : skillCode === 'speaking' ? Mic : FileText;
+
+                return (
+                  <div key={mod.id || idx} className="overview-module-card" style={{ padding: '16px' }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '12px', minWidth: 0 }}>
+                      <div style={{ padding: '10px', borderRadius: '10px', backgroundColor: 'var(--surface-container-low)', color: 'var(--primary)' }}>
+                        <SkillIcon size={18} />
+                      </div>
+                      <div className="overview-module-info">
+                        <div className="overview-module-title" style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                          <span>{getSkillLabel(mod.skill)}</span>
+                          {isCompleted ? (
+                            <span style={{ fontSize: '11px', fontWeight: 600, color: '#166534', backgroundColor: '#dcfce7', padding: '2px 6px', borderRadius: '4px' }}>
+                              Đã làm
+                            </span>
+                          ) : (
+                            <span style={{ fontSize: '11px', fontWeight: 600, color: '#9a3412', backgroundColor: '#ffedd5', padding: '2px 6px', borderRadius: '4px' }}>
+                              Chưa nộp
+                            </span>
+                          )}
+                        </div>
+                        <div className="overview-module-status" style={{ fontSize: '12px', color: 'var(--text-muted)' }}>
+                          {isCompleted
+                            ? (isVi ? 'Đã hoàn thành nội dung phần thi' : 'Module completed')
+                            : (isVi ? 'Đang chờ làm bài / chưa hoàn tất' : 'Pending completion')}
+                        </div>
+                      </div>
+                    </div>
+                    <div>
+                      <Button
+                        variant={isCompleted ? 'secondary' : 'primary'}
+                        size="sm"
+                        onClick={() => handleStartSkill(mod.skill, idx)}
+                        icon={isCompleted ? Edit3 : Play}
+                        disabled={isStarting}
+                      >
+                        {isCompleted ? (isVi ? 'Sửa câu trả lời' : 'Edit answers') : (isVi ? 'Làm bài ngay' : 'Start now')}
+                      </Button>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
           </div>
         )}
 
@@ -543,11 +711,13 @@ const StudentAssignmentOverview: React.FC = () => {
                 ? isAllSubModulesCompleted
                   ? `Bạn đã hoàn thành tất cả các phần thi (Lần ${inProgressSub.attemptNumber}). Bạn có thể nộp toàn bộ bài tập ngay bây giờ.`
                   : `Bạn đang làm bài (Lần ${inProgressSub.attemptNumber}). Bạn có thể tiếp tục hoàn thành.`
-                : isUnlimited
-                  ? `Bắt đầu làm bài (Lần ${completedAttemptsCount + 1}).`
-                  : remainingAttempts !== null && remainingAttempts > 0 
-                    ? `Bạn còn ${remainingAttempts} lượt nộp bài nữa cho đề thi này.`
-                    : 'Bạn đã sử dụng hết số lần nộp bài cho phép.'}
+                : attemptsUsed === null
+                  ? (isLoading ? 'Đang tải số lượt làm bài...' : 'Chưa xác định được số lượt làm bài.')
+                  : isUnlimited
+                    ? `Bắt đầu làm bài (Lần ${nextAttemptNumber}).`
+                    : canStartNewAttempt
+                      ? `Bạn còn ${remainingAttempts} lượt nộp bài nữa cho đề thi này.`
+                      : 'Bạn đã sử dụng hết số lần nộp bài cho phép.'}
             </div>
             <div className="overview-cta-desc">
               {assignment?.status === 'CLOSED'
@@ -557,7 +727,7 @@ const StudentAssignmentOverview: React.FC = () => {
           </div>
 
           <div className="overview-cta-action">
-            {assignment?.status === 'CLOSED' ? (
+            {isClosedOrExpired ? (
               <button 
                 className="overview-cta-btn" 
                 onClick={() => {
@@ -571,40 +741,54 @@ const StudentAssignmentOverview: React.FC = () => {
                 }}
                 disabled={attempts.filter((a) => a.status !== 'in_progress').length === 0}
                 type="button"
-                title={attempts.filter((a) => a.status !== 'in_progress').length === 0 ? 'Bài tập đã được giáo viên đóng' : 'Xem kết quả bài nộp'}
+                title={
+                  attempts.filter((a) => a.status !== 'in_progress').length === 0
+                    ? (assignment?.status === 'CLOSED'
+                      ? (isVi ? 'Bài tập đã được giáo viên đóng' : 'Assignment has been closed')
+                      : (isVi ? 'Bài tập đã hết hạn nộp bài' : 'Assignment deadline has passed'))
+                    : (isVi ? 'Xem kết quả bài nộp' : 'View Submission Results')
+                }
               >
-                {attempts.filter((a) => a.status !== 'in_progress').length > 0 ? 'Xem kết quả bài nộp' : 'Bài tập đã đóng (Không thể làm bài)'}
+                {attempts.filter((a) => a.status !== 'in_progress').length > 0
+                  ? (isVi ? 'Xem kết quả bài nộp' : 'View Submission Results')
+                  : (assignment?.status === 'CLOSED'
+                    ? (isVi ? 'Bài tập đã đóng (Không thể làm bài)' : 'Assignment Closed')
+                    : (isVi ? 'Đã hết hạn nộp bài' : 'Deadline Passed'))}
               </button>
             ) : inProgressSub ? (
-              isAllSubModulesCompleted ? (
+              <div style={{ display: 'flex', gap: '10px', alignItems: 'center', flexWrap: 'wrap' }}>
                 <button 
                   className="overview-cta-btn" 
-                  onClick={handleFinalizeSubmission}
+                  onClick={handleOpenFinalSubmitModal}
                   disabled={isStarting}
                   type="button"
                 >
-                  {isStarting ? 'Đang nộp toàn bộ bài tập...' : `Nộp toàn bộ bài tập (Lần ${inProgressSub.attemptNumber})`}
+                  {isStarting
+                    ? (isVi ? 'Đang nộp toàn bộ bài tập...' : 'Finalizing...')
+                    : (isVi
+                      ? `Xác nhận Nộp toàn bộ bài tập (Lần ${inProgressSub.attemptNumber})`
+                      : `Final Submit (Attempt ${inProgressSub.attemptNumber})`)}
                 </button>
-              ) : (
-                <button 
-                  className="overview-cta-btn" 
-                  onClick={handleStartAttempt}
-                  disabled={isStarting}
-                  type="button"
-                >
-                  {isStarting ? 'Đang mở bài làm...' : `Tiếp tục làm bài (Phần: ${nextSkillName || 'Kỹ năng tiếp theo'})`}
-                </button>
-              )
-            ) : isUnlimited || (remainingAttempts !== null && remainingAttempts > 0) ? (
+                {!isAllSubModulesCompleted && (
+                  <Button 
+                    variant="secondary"
+                    onClick={handleStartAttempt}
+                    disabled={isStarting}
+                  >
+                    {isVi ? `Tiếp tục làm bài (${nextSkillName || 'Phần tiếp'})` : 'Continue Test'}
+                  </Button>
+                )}
+              </div>
+            ) : canStartNewAttempt ? (
               <button 
                 className="overview-cta-btn" 
                 onClick={handleStartAttempt}
                 disabled={isStarting}
                 type="button"
               >
-                {isStarting ? 'Đang khởi tạo bài làm...' : `Bắt đầu làm bài (Lần ${completedAttemptsCount + 1})`}
+                {isStarting ? 'Đang khởi tạo bài làm...' : `Bắt đầu làm bài (Lần ${nextAttemptNumber})`}
               </button>
-            ) : (
+            ) : attemptsUsed !== null && (
               <button 
                 className="overview-cta-btn" 
                 onClick={() => {
@@ -624,6 +808,23 @@ const StudentAssignmentOverview: React.FC = () => {
         </div>
 
       </div>
+
+      {/* Modal: Xác nhận nộp toàn bộ bài tập (UC021 / AD21) */}
+      <ConfirmModal
+        isOpen={showFinalSubmitModal}
+        title={isVi ? 'Xác nhận nộp bài tập' : 'Confirm Assignment Submission'}
+        message={
+          isVi
+            ? 'Bạn có chắc chắn muốn nộp toàn bộ bài tập? Sau khi xác nhận nộp, bạn sẽ không thể chỉnh sửa lại các câu trả lời. Hệ thống sẽ tiến hành đóng gói câu trả lời và bắt đầu quy trình đánh giá.'
+            : 'Are you sure you want to finalize your submission? Once submitted, you cannot edit your answers. The system will seal your attempt and begin evaluation.'
+        }
+        confirmText={isVi ? 'Xác nhận nộp bài' : 'Confirm Submission'}
+        cancelText={isVi ? 'Kiểm tra lại' : 'Review Again'}
+        variant={!isAllSubModulesCompleted ? 'danger' : 'primary'}
+        isLoading={isStarting}
+        onConfirm={handleConfirmFinalSubmit}
+        onCancel={() => setShowFinalSubmitModal(false)}
+      />
     </div>
   );
 };

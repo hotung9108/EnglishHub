@@ -38,7 +38,6 @@ export const ROUTE_TITLE_RULES: RouteTitleRule[] = [
   { pattern: /^\/admin\/teachers\/?$/, titleVi: 'Quản lý giáo viên', titleEn: 'Teachers' },
   { pattern: /^\/admin\/students\/?$/, titleVi: 'Quản lý học viên', titleEn: 'Students' },
   { pattern: /^\/admin\/reports\/?$/, titleVi: 'Báo cáo & Thống kê', titleEn: 'Reports & Analytics' },
-  { pattern: /^\/admin\/settings\/?$/, titleVi: 'Cài đặt hệ thống', titleEn: 'System Settings' },
   { pattern: /^\/admin\/profile\/?$/, titleVi: 'Hồ sơ cá nhân', titleEn: 'Profile' },
 
   // --- Teacher Nested & Parametric Routes ---
@@ -72,7 +71,7 @@ export const ROUTE_TITLE_RULES: RouteTitleRule[] = [
   { pattern: /^\/student\/assignments\/?$/, titleVi: 'Danh sách bài tập', titleEn: 'My Assignments' },
   { pattern: /^\/student\/feedback\/?$/, titleVi: 'Xem bài chữa & Feedback', titleEn: 'Feedback & Corrections' },
   { pattern: /^\/student\/grades\/?$/, titleVi: 'Bảng điểm & Trạng thái', titleEn: 'Grades & Status' },
-  { pattern: /^\/student\/analytics\/?$/, titleVi: 'Phân tích năng lực 4KN', titleEn: 'Skills Analytics' },
+  { pattern: /^\/student\/analytics\/?$/, titleVi: 'Phân tích học tập', titleEn: 'Learning Analytics' },
   { pattern: /^\/student\/settings\/?$/, titleVi: 'Cài đặt', titleEn: 'Settings' },
   { pattern: /^\/student\/profile\/?$/, titleVi: 'Hồ sơ cá nhân', titleEn: 'Profile' },
 ];

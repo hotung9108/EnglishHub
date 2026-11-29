@@ -93,6 +93,7 @@ class AdminUserApiIntegrationTest {
 	private static final String NEW_FULL_NAME = "Trần Thị Mai Lan";
 	private static final String NEW_AVATAR = "https://example.test/new-avatar.png";
 	private static final String PHONE_ERROR = "Số điện thoại không được vượt quá 20 ký tự.";
+	private static final String PHONE_FORMAT_ERROR = "Số điện thoại không đúng định dạng.";
 	private static final SqlUpdateInspector SQL_UPDATES = new SqlUpdateInspector();
 
 	@Container
@@ -241,27 +242,38 @@ class AdminUserApiIntegrationTest {
 		assertThat(databaseState()).isEqualTo(before);
 		assertProfileReadback(ORIGINAL_PHONE, ADMIN_FULL_NAME, ORIGINAL_AVATAR);
 
-		body.put("phone", "1".repeat(20));
+		body.put("phone", "1".repeat(15));
 		PhoneUpdate recovered = updatePhone(ownProfile, body);
 
 		assertThat(recovered.response().getResponse().getStatus()).isEqualTo(200);
 		assertThat(recovered.updates()).isPositive();
-		assertStoredProfile("1".repeat(20), NEW_FULL_NAME, ownProfile ? NEW_AVATAR : ORIGINAL_AVATAR);
+		assertStoredProfile("1".repeat(15), NEW_FULL_NAME, ownProfile ? NEW_AVATAR : ORIGINAL_AVATAR);
 	}
 
 	@Test
-	void successiveUpdatesAndUtf16BoundariesRoundTripWithoutTruncation() throws Exception {
-		for (String phone : List.of("1".repeat(19), "Đ".repeat(20), "😀".repeat(10))) {
+	void successiveUpdatesAndValidPhonesRoundTripWithoutTruncation() throws Exception {
+		for (String phone : List.of("1".repeat(9), "1".repeat(12), "1".repeat(15))) {
 			PhoneUpdate update = updatePhone(true, phoneBody(phone));
 			assertThat(update.response().getResponse().getStatus()).isEqualTo(200);
 			assertThat(update.updates()).isPositive();
 			assertStoredProfile(phone, ADMIN_FULL_NAME, ORIGINAL_AVATAR);
 		}
 		Map<String, Object> before = databaseState();
-		PhoneUpdate rejected = updatePhone(true, phoneBody("😀".repeat(11)));
-		assertPhoneError(rejected.response(), PHONE_ERROR);
+		PhoneUpdate rejected = updatePhone(true, phoneBody("abcxyz"));
+		assertPhoneError(rejected.response(), PHONE_FORMAT_ERROR);
 		assertThat(rejected.updates()).isZero();
 		assertThat(databaseState()).isEqualTo(before);
+	}
+
+	@ParameterizedTest
+	@ValueSource(booleans = {true, false})
+	void rejectsNonDigitPhoneFormatLikeAbcxyz(boolean ownProfile) throws Exception {
+		Map<String, Object> before = databaseState();
+		PhoneUpdate rejected = updatePhone(ownProfile, phoneBody("abcxyz"));
+		assertPhoneError(rejected.response(), PHONE_FORMAT_ERROR);
+		assertThat(rejected.updates()).isZero();
+		assertThat(databaseState()).isEqualTo(before);
+		assertProfileReadback(ORIGINAL_PHONE, ADMIN_FULL_NAME, ORIGINAL_AVATAR);
 	}
 
 	@ParameterizedTest(name = "CRUD: {0}")
@@ -309,9 +321,9 @@ class AdminUserApiIntegrationTest {
 		assertThat(databaseState()).isEqualTo(before);
 		assertProfileReadback(ORIGINAL_PHONE, ADMIN_FULL_NAME, ORIGINAL_AVATAR);
 
-		request.setPhone("1".repeat(20));
+		request.setPhone("1".repeat(15));
 		crudService.update(callerId, request);
-		assertStoredProfile("1".repeat(20), NEW_FULL_NAME, NEW_AVATAR);
+		assertStoredProfile("1".repeat(15), NEW_FULL_NAME, NEW_AVATAR);
 	}
 
 	@ParameterizedTest
@@ -343,8 +355,8 @@ class AdminUserApiIntegrationTest {
 	}
 
 	private static Stream<Arguments> phoneCases() {
-		String boundary = "1".repeat(20);
-		return Stream.of(Arguments.of("20 characters", boundary, 200, boundary),
+		String boundary = "1".repeat(15);
+		return Stream.of(Arguments.of("15 characters", boundary, 200, boundary),
 				Arguments.of("leading space", " " + boundary, 200, boundary),
 				Arguments.of("trailing space", boundary + " ", 200, boundary),
 				Arguments.of("both edges", " " + boundary + " ", 200, boundary),
@@ -490,6 +502,47 @@ class AdminUserApiIntegrationTest {
 		assertThat(savedUser.getRole()).isEqualTo(UserRole.ADMIN);
 		assertThat(teacherProfileRepository.existsById(userId)).isFalse();
 		assertThat(studentProfileRepository.existsById(userId)).isFalse();
+	}
+
+	@ParameterizedTest(name = "{0}")
+	@MethodSource("passwordByteCases")
+	void adminUserCreateEnforcesTheUtf8PasswordByteLimit(
+			String caseId, String password, int expectedStatus) throws Exception {
+		String email = uniqueEmail("password-byte-limit");
+		CreateUserRequest createRequest = new CreateUserRequest(
+				ADMIN_FULL_NAME, email, password, UserRole.ADMIN.name(), null, null, null, null);
+		MvcResult response = mockMvc.perform(post(ADMIN_USERS_PATH)
+				.header(HttpHeaders.AUTHORIZATION, "Bearer " + accessToken)
+				.contentType(MediaType.APPLICATION_JSON)
+				.content(objectMapper.writeValueAsString(createRequest)))
+				.andReturn();
+		JsonNode body = objectMapper.readTree(response.getResponse().getContentAsString());
+		Long createdId = response.getResponse().getStatus() == 201 ? body.path("user").path("id").asLong() : null;
+
+		try {
+			assertThat(response.getResponse().getStatus()).as(caseId).isEqualTo(expectedStatus);
+			if (expectedStatus == 400) {
+				assertThat(body.size()).as(caseId).isEqualTo(1);
+				assertThat(body.path("error").asText()).as(caseId)
+						.isEqualTo("Mật khẩu mới không được vượt quá 72 byte UTF-8.");
+				entityManager.flush();
+				entityManager.clear();
+				assertThat(userRepository.existsByEmailIgnoreCase(email)).as(caseId).isFalse();
+				return;
+			}
+
+			assertThat(createdId).as(caseId).isNotNull().isPositive();
+			entityManager.flush();
+			entityManager.clear();
+			User created = userRepository.findById(createdId).orElseThrow();
+			assertThat(passwordEncoder.matches(password, created.getPasswordHash())).as(caseId).isTrue();
+		} finally {
+			if (createdId != null) {
+				userRepository.deleteById(createdId);
+				userRepository.flush();
+				entityManager.clear();
+			}
+		}
 	}
 
 	@Test
@@ -879,5 +932,17 @@ class AdminUserApiIntegrationTest {
 
 	private static String newTestPassword() {
 		return "Test1!" + UUID.randomUUID();
+	}
+
+	private static Stream<Arguments> passwordByteCases() {
+		return Stream.of(
+				Arguments.of("ED-ADMIN-USER-72B-01", asciiPassword(72), 201),
+				Arguments.of("ED-ADMIN-USER-72B-02", asciiPassword(73), 400),
+				Arguments.of("ED-ADMIN-USER-72B-03", asciiPassword(71) + "é", 400),
+				Arguments.of("ED-ADMIN-USER-72B-04", asciiPassword(70) + "é", 201));
+	}
+
+	private static String asciiPassword(int byteCount) {
+		return "A1" + "a".repeat(byteCount - 2);
 	}
 }

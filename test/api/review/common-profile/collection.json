@@ -2,7 +2,7 @@
   "info": {
     "_postman_id": "f325727e-2303-4638-81f3-91cd2ec4a69c",
     "name": "QA-19 MANUAL — SUITE 10 — STAGING",
-    "description": "Postman collection v2 cho Suite 10 - User Profile API (EAM system).\n\nTHIẾT KẾ CHỐNG RACE CONDITION KHI CHẠY SONG SONG:\n\n1. Không còn phụ thuộc token đặt sẵn ở collection variables. Mỗi request tự đăng nhập (Pre-request Script) bằng tài khoản seed riêng, lưu token vào pm.variables (biến cục bộ theo từng lần chạy - KHÔNG dùng pm.environment.set/pm.collectionVariables.set cho token).\n    \n2. Mỗi test case GHI DỮ LIỆU THẬT (PUT/PATCH thành công) dùng MỘT tài khoản seed RIÊNG BIỆT (xem bảng phân bổ tài khoản trong description của từng folder) để tránh đụng độ dữ liệu.\n    \n3. Mỗi test ghi dữ liệu thành công đều có bước Teardown (trong Tests script) tự phục hồi giá trị gốc ngay sau khi assert xong.\n    \n4. Folder '03 - Password Management' PHẢI chạy tuần tự (không chạy song song nội bộ) vì chuỗi 1049->1050->1051 phụ thuộc trạng thái mật khẩu của nhau. Các folder khác an toàn để chạy song song với nhau và giữa các item trong cùng folder.\n    \n\nGiả định: tất cả tài khoản seed dùng chung mật khẩu mặc định 'Password123!' (khớp với precondition gốc của TC_UC03_26 và việc toàn bộ password_hash trong seed giống hệt nhau).\n\nQA-19 staging adapter: execute through run-all-suites.mjs with run-owned actors/IDs. Original seed identities are replaced at runtime; no local signing key permitted.\nQA-19 REGRESSION SCOPE: logout cleanup omitted; logout-dependent cases BLOCKED under BUG-AUTH-STAGING-SEED-LOGOUT-500. All other API and fixture-deletion expectations remain unchanged.\nFixture revision: QA19-fixtures-2026-10-10-v3. Validation/permission expectations unchanged.\nPOSTMAN IMPORT EDITION: run entire collection, 1 iteration, selected matching SUITE staging environment. CONTROL setup/cleanup is embedded; no Node runner required.",
+    "description": "Postman collection v2 cho Suite 10 - User Profile API (EAM system).\n\nTHIẾT KẾ CHỐNG RACE CONDITION KHI CHẠY SONG SONG:\n\n1. Không còn phụ thuộc token đặt sẵn ở collection variables. Mỗi request tự đăng nhập (Pre-request Script) bằng tài khoản seed riêng, lưu token vào pm.variables (biến cục bộ theo từng lần chạy - KHÔNG dùng pm.environment.set/pm.collectionVariables.set cho token).\n    \n2. Mỗi test case GHI DỮ LIỆU THẬT (PUT/PATCH thành công) dùng MỘT tài khoản seed RIÊNG BIỆT (xem bảng phân bổ tài khoản trong description của từng folder) để tránh đụng độ dữ liệu.\n    \n3. Mỗi test ghi dữ liệu thành công đều có bước Teardown (trong Tests script) tự phục hồi giá trị gốc ngay sau khi assert xong.\n    \n4. Folder '03 - Password Management' PHẢI chạy tuần tự (không chạy song song nội bộ) vì chuỗi 1049->1050->1051 phụ thuộc trạng thái mật khẩu của nhau. Các folder khác an toàn để chạy song song với nhau và giữa các item trong cùng folder.\n    \n\nGiả định: tất cả tài khoản seed dùng chung mật khẩu mặc định '{{qaFixturePassword}}' (khớp với precondition gốc của TC_UC03_26 và việc toàn bộ password_hash trong seed giống hệt nhau).\n\nQA-19 staging adapter: execute through run-all-suites.mjs with run-owned actors/IDs. Original seed identities are replaced at runtime; no local signing key permitted.\nQA-19 REGRESSION SCOPE: logout cleanup omitted; logout-dependent cases BLOCKED under BUG-AUTH-STAGING-SEED-LOGOUT-500. All other API and fixture-deletion expectations remain unchanged.\nFixture revision: QA19-fixtures-2026-10-10-v3. Validation/permission expectations unchanged.\nPOSTMAN IMPORT EDITION: run entire collection, 1 iteration, selected matching SUITE staging environment. CONTROL setup/cleanup is embedded; no Node runner required.",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
     "_exporter_id": "52217669",
     "_collection_link": "https://go.postman.co/collection/52217669-8df2bf4e-828f-4814-8597-14ad790052c7?source=collection_link"
@@ -70,7 +70,7 @@
               "var qa19Hold=setInterval(()=>{},1000);",
               "(async()=>{",
               " const cv=pm.collectionVariables,suite=qa19Suite,origin=String(pm.environment.get('baseUrl')||'').replace(/\\/+$/,'');",
-              " const pw=suite===10?'Password123!':'Qa19Secret1!',fixturePw=cv.get('_qa19FixturePassword_'+suite)||pw;",
+              " const pw=suite===10?'QaOnlyFixture9!':'Qa19Secret1!',fixturePw=cv.get('_qa19FixturePassword_'+suite)||pw; pm.variables.set('qaFixturePassword',fixturePw);",
               " const phase='SETUP',set=(k,v)=>{pm.environment.set(k,String(v));cv.set(k,String(v));pm.variables.set(k,String(v));};",
               " if(!/^https?:\\/\\/[^/]+$/.test(origin))throw Error('baseUrl must be origin without /api/v1');",
               " const ledgerOrigin=cv.get('_qa19LedgerOrigin_'+suite);",
@@ -4069,7 +4069,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"currentPassword\": \"Password123!\"\n}",
+              "raw": "{\n  \"currentPassword\": \"{{qaFixturePassword}}\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -4369,7 +4369,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"currentPassword\": \"Password123!\",\n  \"newPassword\": \"\"\n}",
+              "raw": "{\n  \"currentPassword\": \"{{qaFixturePassword}}\",\n  \"newPassword\": \"\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -4519,7 +4519,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"currentPassword\": \"Password123!\",\n  \"newPassword\": \"Pass1ab\"\n}",
+              "raw": "{\n  \"currentPassword\": \"{{qaFixturePassword}}\",\n  \"newPassword\": \"Pass1ab\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -4669,7 +4669,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"currentPassword\": \"Password123!\",\n  \"newPassword\": \"lowercase1\"\n}",
+              "raw": "{\n  \"currentPassword\": \"{{qaFixturePassword}}\",\n  \"newPassword\": \"lowercase1\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -4819,7 +4819,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"currentPassword\": \"Password123!\",\n  \"newPassword\": \"PasswordOnly\"\n}",
+              "raw": "{\n  \"currentPassword\": \"{{qaFixturePassword}}\",\n  \"newPassword\": \"PasswordOnly\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -4973,7 +4973,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"currentPassword\": \"Password123!\",\n  \"newPassword\": \"NewPassword1\"\n}",
+              "raw": "{\n  \"currentPassword\": \"{{qaFixturePassword}}\",\n  \"newPassword\": \"NewPassword1\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -5132,7 +5132,7 @@
                   "    pm.expect(jsonData).to.not.have.property(\"accessToken\");",
                   "});",
                   "",
-                  "// Teardown: khôi phục mật khẩu về Password123! sau chuỗi test 1049-1051",
+                  "// Teardown: khôi phục mật khẩu về {{qaFixturePassword}} sau chuỗi test 1049-1051",
                   "qa19TrackedSendRequest({",
                   "    url: pm.environment.get('base_url') + \"/api/v1/auth/login\",",
                   "    method: \"POST\",",
@@ -5148,7 +5148,7 @@
                   "        url: pm.environment.get('base_url') + \"/api/v1/users/me/password\",",
                   "        method: \"PATCH\",",
                   "        header: { \"Authorization\": \"Bearer \" + freshToken, \"Content-Type\": \"application/json\" },",
-                  "        body: { mode: \"raw\", raw: JSON.stringify({ currentPassword: \"NewPassword1\", newPassword: \"Password123!\" }) }",
+                  "        body: { mode: \"raw\", raw: JSON.stringify({ currentPassword: \"NewPassword1\", newPassword: \"{{qaFixturePassword}}\" }) }",
                   "    }, function (err2, res2) {",
                   "        if (err2 || res2.code !== 200) {",
                   "            console.error(\"Teardown password restore failed:\", err2, res2 && res2.code);",
@@ -5170,7 +5170,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"email\": \"{{profile9Email}}\",\n  \"password\": \"Password123!\"\n}",
+              "raw": "{\n  \"email\": \"{{profile9Email}}\",\n  \"password\": \"{{qaFixturePassword}}\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -5189,7 +5189,7 @@
                 "login"
               ]
             },
-            "description": "SEQUENTIAL: phải chạy sau 1050. Tự động khôi phục mật khẩu về Password123! khi kết thúc."
+            "description": "SEQUENTIAL: phải chạy sau 1050. Tự động khôi phục mật khẩu về {{qaFixturePassword}} khi kết thúc."
           },
           "response": []
         },
@@ -5301,7 +5301,7 @@
                   "    pm.response.to.have.status(200);",
                   "});",
                   "",
-                  "// Teardown: khôi phục mật khẩu về Password123! sau test 1052",
+                  "// Teardown: khôi phục mật khẩu về {{qaFixturePassword}} sau test 1052",
                   "qa19TrackedSendRequest({",
                   "    url: pm.environment.get('base_url') + \"/api/v1/auth/login\",",
                   "    method: \"POST\",",
@@ -5317,7 +5317,7 @@
                   "        url: pm.environment.get('base_url') + \"/api/v1/users/me/password\",",
                   "        method: \"PATCH\",",
                   "        header: { \"Authorization\": \"Bearer \" + freshToken, \"Content-Type\": \"application/json\" },",
-                  "        body: { mode: \"raw\", raw: JSON.stringify({ currentPassword: \"Abcdefg1\", newPassword: \"Password123!\" }) }",
+                  "        body: { mode: \"raw\", raw: JSON.stringify({ currentPassword: \"Abcdefg1\", newPassword: \"{{qaFixturePassword}}\" }) }",
                   "    }, function (err2, res2) {",
                   "        if (err2 || res2.code !== 200) {",
                   "            console.error(\"Teardown password restore failed:\", err2, res2 && res2.code);",
@@ -5344,7 +5344,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"currentPassword\": \"Password123!\",\n  \"newPassword\": \"Abcdefg1\"\n}",
+              "raw": "{\n  \"currentPassword\": \"{{qaFixturePassword}}\",\n  \"newPassword\": \"Abcdefg1\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -5364,7 +5364,7 @@
                 "password"
               ]
             },
-            "description": "SEQUENTIAL: phải chạy sau khi chuỗi 1049-1051 đã khôi phục mật khẩu về Password123!. Tự khôi phục lại sau khi test xong."
+            "description": "SEQUENTIAL: phải chạy sau khi chuỗi 1049-1051 đã khôi phục mật khẩu về {{qaFixturePassword}}. Tự khôi phục lại sau khi test xong."
           },
           "response": []
         },
@@ -5426,7 +5426,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"currentPassword\": \"Password123!\",\n  \"newPassword\": \"NewPassword1\"\n}",
+              "raw": "{\n  \"currentPassword\": \"{{qaFixturePassword}}\",\n  \"newPassword\": \"NewPassword1\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -5512,7 +5512,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"currentPassword\": \"Password123!\",\n  \"newPassword\": \"NewPassword1\"\n}",
+              "raw": "{\n  \"currentPassword\": \"{{qaFixturePassword}}\",\n  \"newPassword\": \"NewPassword1\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -5601,7 +5601,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\"currentPassword\":\"Password123!\",\"newPassword\":\"NewSecret02\"}"
+              "raw": "{\"currentPassword\":\"{{qaFixturePassword}}\",\"newPassword\":\"NewSecret02\"}"
             },
             "url": "{{base_url}}/api/v1/users/me/password",
             "description": "Staging runner creates a student, obtains a token, locks this owned account, then tests access with the token issued before locking.",
@@ -5612,7 +5612,7 @@
           "response": []
         }
       ],
-      "description": "Toàn bộ dùng 1 tài khoản: id11 {{profile9Email}}. Thứ tự BẮT BUỘC trong folder này: (1) các test âm tính 400/401 chạy trước (không đổi mật khẩu thật), (2) chuỗi 1049 -> 1050 -> 1051 phải chạy liên tiếp đúng thứ tự (1051 tự phục hồi mật khẩu về Password123! khi xong), (3) 1052 chạy sau cùng và tự phục hồi lại. Nếu dùng Newman, chạy folder này riêng với --parallel=1 hoặc không kèm cờ song song; nếu dùng Postman Collection Runner, tắt 'Run collection without waiting'/giữ Iterations=1 tuần tự."
+      "description": "Toàn bộ dùng 1 tài khoản: id11 {{profile9Email}}. Thứ tự BẮT BUỘC trong folder này: (1) các test âm tính 400/401 chạy trước (không đổi mật khẩu thật), (2) chuỗi 1049 -> 1050 -> 1051 phải chạy liên tiếp đúng thứ tự (1051 tự phục hồi mật khẩu về {{qaFixturePassword}} khi xong), (3) 1052 chạy sau cùng và tự phục hồi lại. Nếu dùng Newman, chạy folder này riêng với --parallel=1 hoặc không kèm cờ song song; nếu dùng Postman Collection Runner, tắt 'Run collection without waiting'/giữ Iterations=1 tuần tự."
     },
     {
       "name": "QA19 CONTROL 10 CLEANUP",
@@ -5676,7 +5676,7 @@
               "var qa19Hold=setInterval(()=>{},1000);",
               "(async()=>{",
               " const cv=pm.collectionVariables,suite=qa19Suite,origin=String(pm.environment.get('baseUrl')||'').replace(/\\/+$/,'');",
-              " const pw=suite===10?'Password123!':'Qa19Secret1!',fixturePw=cv.get('_qa19FixturePassword_'+suite)||pw;",
+              " const pw=suite===10?'QaOnlyFixture9!':'Qa19Secret1!',fixturePw=cv.get('_qa19FixturePassword_'+suite)||pw; pm.variables.set('qaFixturePassword',fixturePw);",
               " const phase='CLEANUP',set=(k,v)=>{pm.environment.set(k,String(v));cv.set(k,String(v));pm.variables.set(k,String(v));};",
               " if(!/^https?:\\/\\/[^/]+$/.test(origin))throw Error('baseUrl must be origin without /api/v1');",
               " const ledgerOrigin=cv.get('_qa19LedgerOrigin_'+suite);",

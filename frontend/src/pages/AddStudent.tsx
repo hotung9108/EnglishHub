@@ -4,6 +4,7 @@ import {
   ArrowLeft, ArrowRight, Check, Loader2, AlertCircle
 } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
+import { useToast } from '../components/common/ToastContext';
 import { validateFullName } from '../utils/nameValidation';
 import { userService } from '../api/services/user.service';
 import { classService } from '../api/services/class.service';
@@ -13,15 +14,17 @@ export const AddStudent: React.FC = () => {
   const navigate = useNavigate();
   const { t, language } = useLanguage();
   const isVi = language === 'vi';
+  const toast = useToast();
 
   const [currentStep, setCurrentStep] = useState<1 | 2 | 3>(1);
   const [classes, setClasses] = useState<ClassSummary[]>([]);
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
 
+  const [defaultStudentCode] = useState(() => `STU2026${String(Math.floor(1000 + Math.random() * 9000))}`);
   const [formData, setFormData] = useState({
     name: '',
-    code: '',
+    code: defaultStudentCode,
     email: '',
     phone: '',
     password: '',
@@ -30,6 +33,32 @@ export const AddStudent: React.FC = () => {
     assignedClassId: ''
   });
   const [nameError, setNameError] = useState('');
+  const [emailError, setEmailError] = useState<'required' | 'invalid' | 'duplicate' | null>(null);
+
+  const handleNextStep1 = () => {
+    let hasError = false;
+    const res = validateFullName(formData.name, isVi);
+    if (!res.isValid) {
+      setNameError(res.errorMessage || (isVi ? 'Vui lòng nhập họ và tên của học viên' : 'Full name is required'));
+      hasError = true;
+    } else {
+      setNameError('');
+    }
+
+    if (!formData.email.trim()) {
+      setEmailError('required');
+      hasError = true;
+    } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email.trim())) {
+      setEmailError('invalid');
+      hasError = true;
+    } else if (emailError === 'duplicate') {
+      hasError = true;
+    }
+
+    if (hasError) return;
+    setFormData(prev => ({ ...prev, name: res.normalized }));
+    setCurrentStep(2);
+  };
 
   useEffect(() => {
     let isMounted = true;
@@ -59,6 +88,7 @@ export const AddStudent: React.FC = () => {
     const valResult = validateFullName(formData.name, isVi);
     if (!valResult.isValid) {
       setNameError(valResult.errorMessage || '');
+      toast.warning(valResult.errorMessage || '');
       setCurrentStep(1);
       return;
     }
@@ -86,9 +116,12 @@ export const AddStudent: React.FC = () => {
         }
       }
 
+      toast.success(isVi ? 'Thêm học viên thành công!' : 'Student created successfully!');
       navigate('/admin/students');
     } catch (err: unknown) {
-      setSubmitError(err instanceof Error ? err.message : isVi ? 'Không thể ghi danh học viên mới.' : 'Failed to register student.');
+      const msg = err instanceof Error ? err.message : isVi ? 'Không thể ghi danh học viên mới.' : 'Failed to register student.';
+      setSubmitError(msg);
+      toast.error(msg);
     } finally {
       setSubmitting(false);
     }
@@ -183,11 +216,15 @@ export const AddStudent: React.FC = () => {
                       if (nameError) setNameError('');
                     }}
                     onBlur={() => {
-                      const res = validateFullName(formData.name, isVi);
-                      if (!res.isValid) {
-                        setNameError(res.errorMessage || '');
+                      if (!formData.name.trim()) {
+                        setNameError(isVi ? 'Vui lòng nhập họ và tên của học viên' : 'Full name is required');
                       } else {
-                        setNameError('');
+                        const res = validateFullName(formData.name, isVi);
+                        if (!res.isValid) {
+                          setNameError(res.errorMessage || '');
+                        } else {
+                          setNameError('');
+                        }
                       }
                     }}
                     required
@@ -208,11 +245,15 @@ export const AddStudent: React.FC = () => {
                     <label className="adm-form-label">{isVi ? 'Mã định danh (HV Code)' : 'Student ID'}</label>
                     <input 
                       type="text" 
-                      className="input font-mono"
-                      placeholder={isVi ? 'Tự sinh nếu để trống' : 'Auto-generated'}
+                      className="input font-mono opacity-80 cursor-not-allowed bg-surface-variant/40"
+                      placeholder="STU2026xxxx"
                       value={formData.code}
-                      onChange={(e) => setFormData({ ...formData, code: e.target.value })}
+                      readOnly
+                      disabled
                     />
+                    <span className="adm-form-field-hint">
+                      {isVi ? 'Mã học viên được hệ thống tự động sinh theo chuẩn STU2026xxxx' : 'Student ID is auto-generated (STU2026xxxx)'}
+                    </span>
                   </div>
 
                   <div className="adm-form-group">
@@ -231,12 +272,40 @@ export const AddStudent: React.FC = () => {
                     <label className="adm-form-label">Email *</label>
                     <input 
                       type="email" 
-                      className="input"
+                      className={`input ${emailError ? 'adm-input-error' : ''}`}
                       placeholder="student@center.edu.vn"
                       value={formData.email}
-                      onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                      onChange={(e) => {
+                        setFormData({ ...formData, email: e.target.value });
+                        setEmailError(null);
+                      }}
+                      onBlur={() => {
+                        if (!formData.email.trim()) {
+                          setEmailError('required');
+                        } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email.trim())) {
+                          setEmailError('invalid');
+                        } else {
+                          setEmailError(null);
+                        }
+                      }}
+                      onKeyDown={(e) => {
+                        if (e.key === 'Enter') {
+                          e.preventDefault();
+                          handleNextStep1();
+                        }
+                      }}
+                      aria-invalid={Boolean(emailError)}
                       required
                     />
+                    {emailError && (
+                      <span className="adm-form-field-error" role="alert">
+                        {emailError === 'duplicate'
+                          ? (isVi ? 'Email này đã tồn tại trong hệ thống.' : 'This email already exists.')
+                          : emailError === 'required'
+                          ? (isVi ? 'Vui lòng nhập địa chỉ email của học viên' : 'Email is required')
+                          : (isVi ? 'Email không đúng định dạng.' : 'Enter a valid email address.')}
+                      </span>
+                    )}
                   </div>
 
                   <div className="adm-form-group">
@@ -279,17 +348,7 @@ export const AddStudent: React.FC = () => {
                   <button 
                     type="button" 
                     className="btn btn-primary adm-btn-with-icon"
-                    disabled={!formData.name.trim() || !formData.email.trim()}
-                    onClick={() => {
-                      const res = validateFullName(formData.name, isVi);
-                      if (!res.isValid) {
-                        setNameError(res.errorMessage || '');
-                        return;
-                      }
-                      setNameError('');
-                      setFormData(prev => ({ ...prev, name: res.normalized }));
-                      setCurrentStep(2);
-                    }}
+                    onClick={handleNextStep1}
                   >
                     <span>{isVi ? 'Tiếp theo: Ghi danh lớp học' : 'Next: Class Enrollment'}</span>
                     <ArrowRight size={16} />

@@ -1,18 +1,21 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { 
   ArrowLeft, ArrowRight, Check, Award, Loader2, AlertCircle
 } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
+import { useToast } from '../components/common/ToastContext';
 import { validateFullName } from '../utils/nameValidation';
 import { userService } from '../api/services/user.service';
 import { classService } from '../api/services/class.service';
+import { parseApiError } from '../api';
 import type { ClassSummary } from '../api/services/class.service';
 
 export const AddTeacher: React.FC = () => {
   const navigate = useNavigate();
   const { t, language } = useLanguage();
   const isVi = language === 'vi';
+  const toast = useToast();
 
   const [currentStep, setCurrentStep] = useState<1 | 2 | 3>(1);
   const [classes, setClasses] = useState<ClassSummary[]>([]);
@@ -30,6 +33,33 @@ export const AddTeacher: React.FC = () => {
     assignedClassId: ''
   });
   const [nameError, setNameError] = useState('');
+  const [emailError, setEmailError] = useState<'required' | 'invalid' | 'duplicate' | null>(null);
+  const emailInput = useRef<HTMLInputElement>(null);
+
+  const handleNextStep1 = () => {
+    let hasError = false;
+    const res = validateFullName(formData.name, isVi);
+    if (!res.isValid) {
+      setNameError(res.errorMessage || (isVi ? 'Vui lòng nhập họ và tên của giảng viên' : 'Full name is required'));
+      hasError = true;
+    } else {
+      setNameError('');
+    }
+
+    if (!formData.email.trim()) {
+      setEmailError('required');
+      hasError = true;
+    } else if (emailInput.current?.validity.typeMismatch || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email.trim())) {
+      setEmailError('invalid');
+      hasError = true;
+    } else if (emailError === 'duplicate') {
+      hasError = true;
+    }
+
+    if (hasError) return;
+    setFormData(prev => ({ ...prev, name: res.normalized }));
+    setCurrentStep(2);
+  };
 
   useEffect(() => {
     let isMounted = true;
@@ -77,9 +107,16 @@ export const AddTeacher: React.FC = () => {
         specialization: formData.certs || undefined
       });
 
+      toast.success(isVi ? 'Thêm giảng viên thành công!' : 'Teacher created successfully!');
       navigate('/admin/teachers');
     } catch (err: unknown) {
-      setSubmitError(err instanceof Error ? err.message : isVi ? 'Không thể tạo tài khoản giảng viên.' : 'Failed to create teacher.');
+      if (parseApiError(err).statusCode === 409) {
+        setEmailError('duplicate');
+        setCurrentStep(1);
+      } else {
+        const msg = err instanceof Error ? err.message : isVi ? 'Không thể tạo tài khoản giảng viên.' : 'Failed to create teacher.';
+        setSubmitError(msg);
+      }
     } finally {
       setSubmitting(false);
     }
@@ -174,11 +211,15 @@ export const AddTeacher: React.FC = () => {
                       if (nameError) setNameError('');
                     }}
                     onBlur={() => {
-                      const res = validateFullName(formData.name, isVi);
-                      if (!res.isValid) {
-                        setNameError(res.errorMessage || '');
+                      if (!formData.name.trim()) {
+                        setNameError(isVi ? 'Vui lòng nhập họ và tên giảng viên' : 'Full name is required');
                       } else {
-                        setNameError('');
+                        const res = validateFullName(formData.name, isVi);
+                        if (!res.isValid) {
+                          setNameError(res.errorMessage || '');
+                        } else {
+                          setNameError('');
+                        }
                       }
                     }}
                     required
@@ -219,15 +260,46 @@ export const AddTeacher: React.FC = () => {
                 </div>
 
                 <div className="adm-form-group">
-                  <label className="adm-form-label">Email *</label>
+                  <label className="adm-form-label" htmlFor="teacher-email">Email *</label>
                   <input 
+                    ref={emailInput}
+                    id="teacher-email"
                     type="email"
-                    className="input"
+                    className={emailError ? 'input adm-input-error' : 'input'}
                     placeholder="teacher@center.edu.vn"
                     value={formData.email}
-                    onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                    onChange={(e) => {
+                      setFormData({ ...formData, email: e.target.value });
+                      setEmailError(null);
+                    }}
+                    onBlur={() => {
+                      if (!formData.email.trim()) {
+                        setEmailError('required');
+                      } else if (emailInput.current?.validity.typeMismatch || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email.trim())) {
+                        setEmailError('invalid');
+                      } else {
+                        setEmailError(null);
+                      }
+                    }}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter') {
+                        e.preventDefault();
+                        handleNextStep1();
+                      }
+                    }}
+                    aria-invalid={Boolean(emailError)}
+                    aria-describedby={emailError ? 'teacher-email-error' : undefined}
                     required
                   />
+                  {emailError && (
+                    <span id="teacher-email-error" className="adm-form-field-error" role="alert">
+                      {emailError === 'duplicate'
+                        ? t('addTeacher.emailDuplicate')
+                        : emailError === 'required'
+                        ? (t('emailValidation.required') || (isVi ? 'Vui lòng nhập địa chỉ email của giảng viên' : 'Email is required'))
+                        : (t('emailValidation.invalid') || (isVi ? 'Email không đúng định dạng.' : 'Enter a valid email address.'))}
+                    </span>
+                  )}
                 </div>
 
                 <div className="adm-form-group">
@@ -245,17 +317,7 @@ export const AddTeacher: React.FC = () => {
                   <button 
                     type="button" 
                     className="btn btn-primary adm-btn-with-icon"
-                    disabled={!formData.name.trim() || !formData.email.trim()}
-                    onClick={() => {
-                      const res = validateFullName(formData.name, isVi);
-                      if (!res.isValid) {
-                        setNameError(res.errorMessage || '');
-                        return;
-                      }
-                      setNameError('');
-                      setFormData(prev => ({ ...prev, name: res.normalized }));
-                      setCurrentStep(2);
-                    }}
+                    onClick={handleNextStep1}
                   >
                     <span>{t('addTeacher.btnNextStep3')}</span>
                     <ArrowRight size={16} />

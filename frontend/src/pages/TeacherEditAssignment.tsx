@@ -2,8 +2,8 @@ import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import { 
   ArrowLeft, PenTool, Mic, BookOpen, Headphones, 
-  Eye, Save, Send, Plus, Trash2, ArrowUp, ArrowDown,
-  Layers, CheckCircle2, ChevronDown, AlertCircle, RefreshCw
+  Eye, Save, Send, Plus, Minus, Trash2, ArrowUp, ArrowDown,
+  Layers, ChevronDown, AlertCircle, RefreshCw, Calendar
 } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
 import { useToast } from '../components/common/ToastContext';
@@ -64,10 +64,8 @@ export const TeacherEditAssignment: React.FC = () => {
   const [error, setError] = useState<string | null>(null);
   const [reloadKey, setReloadKey] = useState<number>(0);
 
-  // Preview Modal state & toast
+  // Preview Modal state
   const [showPreviewModal, setShowPreviewModal] = useState(false);
-  const [toastMessage, setToastMessage] = useState<string | null>(null);
-  const [lastSavedTime, setLastSavedTime] = useState<string>('');
 
   // Class & Stats
   const [classes, setClasses] = useState<ClassSummary[]>([]);
@@ -82,6 +80,7 @@ export const TeacherEditAssignment: React.FC = () => {
   const addMenuRef = useRef<HTMLDivElement>(null);
 
   // Assignment Editor state
+  const [savedCap, setSavedCap] = useState<{ assignmentId: number; value: number | undefined } | null>(null);
   const [assignmentData, setAssignmentData] = useState<AssignmentEditorData>(() => ({
     id: id || '1',
     code: `HW-${(id || '1').padStart(2, '0')}`,
@@ -95,7 +94,6 @@ export const TeacherEditAssignment: React.FC = () => {
     status: 'active',
     targetAudience: 'all',
     notifyStudents: true,
-    maxSubmissions: 3,
     modules: [createDefaultModuleItem('writing', 1)]
   }));
 
@@ -116,11 +114,15 @@ export const TeacherEditAssignment: React.FC = () => {
     setReloadKey((k) => k + 1);
   };
 
-  const showToast = useCallback((msg: string) => {
-    setToastMessage(msg);
-    toastWarning(msg);
-    setTimeout(() => setToastMessage(null), 3500);
-  }, [toastWarning]);
+  const showToast = useCallback((msg: string, type: 'warning' | 'error' | 'success' = 'warning') => {
+    if (type === 'error') {
+      toastError(msg);
+    } else if (type === 'success') {
+      toastSuccess(msg);
+    } else {
+      toastWarning(msg);
+    }
+  }, [toastWarning, toastError, toastSuccess]);
 
   useEffect(() => {
     let isMounted = true;
@@ -365,6 +367,9 @@ export const TeacherEditAssignment: React.FC = () => {
           loadedModules.push(createDefaultModuleItem('writing', 1));
         }
 
+        if (!isMounted) return;
+        const savedValue = detail.maxSubmissions ?? undefined;
+        setSavedCap({ assignmentId: assignmentIdNum, value: savedValue });
         setAssignmentData({
           id: String(detail.id),
           code: `HW-${String(detail.id).padStart(2, '0')}`,
@@ -378,7 +383,7 @@ export const TeacherEditAssignment: React.FC = () => {
           status: detail.status === 'PUBLISHED' ? 'active' : 'draft',
           targetAudience: 'all',
           notifyStudents: true,
-          maxSubmissions: detail.maxSubmissions ?? 1,
+          maxSubmissions: savedValue,
           modules: loadedModules
         });
       } catch (err) {
@@ -628,13 +633,19 @@ export const TeacherEditAssignment: React.FC = () => {
         .join('\n\n');
 
       // 1. Update assignment basics
+      const draftCap = assignmentData.maxSubmissions;
+      const capChanged = savedCap?.assignmentId === assignmentIdNum
+        && draftCap !== undefined && draftCap !== savedCap.value;
       await assignmentService.updateAssignment(assignmentIdNum, {
         title: assignmentData.title,
         description: mainDescription,
         openAt: openDate,
         closeAt: closeDate,
-        maxSubmissions: assignmentData.maxSubmissions ?? 1
+        ...(capChanged ? { maxSubmissions: draftCap } : {}),
       });
+      if (capChanged) {
+        setSavedCap((current) => current === savedCap ? { assignmentId: assignmentIdNum, value: draftCap } : current);
+      }
 
       // 2. Update status if changed
       if (publishStatus && publishStatus !== currentDbStatus) {
@@ -767,15 +778,12 @@ export const TeacherEditAssignment: React.FC = () => {
       }
 
       setAssignmentData((prev) => ({ ...prev, modules: updatedModulesList }));
-      setLastSavedTime(new Date().toLocaleTimeString('vi-VN'));
       const successMsg = isVi ? 'Đã lưu thay đổi bài tập thành công!' : 'Assignment saved successfully!';
       toastSuccess(successMsg);
-      setToastMessage(successMsg);
     } catch (err) {
       console.error('Failed to save assignment changes:', err);
       const errorMsg = isVi ? 'Có lỗi xảy ra khi lưu bài tập. Vui lòng thử lại!' : 'Failed to save assignment. Please try again!';
       toastError(errorMsg);
-      setToastMessage(errorMsg);
     } finally {
       setIsSaving(false);
     }
@@ -833,13 +841,19 @@ export const TeacherEditAssignment: React.FC = () => {
 
       {/* Header */}
       <div className="assignment-edit-header">
-        <input 
-          type="text" 
-          className="assignment-edit-title-input"
-          value={assignmentData.title}
-          onChange={(e) => setAssignmentData({ ...assignmentData, title: e.target.value })}
-          placeholder={isVi ? 'Nhập tiêu đề bài tập...' : 'Enter assignment title...'}
-        />
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '4px', flex: 1 }}>
+          <label htmlFor="assignment-title" style={{ fontSize: '12px', fontWeight: 600, color: 'var(--eh-text-secondary, #736B63)' }}>
+            {isVi ? 'Tiêu đề bài tập' : 'Assignment Title'} <span className="text-error" style={{ color: '#DC2626' }}>*</span>
+          </label>
+          <input 
+            id="assignment-title"
+            type="text" 
+            className="assignment-edit-title-input"
+            value={assignmentData.title}
+            onChange={(e) => setAssignmentData({ ...assignmentData, title: e.target.value })}
+            placeholder={isVi ? 'Nhập tiêu đề bài tập...' : 'Enter assignment title...'}
+          />
+        </div>
 
         <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
           <select 
@@ -1004,22 +1018,23 @@ export const TeacherEditAssignment: React.FC = () => {
           {/* Active Module Meta Row */}
           {activeModule && (
             <div className="tae-active-mod-meta-card">
-              <div className="flex items-center gap-3 flex-wrap">
-                <span className="tae-meta-tag">
-                  {isVi ? `Đang chỉnh sửa: Phần ${activeModuleIndex + 1}` : `Editing Part ${activeModuleIndex + 1}`}
-                </span>
+              <div className="flex items-center gap-4 flex-1 min-w-[280px]">
+                <label htmlFor="active-module-title" className="tae-meta-tag cursor-pointer">
+                  {isVi ? `Phần ${activeModuleIndex + 1}` : `Part ${activeModuleIndex + 1}`}
+                </label>
                 <input
+                  id="active-module-title"
                   type="text"
-                  className="tae-meta-title-input"
+                  className="tae-meta-title-input flex-1"
                   value={activeModule.title || ''}
                   onChange={(e) => handleActiveModuleMetaChange('title', e.target.value)}
-                  placeholder={isVi ? 'Tên gợi nhớ (VD: Passage 1, Task 1: Chart Description...)' : 'Module custom title (optional)...'}
+                  placeholder={isVi ? 'Tên gợi nhớ (VD: Passage 1, Task 1...)' : 'Module custom title (optional)...'}
                 />
               </div>
 
-              <div className="flex items-center gap-2">
-                <span className="text-xs font-semibold text-muted">
-                  {isVi ? 'Thang điểm:' : 'Max score:'}
+              <div className="flex items-center gap-2 tae-score-badge-wrap">
+                <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+                  {isVi ? 'Thang điểm' : 'Score'}
                 </span>
                 <input
                   type="text"
@@ -1039,6 +1054,9 @@ export const TeacherEditAssignment: React.FC = () => {
                     }
                   }}
                 />
+                <span className="text-xs text-muted font-medium">
+                  {isVi ? 'điểm' : 'pts'}
+                </span>
               </div>
             </div>
           )}
@@ -1077,62 +1095,84 @@ export const TeacherEditAssignment: React.FC = () => {
         {/* RIGHT COLUMN: Settings Sidebar */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
           {/* Schedule & Due Date */}
-          <section className="edit-card">
-            <div className="edit-card-header">
+          <section className="edit-card tae-schedule-card">
+            <div className="edit-card-header pb-2 mb-3 border-b border-slate-100 dark:border-slate-800">
+              <h3 className="edit-card-title flex items-center gap-2 text-sm font-semibold">
+                <Calendar size={15} className="text-primary" />
+                {isVi ? 'Lịch trình bài tập' : 'Assignment Schedule'}
+              </h3>
+            </div>
+
+            <div className="edit-card-body flex flex-col gap-4">
               <div>
-                <h3 className="edit-card-title">{isVi ? 'Lịch Nộp Bài' : 'Schedule & Due Date'}</h3>
-                <p className="edit-card-desc">{isVi ? 'Thời gian mở đề và hạn nộp.' : 'Open time and due date.'}</p>
+                <label className="tae-field-label">
+                  {isVi ? 'Thời gian mở đề' : 'Open Date'}
+                </label>
+                <input 
+                  type="datetime-local" 
+                  className="tae-schedule-input" 
+                  value={assignmentData.startDate}
+                  onChange={(e) => setAssignmentData({ ...assignmentData, startDate: e.target.value })}
+                />
               </div>
-            </div>
 
-            <div className="edit-form-group">
-              <label className="edit-form-label">{isVi ? 'Thời gian mở đề (Open at)' : 'Open Time'}</label>
-              <input 
-                type="datetime-local" 
-                className="edit-form-input" 
-                value={assignmentData.startDate}
-                onChange={(e) => setAssignmentData({ ...assignmentData, startDate: e.target.value })}
-              />
-            </div>
+              <div>
+                <label className="tae-field-label">
+                  {isVi ? 'Hạn chót nộp bài' : 'Due Date'} <span className="text-danger">*</span>
+                </label>
+                <input 
+                  type="datetime-local" 
+                  className="tae-schedule-input font-medium" 
+                  value={assignmentData.dueDate}
+                  onChange={(e) => setAssignmentData({ ...assignmentData, dueDate: e.target.value })}
+                />
+              </div>
 
-            <div className="edit-form-group">
-              <label className="edit-form-label">
-                {isVi ? 'Hạn chót nộp bài (Close at)' : 'Due Date'} <span style={{ color: '#ef4444' }}>*</span>
-              </label>
-              <input 
-                type="datetime-local" 
-                className="edit-form-input" 
-                value={assignmentData.dueDate}
-                onChange={(e) => setAssignmentData({ ...assignmentData, dueDate: e.target.value })}
-                style={{ fontWeight: 600 }}
-              />
-            </div>
-
-            <div className="edit-form-group" style={{ marginBottom: 0 }}>
-              <label className="edit-form-label">{isVi ? 'Số lần nộp tối đa' : 'Max Submissions'}</label>
-              <input 
-                type="number" 
-                min={1}
-                max={10}
-                className="edit-form-input" 
-                value={assignmentData.maxSubmissions === 0 ? '' : (assignmentData.maxSubmissions ?? 1)}
-                placeholder="1"
-                onChange={(e) => {
-                  const raw = e.target.value;
-                  if (raw === '') {
-                    setAssignmentData({ ...assignmentData, maxSubmissions: 1 });
-                    return;
-                  }
-                  const clean = raw.replace(/^0+/, '');
-                  setAssignmentData({ ...assignmentData, maxSubmissions: clean === '' ? 1 : Math.max(1, Number(clean)) });
-                }}
-                onBlur={() => {
-                  if (!assignmentData.maxSubmissions || assignmentData.maxSubmissions <= 0) {
-                    setAssignmentData({ ...assignmentData, maxSubmissions: 1 });
-                  }
-                }}
-                style={{ width: '90px' }}
-              />
+              <div>
+                <label className="tae-field-label">
+                  {isVi ? 'Số lần nộp tối đa' : 'Max Submissions'}
+                </label>
+                <div className="tae-stepper-control">
+                  <button
+                    type="button"
+                    className="tae-stepper-btn"
+                    disabled={(assignmentData.maxSubmissions ?? 1) <= 1}
+                    onClick={() => setAssignmentData({ ...assignmentData, maxSubmissions: Math.max(1, (assignmentData.maxSubmissions || 1) - 1) })}
+                    title={isVi ? 'Giảm số lần nộp' : 'Decrease max submissions'}
+                  >
+                    <Minus size={14} />
+                  </button>
+                  <input
+                    type="number"
+                    min="1"
+                    max="10"
+                    className="tae-stepper-input"
+                    aria-label={isVi ? 'Số lần nộp tối đa' : 'Maximum submissions'}
+                    value={assignmentData.maxSubmissions ?? ''}
+                    placeholder={isVi ? 'Không giới hạn' : 'Unlimited'}
+                    onChange={(e) => {
+                      const raw = e.target.value;
+                      const value = raw === '' ? undefined : Math.max(1, Number(raw));
+                      setAssignmentData({ ...assignmentData, maxSubmissions: value });
+                    }}
+                    onBlur={() => {
+                      if (assignmentData.maxSubmissions === undefined) {
+                        setAssignmentData({ ...assignmentData, maxSubmissions: savedCap?.value });
+                      }
+                    }}
+                  />
+                  <span className="tae-stepper-unit">{isVi ? 'lần' : 'times'}</span>
+                  <button
+                    type="button"
+                    className="tae-stepper-btn"
+                    disabled={(assignmentData.maxSubmissions ?? 1) >= 10}
+                    onClick={() => setAssignmentData({ ...assignmentData, maxSubmissions: Math.min(10, (assignmentData.maxSubmissions ?? 0) + 1) })}
+                    title={isVi ? 'Tăng số lần nộp' : 'Increase max submissions'}
+                  >
+                    <Plus size={14} />
+                  </button>
+                </div>
+              </div>
             </div>
           </section>
 
@@ -1246,14 +1286,7 @@ export const TeacherEditAssignment: React.FC = () => {
         />
       )}
 
-      {/* Toast Notification */}
-      {toastMessage && (
-        <div className="fixed bottom-24 right-8 z-50 flex items-center gap-2.5 px-5 py-3 rounded-xl bg-forest text-white shadow-xl animate-fade-in font-medium text-sm">
-          <CheckCircle2 size={16} />
-          <span>{toastMessage}</span>
-          {lastSavedTime && <span className="text-xs opacity-80">• {lastSavedTime}</span>}
-        </div>
-      )}
+
     </div>
   );
 };

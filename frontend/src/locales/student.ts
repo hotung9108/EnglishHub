@@ -1,4 +1,12 @@
 export const studentVi = {
+  readingSubmit: {
+    title: 'Xác nhận nộp bài',
+    message: 'Bạn có chắc chắn muốn nộp phần Đọc không?',
+    unanswered: 'Bạn còn {count} câu chưa trả lời. Các câu chưa trả lời sẽ nhận 0 điểm. Bạn có chắc chắn muốn nộp phần Đọc không?',
+    confirm: 'Xác nhận',
+    cancel: 'Hủy',
+    close: 'Đóng',
+  },
   studentAssignments: {
     title: 'Bài tập của tôi',
     classPrefix: 'Lớp: ',
@@ -12,7 +20,7 @@ export const studentVi = {
     unitAssignments: ' bài',
     statusNotStarted: 'Chưa làm',
     statusPending: 'Chờ chấm',
-    statusAIProcessing: 'AI Đang xử lý',
+    statusAIProcessing: 'Đang xử lý',
     statusGraded: 'Đã có điểm',
     submittedOn: 'Nộp ngày: ',
     teacherLabel: 'Giảng viên: ',
@@ -146,7 +154,7 @@ export const studentVi = {
     bestAttemptBadge: 'Điểm cao nhất',
     statusGraded: 'Đã chấm điểm',
     statusPending: 'Đang chờ chấm điểm',
-    statusAiGrading: 'AI Đang xử lý chấm điểm',
+    statusAiGrading: 'Đang chấm',
     submittedOn: 'Nộp ngày',
     gradedBy: 'Chấm bởi',
     gradedByVal: 'Giảng viên phụ trách & AI Engine',
@@ -207,6 +215,14 @@ export const studentVi = {
 };
 
 export const studentEn = {
+  readingSubmit: {
+    title: 'Confirm submission',
+    message: 'Are you sure you want to submit the Reading section?',
+    unanswered: 'Unanswered questions: {count}. Each unanswered question will receive zero points. Are you sure you want to submit the Reading section?',
+    confirm: 'Confirm',
+    cancel: 'Cancel',
+    close: 'Close',
+  },
   studentAssignments: {
     title: 'My Assignments',
     classPrefix: 'Class: ',
@@ -220,7 +236,7 @@ export const studentEn = {
     unitAssignments: ' assignments',
     statusNotStarted: 'Not Started',
     statusPending: 'Pending Grading',
-    statusAIProcessing: 'AI Processing',
+    statusAIProcessing: 'Processing',
     statusGraded: 'Graded',
     submittedOn: 'Submitted on: ',
     teacherLabel: 'Teacher: ',
@@ -354,7 +370,7 @@ export const studentEn = {
     bestAttemptBadge: 'Best Score',
     statusGraded: 'Graded',
     statusPending: 'Pending Evaluation',
-    statusAiGrading: 'AI Grading in Progress',
+    statusAiGrading: 'Grading',
     submittedOn: 'Submitted on',
     gradedBy: 'Graded by',
     gradedByVal: 'Instructor & AI Engine',

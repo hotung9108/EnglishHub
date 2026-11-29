@@ -4,7 +4,7 @@ import {
   ArrowLeft, FileText, ChevronLeft, ChevronRight,
   User,
   Save, Send, RefreshCw, AlertCircle, CheckCircle2, Sparkles,
-  XCircle, Plus, Trash2, Download, BookOpen, Headphones, Mic, Eye, Edit3, HelpCircle
+  XCircle, Plus, Trash2, Download, BookOpen, Headphones, Mic, Eye, Edit3, HelpCircle, X
 } from 'lucide-react';
 import { MetricCard, FileItem, StickyActionBar, Button, EmptyState, MarkdownView, StatusBadge, LoadingState } from '../components/common';
 import { useLanguage } from '../contexts/LanguageContext';
@@ -101,6 +101,19 @@ export const TeacherSubmissionDetails: React.FC = () => {
   const [newAnnComment, setNewAnnComment] = useState<string>('');
   const [newAnnStartOffset, setNewAnnStartOffset] = useState<string>('0');
   const [newAnnEndOffset, setNewAnnEndOffset] = useState<string>('0');
+
+  // Audit Reason Modal State when modifying an already evaluated grade (UC030 / AD30)
+  const [showAuditReasonModal, setShowAuditReasonModal] = useState(false);
+  const [auditReasonNote, setAuditReasonNote] = useState('');
+  const [pendingGradeAdjustment, setPendingGradeAdjustment] = useState<{
+    gradingId: number;
+    scoreNum: number;
+    feedbackText: string;
+    oldScore: number;
+    targetModuleId: number | undefined;
+    context: AnnotationRequestContext;
+    autoNavigateNext: boolean;
+  } | null>(null);
   const isMountedRef = useRef(false);
   const moduleLoadGenerationRef = useRef(0);
   const annotationRequestRef = useRef<AnnotationRequestContext>({
@@ -783,17 +796,18 @@ export const TeacherSubmissionDetails: React.FC = () => {
       if (!isCurrentAction(context)) return;
       showToast(isVi ? 'AI đang phân tích và chấm điểm bài nói...' : 'AI is analyzing and grading the speaking submission...');
 
-      aiPollTimerRef.current = setTimeout(async () => {
-        aiPollTimerRef.current = null;
-        if (!isCurrentAction(context)) return;
+      const POLL_INTERVAL_MS = 2500;
+      const MAX_ATTEMPTS = 24;
+
+      const finishAiPolling = async (message: string) => {
         const loading = loadModuleData(targetModuleId);
         const pollContext = { ...context, generation: moduleLoadGenerationRef.current };
         try {
           await loading;
-          if (!isCurrentAction(pollContext)) return;
-          showToast(isVi ? 'AI đã hoàn thành chấm điểm!' : 'AI grading completed!');
+          if (isCurrentAction(pollContext)) {
+            showToast(message);
+          }
         } catch (pollErr) {
-          if (!isCurrentAction(pollContext)) return;
           console.error('Error refreshing grading after AI:', pollErr);
         } finally {
           if (isCurrentAction(pollContext)) {
@@ -801,7 +815,49 @@ export const TeacherSubmissionDetails: React.FC = () => {
             setIsAnalyzingAi(false);
           }
         }
-      }, 3500);
+      };
+
+      const pollAiSuggestion = (attempt: number) => {
+        aiPollTimerRef.current = setTimeout(async () => {
+          aiPollTimerRef.current = null;
+          if (!isCurrentAction(context)) return;
+
+          try {
+            const suggestion = await gradingService.getAiSuggestion(targetModuleId);
+            if (!isCurrentAction(context)) return;
+
+            if (suggestion.status === 'FAILED') {
+              const fallbackMsg = suggestion.fallbackMessage || (isVi ? 'AI chấm điểm không thành công. Giáo viên có thể chấm thủ công.' : 'AI grading failed. You can grade manually.');
+              return finishAiPolling(fallbackMsg);
+            }
+
+            if (suggestion.status === 'AI_GRADED' || suggestion.status === 'COMPLETED') {
+              return finishAiPolling(isVi ? 'AI đã hoàn thành chấm điểm!' : 'AI grading completed!');
+            }
+
+            if (attempt < MAX_ATTEMPTS) {
+              pollAiSuggestion(attempt + 1);
+            } else {
+              const timeoutMsg = isVi ? 'Quá trình phân tích AI đang mất nhiều thời gian hơn dự kiến. Vui lòng kiểm tra lại sau giây lát.' : 'AI analysis is taking longer than expected. Please check back shortly.';
+              return finishAiPolling(timeoutMsg);
+            }
+          } catch (pollErr) {
+            console.error('Error polling AI suggestion:', pollErr);
+            if (attempt < MAX_ATTEMPTS) {
+              pollAiSuggestion(attempt + 1);
+            } else {
+              const pollContext = { ...context, generation: moduleLoadGenerationRef.current };
+              if (isCurrentAction(pollContext)) {
+                aiRequestRef.current = null;
+                setIsAnalyzingAi(false);
+                showToast(isVi ? 'Lỗi khi kiểm tra kết quả AI. Vui lòng thử lại.' : 'Failed to retrieve AI grading result. Please try again.');
+              }
+            }
+          }
+        }, POLL_INTERVAL_MS);
+      };
+
+      pollAiSuggestion(1);
     } catch (err) {
       if (!isCurrentAction(context)) return;
       aiRequestRef.current = null;
@@ -813,6 +869,100 @@ export const TeacherSubmissionDetails: React.FC = () => {
   };
 
   // Submit Grade
+  const executeSubmitGrade = async (
+    gradingId: number,
+    scoreNum: number,
+    feedback: string,
+    note: string | undefined,
+    targetModuleId: number | undefined,
+    context: AnnotationRequestContext,
+    autoNavigateNext: boolean
+  ) => {
+    gradeRequestRef.current = context;
+    setIsSubmittingGrade(true);
+    try {
+      await gradingService.submitGrade(gradingId, {
+        finalScore: scoreNum,
+        finalFeedback: feedback,
+        note: note || undefined,
+      });
+
+      if (!isCurrentAction(context)) return;
+
+      // Clear local draft upon successful publication
+      if (targetModuleId) {
+        delete moduleDraftsRef.current[targetModuleId];
+        try {
+          localStorage.removeItem(`eh_draft_grading_${targetModuleId}`);
+        } catch {
+          // ignore
+        }
+        setDraftModuleIds((prev) => {
+          if (!prev[targetModuleId]) return prev;
+          const next = { ...prev };
+          delete next[targetModuleId];
+          return next;
+        });
+      }
+
+      showToast(
+        note
+          ? (isVi ? `Đã điều chỉnh điểm thành công (${scoreNum}đ - Lý do: ${note})!` : `Grade adjusted successfully (${scoreNum} - Reason: ${note})!`)
+          : (isVi ? 'Đã lưu điểm và trả bài cho học viên thành công!' : 'Grade finalized and published to student!')
+      );
+
+      // Refresh grading detail
+      try {
+        const updatedDetail = await gradingService.getById(gradingId);
+        setGradingDetail(updatedDetail);
+      } catch (err) {
+        console.warn('Failed to refresh grading detail after submit', err);
+      }
+
+      if (autoNavigateNext) {
+        const otherModules = (submission?.modules || []).filter((m) => m.id !== targetModuleId);
+        const nextPending = otherModules.find((m) => !isModuleGraded(m));
+        if (nextPending) {
+          handleSelectModule(nextPending.id);
+          return;
+        }
+      }
+
+      gradeNavigationTimerRef.current = setTimeout(() => {
+        gradeNavigationTimerRef.current = null;
+        if (isCurrentAction(context)) navigate(`/teacher/assignments/${id}`);
+      }, 1000);
+    } catch (err) {
+      if (!isCurrentAction(context)) return;
+      console.error('Failed to submit grade:', err);
+      const parsed = parseApiError(err);
+      showToast(parsed.message || (isVi ? 'Có lỗi xảy ra khi lưu điểm. Vui lòng thử lại!' : 'Failed to save grade. Please retry!'));
+    } finally {
+      if (isCurrentAction(context)) {
+        gradeRequestRef.current = null;
+        setIsSubmittingGrade(false);
+      }
+    }
+  };
+
+  const handleConfirmAuditGradeAdjustment = async () => {
+    if (!pendingGradeAdjustment) return;
+    if (!auditReasonNote.trim() || auditReasonNote.trim().length < 3) {
+      showToast(
+        isVi
+          ? 'Vui lòng nhập lý do điều chỉnh điểm (bắt buộc theo quy chuẩn kiểm toán)!'
+          : 'Please enter an audit reason note (mandatory per audit policy)!'
+      );
+      return;
+    }
+
+    const { gradingId, scoreNum, feedbackText, targetModuleId, context, autoNavigateNext } = pendingGradeAdjustment;
+    const note = auditReasonNote.trim();
+    setShowAuditReasonModal(false);
+    setPendingGradeAdjustment(null);
+    await executeSubmitGrade(gradingId, scoreNum, feedbackText, note, targetModuleId, context, autoNavigateNext);
+  };
+
   const handleSaveGrade = async (isFinalize: boolean, autoNavigateNext: boolean = false) => {
     const context = { ...annotationRequestRef.current };
     const gradingId = gradingSummary?.id;
@@ -853,62 +1003,38 @@ export const TeacherSubmissionDetails: React.FC = () => {
       return;
     }
 
-    gradeRequestRef.current = context;
-    setIsSubmittingGrade(true);
-    try {
-      await gradingService.submitGrade(gradingId, {
-        finalScore: scoreNum,
-        finalFeedback: feedbackText
-      });
+    // 2. Check if score is being changed for an already evaluated/completed grade (UC030 / AD30 / UC31)
+    const isAlreadyGraded = Boolean(
+      submission?.status === 'GRADED' ||
+      activeModule?.status === 'GRADED' ||
+      gradingSummary?.status === 'COMPLETED' ||
+      gradingDetail?.status === 'COMPLETED'
+    );
 
-      if (!isCurrentAction(context)) return;
-
-      // Clear local draft upon successful publication
-      if (targetModuleId) {
-        delete moduleDraftsRef.current[targetModuleId];
-        try {
-          localStorage.removeItem(`eh_draft_grading_${targetModuleId}`);
-        } catch {
-          // ignore
-        }
-        setDraftModuleIds((prev) => {
-          if (!prev[targetModuleId]) return prev;
-          const next = { ...prev };
-          delete next[targetModuleId];
-          return next;
-        });
-      }
-
-      showToast(isVi
-        ? 'Đã lưu điểm và trả bài cho học viên thành công!'
-        : 'Grade finalized and published to student!');
-
-      if (autoNavigateNext) {
-        const otherModules = (submission?.modules || []).filter((m) => m.id !== targetModuleId);
-        const nextPending = otherModules.find((m) => !isModuleGraded(m));
-        if (nextPending) {
-          handleSelectModule(nextPending.id);
-          return;
-        }
-      }
-
-      if (isFinalize) {
-        gradeNavigationTimerRef.current = setTimeout(() => {
-          gradeNavigationTimerRef.current = null;
-          if (isCurrentAction(context)) navigate(`/teacher/assignments/${id}`);
-        }, 1000);
-      }
-    } catch (err) {
-      if (!isCurrentAction(context)) return;
-      console.error('Failed to submit grade:', err);
-      const parsed = parseApiError(err);
-      showToast(parsed.message || (isVi ? 'Có lỗi xảy ra khi lưu điểm. Vui lòng thử lại!' : 'Failed to save grade. Please retry!'));
-    } finally {
-      if (isCurrentAction(context)) {
-        gradeRequestRef.current = null;
-        setIsSubmittingGrade(false);
+    let existingFinalScore: number | null = null;
+    if (isAlreadyGraded) {
+      const rawScore = gradingDetail?.finalScore ?? gradingSummary?.finalScore ?? activeModule?.grading?.finalScore;
+      if (rawScore != null) {
+        existingFinalScore = Number(rawScore);
       }
     }
+
+    if (existingFinalScore !== null && Math.abs(existingFinalScore - scoreNum) > 0.001) {
+      setPendingGradeAdjustment({
+        gradingId,
+        scoreNum,
+        feedbackText,
+        oldScore: existingFinalScore,
+        targetModuleId,
+        context,
+        autoNavigateNext,
+      });
+      setAuditReasonNote('');
+      setShowAuditReasonModal(true);
+      return;
+    }
+
+    await executeSubmitGrade(gradingId, scoreNum, feedbackText, undefined, targetModuleId, context, autoNavigateNext);
   };
 
   const targetModuleId = activeModule?.id ?? null;
@@ -2085,10 +2211,12 @@ export const TeacherSubmissionDetails: React.FC = () => {
             const label = m.skill || (isVi ? `Phần ${m.id}` : `Module ${m.id}`);
             const isDone = isModuleGraded(m);
             const maxSc = m.grading?.maxScoreSnapshot ?? (m.id === activeModule?.id ? dynamicMaxScore : 10);
-            const scoreDisplay = m.grading?.finalScore != null
-              ? ` (${m.grading.finalScore}/${maxSc})`
-              : '';
+            const norm10 = m.grading?.finalScore != null && maxSc > 0
+              ? ((m.grading.finalScore / maxSc) * 10).toFixed(1)
+              : null;
             const hasDraft = Boolean(draftModuleIds[m.id]) && !isDone;
+            const isSubmitted = m.status === 'SUBMITTED' || m.status === 'GRADED';
+
             return (
               <button
                 key={m.id}
@@ -2096,8 +2224,23 @@ export const TeacherSubmissionDetails: React.FC = () => {
                 className={`tsd-module-tab ${isSelected ? 'active' : ''} ${isDone ? 'done' : ''} ${hasDraft ? 'has-draft' : ''}`}
                 onClick={() => handleSelectModule(m.id)}
                 title={isDone ? (isVi ? 'Phần này đã có điểm' : 'Module graded') : (isVi ? 'Chưa chấm điểm' : 'Pending grading')}
+                aria-label={label}
               >
-                {label}{scoreDisplay} {isDone ? '✓' : ''}
+                <span className="tsd-module-tab-label">{label}</span>
+                {norm10 != null ? (
+                  <span className="tsd-module-tab-score-chip">
+                    <span className="tsd-module-tab-score-norm">{norm10}/10.0</span>
+                    <span className="tsd-module-tab-score-raw">({m.grading?.finalScore}/{maxSc})</span>
+                  </span>
+                ) : isSubmitted ? (
+                  <span className="tsd-module-tab-pending-chip">
+                    {isVi ? 'Chờ chấm' : 'Pending'}
+                  </span>
+                ) : (
+                  <span className="tsd-module-tab-empty-chip">
+                    {isVi ? 'Chưa có bài nộp' : 'No submission'}
+                  </span>
+                )}
                 {hasDraft && (
                   <span className="tsd-module-tab-draft-badge" aria-hidden="true">
                     {isVi ? 'Nháp' : 'Draft'}
@@ -2116,16 +2259,18 @@ export const TeacherSubmissionDetails: React.FC = () => {
             <MetricCard
               title={isVi ? 'Điểm AI đề xuất' : 'AI Suggested Score'}
               value={aiSuggestion?.suggestedScore != null
-                ? String(aiSuggestion.suggestedScore)
+                ? `${((aiSuggestion.suggestedScore / (dynamicMaxScore || 10)) * 10).toFixed(1)} / 10.0`
                 : (gradingDetail?.aiFeedback || isAnalyzingAi ? (isVi ? 'Đang phân tích' : 'Analyzing') : '--')}
-              suffix={`/ ${dynamicMaxScore}`}
+              footerText={aiSuggestion?.suggestedScore != null
+                ? `${isVi ? 'Điểm thô' : 'Raw score'}: ${aiSuggestion.suggestedScore}/${dynamicMaxScore}`
+                : undefined}
             />
           )}
           {gradingDetail?.finalScore != null && (
             <MetricCard
               title={isVi ? 'Điểm giáo viên đã chấm' : 'Teacher Score'}
-              value={String(gradingDetail.finalScore)}
-              suffix={`/ ${dynamicMaxScore}`}
+              value={`${((gradingDetail.finalScore / (dynamicMaxScore || 10)) * 10).toFixed(1)} / 10.0`}
+              footerText={`${isVi ? 'Điểm thô' : 'Raw score'}: ${gradingDetail.finalScore}/${dynamicMaxScore}`}
             />
           )}
         </div>
@@ -2311,6 +2456,11 @@ export const TeacherSubmissionDetails: React.FC = () => {
                     className="tsd-score-input"
                   />
                   <span className="tsd-score-scale">/ {dynamicMaxScore}</span>
+                  {finalScoreInput.trim() !== '' && !isNaN(Number(finalScoreInput)) && dynamicMaxScore > 0 && (
+                    <span className="tsd-score-normalized-badge text-xs font-semibold px-2 py-0.5 rounded bg-primary/10 text-primary">
+                      ~ {((Number(finalScoreInput) / dynamicMaxScore) * 10).toFixed(1)} / 10.0
+                    </span>
+                  )}
                 </div>
               </div>
 
@@ -2514,6 +2664,11 @@ export const TeacherSubmissionDetails: React.FC = () => {
                   className="tsd-score-input"
                 />
                 <span className="tsd-score-scale">/ {dynamicMaxScore}</span>
+                {finalScoreInput.trim() !== '' && !isNaN(Number(finalScoreInput)) && dynamicMaxScore > 0 && (
+                  <span className="tsd-score-normalized-badge text-xs font-semibold px-2 py-0.5 rounded bg-primary/10 text-primary">
+                    ~ {((Number(finalScoreInput) / dynamicMaxScore) * 10).toFixed(1)} / 10.0
+                  </span>
+                )}
               </div>
             </div>
 
@@ -2608,9 +2763,9 @@ export const TeacherSubmissionDetails: React.FC = () => {
 
               {/* Display text essay if available */}
               {studentAnswerText ? (
-                <p className="tsd-essay-paragraph whitespace-pre-line">
-                  {studentAnswerText}
-                </p>
+                <div className="tsd-essay-paragraph">
+                  <MarkdownView content={studentAnswerText} className="tsd-student-essay-markdown" />
+                </div>
               ) : attachedDocAnswers.length > 0 ? (
                 <div className="tsd-file-only-note">
                   <p>{isVi ? 'Học viên đã nộp bài hoàn chỉnh qua tệp đính kèm ở trên. Hãy bấm "Xem" hoặc "Tải xuống" để kiểm tra bài làm.' : 'Student submitted their assignment via the attached document above. Click "View" or "Download" to review.'}</p>
@@ -2648,6 +2803,11 @@ export const TeacherSubmissionDetails: React.FC = () => {
                   className="tsd-score-input"
                 />
                 <span className="tsd-score-scale">/ {dynamicMaxScore}</span>
+                {finalScoreInput.trim() !== '' && !isNaN(Number(finalScoreInput)) && dynamicMaxScore > 0 && (
+                  <span className="tsd-score-normalized-badge text-xs font-semibold px-2 py-0.5 rounded bg-primary/10 text-primary">
+                    ~ {((Number(finalScoreInput) / dynamicMaxScore) * 10).toFixed(1)} / 10.0
+                  </span>
+                )}
               </div>
             </div>
 
@@ -2691,6 +2851,95 @@ export const TeacherSubmissionDetails: React.FC = () => {
             {/* Feedback Editor with Markdown preview */}
             <div className="tsd-feedback-card">
               {renderFeedbackEditor(5)}
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Modal: Bắt buộc nhập lý do điều chỉnh điểm đã chấm (UC030 / AD30) */}
+      {showAuditReasonModal && pendingGradeAdjustment && (
+        <div 
+          className="eh-modal-backdrop" 
+          onClick={() => {
+            setShowAuditReasonModal(false);
+            setPendingGradeAdjustment(null);
+          }}
+        >
+          <div 
+            className="eh-modal-dialog" 
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="eh-modal-header">
+              <div className="eh-modal-header-left">
+                <div className="eh-modal-header-icon">
+                  <FileText className="w-5 h-5" />
+                </div>
+                <div>
+                  <h3 className="eh-modal-title">
+                    {isVi ? 'Lý do điều chỉnh điểm số' : 'Grade Adjustment Audit Reason'}
+                  </h3>
+                  <p className="eh-modal-subtitle">
+                    {isVi ? 'Quy chuẩn kiểm toán điểm số yêu cầu ghi nhận lý do thay đổi điểm' : 'Audit policy requires recording the reason for changing grades'}
+                  </p>
+                </div>
+              </div>
+              <button
+                type="button"
+                aria-label={isVi ? 'Đóng modal điều chỉnh điểm' : 'Close audit modal'}
+                onClick={() => {
+                  setShowAuditReasonModal(false);
+                  setPendingGradeAdjustment(null);
+                }}
+                className="eh-modal-close-btn"
+              >
+                <X className="w-5 h-5" />
+              </button>
+            </div>
+
+            <div className="p-6 space-y-4">
+              <div className="p-3.5 rounded-xl bg-amber-500/10 border border-amber-500/20 text-xs text-amber-700 dark:text-amber-400">
+                {isVi
+                  ? `Bài nộp này đã có điểm trước đó (${pendingGradeAdjustment.oldScore} điểm). Bạn đang điều chỉnh thành ${pendingGradeAdjustment.scoreNum} điểm. Vui lòng cung cấp lý do điều chỉnh để lưu vào lịch sử kiểm toán.`
+                  : `This submission was previously graded (${pendingGradeAdjustment.oldScore}). You are adjusting it to ${pendingGradeAdjustment.scoreNum}. Please provide an audit reason note.`}
+              </div>
+
+              <div>
+                <label className="block text-xs font-semibold text-foreground uppercase tracking-wider mb-2">
+                  {isVi ? 'Lý do điều chỉnh (Bắt buộc theo quy chuẩn kiểm toán)' : 'Audit Reason Note (Mandatory)'}
+                </label>
+                <textarea
+                  rows={3}
+                  value={auditReasonNote}
+                  onChange={(e) => setAuditReasonNote(e.target.value)}
+                  placeholder={
+                    isVi
+                      ? 'Nhập lý do thay đổi điểm (ví dụ: Chấm lại theo phúc khảo, cộng điểm chuyên cần, điều chỉnh theo rubric...)'
+                      : 'Enter audit note explaining the score change...'
+                  }
+                  className="w-full p-3 text-sm rounded-xl border border-input bg-background focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary"
+                  autoFocus
+                />
+              </div>
+            </div>
+
+            <div className="flex items-center justify-end gap-3 px-6 py-4 border-t border-border bg-slate-50/50 dark:bg-slate-800/50">
+              <Button
+                variant="secondary"
+                onClick={() => {
+                  setShowAuditReasonModal(false);
+                  setPendingGradeAdjustment(null);
+                }}
+              >
+                {isVi ? 'Hủy bỏ' : 'Cancel'}
+              </Button>
+              <Button
+                variant="primary"
+                onClick={handleConfirmAuditGradeAdjustment}
+                disabled={!auditReasonNote.trim() || auditReasonNote.trim().length < 3 || isSubmittingGrade}
+                loading={isSubmittingGrade}
+              >
+                {isVi ? 'Xác nhận & Cập nhật điểm' : 'Confirm & Update Grade'}
+              </Button>
             </div>
           </div>
         </div>

@@ -2,8 +2,8 @@ import React, { useState, useEffect, useRef } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { 
   ArrowLeft, PenTool, Mic, BookOpen, Headphones, 
-  Eye, Save, Send, Plus, Trash2, ArrowUp, ArrowDown,
-  Layers, CheckCircle2, ChevronDown, RefreshCw
+  Eye, Save, Send, Plus, Minus, Trash2, ArrowUp, ArrowDown,
+  Layers, ChevronDown, RefreshCw, Calendar
 } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
 import { classService, type ClassSummary } from '../api/services/class.service';
@@ -31,8 +31,7 @@ import {
   SkillListeningEditor,
   AssignmentPreviewModal
 } from '../components/assignments/editor';
-import { useToast } from '../components/common/ToastContext';
-import { StickyActionBar } from '../components/common';
+import { StickyActionBar, useToast } from '../components/common';
 import { formatToLocalDateTimeInput, addDays } from '../utils/dateTime.utils';
 import '../styles/teacher-assignment-edit.css';
 
@@ -41,7 +40,6 @@ export const TeacherCreateAssignment: React.FC = () => {
   const [searchParams] = useSearchParams();
   const { language } = useLanguage();
   const isVi = language === 'vi';
-  const { success: toastSuccess, error: toastError, warning: toastWarning } = useToast();
 
   // Get initial skill from query param ?type=speaking | reading | listening | writing
   const querySkill = searchParams.get('type') as AssignmentSkill | null;
@@ -55,7 +53,7 @@ export const TeacherCreateAssignment: React.FC = () => {
   const [selectedClassId, setSelectedClassId] = useState<number | null>(queryClassId ? Number(queryClassId) : null);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [showPreviewModal, setShowPreviewModal] = useState(false);
-  const [toastMessage, setToastMessage] = useState<string | null>(null);
+  const toast = useToast();
 
   // Multi-module management state
   const [activeModuleIndex, setActiveModuleIndex] = useState<number>(0);
@@ -117,10 +115,16 @@ export const TeacherCreateAssignment: React.FC = () => {
     return () => { isMounted = false; };
   }, [queryClassId]);
 
-  const showToast = (msg: string) => {
-    setToastMessage(msg);
-    toastWarning(msg);
-    setTimeout(() => setToastMessage(null), 3500);
+  const showToast = (msg: string, type: 'warning' | 'error' | 'success' | 'info' = 'warning') => {
+    if (type === 'error') {
+      toast.error(msg);
+    } else if (type === 'success') {
+      toast.success(msg);
+    } else if (type === 'info') {
+      toast.info(msg);
+    } else {
+      toast.warning(msg);
+    }
   };
 
   const handleClassSelectionChange = (classIdNum: number) => {
@@ -406,6 +410,8 @@ export const TeacherCreateAssignment: React.FC = () => {
         listening: 'QUIZ'
       };
 
+      let moduleCreationFailure: { index: number; skill: AssignmentSkill; error: unknown } | null = null;
+
       for (let sIdx = 0; sIdx < assignmentData.modules.length; sIdx++) {
         const mod = assignmentData.modules[sIdx];
         const orderIndex = sIdx + 1;
@@ -417,58 +423,68 @@ export const TeacherCreateAssignment: React.FC = () => {
           aiInstruction = (mod.config as SpeakingConfig).aiInstruction || undefined;
         }
 
-        const modRes = await moduleService.createModule(newAssignmentId, {
-          skill: apiSkillMap[mod.skill],
-          taskType: taskTypeMap[mod.skill],
-          orderIndex,
-          instructions,
-          aiInstruction,
-          maxScore: mod.maxScore || 10
-        });
-        const createdModuleId = modRes.id;
+        try {
+          const modRes = await moduleService.createModule(newAssignmentId, {
+            skill: apiSkillMap[mod.skill],
+            taskType: taskTypeMap[mod.skill],
+            orderIndex,
+            instructions,
+            aiInstruction,
+            maxScore: mod.maxScore || 10
+          });
+          const createdModuleId = modRes.id;
 
-        // Upload audio file if skill is listening and file is present
-        if (createdModuleId && mod.skill === 'listening') {
-          const lConfig = mod.config as ListeningConfig;
-          if (lConfig.audioFile) {
-            try {
+          // Upload audio file if skill is listening and file is present
+          if (createdModuleId && mod.skill === 'listening') {
+            const lConfig = mod.config as ListeningConfig;
+            if (lConfig.audioFile) {
               await moduleService.uploadAudio(createdModuleId, lConfig.audioFile);
-            } catch (audioErr) {
-              console.error('Failed to upload audio file:', audioErr);
-              showToast(isVi ? 'Không thể tải lên tệp âm thanh bài nghe. Vui lòng thử lại!' : 'Failed to upload audio file!');
-              throw audioErr;
             }
           }
-        }
 
-        // Create questions for reading / listening in parallel with Promise.all
-        if (createdModuleId && (mod.skill === 'reading' || mod.skill === 'listening')) {
-          const qList = (mod.config as (ReadingConfig | ListeningConfig)).questions || [];
-          if (qList.length > 0) {
-            const moduleTotalScore = mod.maxScore || 10;
-            const scorePerQ = moduleTotalScore / qList.length;
-            const questionPromises = qList.map((q, i) => {
-              const payload = q.type === 'multiple_choice'
-                ? buildMcqPayload({
-                    content: q.prompt,
-                    options: 'options' in q && Array.isArray((q as { options?: string[] }).options)
-                      ? ((q as { options?: string[] }).options || [])
-                      : [],
-                    correctOptionIndexOrText: q.correctAnswer,
-                    score: scorePerQ,
-                    orderIndex: i + 1,
-                  })
-                : buildShortAnswerPayload({
-                    content: q.prompt,
-                    answerText: q.correctAnswer,
-                    score: scorePerQ,
-                    orderIndex: i + 1,
-                  });
-              return questionService.createQuestion(createdModuleId, payload);
-            });
-            await Promise.all(questionPromises);
+          // Create questions for reading / listening in parallel with Promise.all
+          if (createdModuleId && (mod.skill === 'reading' || mod.skill === 'listening')) {
+            const qList = (mod.config as (ReadingConfig | ListeningConfig)).questions || [];
+            if (qList.length > 0) {
+              const moduleTotalScore = mod.maxScore || 10;
+              const scorePerQ = moduleTotalScore / qList.length;
+              const questionPromises = qList.map((q, i) => {
+                const payload = q.type === 'multiple_choice'
+                  ? buildMcqPayload({
+                      content: q.prompt,
+                      options: 'options' in q && Array.isArray((q as { options?: string[] }).options)
+                        ? ((q as { options?: string[] }).options || [])
+                        : [],
+                      correctOptionIndexOrText: q.correctAnswer,
+                      score: scorePerQ,
+                      orderIndex: i + 1,
+                    })
+                  : buildShortAnswerPayload({
+                      content: q.prompt,
+                      answerText: q.correctAnswer,
+                      score: scorePerQ,
+                      orderIndex: i + 1,
+                    });
+                return questionService.createQuestion(createdModuleId, payload);
+              });
+              await Promise.all(questionPromises);
+            }
           }
+        } catch (moduleErr) {
+          console.error(`Failed to create module #${orderIndex} (${mod.skill}):`, moduleErr);
+          moduleCreationFailure = { index: sIdx, skill: mod.skill, error: moduleErr };
+          break; // Stop immediately to guard against incomplete assignment publishing
         }
+      }
+
+      if (moduleCreationFailure) {
+        setActiveModuleIndex(moduleCreationFailure.index);
+        const skillLabel = getSkillName(moduleCreationFailure.skill);
+        const failMsg = isVi
+          ? `Lỗi khi tạo phần thi ${skillLabel}. Tiến trình phát hành đã bị chặn để bảo vệ dữ liệu, bài tập được lưu ở trạng thái bản nháp (DRAFT)!`
+          : `Error creating ${skillLabel} module. Publishing was blocked to protect data, assignment is saved as DRAFT!`;
+        showToast(failMsg);
+        return; // HALT: Never proceed to updateAssignmentStatus('PUBLISHED')
       }
 
       // If status is PUBLISHED, publish assignment
@@ -483,8 +499,7 @@ export const TeacherCreateAssignment: React.FC = () => {
       const successMsg = isVi 
         ? (status === 'PUBLISHED' ? 'Giao bài tập mới thành công!' : 'Đã lưu bản nháp bài tập mới!') 
         : (status === 'PUBLISHED' ? 'Assignment published successfully!' : 'Assignment draft saved!');
-      toastSuccess(successMsg);
-      setToastMessage(successMsg);
+      showToast(successMsg, 'success');
 
       setTimeout(() => {
         navigate('/teacher/assignments');
@@ -492,7 +507,6 @@ export const TeacherCreateAssignment: React.FC = () => {
     } catch (err) {
       console.error('Failed to create assignment:', err);
       const errMsg = isVi ? 'Có lỗi xảy ra khi tạo bài tập. Vui lòng thử lại!' : 'Failed to create assignment. Please try again!';
-      toastError(errMsg);
       showToast(errMsg);
     } finally {
       setIsSubmitting(false);
@@ -523,25 +537,37 @@ export const TeacherCreateAssignment: React.FC = () => {
 
       {/* Header */}
       <div className="assignment-edit-header">
-        <input 
-          type="text" 
-          className="assignment-edit-title-input"
-          value={assignmentData.title}
-          onChange={(e) => setAssignmentData({ ...assignmentData, title: e.target.value })}
-          placeholder={isVi ? 'Nhập tiêu đề bài tập mới...' : 'Enter new assignment title...'}
-        />
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '4px', flex: 1 }}>
+          <label htmlFor="assignment-title" style={{ fontSize: '12px', fontWeight: 600, color: 'var(--eh-text-secondary, #736B63)' }}>
+            {isVi ? 'Tiêu đề bài tập' : 'Assignment Title'} <span className="text-error" style={{ color: '#DC2626' }}>*</span>
+          </label>
+          <input 
+            id="assignment-title"
+            type="text" 
+            className="assignment-edit-title-input"
+            value={assignmentData.title}
+            onChange={(e) => setAssignmentData({ ...assignmentData, title: e.target.value })}
+            placeholder={isVi ? 'Nhập tiêu đề bài tập mới...' : 'Enter new assignment title...'}
+          />
+        </div>
 
-        <select 
-          value={selectedClassId ? String(selectedClassId) : ''}
-          onChange={(e) => handleClassSelectionChange(Number(e.target.value))}
-          className="select-input font-semibold text-sm"
-        >
-          {classes.map((c) => (
-            <option key={c.id} value={c.id}>
-              {isVi ? `Lớp: ${c.name}` : `Class: ${c.name}`}
-            </option>
-          ))}
-        </select>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
+          <label htmlFor="assignment-class-select" style={{ fontSize: '12px', fontWeight: 600, color: 'var(--eh-text-secondary, #736B63)' }}>
+            {isVi ? 'Lớp học' : 'Class'} <span className="text-error" style={{ color: '#DC2626' }}>*</span>
+          </label>
+          <select 
+            id="assignment-class-select"
+            value={selectedClassId ? String(selectedClassId) : ''}
+            onChange={(e) => handleClassSelectionChange(Number(e.target.value))}
+            className="select-input font-semibold text-sm"
+          >
+            {classes.map((c) => (
+              <option key={c.id} value={c.id}>
+                {isVi ? `Lớp: ${c.name}` : `Class: ${c.name}`}
+              </option>
+            ))}
+          </select>
+        </div>
       </div>
 
       {/* DYNAMIC MULTI-MODULE MANAGEMENT BAR */}
@@ -672,22 +698,23 @@ export const TeacherCreateAssignment: React.FC = () => {
           {/* Active Module Meta Row */}
           {activeModule && (
             <div className="tae-active-mod-meta-card">
-              <div className="flex items-center gap-3 flex-wrap">
-                <span className="tae-meta-tag">
-                  {isVi ? `Đang chỉnh sửa: Phần ${activeModuleIndex + 1}` : `Editing Part ${activeModuleIndex + 1}`}
-                </span>
+              <div className="flex items-center gap-4 flex-1 min-w-[280px]">
+                <label htmlFor="active-module-title" className="tae-meta-tag cursor-pointer">
+                  {isVi ? `Phần ${activeModuleIndex + 1}` : `Part ${activeModuleIndex + 1}`}
+                </label>
                 <input
+                  id="active-module-title"
                   type="text"
-                  className="tae-meta-title-input"
+                  className="tae-meta-title-input flex-1"
                   value={activeModule.title || ''}
                   onChange={(e) => handleActiveModuleMetaChange('title', e.target.value)}
-                  placeholder={isVi ? 'Tên gợi nhớ (VD: Passage 1, Task 1: Chart Description...)' : 'Module custom title (optional)...'}
+                  placeholder={isVi ? 'Tên gợi nhớ (VD: Passage 1, Task 1...)' : 'Module custom title (optional)...'}
                 />
               </div>
 
-              <div className="flex items-center gap-2">
-                <span className="text-xs font-semibold text-muted">
-                  {isVi ? 'Thang điểm:' : 'Max score:'}
+              <div className="flex items-center gap-2 tae-score-badge-wrap">
+                <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+                  {isVi ? 'Thang điểm' : 'Score'}
                 </span>
                 <input
                   type="text"
@@ -707,6 +734,9 @@ export const TeacherCreateAssignment: React.FC = () => {
                     }
                   }}
                 />
+                <span className="text-xs text-muted font-medium">
+                  {isVi ? 'điểm' : 'pts'}
+                </span>
               </div>
             </div>
           )}
@@ -745,63 +775,85 @@ export const TeacherCreateAssignment: React.FC = () => {
         {/* RIGHT COLUMN: Settings Sidebar */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
           {/* Schedule */}
-          <section className="edit-card">
-            <div className="edit-card-header">
-              <h3 className="edit-card-title">
+          <section className="edit-card tae-schedule-card">
+            <div className="edit-card-header pb-2 mb-3 border-b border-slate-100 dark:border-slate-800">
+              <h3 className="edit-card-title flex items-center gap-2 text-sm font-semibold">
+                <Calendar size={15} className="text-primary" />
                 {isVi ? 'Lịch trình bài tập' : 'Assignment Schedule'}
               </h3>
             </div>
-            <div className="edit-card-body" style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
+            <div className="edit-card-body flex flex-col gap-4">
               <div>
-                <label className="text-xs font-bold text-muted uppercase tracking-wider block mb-1">
+                <label className="tae-field-label">
                   {isVi ? 'Thời gian mở đề' : 'Open Date'}
                 </label>
                 <input 
                   type="datetime-local" 
-                  className="text-input"
+                  className="tae-schedule-input"
                   value={assignmentData.startDate}
                   onChange={(e) => setAssignmentData({ ...assignmentData, startDate: e.target.value })}
                 />
               </div>
 
               <div>
-                <label className="text-xs font-bold text-muted uppercase tracking-wider block mb-1">
-                  {isVi ? 'Hạn chót nộp bài (Deadline)' : 'Due Date'}
+                <label className="tae-field-label">
+                  {isVi ? 'Hạn chót nộp bài' : 'Due Date'} <span className="text-danger">*</span>
                 </label>
                 <input 
                   type="datetime-local" 
-                  className="text-input"
+                  className="tae-schedule-input font-medium"
                   value={assignmentData.dueDate}
                   onChange={(e) => setAssignmentData({ ...assignmentData, dueDate: e.target.value })}
                 />
               </div>
 
               <div>
-                <label className="text-xs font-bold text-muted uppercase tracking-wider block mb-1">
+                <label className="tae-field-label">
                   {isVi ? 'Số lần nộp tối đa' : 'Max Submissions'}
                 </label>
-                <input 
-                  type="number"
-                  min="1"
-                  max="10"
-                  className="text-input"
-                  value={assignmentData.maxSubmissions === 0 ? '' : (assignmentData.maxSubmissions ?? 1)}
-                  placeholder="1"
-                  onChange={(e) => {
-                    const raw = e.target.value;
-                    if (raw === '') {
-                      setAssignmentData({ ...assignmentData, maxSubmissions: 1 });
-                      return;
-                    }
-                    const clean = raw.replace(/^0+/, '');
-                    setAssignmentData({ ...assignmentData, maxSubmissions: clean === '' ? 1 : Math.max(1, Number(clean)) });
-                  }}
-                  onBlur={() => {
-                    if (!assignmentData.maxSubmissions || assignmentData.maxSubmissions <= 0) {
-                      setAssignmentData({ ...assignmentData, maxSubmissions: 1 });
-                    }
-                  }}
-                />
+                <div className="tae-stepper-control">
+                  <button
+                    type="button"
+                    className="tae-stepper-btn"
+                    disabled={(assignmentData.maxSubmissions ?? 1) <= 1}
+                    onClick={() => setAssignmentData({ ...assignmentData, maxSubmissions: Math.max(1, (assignmentData.maxSubmissions || 1) - 1) })}
+                    title={isVi ? 'Giảm số lần nộp' : 'Decrease max submissions'}
+                  >
+                    <Minus size={14} />
+                  </button>
+                  <input
+                    type="number"
+                    min="1"
+                    max="10"
+                    className="tae-stepper-input"
+                    value={assignmentData.maxSubmissions === 0 ? '' : (assignmentData.maxSubmissions ?? 1)}
+                    placeholder="1"
+                    onChange={(e) => {
+                      const raw = e.target.value;
+                      if (raw === '') {
+                        setAssignmentData({ ...assignmentData, maxSubmissions: 1 });
+                        return;
+                      }
+                      const clean = raw.replace(/^0+/, '');
+                      setAssignmentData({ ...assignmentData, maxSubmissions: clean === '' ? 1 : Math.max(1, Number(clean)) });
+                    }}
+                    onBlur={() => {
+                      if (!assignmentData.maxSubmissions || assignmentData.maxSubmissions <= 0) {
+                        setAssignmentData({ ...assignmentData, maxSubmissions: 1 });
+                      }
+                    }}
+                  />
+                  <span className="tae-stepper-unit">{isVi ? 'lần' : 'times'}</span>
+                  <button
+                    type="button"
+                    className="tae-stepper-btn"
+                    disabled={(assignmentData.maxSubmissions ?? 1) >= 10}
+                    onClick={() => setAssignmentData({ ...assignmentData, maxSubmissions: Math.min(10, (assignmentData.maxSubmissions || 1) + 1) })}
+                    title={isVi ? 'Tăng số lần nộp' : 'Increase max submissions'}
+                  >
+                    <Plus size={14} />
+                  </button>
+                </div>
               </div>
             </div>
           </section>
@@ -892,13 +944,7 @@ export const TeacherCreateAssignment: React.FC = () => {
         />
       )}
 
-      {/* Toast Notification */}
-      {toastMessage && (
-        <div className="fixed bottom-24 right-8 z-50 flex items-center gap-2.5 px-5 py-3 rounded-xl bg-forest text-white shadow-xl animate-fade-in font-medium text-sm">
-          <CheckCircle2 size={16} />
-          <span>{toastMessage}</span>
-        </div>
-      )}
+
     </div>
   );
 };

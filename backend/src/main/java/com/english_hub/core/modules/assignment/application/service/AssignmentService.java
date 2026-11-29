@@ -16,10 +16,13 @@ import com.english_hub.core.modules.classroom.domain.repository.ClassRepository;
 import com.english_hub.core.modules.module.domain.model.ModuleSkill;
 import com.english_hub.core.modules.user.application.port.CurrentUserProvider;
 import com.english_hub.core.modules.user.domain.model.User;
+import java.time.Clock;
 import java.time.OffsetDateTime;
 import java.util.List;
 import java.util.Map;
 import java.util.Objects;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.dao.PessimisticLockingFailureException;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -37,19 +40,34 @@ public class AssignmentService {
 			"Lớp học chưa được gán giáo viên phụ trách, không thể tạo bài tập.";
 	private static final String CLOSED_ASSIGNMENT_MESSAGE = "Không thể sửa bài tập đã đóng.";
 	private static final String INVALID_STATUS_TRANSITION_MESSAGE = "Không thể chuyển sang trạng thái này.";
+	private static final String CLOSE_AT_ONLY_FOR_REOPEN_MESSAGE = "Chỉ được cập nhật hạn nộp khi mở lại bài tập.";
+	private static final String REOPEN_CLOSE_AT_BEFORE_OPEN_MESSAGE = "Hạn nộp phải sau thời điểm mở bài.";
+	private static final String REOPEN_CLOSE_AT_NOT_FUTURE_MESSAGE = "Hạn nộp khi mở lại phải sau thời điểm hiện tại.";
+	private static final String LOCK_TIMEOUT_MESSAGE = "Tài nguyên đang được cập nhật, vui lòng thử lại.";
 	private static final int TITLE_MAX_LENGTH = 200;
 
 	private final AssignmentRepository assignmentRepository;
 	private final ClassRepository classRepository;
 	private final CurrentUserProvider currentUserProvider;
+	private final Clock clock;
 
+	@Autowired
 	public AssignmentService(
 			AssignmentRepository assignmentRepository,
 			ClassRepository classRepository,
 			CurrentUserProvider currentUserProvider) {
+		this(assignmentRepository, classRepository, currentUserProvider, Clock.systemUTC());
+	}
+
+	AssignmentService(
+			AssignmentRepository assignmentRepository,
+			ClassRepository classRepository,
+			CurrentUserProvider currentUserProvider,
+			Clock clock) {
 		this.assignmentRepository = assignmentRepository;
 		this.classRepository = classRepository;
 		this.currentUserProvider = currentUserProvider;
+		this.clock = clock;
 	}
 
 	@Transactional(readOnly = true)
@@ -123,7 +141,7 @@ public class AssignmentService {
 			long assignmentId,
 			UpdateAssignmentCommand command) {
 		User caller = requireTeacher();
-		Assignment assignment = findAssignmentOrThrow(assignmentId);
+		Assignment assignment = findAssignmentForUpdateOrThrow(assignmentId);
 		requireTeacherOwnsClass(assignment.classId(), caller);
 		if (assignment.status() == AssignmentStatus.CLOSED) {
 			throw ApiException.badRequest(CLOSED_ASSIGNMENT_MESSAGE);
@@ -152,7 +170,7 @@ public class AssignmentService {
 	@Transactional
 	public void deleteAssignment(long assignmentId) {
 		User caller = requireTeacher();
-		Assignment assignment = findAssignmentOrThrow(assignmentId);
+		Assignment assignment = findAssignmentForUpdateOrThrow(assignmentId);
 		requireTeacherOwnsClass(assignment.classId(), caller);
 		assignment.softDelete();
 		assignmentRepository.save(assignment);
@@ -161,15 +179,35 @@ public class AssignmentService {
 	@Transactional
 	public AssignmentStatus updateStatus(long assignmentId, UpdateAssignmentStatusCommand command) {
 		User caller = requireTeacher();
-		Assignment assignment = findAssignmentOrThrow(assignmentId);
+		Assignment assignment = findAssignmentForUpdateOrThrow(assignmentId);
 		requireTeacherOwnsClass(assignment.classId(), caller);
 		AssignmentStatus nextStatus = parseStatus(command == null ? null : command.status());
+		boolean reopening = assignment.status() == AssignmentStatus.CLOSED && nextStatus == AssignmentStatus.PUBLISHED;
+		OffsetDateTime requestedCloseAt = command.closeAt();
+		if (!reopening && requestedCloseAt != null) {
+			throw ApiException.badRequest(CLOSE_AT_ONLY_FOR_REOPEN_MESSAGE);
+		}
 		if (!assignment.canTransitionTo(nextStatus)) {
 			throw ApiException.badRequest(INVALID_STATUS_TRANSITION_MESSAGE);
 		}
-		assignment.changeStatus(nextStatus);
+		if (reopening) {
+			validateReopenDeadline(assignment, requestedCloseAt);
+			assignment.reopen(requestedCloseAt);
+		} else {
+			assignment.changeStatus(nextStatus);
+		}
 		assignmentRepository.save(assignment);
 		return nextStatus;
+	}
+
+	private void validateReopenDeadline(Assignment assignment, OffsetDateTime requestedCloseAt) {
+		OffsetDateTime effectiveCloseAt = requestedCloseAt == null ? assignment.closeAt() : requestedCloseAt;
+		if (!effectiveCloseAt.isAfter(assignment.openAt())) {
+			throw ApiException.badRequest(REOPEN_CLOSE_AT_BEFORE_OPEN_MESSAGE);
+		}
+		if (!effectiveCloseAt.isAfter(OffsetDateTime.now(clock))) {
+			throw ApiException.badRequest(REOPEN_CLOSE_AT_NOT_FUTURE_MESSAGE);
+		}
 	}
 
 	private User requireTeacher() {
@@ -213,6 +251,15 @@ public class AssignmentService {
 	private Assignment findAssignmentOrThrow(long assignmentId) {
 		return assignmentRepository.findById(assignmentId)
 				.orElseThrow(() -> ApiException.notFound(ASSIGNMENT_NOT_FOUND_MESSAGE));
+	}
+
+	private Assignment findAssignmentForUpdateOrThrow(long assignmentId) {
+		try {
+			return assignmentRepository.findByIdForUpdate(assignmentId)
+					.orElseThrow(() -> ApiException.notFound(ASSIGNMENT_NOT_FOUND_MESSAGE));
+		} catch (PessimisticLockingFailureException exception) {
+			throw ApiException.conflict(LOCK_TIMEOUT_MESSAGE);
+		}
 	}
 
 	private AssignmentStatus parseStatusFilter(String statusValue) {

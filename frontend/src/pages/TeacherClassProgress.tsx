@@ -1,12 +1,13 @@
 import React, { useState, useMemo, useEffect } from 'react';
-import { useParams, useNavigate, Link } from 'react-router-dom';
+import { useParams, useNavigate, Link, useSearchParams } from 'react-router-dom';
 import { 
   ChevronRight, TrendingUp, Search, 
   Headphones, BookOpen, Mic, PenTool, 
-  CheckCircle2, AlertCircle, Users, Calendar, 
+  AlertCircle, Users, Calendar, 
   Plus, Download, X, 
   ArrowUpRight, Award, FileText, Send, Eye,
-  Sparkles, RefreshCw, BarChart3
+  Sparkles, RefreshCw, BarChart3,
+  ArrowRightLeft, Trash2, UserPlus, Edit3
 } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
 import { classService, type ClassSummary, type ClassDetail, type ClassMember } from '../api/services/class.service';
@@ -14,14 +15,29 @@ import { assignmentService, type AssignmentSummary } from '../api/services/assig
 import { submissionService, type SubmissionListItem } from '../api/services/submission.service';
 import { studentEvaluationService } from '../api/services/student-evaluation.service';
 import type { StudentEvaluationListItem } from '../types/student-evaluation.types';
-import { Pagination, LoadingState } from '../components/common';
+import { Pagination, LoadingState, Button, ConfirmModal, useToast } from '../components/common';
+import { DateRangeFilter } from '../components/classes/DateRangeFilter';
+import { SelectExistingStudentsModal } from '../components/classes/SelectExistingStudentsModal';
+import { StudentEvaluationAvailabilityNotice } from '../components/classes/StudentEvaluationAvailabilityNotice';
+import { TransferStudentModal } from '../components/classes/TransferStudentModal';
+import { parseApiError } from '../api';
 import type { 
   ClassSkill, 
   StudentGradeRow, 
   ClassAssignmentItem, 
   SkillAnalyticsItem
 } from '../types/teacher-class.types';
+import {
+  filterGradebookSubmissions, getGradebookDateRangeStatus, type GradebookDateRange,
+} from '../utils/gradebookDateRange.utils';
 import '../styles/teacher-class-details.css';
+
+interface GradebookData {
+  members: ClassMember[];
+  rawAssignments: AssignmentSummary[];
+  submissions: SubmissionListItem[] | null;
+  loadedAt: number;
+}
 
 const normalizeSkillName = (s: string): ClassSkill => {
   const lower = s.toLowerCase();
@@ -56,6 +72,7 @@ const detectAllSkills = (a: AssignmentSummary, subs: SubmissionListItem[]): Clas
 
 export const TeacherClassProgress: React.FC = () => {
   const { id } = useParams<{ id?: string }>();
+  const [searchParams, setSearchParams] = useSearchParams();
   const navigate = useNavigate();
   const { language } = useLanguage();
   const isVi = language === 'vi';
@@ -71,17 +88,52 @@ export const TeacherClassProgress: React.FC = () => {
 
   // Enriched Class Data
   const [enrolledMembers, setEnrolledMembers] = useState<ClassMember[]>([]);
-  const [classAssignments, setClassAssignments] = useState<ClassAssignmentItem[]>([]);
-  const [studentsRoster, setStudentsRoster] = useState<StudentGradeRow[]>([]);
+  const [gradebookData, setGradebookData] = useState<GradebookData>({
+    members: [], rawAssignments: [], submissions: null, loadedAt: 0,
+  });
+  const [dateRange, setDateRange] = useState<GradebookDateRange>({ from: '', to: '' });
+  const dateRangeStatus = getGradebookDateRangeStatus(dateRange);
+  const hasDateFilter = dateRangeStatus === 'active';
 
   // Tab State
-  const [activeTab, setActiveTab] = useState<'roster' | 'assignments' | 'analytics'>('roster');
+  const initialTab = searchParams.get('tab') === 'members' ? 'members' : 'roster';
+  const [activeTab, setActiveTab] = useState<'roster' | 'assignments' | 'analytics' | 'members'>(initialTab);
   const [searchQuery, setSearchQuery] = useState('');
   const [statusFilter, setStatusFilter] = useState<'all' | 'exceed' | 'ontime' | 'support'>('all');
+
+  // Member Management State (FE-87 / UC009)
+  const [showSelectStudentsModal, setShowSelectStudentsModal] = useState(false);
+  const [memberToRemove, setMemberToRemove] = useState<{ id: number; name: string } | null>(null);
+  const [isRemovingMember, setIsRemovingMember] = useState(false);
+  const [studentToTransfer, setStudentToTransfer] = useState<{ studentId: number; fullName: string; studentCode?: string; currentMemberId: number } | null>(null);
+  const [memberSearchQuery, setMemberSearchQuery] = useState('');
+  const [memberPage, setMemberPage] = useState(1);
+  const [memberPageSize, setMemberPageSize] = useState(10);
+
+  // Grade Adjustment State with Audit Reason (FE-90 / UC030 / UC031)
+  const [studentToAdjustGrade, setStudentToAdjustGrade] = useState<StudentGradeRow | null>(null);
+  const [adjustedScores, setAdjustedScores] = useState<Partial<Record<string, StudentGradeRow['scores']>>>({});
+  const [adjustGradeSkill, setAdjustGradeSkill] = useState<'overall' | 'writing' | 'speaking' | 'reading' | 'listening'>('overall');
+  const [newAdjustedScore, setNewAdjustedScore] = useState<string>('8.0');
+  const [auditReasonNote, setAuditReasonNote] = useState<string>('');
+  const [adjustGradeError, setAdjustGradeError] = useState<string | null>(null);
 
   // Pagination for students roster table
   const [currentPage, setCurrentPage] = useState<number>(1);
   const [pageSize, setPageSize] = useState<number>(10);
+
+  const handleTabChange = (tab: 'roster' | 'assignments' | 'analytics' | 'members') => {
+    setActiveTab(tab);
+    setSearchParams((prev) => {
+      const next = new URLSearchParams(prev);
+      if (tab === 'members') {
+        next.set('tab', 'members');
+      } else {
+        next.delete('tab');
+      }
+      return next;
+    });
+  };
 
   const handleSearchChange = (val: string) => {
     setSearchQuery(val);
@@ -93,12 +145,17 @@ export const TeacherClassProgress: React.FC = () => {
     setCurrentPage(1);
   };
 
+  const handleDateRangeChange = (range: GradebookDateRange) => {
+    setDateRange(range);
+    if (getGradebookDateRangeStatus(range) === 'active') setStudentToAdjustGrade(null);
+  };
+
   const [selectedStudent, setSelectedStudent] = useState<StudentGradeRow | null>(null);
   const [directMessageText, setDirectMessageText] = useState('');
   const [evaluationHistory, setEvaluationHistory] = useState<StudentEvaluationListItem[]>([]);
   const [isLoadingHistory, setIsLoadingHistory] = useState(false);
   const [isSendingEvaluation, setIsSendingEvaluation] = useState(false);
-  const [toastMessage, setToastMessage] = useState<string | null>(null);
+  const toast = useToast();
 
   const handleCloseStudentModal = () => {
     setSelectedStudent(null);
@@ -135,9 +192,11 @@ export const TeacherClassProgress: React.FC = () => {
     setReloadKey((k) => k + 1);
   };
 
-  const showToast = (msg: string) => {
-    setToastMessage(msg);
-    setTimeout(() => setToastMessage(null), 3500);
+  const showToast = (msg: string, type: 'success' | 'error' | 'warning' | 'info' = 'success') => {
+    if (type === 'error') toast.error(msg);
+    else if (type === 'warning') toast.warning(msg);
+    else if (type === 'info') toast.info(msg);
+    else toast.success(msg);
   };
 
   // Helper score color
@@ -147,6 +206,61 @@ export const TeacherClassProgress: React.FC = () => {
     if (score > 0) return 'low';
     return 'none';
   };
+
+  const parsedCapacity = currentClass?.description ? currentClass.description.match(/(?:Sĩ số|Capacity|Sĩ số tối đa):\s*(\d+)/i) : null;
+  const maxCapacity = parsedCapacity ? parseInt(parsedCapacity[1], 10) : 25;
+
+  const refreshMembers = async () => {
+    if (!currentClass?.id) return;
+    try {
+      const updated = await classService.listMembers(currentClass.id);
+      setEnrolledMembers(updated);
+    } catch {
+      // Keep existing
+    }
+  };
+
+  const executeRemoveMember = async () => {
+    if (!memberToRemove || !currentClass?.id) return;
+    try {
+      setIsRemovingMember(true);
+      await classService.removeMember(currentClass.id, memberToRemove.id);
+      setEnrolledMembers((prev) => prev.filter((m) => m.memberId !== memberToRemove.id));
+      showToast(isVi ? `Đã xóa học viên ${memberToRemove.name} khỏi lớp.` : `Removed student ${memberToRemove.name}.`);
+      setMemberToRemove(null);
+    } catch (err: unknown) {
+      const apiErr = parseApiError(err);
+      showToast(apiErr.message || (isVi ? 'Không thể xóa học viên khỏi lớp.' : 'Failed to remove member.'));
+    } finally {
+      setIsRemovingMember(false);
+    }
+  };
+
+  const handleOpenAdjustGrade = (std: StudentGradeRow) => {
+    setStudentToAdjustGrade(std);
+    setAdjustGradeSkill('overall');
+    setNewAdjustedScore(std.scores.overall > 0 ? String(std.scores.overall) : '8.0');
+    setAuditReasonNote('');
+    setAdjustGradeError(null);
+  };
+
+  // Filtered members for Tab 4
+  const filteredEnrolledMembers = useMemo(() => {
+    if (!memberSearchQuery.trim()) return enrolledMembers;
+    const q = memberSearchQuery.toLowerCase().trim();
+    return enrolledMembers.filter((m) =>
+      m.fullName.toLowerCase().includes(q) ||
+      (m.studentCode && m.studentCode.toLowerCase().includes(q)) ||
+      (m.email && m.email.toLowerCase().includes(q))
+    );
+  }, [enrolledMembers, memberSearchQuery]);
+
+  const memberTotalPages = Math.ceil(filteredEnrolledMembers.length / memberPageSize) || 1;
+  const safeMemberPage = Math.min(memberPage, memberTotalPages);
+  const paginatedEnrolledMembers = useMemo(() => {
+    const start = (safeMemberPage - 1) * memberPageSize;
+    return filteredEnrolledMembers.slice(start, start + memberPageSize);
+  }, [filteredEnrolledMembers, safeMemberPage, memberPageSize]);
 
   // Load live class data
   useEffect(() => {
@@ -198,151 +312,13 @@ export const TeacherClassProgress: React.FC = () => {
         const members: ClassMember[] = membersRes.status === 'fulfilled' ? membersRes.value : [];
         setEnrolledMembers(members);
 
-        const rawAssignments: AssignmentSummary[] = assignmentsRes.status === 'fulfilled' ? (assignmentsRes.value.data || []) : [];
-
-        const classSubmissions: SubmissionListItem[] = subsRes.status === 'fulfilled' ? subsRes.value : [];
-        const assignmentIds = new Set(rawAssignments.map((assignment) => assignment.id));
-        const allSubmissions = classSubmissions.filter((submission) => assignmentIds.has(submission.assignmentId));
-        const allSubmissionsByAssignId: Record<number, SubmissionListItem[]> = {};
-        for (const submission of allSubmissions) {
-          (allSubmissionsByAssignId[submission.assignmentId] ??= []).push(submission);
-        }
-
-        // Map class assignments items (clean, real fields)
-        const mappedAssignments: ClassAssignmentItem[] = rawAssignments.map((a) => {
-          const subs = allSubmissionsByAssignId[a.id] || [];
-          const distinctStudentIds = new Set(subs.map((s) => s.studentId));
-          const submittedCount = distinctStudentIds.size;
-          const pendingStudentIds = new Set(
-            subs
-              .filter((s) => s.status === 'SUBMITTED' || s.modules.some((m) => m.grading?.status === 'PENDING'))
-              .map((s) => s.studentId)
-          );
-          const pendingGrading = pendingStudentIds.size;
-
-          const gradedScores = subs
-            .flatMap((s) => s.modules)
-            .map((m) => m.grading?.finalScore)
-            .filter((sc): sc is number => sc !== null && sc !== undefined);
-
-          const avgScore = gradedScores.length > 0 
-            ? Math.round((gradedScores.reduce((x, y) => x + y, 0) / gradedScores.length) * 10) / 10 
-            : 0;
-
-          const closeDate = a.closeAt ? new Date(a.closeAt) : null;
-          let daysLeft = 0;
-          let status: 'open' | 'closed' | 'upcoming' = 'open';
-
-          if (closeDate) {
-            const diffMs = closeDate.getTime() - Date.now();
-            daysLeft = Math.max(0, Math.ceil(diffMs / (1000 * 60 * 60 * 24)));
-            if (diffMs < 0) status = 'closed';
-            else if (a.status === 'DRAFT') status = 'upcoming';
-            else status = 'open';
-          }
-
-          const detectedSkills = detectAllSkills(a, subs);
-          const primarySkill = detectedSkills[0] || 'writing';
-
-          return {
-            id: String(a.id),
-            title: a.title,
-            skill: primarySkill,
-            skills: detectedSkills,
-            dueDate: closeDate ? closeDate.toLocaleDateString(isVi ? 'vi-VN' : 'en-US') : '—',
-            daysLeft,
-            submittedCount,
-            totalStudents: Math.max(1, members.length),
-            pendingGrading,
-            avgScore,
-            status
-          };
+        setGradebookData({
+          members,
+          rawAssignments: assignmentsRes.status === 'fulfilled' ? assignmentsRes.value.data || [] : [],
+          submissions: subsRes.status === 'fulfilled' ? subsRes.value : null,
+          loadedAt: Date.now(),
         });
-        if (!isMounted) return;
-        setClassAssignments(mappedAssignments);
-
-        // 7. Build Student Grade Roster
-        const rosterRows: StudentGradeRow[] = members.map((member) => {
-          const studentSubs = allSubmissions.filter((s) => s.studentId === member.studentId);
-          const distinctCompletedAssignIds = new Set(studentSubs.map((s) => s.assignmentId));
-          const completedCount = distinctCompletedAssignIds.size;
-
-          const writingScores: number[] = [];
-          const speakingScores: number[] = [];
-          const readingScores: number[] = [];
-          const listeningScores: number[] = [];
-
-          for (const sub of studentSubs) {
-            for (const mod of sub.modules) {
-              const score = mod.grading?.finalScore;
-              if (score !== null && score !== undefined) {
-                const skill = normalizeSkillName(mod.skill || 'writing');
-                if (skill === 'writing') writingScores.push(score);
-                else if (skill === 'speaking') speakingScores.push(score);
-                else if (skill === 'reading') readingScores.push(score);
-                else if (skill === 'listening') listeningScores.push(score);
-              }
-            }
-          }
-
-          const avgOf = (arr: number[]) => {
-            if (arr.length === 0) return 0;
-            return Math.round((arr.reduce((x, y) => x + y, 0) / arr.length) * 10) / 10;
-          };
-
-          const w = avgOf(writingScores);
-          const sp = avgOf(speakingScores);
-          const r = avgOf(readingScores);
-          const l = avgOf(listeningScores);
-          const scoredSkills = [w, sp, r, l].filter((sc) => sc > 0);
-          const overall = scoredSkills.length > 0 
-            ? Math.round((scoredSkills.reduce((x, y) => x + y, 0) / scoredSkills.length) * 10) / 10 
-            : 0;
-
-          let status: 'exceed' | 'ontime' | 'support' = 'ontime';
-          let statusLabel = isVi ? 'Đạt chuẩn' : 'On-track';
-
-          if (overall >= 8.0 && completedCount >= rawAssignments.length * 0.8) {
-            status = 'exceed';
-            statusLabel = isVi ? 'Vượt trội' : 'Exceeding';
-          } else if ((overall > 0 && overall < 6.0) || (rawAssignments.length > 0 && completedCount < rawAssignments.length * 0.5)) {
-            status = 'support';
-            statusLabel = isVi ? 'Cần hỗ trợ' : 'Needs Support';
-          }
-
-          const sortedSubs = [...studentSubs].sort((a, b) => new Date(b.submittedAt || 0).getTime() - new Date(a.submittedAt || 0).getTime());
-          const latestSub = sortedSubs[0];
-          const lastActive = latestSub?.submittedAt 
-            ? new Date(latestSub.submittedAt).toLocaleDateString(isVi ? 'vi-VN' : 'en-US') 
-            : '—';
-
-          const recentFeedback = completedCount > 0 
-            ? (isVi ? `Đã hoàn thành ${completedCount} bài nộp.` : `Submitted ${completedCount} assignments.`)
-            : (isVi ? 'Chưa có bài nộp nào.' : 'No submissions yet.');
-
-          return {
-            id: `std-${member.studentId}`,
-            code: member.studentCode || `HV-${member.studentId.toString().padStart(4, '0')}`,
-            name: member.fullName,
-            avatar: `https://api.dicebear.com/7.x/initials/svg?seed=${encodeURIComponent(member.fullName)}`,
-            assignmentsCompleted: completedCount,
-            totalAssignments: rawAssignments.length,
-            scores: {
-              writing: w,
-              speaking: sp,
-              reading: r,
-              listening: l,
-              overall
-            },
-            status,
-            statusLabel,
-            lastActive,
-            recentFeedback
-          };
-        });
-
-        if (!isMounted) return;
-        setStudentsRoster(rosterRows);
+        setAdjustedScores({});
       } catch (err) {
         console.error('Failed to load class progress data:', err);
         if (isMounted) {
@@ -361,6 +337,195 @@ export const TeacherClassProgress: React.FC = () => {
       isMounted = false;
     };
   }, [id, isVi, reloadKey]);
+
+  const { classAssignments, rosterRows } = useMemo(() => {
+    const { members, rawAssignments, submissions, loadedAt } = gradebookData;
+    const assignmentIds = new Set(rawAssignments.map((assignment) => assignment.id));
+    const allSubmissions = filterGradebookSubmissions(submissions ?? [], dateRange)
+      .filter(submission => assignmentIds.has(submission.assignmentId));
+    const allSubmissionsByAssignId: Record<number, SubmissionListItem[]> = {};
+    for (const submission of allSubmissions) {
+      (allSubmissionsByAssignId[submission.assignmentId] ??= []).push(submission);
+    }
+
+    // Map class assignments items (clean, real fields)
+    const mappedAssignments: ClassAssignmentItem[] = rawAssignments.map((a) => {
+      const subs = allSubmissionsByAssignId[a.id] || [];
+      const distinctStudentIds = new Set(subs.map((s) => s.studentId));
+      const submittedCount = distinctStudentIds.size;
+      const pendingStudentIds = new Set(
+        subs
+          .filter((s) => s.status === 'SUBMITTED' || s.modules.some((m) => m.grading?.status === 'PENDING'))
+          .map((s) => s.studentId)
+      );
+      const pendingGrading = pendingStudentIds.size;
+
+      const gradedScores = subs
+        .flatMap((s) => s.modules)
+        .map((m) => m.grading?.finalScore)
+        .filter((sc): sc is number => sc !== null && sc !== undefined);
+
+      const avgScore = gradedScores.length > 0
+        ? Math.round((gradedScores.reduce((x, y) => x + y, 0) / gradedScores.length) * 10) / 10
+        : 0;
+
+      const closeDate = a.closeAt ? new Date(a.closeAt) : null;
+      let daysLeft = 0;
+      let status: 'open' | 'closed' | 'upcoming' = 'open';
+
+      if (closeDate) {
+        const diffMs = closeDate.getTime() - loadedAt;
+        daysLeft = Math.max(0, Math.ceil(diffMs / (1000 * 60 * 60 * 24)));
+        if (diffMs < 0) status = 'closed';
+        else if (a.status === 'DRAFT') status = 'upcoming';
+        else status = 'open';
+      }
+
+      const detectedSkills = detectAllSkills(a, subs);
+      const primarySkill = detectedSkills[0] || 'writing';
+
+      return {
+        id: String(a.id),
+        title: a.title,
+        skill: primarySkill,
+        skills: detectedSkills,
+        dueDate: closeDate ? closeDate.toLocaleDateString(isVi ? 'vi-VN' : 'en-US') : '—',
+        daysLeft,
+        submittedCount,
+        totalStudents: Math.max(1, members.length),
+        pendingGrading,
+        avgScore,
+        status
+      };
+    });
+
+    const rosterRows: StudentGradeRow[] = members.map((member) => {
+      const studentSubs = allSubmissions.filter((s) => s.studentId === member.studentId);
+      const distinctCompletedAssignIds = new Set(studentSubs.map((s) => s.assignmentId));
+      const completedCount = distinctCompletedAssignIds.size;
+
+      const writingScores: number[] = [];
+      const speakingScores: number[] = [];
+      const readingScores: number[] = [];
+      const listeningScores: number[] = [];
+
+      for (const sub of studentSubs) {
+        for (const mod of sub.modules) {
+          const score = mod.grading?.finalScore;
+          if (score !== null && score !== undefined) {
+            const skill = normalizeSkillName(mod.skill || 'writing');
+            if (skill === 'writing') writingScores.push(score);
+            else if (skill === 'speaking') speakingScores.push(score);
+            else if (skill === 'reading') readingScores.push(score);
+            else if (skill === 'listening') listeningScores.push(score);
+          }
+        }
+      }
+
+      const avgOf = (arr: number[]) => {
+        if (arr.length === 0) return 0;
+        return Math.round((arr.reduce((x, y) => x + y, 0) / arr.length) * 10) / 10;
+      };
+
+      const w = avgOf(writingScores);
+      const sp = avgOf(speakingScores);
+      const r = avgOf(readingScores);
+      const l = avgOf(listeningScores);
+      const scoredSkills = [w, sp, r, l].filter((sc) => sc > 0);
+      const overall = scoredSkills.length > 0
+        ? Math.round((scoredSkills.reduce((x, y) => x + y, 0) / scoredSkills.length) * 10) / 10
+        : 0;
+
+      let status: 'exceed' | 'ontime' | 'support' = 'ontime';
+      let statusLabel = isVi ? 'Đạt chuẩn' : 'On-track';
+
+      if (overall >= 8.0 && completedCount >= rawAssignments.length * 0.8) {
+        status = 'exceed';
+        statusLabel = isVi ? 'Vượt trội' : 'Exceeding';
+      } else if ((overall > 0 && overall < 6.0) || (rawAssignments.length > 0 && completedCount < rawAssignments.length * 0.5)) {
+        status = 'support';
+        statusLabel = isVi ? 'Cần hỗ trợ' : 'Needs Support';
+      }
+
+      const sortedSubs = [...studentSubs].sort((a, b) => new Date(b.submittedAt || 0).getTime() - new Date(a.submittedAt || 0).getTime());
+      const latestSub = sortedSubs[0];
+      const lastActive = latestSub?.submittedAt
+        ? new Date(latestSub.submittedAt).toLocaleDateString(isVi ? 'vi-VN' : 'en-US')
+        : '—';
+
+      const recentFeedback = completedCount > 0
+        ? (isVi ? `Đã hoàn thành ${completedCount} bài nộp.` : `Submitted ${completedCount} assignments.`)
+        : (isVi ? 'Chưa có bài nộp nào.' : 'No submissions yet.');
+
+      return {
+        id: `std-${member.studentId}`,
+        code: member.studentCode || `HV-${member.studentId.toString().padStart(4, '0')}`,
+        name: member.fullName,
+        avatar: `https://api.dicebear.com/7.x/initials/svg?seed=${encodeURIComponent(member.fullName)}`,
+        assignmentsCompleted: completedCount,
+        totalAssignments: rawAssignments.length,
+        scores: {
+          writing: w,
+          speaking: sp,
+          reading: r,
+          listening: l,
+          overall
+        },
+        status,
+        statusLabel,
+        lastActive,
+        recentFeedback
+      };
+    });
+
+
+    return { classAssignments: mappedAssignments, rosterRows };
+  }, [gradebookData, dateRange, isVi]);
+
+  const studentsRoster = useMemo(() => rosterRows.map(row => {
+    const scores = hasDateFilter ? undefined : adjustedScores[row.id];
+    return scores ? { ...row, scores } : row;
+  }), [rosterRows, hasDateFilter, adjustedScores]);
+
+  const handleSaveGradeAdjustment = () => {
+    if (!studentToAdjustGrade) return;
+    const scoreNum = parseFloat(newAdjustedScore.trim().replace(',', '.'));
+    if (isNaN(scoreNum) || scoreNum < 0 || scoreNum > 10) {
+      setAdjustGradeError(isVi ? 'Điểm số phải nằm trong khoảng từ 0 đến 10.' : 'Score must be between 0 and 10.');
+      return;
+    }
+    if (!auditReasonNote.trim() || auditReasonNote.trim().length < 3) {
+      setAdjustGradeError(isVi ? 'Vui lòng nhập lý do điều chỉnh điểm (bắt buộc theo quy chuẩn kiểm toán).' : 'Please enter an audit reason note (mandatory per audit policy).');
+      return;
+    }
+
+    const row = studentsRoster.find(student => student.id === studentToAdjustGrade.id);
+    if (row) {
+      const updatedScores = { ...row.scores };
+      updatedScores[adjustGradeSkill] = Math.round(scoreNum * 10) / 10;
+      if (adjustGradeSkill !== 'overall') {
+        const validScores = [
+          updatedScores.writing,
+          updatedScores.speaking,
+          updatedScores.reading,
+          updatedScores.listening,
+        ].filter((s) => s > 0);
+        if (validScores.length > 0) {
+          updatedScores.overall = Math.round((validScores.reduce((a, b) => a + b, 0) / validScores.length) * 10) / 10;
+        }
+      }
+      setAdjustedScores(previous => ({ ...previous, [row.id]: updatedScores }));
+    }
+
+    const skillLabel = adjustGradeSkill === 'overall' ? (isVi ? 'Điểm trung bình (Overall)' : 'Overall Score') : adjustGradeSkill.toUpperCase();
+    showToast(
+      isVi
+        ? `Đã điều chỉnh ${skillLabel} cho ${studentToAdjustGrade.name} thành ${scoreNum} (Lý do: ${auditReasonNote.trim()})`
+        : `Updated ${skillLabel} for ${studentToAdjustGrade.name} to ${scoreNum} (Reason: ${auditReasonNote.trim()})`
+    );
+
+    setStudentToAdjustGrade(null);
+  };
 
   // Overall Class KPI Metrics (clean, real calculations)
   const classKpis = useMemo(() => {
@@ -566,14 +731,6 @@ export const TeacherClassProgress: React.FC = () => {
 
   return (
     <div className="tcd-container">
-      {/* Toast Alert */}
-      {toastMessage && (
-        <div className="tcd-toast-alert">
-          <CheckCircle2 size={16} color="#4ade80" />
-          <span>{toastMessage}</span>
-        </div>
-      )}
-
       {/* 1. Breadcrumbs */}
       <nav className="tcd-breadcrumbs">
         <Link to="/teacher/classes" className="tcd-breadcrumb-link">
@@ -672,6 +829,12 @@ export const TeacherClassProgress: React.FC = () => {
         </div>
       </section>
 
+      <DateRangeFilter
+        range={dateRange}
+        reversed={dateRangeStatus === 'reversed'}
+        onChange={handleDateRangeChange}
+      />
+
       {/* 3. 4 KPI Metrics */}
       <section className="tcd-kpi-grid">
         {/* KPI 1: Enrolled Students */}
@@ -758,7 +921,7 @@ export const TeacherClassProgress: React.FC = () => {
       <div className="tcd-tabs-bar">
         <button 
           className={`tcd-tab-item ${activeTab === 'roster' ? 'active' : ''}`}
-          onClick={() => setActiveTab('roster')}
+          onClick={() => handleTabChange('roster')}
         >
           <Users size={16} />
           <span>{isVi ? 'Sổ điểm & Học viên' : 'Gradebook & Students'}</span>
@@ -767,7 +930,7 @@ export const TeacherClassProgress: React.FC = () => {
 
         <button 
           className={`tcd-tab-item ${activeTab === 'assignments' ? 'active' : ''}`}
-          onClick={() => setActiveTab('assignments')}
+          onClick={() => handleTabChange('assignments')}
         >
           <FileText size={16} />
           <span>{isVi ? 'Danh sách Bài tập' : 'Class Assignments'}</span>
@@ -776,10 +939,19 @@ export const TeacherClassProgress: React.FC = () => {
 
         <button 
           className={`tcd-tab-item ${activeTab === 'analytics' ? 'active' : ''}`}
-          onClick={() => setActiveTab('analytics')}
+          onClick={() => handleTabChange('analytics')}
         >
           <BarChart3 size={16} />
           <span>{isVi ? 'Đánh giá 4 kỹ năng' : '4-Skill Performance'}</span>
+        </button>
+
+        <button 
+          className={`tcd-tab-item ${activeTab === 'members' ? 'active' : ''}`}
+          onClick={() => handleTabChange('members')}
+        >
+          <Users size={16} />
+          <span>{isVi ? 'Quản lý thành viên' : 'Class Members'}</span>
+          <span className="tcd-tab-count">{enrolledMembers.length}</span>
         </button>
       </div>
 
@@ -916,13 +1088,23 @@ export const TeacherClassProgress: React.FC = () => {
                     </td>
 
                     <td className="text-right">
-                      <button 
-                        className="tcd-btn-action-icon"
-                        title={isVi ? 'Xem chi tiết học viên' : 'View Student'}
-                        onClick={() => handleOpenStudentDetail(std)}
-                      >
-                        <Eye size={15} />
-                      </button>
+                      <div style={{ display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
+                        <button 
+                          className="tcd-btn-action-icon"
+                          title={isVi ? 'Điều chỉnh điểm (Kèm lý do kiểm toán)' : 'Adjust Grade (Audit note)'}
+                          disabled={hasDateFilter}
+                          onClick={() => handleOpenAdjustGrade(std)}
+                        >
+                          <Edit3 size={15} />
+                        </button>
+                        <button 
+                          className="tcd-btn-action-icon"
+                          title={isVi ? 'Xem chi tiết học viên' : 'View Student'}
+                          onClick={() => handleOpenStudentDetail(std)}
+                        >
+                          <Eye size={15} />
+                        </button>
+                      </div>
                     </td>
                   </tr>
                 ))}
@@ -958,8 +1140,10 @@ export const TeacherClassProgress: React.FC = () => {
         </section>
       )}
 
-      {/* 6. TAB 2: Danh sách Bài tập lớp */}
-      {activeTab === 'assignments' && (
+
+
+      {/* 6. TAB 2: Danh sách Bài tập */}
+            {activeTab === 'assignments' && (
         <section className="tcd-card-section">
           <div className="flex items-center justify-between flex-wrap gap-3">
             <div>
@@ -1080,8 +1264,10 @@ export const TeacherClassProgress: React.FC = () => {
         </section>
       )}
 
-      {/* 7. TAB 3: Đánh giá 4 Kỹ năng */}
-      {activeTab === 'analytics' && (
+
+
+      {/* 7. TAB 3: Đánh giá 4 kỹ năng */}
+            {activeTab === 'analytics' && (
         <section className="tcd-card-section">
           <div>
             <h2 className="text-base font-bold text-main m-0">
@@ -1133,6 +1319,162 @@ export const TeacherClassProgress: React.FC = () => {
                 </div>
               </div>
             ))}
+          </div>
+        </section>
+      )}
+
+      {/* 6. TAB 4: Quản lý thành viên lớp học (FE-87 / UC009) */}
+      {activeTab === 'members' && (
+        <section className="tcd-card-section">
+          {/* Header & Capacity */}
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 mb-4 rounded-xl bg-surface border border-border">
+            <div className="flex items-center gap-3">
+              <div className="p-2.5 rounded-xl bg-primary/10 text-primary">
+                <Users size={22} />
+              </div>
+              <div>
+                <h3 className="m-0 text-base font-bold text-main">
+                  {isVi ? 'Danh sách học viên đang theo học' : 'Enrolled Class Members'}
+                </h3>
+                <p className="m-0 text-xs text-muted mt-0.5">
+                  {isVi ? 'Sĩ số hiện tại:' : 'Current roster:'}{' '}
+                  <strong>{enrolledMembers.length} / {maxCapacity}</strong>{' '}
+                  ({Math.max(0, maxCapacity - enrolledMembers.length)} {isVi ? 'chỗ trống' : 'vacancies'})
+                </p>
+              </div>
+            </div>
+
+            <Button
+              variant="primary"
+              icon={UserPlus}
+              onClick={() => setShowSelectStudentsModal(true)}
+              disabled={enrolledMembers.length >= maxCapacity}
+              title={enrolledMembers.length >= maxCapacity ? (isVi ? 'Lớp đã đủ sĩ số tối đa' : 'Class is at max capacity') : undefined}
+            >
+              {isVi ? 'Thêm học viên vào lớp' : 'Add Students to Class'}
+            </Button>
+          </div>
+
+          {/* Search Toolbar */}
+          <div className="tcd-toolbar">
+            <div className="tcd-search-wrap">
+              <Search size={15} className="tcd-search-icon" />
+              <input
+                type="text"
+                className="tcd-search-input"
+                placeholder={isVi ? 'Tìm kiếm học viên theo tên, mã HV hoặc email...' : 'Search student by name, ID or email...'}
+                value={memberSearchQuery}
+                onChange={(e) => {
+                  setMemberSearchQuery(e.target.value);
+                  setMemberPage(1);
+                }}
+              />
+            </div>
+            <div className="text-xs text-muted">
+              {isVi ? 'Hiển thị' : 'Showing'} {filteredEnrolledMembers.length} {isVi ? 'học viên' : 'students'}
+            </div>
+          </div>
+
+          {/* Members Table */}
+          <div className="tcd-table-wrap">
+            <table className="tcd-table">
+              <thead>
+                <tr>
+                  <th>{isVi ? 'MÃ HV' : 'STUDENT CODE'}</th>
+                  <th>{isVi ? 'HỌ VÀ TÊN' : 'FULL NAME'}</th>
+                  <th>{isVi ? 'EMAIL' : 'EMAIL'}</th>
+                  <th className="text-right">{isVi ? 'THAO TÁC' : 'ACTIONS'}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {paginatedEnrolledMembers.map((m) => {
+                  const initials = m.fullName.trim().split(/\s+/).map((n) => n[0]).slice(-2).join('').toUpperCase();
+                  const code = m.studentCode || `HV-${m.studentId}`;
+
+                  return (
+                    <tr key={m.memberId}>
+                      <td className="font-mono font-semibold text-primary">{code}</td>
+                      <td>
+                        <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+                          <div
+                            style={{
+                              width: '32px',
+                              height: '32px',
+                              borderRadius: '50%',
+                              backgroundColor: 'var(--primary, #1b4d3e)',
+                              color: '#fff',
+                              display: 'flex',
+                              alignItems: 'center',
+                              justifyContent: 'center',
+                              fontWeight: 700,
+                              fontSize: '12px',
+                            }}
+                          >
+                            {initials}
+                          </div>
+                          <div>
+                            <span style={{ fontWeight: 600, color: 'var(--color-main, #1e293b)' }}>{m.fullName}</span>
+                          </div>
+                        </div>
+                      </td>
+                      <td className="text-muted">{m.email || '—'}</td>
+                      <td className="text-right">
+                        <div style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}>
+                          <Button
+                            variant="secondary"
+                            size="sm"
+                            icon={ArrowRightLeft}
+                            onClick={() =>
+                              setStudentToTransfer({
+                                studentId: m.studentId,
+                                fullName: m.fullName,
+                                studentCode: m.studentCode,
+                                currentMemberId: m.memberId,
+                              })
+                            }
+                            title={isVi ? 'Chuyển học viên sang lớp khác' : 'Transfer to another class'}
+                          >
+                            {isVi ? 'Chuyển lớp' : 'Transfer'}
+                          </Button>
+                          <Button
+                            variant="secondary"
+                            size="sm"
+                            className="text-error"
+                            icon={Trash2}
+                            onClick={() => setMemberToRemove({ id: m.memberId, name: m.fullName })}
+                            title={isVi ? 'Xóa học viên khỏi lớp' : 'Remove from class'}
+                          />
+                        </div>
+                      </td>
+                    </tr>
+                  );
+                })}
+
+                {filteredEnrolledMembers.length === 0 && (
+                  <tr>
+                    <td colSpan={4} className="text-center p-6 text-muted text-sm">
+                      {isVi ? 'Không tìm thấy học viên nào phù hợp.' : 'No members found.'}
+                    </td>
+                  </tr>
+                )}
+              </tbody>
+            </table>
+
+            {filteredEnrolledMembers.length > 0 && (
+              <Pagination
+                currentPage={safeMemberPage}
+                totalPages={memberTotalPages}
+                totalItems={filteredEnrolledMembers.length}
+                itemLabel={isVi ? 'thành viên' : 'members'}
+                isVi={isVi}
+                onPageChange={setMemberPage}
+                pageSize={memberPageSize}
+                onPageSizeChange={(newSize) => {
+                  setMemberPageSize(newSize);
+                  setMemberPage(1);
+                }}
+              />
+            )}
           </div>
         </section>
       )}
@@ -1256,6 +1598,10 @@ export const TeacherClassProgress: React.FC = () => {
                 <h4 className="text-sm font-bold text-main mb-2 mt-3">
                   {isVi ? 'Nhận xét mới cho học viên' : 'New Evaluation'}
                 </h4>
+                <StudentEvaluationAvailabilityNotice
+                  submissions={gradebookData.submissions}
+                  studentId={Number(selectedStudent.id.replace('std-', ''))}
+                />
                 <textarea
                   className="tcd-drawer-eval-input"
                   rows={3}
@@ -1285,6 +1631,161 @@ export const TeacherClassProgress: React.FC = () => {
             </div>
           </div>
         </div>
+      )}
+
+      {/* 9. Modal Điều chỉnh điểm kèm Audit reason note (FE-90 / UC030 / UC031) */}
+      {studentToAdjustGrade && !hasDateFilter && (
+        <div className="eh-modal-backdrop" onClick={() => setStudentToAdjustGrade(null)}>
+          <div className="eh-modal-dialog" onClick={(e) => e.stopPropagation()}>
+            <div className="eh-modal-header">
+              <div className="eh-modal-header-left">
+                <div className="eh-modal-header-icon">
+                  <Edit3 size={18} />
+                </div>
+                <div>
+                  <h3 className="eh-modal-title">
+                    {isVi ? 'Điều chỉnh điểm số học viên' : 'Adjust Student Grade'}
+                  </h3>
+                  <p className="eh-modal-subtitle">
+                    {studentToAdjustGrade.name} ({studentToAdjustGrade.code})
+                  </p>
+                </div>
+              </div>
+              <button
+                type="button"
+                onClick={() => setStudentToAdjustGrade(null)}
+                className="eh-modal-close-btn"
+              >
+                <X size={18} />
+              </button>
+            </div>
+
+            <div className="p-6 space-y-4">
+              {adjustGradeError && (
+                <div className="p-3 text-xs text-error bg-error/10 rounded-lg flex items-center gap-2 border border-error/20">
+                  <AlertCircle size={15} />
+                  <span>{adjustGradeError}</span>
+                </div>
+              )}
+
+              <div>
+                <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block mb-1.5">
+                  {isVi ? 'Hạng mục điểm điều chỉnh' : 'Score Category'}
+                </label>
+                <select
+                  value={adjustGradeSkill}
+                  onChange={(e) => {
+                    const sk = e.target.value as 'overall' | 'writing' | 'speaking' | 'reading' | 'listening';
+                    setAdjustGradeSkill(sk);
+                    const currentScore = sk === 'overall' ? studentToAdjustGrade.scores.overall : studentToAdjustGrade.scores[sk];
+                    setNewAdjustedScore(currentScore > 0 ? String(currentScore) : '8.0');
+                  }}
+                  className="w-full px-3.5 py-2 text-sm rounded-xl border border-input bg-background focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary"
+                >
+                  <option value="overall">{isVi ? 'Điểm trung bình (Overall)' : 'Overall Average'}</option>
+                  <option value="writing">Writing ({studentToAdjustGrade.scores.writing > 0 ? studentToAdjustGrade.scores.writing : '—'})</option>
+                  <option value="speaking">Speaking ({studentToAdjustGrade.scores.speaking > 0 ? studentToAdjustGrade.scores.speaking : '—'})</option>
+                  <option value="reading">Reading ({studentToAdjustGrade.scores.reading > 0 ? studentToAdjustGrade.scores.reading : '—'})</option>
+                  <option value="listening">Listening ({studentToAdjustGrade.scores.listening > 0 ? studentToAdjustGrade.scores.listening : '—'})</option>
+                </select>
+              </div>
+
+              <div>
+                <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block mb-1.5">
+                  {isVi ? 'Điểm số mới (Thang điểm 10)' : 'New Grade (Scale 10)'}
+                </label>
+                <input
+                  type="number"
+                  min="0"
+                  max="10"
+                  step="0.1"
+                  value={newAdjustedScore}
+                  onChange={(e) => setNewAdjustedScore(e.target.value)}
+                  className="w-full px-3.5 py-2 text-sm rounded-xl border border-input bg-background focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary font-semibold text-primary"
+                  placeholder="e.g. 8.5"
+                />
+              </div>
+
+              <div>
+                <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block mb-1.5">
+                  {isVi ? 'Lý do điều chỉnh (Bắt buộc theo quy chuẩn kiểm toán)' : 'Audit Reason Note (Mandatory)'}
+                </label>
+                <textarea
+                  rows={3}
+                  value={auditReasonNote}
+                  onChange={(e) => setAuditReasonNote(e.target.value)}
+                  placeholder={
+                    isVi
+                      ? 'Nhập lý do điều chỉnh điểm (ví dụ: Xem xét lại phần nói do tạp âm, cộng điểm chuyên cần, phúc khảo bài tập...)'
+                      : 'Enter audit note explaining the score change...'
+                  }
+                  className="w-full p-3 text-sm rounded-xl border border-input bg-background focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary"
+                />
+              </div>
+            </div>
+
+            <div className="flex items-center justify-end gap-3 px-6 py-4 border-t border-border bg-slate-50/50 dark:bg-slate-800/50">
+              <Button
+                variant="secondary"
+                onClick={() => setStudentToAdjustGrade(null)}
+              >
+                {isVi ? 'Hủy bỏ' : 'Cancel'}
+              </Button>
+              <Button
+                variant="primary"
+                onClick={handleSaveGradeAdjustment}
+                disabled={!auditReasonNote.trim()}
+              >
+                {isVi ? 'Lưu điều chỉnh điểm' : 'Save Grade Adjustment'}
+              </Button>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* 10. Modal: Chọn học viên đã có vào lớp (FE-87 / UC009) */}
+      {showSelectStudentsModal && currentClass && (
+        <SelectExistingStudentsModal
+          isOpen={showSelectStudentsModal}
+          onClose={() => setShowSelectStudentsModal(false)}
+          classId={currentClass.id}
+          classNameTitle={currentClass.name}
+          maxCapacity={maxCapacity}
+          enrolledCount={enrolledMembers.length}
+          enrolledStudentIds={enrolledMembers.map((m) => m.studentId)}
+          onSuccess={refreshMembers}
+        />
+      )}
+
+      {/* 11. Modal: Xác nhận xóa học viên khỏi lớp */}
+      <ConfirmModal
+        isOpen={Boolean(memberToRemove)}
+        title={isVi ? 'Xóa học viên khỏi lớp' : 'Remove Student from Class'}
+        message={
+          memberToRemove
+            ? isVi
+              ? `Xác nhận xóa học viên ${memberToRemove.name} khỏi lớp này?`
+              : `Confirm removing student ${memberToRemove.name} from this class?`
+            : ''
+        }
+        confirmText={isVi ? 'Xóa khỏi lớp' : 'Remove'}
+        cancelText={isVi ? 'Hủy bỏ' : 'Cancel'}
+        variant="danger"
+        isLoading={isRemovingMember}
+        onConfirm={executeRemoveMember}
+        onCancel={() => setMemberToRemove(null)}
+      />
+
+      {/* 12. Modal: Điều chuyển học viên sang lớp khác (FE-87 / FE-88 / UC009) */}
+      {studentToTransfer && currentClass && (
+        <TransferStudentModal
+          isOpen={Boolean(studentToTransfer)}
+          onClose={() => setStudentToTransfer(null)}
+          currentClassId={currentClass.id}
+          currentClassName={currentClass.name}
+          student={studentToTransfer}
+          onSuccess={refreshMembers}
+        />
       )}
     </div>
   );

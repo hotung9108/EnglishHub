@@ -40,7 +40,6 @@ test('pageTitle - getPageTitle resolves admin routes (static and parametric)', (
   assert.strictEqual(getPageTitle('/admin/students/303', 'vi'), 'Chi tiết học viên');
   assert.strictEqual(getPageTitle('/admin/reports', 'vi'), 'Báo cáo & Thống kê');
   assert.strictEqual(getPageTitle('/admin/audit/gradings', 'vi'), 'Nhật ký chấm điểm');
-  assert.strictEqual(getPageTitle('/admin/settings', 'vi'), 'Cài đặt hệ thống');
   assert.strictEqual(getPageTitle('/admin/profile', 'vi'), 'Hồ sơ cá nhân');
 });
 
@@ -77,7 +76,8 @@ test('pageTitle - getPageTitle resolves student routes with skill types', () => 
   assert.strictEqual(getPageTitle('/student/assignments/15', 'vi'), 'Luyện viết Writing');
   assert.strictEqual(getPageTitle('/student/feedback', 'vi'), 'Xem bài chữa & Feedback');
   assert.strictEqual(getPageTitle('/student/grades', 'vi'), 'Bảng điểm & Trạng thái');
-  assert.strictEqual(getPageTitle('/student/analytics', 'vi'), 'Phân tích năng lực 4KN');
+  assert.strictEqual(getPageTitle('/student/analytics', 'vi'), 'Phân tích học tập');
+  assert.strictEqual(getPageTitle('/student/analytics', 'en'), 'Learning Analytics');
   assert.strictEqual(getPageTitle('/student/settings', 'vi'), 'Cài đặt');
   assert.strictEqual(getPageTitle('/student/profile', 'vi'), 'Hồ sơ cá nhân');
 });

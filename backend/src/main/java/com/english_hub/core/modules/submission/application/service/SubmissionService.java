@@ -58,6 +58,7 @@ import java.util.stream.IntStream;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.context.ApplicationEventPublisher;
+import org.springframework.dao.PessimisticLockingFailureException;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -75,6 +76,7 @@ public class SubmissionService {
 	private static final String ASSIGNMENT_NOT_FOUND_MESSAGE = "Không tìm thấy bài tập.";
 	private static final String ASSIGNMENT_CLOSED_MESSAGE = "Bài tập đã đóng";
 	private static final String CANNOT_START_MESSAGE = "Không thể bắt đầu làm bài tập này lúc này.";
+	private static final String LOCK_TIMEOUT_MESSAGE = "Tài nguyên đang được cập nhật, vui lòng thử lại.";
 	private static final String SUBMISSION_DEADLINE_PASSED_MESSAGE =
 			"Không thể nộp phần làm bài này vì đã quá hạn nộp bài.";
 	private static final String SUBMISSION_NOT_FOUND_MESSAGE = "Không tìm thấy lượt làm bài.";
@@ -94,6 +96,9 @@ public class SubmissionService {
 	private static final String UNSUPPORTED_FILE_MESSAGE = "Định dạng file không được hỗ trợ.";
 	private static final String NOT_SUBMITTED_YET_MESSAGE = "Phần làm bài chưa được nộp.";
 	private static final Duration SUBMISSION_DOWNLOAD_TTL = Duration.ofMinutes(30);
+	public static final long MAX_SUBMISSION_FILE_SIZE_BYTES = 10L * 1024 * 1024;
+	private static final String FILE_SIZE_NON_POSITIVE_MESSAGE = "Dung lượng file phải lớn hơn 0 byte.";
+	private static final String FILE_SIZE_EXCEEDED_MESSAGE = "Dung lượng file vượt quá giới hạn tối đa cho phép (10MB).";
 
 	private final SubmissionRepository submissionRepository;
 	private final SubmissionModuleRepository submissionModuleRepository;
@@ -144,8 +149,7 @@ public class SubmissionService {
 		if (caller.role() != UserRole.STUDENT) {
 			throw ApiException.forbidden(FORBIDDEN_MESSAGE);
 		}
-		AssignmentWindow window = assignmentWindowRepository.findWindowById(assignmentId)
-				.orElseThrow(() -> ApiException.notFound(ASSIGNMENT_NOT_FOUND_MESSAGE));
+		AssignmentWindow window = findAssignmentWindowForStart(assignmentId);
 		if (window.deleted()) {
 			throw ApiException.notFound(ASSIGNMENT_NOT_FOUND_MESSAGE);
 		}
@@ -265,9 +269,6 @@ public class SubmissionService {
 		if (!submission.getStudentId().equals(caller.id())) {
 			throw ApiException.forbidden(FORBIDDEN_MESSAGE);
 		}
-		if (submissionModule.getStatus() != SubmissionStatus.IN_PROGRESS) {
-			throw ApiException.badRequest(ALREADY_SUBMITTED_MESSAGE);
-		}
 		if (submission.getStatus() != SubmissionStatus.IN_PROGRESS) {
 			throw ApiException.badRequest(ALREADY_FINISHED_MESSAGE);
 		}
@@ -343,6 +344,13 @@ public class SubmissionService {
 		String matchedKey = found == null
 				? null
 				: storageKey(submission.getId(), submissionModule.getId(), filename, found.extension());
+		if (found != null) {
+			Long actualSize = storageService.getObjectSize(matchedKey);
+			if (actualSize != null && actualSize > MAX_SUBMISSION_FILE_SIZE_BYTES) {
+				storageService.deleteObject(matchedKey);
+				throw ApiException.badRequest(FILE_SIZE_EXCEEDED_MESSAGE);
+			}
+		}
 		UploadStatus uploadStatus = found == null ? UploadStatus.UPLOADING : UploadStatus.READY;
 
 		Answer persisted = answerRepository.bulkCreate(
@@ -499,7 +507,7 @@ public class SubmissionService {
 		Submission submission = submissionRepository.findById(submissionModule.getSubmissionId())
 				.orElseThrow(() -> ApiException.notFound(MODULE_NOT_FOUND_MESSAGE));
 		verifyReadAccess(submission, caller);
-		if (!isSubmittedOrGraded(submissionModule.getStatus()) || !isSubmittedOrGraded(submission.getStatus())) {
+		if (!isSubmittedOrGraded(submissionModule.getStatus())) {
 			throw ApiException.badRequest(NOT_SUBMITTED_YET_MESSAGE);
 		}
 
@@ -670,36 +678,58 @@ public class SubmissionService {
 
 	@Transactional(readOnly = true)
 	public UploadUrlResult getAudioUploadUrl(long submissionModuleId, String mimeType) {
+		return getAudioUploadUrl(submissionModuleId, mimeType, null);
+	}
+
+	@Transactional(readOnly = true)
+	public UploadUrlResult getAudioUploadUrl(long submissionModuleId, String mimeType, Long fileSizeBytes) {
 		OwnedModuleContext context = requireEditableModule(submissionModuleId, AUDIO_UPLOAD_MESSAGE);
 		SubmissionModule submissionModule = context.submissionModule();
-		if (submissionModule.getStatus() != SubmissionStatus.IN_PROGRESS) {
-			throw ApiException.badRequest(AUDIO_UPLOAD_MESSAGE);
-		}
 		ModuleInfo moduleInfo = modulesOf(context.submission().getAssignmentId()).get(submissionModule.getModuleId());
 		if (moduleInfo == null
 				|| (moduleInfo.taskType() != ModuleTaskType.RECORDING && moduleInfo.skill() != ModuleSkill.SPEAKING)) {
 			throw ApiException.badRequest(AUDIO_UPLOAD_MESSAGE);
 		}
+		validateFileSizeBytes(fileSizeBytes);
 		String extension = audioExtensionOf(mimeType);
 		String storageKey = storageKey(context.submission().getId(), submissionModuleId, "audio", extension);
+		if (fileSizeBytes != null) {
+			return toUploadUrlResult(storageService.generatePresignedPutUrl(storageKey, mimeType, fileSizeBytes));
+		}
 		return toUploadUrlResult(storageService.generatePresignedPutUrl(storageKey, mimeType));
 	}
 
 	@Transactional(readOnly = true)
 	public UploadUrlResult getDocumentUploadUrl(long submissionModuleId, String mimeType) {
+		return getDocumentUploadUrl(submissionModuleId, mimeType, null);
+	}
+
+	@Transactional(readOnly = true)
+	public UploadUrlResult getDocumentUploadUrl(long submissionModuleId, String mimeType, Long fileSizeBytes) {
 		OwnedModuleContext context = requireEditableModule(submissionModuleId, DOCUMENT_UPLOAD_MESSAGE);
-		SubmissionModule submissionModule = context.submissionModule();
-		if (submissionModule.getStatus() != SubmissionStatus.IN_PROGRESS) {
-			throw ApiException.badRequest(DOCUMENT_UPLOAD_MESSAGE);
-		}
 		ModuleInfo moduleInfo = modulesOf(context.submission().getAssignmentId()).get(context.submissionModule().getModuleId());
 		/* REWRITE answers questions like QUIZ does, so a document upload is essay-only. */
 		if (moduleInfo == null || moduleInfo.taskType() != ModuleTaskType.ESSAY) {
 			throw ApiException.badRequest(DOCUMENT_UPLOAD_MESSAGE);
 		}
+		validateFileSizeBytes(fileSizeBytes);
 		String extension = documentExtensionOf(mimeType);
 		String storageKey = storageKey(context.submission().getId(), submissionModuleId, "essay", extension);
+		if (fileSizeBytes != null) {
+			return toUploadUrlResult(storageService.generatePresignedPutUrl(storageKey, mimeType, fileSizeBytes));
+		}
 		return toUploadUrlResult(storageService.generatePresignedPutUrl(storageKey, mimeType));
+	}
+
+	private void validateFileSizeBytes(Long fileSizeBytes) {
+		if (fileSizeBytes != null) {
+			if (fileSizeBytes <= 0) {
+				throw ApiException.badRequest(FILE_SIZE_NON_POSITIVE_MESSAGE);
+			}
+			if (fileSizeBytes > MAX_SUBMISSION_FILE_SIZE_BYTES) {
+				throw ApiException.badRequest(FILE_SIZE_EXCEEDED_MESSAGE);
+			}
+		}
 	}
 
 	private OwnedModuleContext requireOwnModule(long submissionModuleId) {
@@ -963,6 +993,15 @@ public class SubmissionService {
 				.map(byId -> byId.get(submissionModule.getModuleId()))
 				.map(ModuleInfo::orderIndex)
 				.orElse(Integer.MAX_VALUE));
+	}
+
+	private AssignmentWindow findAssignmentWindowForStart(long assignmentId) {
+		try {
+			return assignmentWindowRepository.findWindowByIdForUpdate(assignmentId)
+					.orElseThrow(() -> ApiException.notFound(ASSIGNMENT_NOT_FOUND_MESSAGE));
+		} catch (PessimisticLockingFailureException exception) {
+			throw ApiException.conflict(LOCK_TIMEOUT_MESSAGE);
+		}
 	}
 
 	private boolean isWithinWindow(AssignmentWindow window) {

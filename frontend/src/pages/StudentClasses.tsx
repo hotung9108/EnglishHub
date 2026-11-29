@@ -93,7 +93,7 @@ const StudentClasses: React.FC = () => {
 
             return {
               id: String(c.id),
-              code: c.name.includes('-') ? c.name.split(' ')[0] : `ENG-CLS-${c.id}`,
+              code: c.code || (c.name.includes('-') ? c.name.split(' ')[0] : `ENG-CLS-${c.id}`),
               name: c.name,
               instructorName: 'Giáo viên phụ trách',
               status: isCompleted ? 'completed' : 'active',
@@ -175,7 +175,7 @@ const StudentClasses: React.FC = () => {
     return (
       <div className="std-eco-container pb-48">
         <Skeleton height="36px" width="240px" borderRadius="8px" className="mb-24" />
-        <div className="grid grid-cols-4 gap-4 mb-6">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 mb-6">
           {[1, 2, 3, 4].map(i => (
             <Skeleton key={i} height="110px" borderRadius="12px" />
           ))}
@@ -213,7 +213,7 @@ const StudentClasses: React.FC = () => {
       )}
 
       {/* 2. Overview Metric Cards */}
-      <div className="grid grid-cols-4 gap-4 mb-6">
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 mb-6">
         <MetricCard
           title={isVi ? 'Tất cả lớp học' : 'All Classes'}
           value={counts.all}
@@ -288,17 +288,19 @@ const StudentClasses: React.FC = () => {
       {filteredClasses.length === 0 ? (
         <EmptyState
           icon={<BookOpen size={40} />}
-          title={classesList.length === 0 ? 'Bạn chưa tham gia lớp học nào' : 'Không tìm thấy lớp học phù hợp'}
+          title={classesList.length === 0 
+            ? (isVi ? 'Bạn chưa tham gia lớp học nào' : 'You have not joined any classes yet')
+            : (isVi ? 'Không tìm thấy lớp học phù hợp' : 'No matching classes found')}
           description={classesList.length === 0 
-            ? 'Khi bạn được ghi danh vào lớp học, thông tin lớp và bài tập sẽ xuất hiện tại đây.' 
-            : 'Hãy thử thay đổi trạng thái lọc hoặc từ khóa tìm kiếm.'}
+            ? (isVi ? 'Bạn chưa tham gia lớp học nào. Vui lòng liên hệ Quản trị viên để được phân lớp.' : 'You have not joined any classes yet. Please contact an Administrator to be enrolled.')
+            : (isVi ? 'Hãy thử thay đổi trạng thái lọc hoặc từ khóa tìm kiếm.' : 'Try changing your search term or filter status.')}
           action={classesList.length > 0 ? (
             <Button 
               variant="secondary"
               size="sm"
               onClick={() => { setSearchTerm(''); setFilter('all'); }}
             >
-              Đặt lại bộ lọc
+              {isVi ? 'Đặt lại bộ lọc' : 'Reset filters'}
             </Button>
           ) : undefined}
         />

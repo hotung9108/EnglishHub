@@ -32,13 +32,14 @@ import { assignmentService, type AssignmentDetail } from '../api/services/assign
 import { questionService, extractMcqOptions, extractShortAnswerText } from '../api/services/question.service';
 import { gradingService, type StudentGradingResult } from '../api/services/grading.service';
 import { useStudentAnswerAnnotations } from '../hooks/useStudentAnswerAnnotations';
-import { Button, MarkdownView } from '../components/common';
+import { Button, MarkdownView, useToast } from '../components/common';
 import {
   formatAnnotationBadgeLabel,
   normalizeAnnotationCategory,
   type StudentAnnotationCategory,
 } from '../utils/annotationCategory.utils';
 import { extractAnnotationSnippet, extractAnswerContentText, extractTranscriptText } from '../utils/annotationSnippet.utils';
+import { useStudentSubmissionPolling } from '../hooks/useStudentSubmissionPolling';
 import '../styles/student-result.css';
 
 interface DisplayAnnotation {
@@ -130,22 +131,15 @@ export const StudentSubmissionResult: React.FC = () => {
   const [questionFilter, setQuestionFilter] = useState<'all' | 'correct' | 'incorrect'>('all');
   const [isDownloadingDoc, setIsDownloadingDoc] = useState<boolean>(false);
   const [isDownloadingAudio, setIsDownloadingAudio] = useState<boolean>(false);
-  const [toastMessage, setToastMessage] = useState<string | null>(null);
-  const toastTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const toast = useToast();
 
-  const showToast = useCallback((msg: string) => {
+  const showToast = useCallback((msg: string, type: 'info' | 'error' | 'success' | 'warning' = 'info') => {
     if (!moduleLoaderMounted.current) return;
-    setToastMessage(msg);
-    if (toastTimeoutRef.current !== null) {
-      clearTimeout(toastTimeoutRef.current);
-    }
-    toastTimeoutRef.current = setTimeout(() => {
-      if (moduleLoaderMounted.current) {
-        setToastMessage(null);
-      }
-      toastTimeoutRef.current = null;
-    }, 3500);
-  }, []);
+    if (type === 'error') toast.error(msg);
+    else if (type === 'success') toast.success(msg);
+    else if (type === 'warning') toast.warning(msg);
+    else toast.info(msg);
+  }, [toast]);
   const [audioUrlOverride, setAudioUrlOverride] = useState<{ moduleId: number; answerId: number; url: string } | null>(null);
   const [audioErrorContext, setAudioErrorContext] = useState<{ moduleId: number; answerId: number } | null>(null);
   const [audioLoadingContext, setAudioLoadingContext] = useState<{ moduleId: number; answerId: number } | null>(null);
@@ -168,9 +162,6 @@ export const StudentSubmissionResult: React.FC = () => {
     moduleLoaderMounted.current = true;
     return () => {
       moduleLoaderMounted.current = false;
-      if (toastTimeoutRef.current !== null) {
-        clearTimeout(toastTimeoutRef.current);
-      }
     };
   }, []);
 
@@ -520,6 +511,14 @@ export const StudentSubmissionResult: React.FC = () => {
     return `${scoreVal}/${maxVal}`;
   }, [rawScore, maxScore]);
 
+  const normalizedScore10 = useMemo<string | null>(() => {
+    if (rawScore === null || maxScore === null || !Number.isFinite(rawScore) || !Number.isFinite(maxScore) || maxScore <= 0) {
+      return null;
+    }
+    const score10 = Math.min(10, Math.max(0, (rawScore / maxScore) * 10));
+    return score10.toFixed(1);
+  }, [rawScore, maxScore]);
+
   const isGraded = useMemo<boolean>(() => {
     if (submission?.status === 'GRADED') return true;
     if (activeSubModule?.status === 'GRADED') return true;
@@ -530,6 +529,34 @@ export const StudentSubmissionResult: React.FC = () => {
     if (rawScore != null) return true;
     return false;
   }, [submission, activeSubModule, moduleDetail, gradingResult, rawScore]);
+
+  const isAiFailed = useMemo<boolean>(() => {
+    return (
+      activeSubModule?.grading?.status === 'FAILED' ||
+      moduleDetail?.grading?.status === 'FAILED'
+    );
+  }, [activeSubModule, moduleDetail]);
+
+  // Issue #379: Polling callback to automatically refresh AI grading results without F5
+  const handleGradingCompleted = useCallback(async (freshSubmission: SubmissionDetail) => {
+    setSubmission(freshSubmission);
+    const targetModuleId = selectedModuleId || freshSubmission.modules?.[0]?.id;
+    if (targetModuleId) {
+      await loadModuleData(targetModuleId);
+    }
+    const hasFailed = freshSubmission.modules?.some((m) => m.grading?.status === 'FAILED');
+    if (hasFailed) {
+      showToast(isVi ? 'Không thể chấm điểm tự động. Giảng viên sẽ chấm bài thủ công.' : 'Automatic grading unavailable. The teacher will grade manually.');
+    } else {
+      showToast(isVi ? 'Đã có kết quả chấm điểm từ AI!' : 'AI grading results are ready!');
+    }
+  }, [selectedModuleId, loadModuleData, isVi, showToast]);
+
+  useStudentSubmissionPolling({
+    submissionId: submission?.id,
+    isGraded,
+    onGraded: handleGradingCompleted,
+  });
 
   // Annotations
   const filteredAnnotations = useMemo(() => {
@@ -565,7 +592,12 @@ export const StudentSubmissionResult: React.FC = () => {
       let shortAns = '';
 
       if (isMcq) {
-        mcq = extractMcqOptions(q.correctAnswer as Record<string, unknown> | null);
+        mcq = extractMcqOptions(
+          q.correctAnswer as Record<string, unknown> | null,
+          Array.isArray((q as unknown as { options?: unknown[] }).options)
+            ? (q as unknown as { options?: unknown[] }).options
+            : undefined
+        );
       } else {
         shortAns = extractShortAnswerText(q.correctAnswer as Record<string, unknown> | null);
       }
@@ -817,15 +849,15 @@ export const StudentSubmissionResult: React.FC = () => {
   const handleDownloadDoc = async () => {
     const moduleId = selectedModuleId || moduleDetail?.id;
     if (!moduleId) {
-      showToast(isVi ? 'Không tìm thấy thông tin bài nộp để tải.' : 'Submission module information not found.');
+      showToast(isVi ? 'Không tìm thấy thông tin bài nộp để tải.' : 'Submission module information not found.', 'error');
       return;
     }
-    showToast(isVi ? 'Đang tạo liên kết tải tài liệu...' : 'Preparing download...');
+    showToast(isVi ? 'Đang tạo liên kết tải tài liệu...' : 'Preparing download...', 'info');
     try {
       setIsDownloadingDoc(true);
       const res = await submissionService.getDocumentDownloadUrl(moduleId, 'download');
       if (!res?.downloadUrl) {
-        showToast(isVi ? 'Không tìm thấy liên kết tải tài liệu.' : 'Document download link not available.');
+        showToast(isVi ? 'Không tìm thấy liên kết tải tài liệu.' : 'Document download link not available.', 'error');
         return;
       }
       const link = document.createElement('a');
@@ -838,7 +870,7 @@ export const StudentSubmissionResult: React.FC = () => {
       link.click();
       document.body.removeChild(link);
     } catch {
-      showToast(isVi ? 'Không thể tải tệp bài làm. Vui lòng thử lại sau.' : 'Failed to download submission file. Please try again.');
+      showToast(isVi ? 'Không thể tải tệp bài làm. Vui lòng thử lại sau.' : 'Failed to download submission file. Please try again.', 'error');
     } finally {
       setIsDownloadingDoc(false);
     }
@@ -847,15 +879,15 @@ export const StudentSubmissionResult: React.FC = () => {
   const handleDownloadAudio = async () => {
     const moduleId = selectedModuleId || moduleDetail?.id;
     if (!moduleId) {
-      showToast(isVi ? 'Không tìm thấy thông tin bài nộp để tải.' : 'Submission module information not found.');
+      showToast(isVi ? 'Không tìm thấy thông tin bài nộp để tải.' : 'Submission module information not found.', 'error');
       return;
     }
-    showToast(isVi ? 'Đang tạo liên kết tải bản ghi âm...' : 'Preparing audio download...');
+    showToast(isVi ? 'Đang tạo liên kết tải bản ghi âm...' : 'Preparing audio download...', 'info');
     try {
       setIsDownloadingAudio(true);
       const res = await submissionService.getAudioDownloadUrl(moduleId, 'download');
       if (!res?.downloadUrl) {
-        showToast(isVi ? 'Không tìm thấy liên kết tải bản ghi âm.' : 'Audio download link not available.');
+        showToast(isVi ? 'Không tìm thấy liên kết tải bản ghi âm.' : 'Audio download link not available.', 'error');
         return;
       }
       const link = document.createElement('a');
@@ -868,7 +900,7 @@ export const StudentSubmissionResult: React.FC = () => {
       link.click();
       document.body.removeChild(link);
     } catch {
-      showToast(isVi ? 'Không thể tải bản ghi âm. Vui lòng thử lại sau.' : 'Failed to download audio recording. Please try again.');
+      showToast(isVi ? 'Không thể tải bản ghi âm. Vui lòng thử lại sau.' : 'Failed to download audio recording. Please try again.', 'error');
     } finally {
       setIsDownloadingAudio(false);
     }
@@ -984,13 +1016,6 @@ export const StudentSubmissionResult: React.FC = () => {
 
   return (
     <div className="student-result-page">
-      {/* Toast Alert */}
-      {toastMessage && (
-        <div className="result-toast">
-          <CheckCircle2 size={16} color="#4ade80" />
-          <span>{toastMessage}</span>
-        </div>
-      )}
       {/* 1. Breadcrumbs */}
       <div className="result-breadcrumbs">
         <button
@@ -1035,14 +1060,22 @@ export const StudentSubmissionResult: React.FC = () => {
 
       {/* Pending Grading Alert */}
       {!isGraded && !isLoading && (
-        <div className="result-alert-pending">
+        <div className={`result-alert-pending ${isAiFailed ? 'result-alert-failed' : ''}`}>
           <Clock size={32} className="result-pending-icon" />
           <div>
             <h3 className="result-pending-title">
-              {t('studentResult.statusPending')} ({submission?.status || 'SUBMITTED'})
+              {isAiFailed
+                ? (isVi ? 'Chờ giảng viên chấm thủ công' : 'Waiting for Teacher Manual Grading')
+                : `${t('studentResult.statusPending')} (${submission?.status || 'SUBMITTED'})`}
             </h3>
             <p className="result-pending-text">
-              Bài nộp của bạn đã được tiếp nhận thành công vào lúc {submission?.submittedAt ? new Date(submission.submittedAt).toLocaleString('vi-VN') : 'vừa xong'}. Điểm số và bài chữa chi tiết từ AI và Giảng viên sẽ xuất hiện tại đây ngay khi hoàn tất.
+              {isAiFailed
+                ? (isVi
+                    ? 'Hệ thống không thể tự động chấm bài thi này. Giảng viên phụ trách lớp sẽ chấm điểm và phản hồi trực tiếp cho bạn.'
+                    : 'Automatic grading is unavailable for this task. Your instructor will grade and provide feedback manually.')
+                : (isVi
+                    ? `Bài nộp của bạn đã được tiếp nhận thành công vào lúc ${submission?.submittedAt ? new Date(submission.submittedAt).toLocaleString('vi-VN') : 'vừa xong'}. Điểm số và bài chữa chi tiết từ AI và Giảng viên sẽ xuất hiện tại đây ngay khi hoàn tất.`
+                    : `Your submission was received at ${submission?.submittedAt ? new Date(submission.submittedAt).toLocaleString('en-US') : 'recently'}. Scores and detailed feedback will appear here once finalized.`)}
             </p>
           </div>
         </div>
@@ -1053,7 +1086,11 @@ export const StudentSubmissionResult: React.FC = () => {
         <div className="result-hero-left">
           <div className="result-badge-row">
             <span className="result-hero-tag">
-              {isGraded ? t('studentResult.statusGraded') : t('studentResult.statusAiGrading')}
+              {isGraded
+                ? t('studentResult.statusGraded')
+                : isAiFailed
+                ? (isVi ? 'Chấm thủ công' : 'Manual Grading')
+                : t('studentResult.statusAiGrading')}
             </span>
 
             {/* Attempt Switcher if multiple attempts exist */}
@@ -1091,7 +1128,12 @@ export const StudentSubmissionResult: React.FC = () => {
           {/* Main Score Capsule */}
           {displayScore !== null && (
             <div className="result-hero-score-box">
-              <span className="result-score-number">{displayScore}</span>
+              <span className="result-score-number" data-testid="normalized-score-10">
+                {normalizedScore10} <span className="result-score-scale">/ 10.0</span>
+              </span>
+              <span className="result-score-raw" data-testid="raw-score-detail">
+                ({isVi ? 'Điểm thô: ' : 'Raw score: '}{displayScore})
+              </span>
             </div>
           )}
 

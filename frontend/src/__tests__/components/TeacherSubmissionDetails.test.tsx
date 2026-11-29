@@ -14,12 +14,12 @@ import { answerAnnotationService, type GradingAnnotation } from '../../api/servi
 import { renderPage } from './renderPage';
 import { deferred } from '../deferred';
 
-const { buttonCallbacks } = vi.hoisted(() => ({ buttonCallbacks: new Map<string, () => void>() }));
+const { buttonCallbacks } = vi.hoisted(() => ({ buttonCallbacks: new Map<string, (e?: unknown) => unknown>() }));
 vi.mock('../../components/common/Button', async original => {
   const actual = await original<typeof import('../../components/common/Button')>();
   return { ...actual, Button: (props: ButtonProps) => {
     if (props.onClick) {
-      buttonCallbacks.set(props.className || String(props.children), () => props.onClick?.({} as MouseEvent<HTMLButtonElement>));
+      buttonCallbacks.set(props.className || String(props.children), (e?: unknown) => props.onClick?.((e ?? {}) as MouseEvent<HTMLButtonElement>));
     }
     return <actual.Button {...props} />;
   } };
@@ -134,7 +134,7 @@ async function renderSpeaking() {
 
 describe('TeacherSubmissionDetails', () => {
   it('shows English grading controls and attachment placeholders (not real downloads)', async () => {
-    vi.mocked(submissionService.getSubmission).mockResolvedValue({ ...submission, status: 'GRADED', submittedAt: null });
+    vi.mocked(submissionService.getSubmission).mockResolvedValue({ ...submission, status: 'SUBMITTED', submittedAt: null });
     vi.mocked(submissionService.getSubmissionModuleDetail).mockResolvedValue({ ...moduleDetail, answers: [
       { id: 60, questionId: 1, content: 'word '.repeat(250), docStorageKey: 'essay.pdf', docMimeType: 'application/pdf' },
 
@@ -688,9 +688,96 @@ it('refreshes speaking grading after the AI request completes', async () => {
   vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout'] });
   await act(async () => { fireEvent.click(screen.getByRole('button', { name: 'Chấm lại bằng AI' })); });
   await act(() => vi.advanceTimersByTimeAsync(3500));
-  expect(gradingService.getAiSuggestion).toHaveBeenCalledTimes(2);
+  expect(gradingService.getAiSuggestion).toHaveBeenCalledTimes(3);
   expect(screen.getByText('AI đã hoàn thành chấm điểm!')).toBeVisible();
   expect(screen.getByRole('button', { name: 'Chấm lại bằng AI' })).toBeEnabled();
+});
+
+it('polls multiple times until AI grading status transitions to AI_GRADED', async () => {
+  vi.mocked(submissionService.getSubmission).mockResolvedValue({ ...submission, modules: [{ ...submission.modules[0], skill: 'SPEAKING' }] });
+  await setup();
+  vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout'] });
+
+  let pollCount = 0;
+  vi.mocked(gradingService.getAiSuggestion).mockImplementation(async () => {
+    pollCount += 1;
+    if (pollCount === 1) {
+      // First poll: still analyzing
+      return { ...ai, status: 'PENDING', aiFeedback: null, suggestedScore: null };
+    }
+    // Second poll: completed
+    return { ...ai, status: 'AI_GRADED', aiFeedback: 'Excellent speaking test!', suggestedScore: 9.0 };
+  });
+
+  await act(async () => { fireEvent.click(screen.getByRole('button', { name: 'Chấm lại bằng AI' })); });
+
+  // First poll at 2500ms
+  await act(() => vi.advanceTimersByTimeAsync(2500));
+  expect(screen.queryByText('AI đã hoàn thành chấm điểm!')).not.toBeInTheDocument();
+  expect(screen.getByRole('button', { name: 'Đang chấm điểm...' })).toBeDisabled();
+
+  // Second poll at 5000ms
+  await act(() => vi.advanceTimersByTimeAsync(2500));
+  expect(screen.getByText('AI đã hoàn thành chấm điểm!')).toBeVisible();
+  expect(screen.getByRole('button', { name: 'Chấm lại bằng AI' })).toBeEnabled();
+});
+
+it('handles AI grading failure during polling', async () => {
+  vi.mocked(submissionService.getSubmission).mockResolvedValue({ ...submission, modules: [{ ...submission.modules[0], skill: 'SPEAKING' }] });
+  await setup();
+  vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout'] });
+
+  vi.mocked(gradingService.getAiSuggestion).mockResolvedValue({
+    ...ai,
+    status: 'FAILED',
+    fallbackMessage: '',
+  });
+
+  await act(async () => { fireEvent.click(screen.getByRole('button', { name: 'Chấm lại bằng AI' })); });
+  await act(() => vi.advanceTimersByTimeAsync(2500));
+
+  expect(screen.getByText('AI chấm điểm không thành công. Giáo viên có thể chấm thủ công.')).toBeVisible();
+  expect(screen.getByRole('button', { name: 'Chấm lại bằng AI' })).toBeEnabled();
+});
+
+it('handles AI grading polling timeout and error retry', async () => {
+  vi.mocked(submissionService.getSubmission).mockResolvedValue({ ...submission, modules: [{ ...submission.modules[0], skill: 'SPEAKING' }] });
+  await setup();
+  vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout'] });
+
+  // Always return PENDING to test max attempts timeout
+  vi.mocked(gradingService.getAiSuggestion).mockResolvedValue({
+    ...ai,
+    status: 'PENDING',
+    aiFeedback: null,
+  });
+
+  await act(async () => { fireEvent.click(screen.getByRole('button', { name: 'Chấm lại bằng AI' })); });
+
+  // Advance through 24 attempts (24 * 2500 = 60000ms)
+  for (let i = 0; i < 24; i++) {
+    await act(() => vi.advanceTimersByTimeAsync(2500));
+  }
+
+  expect(screen.getByText('Quá trình phân tích AI đang mất nhiều thời gian hơn dự kiến. Vui lòng kiểm tra lại sau giây lát.')).toBeVisible();
+  expect(screen.getByRole('button', { name: /Chấm.*bằng AI/ })).toBeEnabled();
+});
+
+it('retries on polling error and eventually reports error if max attempts reached', async () => {
+  vi.mocked(submissionService.getSubmission).mockResolvedValue({ ...submission, modules: [{ ...submission.modules[0], skill: 'SPEAKING' }] });
+  await setup();
+  vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout'] });
+
+  vi.mocked(gradingService.getAiSuggestion).mockRejectedValue(new Error('Network drop'));
+
+  await act(async () => { fireEvent.click(screen.getByRole('button', { name: 'Chấm lại bằng AI' })); });
+
+  for (let i = 0; i < 24; i++) {
+    await act(() => vi.advanceTimersByTimeAsync(2500));
+  }
+
+  expect(screen.getByText('Lỗi khi kiểm tra kết quả AI. Vui lòng thử lại.')).toBeVisible();
+  expect(screen.getByRole('button', { name: /Chấm.*bằng AI/ })).toBeEnabled();
 });
 it.each(['assigned', 'fallback', 'error', 'route', 'route-error'] as const)('resolves student identity from %s', async mode => {
   if (mode === 'error' || mode === 'route-error') vi.mocked(classService.list).mockRejectedValue(new Error('Offline'));
@@ -1610,9 +1697,11 @@ it('R3 Delete refuses an id no longer in the current list', async () => {
   await remediationSetup();
   vi.mocked(answerAnnotationService.deleteAnnotation).mockResolvedValue({ message: 'Deleted' });
   const remove = buttonCallbacks.get('tsd-btn-delete-ann')!;
-  await act(async () => { remove(); });
-  expect(screen.queryByText('Answer note 60')).not.toBeInTheDocument();
-  await act(async () => { remove(); });
+  await act(async () => { await remove(); });
+  await waitFor(() => {
+    expect(screen.queryByText('Answer note 60')).not.toBeInTheDocument();
+  }, { timeout: 4000 });
+  await act(async () => { await remove(); });
   expect(answerAnnotationService.deleteAnnotation).toHaveBeenCalledTimes(1);
 });
 
@@ -1841,5 +1930,166 @@ it('supports Save and Grade Next to transition to the next unfinished module', a
   expect(gradingService.submitGrade).toHaveBeenCalledWith(80, expect.objectContaining({
     finalScore: 7,
   }));
+});
+
+describe('UC030 / AD30 - Grade Adjustment Audit Reason Modal', () => {
+  beforeEach(() => {
+    vi.mocked(gradingService.getBySubmissionModuleId).mockResolvedValue({
+      id: 80,
+      method: 'TEACHER_MANUAL',
+      status: 'COMPLETED',
+      finalScore: 7,
+    });
+  });
+
+  it('requires audit reason modal when changing score of an already-graded submission (existingFinalScore !== scoreNum)', async () => {
+    const { user, score } = await setup();
+    expect(score).toHaveValue(7);
+
+    // Teacher changes score from 7.0 to 8.5
+    fireEvent.change(score, { target: { value: '8.5' } });
+
+    // Click "Lưu & Gửi điểm cho học sinh"
+    await user.click(screen.getByRole('button', { name: 'Lưu & Gửi điểm cho học sinh' }));
+
+    // Verify Audit Reason modal is opened
+    expect(await screen.findByText('Lý do điều chỉnh điểm số')).toBeVisible();
+    expect(
+      screen.getByText(
+        'Bài nộp này đã có điểm trước đó (7 điểm). Bạn đang điều chỉnh thành 8.5 điểm. Vui lòng cung cấp lý do điều chỉnh để lưu vào lịch sử kiểm toán.'
+      )
+    ).toBeVisible();
+  });
+
+  it('disables "Xác nhận & Cập nhật điểm" button when reason is empty or < 3 chars, and enables when valid', async () => {
+    const { user, score } = await setup();
+    fireEvent.change(score, { target: { value: '8.5' } });
+    await user.click(screen.getByRole('button', { name: 'Lưu & Gửi điểm cho học sinh' }));
+
+    await screen.findByText('Lý do điều chỉnh điểm số');
+    const confirmBtn = screen.getByRole('button', { name: 'Xác nhận & Cập nhật điểm' });
+    expect(confirmBtn).toBeDisabled();
+
+    const textarea = screen.getByPlaceholderText(
+      'Nhập lý do thay đổi điểm (ví dụ: Chấm lại theo phúc khảo, cộng điểm chuyên cần, điều chỉnh theo rubric...)'
+    );
+
+    // Type less than 3 chars
+    await user.type(textarea, 'OK');
+    expect(confirmBtn).toBeDisabled();
+
+    // Type valid reason
+    await user.clear(textarea);
+    await user.type(textarea, 'Chấm lại theo đơn phúc khảo');
+    expect(confirmBtn).not.toBeDisabled();
+  });
+
+  it('submits grade with full note field and closes modal upon valid confirmation', async () => {
+    const { user, score } = await setup();
+    fireEvent.change(score, { target: { value: '8.5' } });
+    await user.click(screen.getByRole('button', { name: 'Lưu & Gửi điểm cho học sinh' }));
+
+    await screen.findByText('Lý do điều chỉnh điểm số');
+    const textarea = screen.getByPlaceholderText(
+      'Nhập lý do thay đổi điểm (ví dụ: Chấm lại theo phúc khảo, cộng điểm chuyên cần, điều chỉnh theo rubric...)'
+    );
+    await user.type(textarea, 'Chấm lại sau phúc khảo của học viên');
+
+    const confirmBtn = screen.getByRole('button', { name: 'Xác nhận & Cập nhật điểm' });
+    await user.click(confirmBtn);
+
+    await waitFor(() => {
+      expect(gradingService.submitGrade).toHaveBeenCalledWith(80, {
+        finalScore: 8.5,
+        finalFeedback: expect.any(String),
+        note: 'Chấm lại sau phúc khảo của học viên',
+      });
+    });
+
+    expect(screen.queryByText('Lý do điều chỉnh điểm số')).not.toBeInTheDocument();
+  });
+
+  it('does not require audit modal when saving the same score without changes', async () => {
+    const { user, score } = await setup();
+    expect(score).toHaveValue(7);
+
+    // Click "Lưu & Gửi điểm cho học sinh" without changing score
+    await user.click(screen.getByRole('button', { name: 'Lưu & Gửi điểm cho học sinh' }));
+
+    // Audit modal must NOT appear
+    expect(screen.queryByText('Lý do điều chỉnh điểm số')).not.toBeInTheDocument();
+    expect(gradingService.submitGrade).toHaveBeenCalledWith(80, {
+      finalScore: 7,
+      finalFeedback: expect.any(String),
+      note: undefined,
+    });
+  });
+
+  it('cancels grade adjustment without submitting when clicking "Hủy bỏ"', async () => {
+    const { user, score } = await setup();
+    fireEvent.change(score, { target: { value: '8.5' } });
+    await user.click(screen.getByRole('button', { name: 'Lưu & Gửi điểm cho học sinh' }));
+
+    await screen.findByText('Lý do điều chỉnh điểm số');
+    const cancelBtn = screen.getByRole('button', { name: 'Hủy bỏ' });
+    await user.click(cancelBtn);
+
+    expect(screen.queryByText('Lý do điều chỉnh điểm số')).not.toBeInTheDocument();
+    expect(gradingService.submitGrade).not.toHaveBeenCalled();
+  });
+
+  it('closes modal when clicking the X close button without submitting', async () => {
+    const { user, score } = await setup();
+    fireEvent.change(score, { target: { value: '8.5' } });
+    await user.click(screen.getByRole('button', { name: 'Lưu & Gửi điểm cho học sinh' }));
+
+    await screen.findByText('Lý do điều chỉnh điểm số');
+    const closeBtn = screen.getByRole('button', { name: 'Đóng modal điều chỉnh điểm' });
+    await user.click(closeBtn);
+
+    expect(screen.queryByText('Lý do điều chỉnh điểm số')).not.toBeInTheDocument();
+    expect(gradingService.submitGrade).not.toHaveBeenCalled();
+  });
+
+  it('handles English audit modal flow with validation and submission', async () => {
+    renderPage(<TeacherSubmissionDetails />, '/teacher/assignments/:id/submissions/:studentId', '/teacher/assignments/12/submissions/5', undefined, 'en');
+    const score = await screen.findByRole('spinbutton');
+    const user = userEvent.setup();
+
+    fireEvent.change(score, { target: { value: '9.0' } });
+    await user.click(screen.getByRole('button', { name: 'Save & Send score' }));
+
+    expect(await screen.findByText('Grade Adjustment Audit Reason')).toBeVisible();
+    expect(screen.getByText('Audit Reason Note (Mandatory)')).toBeVisible();
+
+    const textarea = screen.getByPlaceholderText('Enter audit note explaining the score change...');
+    await user.type(textarea, 'English remark for audit');
+
+    const confirmBtn = screen.getByRole('button', { name: 'Confirm & Update Grade' });
+    await user.click(confirmBtn);
+
+    await waitFor(() => {
+      expect(gradingService.submitGrade).toHaveBeenCalledWith(80, expect.objectContaining({
+        finalScore: 9.0,
+        note: 'English remark for audit',
+      }));
+    });
+  });
+
+  it('FE-94: renders student writing answer formatted with bold, italic, and underline markdown', async () => {
+    vi.mocked(submissionService.getSubmissionModuleDetail).mockResolvedValueOnce({
+      ...moduleDetail,
+      answers: [{ id: 60, questionId: 1, content: { text: '**Daily** *English* <u>practice</u>' } }]
+    });
+
+    renderPage(<TeacherSubmissionDetails />, '/teacher/assignments/:id/submissions/:studentId', '/teacher/assignments/12/submissions/5');
+
+    const strongEl = await screen.findByText('Daily');
+    expect(strongEl.tagName).toBe('STRONG');
+    const emEl = screen.getByText('English');
+    expect(emEl.tagName).toBe('EM');
+    const uEl = screen.getByText('practice');
+    expect(uEl.tagName).toBe('U');
+  });
 });
 

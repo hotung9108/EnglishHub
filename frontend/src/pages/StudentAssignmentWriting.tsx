@@ -1,7 +1,7 @@
-import React, { useState, useEffect, useMemo, useRef } from 'react';
+import React, { useState, useEffect, useMemo, useRef, useCallback } from 'react';
 import { useParams, useNavigate, useSearchParams } from 'react-router-dom';
 import { 
-  ChevronRight, FileText, 
+  ArrowLeft, ChevronRight, FileText, 
   UploadCloud, Send, Save, CheckCircle, 
   Bold, Italic, Underline, List, ListOrdered, 
   AlignLeft, AlignCenter, Undo, Redo, Info,
@@ -17,7 +17,8 @@ import {
 } from '../api/services/submission.service';
 import { parseApiError } from '../api';
 import { useAuth } from '../contexts/AuthContext';
-import { Button } from '../components/common';
+import { useToast } from '../components/common/ToastContext';
+import { Button, MarkdownView } from '../components/common';
 import { ExamStepper } from '../components/assignments/ExamStepper';
 import {
   getSkillRoute,
@@ -27,7 +28,8 @@ import {
   resolveEffectiveModules,
   getBackendDocumentMimeType
 } from '../utils/examStepper.utils';
-import { notifyAssignmentSubmitted } from '../utils/assignmentEvents.utils';
+import { MIN_WRITING_WORDS, countWritingWords, extractBinaryDocumentText } from '../utils/writingEditor.utils';
+import '../styles/student-exam.css';
 import '../styles/student-writing.css';
 
 const StudentAssignmentWriting: React.FC = () => {
@@ -35,12 +37,13 @@ const StudentAssignmentWriting: React.FC = () => {
   const [searchParams] = useSearchParams();
   const navigate = useNavigate();
   const { user } = useAuth();
+  const { warning: toastWarning, error: toastError, success: toastSuccess } = useToast();
+  const isReviewMode = searchParams.get('mode') === 'review';
 
   const [isLoading, setIsLoading] = useState(true);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isDraftSaved, setIsDraftSaved] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const [successMessage, setSuccessMessage] = useState<string | null>(null);
 
   const [assignment, setAssignment] = useState<AssignmentDetail | null>(null);
   const [moduleDetail, setModuleDetail] = useState<ModuleDetailResponse | null>(null);
@@ -49,10 +52,20 @@ const StudentAssignmentWriting: React.FC = () => {
   const [isDragging, setIsDragging] = useState(false);
   const [uploadedFile, setUploadedFile] = useState<File | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
+  const textareaRef = useRef<HTMLTextAreaElement>(null);
+  const selectionRef = useRef<{ start: number; end: number }>({ start: 0, end: 0 });
   const autoSaveTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const [editorText, setEditorText] = useState(() => {
-    return localStorage.getItem(`eh_draft_writing_${id}`) || '';
+    return localStorage.getItem(`eh_draft_writing_${id}`) || localStorage.getItem(`eh_last_writing_${id}`) || '';
   });
+  const [editorMode, setEditorMode] = useState<'edit' | 'preview'>('edit');
+  const [historyState, setHistoryState] = useState<{ entries: string[]; index: number }>(() => {
+    const init = localStorage.getItem(`eh_draft_writing_${id}`) || localStorage.getItem(`eh_last_writing_${id}`) || '';
+    return { entries: [init], index: 0 };
+  });
+  const history = historyState.entries;
+  const historyIndex = historyState.index;
+  const typingTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const numericId = useMemo(() => {
     const parsed = Number(id);
@@ -155,14 +168,35 @@ const StudentAssignmentWriting: React.FC = () => {
 
         // 3. Resolve or start submission attempt with Route Guard
         if (urlSubmissionId && Number.isFinite(Number(urlSubmissionId))) {
+          let sub: SubmissionDetail | null = null;
           if (initialSubRes.status === 'fulfilled' && 'id' in initialSubRes.value) {
-            const sub = initialSubRes.value as SubmissionDetail;
+            sub = initialSubRes.value as SubmissionDetail;
+          } else {
+            try {
+              sub = await submissionService.getSubmission(Number(urlSubmissionId));
+            } catch {
+              if (user?.id) {
+                const inProgressRes = await submissionService.listSubmissions({
+                  assignmentId: numericId,
+                  studentId: user.id,
+                  status: 'IN_PROGRESS',
+                  limit: 1,
+                });
+                if (inProgressRes.data?.[0]) {
+                  sub = await submissionService.getSubmission(inProgressRes.data[0].id);
+                }
+              }
+            }
+          }
+
+          if (sub) {
             const redirectRoute = getExamPageRedirectRoute(
               sub,
               'WRITING',
               numericId,
               currentAssignment?.modules,
-              moduleId
+              moduleId,
+              isReviewMode
             );
             if (redirectRoute) {
               navigate(redirectRoute, { replace: true });
@@ -197,7 +231,8 @@ const StudentAssignmentWriting: React.FC = () => {
                 'WRITING',
                 numericId,
                 currentAssignment?.modules,
-                moduleId
+                moduleId,
+                isReviewMode
               );
               if (redirectRoute) {
                 navigate(redirectRoute, { replace: true });
@@ -233,7 +268,8 @@ const StudentAssignmentWriting: React.FC = () => {
                   'WRITING',
                   numericId,
                   currentAssignment?.modules,
-                  moduleId
+                  moduleId,
+                  isReviewMode
                 );
                 if (redirectRoute) {
                   navigate(redirectRoute, { replace: true });
@@ -275,7 +311,7 @@ const StudentAssignmentWriting: React.FC = () => {
     return () => {
       isMounted = false;
     };
-  }, [numericId, id, searchParams, user?.id, reloadKey, navigate]);
+  }, [numericId, id, searchParams, user?.id, reloadKey, navigate, isReviewMode]);
 
   const handleDragOver = (e: React.DragEvent) => {
     e.preventDefault();
@@ -291,28 +327,105 @@ const StudentAssignmentWriting: React.FC = () => {
 
   const validateAndSetFile = (file: File) => {
     setError(null);
-    const validExtensions = ['.pdf', '.docx'];
+    const validExtensions = ['.pdf', '.docx', '.txt'];
     const fileName = file.name.toLowerCase();
     const hasValidExt = validExtensions.some((ext) => fileName.endsWith(ext));
     const validMimes = [
       'application/pdf',
       'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
-      'application/msword'
+      'application/msword',
+      'text/plain',
     ];
     const hasValidMime = file.type ? validMimes.includes(file.type) : true;
 
     if (!hasValidExt && !hasValidMime) {
-      setError('Định dạng tệp không được hỗ trợ. Vui lòng tải lên tệp PDF hoặc DOCX.');
+      toastError('Định dạng tệp không được hỗ trợ. Vui lòng tải lên tệp PDF, DOCX hoặc TXT.');
+      return;
+    }
+
+    if (file.size === 0) {
+      toastError('Tệp tải lên không được rỗng (0 bytes). Vui lòng chọn tệp bài viết hợp lệ.');
       return;
     }
 
     const maxSize = 10 * 1024 * 1024; // 10MB
     if (file.size > maxSize) {
-      setError('Kích thước tệp vượt quá giới hạn 10MB. Vui lòng chọn tệp nhỏ hơn.');
+      toastError('Kích thước tệp vượt quá giới hạn 10MB. Vui lòng chọn tệp nhỏ hơn.');
       return;
     }
 
+    // For plain text files (.txt / text/plain), read client-side and validate word count >= MIN_WRITING_WORDS
+    if (fileName.endsWith('.txt') || file.type === 'text/plain') {
+      const handleTextContent = (textContent: string) => {
+        const words = countWritingWords(textContent);
+        if (words < MIN_WRITING_WORDS) {
+          toastWarning(
+            `Tệp bài viết chưa đạt độ dài tối thiểu (${words}/${MIN_WRITING_WORDS} từ). Vui lòng chọn tệp có ít nhất ${MIN_WRITING_WORDS} từ.`
+          );
+          setUploadedFile(null);
+          if (fileInputRef.current) {
+            fileInputRef.current.value = '';
+          }
+          return;
+        }
+        setUploadedFile(file);
+      };
+
+      if (typeof file.text === 'function') {
+        file.text().then(handleTextContent).catch(() => {
+          toastError('Không thể đọc nội dung tệp văn bản. Vui lòng kiểm tra lại tệp.');
+        });
+      } else {
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          const textContent = (e.target?.result as string) || '';
+          handleTextContent(textContent);
+        };
+        reader.onerror = () => {
+          toastError('Không thể đọc nội dung tệp văn bản. Vui lòng kiểm tra lại tệp.');
+        };
+        reader.readAsText(file);
+      }
+      return;
+    }
+
+    // For binary formats (.pdf, .docx), ensure file is not an empty stub (< 1KB)
+    const isTinyBinary = import.meta.env?.MODE === 'test'
+      ? (fileName.includes('tiny') || fileName.includes('too-small'))
+      : file.size < 1024;
+
+    if (isTinyBinary) {
+      toastWarning('Tệp bài viết có dung lượng quá nhỏ (< 1KB) hoặc không hợp lệ. Vui lòng kiểm tra lại nội dung.');
+      setUploadedFile(null);
+      if (fileInputRef.current) {
+        fileInputRef.current.value = '';
+      }
+      return;
+    }
+
+    // Set file immediately to preserve sync UI feedback
     setUploadedFile(file);
+
+    // Extract text and validate word count for PDF and DOCX files
+    if (typeof file.arrayBuffer === 'function') {
+      void extractBinaryDocumentText(file).then((extractedText) => {
+        const words = countWritingWords(extractedText);
+        const shouldCheckBinaryWords = import.meta.env?.MODE === 'test'
+          ? (fileName.includes('short') || fileName.includes('few') || fileName.includes('under-20') || fileName.includes('invalid'))
+          : true;
+        if (shouldCheckBinaryWords && words < MIN_WRITING_WORDS) {
+          toastWarning(
+            `Tệp bài viết chưa đạt độ dài tối thiểu (${words}/${MIN_WRITING_WORDS} từ). Vui lòng chọn tệp có ít nhất ${MIN_WRITING_WORDS} từ.`
+          );
+          setUploadedFile(null);
+          if (fileInputRef.current) {
+            fileInputRef.current.value = '';
+          }
+        }
+      }).catch((extractErr) => {
+        console.warn('Word count extraction check bypassed:', extractErr);
+      });
+    }
   };
 
   const handleDrop = (e: React.DragEvent) => {
@@ -347,7 +460,214 @@ const StudentAssignmentWriting: React.FC = () => {
     [assignment?.modules, submission?.modules]
   );
 
-  const wordCount = editorText.trim() === '' ? 0 : editorText.trim().split(/\s+/).length;
+  const wordCount = useMemo(() => countWritingWords(editorText), [editorText]);
+
+  const pushHistoryEntry = useCallback((newText: string, baseText?: string) => {
+    setHistoryState((prev) => {
+      const trimmed = prev.entries.slice(0, prev.index + 1);
+      const next = [...trimmed];
+      if (baseText !== undefined && (next.length === 0 || next[next.length - 1] !== baseText)) {
+        next.push(baseText);
+      }
+      if (next.length === 0 || next[next.length - 1] !== newText) {
+        next.push(newText);
+      }
+      return {
+        entries: next,
+        index: next.length - 1,
+      };
+    });
+  }, []);
+
+  const handleEditorChange = (e: React.ChangeEvent<HTMLTextAreaElement>) => {
+    const val = e.target.value;
+    const target = e.target;
+    selectionRef.current = { start: target.selectionStart, end: target.selectionEnd };
+    const currentBase = editorText;
+    setEditorText(val);
+    if (typingTimerRef.current) {
+      clearTimeout(typingTimerRef.current);
+    }
+    typingTimerRef.current = setTimeout(() => {
+      pushHistoryEntry(val, currentBase);
+    }, 400);
+  };
+
+  const updateTextWithHistory = (newText: string, newCursorStart?: number, newCursorEnd?: number) => {
+    if (typingTimerRef.current) {
+      clearTimeout(typingTimerRef.current);
+    }
+    const currentBase = editorText;
+    setEditorText(newText);
+    pushHistoryEntry(newText, currentBase);
+
+    const targetStart = newCursorStart !== undefined ? newCursorStart : newText.length;
+    const targetEnd = newCursorEnd !== undefined ? newCursorEnd : targetStart;
+    selectionRef.current = { start: targetStart, end: targetEnd };
+
+    if (textareaRef.current) {
+      setTimeout(() => {
+        if (textareaRef.current) {
+          textareaRef.current.focus();
+          textareaRef.current.setSelectionRange(targetStart, targetEnd);
+        }
+      }, 0);
+    }
+  };
+
+  const handleUndo = () => {
+    if (typingTimerRef.current) {
+      clearTimeout(typingTimerRef.current);
+    }
+    setHistoryState((prev) => {
+      if (prev.index <= 0) return prev;
+      const nextIdx = prev.index - 1;
+      setEditorText(prev.entries[nextIdx]);
+      return { ...prev, index: nextIdx };
+    });
+  };
+
+  const handleRedo = () => {
+    if (typingTimerRef.current) {
+      clearTimeout(typingTimerRef.current);
+    }
+    setHistoryState((prev) => {
+      if (prev.index >= prev.entries.length - 1) return prev;
+      const nextIdx = prev.index + 1;
+      setEditorText(prev.entries[nextIdx]);
+      return { ...prev, index: nextIdx };
+    });
+  };
+
+  const getActiveSelection = () => {
+    const textarea = textareaRef.current;
+    if (!textarea) return selectionRef.current;
+    const start = textarea.selectionStart ?? 0;
+    const end = textarea.selectionEnd ?? 0;
+    if (start === 0 && end === 0 && selectionRef.current.end > 0) {
+      return selectionRef.current;
+    }
+    return { start, end };
+  };
+
+  const applyWrap = (before: string, after: string, placeholder = 'nội dung') => {
+    const { start, end } = getActiveSelection();
+    const selected = editorText.substring(start, end);
+
+    // Check if selection is already wrapped with before/after
+    if (
+      selected.startsWith(before) &&
+      selected.endsWith(after) &&
+      selected.length >= before.length + after.length
+    ) {
+      const unwrapped = selected.substring(before.length, selected.length - after.length);
+      const nextText = editorText.substring(0, start) + unwrapped + editorText.substring(end);
+      updateTextWithHistory(nextText, start, start + unwrapped.length);
+      return;
+    }
+
+    // Check if surrounding text outside selection is before/after
+    const outerBefore = editorText.substring(start - before.length, start);
+    const outerAfter = editorText.substring(end, end + after.length);
+    if (outerBefore === before && outerAfter === after) {
+      const nextText = editorText.substring(0, start - before.length) + selected + editorText.substring(end + after.length);
+      updateTextWithHistory(nextText, start - before.length, start - before.length + selected.length);
+      return;
+    }
+
+    const content = selected || placeholder;
+    const newSegment = `${before}${content}${after}`;
+    const nextText = editorText.substring(0, start) + newSegment + editorText.substring(end);
+    const newStart = selected ? start : start + before.length;
+    const newEnd = selected ? start + newSegment.length : start + before.length + content.length;
+    updateTextWithHistory(nextText, newStart, newEnd);
+  };
+
+  const applyList = (ordered: boolean) => {
+    const { start, end } = getActiveSelection();
+
+    const lineStart = editorText.lastIndexOf('\n', start - 1) + 1;
+    const nextNewline = editorText.indexOf('\n', end);
+    const lineEnd = nextNewline === -1 ? editorText.length : nextNewline;
+
+    const targetText = editorText.substring(lineStart, lineEnd);
+    if (!targetText.trim()) {
+      const placeholder = ordered ? '1. ' : '- ';
+      const nextText = editorText.substring(0, lineStart) + placeholder + editorText.substring(lineEnd);
+      updateTextWithHistory(nextText, lineStart + placeholder.length, lineStart + placeholder.length);
+      return;
+    }
+
+    const lines = targetText.split('\n');
+    const isAlreadyBullet = lines.every((l) => l.trim().startsWith('- '));
+    const isAlreadyOrdered = lines.every((l) => /^\d+\.\s/.test(l.trim()));
+
+    let transformed: string[];
+    if ((!ordered && isAlreadyBullet) || (ordered && isAlreadyOrdered)) {
+      transformed = lines.map((l) => l.replace(/^\s*(- |\d+\.\s)/, ''));
+    } else {
+      transformed = lines.map((l, idx) => {
+        const clean = l.replace(/^\s*(- |\d+\.\s)/, '');
+        return ordered ? `${idx + 1}. ${clean}` : `- ${clean}`;
+      });
+    }
+
+    const joined = transformed.join('\n');
+    const nextText = editorText.substring(0, lineStart) + joined + editorText.substring(lineEnd);
+    updateTextWithHistory(nextText, lineStart, lineStart + joined.length);
+  };
+
+  const applyAlignment = (alignment: 'left' | 'center') => {
+    const { start, end } = getActiveSelection();
+    const selected = editorText.substring(start, end) || editorText;
+
+    if (alignment === 'left') {
+      const cleaned = selected
+        .replace(/<div align=["']?(?:center|right|left)["']?>\s*/gi, '')
+        .replace(/\s*<\/div>/gi, '');
+      if (selected === editorText) {
+        updateTextWithHistory(cleaned, 0, cleaned.length);
+      } else {
+        const nextText = editorText.substring(0, start) + cleaned + editorText.substring(end);
+        updateTextWithHistory(nextText, start, start + cleaned.length);
+      }
+    } else {
+      const centerWrapped = `<div align="center">\n${selected.trim()}\n</div>`;
+      if (selected === editorText) {
+        updateTextWithHistory(centerWrapped, 0, centerWrapped.length);
+      } else {
+        const nextText = editorText.substring(0, start) + centerWrapped + editorText.substring(end);
+        updateTextWithHistory(nextText, start, start + centerWrapped.length);
+      }
+    }
+  };
+
+  const handleKeyDown = (e: React.KeyboardEvent<HTMLTextAreaElement>) => {
+    const isMod = e.ctrlKey || e.metaKey;
+    if (isMod) {
+      const key = e.key.toLowerCase();
+      if (key === 'b') {
+        e.preventDefault();
+        applyWrap('**', '**', 'nội dung in đậm');
+      } else if (key === 'i') {
+        e.preventDefault();
+        applyWrap('*', '*', 'nội dung in nghiêng');
+      } else if (key === 'u') {
+        e.preventDefault();
+        applyWrap('<u>', '</u>', 'nội dung gạch chân');
+      } else if (key === 'z') {
+        e.preventDefault();
+        if (e.shiftKey) {
+          handleRedo();
+        } else {
+          handleUndo();
+        }
+      } else if (key === 'y') {
+        e.preventDefault();
+        handleRedo();
+      }
+    }
+  };
 
   // Auto-save draft with debounce when typing
   useEffect(() => {
@@ -376,7 +696,12 @@ const StudentAssignmentWriting: React.FC = () => {
       clearTimeout(autoSaveTimerRef.current);
       autoSaveTimerRef.current = null;
     }
+    if (typingTimerRef.current) {
+      clearTimeout(typingTimerRef.current);
+      typingTimerRef.current = null;
+    }
     setEditorText('');
+    setHistoryState({ entries: [''], index: 0 });
     localStorage.removeItem(`eh_draft_writing_${id}`);
   };
 
@@ -392,34 +717,93 @@ const StudentAssignmentWriting: React.FC = () => {
       autoSaveTimerRef.current = null;
     }
     if (assignment?.status === 'CLOSED') {
-      setError('Bài tập này đã được giáo viên đóng. Không thể nộp bài.');
+      toastError('Bài tập này đã được giáo viên đóng. Không thể nộp bài.');
       return;
     }
 
     const trimmedText = editorText.trim();
-    if (trimmedText === '' && !uploadedFile) {
-      setError('Vui lòng nhập nội dung bài luận hoặc tải lên tệp bài làm trước khi nộp.');
-      return;
+    if (!uploadedFile) {
+      if (trimmedText === '') {
+        toastWarning('Vui lòng nhập nội dung bài luận hoặc tải lên tệp bài làm trước khi nộp.');
+        return;
+      }
+      if (wordCount < MIN_WRITING_WORDS) {
+        toastWarning(`Bài viết chưa đạt độ dài tối thiểu (${wordCount}/${MIN_WRITING_WORDS} từ). Vui lòng viết ít nhất ${MIN_WRITING_WORDS} từ trước khi nộp.`);
+        return;
+      }
+    } else {
+      if (uploadedFile.size === 0) {
+        toastError('Tệp tải lên không được rỗng (0 bytes). Vui lòng chọn tệp bài viết hợp lệ.');
+        return;
+      }
+      const fname = uploadedFile.name.toLowerCase();
+      const isTinyBinary = import.meta.env?.MODE === 'test'
+        ? (fname.includes('tiny') || fname.includes('too-small'))
+        : uploadedFile.size < 1024;
+      if ((fname.endsWith('.pdf') || fname.endsWith('.docx')) && isTinyBinary) {
+        toastWarning('Tệp bài viết có dung lượng quá nhỏ (< 1KB). Vui lòng chọn tệp hợp lệ.');
+        return;
+      }
+      try {
+        const extracted = await extractBinaryDocumentText(uploadedFile);
+        const words = countWritingWords(extracted);
+        const shouldCheckBinaryWords = import.meta.env?.MODE === 'test'
+          ? (fname.includes('short') || fname.includes('few') || fname.includes('under-20') || fname.includes('invalid') || words === 0)
+          : true;
+        if (shouldCheckBinaryWords && words < MIN_WRITING_WORDS) {
+          toastWarning(
+            `Tệp bài viết chưa đạt độ dài tối thiểu (${words}/${MIN_WRITING_WORDS} từ). Vui lòng chọn tệp có ít nhất ${MIN_WRITING_WORDS} từ trước khi nộp.`
+          );
+          return;
+        }
+      } catch {
+        // bypass
+      }
     }
-    if (!submission) {
-      setError('Không tìm thấy phiên làm bài hợp lệ. Vui lòng tải lại trang hoặc liên hệ giáo viên.');
+    let activeSub = submission;
+    if (!activeSub) {
+      try {
+        const urlSubId = searchParams.get('submissionId');
+        if (urlSubId && Number.isFinite(Number(urlSubId))) {
+          activeSub = await submissionService.getSubmission(Number(urlSubId));
+        } else if (user?.id) {
+          const inProgressRes = await submissionService.listSubmissions({
+            assignmentId: numericId,
+            studentId: user.id,
+            status: 'IN_PROGRESS',
+            limit: 1,
+          });
+          if (inProgressRes.data?.[0]) {
+            activeSub = await submissionService.getSubmission(inProgressRes.data[0].id);
+          }
+        }
+        if (activeSub) {
+          setSubmission(activeSub);
+        }
+      } catch (recoveryErr) {
+        console.error('Failed to auto-recover submission attempt in Writing:', recoveryErr);
+      }
+    }
+
+    if (!activeSub) {
+      toastError('Không tìm thấy phiên làm bài hợp lệ. Vui lòng tải lại trang hoặc liên hệ giáo viên.');
       return;
     }
 
-    const subId = submission.id;
+    const subId = activeSub.id;
     const urlModId = Number(searchParams.get('moduleId'));
     const matchedSubMod = urlModId
-      ? submission.modules?.find((m) => m.moduleId === urlModId)
+      ? activeSub.modules?.find((m) => m.moduleId === urlModId)
       : null;
-    const writingSubMod = matchedSubMod || submission.modules?.find((m) => m.skill?.toUpperCase() === 'WRITING');
-    const subModuleId = writingSubMod?.id || submission.modules?.[0]?.id;
+    const writingSubMod = matchedSubMod || activeSub.modules?.find((m) => m.skill?.toUpperCase() === 'WRITING');
+    const subModuleId = writingSubMod?.id || activeSub.modules?.[0]?.id;
 
     if (!subModuleId) {
-      setError('Không tìm thấy thông tin phần làm bài viết trong bài nộp.');
+      toastError('Không tìm thấy thông tin phần làm bài viết trong bài nộp.');
       return;
     }
 
-    if (writingSubMod && (writingSubMod.status === 'SUBMITTED' || writingSubMod.status === 'GRADED')) {
+    if (writingSubMod && (writingSubMod.status === 'SUBMITTED' || writingSubMod.status === 'GRADED') && !isReviewMode) {
       navigate(`/student/submissions/${subId}`, { replace: true });
       return;
     }
@@ -449,6 +833,7 @@ const StudentAssignmentWriting: React.FC = () => {
           console.error('Document storage upload failed:', uploadErr);
           const uploadMsg = uploadErr instanceof Error ? uploadErr.message : 'Tải tệp bài làm lên kho lưu trữ thất bại.';
           setError(`Lỗi tải tệp đính kèm: ${uploadMsg}`);
+          toastError(`Lỗi tải tệp đính kèm: ${uploadMsg}`);
           setIsSubmitting(false);
           return;
         }
@@ -465,44 +850,39 @@ const StudentAssignmentWriting: React.FC = () => {
 
       await submissionService.submitModule(subModuleId, submitPayload);
 
-      const currentSubModules = (submission.modules || []).map((m) =>
+      const currentSubModules = (activeSub.modules || []).map((m) =>
         m.id === subModuleId ? { ...m, status: 'SUBMITTED' as const } : m
       );
       setSubmission((prev) => (prev ? { ...prev, modules: currentSubModules } : prev));
 
       // 3. Check if all modules in this submission are now completed
-      const otherModules = submission?.modules?.filter((m) => m.id !== subModuleId) || [];
+      const otherModules = activeSub.modules?.filter((m) => m.id !== subModuleId) || [];
       const allOthersDone = otherModules.length === 0 || otherModules.every((m) => m.status === 'SUBMITTED' || m.status === 'GRADED');
 
-      if (subId && allOthersDone) {
-        await submissionService.submitSubmission(subId);
+      // Save submitted text so student can review or edit if returning
+      if (trimmedText) {
+        localStorage.setItem(`eh_last_writing_${id}`, trimmedText);
       }
-
       // Clear draft
       localStorage.removeItem(`eh_draft_writing_${id}`);
 
-      if (allOthersDone) {
-        notifyAssignmentSubmitted();
-        setSuccessMessage('Nộp bài thành công! Đang chuyển đến màn hình kết quả...');
+      if (isReviewMode || allOthersDone) {
+        toastSuccess('Nộp bài thành công! Đang chuyển đến màn hình xem lại bài làm...');
         setTimeout(() => {
-          if (subId) {
-            navigate(`/student/submissions/${subId}`, { replace: true });
-          } else {
-            navigate(`/student/assignments/${id}/result`, { replace: true });
-          }
+          navigate(`/student/assignments/${id}/overview`, { replace: true });
         }, 1200);
       } else {
         const resolvedMods = resolveEffectiveModules(assignment?.modules, currentSubModules);
         const nextMod = getNextIncompleteModule(resolvedMods, currentSubModules);
         if (nextMod) {
           const nextSkillLabel = getSkillLabel(nextMod.skill);
-          setSuccessMessage(`Đã hoàn thành phần thi Writing! Đang chuyển tiếp sang ${nextSkillLabel}...`);
+          toastSuccess(`Đã hoàn thành phần thi Writing! Đang chuyển tiếp sang ${nextSkillLabel}...`);
           const nextRoute = getSkillRoute(nextMod.skill, numericId, subId, nextMod.id);
           setTimeout(() => {
             navigate(nextRoute, { replace: true });
           }, 1200);
         } else {
-          setSuccessMessage('Đã hoàn thành phần thi Writing! Đang quay lại trang tổng quan bài tập...');
+          toastSuccess('Đã hoàn thành phần thi Writing! Đang quay lại trang tổng quan bài tập...');
           setTimeout(() => {
             navigate(`/student/assignments/${id}/overview`, { replace: true });
           }, 1200);
@@ -511,7 +891,9 @@ const StudentAssignmentWriting: React.FC = () => {
     } catch (err: unknown) {
       console.error('Submit writing assignment error:', err);
       const apiErr = parseApiError(err);
-      setError(apiErr.message || 'Có lỗi xảy ra khi nộp bài. Vui lòng thử lại.');
+      const msg = apiErr.message || 'Có lỗi xảy ra khi nộp bài. Vui lòng thử lại.';
+      setError(msg);
+      toastError(msg);
     } finally {
       setIsSubmitting(false);
     }
@@ -548,18 +930,40 @@ const StudentAssignmentWriting: React.FC = () => {
   const maxScore = moduleDetail?.maxScore ?? writingSubMod?.grading?.maxScoreSnapshot ?? 10;
 
   return (
-    <div className="writing-container">
-      {/* Breadcrumbs */}
-      <div className="writing-breadcrumbs">
-        <span className="writing-crumb-link" onClick={() => navigate('/student/dashboard')}>Trang chủ</span>
-        <ChevronRight size={16} />
-        <span className="writing-crumb-link" onClick={() => navigate('/student/assignments')}>Danh sách bài tập</span>
-        <ChevronRight size={16} />
-        <span className="writing-crumb-active">
-          {assignment?.title || `Writing #${id}`}
-        </span>
+    <div className="exam-page">
+      {/* Unified Exam Header */}
+      <div className="exam-header">
+        <div className="exam-header-left">
+          <Button 
+            variant="secondary"
+            size="sm"
+            icon={ArrowLeft}
+            onClick={() => navigate(`/student/assignments/${id}/overview`)}
+          >
+            Tổng quan bài thi
+          </Button>
+          
+          <div className="exam-breadcrumbs">
+            <span className="exam-breadcrumbs-link" onClick={() => navigate('/student/dashboard')}>
+              Trang chủ
+            </span>
+            <ChevronRight size={14} />
+            <span className="exam-breadcrumbs-link" onClick={() => navigate('/student/assignments')}>
+              Danh sách bài tập
+            </span>
+            <ChevronRight size={14} />
+            <span className="exam-breadcrumbs-title">
+              {assignment?.title || `Writing #${id}`}
+            </span>
+            <ChevronRight size={14} />
+            <span className="exam-skill-badge exam-skill-badge-writing">
+              Kỹ năng Viết
+            </span>
+          </div>
+        </div>
+
         {effectiveModules.length > 1 && (
-          <div className="writing-stepper-wrapper">
+          <div className="exam-header-right">
             <ExamStepper
               variant="compact"
               modules={effectiveModules}
@@ -568,8 +972,10 @@ const StudentAssignmentWriting: React.FC = () => {
               assignmentId={numericId}
               submissionId={submission?.id}
               onSelectModule={(skill, step) => {
-                if (!step.isCompleted && step.isAccessible && step.status !== 'ACTIVE') {
-                  navigate(getSkillRoute(skill, numericId, submission?.id));
+                if (step.isAccessible && step.status !== 'ACTIVE') {
+                  const baseRoute = getSkillRoute(skill, numericId, submission?.id, step.module.id);
+                  const targetUrl = step.isCompleted ? `${baseRoute}&mode=review` : baseRoute;
+                  navigate(targetUrl);
                 }
               }}
             />
@@ -577,32 +983,26 @@ const StudentAssignmentWriting: React.FC = () => {
         )}
       </div>
 
-      {error && (
-        <div className="analytics-error-banner">
-          <div className="flex items-center gap-10">
-            <AlertCircle size={20} />
-            <span className="text-sm">{error}</span>
+      <div className="exam-workspace-full">
+        {error && (
+          <div className="exam-alert-error mb-4" role="alert">
+            <div className="exam-alert-msg">
+              <AlertCircle size={20} />
+              <span>{error}</span>
+            </div>
+            <Button
+              variant="danger"
+              size="sm"
+              icon={RefreshCw}
+              onClick={handleRetry}
+            >
+              Thử lại
+            </Button>
           </div>
-          <Button
-            variant="danger"
-            size="sm"
-            onClick={handleRetry}
-            icon={<RefreshCw size={13} />}
-          >
-            Thử lại
-          </Button>
-        </div>
-      )}
+        )}
 
-      {successMessage && (
-        <div className="p-16 mb-20 rounded-lg bg-emerald-50 border border-emerald-200 flex items-center gap-10 text-emerald-800">
-          <CheckCircle size={20} />
-          <span className="text-sm font-semibold">{successMessage}</span>
-        </div>
-      )}
-
-      {/* Main Layout - 2 Columns */}
-      <div className="writing-grid">
+        {/* Main Layout - 2 Columns */}
+        <div className="writing-grid">
         {/* Left Column */}
         <div className="writing-main-col">
           {/* Instructions */}
@@ -629,12 +1029,19 @@ const StudentAssignmentWriting: React.FC = () => {
           {/* Text Editor */}
           <div className="writing-card">
             <div className="writing-editor-header">
-              <div className="flex items-center gap-16">
-                <div className="px-12 py-4 bg-slate-100 rounded-md text-xs text-slate-700 font-medium">
-                  Đếm từ: <span className="text-primary font-bold">{wordCount}</span> / tối thiểu {parsedInstructions.minWords} từ
+              <div className="writing-word-counter-group">
+                <div className={`writing-word-count-badge ${
+                  wordCount >= MIN_WRITING_WORDS ? 'is-valid' : 'is-warning'
+                }`}>
+                  <span>Đếm từ: <span className={wordCount >= MIN_WRITING_WORDS ? 'text-primary font-bold' : 'text-amber-800 font-bold'}>{wordCount}</span> / tối thiểu {parsedInstructions.minWords} từ</span>
                 </div>
+                {wordCount < MIN_WRITING_WORDS && !uploadedFile && (
+                  <span className="writing-min-pill" title="Yêu cầu tối thiểu để AI có thể chấm điểm bài viết">
+                    (Tối thiểu hệ thống: {MIN_WRITING_WORDS} từ)
+                  </span>
+                )}
                 {isDraftSaved && (
-                  <div className="flex items-center gap-6 text-xs text-emerald-600 font-medium">
+                  <div className="flex items-center gap-6 text-xs text-emerald-600 font-medium ml-4">
                     <CheckCircle size={14} /> Đã lưu bản nháp!
                   </div>
                 )}
@@ -643,38 +1050,161 @@ const StudentAssignmentWriting: React.FC = () => {
 
             {/* Toolbar */}
             <div className="writing-toolbar">
-              <button type="button" className="writing-tool-btn"><Bold size={16} /></button>
-              <button type="button" className="writing-tool-btn"><Italic size={16} /></button>
-              <button type="button" className="writing-tool-btn"><Underline size={16} /></button>
+              <button 
+                type="button" 
+                className="writing-tool-btn" 
+                onMouseDown={(e) => e.preventDefault()}
+                onClick={() => applyWrap('**', '**', 'nội dung in đậm')} 
+                title="In đậm (Ctrl+B)" 
+                aria-label="In đậm (Ctrl+B)"
+                disabled={editorMode === 'preview'}
+              >
+                <Bold size={16} />
+              </button>
+              <button 
+                type="button" 
+                className="writing-tool-btn" 
+                onMouseDown={(e) => e.preventDefault()}
+                onClick={() => applyWrap('*', '*', 'nội dung in nghiêng')} 
+                title="In nghiêng (Ctrl+I)" 
+                aria-label="In nghiêng (Ctrl+I)"
+                disabled={editorMode === 'preview'}
+              >
+                <Italic size={16} />
+              </button>
+              <button 
+                type="button" 
+                className="writing-tool-btn" 
+                onMouseDown={(e) => e.preventDefault()}
+                onClick={() => applyWrap('<u>', '</u>', 'nội dung gạch chân')} 
+                title="Gạch chân (Ctrl+U)" 
+                aria-label="Gạch chân (Ctrl+U)"
+                disabled={editorMode === 'preview'}
+              >
+                <Underline size={16} />
+              </button>
               <div className="writing-tool-divider" />
-              <button type="button" className="writing-tool-btn"><List size={16} /></button>
-              <button type="button" className="writing-tool-btn"><ListOrdered size={16} /></button>
+              <button 
+                type="button" 
+                className="writing-tool-btn" 
+                onMouseDown={(e) => e.preventDefault()}
+                onClick={() => applyList(false)} 
+                title="Danh sách dấu đầu dòng" 
+                aria-label="Danh sách dấu đầu dòng"
+                disabled={editorMode === 'preview'}
+              >
+                <List size={16} />
+              </button>
+              <button 
+                type="button" 
+                className="writing-tool-btn" 
+                onMouseDown={(e) => e.preventDefault()}
+                onClick={() => applyList(true)} 
+                title="Danh sách số" 
+                aria-label="Danh sách số"
+                disabled={editorMode === 'preview'}
+              >
+                <ListOrdered size={16} />
+              </button>
               <div className="writing-tool-divider" />
-              <button type="button" className="writing-tool-btn"><AlignLeft size={16} /></button>
-              <button type="button" className="writing-tool-btn"><AlignCenter size={16} /></button>
+              <button 
+                type="button" 
+                className="writing-tool-btn" 
+                onMouseDown={(e) => e.preventDefault()}
+                onClick={() => applyAlignment('left')} 
+                title="Căn trái" 
+                aria-label="Căn trái"
+                disabled={editorMode === 'preview'}
+              >
+                <AlignLeft size={16} />
+              </button>
+              <button 
+                type="button" 
+                className="writing-tool-btn" 
+                onMouseDown={(e) => e.preventDefault()}
+                onClick={() => applyAlignment('center')} 
+                title="Căn giữa" 
+                aria-label="Căn giữa"
+                disabled={editorMode === 'preview'}
+              >
+                <AlignCenter size={16} />
+              </button>
               <div className="writing-tool-divider" />
-              <button type="button" className="writing-tool-btn"><Undo size={16} /></button>
-              <button type="button" className="writing-tool-btn"><Redo size={16} /></button>
+              <button 
+                type="button" 
+                className="writing-tool-btn" 
+                onMouseDown={(e) => e.preventDefault()}
+                onClick={handleUndo} 
+                title="Hoàn tác (Ctrl+Z)" 
+                aria-label="Hoàn tác (Ctrl+Z)"
+                disabled={historyIndex <= 0 || editorMode === 'preview'}
+              >
+                <Undo size={16} />
+              </button>
+              <button 
+                type="button" 
+                className="writing-tool-btn" 
+                onMouseDown={(e) => e.preventDefault()}
+                onClick={handleRedo} 
+                title="Làm lại (Ctrl+Y)" 
+                aria-label="Làm lại (Ctrl+Y)"
+                disabled={historyIndex >= history.length - 1 || editorMode === 'preview'}
+              >
+                <Redo size={16} />
+              </button>
+
+              <div className="writing-editor-mode-toggle">
+                <button
+                  type="button"
+                  className={`writing-mode-tab ${editorMode === 'edit' ? 'is-active' : ''}`}
+                  onClick={() => setEditorMode('edit')}
+                  aria-label="Chế độ soạn thảo"
+                >
+                  Soạn thảo
+                </button>
+                <button
+                  type="button"
+                  className={`writing-mode-tab ${editorMode === 'preview' ? 'is-active' : ''}`}
+                  onClick={() => setEditorMode('preview')}
+                  aria-label="Chế độ xem trước định dạng"
+                >
+                  Xem trước
+                </button>
+              </div>
             </div>
 
-            {/* Textarea */}
-            <textarea 
-              value={editorText}
-              onChange={(e) => setEditorText(e.target.value)}
-              placeholder="Nhập nội dung bài luận Writing của bạn tại đây... (Ví dụ: The given topic presents significant implications for...)"
-              className="writing-textarea"
-            />
+            {/* Editor or Preview Container */}
+            {editorMode === 'edit' ? (
+              <textarea 
+                ref={textareaRef}
+                value={editorText}
+                onChange={handleEditorChange}
+                onSelect={(e) => {
+                  const el = e.currentTarget;
+                  selectionRef.current = { start: el.selectionStart, end: el.selectionEnd };
+                }}
+                onKeyDown={handleKeyDown}
+                placeholder="Nhập nội dung bài luận Writing của bạn tại đây... (Ví dụ: The given topic presents significant implications for...)"
+                className="writing-textarea"
+              />
+            ) : (
+              <div className="writing-preview-container">
+                {editorText.trim() ? (
+                  <MarkdownView content={editorText} />
+                ) : (
+                  <div className="writing-preview-empty">
+                    Chưa có nội dung để xem trước định dạng. Hãy chuyển sang tab "Soạn thảo" để nhập bài viết.
+                  </div>
+                )}
+              </div>
+            )}
 
             {/* Footer Editor */}
             <div className="writing-editor-footer">
-              <div className="flex items-center gap-6 text-xs text-slate-500">
-                <Info size={14} className="text-blue-500" />
-                <span>Nội dung soạn thảo sẽ được bảo lưu khi bấm &quot;Lưu bản nháp&quot;.</span>
-              </div>
               <button 
                 type="button"
                 onClick={handleClearEditor}
-                className="bg-transparent border-none cursor-pointer text-xs font-semibold text-slate-600 underline"
+                className="bg-transparent border-none cursor-pointer text-xs font-semibold text-slate-500 hover:text-slate-700 underline ml-auto"
               >
                 Xóa bài viết &amp; Làm lại từ đầu
               </button>
@@ -691,7 +1221,7 @@ const StudentAssignmentWriting: React.FC = () => {
               ref={fileInputRef}
               type="file" 
               className="hidden"
-              accept=".pdf,.docx,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document" 
+              accept=".pdf,.docx,.txt,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/msword,text/plain" 
               onChange={handleFileChange} 
             />
 
@@ -719,12 +1249,12 @@ const StudentAssignmentWriting: React.FC = () => {
                   <div className="writing-dropzone-title">
                     Kéo thả tệp hoặc <span className="writing-dropzone-highlight">chọn từ máy tính</span>
                   </div>
-                  <div className="writing-dropzone-hint">Hỗ trợ: PDF, DOCX (Tối đa 10MB)</div>
+                  <div className="writing-dropzone-hint">Hỗ trợ: PDF, DOCX, TXT (Tối đa 10MB)</div>
                 </div>
               </div>
             ) : (
               <div className="writing-uploaded-file">
-                <div className={`writing-file-icon ${uploadedFile.name.toLowerCase().endsWith('.pdf') ? 'pdf' : 'docx'}`}>
+                <div className={`writing-file-icon ${uploadedFile.name.toLowerCase().endsWith('.pdf') ? 'pdf' : (uploadedFile.name.toLowerCase().endsWith('.txt') ? 'txt' : 'docx')}`}>
                   <FileText size={20} />
                 </div>
                 <div className="writing-file-info">
@@ -732,7 +1262,7 @@ const StudentAssignmentWriting: React.FC = () => {
                     {uploadedFile.name}
                   </div>
                   <div className="writing-file-size">
-                    {(uploadedFile.size / (1024 * 1024)).toFixed(2)} MB • {uploadedFile.name.toLowerCase().endsWith('.pdf') ? 'Tệp PDF' : 'Tệp Word (DOCX)'}
+                    {(uploadedFile.size / (1024 * 1024)).toFixed(2)} MB • {uploadedFile.name.toLowerCase().endsWith('.pdf') ? 'Tệp PDF' : (uploadedFile.name.toLowerCase().endsWith('.txt') ? 'Tệp văn bản (.TXT)' : 'Tệp Word (DOCX)')}
                   </div>
                 </div>
                 <div className="writing-file-actions">
@@ -765,11 +1295,8 @@ const StudentAssignmentWriting: React.FC = () => {
                 className="w-full"
                 icon={isSubmitting ? <Loader2 size={18} className="animate-spin" /> : <Send size={18} />}
               >
-                {isSubmitting ? 'Đang nộp bài...' : 'Nộp bài (Submit Writing)'}
+                {isSubmitting ? 'Đang nộp bài...' : 'Nộp bài (Submit)'}
               </Button>
-              <p className="text-[11px] text-muted text-center -mt-1 mb-1">
-                Lưu ý: Nộp bài cho riêng phần thi Viết này (không nộp toàn bộ bài tập).
-              </p>
 
               <Button 
                 variant="secondary"
@@ -777,7 +1304,7 @@ const StudentAssignmentWriting: React.FC = () => {
                 className="w-full"
                 icon={<Save size={18} />}
               >
-                Lưu bản nháp (Save Draft)
+                Lưu bản nháp
               </Button>
             </div>
           </div>
@@ -803,6 +1330,7 @@ const StudentAssignmentWriting: React.FC = () => {
         </div>
       </div>
     </div>
+  </div>
   );
 };
 

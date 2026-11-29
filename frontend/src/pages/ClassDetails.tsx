@@ -2,18 +2,21 @@ import React, { useState, useEffect } from 'react';
 import { useParams, useNavigate, Link } from 'react-router-dom';
 import { 
   Users, Award, BookOpen, Plus, UserPlus,
-  Loader2, AlertCircle, Trash2,
-  RotateCcw, ShieldAlert, ChevronRight, CheckCircle2
+  Loader2, AlertCircle, Trash2, ArrowRightLeft,
+  RotateCcw, ShieldAlert, ChevronRight, X
 } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
 import { classService } from '../api/services/class.service';
 import { assignmentService } from '../api/services/assignment.service';
 import { Button, EmptyState, Pagination, StatusBadge, Skeleton, ConfirmModal, useToast } from '../components/common';
 import { SelectExistingStudentsModal } from '../components/classes/SelectExistingStudentsModal';
+import { TransferStudentModal } from '../components/classes/TransferStudentModal';
+import { TeacherPicker } from '../components/classes/TeacherPicker';
 import { parseApiError } from '../api/core/errors';
 import type { ApiClientError } from '../api/core/errors';
 import type { ClassDetail, ClassMember } from '../api/services/class.service';
 import type { AssignmentSummary } from '../api/services/assignment.service';
+import type { UserListItem } from '../api/services/user.service';
 
 export const ClassDetails: React.FC = () => {
   const { id } = useParams<{ id: string }>();
@@ -33,7 +36,10 @@ export const ClassDetails: React.FC = () => {
   const [assignmentsError, setAssignmentsError] = useState<ApiClientError | null>(null);
   const [showSelectStudentsModal, setShowSelectStudentsModal] = useState(false);
   const [memberToRemove, setMemberToRemove] = useState<{ id: number; name: string } | null>(null);
+  const [studentToTransfer, setStudentToTransfer] = useState<{ studentId: number; fullName: string; studentCode?: string; currentMemberId: number } | null>(null);
   const [isRemoving, setIsRemoving] = useState(false);
+  const [statusModalAction, setStatusModalAction] = useState<'close' | 'reopen' | null>(null);
+  const [isUpdatingStatus, setIsUpdatingStatus] = useState(false);
 
   // Pagination for students roster
   const [rosterPage, setRosterPage] = useState<number>(1);
@@ -44,11 +50,17 @@ export const ClassDetails: React.FC = () => {
     name: '',
     level: '',
     description: '',
-    maxCapacity: 25
+    maxCapacity: 25,
+    teacherId: ''
   });
+  const [selectedSettingsTeacher, setSelectedSettingsTeacher] = useState<UserListItem | null>(null);
   const [savingSettings, setSavingSettings] = useState(false);
-  const [settingsSaved, setSettingsSaved] = useState(false);
-  const [settingsError, setSettingsError] = useState<string | null>(null);
+
+  // Quick change teacher modal state (UC008 / Issue #344)
+  const [showChangeTeacherModal, setShowChangeTeacherModal] = useState(false);
+  const [quickTeacher, setQuickTeacher] = useState<UserListItem | null>(null);
+  const [quickTeacherId, setQuickTeacherId] = useState<string>('');
+  const [savingQuickTeacher, setSavingQuickTeacher] = useState(false);
 
   const isValidId = typeof id === 'string' && /^\d+$/.test(id) && Number.isSafeInteger(Number(id)) && Number(id) > 0;
   const classNumericId = isValidId ? Number(id) : null;
@@ -77,12 +89,26 @@ export const ClassDetails: React.FC = () => {
           setClassDetail(det);
           const parsedCapacity = det.description ? det.description.match(/(?:Sĩ số|Capacity|Sĩ số tối đa):\s*(\d+)/i) : null;
           const dynamicCapacity = parsedCapacity ? parseInt(parsedCapacity[1], 10) : 25;
+          const initialTeacherId = det.teacher?.id ? String(det.teacher.id) : (det.teacherId ? String(det.teacherId) : '');
           setSettingsForm({
             name: det.name || '',
             level: det.level || '',
             description: det.description || '',
-            maxCapacity: dynamicCapacity
+            maxCapacity: dynamicCapacity,
+            teacherId: initialTeacherId
           });
+          setQuickTeacherId(initialTeacherId);
+          if (det.teacher) {
+            const initialTeacherItem: UserListItem = {
+              id: det.teacher.id,
+              fullName: det.teacher.fullName,
+              email: '',
+              role: 'TEACHER',
+              status: 'ACTIVE'
+            };
+            setQuickTeacher(initialTeacherItem);
+            setSelectedSettingsTeacher(initialTeacherItem);
+          }
         } else {
           setError(isVi ? 'Không thể tải thông tin chi tiết lớp học.' : 'Failed to load class details.');
         }
@@ -137,7 +163,6 @@ export const ClassDetails: React.FC = () => {
     if (classNumericId === null) return;
     try {
       setSavingSettings(true);
-      setSettingsError(null);
 
       let updatedDesc = settingsForm.description || '';
       if (/(?:Sĩ số|Capacity|Sĩ số tối đa):\s*\d+/i.test(updatedDesc)) {
@@ -146,23 +171,67 @@ export const ClassDetails: React.FC = () => {
         updatedDesc = `Sĩ số: ${settingsForm.maxCapacity}${updatedDesc ? ` • ${updatedDesc}` : ''}`;
       }
 
+      const targetTeacherId = settingsForm.teacherId ? Number(settingsForm.teacherId) : undefined;
       await classService.update(classNumericId, {
         name: settingsForm.name,
         level: settingsForm.level,
-        description: updatedDesc
+        description: updatedDesc,
+        teacherId: targetTeacherId
       });
 
       setSettingsForm(prev => ({ ...prev, description: updatedDesc }));
       if (classDetail) {
-        setClassDetail({ ...classDetail, name: settingsForm.name, level: settingsForm.level, description: updatedDesc });
+        const updatedTeacher = targetTeacherId && selectedSettingsTeacher
+          ? { id: selectedSettingsTeacher.id, fullName: selectedSettingsTeacher.fullName }
+          : (targetTeacherId ? classDetail.teacher : undefined);
+        setClassDetail({
+          ...classDetail,
+          name: settingsForm.name,
+          level: settingsForm.level,
+          description: updatedDesc,
+          teacherId: targetTeacherId,
+          teacher: updatedTeacher
+        });
       }
 
-      setSettingsSaved(true);
-      setTimeout(() => setSettingsSaved(false), 3000);
+      toastSuccess(isVi ? 'Cập nhật cài đặt lớp học thành công!' : 'Class settings updated successfully!');
     } catch (err: unknown) {
-      setSettingsError(err instanceof Error ? err.message : isVi ? 'Không thể lưu cài đặt lớp học.' : 'Failed to update class.');
+      toastError(err instanceof Error ? err.message : isVi ? 'Không thể lưu cài đặt lớp học.' : 'Failed to update class.');
     } finally {
       setSavingSettings(false);
+    }
+  };
+
+  const handleExecuteQuickChangeTeacher = async () => {
+    if (classNumericId === null || !quickTeacherId) return;
+    try {
+      setSavingQuickTeacher(true);
+      const targetId = Number(quickTeacherId);
+      await classService.update(classNumericId, {
+        teacherId: targetId
+      });
+
+      const updatedTeacher = quickTeacher
+        ? { id: quickTeacher.id, fullName: quickTeacher.fullName }
+        : classDetail?.teacher;
+
+      if (classDetail) {
+        setClassDetail({
+          ...classDetail,
+          teacherId: targetId,
+          teacher: updatedTeacher
+        });
+      }
+      setSettingsForm(prev => ({ ...prev, teacherId: String(targetId) }));
+      if (quickTeacher) {
+        setSelectedSettingsTeacher(quickTeacher);
+      }
+      toastSuccess(isVi ? 'Đã thay đổi giáo viên phụ trách thành công.' : 'Instructor updated successfully.');
+      setShowChangeTeacherModal(false);
+    } catch (err: unknown) {
+      toastError(err instanceof Error ? err.message : isVi ? 'Không thể đổi giáo viên phụ trách.' : 'Failed to change instructor.');
+    } finally {
+      setSavingQuickTeacher(false);
     }
   };
 
@@ -186,8 +255,32 @@ export const ClassDetails: React.FC = () => {
     }
   };
 
+  const handleUpdateStatus = async () => {
+    if (classNumericId === null || !statusModalAction) return;
+    setIsUpdatingStatus(true);
+    const targetStatus = statusModalAction === 'close' ? 'COMPLETED' : 'ACTIVE';
+    try {
+      await classService.update(classNumericId, { status: targetStatus });
+      setClassDetail(prev => prev ? { ...prev, status: targetStatus } : null);
+      toastSuccess(
+        statusModalAction === 'close'
+          ? (isVi ? 'Đóng lớp học thành công.' : 'Class closed successfully.')
+          : (isVi ? 'Mở lại lớp học thành công.' : 'Class reopened successfully.')
+      );
+      setStatusModalAction(null);
+    } catch (err: unknown) {
+      toastError(
+        err instanceof Error
+          ? err.message
+          : (isVi ? 'Không thể cập nhật trạng thái lớp.' : 'Failed to update class status.')
+      );
+    } finally {
+      setIsUpdatingStatus(false);
+    }
+  };
+
   const teacherName = classDetail?.teacher?.fullName || (isVi ? 'Chưa phân công' : 'Unassigned');
-  const classCode = `ENG-${classNumericId}`;
+  const classCode = classDetail?.code || `ENG-${classNumericId}`;
   const maxCapacity = settingsForm.maxCapacity || 25;
   const enrolledCount = studentsRoster.length;
 
@@ -233,6 +326,24 @@ export const ClassDetails: React.FC = () => {
             {classDetail?.name || (isVi ? 'Chi tiết lớp học' : 'Class Details')}
           </h1>
         </div>
+        <div className="adm-actions flex items-center gap-3">
+          {classDetail?.status === 'ACTIVE' && (
+            <Button
+              variant="secondary"
+              onClick={() => setStatusModalAction('close')}
+            >
+              {isVi ? 'Đóng lớp' : 'Close Class'}
+            </Button>
+          )}
+          {(classDetail?.status === 'COMPLETED' || classDetail?.status === 'INACTIVE') && (
+            <Button
+              variant="primary"
+              onClick={() => setStatusModalAction('reopen')}
+            >
+              {isVi ? 'Mở lại lớp' : 'Reopen Class'}
+            </Button>
+          )}
+        </div>
       </div>
 
       {error && (
@@ -260,7 +371,7 @@ export const ClassDetails: React.FC = () => {
               <div className="adm-kpi-header">
                 <div>
                   <div className="adm-kpi-label">{isVi ? 'GIÁO VIÊN PHỤ TRÁCH' : 'INSTRUCTOR'}</div>
-                  <div className="adm-kpi-value text-lg font-bold mt-1">
+                  <div className="adm-kpi-value text-lg font-bold mt-1 text-primary">
                     {teacherName}
                   </div>
                 </div>
@@ -268,8 +379,24 @@ export const ClassDetails: React.FC = () => {
                   <Users size={20} />
                 </div>
               </div>
-              <div className="adm-kpi-footer text-on-surface-variant">
-                <span>{classDetail?.description || (isVi ? 'Lịch học tiêu chuẩn' : 'Standard schedule')}</span>
+              <div className="adm-kpi-footer flex items-center justify-between">
+                <span className="text-on-surface-variant truncate mr-2">
+                  {classDetail?.description || (isVi ? 'Lịch học tiêu chuẩn' : 'Standard schedule')}
+                </span>
+                <button
+                  type="button"
+                  onClick={() => {
+                    const curId = classDetail?.teacher?.id ? String(classDetail.teacher.id) : (classDetail?.teacherId ? String(classDetail.teacherId) : '');
+                    setQuickTeacherId(curId);
+                    setShowChangeTeacherModal(true);
+                  }}
+                  className="adm-change-teacher-btn"
+                  title={isVi ? 'Đổi giáo viên phụ trách' : 'Change instructor'}
+                  aria-label={isVi ? 'Đổi GV' : 'Change instructor'}
+                >
+                  <ArrowRightLeft size={12} />
+                  <span>{isVi ? 'Đổi GV' : 'Change'}</span>
+                </button>
               </div>
             </div>
 
@@ -422,62 +549,78 @@ export const ClassDetails: React.FC = () => {
 
                     return (
                       <>
-                        <table className="adm-table">
-                          <thead>
-                            <tr>
-                              <th>{isVi ? 'MÃ HV' : 'STUDENT ID'}</th>
-                              <th>{isVi ? 'HỌ VÀ TÊN' : 'FULL NAME'}</th>
-                              <th className="text-right">{isVi ? 'THAO TÁC' : 'ACTIONS'}</th>
-                            </tr>
-                          </thead>
-                          <tbody>
-                            {paginatedRoster.map(st => {
-                              const studentCode = st.studentCode || `HV-${st.studentId}`;
-                              const initials = st.fullName.trim().split(/\s+/).map(n => n[0]).slice(-2).join('').toUpperCase();
+                        <div className="overflow-x-auto">
+                          <table className="adm-table">
+                            <thead>
+                              <tr>
+                                <th>{isVi ? 'MÃ HV' : 'STUDENT ID'}</th>
+                                <th>{isVi ? 'HỌ VÀ TÊN' : 'FULL NAME'}</th>
+                                <th className="text-right">{isVi ? 'THAO TÁC' : 'ACTIONS'}</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              {paginatedRoster.map(st => {
+                                const studentCode = st.studentCode || `HV-${st.studentId}`;
+                                const initials = st.fullName.trim().split(/\s+/).map(n => n[0]).slice(-2).join('').toUpperCase();
 
-                              return (
-                                <tr key={st.memberId}>
-                                  <td className="font-mono font-semibold text-primary">{studentCode}</td>
-                                  <td>
-                                    <div className="adm-cell-user">
-                                      <div className="adm-avatar" style={{ backgroundColor: 'var(--primary)' }}>
-                                        {initials}
+                                return (
+                                  <tr key={st.memberId}>
+                                    <td className="font-mono font-semibold text-primary">{studentCode}</td>
+                                    <td>
+                                      <div className="adm-cell-user">
+                                        <div className="adm-avatar" style={{ backgroundColor: 'var(--primary)' }}>
+                                          {initials}
+                                        </div>
+                                        <div className="adm-avatar-info">
+                                          <div className="adm-avatar-name">{st.fullName}</div>
+                                        </div>
                                       </div>
-                                      <div className="adm-avatar-info">
-                                        <div className="adm-avatar-name">{st.fullName}</div>
-                                      </div>
-                                    </div>
-                                  </td>
-                                  <td style={{ textAlign: 'right' }}>
-                                    <div style={{ display: 'inline-flex', gap: '8px' }}>
-                                      <Button 
-                                        variant="secondary"
-                                        size="sm"
-                                        onClick={() => navigate(`/admin/students/${st.studentId}`, {
-                                          state: {
+                                    </td>
+                                    <td style={{ textAlign: 'right' }}>
+                                      <div style={{ display: 'inline-flex', gap: '8px' }}>
+                                        <Button 
+                                          variant="secondary"
+                                          size="sm"
+                                          onClick={() => navigate(`/admin/students/${st.studentId}`, {
+                                            state: {
+                                              studentId: st.studentId,
+                                              fullName: st.fullName,
+                                              studentCode: st.studentCode,
+                                            }
+                                          })}
+                                        >
+                                          {isVi ? 'Hồ sơ' : 'Profile'}
+                                        </Button>
+                                        <Button 
+                                          variant="secondary"
+                                          size="sm"
+                                          icon={ArrowRightLeft}
+                                          onClick={() => setStudentToTransfer({
                                             studentId: st.studentId,
                                             fullName: st.fullName,
                                             studentCode: st.studentCode,
-                                          }
-                                        })}
-                                      >
-                                        {isVi ? 'Hồ sơ' : 'Profile'}
-                                      </Button>
-                                      <Button 
-                                        variant="secondary"
-                                        size="sm"
-                                        className="text-error"
-                                        icon={Trash2}
-                                        onClick={() => handleRemoveMember(st.memberId, st.fullName)}
-                                        title={isVi ? 'Xóa khỏi lớp' : 'Remove from class'}
-                                      />
-                                    </div>
-                                  </td>
-                                </tr>
-                              );
-                            })}
-                          </tbody>
-                        </table>
+                                            currentMemberId: st.memberId
+                                          })}
+                                          title={isVi ? 'Điều chuyển học viên sang lớp khác' : 'Transfer to another class'}
+                                        >
+                                          {isVi ? 'Chuyển lớp' : 'Transfer'}
+                                        </Button>
+                                        <Button 
+                                          variant="secondary"
+                                          size="sm"
+                                          className="text-error"
+                                          icon={Trash2}
+                                          onClick={() => handleRemoveMember(st.memberId, st.fullName)}
+                                          title={isVi ? 'Xóa khỏi lớp' : 'Remove from class'}
+                                        />
+                                      </div>
+                                    </td>
+                                  </tr>
+                                );
+                              })}
+                            </tbody>
+                          </table>
+                        </div>
 
                         {studentsRoster.length > 0 && (
                           <Pagination
@@ -549,101 +692,138 @@ export const ClassDetails: React.FC = () => {
                   />
                 </div>
               ) : (
-                <table className="adm-table">
-                  <thead>
-                    <tr>
-                      <th>{isVi ? 'MÃ BÀI' : 'CODE'}</th>
-                      <th>{isVi ? 'TIÊU ĐỀ BÀI TẬP' : 'ASSIGNMENT'}</th>
-                      <th className="text-center">{isVi ? 'TRẠNG THÁI' : 'STATUS'}</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {assignments.map(hw => (
-                      <tr key={hw.id}>
-                        <td className="font-mono font-semibold text-primary">HW-{hw.id}</td>
-                        <td className="font-medium">{hw.title}</td>
-                        <td className="text-center">
-                          <StatusBadge 
-                            status={hw.status === 'PUBLISHED' ? 'success' : hw.status === 'CLOSED' ? 'warning' : 'neutral'}
-                            label={hw.status}
-                          />
-                        </td>
+                <div className="overflow-x-auto">
+                  <table className="adm-table">
+                    <thead>
+                      <tr>
+                        <th>{isVi ? 'MÃ BÀI' : 'CODE'}</th>
+                        <th>{isVi ? 'TIÊU ĐỀ BÀI TẬP' : 'ASSIGNMENT'}</th>
+                        <th className="text-center">{isVi ? 'TRẠNG THÁI' : 'STATUS'}</th>
                       </tr>
-                    ))}
-                  </tbody>
-                </table>
+                    </thead>
+                    <tbody>
+                      {assignments.map(hw => (
+                        <tr key={hw.id}>
+                          <td className="font-mono font-semibold text-primary">HW-{hw.id}</td>
+                          <td className="font-medium">{hw.title}</td>
+                          <td className="text-center">
+                            <StatusBadge 
+                              status={hw.status === 'PUBLISHED' ? 'success' : hw.status === 'CLOSED' ? 'warning' : 'neutral'}
+                              label={hw.status}
+                            />
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
               )}
             </div>
           )}
 
           {/* Tab 3: Settings */}
           {activeTab === 'settings' && (
-            <div className="card adm-settings-section-card max-w-2xl">
-              <h3 className="headline-md mb-4">{t('classDetails.tabSettings')}</h3>
-              
-              {settingsSaved && (
-                <div className="adm-alert-success mb-4">
-                  <CheckCircle2 size={16} />
-                  <span>{isVi ? 'Cập nhật cài đặt lớp học thành công!' : 'Class settings updated successfully!'}</span>
-                </div>
-              )}
+            <div className="flex flex-col gap-6 max-w-2xl">
+              <div className="card adm-settings-section-card">
+                <h3 className="headline-md mb-4">{t('classDetails.tabSettings')}</h3>
 
-              {settingsError && (
-                <div className="adm-alert-error mb-4">
-                  <AlertCircle size={16} />
-                  <span>{settingsError}</span>
-                </div>
-              )}
-
-              <form onSubmit={handleSaveSettings} className="flex flex-col gap-4">
-                <div className="adm-form-group">
-                  <label className="adm-form-label">{isVi ? 'Tên lớp học' : 'Class Title'}</label>
-                  <input 
-                    type="text" 
-                    className="input" 
-                    value={settingsForm.name} 
-                    onChange={(e) => setSettingsForm({ ...settingsForm, name: e.target.value })}
-                    required
-                  />
-                </div>
-                <div className="adm-form-group">
-                  <label className="adm-form-label">{isVi ? 'Trình độ / Level' : 'Level'}</label>
-                  <input 
-                    type="text" 
-                    className="input" 
-                    value={settingsForm.level} 
-                    onChange={(e) => setSettingsForm({ ...settingsForm, level: e.target.value })}
-                  />
-                </div>
-                <div className="adm-form-group">
-                  <label className="adm-form-label">{isVi ? 'Sĩ số tối đa (Học viên)' : 'Maximum Capacity (Students)'}</label>
-                  <input 
-                    type="number" 
-                    min={1}
-                    max={150}
-                    className="input" 
-                    value={settingsForm.maxCapacity} 
-                    onChange={(e) => setSettingsForm({ ...settingsForm, maxCapacity: Math.max(1, parseInt(e.target.value) || 25) })}
-                  />
-                </div>
-                <div className="adm-form-group">
-                  <label className="adm-form-label">{isVi ? 'Mô tả / Lịch học' : 'Description / Schedule'}</label>
-                  <input 
-                    type="text" 
-                    className="input" 
-                    value={settingsForm.description} 
-                    onChange={(e) => setSettingsForm({ ...settingsForm, description: e.target.value })}
-                  />
-                </div>
-                <Button 
-                  type="submit" 
-                  variant="primary" 
-                  loading={savingSettings}
-                  className="self-start mt-2"
-                >
-                  {isVi ? 'Lưu thay đổi lớp học' : 'Save Changes'}
-                </Button>
-              </form>
+                <form onSubmit={handleSaveSettings} className="flex flex-col gap-4">                                                                                                    
+                      <div className="adm-form-group">
+                        <label className="adm-form-label">{isVi ? 'Tên lớp học' : 'Class Title'}</label>                                                                                    
+                        <input 
+                          type="text"                                                                                                                                                       
+                          className="input" 
+                          value={settingsForm.name} 
+                          onChange={(e) => setSettingsForm({ ...settingsForm, name: e.target.value })}
+                          required
+                        />
+                      </div>                                                                                                                                                                
+                      <div className="adm-form-group">                                                                                                                                      
+                        <label className="adm-form-label">{isVi ? 'Trình độ / Level' : 'Level'}</label>                                                                                     
+                        <input                                                                                                                                                              
+                          type="text"                                                                                                                                                       
+                          className="input"                                                                                                                                                 
+                          value={settingsForm.level} 
+                          onChange={(e) => setSettingsForm({ ...settingsForm, level: e.target.value })}
+                        />
+                      </div>
+                      <div className="adm-form-group">
+                        <label className="adm-form-label">{isVi ? 'Giáo viên phụ trách' : 'Instructor'}</label>                                                                             
+                        <TeacherPicker
+                          selectedTeacherId={settingsForm.teacherId}
+                          isVi={isVi}
+                          onSelectTeacher={(tc) => {
+                            setSettingsForm(prev => ({                                                                                                                                      
+                              ...prev,
+                              teacherId: tc ? String(tc.id) : ''
+                            }));
+                            setSelectedSettingsTeacher(tc);
+                          }}
+                        />
+                      </div>                                                                                                                                                                
+                      <div className="adm-form-group">
+                        <label className="adm-form-label">{isVi ? 'Sĩ số tối đa (Học viên)' : 'Maximum Capacity (Students)'}</label>
+                        <input 
+                          type="number"                                                                                                                                                     
+                          min={1}
+                          max={150}
+                          className="input" 
+                          value={settingsForm.maxCapacity}                                                                                                                                  
+                          onChange={(e) => setSettingsForm({ ...settingsForm, maxCapacity: Math.max(1, parseInt(e.target.value) || 25) })}
+                        />
+                      </div>
+                      <div className="adm-form-group">                                                                                                                                      
+                        <label className="adm-form-label">{isVi ? 'Mô tả / Lịch học' : 'Description / Schedule'}</label>
+                        <input 
+                          type="text"                                                                                                                                                       
+                          className="input"                                                                                                                                                 
+                          value={settingsForm.description}                                                                                                                                  
+                          onChange={(e) => setSettingsForm({ ...settingsForm, description: e.target.value })}                                                                               
+                        />                                                                                                                                                                  
+                      </div>
+                      <Button 
+                        type="submit" 
+                        variant="primary"                                                                                                                                                   
+                        loading={savingSettings}                                                                                                                                            
+                        className="self-start mt-2"                                                                                                                                         
+                      >
+                        {isVi ? 'Lưu thay đổi lớp học' : 'Save Changes'}
+                      </Button>
+                    </form>
+                  </div>
+  
+                  {/* Status / Lifecycle card in Settings tab */}
+                  <div className="card adm-lifecycle-card">
+                    <h4 className="font-semibold text-base mb-2">
+                      {isVi ? 'Trạng thái hoạt động của lớp học' : 'Class Lifecycle & Status'}
+                    </h4>                                                                                                                                                                   
+                    <p className="text-sm text-on-surface-variant mb-4">
+                      {classDetail?.status === 'ACTIVE'
+                        ? (isVi 
+                            ? 'Lớp học hiện đang hoạt động. Khi kết thúc khóa học, bạn có thể đóng lớp.' 
+                            : 'This class is currently active. When the course concludes, you can close the class.')
+                        : (isVi 
+                            ? 'Lớp học hiện đang kết thúc. Bạn có thể mở lại lớp khi cần tiếp tục giảng dạy.'                                                                               
+                            : 'This class is currently completed. You can reopen it if classes resume.')}                                                                                   
+                    </p>                                                                                                                                                                    
+                    {classDetail?.status === 'ACTIVE' ? (
+                      <Button                                                                                                                                                               
+                        type="button"
+                        variant="secondary"
+                        onClick={() => setStatusModalAction('close')}
+                      >
+                        {isVi ? 'Đóng lớp' : 'Close Class'}
+                      </Button>
+                    ) : (                                                                                                                                                                   
+                      <Button
+                        type="button"
+                        variant="primary"
+                        onClick={() => setStatusModalAction('reopen')}                                                                                                                      
+                      >
+                        {isVi ? 'Mở lại lớp' : 'Reopen Class'}
+                      </Button>
+                    )}
+                  </div>
             </div>
           )}
         </>
@@ -688,6 +868,118 @@ export const ClassDetails: React.FC = () => {
         onConfirm={executeRemoveMember}
         onCancel={() => setMemberToRemove(null)}
       />
+
+      {/* Modal điều chuyển học viên giữa các lớp (UC009 / FE-88) */}
+      {studentToTransfer && classNumericId !== null && (
+        <TransferStudentModal
+          isOpen={Boolean(studentToTransfer)}
+          onClose={() => setStudentToTransfer(null)}
+          currentClassId={classNumericId}
+          currentClassName={classDetail?.name || ''}
+          student={studentToTransfer}
+          onSuccess={async () => {
+            try {
+              const members = await classService.listMembers(classNumericId);
+              setStudentsRoster(members);
+            } catch {
+              // Ignore reload error
+            }
+          }}
+        />
+      )}
+
+          {/* Modal xác nhận Đóng / Mở lại lớp học (UC008 / Issue #367) */}
+          <ConfirmModal
+            isOpen={statusModalAction !== null}
+            title={                                                                                                                                                                         
+              statusModalAction === 'close'                                                                                                                                                 
+                ? (isVi ? 'Đóng lớp học' : 'Close Class')                                                                                                                                   
+                : (isVi ? 'Mở lại lớp học' : 'Reopen Class')                                                                                                                                
+            }                                                                                                                                                                               
+            message={                                                                                                                                                                       
+              statusModalAction === 'close'                                                                                                                                                 
+                ? (isVi                                                                                                                                                                     
+                    ? `Bạn có chắc chắn muốn đóng lớp học "${classDetail?.name || ''}" không? Học viên sẽ không thể nộp bài tập mới.`                                                       
+                    : `Are you sure you want to close class "${classDetail?.name || ''}"? Students will not be able to submit new assignments.`)                                            
+                : (isVi                                                                                                                                                                     
+                    ? `Bạn có chắc chắn muốn mở lại lớp học "${classDetail?.name || ''}" không?`                                                                                            
+                    : `Are you sure you want to reopen class "${classDetail?.name || ''}"?`)                                                                                                
+            }                                                                                                                                                                               
+            confirmText={isVi ? 'Xác nhận' : 'Confirm'}                                                                                                                                     
+            cancelText={isVi ? 'Hủy bỏ' : 'Cancel'}                                                                                                                                         
+            variant={statusModalAction === 'close' ? 'warning' : 'primary'}                                                                                                                 
+            isLoading={isUpdatingStatus}                                                                                                                                                    
+            onConfirm={handleUpdateStatus}                                                                                                                                                  
+            onCancel={() => setStatusModalAction(null)}                                                                                                                                     
+          />                                                                                                                                                                                
+                                                                                                                                                                                            
+          {/* Modal đổi giáo viên phụ trách (UC008 / Issue #344) */}
+          {showChangeTeacherModal && (
+            <div className="eh-modal-backdrop" onClick={() => setShowChangeTeacherModal(false)} role="dialog" aria-modal="true">
+              <div 
+                className="eh-modal-dialog" 
+                onClick={(e) => e.stopPropagation()}
+              >
+                <div className="eh-modal-header">
+                  <div className="eh-modal-header-left">
+                    <div className="eh-modal-header-icon">
+                      <ArrowRightLeft size={18} />
+                    </div>
+                    <div>
+                      <h3 className="eh-modal-title">
+                        {isVi ? 'Thay đổi giáo viên phụ trách' : 'Change Instructor'}
+                      </h3>
+                      <p className="eh-modal-subtitle">
+                        {classDetail?.name || classCode}
+                      </p>
+                    </div>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => setShowChangeTeacherModal(false)}
+                    className="eh-modal-close-btn"
+                    aria-label={isVi ? 'Đóng' : 'Close'}
+                  >
+                    <X size={18} />
+                  </button>
+                </div>
+                <div className="eh-modal-body">
+                  <p className="text-sm text-secondary mb-4 leading-relaxed">
+                    {isVi
+                      ? `Chọn giảng viên mới để phụ trách và quản lý lớp "${classDetail?.name || classCode}". Giảng viên sẽ tiếp nhận toàn bộ quyền chấm điểm và theo dõi tiến độ của lớp.`
+                      : `Select a new instructor to manage class "${classDetail?.name || classCode}". The instructor will receive grading and tracking permissions.`}
+                  </p>
+                  <div className="mb-2">
+                    <TeacherPicker
+                      selectedTeacherId={quickTeacherId}
+                      isVi={isVi}
+                      onSelectTeacher={(tc) => {
+                        setQuickTeacher(tc);
+                        setQuickTeacherId(tc ? String(tc.id) : '');
+                      }}
+                    />
+                  </div>
+                </div>
+                <div className="eh-modal-footer">
+                  <Button
+                    variant="secondary"
+                    onClick={() => setShowChangeTeacherModal(false)}
+                    disabled={savingQuickTeacher}
+                  >
+                    {isVi ? 'Hủy bỏ' : 'Cancel'}
+                  </Button>
+                  <Button
+                    variant="primary"
+                    onClick={handleExecuteQuickChangeTeacher}
+                    loading={savingQuickTeacher}
+                    disabled={!quickTeacherId || (Boolean(classDetail?.teacher?.id) && String(quickTeacherId) === String(classDetail?.teacher?.id))}
+                  >
+                    {isVi ? 'Xác nhận đổi' : 'Confirm Change'}
+                  </Button>
+                </div>
+              </div>
+            </div>
+          )}
     </div>
   );
 };
