@@ -837,4 +837,20 @@ describe('FE-94: Rich Text Toolbar and Editor Formatting', () => {
       expect(submissionService.submitModule).toHaveBeenCalled();
     });
   });
+
+  it('FE-102: warns and rejects document upload when extracted text has fewer than minimum words', async () => {
+    const { user } = await setup();
+    const shortFile = new File(['short'], 'short_sample.docx', { type: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document' });
+    Object.defineProperty(shortFile, 'size', { value: 2048 });
+    const fileInput = document.querySelector('input[type="file"]') as HTMLInputElement;
+    await user.upload(fileInput, shortFile);
+    await waitFor(() => {
+      expect(screen.getByText(/Tệp bài viết chưa đạt độ dài tối thiểu/)).toBeVisible();
+    });
+  });
+
+  it('displays error when assignment ID in URL is invalid or <= 0', async () => {
+    renderPage(<StudentAssignmentWriting />, '/student/writing/:id', '/student/writing/invalid');
+    expect(await screen.findByText('Mã bài tập không hợp lệ.')).toBeVisible();
+  });
 });
