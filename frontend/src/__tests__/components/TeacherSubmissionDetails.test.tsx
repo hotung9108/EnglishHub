@@ -1697,9 +1697,11 @@ it('R3 Delete refuses an id no longer in the current list', async () => {
   await remediationSetup();
   vi.mocked(answerAnnotationService.deleteAnnotation).mockResolvedValue({ message: 'Deleted' });
   const remove = buttonCallbacks.get('tsd-btn-delete-ann')!;
-  await act(async () => { remove(); });
-  expect(screen.queryByText('Answer note 60')).not.toBeInTheDocument();
-  await act(async () => { remove(); });
+  await act(async () => { await remove(); });
+  await waitFor(() => {
+    expect(screen.queryByText('Answer note 60')).not.toBeInTheDocument();
+  });
+  await act(async () => { await remove(); });
   expect(answerAnnotationService.deleteAnnotation).toHaveBeenCalledTimes(1);
 });
 
