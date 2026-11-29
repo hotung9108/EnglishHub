@@ -210,7 +210,7 @@ const StudentAssignments: React.FC = () => {
         for (const sub of orphanCompletedSubs) {
           const finalSc = getSubmissionFinalScore(sub);
           const isGraded = isSubmissionGraded(sub) || finalSc !== null;
-          const subClassId = (sub as any).classId;
+          const subClassId = (sub as unknown as { classId?: number }).classId;
           const matchedCls = subClassId ? fetchedClasses.find(c => c.id === subClassId) : undefined;
           combined.push({
             id: sub.assignmentId,
