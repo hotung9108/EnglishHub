@@ -209,7 +209,7 @@ public interface ReportMetricsJpaRepository extends Repository<
 			join SubmissionModule sm on sm.submissionId = s.id
 			join AssignmentModule m on m.id = sm.moduleId
 			left join Grading g on g.submissionModuleId = sm.id
-			where s.studentId = :studentId and a.deleted = false
+			where s.studentId = :studentId and (a.deleted = false or s.status in :submissionStatuses)
 			  and s.status in :submissionStatuses and u.role = :studentRole and u.deleted = false
 			  and (:filterClass = false or a.classId = :classId)
 			  and (:filterFrom = false or s.submittedAt >= :fromAt)
@@ -240,7 +240,7 @@ public interface ReportMetricsJpaRepository extends Repository<
 			join SubmissionModule sm on sm.submissionId = s.id
 			join AssignmentModule m on m.id = sm.moduleId
 			join Grading g on g.submissionModuleId = sm.id
-			where s.studentId = :studentId and a.deleted = false
+			where s.studentId = :studentId and (a.deleted = false or s.status in :submissionStatuses)
 			  and s.status in :submissionStatuses and g.status = :completedStatus and g.finalScore is not null
 			  and u.role = :studentRole and u.deleted = false
 			  and (:filterClass = false or a.classId = :classId)
