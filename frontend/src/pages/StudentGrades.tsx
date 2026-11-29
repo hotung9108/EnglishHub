@@ -132,7 +132,7 @@ export const StudentGrades: React.FC = () => {
           id: sub.id ? `grade-${sub.id}` : `grade-${idx}`,
           submissionId: String(sub.id),
           assignmentId: assignmentIdStr,
-          assignmentTitle: assignment?.title || `Bài tập kiểm tra #${assignmentIdStr}`,
+          assignmentTitle: assignment?.title || (isVi ? `Bài tập kiểm tra #${assignmentIdStr} (Đã lưu trữ)` : `Assignment #${assignmentIdStr} (Archived)`),
           className: classTitle,
           skill: detectedSkill,
           submittedDate: sub.submittedAt ? new Date(sub.submittedAt).toLocaleDateString(isVi ? 'vi-VN' : 'en-US') : '2026-03-20',

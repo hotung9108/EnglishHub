@@ -201,6 +201,32 @@ const StudentAssignments: React.FC = () => {
 
         const assignmentResults = await Promise.all(assignmentPromises);
         const combined = assignmentResults.flat();
+
+        // Preserve completed submissions whose assignments were archived/soft-deleted
+        const mappedAssignmentIds = new Set(combined.map(a => a.id));
+        const orphanCompletedSubs = studentSubmissions.filter(s => 
+          !mappedAssignmentIds.has(s.assignmentId) && (isSubmissionGraded(s) || s.status === 'SUBMITTED')
+        );
+        for (const sub of orphanCompletedSubs) {
+          const finalSc = getSubmissionFinalScore(sub);
+          const isGraded = isSubmissionGraded(sub) || finalSc !== null;
+          const subClassId = (sub as unknown as { classId?: number }).classId;
+          const matchedCls = subClassId ? fetchedClasses.find(c => c.id === subClassId) : undefined;
+          combined.push({
+            id: sub.assignmentId,
+            classId: String(subClassId || (fetchedClasses[0]?.id ?? 0)),
+            className: matchedCls?.name || (isVi ? 'Lớp học' : 'Class'),
+            title: isVi ? `Bài tập #${sub.assignmentId} (Đã lưu trữ)` : `Assignment #${sub.assignmentId} (Archived)`,
+            type: 'General Task',
+            status: isGraded ? 'graded' : 'pending',
+            submissionId: sub.id,
+            submittedOn: sub.submittedAt ? new Date(sub.submittedAt).toLocaleDateString('vi-VN') : undefined,
+            teacherName: 'Giảng viên phụ trách',
+            score: finalSc !== null && finalSc !== undefined ? finalSc : undefined,
+            daysLeft: 0,
+          });
+        }
+
         if (isMounted) setRawAssignments(combined);
       } catch (err: unknown) {
         if (!isMounted) return;

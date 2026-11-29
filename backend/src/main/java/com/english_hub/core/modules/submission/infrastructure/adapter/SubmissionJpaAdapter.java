@@ -107,13 +107,29 @@ public class SubmissionJpaAdapter implements SubmissionRepository {
 		return (root, query, criteriaBuilder) -> {
 			List<Predicate> predicates = new ArrayList<>();
 			if (filter.classId() != null) {
-				Subquery<Long> assignmentIds = query.subquery(Long.class);
-				Root<Assignment> assignment = assignmentIds.from(Assignment.class);
-				assignmentIds.select(assignment.get("id"));
-				assignmentIds.where(
-						criteriaBuilder.equal(assignment.get("classId"), filter.classId()),
-						criteriaBuilder.isFalse(assignment.get("deleted")));
-				predicates.add(root.get("assignmentId").in(assignmentIds));
+				Subquery<Long> activeAssignmentIds = query.subquery(Long.class);
+				Root<Assignment> activeAssignment = activeAssignmentIds.from(Assignment.class);
+				activeAssignmentIds.select(activeAssignment.get("id"));
+				activeAssignmentIds.where(
+						criteriaBuilder.equal(activeAssignment.get("classId"), filter.classId()),
+						criteriaBuilder.isFalse(activeAssignment.get("deleted")));
+
+				if (filter.studentId() != null) {
+					Subquery<Long> anyClassAssignmentIds = query.subquery(Long.class);
+					Root<Assignment> anyAssignment = anyClassAssignmentIds.from(Assignment.class);
+					anyClassAssignmentIds.select(anyAssignment.get("id"));
+					anyClassAssignmentIds.where(
+							criteriaBuilder.equal(anyAssignment.get("classId"), filter.classId()));
+
+					// For student history/grades: preserve completed submissions even if assignment was soft-deleted
+					predicates.add(criteriaBuilder.or(
+							root.get("assignmentId").in(activeAssignmentIds),
+							criteriaBuilder.and(
+									root.get("assignmentId").in(anyClassAssignmentIds),
+									root.get("status").in(SubmissionStatus.GRADED, SubmissionStatus.SUBMITTED))));
+				} else {
+					predicates.add(root.get("assignmentId").in(activeAssignmentIds));
+				}
 			}
 			if (filter.assignmentId() != null) {
 				predicates.add(criteriaBuilder.equal(root.get("assignmentId"), filter.assignmentId()));
