@@ -1,0 +1,3 @@
+allprojects {
+    layout.buildDirectory.set(file('D:/ki7/prj1-archive/nfr-tools-20261120/handover-backend-build'))
+}

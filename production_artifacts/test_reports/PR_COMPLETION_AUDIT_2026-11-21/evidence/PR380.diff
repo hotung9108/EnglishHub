@@ -1,0 +1,807 @@
+diff --git a/backend/src/main/java/com/english_hub/core/infrastructure/security/ApiRoutePolicy.java b/backend/src/main/java/com/english_hub/core/infrastructure/security/ApiRoutePolicy.java
+index 1d732cd7..3bc89624 100644
+--- a/backend/src/main/java/com/english_hub/core/infrastructure/security/ApiRoutePolicy.java
++++ b/backend/src/main/java/com/english_hub/core/infrastructure/security/ApiRoutePolicy.java
+@@ -44,6 +44,10 @@ public final class ApiRoutePolicy {
+ 					HttpMethod.GET,
+ 					"/api/v1/classes/{id}/members",
+ 					List.of("ADMIN", "TEACHER", "STUDENT")),
++			new RouteRule(
++					HttpMethod.GET,
++					"/api/v1/classes/{id}/candidates",
++					List.of("ADMIN", "TEACHER")),
+ 			// TẠM — role theo test hiện có, cần chủ cụm Classes xác nhận lại role thật trước khi merge chính thức
+ 			new RouteRule(HttpMethod.PUT, "/api/v1/classes/{id}", List.of("ADMIN")),
+ 			// TẠM — role theo test hiện có, cần chủ cụm Classes xác nhận lại role thật trước khi merge chính thức
+diff --git a/backend/src/main/java/com/english_hub/core/modules/classroom/application/service/ClassService.java b/backend/src/main/java/com/english_hub/core/modules/classroom/application/service/ClassService.java
+index 2dd4ef11..b58dd395 100644
+--- a/backend/src/main/java/com/english_hub/core/modules/classroom/application/service/ClassService.java
++++ b/backend/src/main/java/com/english_hub/core/modules/classroom/application/service/ClassService.java
+@@ -6,6 +6,8 @@
+ import com.english_hub.core.modules.classroom.application.command.CreateClassCommand;
+ import com.english_hub.core.modules.classroom.application.command.UpdateClassCommand;
+ import com.english_hub.core.modules.classroom.application.page.ClassPageRequest;
++import com.english_hub.core.modules.classroom.domain.model.ClassCandidatePage;
++import com.english_hub.core.modules.classroom.domain.model.ClassCandidateStudent;
+ import com.english_hub.core.modules.classroom.domain.model.ClassMember;
+ import com.english_hub.core.modules.classroom.domain.model.ClassMemberDetail;
+ import com.english_hub.core.modules.classroom.domain.model.ClassPage;
+@@ -186,6 +188,20 @@ public List<ClassMemberDetail> listClassMembers(long classId) {
+ 		return classMemberRepository.findMembersWithStudentInfo(classId);
+ 	}
+ 
++	@Transactional(readOnly = true)
++	public ClassCandidatePage listCandidateStudents(long classId, String query, int page, int limit) {
++		if (!classRepository.existsById(classId)) {
++			throw ApiException.notFound(CLASS_NOT_FOUND_MESSAGE);
++		}
++		requireMemberWriteAccess(classId);
++		return classMemberRepository.findCandidateStudents(classId, query, page, limit);
++	}
++
++	@Transactional(readOnly = true)
++	public List<ClassCandidateStudent> listCandidateStudents(long classId, String query, int limit) {
++		return listCandidateStudents(classId, query, 1, limit).candidates();
++	}
++
+ 	@Transactional
+ 	public long addClassMember(long classId, AddClassMemberCommand command) {
+ 		requireMemberWriteAccess(classId);
+diff --git a/backend/src/main/java/com/english_hub/core/modules/classroom/domain/model/ClassCandidatePage.java b/backend/src/main/java/com/english_hub/core/modules/classroom/domain/model/ClassCandidatePage.java
+new file mode 100644
+index 00000000..27b47e2a
+--- /dev/null
++++ b/backend/src/main/java/com/english_hub/core/modules/classroom/domain/model/ClassCandidatePage.java
+@@ -0,0 +1,27 @@
++package com.english_hub.core.modules.classroom.domain.model;
++
++import com.english_hub.core.common.application.BasePageResponse;
++import java.util.List;
++
++public class ClassCandidatePage extends BasePageResponse<ClassCandidateStudent> {
++
++	public ClassCandidatePage(List<ClassCandidateStudent> candidates, int page, int limit, long total) {
++		super(candidates, page, limit, total);
++	}
++
++	public List<ClassCandidateStudent> candidates() {
++		return getContent();
++	}
++
++	public int page() {
++		return getPage();
++	}
++
++	public int limit() {
++		return getSize();
++	}
++
++	public long total() {
++		return getTotalElements();
++	}
++}
+diff --git a/backend/src/main/java/com/english_hub/core/modules/classroom/domain/model/ClassCandidateStudent.java b/backend/src/main/java/com/english_hub/core/modules/classroom/domain/model/ClassCandidateStudent.java
+new file mode 100644
+index 00000000..39eeb520
+--- /dev/null
++++ b/backend/src/main/java/com/english_hub/core/modules/classroom/domain/model/ClassCandidateStudent.java
+@@ -0,0 +1,10 @@
++package com.english_hub.core.modules.classroom.domain.model;
++
++/** An eligible student candidate to be enrolled into a class. */
++public record ClassCandidateStudent(
++		Long id,
++		String fullName,
++		String email,
++		String studentCode,
++		String status) {
++}
+diff --git a/backend/src/main/java/com/english_hub/core/modules/classroom/domain/repository/ClassMemberRepository.java b/backend/src/main/java/com/english_hub/core/modules/classroom/domain/repository/ClassMemberRepository.java
+index db10abe6..2b4952d3 100644
+--- a/backend/src/main/java/com/english_hub/core/modules/classroom/domain/repository/ClassMemberRepository.java
++++ b/backend/src/main/java/com/english_hub/core/modules/classroom/domain/repository/ClassMemberRepository.java
+@@ -1,6 +1,8 @@
+ package com.english_hub.core.modules.classroom.domain.repository;
+ 
+ import com.english_hub.core.common.persistence.repository.IRepository;
++import com.english_hub.core.modules.classroom.domain.model.ClassCandidatePage;
++import com.english_hub.core.modules.classroom.domain.model.ClassCandidateStudent;
+ import com.english_hub.core.modules.classroom.domain.model.ClassMember;
+ import com.english_hub.core.modules.classroom.domain.model.ClassMemberDetail;
+ import java.util.List;
+@@ -12,6 +14,12 @@ public interface ClassMemberRepository extends IRepository<ClassMember, Long> {
+ 
+ 	List<ClassMemberDetail> findMembersWithStudentInfo(Long classId);
+ 
++	ClassCandidatePage findCandidateStudents(long classId, String query, int page, int limit);
++
++	default List<ClassCandidateStudent> findCandidateStudents(long classId, String query, int limit) {
++		return findCandidateStudents(classId, query, 1, limit).candidates();
++	}
++
+ 	long countByClassId(Long classId);
+ 
+ 	boolean existsByClassIdAndStudentId(Long classId, Long studentId);
+diff --git a/backend/src/main/java/com/english_hub/core/modules/classroom/infrastructure/adapter/ClassMemberJpaAdapter.java b/backend/src/main/java/com/english_hub/core/modules/classroom/infrastructure/adapter/ClassMemberJpaAdapter.java
+index 5acf261f..2fa2e2ed 100644
+--- a/backend/src/main/java/com/english_hub/core/modules/classroom/infrastructure/adapter/ClassMemberJpaAdapter.java
++++ b/backend/src/main/java/com/english_hub/core/modules/classroom/infrastructure/adapter/ClassMemberJpaAdapter.java
+@@ -1,5 +1,7 @@
+ package com.english_hub.core.modules.classroom.infrastructure.adapter;
+ 
++import com.english_hub.core.modules.classroom.domain.model.ClassCandidatePage;
++import com.english_hub.core.modules.classroom.domain.model.ClassCandidateStudent;
+ import com.english_hub.core.modules.classroom.domain.model.ClassMember;
+ import com.english_hub.core.modules.classroom.domain.model.ClassMemberDetail;
+ import com.english_hub.core.modules.classroom.domain.repository.ClassMemberRepository;
+@@ -16,6 +18,8 @@
+ import java.util.stream.Collectors;
+ 
+ import org.springframework.cache.annotation.CacheEvict;
++import org.springframework.data.domain.Page;
++import org.springframework.data.domain.PageRequest;
+ import org.springframework.stereotype.Repository;
+ import org.springframework.transaction.annotation.Transactional;
+ 
+@@ -115,4 +119,29 @@ public boolean existsByClassIdAndStudentId(Long classId, Long studentId) {
+ 	public Optional<ClassMember> findByClassIdAndId(Long classId, Long memberId) {
+ 		return jpaRepository.findByClassIdAndId(classId, memberId).map(mapper::toDomain);
+ 	}
++
++	@Override
++	@Transactional(readOnly = true)
++	public ClassCandidatePage findCandidateStudents(long classId, String query, int page, int limit) {
++		int normalizedPage = page <= 0 ? 1 : page;
++		int clampedLimit = limit <= 0 ? 100 : Math.min(limit, 100);
++		String normalizedQuery = query == null ? "" : query.trim();
++		Page<Object[]> paged = jpaRepository.findCandidateStudentsRaw(
++				classId,
++				normalizedQuery,
++				PageRequest.of(normalizedPage - 1, clampedLimit));
++		List<ClassCandidateStudent> candidates = paged.getContent().stream().map(row -> new ClassCandidateStudent(
++				((Number) row[0]).longValue(),
++				(String) row[1],
++				(String) row[2],
++				(String) row[3],
++				(String) row[4])).toList();
++		return new ClassCandidatePage(candidates, normalizedPage, clampedLimit, paged.getTotalElements());
++	}
++
++	@Override
++	@Transactional(readOnly = true)
++	public List<ClassCandidateStudent> findCandidateStudents(long classId, String query, int limit) {
++		return findCandidateStudents(classId, query, 1, limit).candidates();
++	}
+ }
+\ No newline at end of file
+diff --git a/backend/src/main/java/com/english_hub/core/modules/classroom/infrastructure/persistence/repository/ClassMemberJpaRepository.java b/backend/src/main/java/com/english_hub/core/modules/classroom/infrastructure/persistence/repository/ClassMemberJpaRepository.java
+index f8eb2e1e..6e7c8f99 100644
+--- a/backend/src/main/java/com/english_hub/core/modules/classroom/infrastructure/persistence/repository/ClassMemberJpaRepository.java
++++ b/backend/src/main/java/com/english_hub/core/modules/classroom/infrastructure/persistence/repository/ClassMemberJpaRepository.java
+@@ -3,7 +3,11 @@
+ import com.english_hub.core.modules.classroom.infrastructure.persistence.entity.ClassMemberEntity;
+ import java.util.List;
+ import java.util.Optional;
++import org.springframework.data.domain.Page;
++import org.springframework.data.domain.Pageable;
+ import org.springframework.data.jpa.repository.JpaRepository;
++import org.springframework.data.jpa.repository.Query;
++import org.springframework.data.repository.query.Param;
+ 
+ public interface ClassMemberJpaRepository extends JpaRepository<ClassMemberEntity, Long> {
+ 
+@@ -16,4 +20,48 @@ public interface ClassMemberJpaRepository extends JpaRepository<ClassMemberEntit
+ 	boolean existsByClassId(Long classId);
+ 
+ 	Optional<ClassMemberEntity> findByClassIdAndId(Long classId, Long memberId);
++
++	@Query(value = """
++			SELECT u.id, u.full_name, u.email, sp.student_code, CAST(u.status AS text)
++			FROM users u
++			LEFT JOIN student_profiles sp ON sp.user_id = u.id
++			WHERE u.role = 'STUDENT'
++			  AND u.is_deleted = false
++			  AND u.status = 'ACTIVE'
++			  AND u.id NOT IN (
++			      SELECT cm.student_id
++			      FROM class_members cm
++			      WHERE cm.class_id = :classId
++			  )
++			  AND (
++			      :query IS NULL OR :query = '' OR
++			      LOWER(u.full_name) LIKE LOWER(CONCAT('%', :query, '%')) OR
++			      LOWER(u.email) LIKE LOWER(CONCAT('%', :query, '%')) OR
++			      LOWER(COALESCE(sp.student_code, '')) LIKE LOWER(CONCAT('%', :query, '%'))
++			  )
++			ORDER BY u.full_name ASC, u.id ASC
++			""",
++			countQuery = """
++			SELECT COUNT(u.id)
++			FROM users u
++			LEFT JOIN student_profiles sp ON sp.user_id = u.id
++			WHERE u.role = 'STUDENT'
++			  AND u.is_deleted = false
++			  AND u.status = 'ACTIVE'
++			  AND u.id NOT IN (
++			      SELECT cm.student_id
++			      FROM class_members cm
++			      WHERE cm.class_id = :classId
++			  )
++			  AND (
++			      :query IS NULL OR :query = '' OR
++			      LOWER(u.full_name) LIKE LOWER(CONCAT('%', :query, '%')) OR
++			      LOWER(u.email) LIKE LOWER(CONCAT('%', :query, '%')) OR
++			      LOWER(COALESCE(sp.student_code, '')) LIKE LOWER(CONCAT('%', :query, '%'))
++			  )
++			""", nativeQuery = true)
++	Page<Object[]> findCandidateStudentsRaw(
++			@Param("classId") long classId,
++			@Param("query") String query,
++			Pageable pageable);
+ }
+\ No newline at end of file
+diff --git a/backend/src/main/java/com/english_hub/core/modules/classroom/presentation/rest/ClassController.java b/backend/src/main/java/com/english_hub/core/modules/classroom/presentation/rest/ClassController.java
+index 199b34ed..12e7d94a 100644
+--- a/backend/src/main/java/com/english_hub/core/modules/classroom/presentation/rest/ClassController.java
++++ b/backend/src/main/java/com/english_hub/core/modules/classroom/presentation/rest/ClassController.java
+@@ -4,10 +4,14 @@
+ import com.english_hub.core.modules.classroom.application.command.CreateClassCommand;
+ import com.english_hub.core.modules.classroom.application.command.UpdateClassCommand;
+ import com.english_hub.core.modules.classroom.application.service.ClassService;
++import com.english_hub.core.modules.classroom.domain.model.ClassCandidatePage;
++import com.english_hub.core.modules.classroom.domain.model.ClassCandidateStudent;
+ import com.english_hub.core.modules.classroom.domain.model.ClassPage;
+ import com.english_hub.core.modules.classroom.presentation.rest.dto.AddClassMemberRequest;
+ import com.english_hub.core.modules.classroom.presentation.rest.dto.AddedClassMemberResponse;
++import com.english_hub.core.modules.classroom.presentation.rest.dto.ClassCandidateListResponse;
+ import com.english_hub.core.modules.classroom.presentation.rest.dto.ClassDetailResponse;
++import java.util.List;
+ import com.english_hub.core.modules.classroom.presentation.rest.dto.ClassListResponse;
+ import com.english_hub.core.modules.classroom.presentation.rest.dto.ClassMemberListResponse;
+ import com.english_hub.core.modules.classroom.presentation.rest.dto.ClassSummaryResponse;
+@@ -94,6 +98,20 @@ public ResponseEntity<ClassMemberListResponse> listClassMembers(@PathVariable lo
+ 		return ResponseEntity.ok(ClassMemberListResponse.from(classService.listClassMembers(id)));
+ 	}
+ 
++	@GetMapping("/{id}/candidates")
++	public ResponseEntity<ClassCandidateListResponse> listCandidateStudents(
++			@PathVariable long id,
++			@RequestParam(required = false, defaultValue = "") String q,
++			@RequestParam(defaultValue = "1") int page,
++			@RequestParam(defaultValue = "100") int limit) {
++		ClassCandidatePage candidatesPage = classService.listCandidateStudents(id, q, page, limit);
++		return ResponseEntity.ok(ClassCandidateListResponse.of(
++				candidatesPage.candidates(),
++				candidatesPage.page(),
++				candidatesPage.limit(),
++				candidatesPage.total()));
++	}
++
+ 	@PostMapping("/{id}/members")
+ 	public ResponseEntity<AddedClassMemberResponse> addClassMember(
+ 			@PathVariable long id,
+diff --git a/backend/src/main/java/com/english_hub/core/modules/classroom/presentation/rest/dto/ClassCandidateListResponse.java b/backend/src/main/java/com/english_hub/core/modules/classroom/presentation/rest/dto/ClassCandidateListResponse.java
+new file mode 100644
+index 00000000..fd195f6f
+--- /dev/null
++++ b/backend/src/main/java/com/english_hub/core/modules/classroom/presentation/rest/dto/ClassCandidateListResponse.java
+@@ -0,0 +1,29 @@
++package com.english_hub.core.modules.classroom.presentation.rest.dto;
++
++import com.english_hub.core.modules.classroom.domain.model.ClassCandidateStudent;
++import java.util.List;
++
++public record ClassCandidateListResponse(
++		List<ClassCandidateResponse> data,
++		PaginationResponse pagination) {
++
++	public ClassCandidateListResponse(List<ClassCandidateResponse> data) {
++		this(data, null);
++	}
++
++	public static ClassCandidateListResponse from(List<ClassCandidateStudent> candidates) {
++		return new ClassCandidateListResponse(
++				candidates.stream().map(ClassCandidateResponse::from).toList(),
++				null);
++	}
++
++	public static ClassCandidateListResponse of(
++			List<ClassCandidateStudent> candidates,
++			int page,
++			int limit,
++			long total) {
++		return new ClassCandidateListResponse(
++				candidates.stream().map(ClassCandidateResponse::from).toList(),
++				new PaginationResponse(page, limit, total));
++	}
++}
+diff --git a/backend/src/main/java/com/english_hub/core/modules/classroom/presentation/rest/dto/ClassCandidateResponse.java b/backend/src/main/java/com/english_hub/core/modules/classroom/presentation/rest/dto/ClassCandidateResponse.java
+new file mode 100644
+index 00000000..f5a6bc11
+--- /dev/null
++++ b/backend/src/main/java/com/english_hub/core/modules/classroom/presentation/rest/dto/ClassCandidateResponse.java
+@@ -0,0 +1,20 @@
++package com.english_hub.core.modules.classroom.presentation.rest.dto;
++
++import com.english_hub.core.modules.classroom.domain.model.ClassCandidateStudent;
++
++public record ClassCandidateResponse(
++		Long id,
++		String fullName,
++		String email,
++		String studentCode,
++		String status) {
++
++	public static ClassCandidateResponse from(ClassCandidateStudent student) {
++		return new ClassCandidateResponse(
++				student.id(),
++				student.fullName(),
++				student.email(),
++				student.studentCode(),
++				student.status());
++	}
++}
+diff --git a/backend/src/test/java/com/english_hub/core/modules/classroom/integration/ClassApiIntegrationTest.java b/backend/src/test/java/com/english_hub/core/modules/classroom/integration/ClassApiIntegrationTest.java
+index ee2396db..da85948d 100644
+--- a/backend/src/test/java/com/english_hub/core/modules/classroom/integration/ClassApiIntegrationTest.java
++++ b/backend/src/test/java/com/english_hub/core/modules/classroom/integration/ClassApiIntegrationTest.java
+@@ -264,6 +264,68 @@ void studentsCanReadOnlyClassesTheyBelongTo() throws Exception {
+ 				.header("Authorization", teacherWithoutClass), 403, FORBIDDEN);
+ 	}
+ 
++	@Test
++	void candidatesEndpointAllowsAdminAndTeacherOwnerButRejectsOtherTeacherAndStudent() throws Exception {
++		String admin = bearer(adminId, UserRole.ADMIN);
++		String teacherA = bearer(teacherAId, UserRole.TEACHER);
++		String teacherB = bearer(teacherBId, UserRole.TEACHER);
++		String otherStudent = bearer(studentOtherId, UserRole.STUDENT);
++
++		ClassFixture fixture = createClassFixture(teacherAId, studentMemberId);
++		long classId = fixture.classId();
++
++		// Admin can get candidates; enrolled studentMemberId is excluded, studentOtherId is present
++		performRequest(get("/api/v1/classes/{id}/candidates", classId)
++				.header("Authorization", admin))
++				.andExpect(status().isOk())
++				.andExpect(jsonPath("$.data").isArray())
++				.andExpect(jsonPath("$.data[?(@.id == %d)]".formatted(studentMemberId)).doesNotExist())
++				.andExpect(jsonPath("$.data[?(@.id == %d)]".formatted(studentOtherId)).exists());
++
++		// Teacher A (owner) can get candidates
++		performRequest(get("/api/v1/classes/{id}/candidates", classId)
++				.header("Authorization", teacherA))
++				.andExpect(status().isOk())
++				.andExpect(jsonPath("$.data").isArray())
++				.andExpect(jsonPath("$.data[?(@.id == %d)]".formatted(studentMemberId)).doesNotExist())
++				.andExpect(jsonPath("$.data[?(@.id == %d)]".formatted(studentOtherId)).exists());
++
++		// Search query filter works
++		performRequest(get("/api/v1/classes/{id}/candidates", classId)
++				.param("q", "nonexistent-query-string-xyz")
++				.header("Authorization", teacherA))
++				.andExpect(status().isOk())
++				.andExpect(jsonPath("$.data", hasSize(0)))
++				.andExpect(jsonPath("$.pagination.total").value(0));
++
++		// Pagination metadata is present and supports page and limit
++		performRequest(get("/api/v1/classes/{id}/candidates", classId)
++				.param("page", "1")
++				.param("limit", "10")
++				.header("Authorization", admin))
++				.andExpect(status().isOk())
++				.andExpect(jsonPath("$.pagination.page").value(1))
++				.andExpect(jsonPath("$.pagination.limit").value(10))
++				.andExpect(jsonPath("$.pagination.total").isNumber());
++
++		// Teacher B (not owner) is forbidden
++		performRequest(get("/api/v1/classes/{id}/candidates", classId)
++				.header("Authorization", teacherB))
++				.andExpect(status().isForbidden())
++				.andExpect(jsonPath("$.error").value(FORBIDDEN));
++
++		// Student is forbidden
++		performRequest(get("/api/v1/classes/{id}/candidates", classId)
++				.header("Authorization", otherStudent))
++				.andExpect(status().isForbidden());
++
++		// Non-existent class returns 404
++		performRequest(get("/api/v1/classes/{id}/candidates", 999999L)
++				.header("Authorization", teacherA))
++				.andExpect(status().isNotFound())
++				.andExpect(jsonPath("$.error").value(CLASS_NOT_FOUND));
++	}
++
+ 	@Test
+ 	void classListIsScopedByCallerRole() throws Exception {
+ 		String admin = bearer(adminId, UserRole.ADMIN);
+diff --git a/backend/src/test/java/com/english_hub/core/modules/classroom/presentation/rest/ClassControllerTest.java b/backend/src/test/java/com/english_hub/core/modules/classroom/presentation/rest/ClassControllerTest.java
+index 32db4877..5594beb9 100644
+--- a/backend/src/test/java/com/english_hub/core/modules/classroom/presentation/rest/ClassControllerTest.java
++++ b/backend/src/test/java/com/english_hub/core/modules/classroom/presentation/rest/ClassControllerTest.java
+@@ -5,6 +5,8 @@
+ import com.english_hub.core.modules.classroom.application.command.UpdateClassCommand;
+ import com.english_hub.core.modules.classroom.application.service.ClassService;
+ import com.english_hub.core.modules.classroom.application.service.ClassService.ClassDetailResult;
++import com.english_hub.core.modules.classroom.domain.model.ClassCandidatePage;
++import com.english_hub.core.modules.classroom.domain.model.ClassCandidateStudent;
+ import com.english_hub.core.modules.classroom.domain.model.ClassMemberDetail;
+ import com.english_hub.core.modules.classroom.domain.model.ClassPage;
+ import com.english_hub.core.modules.classroom.domain.model.ClassStatus;
+@@ -12,6 +14,7 @@
+ import com.english_hub.core.modules.classroom.domain.model.TeacherInfo;
+ import com.english_hub.core.modules.classroom.presentation.rest.dto.AddClassMemberRequest;
+ import com.english_hub.core.modules.classroom.presentation.rest.dto.AddedClassMemberResponse;
++import com.english_hub.core.modules.classroom.presentation.rest.dto.ClassCandidateListResponse;
+ import com.english_hub.core.modules.classroom.presentation.rest.dto.ClassDetailResponse;
+ import com.english_hub.core.modules.classroom.presentation.rest.dto.ClassListResponse;
+ import com.english_hub.core.modules.classroom.presentation.rest.dto.ClassMemberListResponse;
+@@ -179,6 +182,29 @@ void mapsRemoveMemberToTheSuccessMessage() {
+ 		assertThat(response.getBody()).isEqualTo(new MessageResponse("Đã xoá học viên khỏi lớp."));
+ 	}
+ 
++	@Test
++	void mapsCandidateStudents() {
++		when(classService.listCandidateStudents(3L, "hung", 1, 100))
++				.thenReturn(new ClassCandidatePage(
++						List.of(new ClassCandidateStudent(101L, "Nguyễn Hùng", "hung@example.com", "HV0101", "ACTIVE")),
++						1, 100, 1L));
++
++		ResponseEntity<ClassCandidateListResponse> response = classController.listCandidateStudents(3L, "hung", 1, 100);
++
++		assertThat(response.getStatusCode()).isEqualTo(HttpStatus.OK);
++		ClassCandidateListResponse body = response.getBody();
++		assertThat(body.data()).hasSize(1);
++		assertThat(body.data().getFirst().id()).isEqualTo(101L);
++		assertThat(body.data().getFirst().fullName()).isEqualTo("Nguyễn Hùng");
++		assertThat(body.data().getFirst().email()).isEqualTo("hung@example.com");
++		assertThat(body.data().getFirst().studentCode()).isEqualTo("HV0101");
++		assertThat(body.data().getFirst().status()).isEqualTo("ACTIVE");
++		assertThat(body.pagination()).isNotNull();
++		assertThat(body.pagination().page()).isEqualTo(1);
++		assertThat(body.pagination().limit()).isEqualTo(100);
++		assertThat(body.pagination().total()).isEqualTo(1L);
++	}
++
+ 	private EnglishClass classWithTeacher(long id) {
+ 		EnglishClass englishClass = new EnglishClass(
+ 				"IELTS 6.5 - K12",
+diff --git a/frontend/src/api/__tests__/hooks-and-services.test.ts b/frontend/src/api/__tests__/hooks-and-services.test.ts
+index 16f9e5ce..debf05ef 100644
+--- a/frontend/src/api/__tests__/hooks-and-services.test.ts
++++ b/frontend/src/api/__tests__/hooks-and-services.test.ts
+@@ -357,6 +357,45 @@ test('ClassService - member sub-resources unwrap the data envelope', async () =>
+   assert.strictEqual(mockHttp.calls[2].url, '/classes/15/members/202');
+ });
+ 
++test('ClassService - candidate students endpoint unwraps data envelope', async () => {
++  const mockHttp = new MockHttpClient();
++  const classSvc = new ClassService(mockHttp);
++
++  mockHttp.mockResponse = {
++    data: [
++      { id: 105, fullName: 'Minh Tran', email: 'minh@example.com', studentCode: 'HV0105', status: 'ACTIVE' },
++    ],
++  };
++
++  const candidates = await classSvc.listCandidates(15, { q: 'Minh', limit: 50 });
++  assert.strictEqual(mockHttp.calls[0].method, 'GET');
++  assert.strictEqual(mockHttp.calls[0].url, '/classes/15/candidates');
++  assert.deepStrictEqual(mockHttp.calls[0].options?.params, { q: 'Minh', limit: 50 });
++  assert.deepStrictEqual(candidates, [
++    { id: 105, fullName: 'Minh Tran', email: 'minh@example.com', studentCode: 'HV0105', status: 'ACTIVE' },
++  ]);
++});
++
++test('ClassService - listCandidatesPage supports pagination and returns envelope with metadata', async () => {
++  const mockHttp = new MockHttpClient();
++  const classSvc = new ClassService(mockHttp);
++
++  mockHttp.mockResponse = {
++    data: [
++      { id: 106, fullName: 'Linh Pham', email: 'linh@example.com', studentCode: 'HV0106', status: 'ACTIVE' },
++    ],
++    pagination: { page: 2, limit: 10, total: 106 },
++  };
++
++  const res = await classSvc.listCandidatesPage(15, { q: 'linh@example.com', page: 2, limit: 10 });
++  assert.strictEqual(mockHttp.calls[0].method, 'GET');
++  assert.strictEqual(mockHttp.calls[0].url, '/classes/15/candidates');
++  assert.deepStrictEqual(mockHttp.calls[0].options?.params, { q: 'linh@example.com', page: 2, limit: 10 });
++  assert.deepStrictEqual(res.pagination, { page: 2, limit: 10, total: 106 });
++  assert.strictEqual(res.data.length, 1);
++  assert.strictEqual(res.data[0].id, 106);
++});
++
+ test('buildListParams passes through extra filters for non-user endpoints', () => {
+   assert.deepStrictEqual(buildListParams({ page: 2, limit: 10 }, { status: 'ACTIVE' }), {
+     page: 2,
+diff --git a/frontend/src/api/services/class.service.ts b/frontend/src/api/services/class.service.ts
+index debe5168..ccc350e6 100644
+--- a/frontend/src/api/services/class.service.ts
++++ b/frontend/src/api/services/class.service.ts
+@@ -78,6 +78,25 @@ export interface AddedClassMemberResponse extends MessageResponse {
+   memberId: number;
+ }
+ 
++export interface CandidateStudent {
++  id: number;
++  fullName: string;
++  email: string;
++  studentCode?: string;
++  status: 'ACTIVE' | 'LOCKED' | 'INACTIVE';
++}
++
++export interface CandidateStudentListResponse {
++  data: CandidateStudent[];
++  pagination?: {
++    page: number;
++    limit: number;
++    total: number;
++  };
++}
++
++export type CandidateStudentListParams = { q?: string; page?: number; limit?: number };
++
+ const CLASSES_ENDPOINT = '/classes';
+ 
+ export class ClassService {
+@@ -123,6 +142,38 @@ export class ClassService {
+   async removeMember(id: ClassId, memberId: number): Promise<MessageResponse> {
+     return this.http.delete<MessageResponse>(`${CLASSES_ENDPOINT}/${id}/members/${memberId}`);
+   }
++
++  async listCandidatesPage(
++    id: ClassId,
++    params: CandidateStudentListParams = {},
++    options?: ApiRequestOptions
++  ): Promise<CandidateStudentListResponse> {
++    const queryParams: Record<string, string | number> = {};
++    if (params.q?.trim()) queryParams.q = params.q.trim();
++    if (typeof params.page === 'number') queryParams.page = params.page;
++    if (typeof params.limit === 'number') queryParams.limit = params.limit;
++
++    const response = await this.http.get<CandidateStudentListResponse>(
++      `${CLASSES_ENDPOINT}/${id}/candidates`,
++      {
++        ...options,
++        params: Object.keys(queryParams).length > 0 ? queryParams : undefined,
++      }
++    );
++    return {
++      data: response?.data ?? [],
++      pagination: response?.pagination,
++    };
++  }
++
++  async listCandidates(
++    id: ClassId,
++    params: CandidateStudentListParams = {},
++    options?: ApiRequestOptions
++  ): Promise<CandidateStudent[]> {
++    const res = await this.listCandidatesPage(id, params, options);
++    return res.data;
++  }
+ }
+ 
+ export const classService = new ClassService();
+diff --git a/frontend/src/components/classes/SelectExistingStudentsModal.tsx b/frontend/src/components/classes/SelectExistingStudentsModal.tsx
+index 11c7d48d..1d20ae17 100644
+--- a/frontend/src/components/classes/SelectExistingStudentsModal.tsx
++++ b/frontend/src/components/classes/SelectExistingStudentsModal.tsx
+@@ -4,8 +4,7 @@ import {
+   Check, Loader2, AlertCircle, RefreshCw 
+ } from 'lucide-react';
+ import { useLanguage } from '../../contexts/LanguageContext';
+-import { userService, type UserListItem } from '../../api/services/user.service';
+-import { classService } from '../../api/services/class.service';
++import { classService, type CandidateStudent } from '../../api/services/class.service';
+ 
+ interface SelectExistingStudentsModalProps {
+   isOpen: boolean;
+@@ -36,15 +35,28 @@ export const SelectExistingStudentsModal: React.FC<SelectExistingStudentsModalPr
+   const availableSpots = Math.max(0, capacity - currentCount);
+   const isFull = availableSpots === 0;
+ 
+-  const [students, setStudents] = useState<UserListItem[]>([]);
++  const [students, setStudents] = useState<CandidateStudent[]>([]);
++  const [page, setPage] = useState(1);
++  const [totalCandidates, setTotalCandidates] = useState(0);
+   const [loading, setLoading] = useState(true);
++  const [loadingMore, setLoadingMore] = useState(false);
+   const [error, setError] = useState<string | null>(null);
+   const [searchQuery, setSearchQuery] = useState('');
++  const [debouncedSearchQuery, setDebouncedSearchQuery] = useState('');
+   const [selectedIds, setSelectedIds] = useState<number[]>([]);
+   const [submitting, setSubmitting] = useState(false);
+   const [submitError, setSubmitError] = useState<string | null>(null);
+ 
+   const [reloadKey, setReloadKey] = useState(0);
++  const PAGE_SIZE = 50;
++
++  // Debounce search query changes by 300ms
++  useEffect(() => {
++    const timer = setTimeout(() => {
++      setDebouncedSearchQuery(searchQuery);
++    }, 300);
++    return () => clearTimeout(timer);
++  }, [searchQuery]);
+ 
+   useEffect(() => {
+     if (!isOpen) return;
+@@ -54,9 +66,17 @@ export const SelectExistingStudentsModal: React.FC<SelectExistingStudentsModalPr
+       try {
+         setLoading(true);
+         setError(null);
+-        const res = await userService.listUsers({ role: 'STUDENT', limit: 100 });
++        setPage(1);
++        const trimmed = debouncedSearchQuery.trim();
++        const res = await classService.listCandidatesPage(classId, {
++          q: trimmed || undefined,
++          page: 1,
++          limit: PAGE_SIZE,
++        });
+         if (isMounted) {
+-          setStudents(res.data || []);
++          const list = res.data || [];
++          setStudents(list);
++          setTotalCandidates(res.pagination?.total ?? list.length);
+         }
+       } catch (err: unknown) {
+         if (isMounted) {
+@@ -74,7 +94,38 @@ export const SelectExistingStudentsModal: React.FC<SelectExistingStudentsModalPr
+     return () => {
+       isMounted = false;
+     };
+-  }, [isOpen, isVi, reloadKey]);
++  }, [isOpen, isVi, reloadKey, classId, debouncedSearchQuery]);
++
++  const hasMore = students.length < totalCandidates;
++
++  const handleLoadMore = async () => {
++    if (loadingMore || loading || !hasMore) return;
++    try {
++      setLoadingMore(true);
++      setError(null);
++      const nextPage = page + 1;
++      const trimmed = debouncedSearchQuery.trim();
++      const res = await classService.listCandidatesPage(classId, {
++        q: trimmed || undefined,
++        page: nextPage,
++        limit: PAGE_SIZE,
++      });
++      const incoming = res.data || [];
++      setStudents(prev => {
++        const seen = new Set(prev.map(s => s.id));
++        const added = incoming.filter(s => !seen.has(s.id));
++        return [...prev, ...added];
++      });
++      setPage(nextPage);
++      if (res.pagination?.total !== undefined) {
++        setTotalCandidates(res.pagination.total);
++      }
++    } catch (err: unknown) {
++      setError(err instanceof Error ? err.message : isVi ? 'Không thể tải thêm học viên.' : 'Failed to load more students.');
++    } finally {
++      setLoadingMore(false);
++    }
++  };
+ 
+   // Set of already enrolled student IDs for quick lookup
+   const enrolledSet = useMemo(() => new Set(enrolledStudentIds), [enrolledStudentIds]);
+@@ -84,7 +135,7 @@ export const SelectExistingStudentsModal: React.FC<SelectExistingStudentsModalPr
+     return students.filter(st => !enrolledSet.has(st.id));
+   }, [students, enrolledSet]);
+ 
+-  // Filter by search query (name, email, or id)
++  // Filter by search query (name, email, student code, or id)
+   const filteredStudents = useMemo(() => {
+     if (!searchQuery.trim()) return availableStudents;
+     const q = searchQuery.toLowerCase().trim();
+@@ -92,6 +143,7 @@ export const SelectExistingStudentsModal: React.FC<SelectExistingStudentsModalPr
+       st.fullName.toLowerCase().includes(q) ||
+       st.email.toLowerCase().includes(q) ||
+       String(st.id).includes(q) ||
++      (st.studentCode && st.studentCode.toLowerCase().includes(q)) ||
+       `hv-${st.id}`.includes(q)
+     );
+   }, [availableStudents, searchQuery]);
+@@ -364,9 +416,15 @@ export const SelectExistingStudentsModal: React.FC<SelectExistingStudentsModalPr
+               placeholder={isVi ? 'Tìm kiếm học viên theo tên, email, mã HV...' : 'Search by name, email, student ID...'}
+               value={searchQuery}
+               onChange={(e) => setSearchQuery(e.target.value)}
+-              style={{ paddingLeft: '38px', width: '100%' }}
+-              disabled={loading}
++              style={{ paddingLeft: '38px', paddingRight: (searchQuery !== debouncedSearchQuery) ? '38px' : '12px', width: '100%' }}
+             />
++            {searchQuery !== debouncedSearchQuery && (
++              <Loader2 
++                size={16} 
++                className="animate-spin" 
++                style={{ position: 'absolute', right: '12px', top: '50%', transform: 'translateY(-50%)', color: 'var(--eh-primary, #1B4D3E)' }} 
++              />
++            )}
+           </div>
+ 
+           {/* Selection counter & bulk action bar */}
+@@ -380,8 +438,8 @@ export const SelectExistingStudentsModal: React.FC<SelectExistingStudentsModalPr
+           }}>
+             <span>
+               {isVi 
+-                ? `Tìm thấy ${filteredStudents.length} học viên khả dụng` 
+-                : `${filteredStudents.length} available students found`}
++                ? `Tìm thấy ${totalCandidates} học viên khả dụng${totalCandidates > filteredStudents.length ? ` (đang hiển thị ${filteredStudents.length})` : ''}` 
++                : `${totalCandidates} available students found${totalCandidates > filteredStudents.length ? ` (showing ${filteredStudents.length})` : ''}`}
+             </span>
+             {activeFilteredIds.length > 0 && !isFull && (
+               <button
+@@ -526,6 +584,44 @@ export const SelectExistingStudentsModal: React.FC<SelectExistingStudentsModalPr
+                     </div>
+                   );
+                 })}
++
++                {hasMore && (
++                  <div style={{
++                    padding: '12px 16px',
++                    textAlign: 'center',
++                    borderTop: '1px solid var(--outline-variant, #e2e8f0)',
++                    backgroundColor: 'var(--surface, #ffffff)'
++                  }}>
++                    <button
++                      type="button"
++                      disabled={loadingMore}
++                      onClick={handleLoadMore}
++                      className="btn btn-secondary"
++                      style={{
++                        fontSize: '12.5px',
++                        padding: '6px 16px',
++                        display: 'inline-flex',
++                        alignItems: 'center',
++                        gap: '6px',
++                        borderRadius: '8px',
++                        cursor: loadingMore ? 'not-allowed' : 'pointer'
++                      }}
++                    >
++                      {loadingMore ? (
++                        <>
++                          <Loader2 size={14} className="animate-spin" />
++                          <span>{isVi ? 'Đang tải thêm học viên...' : 'Loading more students...'}</span>
++                        </>
++                      ) : (
++                        <span>
++                          {isVi 
++                            ? `Tải thêm học viên (Đang hiển thị ${students.length}/${totalCandidates})` 
++                            : `Load more students (Showing ${students.length}/${totalCandidates})`}
++                        </span>
++                      )}
++                    </button>
++                  </div>
++                )}
+               </div>
+             )}
+           </div>
+diff --git a/frontend/vite.config.ts b/frontend/vite.config.ts
+index 84dad3f2..0ea67605 100644
+--- a/frontend/vite.config.ts
++++ b/frontend/vite.config.ts
+@@ -40,6 +40,21 @@ export default defineConfig({
+       usePolling: true, // Bắt buộc cho file change detection qua Docker volume trên Windows/WSL
+     },
+     proxy: {
++      '/api': {
++        target: process.env.VITE_BACKEND_PROXY_TARGET || 'https://api-staging.hotung9108.me',
++        changeOrigin: true,
++        secure: false,
++        headers: {
++          Origin: 'https://staging.hotung9108.me',
++          Referer: 'https://staging.hotung9108.me/',
++        },
++        configure: (proxy) => {
++          proxy.on('proxyReq', (proxyReq) => {
++            proxyReq.setHeader('Origin', 'https://staging.hotung9108.me');
++            proxyReq.setHeader('Referer', 'https://staging.hotung9108.me/');
++          });
++        },
++      },
+       '/s3-upload': {
+         target: process.env.VITE_STORAGE_PROXY_TARGET || defaultStorageTarget,
+         changeOrigin: true,

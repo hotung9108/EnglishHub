@@ -1,0 +1,86 @@
+{
+  "row": 165,
+  "id": "NFR_003_MENU_TEACHER_ASSIGNMENTS",
+  "group": "Phi chức năng",
+  "requirement": "USA03",
+  "technique": "Kiểm thử phi chức năng",
+  "title": "Menu teacher: assignments",
+  "precondition": "Đăng nhập Quản lý",
+  "steps": "1. Chuẩn bị dữ liệu và phiên riêng.\n2. Menu teacher: assignments.\n3. Kiểm tra kết quả, lưu bằng chứng và cleanup.",
+  "testData": "{\"kind\":\"menu\",\"role\":\"teacher\",\"route\":\"/teacher/assignments\",\"loginRole\":\"teacher\"}",
+  "expected": "Menu có nhãn, mở đúng URL và trang không báo 404.",
+  "priority": "Trung bình",
+  "sourceReferences": {
+    "USA03": {
+      "pdfPages": [
+        114,
+        115
+      ],
+      "section": "4.1 Usability"
+    }
+  },
+  "parentId": "NFR_003",
+  "variant": {
+    "kind": "menu",
+    "role": "teacher",
+    "route": "/teacher/assignments",
+    "loginRole": "teacher"
+  },
+  "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
+  "originalExpected": "Không cần nhập URL; quay lại đúng trang",
+  "qaseSyncStatus": "SEE_QASE_MAPPING",
+  "startedAt": "2026-11-20T15:23:33.252Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:23:33.253Z",
+      "status": "PASSED",
+      "durationMs": 757
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:23:34.011Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated teacher fixture",
+      "at": "2026-11-20T15:23:34.013Z",
+      "status": "PASSED",
+      "durationMs": 1850
+    },
+    {
+      "phase": "Execution",
+      "description": "Điều hướng menu teacher; từng nhãn phải mở đúng URL",
+      "at": "2026-11-20T15:23:36.022Z",
+      "status": "PASSED",
+      "durationMs": 2573
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:23:38.847Z",
+      "status": "PASSED",
+      "durationMs": 137
+    }
+  ],
+  "screenshots": [
+    "NFR_003_MENU_TEACHER_ASSIGNMENTS/001-step.png",
+    "NFR_003_MENU_TEACHER_ASSIGNMENTS/002-teacher-menu.png",
+    "NFR_003_MENU_TEACHER_ASSIGNMENTS/003-step.png",
+    "NFR_003_MENU_TEACHER_ASSIGNMENTS/004-final.png"
+  ],
+  "evidence": [
+    "NFR_003_MENU_TEACHER_ASSIGNMENTS/browser-network-and-loading.json"
+  ],
+  "actualData": {
+    "role": "teacher",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "PASSED",
+  "durationMs": 5733,
+  "finishedAt": "2026-11-20T15:23:38.985Z"
+}

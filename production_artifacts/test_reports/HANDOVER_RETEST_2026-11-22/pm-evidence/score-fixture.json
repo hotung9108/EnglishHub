@@ -1,0 +1,37 @@
+{
+  "item": {
+    "message": "Tạo bài tập thành công.",
+    "id": 1633,
+    "moduleId": 1691,
+    "title": "SEL1795345985349697688-READING-48336a84e8",
+    "skill": "READING",
+    "instructions": "SRS READING: describe daily practice in English.",
+    "questions": [
+      {
+        "message": "Tạo câu hỏi thành công.",
+        "id": 732
+      }
+    ],
+    "classId": 561,
+    "owner": "teacher",
+    "maxSubmissions": 2
+  },
+  "submissionId": 1168,
+  "submissionModuleId": 1228,
+  "gradingId": 1228,
+  "saved": {
+    "id": 1228,
+    "submissionModuleId": 1228,
+    "method": "TEACHER_MANUAL",
+    "status": "COMPLETED",
+    "aiFeedback": null,
+    "aiTranscript": null,
+    "finalScore": 17,
+    "finalFeedback": "Controlled PM 17/20 = 8.5/10 fixture",
+    "maxScoreSnapshot": 20,
+    "reviewedBy": 4901,
+    "reviewedAt": "2026-11-22T11:14:48.020359Z",
+    "gradedAt": "2026-11-22T11:14:48.020359Z",
+    "aiInstructionSnapshot": null
+  }
+}

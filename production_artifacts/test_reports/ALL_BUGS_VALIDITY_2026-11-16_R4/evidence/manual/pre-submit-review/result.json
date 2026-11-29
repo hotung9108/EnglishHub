@@ -1,0 +1,276 @@
+{
+  "id": "pre-submit-review",
+  "bugs": [
+    "BUG-24"
+  ],
+  "startedAt": "2026-11-16T13:16:23.638Z",
+  "steps": [
+    "Tạo bài Reading+Writing và bắt đầu phần Reading.",
+    "Nhập đáp án nhưng chưa nộp; bấm Xem lại trước khi nộp.",
+    "Ghi trạng thái từng phần và kiểm submission còn IN_PROGRESS; thử quay lại chỉnh sửa nếu có nút."
+  ],
+  "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-manual\\pre-submit-review",
+  "status": "NOT_REPRODUCED",
+  "url": "https://staging.hotung9108.me/student/assignments/471/overview",
+  "actual": {
+    "assignmentId": 471,
+    "submissionId": 318,
+    "text": "Quay lại danh sách bài tập\n/\nSEL17948349003523fbb03-READING-93fd3a6995\nSEL17948349003523fbb03-READING-93fd3a6995\nMã bài tập: #471\n•\nKỹ năng: Reading, Writing\n•\nĐang mở nhận bài\nĐiểm cao nhất\nChưa có điểm\nTHỜI HẠN NỘP\nMở trực tuyến\nSỐ LƯỢT NỘP CHO PHÉP\nTối đa 2 lần (Đã nộp 0/2)\nTiến trình các phần thi (2 kỹ năng)\nHọc viên hoàn thành lần lượt từng kỹ năng theo thứ tự trước khi nộp toàn bộ bài tập\nĐANG LÀM\nPhần 1/2\nĐọc (Reading)\nBắt buộc hoàn thành để tiếp tục\nTiếp tục làm\nSẴN SÀNG\nPhần 2/2\nViết (Writing)\nBắt buộc hoàn thành để tiếp tục\nBắt đầu làm\nKiểm tra và xem lại bài làm trước khi nộp (UC020)\nRà soát danh sách câu trả lời của các kỹ năng. Bạn có thể nhấn \"Sửa câu trả lời\" để chỉnh sửa trước khi nộp chính thức.\nCòn phần thi chưa hoàn thành\nCảnh báo: Bạn vẫn còn phần thi chưa hoàn thành hoặc câu hỏi đang bị bỏ trống. Bạn có thể bấm \"Làm bài ngay\" hoặc \"Sửa câu trả lời\" để hoàn thiện trước khi nộp.\nĐọc (Reading)\nChưa nộp\nĐang chờ làm bài / chưa hoàn tất\nLàm bài ngay\nViết (Writing)\nChưa nộp\nĐang chờ làm bài / chưa hoàn tất\nLàm bài ngay\nLịch sử các lần làm bài\nĐã làm 1 lần\nLần nộp Thời gian nộp Điểm số (Thang 10) Trạng thái Thao tác\nLần 1 Đang thực hiện -- Đang làm\nTiếp tục làm bài\nBạn đang làm bài (Lần 1). Bạn có thể tiếp tục hoàn thành.\nĐiểm số tổng kết môn học sẽ ghi nhận lần làm bài có kết quả tốt nhất của bạn.\nXác nhận Nộp toàn bộ bài tập (Lần 1)\nTiếp tục làm bài (Đọc (Reading))",
+    "actions": [
+      {
+        "href": null,
+        "text": "Quay lại danh sách bài tập",
+        "title": ""
+      },
+      {
+        "href": null,
+        "text": "Tiếp tục làm",
+        "title": ""
+      },
+      {
+        "href": null,
+        "text": "Bắt đầu làm",
+        "title": ""
+      },
+      {
+        "href": null,
+        "text": "Làm bài ngay",
+        "title": ""
+      },
+      {
+        "href": null,
+        "text": "Làm bài ngay",
+        "title": ""
+      },
+      {
+        "href": null,
+        "text": "Tiếp tục làm bài",
+        "title": ""
+      },
+      {
+        "href": null,
+        "text": "Xác nhận Nộp toàn bộ bài tập (Lần 1)",
+        "title": ""
+      },
+      {
+        "href": null,
+        "text": "Tiếp tục làm bài (Đọc (Reading))",
+        "title": ""
+      }
+    ],
+    "parentStatus": "IN_PROGRESS"
+  },
+  "conclusion": "Có thao tác Xem lại trước khi nộp và đã mở được trên staging; parent còn IN_PROGRESS. Chưa nộp cuối từ màn này.",
+  "apiEvents": [
+    {
+      "role": "teacher",
+      "method": "POST",
+      "path": "/classes/150/assignments",
+      "request": {
+        "title": "SEL17948349003523fbb03-READING-93fd3a6995",
+        "description": "Isolated SRS Selenium fixture",
+        "maxSubmissions": 2,
+        "openAt": "2026-11-15T13:16:23.639Z",
+        "closeAt": "2026-11-23T13:16:23.639Z"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo bài tập thành công.",
+        "id": 471
+      },
+      "durationMs": 196,
+      "at": "2026-11-16T13:16:23.835Z"
+    },
+    {
+      "role": "teacher",
+      "method": "POST",
+      "path": "/assignments/471/modules",
+      "request": {
+        "skill": "READING",
+        "taskType": "QUIZ",
+        "orderIndex": 1,
+        "instructions": "SRS READING: describe daily practice in English.",
+        "maxScore": 10
+      },
+      "status": 201,
+      "response": {
+        "message": "Thêm module thành công.",
+        "id": 494
+      },
+      "durationMs": 562,
+      "at": "2026-11-16T13:16:24.399Z"
+    },
+    {
+      "role": "teacher",
+      "method": "POST",
+      "path": "/modules/494/questions",
+      "request": {
+        "content": "SRS question 1: type apple",
+        "questionType": "SHORT_ANSWER",
+        "correctAnswer": {
+          "correctAnswer": "apple"
+        },
+        "score": 10,
+        "orderIndex": 1
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo câu hỏi thành công.",
+        "id": 215
+      },
+      "durationMs": 482,
+      "at": "2026-11-16T13:16:24.882Z"
+    },
+    {
+      "role": "teacher",
+      "method": "POST",
+      "path": "/assignments/471/modules",
+      "request": {
+        "skill": "WRITING",
+        "taskType": "ESSAY",
+        "instructions": "Review fixture writing",
+        "orderIndex": 2,
+        "maxScore": 10
+      },
+      "status": 201,
+      "response": {
+        "message": "Thêm module thành công.",
+        "id": 495
+      },
+      "durationMs": 657,
+      "at": "2026-11-16T13:16:25.540Z"
+    },
+    {
+      "role": "teacher",
+      "method": "PATCH",
+      "path": "/assignments/471/status",
+      "request": {
+        "status": "PUBLISHED"
+      },
+      "status": 200,
+      "response": {
+        "message": "Đã công bố bài tập."
+      },
+      "durationMs": 291,
+      "at": "2026-11-16T13:16:25.832Z"
+    },
+    {
+      "role": "student",
+      "method": "GET",
+      "path": "/submissions?assignmentId=471&limit=100",
+      "status": 200,
+      "response": {
+        "data": [],
+        "pagination": {
+          "page": 1,
+          "limit": 100,
+          "total": 0
+        }
+      },
+      "durationMs": 172,
+      "at": "2026-11-16T13:16:27.500Z"
+    },
+    {
+      "role": "student",
+      "method": "GET",
+      "path": "/submissions?assignmentId=471&limit=100",
+      "status": 200,
+      "response": {
+        "data": [
+          {
+            "id": 318,
+            "assignmentId": 471,
+            "studentId": 1171,
+            "attemptNumber": 1,
+            "status": "IN_PROGRESS",
+            "submittedAt": null,
+            "modules": [
+              {
+                "id": 346,
+                "moduleId": 494,
+                "skill": "READING",
+                "taskType": "QUIZ",
+                "status": "IN_PROGRESS",
+                "grading": {
+                  "finalScore": null,
+                  "maxScoreSnapshot": 10,
+                  "status": "PENDING"
+                }
+              },
+              {
+                "id": 347,
+                "moduleId": 495,
+                "skill": "WRITING",
+                "taskType": "ESSAY",
+                "status": "IN_PROGRESS",
+                "grading": {
+                  "finalScore": null,
+                  "maxScoreSnapshot": 10,
+                  "status": "PENDING"
+                }
+              }
+            ]
+          }
+        ],
+        "pagination": {
+          "page": 1,
+          "limit": 100,
+          "total": 1
+        }
+      },
+      "durationMs": 445,
+      "at": "2026-11-16T13:16:32.756Z"
+    },
+    {
+      "role": "student",
+      "method": "GET",
+      "path": "/submissions/318",
+      "status": 200,
+      "response": {
+        "id": 318,
+        "assignmentId": 471,
+        "studentId": 1171,
+        "attemptNumber": 1,
+        "status": "IN_PROGRESS",
+        "submittedAt": null,
+        "createdAt": "2026-11-16T13:16:31.995905Z",
+        "modules": [
+          {
+            "id": 346,
+            "moduleId": 494,
+            "skill": "READING",
+            "taskType": "QUIZ",
+            "status": "IN_PROGRESS",
+            "grading": {
+              "id": 346,
+              "method": "AUTO",
+              "status": "PENDING",
+              "finalScore": null,
+              "maxScoreSnapshot": 10,
+              "aiFeedback": null,
+              "finalFeedback": null
+            }
+          },
+          {
+            "id": 347,
+            "moduleId": 495,
+            "skill": "WRITING",
+            "taskType": "ESSAY",
+            "status": "IN_PROGRESS",
+            "grading": {
+              "id": 347,
+              "method": "TEACHER_MANUAL",
+              "status": "PENDING",
+              "finalScore": null,
+              "maxScoreSnapshot": 10,
+              "aiFeedback": null,
+              "finalFeedback": null
+            }
+          }
+        ]
+      },
+      "durationMs": 472,
+      "at": "2026-11-16T13:16:34.213Z"
+    }
+  ]
+}

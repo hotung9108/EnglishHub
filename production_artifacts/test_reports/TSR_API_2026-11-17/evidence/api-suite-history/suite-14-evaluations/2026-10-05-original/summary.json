@@ -1,0 +1,90 @@
+{
+  "suite": 14,
+  "group": "Student Evaluation",
+  "date": "2026-10-05",
+  "kind": "RECOVERED_ORIGINAL",
+  "report": "suite-14-evaluations/2026-10-05-original/report.html",
+  "originalAttachment": "https://trello.com/1/cards/6ab79372d345cf1a4b232cff/attachments/6ac3c7e66e84f48e0b362ebf/download/bao_c%C3%A1o_suite_14_20261005_225154.html",
+  "trelloCard": "https://trello.com/c/rkRb0qDG",
+  "trelloCardId": "6ab79372d345cf1a4b232cff",
+  "trelloCurrentName": "[QA-19] API Student Evaluation chạy test case",
+  "originalSha256": "3600d1d3f4a589d11d99c707ba3a17a08dca9ced0e5f5a2a53d492cfba6ba0da",
+  "matchesOldTsrManifest": true,
+  "matchedSourceName": "bao cáo suite 14_20261005_225154  API Student Evaluation chạy test case.html",
+  "localOriginal": "D:\\ki7\\prj1-archive\\suite-history-recovery-20261117\\originals\\6ac3c7e66e84f48e0b362ebf.html",
+  "displayTimeInReport": "Monday, 05 October 2026 22:52:08",
+  "assessmentCaseCountsFromTsr": {
+    "Passed": 71,
+    "Failed": 2
+  },
+  "supportCaseCountsFromTsr": {},
+  "newmanSummaryFromOriginal": {
+    "Requests": {
+      "total": 135,
+      "failed": 0
+    },
+    "Prerequest Scripts": {
+      "total": 131,
+      "failed": 0
+    },
+    "Test Scripts": {
+      "total": 135,
+      "failed": 0
+    },
+    "Assertions": {
+      "total": 737,
+      "failed": 10
+    },
+    "Skipped Tests": {
+      "total": 0,
+      "failed": null
+    }
+  },
+  "candidateLocalCommit": "0b08836fe89261e11a5b931588c24c6184f4bd88",
+  "verifiedApplicationBuild": null,
+  "commitConfidence": "UNVERIFIED_LOCAL_HEAD_CANDIDATE",
+  "notes": "HTML có 10 assertion FAIL; export có 2 ca FAIL gắn #102. Nhiều assertion lỗi trên cùng ca và kiểm tra bổ sung; không quy đổi 10 assertion thành 10 ca hoặc 10 bug.",
+  "trelloComments": [
+    {
+      "at": "2026-10-06T10:54:08.262Z",
+      "text": "Đã hoàn thành nhiệm vụ",
+      "url": "https://trello.com/c/rkRb0qDG#comment-6ac4d350265f5bff114b6ad6"
+    },
+    {
+      "at": "2026-10-05T16:01:51.154Z",
+      "text": "[https://app.qase.io/run/EAM/dashboard/16](https://app.qase.io/run/EAM/dashboard/16 \"‌\") link test run trên Qase",
+      "url": "https://trello.com/c/rkRb0qDG#comment-6ac3c9ef522af9a2e677572f"
+    },
+    {
+      "at": "2026-10-05T15:53:20.347Z",
+      "text": "[bao cáo suite 14\\_20261005\\_225154.html](https://trello.com/1/cards/6ab79372d345cf1a4b232cff/attachments/6ac3c7e66e84f48e0b362ebf/download/bao_c%C3%A1o_suite_14_20261005_225154.html \"‌\") báo cáo test run API Student Evaluation chạy test case",
+      "url": "https://trello.com/c/rkRb0qDG#comment-6ac3c7f05b93891cf3a8abec"
+    },
+    {
+      "at": "2026-10-03T16:11:15.158Z",
+      "text": "xin thêm thời gian vì task trước bị chậm, mới hoàn thành task tạo test case",
+      "url": "https://trello.com/c/rkRb0qDG#comment-6ac12923dfde7ba3188099dd"
+    }
+  ],
+  "issueLinks": [
+    {
+      "number": 102,
+      "url": "https://github.com/hotung9108/EnglishHub/issues/102",
+      "title": "[BE20] Giáo viên không phụ trách lớp vẫn đọc được danh sách và chi tiết đánh giá học viên",
+      "stateNowInSnapshot": "CLOSED",
+      "createdAt": "2026-10-05T15:23:19Z",
+      "closedAt": "2026-10-14T13:47:24Z",
+      "comments": [
+        {
+          "url": "https://github.com/hotung9108/EnglishHub/issues/102#issuecomment-6117026187",
+          "text": "Xác nhận lỗi.\n\nNguyên nhân lỗi: Chưa thực hiện kiểm tra giáo viên phụ trách khi thực hiện Request.\n\nGiải pháp: Thêm kiểm tra giáo viên phụ trách lớp trước khi thực hiện Request.\n\nSửa đổi bố sung: \n\n- `ADMIN` được quyền xem mọi `student evaluation` nhưng ko được thêm, sửa xóa.\n\n- `TEACHER` khi ko còn phụ trách lớp ko được phép xem, thêm, sửa, xóa `student evaluation` mà bản thân từng thực hiện, chỉ `TEACHER` đang phụ trách lớp mới có quyền.\n\nĐã sửa trong [Pull request #139](https://github.com/hotung9108/EnglishHub/pull/139)\n\nYêu cầu xác nhận lại bởi @Zawn-Tsu "
+        },
+        {
+          "url": "https://github.com/hotung9108/EnglishHub/issues/102#issuecomment-6169868841",
+          "text": "Retest issue #102 trên staging ngày 14/10/2026: **PASS**.\n\n- Giáo viên ngoài lớp đọc đánh giá với classId được chỉ rõ hoặc đọc detail → HTTP 403.\n- List không truyền classId → HTTP 200 và chỉ trả dữ liệu theo quyền của giáo viên, theo contract đã thống nhất.\n- Giáo viên phụ trách và học viên tự xem vẫn truy cập đúng quyền; 25/25 case và 73/73 assertions PASS.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438478/BANG-CHUNG.html)"
+        }
+      ]
+    }
+  ],
+  "exportSource": "TSR_case_results.csv (recovered 08/10); not independently claiming same execution as HTML"
+}

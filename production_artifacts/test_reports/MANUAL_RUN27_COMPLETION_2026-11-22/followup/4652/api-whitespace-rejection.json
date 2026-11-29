@@ -1,0 +1,6 @@
+{
+  "status": 400,
+  "data": {
+    "error": "Email không được chứa khoảng trắng ở đầu hoặc cuối."
+  }
+}

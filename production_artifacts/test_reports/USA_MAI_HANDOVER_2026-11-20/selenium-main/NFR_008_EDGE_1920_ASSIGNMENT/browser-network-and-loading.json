@@ -1,0 +1,341 @@
+{
+  "controls": [
+    {
+      "ariaLabel": null,
+      "className": "btn btn-primary",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Tạo lớp học mới",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Quản lý tài khoản",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Báo cáo thống kê",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-ghost btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Xem tất cả lớp",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Chi tiết",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Chi tiết",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Chi tiết",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Chi tiết",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Chi tiết",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Chi tiết",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "w-full text-left p-2.5 rounded-lg border border-outline-variant/30 hover:border-primary/40 hover:bg-surface-hover transition-all flex items-center justify-between text-xs font-semibold text-on-surface",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Danh sách học viên toàn trường",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "w-full text-left p-2.5 rounded-lg border border-outline-variant/30 hover:border-primary/40 hover:bg-surface-hover transition-all flex items-center justify-between text-xs font-semibold text-on-surface",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Quản lý đội ngũ giảng viên",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "w-full text-left p-2.5 rounded-lg border border-outline-variant/30 hover:border-primary/40 hover:bg-surface-hover transition-all flex items-center justify-between text-xs font-semibold text-on-surface",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Nhật ký kiểm tra chấm điểm",
+      "title": "",
+      "type": "button"
+    }
+  ],
+  "errors": [],
+  "loading": [
+    {
+      "at": "2026-11-20T15:29:42.546Z",
+      "buttons": [
+        {
+          "disabled": true,
+          "spinner": false,
+          "text": "Đang xác thực..."
+        }
+      ],
+      "route": "/login"
+    }
+  ],
+  "requests": [
+    {
+      "at": "2026-11-20T15:29:43.087Z",
+      "durationMs": 539,
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "query": "",
+      "response": {
+        "accessToken": "[REDACTED]",
+        "message": "Đăng nhập thành công.",
+        "refreshToken": "[REDACTED]",
+        "user": {
+          "email": "sel1795187993418d6c54e-uiadmin-3f6fc96042@example.invalid",
+          "fullName": "Selenium UiAdmin dfgfcjgaec",
+          "id": 2977,
+          "role": "ADMIN"
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-20T15:29:43.314Z",
+      "durationMs": 227,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1795187993418d6c54e-uiadmin-3f6fc96042@example.invalid",
+        "fullName": "Selenium UiAdmin dfgfcjgaec",
+        "id": 2977,
+        "role": "ADMIN",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-20T15:29:43.789Z",
+      "durationMs": 313,
+      "method": "GET",
+      "path": "/api/v1/admin/users",
+      "query": "?page=1&limit=1&role=TEACHER",
+      "response": {
+        "data": [
+          {
+            "email": "tran.anh.thang@gmail.com",
+            "fullName": "Trần Anh Thắng",
+            "id": 2,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 1,
+          "page": 1,
+          "total": 21
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-20T15:29:43.805Z",
+      "durationMs": 330,
+      "method": "GET",
+      "path": "/api/v1/admin/users",
+      "query": "?page=1&limit=1&role=STUDENT",
+      "response": {
+        "data": [
+          {
+            "email": "nguyen.dieu.mai@gmail.com",
+            "fullName": "Nguyễn Diệu Mai",
+            "id": 3,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 1,
+          "page": 1,
+          "total": 31
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-20T15:29:43.814Z",
+      "durationMs": 338,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=1",
+      "response": {
+        "data": [
+          {
+            "id": 411,
+            "name": "SEL1795188360527f5438a-Main-824ed0",
+            "status": "COMPLETED",
+            "teacherId": 3046
+          }
+        ],
+        "pagination": {
+          "limit": 1,
+          "page": 1,
+          "total": 127
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-20T15:29:43.983Z",
+      "durationMs": 507,
+      "method": "GET",
+      "path": "/api/v1/reports/overview",
+      "query": "",
+      "response": {
+        "assignedAssignmentCount": 26,
+        "averageScorePercent": 91.94,
+        "classCount": 7,
+        "completionRatePercent": 44.9,
+        "pendingByStatus": {
+          "AI_GRADED": 1,
+          "FAILED": 6,
+          "PENDING": 18
+        },
+        "pendingGradingCount": 25
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-20T15:29:43.987Z",
+      "durationMs": 510,
+      "method": "GET",
+      "path": "/api/v1/reports/classes",
+      "query": "?limit=6",
+      "response": {
+        "data": [
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 394,
+            "className": "SEL1795187993418d6c54e-Foreign-b3b177",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 10,
+            "averageScorePercent": 92.5,
+            "classId": 393,
+            "className": "SEL1795187993418d6c54e-Main-a63424",
+            "completionRatePercent": 40,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 326,
+            "className": "SEL179510807102828222a-Foreign-77afbb",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 1,
+            "averageScorePercent": 100,
+            "classId": 325,
+            "className": "SEL179510807102828222a-Main-5a1dd8",
+            "completionRatePercent": 50,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 3,
+            "className": "Lớp học Claude Code",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 9,
+            "averageScorePercent": 88,
+            "classId": 2,
+            "className": "IELTS Foundation – Lớp kiểm thử 01",
+            "completionRatePercent": 88.89,
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 6,
+          "page": 1,
+          "total": 7
+        }
+      },
+      "status": 200
+    }
+  ],
+  "url": "https://staging.hotung9108.me/admin/dashboard"
+}

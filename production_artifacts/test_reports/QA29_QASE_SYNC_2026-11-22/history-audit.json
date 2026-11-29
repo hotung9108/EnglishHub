@@ -1,0 +1,3633 @@
+{
+  "catalogCount": 361,
+  "matchedRawResults": 361,
+  "counts": {
+    "PASSED": 301,
+    "BLOCKED": 3,
+    "FAILED": 53,
+    "SKIPPED": 4
+  },
+  "missingEvidence": [],
+  "unmatchedResults": [],
+  "definitionDifferences": [],
+  "sourceSummaryHashes": {
+    "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json": "486a0a0456f9aa22bf0c06de69ad5b0eb66ba307f8b9588c52e1d649eb5bb02e",
+    "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json": "da901d76b5c3ac6b6e8f35854877451bb7bf10dc3184b55226c75da3830f6d1d",
+    "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json": "e0547fe11e674009481f0d860db5224fe7e7174be2ee34cfd24b8c0d2a4a18b1",
+    "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json": "4bbcf0a34736a994832c8b669c5db8a7ea8f6344b8b28c1789c41a1f725bb501",
+    "test\\selenium\\reports\\final-srs-scr002-20261121\\summary.json": "2c6bbd9a2bca4aee4d37f17476bb171158a7622524154a5b0db76bb8f4cee3b3"
+  },
+  "rows": [
+    {
+      "id": "LOGIN_001",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:02.983Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_002",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:06.026Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_003",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:09.772Z",
+      "evidenceFiles": 11,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_004",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:12.423Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_005",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:14.561Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_006",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:16.868Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_007",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:19.297Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_008",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:21.288Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_009",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:23.086Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_010_LEADING",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:23.951Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_010_TRAILING",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:24.939Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_010_BOTH",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:26.167Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_011",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:28.427Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_012",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:31.442Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_013",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:40.685Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_014",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:52.097Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_015",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:54.584Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_016",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:57.604Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_017",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:00.861Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_018",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:03.310Z",
+      "evidenceFiles": 4,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_019",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:08.095Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_020_EMAIL",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:16.914Z",
+      "evidenceFiles": 4,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_020_PASSWORD",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:18.353Z",
+      "evidenceFiles": 4,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_021_ADMIN",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:19.604Z",
+      "evidenceFiles": 3,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_021_TEACHER",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:21.134Z",
+      "evidenceFiles": 3,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_021_STUDENT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:24.896Z",
+      "evidenceFiles": 3,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_022",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:28.640Z",
+      "evidenceFiles": 12,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_023",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:03.040Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_024",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:02.940Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_025",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:32.578Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGOUT_001",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:36.633Z",
+      "evidenceFiles": 10,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGOUT_002",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:40.401Z",
+      "evidenceFiles": 10,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGOUT_003",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:44.936Z",
+      "evidenceFiles": 11,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGOUT_004",
+      "status": "BLOCKED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:48.415Z",
+      "evidenceFiles": 9,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGOUT_005",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:53.924Z",
+      "evidenceFiles": 13,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "PROF_001_NAME",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:58.619Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "PROF_001_EMAIL",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:43:03.502Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "PROF_001_PHONE",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:43:09.254Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "PROF_002",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:43:31.117Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "PROF_003",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:43:39.925Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "PROF_004_BELOW",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:43:45.718Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "PROF_004_AT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:43:52.658Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "PROF_004_ABOVE",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:44:02.120Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "PROF_005",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:44:06.623Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "PROF_006",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:44:12.238Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "PROF_007",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:44:21.746Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "PROF_008",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:44:27.869Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "PROF_009",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:44:32.431Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "PROF_010",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:44:38.759Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "PROF_011",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:44:44.766Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "PROF_012",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:01.215Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "USER_001",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:10.062Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "USER_002",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:15.440Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "USER_003",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:24.192Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "USER_004_STUDENT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:29.685Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "USER_004_TEACHER",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:38.705Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "USER_004_ADMIN",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:43.944Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "USER_005",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:53.413Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "USER_006",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:00.287Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "USER_007_NAME",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:05.803Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "USER_007_EMAIL",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:11.207Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "USER_007_ROLE",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:18.649Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "USER_008",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:23.877Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "USER_009",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:30.788Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "USER_010_CREATE",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:36.720Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "USER_010_EDIT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:41.904Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "USER_011",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:47.205Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "USER_012",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:57.220Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "USER_013_PAGE",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:01.895Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "USER_013_SIZE",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:06.391Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RBAC_001",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:14.162Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RBAC_002",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:18.999Z",
+      "evidenceFiles": 4,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RBAC_003",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:06.505Z",
+      "evidenceFiles": 4,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RBAC_004",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:06.346Z",
+      "evidenceFiles": 4,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RBAC_005",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:14.380Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RBAC_006_MISSING",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:17.069Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RBAC_006_INVALID",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:20.002Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "TCHR_001",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:24.150Z",
+      "evidenceFiles": 4,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "TCHR_002",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:33.471Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "TCHR_003_NAME",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:39.672Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "TCHR_003_EMAIL",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:44.972Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "TCHR_003_DUPLICATE",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:50.451Z",
+      "evidenceFiles": 4,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "TCHR_004_LOCK",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:56.777Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "TCHR_004_UNLOCK",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:48:03.232Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "STDT_001",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:48:10.563Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "STDT_002",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:48:17.470Z",
+      "evidenceFiles": 4,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "STDT_003",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:48:33.376Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "STDT_004",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:48:37.315Z",
+      "evidenceFiles": 4,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "CLS_001",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:48:46.815Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "CLS_002",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:48:51.403Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "CLS_003",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:48:56.261Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "CLS_004",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:49:06.402Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "CLS_005",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:49:17.643Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "CLS_006",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:49:29.391Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "CLS_007_CLOSE",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:49:36.162Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "CLS_007_REOPEN",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:49:44.618Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "CLS_008",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:49:53.225Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "MEM_001",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:50:04.071Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "MEM_002",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:50:11.101Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "MEM_003_CANCEL",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:50:16.846Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "MEM_003_CONFIRM",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:50:23.654Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "MEM_004_BELOW",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:52:29.157Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "MEM_004_AT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:54:26.083Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "MEM_004_ABOVE",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:56:25.584Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "MEM_005",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:09.821Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "CLV_001",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:23.735Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "CLV_002",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:13.669Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "CLV_003",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:40.157Z",
+      "evidenceFiles": 4,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_001_WRITING",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:25.609Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_001_SPEAKING",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:47.680Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_001_READING",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:02.106Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_001_LISTENING",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:17.160Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_002",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:31.673Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_003_CANCEL",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:51.169Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_003_CONFIRM",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:43:11.724Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_004",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:43:38.813Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_005",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:43:59.507Z",
+      "evidenceFiles": 12,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_006",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:44:15.901Z",
+      "evidenceFiles": 10,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_007",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:44:23.423Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_008_BELOW",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:44:44.134Z",
+      "evidenceFiles": 9,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_008_AT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:07.035Z",
+      "evidenceFiles": 9,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_008_ABOVE",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:24.807Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_009",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:29.820Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_010",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:35.855Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_011",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:40.438Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_012",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:48.406Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_013",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:56.073Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_014",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:01.030Z",
+      "evidenceFiles": 4,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_015_MAXIMUMSCORE_NEG_1",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:04.732Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_015_MAXIMUMSCORE_0",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:07.883Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_015_MAXIMUMSCORE_0_5",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:12.258Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_015_MAXIMUMSCORE_1000",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:19.725Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_015_QUESTIONSCORE_NEG_1",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:23.083Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_015_QUESTIONSCORE_0",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:27.543Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_015_QUESTIONSCORE_0_5",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:33.596Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_015_QUESTIONSCORE_1000",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:37.602Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_016",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:55.133Z",
+      "evidenceFiles": 4,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_017",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:13.613Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_018",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:32.020Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_019",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:43.278Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_020",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:49.883Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_021",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:48:05.016Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_022",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:53.845Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_001",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:01.207Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_002",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:08.150Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_003",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:29.801Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_004_MIN_BELOW",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:39.837Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_004_MIN_AT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:54.749Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_004_MAX_AT",
+      "status": "SKIPPED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:56:25.815Z",
+      "evidenceFiles": 0,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_004_MAX_ABOVE",
+      "status": "SKIPPED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:56:25.836Z",
+      "evidenceFiles": 0,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_005",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:43:04.515Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_006",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:43:37.573Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_007",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:43:56.196Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_008",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:44:06.165Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_009",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:44:17.376Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_010",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:44:39.443Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_011",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:44:58.945Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_012_FIRST",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:16.603Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_012_LAST",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:44.622Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_012_EXCEEDED",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:14.097Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_013",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:34.654Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_014",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:55.182Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_015",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:07.347Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_016",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:30.173Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_017",
+      "status": "SKIPPED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:56:25.852Z",
+      "evidenceFiles": 0,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_018",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:44.429Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_019_FIRST",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:57.681Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_019_LAST",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:48:13.287Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_019_EXHAUSTED",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:48:27.749Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_020",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:48:37.430Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_021",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:48:47.714Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_022",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:48:58.048Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "DO_023",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:49:56.975Z",
+      "evidenceFiles": 18,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_001",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:48:29.798Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_002",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:48:45.909Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_003",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:49:10.529Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_004",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:49:42.602Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_005",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:50:02.527Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_006",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:50:18.543Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_007",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:50:45.467Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_008_ACCEPTED",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:51:18.171Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_008_REJECTED",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:51:50.476Z",
+      "evidenceFiles": 10,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_009",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:52:09.065Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_010_EMPTY",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:52:50.731Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_010_SHORT",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:53:33.098Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_010_OTHER_LANGUAGE",
+      "status": "SKIPPED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:56:25.870Z",
+      "evidenceFiles": 0,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_011",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:54:08.319Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_012",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:55:01.001Z",
+      "evidenceFiles": 9,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_013_SCORE_0",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:50:13.531Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_013_SCORE_5",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:50:30.104Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_013_SCORE_10",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:50:46.965Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_014_EXACT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:51:01.577Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_014_CASE",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:51:15.189Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_014_WHITESPACE",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:51:30.024Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_015",
+      "status": "BLOCKED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:51:32.091Z",
+      "evidenceFiles": 3,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_016",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:51:39.850Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "SCR_001",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:51:43.504Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "SCR_002",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-scr002-20261121\\summary.json",
+      "procedureSha256": "f61652c065be1aa2446425ab7c42361f27b0c695e4268cfe05f0147b0e218530",
+      "finishedAt": "2026-11-21T09:01:27.884Z",
+      "evidenceFiles": 4,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "SCR_003",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:51:55.411Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "SCR_004",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:55:43.190Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "SCR_005_OUT_OF_RANGE",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:56:09.206Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "SCR_005_MISSING_REASON",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:56:39.211Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RES_001",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:52:05.210Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RES_002",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:52:10.601Z",
+      "evidenceFiles": 4,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RES_003",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:52:20.431Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RES_004",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:52:33.347Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RES_005",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:56:46.016Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RES_006",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:57:02.680Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RES_007",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:57:09.275Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RES_008_CLASS_COUNT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:56:34.117Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RES_008_COMPLETION_RATE_PERCENT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:56:42.580Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RES_008_AVERAGE_SCORE_PERCENT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:56:46.841Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RES_008_PENDING_GRADING_COUNT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:56:51.111Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RES_008_USERS",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:57:04.866Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RES_008_SUBMISSIONS",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:57:19.380Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RES_008_DISTRIBUTION",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:57:33.100Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RES_009",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:57:46.343Z",
+      "evidenceFiles": 4,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RES_010",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:57:57.228Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_001_LOGIN",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:01.437Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_001_CLASS_STEP1",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:08.485Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_001_CLASS_STEP2",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:15.520Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_001_CLASS",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:46.213Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_001_ASSIGNMENT",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:41:56.087Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_001_GRADING",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:14.504Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_002_LOGIN",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:20.520Z",
+      "evidenceFiles": 10,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_002_CREATE",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:34.568Z",
+      "evidenceFiles": 11,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_002_SUBMIT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:42:48.923Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_002_GRADING",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:43:09.424Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_003_BACK_CLASS",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:43:32.309Z",
+      "evidenceFiles": 4,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_003_BACK_GRADING",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:43:51.265Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_003_BACK_RESULT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:44:04.569Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_DASHBOARD",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:44:09.821Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_ACCOUNTS",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:44:15.333Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_CLASSES",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:44:20.599Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_TEACHERS",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:44:26.250Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_STUDENTS",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:44:31.316Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_REPORTS",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:44:38.628Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_AUDIT_GRADINGS",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:44:44.978Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_COVERAGE",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:44:49.933Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_003_MENU_TEACHER_DASHBOARD",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:44:55.343Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_003_MENU_TEACHER_CLASSES",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:03.795Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_003_MENU_TEACHER_ASSIGNMENTS",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:12.663Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_003_MENU_TEACHER_PROGRESS",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:19.294Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_003_MENU_TEACHER_COVERAGE",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:23.621Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_DASHBOARD",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:27.476Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_CLASSES",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:31.867Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_ASSIGNMENTS",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:38.017Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_GRADES",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:42.962Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_FEEDBACK",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:47.896Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_COVERAGE",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:50.863Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_SETTINGS",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:55.267Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_ANALYTICS",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:45:59.382Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_004_DRAFT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:18.663Z",
+      "evidenceFiles": 9,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_004_CANCEL",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:26.674Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_005_EDIT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:36.142Z",
+      "evidenceFiles": 9,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_005_DELETE",
+      "status": "BLOCKED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:44.477Z",
+      "evidenceFiles": 9,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_005_LOCK",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:53.941Z",
+      "evidenceFiles": 9,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_006",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:46:59.309Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_007_ACCOUNTS_ACTIVE",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:04.204Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_007_ACCOUNTS_LOCKED",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:09.915Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_007_ASSIGNMENTS_DRAFT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:16.093Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_007_ASSIGNMENTS_PUBLISHED",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:22.864Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_007_ASSIGNMENTS_CLOSED",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:32.216Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_008_CHROME_1920_LOGIN",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:36.017Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_008_CHROME_1920_CLASS_STEP1",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:42.118Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_008_CHROME_1920_CLASS_STEP2",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:50.463Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_008_CHROME_1920_CLASS",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:47:56.820Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_008_CHROME_1920_ASSIGNMENT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:48:02.402Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_008_CHROME_1920_GRADING",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:48:18.246Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_008_CHROME_1366_LOGIN",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:48:22.758Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_008_CHROME_1366_CLASS_STEP1",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:48:27.618Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_008_CHROME_1366_CLASS_STEP2",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:48:33.180Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_008_CHROME_1366_CLASS",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:48:39.825Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_008_CHROME_1366_ASSIGNMENT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:48:44.660Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_008_CHROME_1366_GRADING",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:49:00.652Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_008_EDGE_1920_LOGIN",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:49:02.930Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_008_EDGE_1920_CLASS_STEP1",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:49:08.999Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_008_EDGE_1920_CLASS_STEP2",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:49:16.659Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_008_EDGE_1920_CLASS",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:49:27.612Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_008_EDGE_1920_ASSIGNMENT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:49:35.392Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_008_EDGE_1920_GRADING",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:49:53.801Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_008_EDGE_1366_LOGIN",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:49:57.427Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_008_EDGE_1366_CLASS_STEP1",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:50:05.553Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_008_EDGE_1366_CLASS_STEP2",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:50:11.998Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_008_EDGE_1366_CLASS",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:50:19.923Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_008_EDGE_1366_ASSIGNMENT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:50:24.875Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_008_EDGE_1366_GRADING",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:50:42.229Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_009_ACCOUNTS",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:50:48.101Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_009_CLASSES",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:50:52.665Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "NFR_009_ASSIGNMENTS",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\nfr\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:50:57.252Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_026_ADMIN",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:58:00.491Z",
+      "evidenceFiles": 10,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_026_TEACHER",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:57:12.627Z",
+      "evidenceFiles": 10,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_026_STUDENT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:52:36.512Z",
+      "evidenceFiles": 10,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_028_LOCKED_TEACHER",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:57:16.043Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGIN_028_LOCKED_ADMIN",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:58:03.974Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGOUT_006_TEACHER",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:57:20.183Z",
+      "evidenceFiles": 10,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGOUT_006_STUDENT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:52:40.002Z",
+      "evidenceFiles": 10,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGOUT_007_ADMIN",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:58:07.990Z",
+      "evidenceFiles": 11,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGOUT_007_TEACHER",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:57:23.340Z",
+      "evidenceFiles": 11,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "LOGOUT_007_STUDENT",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:52:42.994Z",
+      "evidenceFiles": 11,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "PROF_013_MIN_BELOW",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:58:12.265Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "PROF_013_MIN_AT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:58:18.174Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "PROF_013_MIN_ABOVE",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:58:23.655Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "PROF_014_NO_UPPERCASE",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:58:28.541Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "PROF_014_NO_DIGIT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:58:32.910Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "PROF_015_TEACHER",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:57:28.515Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "PROF_015_STUDENT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:52:49.077Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "USER_014_TEACHER",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:58:42.575Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "USER_014_ADMIN",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:58:50.227Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "USER_015_CANCEL_LOCK",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:58:57.077Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "USER_015_CANCEL_UNLOCK",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:59:04.464Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RBAC_007_STUDENT_ADMIN",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:59:12.055Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RBAC_007_TEACHER_STUDENT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:59:21.729Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RBAC_007_TEACHER_ADMIN",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:59:30.119Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RBAC_007_ADMIN_TEACHER",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:59:36.747Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RBAC_007_ADMIN_STUDENT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:59:44.236Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RBAC_008_TEACHER",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:57:30.688Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "RBAC_008_STUDENT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:52:51.228Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "TCHR_005",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:59:48.436Z",
+      "evidenceFiles": 4,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "TCHR_006",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:59:55.742Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "STDT_005_NAME",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T09:00:02.094Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "STDT_005_EMAIL",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T09:00:07.857Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "STDT_005_INVALID_EMAIL",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T09:00:23.890Z",
+      "evidenceFiles": 4,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "CLV_004_EMPTY_TEACHER",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:57:45.373Z",
+      "evidenceFiles": 4,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "CLV_005_STUDENT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:52:55.750Z",
+      "evidenceFiles": 4,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "CLV_005_TEACHER",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:57:50.720Z",
+      "evidenceFiles": 4,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_023_SPEAKING",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:58:02.303Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_024_TITLE_BELOW",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:58:10.941Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_024_TITLE_AT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:58:20.457Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_024_TITLE_ABOVE",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:58:35.357Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_025_CANCEL_PUBLISH",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:58:53.275Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_026_BLOCK_EXISTING_ATTEMPT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:59:04.313Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_017_SPEAKING",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:59:33.239Z",
+      "evidenceFiles": 8,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_018_LISTENING_ZERO",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:53:10.375Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_018_LISTENING_HALF",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:53:25.185Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "GRD_018_LISTENING_FULL",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:53:40.666Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "WRT_FILE_SIZE_BELOW",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:54:00.361Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "WRT_FILE_SIZE_AT",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:54:15.050Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "WRT_FILE_SIZE_ABOVE",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:54:30.180Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "WRT_PDF_WORDS_0",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:54:42.879Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "WRT_PDF_WORDS_19",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:54:54.455Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "WRT_PDF_WORDS_20",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:55:06.828Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "WRT_PDF_WORDS_21",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:55:20.632Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "WRT_DOCX_WORDS_0",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:55:33.200Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "WRT_DOCX_WORDS_19",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:55:46.336Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "WRT_DOCX_WORDS_20",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:55:59.813Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "WRT_DOCX_WORDS_21",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:56:15.129Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "WRT_FILE_FORMAT_TXT",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:56:41.255Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "WRT_FILE_FORMAT_DOC",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:56:54.917Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "WRT_FILE_FORMAT_PDF",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:57:09.188Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "WRT_FILE_FORMAT_DOCX",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:57:23.373Z",
+      "evidenceFiles": 7,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "STDT_006_CODE_CREATE",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T09:00:27.415Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "STDT_007_CODE_EDIT",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T09:00:31.873Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "STDT_008_CODE_GENERATED",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T09:00:35.830Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "CLS_013_CODE_SUGGESTION",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T09:00:39.936Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "CLS_014_CODE_CUSTOM",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\admin\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T09:00:43.592Z",
+      "evidenceFiles": 5,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_026_DELETE_WARNING",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:59:53.294Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_027_DELETE_HISTORY",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\teacher\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T09:00:13.240Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_028_CAP_BELOW_USED",
+      "status": "FAILED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:57:34.086Z",
+      "evidenceFiles": 6,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_029_CAP_EQUAL_USED",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:57:50.606Z",
+      "evidenceFiles": 10,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    },
+    {
+      "id": "ASG_030_CAP_ABOVE_USED",
+      "status": "PASSED",
+      "rawSummary": "test\\selenium\\reports\\final-srs-full-20261121\\student\\summary.json",
+      "procedureSha256": "2fc213b30dff7e449c7780a1d7f939d6517045007c95bc81aa1464e1efff978f",
+      "finishedAt": "2026-11-21T08:58:08.338Z",
+      "evidenceFiles": 10,
+      "missingEvidence": [],
+      "definitionMatchesHistory": true
+    }
+  ],
+  "scope": "Read-only audit of historical staging execution; not a new live run"
+}

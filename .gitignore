@@ -42,8 +42,6 @@ test_reborn/.cache/
 test_reborn/reports/
 test/**/.cache/
 test/**/reports/
-test/selenium/student/
-test/selenium/teacher/
 test/api/history/
 test/reports/
 test/tools/
@@ -57,3 +55,27 @@ test/api/staging/
 test/api/suites/
 test/bugs/
 
+# Private historical Test Reborn snapshot: includes credentials and execution evidence.
+/test/archive/test-reborn-20261117/
+/test/archive/selenium-batch1-reports-20261117/
+# Historical source can include local audit accounts; only its public pointer ships.
+/test/archive/selenium-before-layout-20261116/**
+!/test/archive/selenium-before-layout-20261116/README.md
+/test/api/review/**/environment*.json
+
+
+/reports/
+
+# Virtual environments and python caches in any subfolder
+**/.venv/
+**/venv/
+**/__pycache__/
+**/.pytest_cache/
+/reports/
+/backend/build*/
+
+# Ignore heavy binaries and ffmpeg in test reports/artifacts
+production_artifacts/**/deps/
+production_artifacts/**/*.exe
+production_artifacts/**/*.dll
+production_artifacts/**/*.zip

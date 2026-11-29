@@ -1,0 +1,92 @@
+diff --git a/.github/workflows/cd-backend-development.yml b/.github/workflows/cd-backend-development.yml
+index 75b1295f..f5ddc293 100644
+--- a/.github/workflows/cd-backend-development.yml
++++ b/.github/workflows/cd-backend-development.yml
+@@ -180,6 +180,9 @@ jobs:
+           username: ${{ github.actor }}
+           password: ${{ secrets.GITHUB_TOKEN }}
+ 
++      - name: Set up Docker Buildx
++        uses: docker/setup-buildx-action@v3
++
+       # context trỏ vào thư mục backend/ nơi có Dockerfile
+       - name: Build and push Docker image
+         uses: docker/build-push-action@v5
+@@ -189,6 +192,8 @@ jobs:
+           tags: |
+             ${{ env.IMAGE_NAME }}:latest
+             ${{ env.IMAGE_NAME }}:${{ env.DEPLOY_SHA }}
++          cache-from: type=gha
++          cache-to: type=gha,mode=max
+ 
+       - name: Deploy to server
+         uses: appleboy/ssh-action@v1.0.3
+diff --git a/.github/workflows/cd-backend.yml b/.github/workflows/cd-backend.yml
+index 8677bed9..363b8e51 100644
+--- a/.github/workflows/cd-backend.yml
++++ b/.github/workflows/cd-backend.yml
+@@ -180,6 +180,9 @@ jobs:
+           username: ${{ github.actor }}
+           password: ${{ secrets.GITHUB_TOKEN }}
+ 
++      - name: Set up Docker Buildx
++        uses: docker/setup-buildx-action@v3
++
+       # context trỏ vào thư mục backend/ nơi có Dockerfile
+       - name: Build and push Docker image
+         uses: docker/build-push-action@v5
+@@ -189,6 +192,8 @@ jobs:
+           tags: |
+             ${{ env.IMAGE_NAME }}:latest
+             ${{ env.IMAGE_NAME }}:${{ env.DEPLOY_SHA }}
++          cache-from: type=gha
++          cache-to: type=gha,mode=max
+ 
+       - name: Deploy to server
+         uses: appleboy/ssh-action@v1.0.3
+diff --git a/backend/Dockerfile b/backend/Dockerfile
+index 61183f33..d197f82b 100644
+--- a/backend/Dockerfile
++++ b/backend/Dockerfile
+@@ -1,7 +1,4 @@
+ # syntax=docker/dockerfile:1
+-#
+-# Dockerfile này chỉ dùng để BUILD IMAGE VÀ CHẠY LOCAL trên máy dev
+-# (không dùng để push lên registry hay deploy).
+ 
+ # =========================
+ # Stage 1: Build
+@@ -15,12 +12,24 @@ COPY gradle ./gradle
+ COPY build.gradle settings.gradle ./
+ RUN chmod +x gradlew
+ 
+-# Tải trước Gradle wrapper & dependencies (tắt log thừa, chỉ chạy lại khi build.gradle / gradle đổi)
+-RUN ./gradlew --no-daemon dependencies -q || true
++# Tải trước Gradle wrapper & dependencies với BuildKit Cache Mounts và cấu hình retry khi kết nối Maven Central
++RUN --mount=type=cache,target=/root/.gradle/caches \
++    --mount=type=cache,target=/root/.gradle/wrapper \
++    ./gradlew --no-daemon --stacktrace \
++      -Dorg.gradle.internal.http.socketTimeout=60000 \
++      -Dorg.gradle.internal.http.connectionTimeout=60000 \
++      -Dorg.gradle.internal.repository.max.retries=5 \
++      dependencies -q || true
+ 
+-# Copy source code và build (bỏ clean, bật biên dịch đa luồng parallel, console plain)
++# Copy source code và build (bật biên dịch đa luồng parallel, console plain, tái sử dụng BuildKit cache)
+ COPY src ./src
+-RUN ./gradlew --no-daemon bootJar -x test --parallel --console=plain
++RUN --mount=type=cache,target=/root/.gradle/caches \
++    --mount=type=cache,target=/root/.gradle/wrapper \
++    ./gradlew --no-daemon --stacktrace \
++      -Dorg.gradle.internal.http.socketTimeout=60000 \
++      -Dorg.gradle.internal.http.connectionTimeout=60000 \
++      -Dorg.gradle.internal.repository.max.retries=5 \
++      bootJar -x test --parallel --console=plain
+ 
+ # =========================
+ # Stage 2: Runtime
+@@ -40,3 +49,4 @@ ENV SPRING_PROFILES_ACTIVE=dev
+ EXPOSE 8080
+ 
+ ENTRYPOINT ["sh", "-c", "java -jar app.jar"]
++

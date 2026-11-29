@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.assignment.presentation.rest.AssignmentControllerTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-22T10:41:22.679Z" hostname="TUS" time="0.105">
+  <properties/>
+  <testcase name="mapsDeleteResponse()" classname="com.english_hub.core.modules.assignment.presentation.rest.AssignmentControllerTest" time="0.057"/>
+  <testcase name="mapsAssignmentDetailAndModuleSummaries()" classname="com.english_hub.core.modules.assignment.presentation.rest.AssignmentControllerTest" time="0.011"/>
+  <testcase name="mapsPublishStatusResponse()" classname="com.english_hub.core.modules.assignment.presentation.rest.AssignmentControllerTest" time="0.006"/>
+  <testcase name="mapsUpdateResponse()" classname="com.english_hub.core.modules.assignment.presentation.rest.AssignmentControllerTest" time="0.008"/>
+  <testcase name="mapsAssignmentListAndPagination()" classname="com.english_hub.core.modules.assignment.presentation.rest.AssignmentControllerTest" time="0.008"/>
+  <testcase name="mapsEmptySkillsAsEmptyArray()" classname="com.english_hub.core.modules.assignment.presentation.rest.AssignmentControllerTest" time="0.002"/>
+  <testcase name="mapsCreateResponseAndStatus()" classname="com.english_hub.core.modules.assignment.presentation.rest.AssignmentControllerTest" time="0.01"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

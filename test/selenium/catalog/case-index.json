@@ -1,0 +1,6531 @@
+{
+  "LOGIN_001": {
+    "title": "Đăng nhập thành công (email đúng, mật khẩu đúng, tài khoản hoạt động)",
+    "requirement": "UC001",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4819,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_002": {
+    "title": "Email đúng, mật khẩu sai",
+    "requirement": "UC001",
+    "parentId": null,
+    "variant": null,
+    "role": "shared",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4820,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_003": {
+    "title": "Email chưa đăng ký",
+    "requirement": "UC001",
+    "parentId": null,
+    "variant": null,
+    "role": "shared",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4821,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_004": {
+    "title": "Tài khoản bị khóa",
+    "requirement": "UC001",
+    "parentId": null,
+    "variant": null,
+    "role": "shared",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4822,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_005": {
+    "title": "Để trống cả hai trường",
+    "requirement": "UC001",
+    "parentId": null,
+    "variant": null,
+    "role": "shared",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4823,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_006": {
+    "title": "Chỉ trống email",
+    "requirement": "UC001",
+    "parentId": null,
+    "variant": null,
+    "role": "shared",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4824,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_007": {
+    "title": "Chỉ trống mật khẩu",
+    "requirement": "UC001",
+    "parentId": null,
+    "variant": null,
+    "role": "shared",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4825,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_008": {
+    "title": "Email sai định dạng - thiếu @",
+    "requirement": "UC001",
+    "parentId": null,
+    "variant": null,
+    "role": "shared",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4826,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_009": {
+    "title": "Email sai định dạng - thiếu tên miền",
+    "requirement": "UC001",
+    "parentId": null,
+    "variant": null,
+    "role": "shared",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4827,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_010_LEADING": {
+    "title": "Email có khoảng trắng: LEADING",
+    "requirement": "UC001",
+    "parentId": "LOGIN_010",
+    "variant": {
+      "mode": "LEADING"
+    },
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4989,
+    "parentQaseCaseId": 4828,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_010_TRAILING": {
+    "title": "Email có khoảng trắng: TRAILING",
+    "requirement": "UC001",
+    "parentId": "LOGIN_010",
+    "variant": {
+      "mode": "TRAILING"
+    },
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4990,
+    "parentQaseCaseId": 4828,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_010_BOTH": {
+    "title": "Email có khoảng trắng: BOTH",
+    "requirement": "UC001",
+    "parentId": "LOGIN_010",
+    "variant": {
+      "mode": "BOTH"
+    },
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4991,
+    "parentQaseCaseId": 4828,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_011": {
+    "title": "Email viết hoa/thường khác nhau",
+    "requirement": "UC001",
+    "parentId": null,
+    "variant": null,
+    "role": "shared",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4829,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_012": {
+    "title": "Mật khẩu phân biệt hoa/thường",
+    "requirement": "UC001",
+    "parentId": null,
+    "variant": null,
+    "role": "shared",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4830,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_013": {
+    "title": "Mật khẩu rất dài (256 ký tự)",
+    "requirement": "UC001",
+    "parentId": null,
+    "variant": null,
+    "role": "shared",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4831,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_014": {
+    "title": "Mật khẩu 1 ký tự",
+    "requirement": "UC001",
+    "parentId": null,
+    "variant": null,
+    "role": "shared",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4832,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_015": {
+    "title": "Trình duyệt chặn email sai định dạng chứa payload SQL injection",
+    "requirement": "UC001",
+    "parentId": null,
+    "variant": null,
+    "role": "shared",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4833,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_016": {
+    "title": "Validation email và script không thực thi với payload XSS nhập vào form",
+    "requirement": "UC001",
+    "parentId": null,
+    "variant": null,
+    "role": "shared",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4834,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_017": {
+    "title": "Nhấn Enter để đăng nhập",
+    "requirement": "UC001",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4835,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_018": {
+    "title": "Mật khẩu được che; nút hiện/ẩn mật khẩu (nếu có)",
+    "requirement": "UC001",
+    "parentId": null,
+    "variant": null,
+    "role": "shared",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4836,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_019": {
+    "title": "Nút đăng nhập bị vô hiệu hóa khi đang xử lý",
+    "requirement": "UC001/USA02",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4837,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_020_EMAIL": {
+    "title": "Nhãn và thuộc tính bắt buộc: email",
+    "requirement": "UC001/USA01",
+    "parentId": "LOGIN_020",
+    "variant": {
+      "field": "email"
+    },
+    "role": "shared",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4992,
+    "parentQaseCaseId": 4838,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_020_PASSWORD": {
+    "title": "Nhãn và thuộc tính bắt buộc: password",
+    "requirement": "UC001/USA01",
+    "parentId": "LOGIN_020",
+    "variant": {
+      "field": "password"
+    },
+    "role": "shared",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4993,
+    "parentQaseCaseId": 4838,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_021_ADMIN": {
+    "title": "Chưa đăng nhập truy cập dashboard admin",
+    "requirement": "UC001",
+    "parentId": "LOGIN_021",
+    "variant": {
+      "role": "admin"
+    },
+    "role": "shared",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4994,
+    "parentQaseCaseId": 4839,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_021_TEACHER": {
+    "title": "Chưa đăng nhập truy cập dashboard teacher",
+    "requirement": "UC001",
+    "parentId": "LOGIN_021",
+    "variant": {
+      "role": "teacher"
+    },
+    "role": "shared",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4995,
+    "parentQaseCaseId": 4839,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_021_STUDENT": {
+    "title": "Chưa đăng nhập truy cập dashboard student",
+    "requirement": "UC001",
+    "parentId": "LOGIN_021",
+    "variant": {
+      "role": "student"
+    },
+    "role": "shared",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4996,
+    "parentQaseCaseId": 4839,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_022": {
+    "title": "Duy trì phiên sau khi tải lại trang",
+    "requirement": "UC001",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4840,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_023": {
+    "title": "Đăng nhập Giáo viên điều hướng đúng không gian",
+    "requirement": "UC001",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4841,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_024": {
+    "title": "Đăng nhập Học viên điều hướng đúng không gian",
+    "requirement": "UC001",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4842,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_025": {
+    "title": "Đăng nhập Quản lý điều hướng đúng không gian",
+    "requirement": "UC001",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4843,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGOUT_001": {
+    "title": "Đăng xuất thành công",
+    "requirement": "UC002",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc002/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4844,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGOUT_002": {
+    "title": "Xóa thông tin xác thực trên trình duyệt sau đăng xuất",
+    "requirement": "UC002",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc002/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4845,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGOUT_003": {
+    "title": "Nút Back sau đăng xuất không vào lại được trang nội bộ",
+    "requirement": "UC002",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc002/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4846,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGOUT_004": {
+    "title": "Phiên hết hạn tự chuyển về đăng nhập",
+    "requirement": "UC002",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc002/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4847,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGOUT_005": {
+    "title": "Đăng xuất ở tab này, tab kia gọi API",
+    "requirement": "UC002",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc002/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4848,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "PROF_001_NAME": {
+    "title": "Đọc đúng thông tin hồ sơ: name",
+    "requirement": "UC003",
+    "parentId": "PROF_001",
+    "variant": {
+      "field": "name"
+    },
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4997,
+    "parentQaseCaseId": 4849,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "PROF_001_EMAIL": {
+    "title": "Đọc đúng thông tin hồ sơ: email",
+    "requirement": "UC003",
+    "parentId": "PROF_001",
+    "variant": {
+      "field": "email"
+    },
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4998,
+    "parentQaseCaseId": 4849,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "PROF_001_PHONE": {
+    "title": "Đọc đúng thông tin hồ sơ: phone",
+    "requirement": "UC003",
+    "parentId": "PROF_001",
+    "variant": {
+      "field": "phone"
+    },
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4999,
+    "parentQaseCaseId": 4849,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "PROF_002": {
+    "title": "Cập nhật họ tên hợp lệ",
+    "requirement": "UC003",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4850,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "PROF_003": {
+    "title": "Họ tên để trống",
+    "requirement": "UC003",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4851,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "PROF_004_BELOW": {
+    "title": "Họ tên 49 ký tự theo max đã chốt 50",
+    "requirement": "UC003",
+    "parentId": "PROF_004",
+    "variant": {
+      "offset": -1
+    },
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5000,
+    "parentQaseCaseId": 4852,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "PROF_004_AT": {
+    "title": "Họ tên 50 ký tự theo max đã chốt 50",
+    "requirement": "UC003",
+    "parentId": "PROF_004",
+    "variant": {
+      "offset": 0
+    },
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5001,
+    "parentQaseCaseId": 4852,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "PROF_004_ABOVE": {
+    "title": "Họ tên 51 ký tự theo max đã chốt 50",
+    "requirement": "UC003",
+    "parentId": "PROF_004",
+    "variant": {
+      "offset": 1
+    },
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5002,
+    "parentQaseCaseId": 4852,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "PROF_005": {
+    "title": "Số điện thoại sai định dạng",
+    "requirement": "UC003",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4853,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "PROF_006": {
+    "title": "XSS trong họ tên",
+    "requirement": "UC003",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4854,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "PROF_007": {
+    "title": "Đổi mật khẩu hợp lệ",
+    "requirement": "UC003",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4855,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "PROF_008": {
+    "title": "Mật khẩu cũ sai",
+    "requirement": "UC003",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4856,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "PROF_009": {
+    "title": "Mật khẩu mới 7 ký tự dưới ngưỡng đã chốt 8",
+    "requirement": "UC003",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4857,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "PROF_010": {
+    "title": "Mật khẩu mới 8 ký tự có chữ hoa và số",
+    "requirement": "UC003",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4858,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "PROF_011": {
+    "title": "Mật khẩu mới không khớp xác nhận",
+    "requirement": "UC003",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4859,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "PROF_012": {
+    "title": "Mật khẩu mới trùng mật khẩu cũ",
+    "requirement": "UC003",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4860,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "USER_001": {
+    "title": "Hiển thị danh sách tài khoản + ô tìm kiếm + bộ lọc",
+    "requirement": "UC004",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4861,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "USER_002": {
+    "title": "Tìm kiếm theo email có kết quả",
+    "requirement": "UC004",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4862,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "USER_003": {
+    "title": "Tìm kiếm không có kết quả → thông báo + xóa điều kiện",
+    "requirement": "UC004",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4863,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "USER_004_STUDENT": {
+    "title": "Lọc tài khoản vai trò Student",
+    "requirement": "UC004",
+    "parentId": "USER_004",
+    "variant": {
+      "role": "Student"
+    },
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5003,
+    "parentQaseCaseId": 4864,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "USER_004_TEACHER": {
+    "title": "Lọc tài khoản vai trò Teacher",
+    "requirement": "UC004",
+    "parentId": "USER_004",
+    "variant": {
+      "role": "Teacher"
+    },
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5004,
+    "parentQaseCaseId": 4864,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "USER_004_ADMIN": {
+    "title": "Lọc tài khoản vai trò Admin",
+    "requirement": "UC004",
+    "parentId": "USER_004",
+    "variant": {
+      "role": "Admin"
+    },
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5005,
+    "parentQaseCaseId": 4864,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "USER_005": {
+    "title": "Tạo tài khoản hợp lệ",
+    "requirement": "UC004",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4865,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "USER_006": {
+    "title": "Tạo tài khoản trùng email",
+    "requirement": "UC004",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4866,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "USER_007_NAME": {
+    "title": "Thiếu họ tên",
+    "requirement": "UC004",
+    "parentId": "USER_007",
+    "variant": {
+      "field": "name"
+    },
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5006,
+    "parentQaseCaseId": 4867,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "USER_007_EMAIL": {
+    "title": "Thiếu email",
+    "requirement": "UC004",
+    "parentId": "USER_007",
+    "variant": {
+      "field": "email"
+    },
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5007,
+    "parentQaseCaseId": 4867,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "USER_007_ROLE": {
+    "title": "Vai trò mặc định hợp lệ",
+    "requirement": "UC004",
+    "parentId": "USER_007",
+    "variant": {
+      "field": "role"
+    },
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5008,
+    "parentQaseCaseId": 4867,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "USER_008": {
+    "title": "Email sai định dạng khi tạo",
+    "requirement": "UC004",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4868,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "USER_009": {
+    "title": "Sửa thông tin tài khoản",
+    "requirement": "UC004",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4869,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "USER_010_CREATE": {
+    "title": "Hủy thao tác create",
+    "requirement": "UC004",
+    "parentId": "USER_010",
+    "variant": {
+      "action": "create"
+    },
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5009,
+    "parentQaseCaseId": 4870,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "USER_010_EDIT": {
+    "title": "Hủy thao tác edit",
+    "requirement": "UC004",
+    "parentId": "USER_010",
+    "variant": {
+      "action": "edit"
+    },
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5010,
+    "parentQaseCaseId": 4870,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "USER_011": {
+    "title": "Khóa tài khoản rồi đăng nhập bằng tài khoản đó",
+    "requirement": "UC004",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4871,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "USER_012": {
+    "title": "Mở khóa tài khoản rồi đăng nhập lại",
+    "requirement": "UC004",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4872,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "USER_013_PAGE": {
+    "title": "Phân trang: page",
+    "requirement": "UC004",
+    "parentId": "USER_013",
+    "variant": {
+      "mode": "page"
+    },
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5011,
+    "parentQaseCaseId": 4873,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "USER_013_SIZE": {
+    "title": "Phân trang: size",
+    "requirement": "UC004",
+    "parentId": "USER_013",
+    "variant": {
+      "mode": "size"
+    },
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5012,
+    "parentQaseCaseId": 4873,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RBAC_001": {
+    "title": "Đổi vai trò Học viên → Giáo viên",
+    "requirement": "UC005",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc005/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4874,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RBAC_002": {
+    "title": "Quản lý tự tước quyền quản trị của chính mình",
+    "requirement": "UC005",
+    "parentId": null,
+    "variant": null,
+    "role": "shared",
+    "sourceFile": "cases/02-users-permissions/uc005/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4875,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RBAC_003": {
+    "title": "Giáo viên truy cập URL quản trị",
+    "requirement": "UC005",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/02-users-permissions/uc005/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4876,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RBAC_004": {
+    "title": "Học viên truy cập URL giảng dạy (tạo bài tập)",
+    "requirement": "UC005",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/02-users-permissions/uc005/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4877,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RBAC_005": {
+    "title": "IDOR: Học viên A xem bài làm của Học viên B qua URL/ID",
+    "requirement": "UC005",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/02-users-permissions/uc005/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4878,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RBAC_006_MISSING": {
+    "title": "API từ chối token missing",
+    "requirement": "UC005",
+    "parentId": "RBAC_006",
+    "variant": {
+      "mode": "missing"
+    },
+    "role": "student",
+    "sourceFile": "cases/02-users-permissions/uc005/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5013,
+    "parentQaseCaseId": 4879,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RBAC_006_INVALID": {
+    "title": "API từ chối token invalid",
+    "requirement": "UC005",
+    "parentId": "RBAC_006",
+    "variant": {
+      "mode": "invalid"
+    },
+    "role": "student",
+    "sourceFile": "cases/02-users-permissions/uc005/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5014,
+    "parentQaseCaseId": 4879,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "TCHR_001": {
+    "title": "Xem danh sách giáo viên + tìm kiếm/lọc",
+    "requirement": "UC006",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc006/admin-teachers.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4880,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "TCHR_002": {
+    "title": "Thêm giáo viên hợp lệ",
+    "requirement": "UC006",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc006/admin-teachers.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4881,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "TCHR_003_NAME": {
+    "title": "Tạo giáo viên: name",
+    "requirement": "UC006",
+    "parentId": "TCHR_003",
+    "variant": {
+      "missing": "name"
+    },
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc006/admin-teachers.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5015,
+    "parentQaseCaseId": 4882,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "TCHR_003_EMAIL": {
+    "title": "Tạo giáo viên: email",
+    "requirement": "UC006",
+    "parentId": "TCHR_003",
+    "variant": {
+      "missing": "email"
+    },
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc006/admin-teachers.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5016,
+    "parentQaseCaseId": 4882,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "TCHR_003_DUPLICATE": {
+    "title": "Tạo giáo viên: duplicate",
+    "requirement": "UC006",
+    "parentId": "TCHR_003",
+    "variant": {
+      "missing": "duplicate"
+    },
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc006/admin-teachers.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5017,
+    "parentQaseCaseId": 4882,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "TCHR_004_LOCK": {
+    "title": "Giáo viên: lock",
+    "requirement": "UC006",
+    "parentId": "TCHR_004",
+    "variant": {
+      "action": "lock"
+    },
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc006/admin-teachers.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5018,
+    "parentQaseCaseId": 4883,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "TCHR_004_UNLOCK": {
+    "title": "Giáo viên: unlock",
+    "requirement": "UC006",
+    "parentId": "TCHR_004",
+    "variant": {
+      "action": "unlock"
+    },
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc006/admin-teachers.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5019,
+    "parentQaseCaseId": 4883,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "STDT_001": {
+    "title": "Thêm học viên hợp lệ",
+    "requirement": "UC007",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc007/admin-students.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4884,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "STDT_002": {
+    "title": "Trùng mã học viên hoặc email",
+    "requirement": "UC007",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc007/admin-students.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4885,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "STDT_003": {
+    "title": "Sửa thông tin học viên",
+    "requirement": "UC007",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc007/admin-students.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4886,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "STDT_004": {
+    "title": "Tìm kiếm học viên không có kết quả",
+    "requirement": "UC007",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc007/admin-students.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4887,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "CLS_001": {
+    "title": "Tạo lớp mới hợp lệ và gán giáo viên phụ trách",
+    "requirement": "UC008",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/03-classes-members/uc008/admin-classes.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4888,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "CLS_002": {
+    "title": "Tạo lớp thiếu tên",
+    "requirement": "UC008",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/03-classes-members/uc008/admin-classes.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4889,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "CLS_003": {
+    "title": "Ngày kết thúc TRƯỚC ngày bắt đầu (ngoài biên) bị từ chối",
+    "requirement": "UC008",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/03-classes-members/uc008/admin-classes.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4890,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "CLS_004": {
+    "title": "Ngày kết thúc BẰNG ngày bắt đầu (đúng biên)",
+    "requirement": "UC008",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/03-classes-members/uc008/admin-classes.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4891,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "CLS_005": {
+    "title": "Ngày kết thúc SAU ngày bắt đầu 1 ngày (trong biên)",
+    "requirement": "UC008",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/03-classes-members/uc008/admin-classes.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4892,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "CLS_006": {
+    "title": "Phân công giáo viên bị khóa/không khả dụng",
+    "requirement": "UC008",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/03-classes-members/uc008/admin-classes.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4893,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "CLS_007_CLOSE": {
+    "title": "Trạng thái lớp: close",
+    "requirement": "UC008",
+    "parentId": "CLS_007",
+    "variant": {
+      "action": "close"
+    },
+    "role": "admin",
+    "sourceFile": "cases/03-classes-members/uc008/admin-classes.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5020,
+    "parentQaseCaseId": 4894,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "CLS_007_REOPEN": {
+    "title": "Trạng thái lớp: reopen",
+    "requirement": "UC008",
+    "parentId": "CLS_007",
+    "variant": {
+      "action": "reopen"
+    },
+    "role": "admin",
+    "sourceFile": "cases/03-classes-members/uc008/admin-classes.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5021,
+    "parentQaseCaseId": 4894,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "CLS_008": {
+    "title": "Sửa thông tin lớp",
+    "requirement": "UC008",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/03-classes-members/uc008/admin-classes.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4895,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "MEM_001": {
+    "title": "Thêm học viên vào lớp",
+    "requirement": "UC009",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/03-classes-members/uc009/admin-members.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4896,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "MEM_002": {
+    "title": "Thêm học viên đã có trong lớp",
+    "requirement": "UC009",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/03-classes-members/uc009/admin-members.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4897,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "MEM_003_CANCEL": {
+    "title": "Xóa thành viên: cancel",
+    "requirement": "UC009",
+    "parentId": "MEM_003",
+    "variant": {
+      "action": "cancel"
+    },
+    "role": "admin",
+    "sourceFile": "cases/03-classes-members/uc009/admin-members.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5022,
+    "parentQaseCaseId": 4898,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "MEM_003_CONFIRM": {
+    "title": "Xóa thành viên: confirm",
+    "requirement": "UC009",
+    "parentId": "MEM_003",
+    "variant": {
+      "action": "confirm"
+    },
+    "role": "admin",
+    "sourceFile": "cases/03-classes-members/uc009/admin-members.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5023,
+    "parentQaseCaseId": 4898,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "MEM_004_BELOW": {
+    "title": "Sĩ số 149 theo max đã chốt 150",
+    "requirement": "UC009",
+    "parentId": "MEM_004",
+    "variant": {
+      "offset": -1
+    },
+    "role": "admin",
+    "sourceFile": "cases/03-classes-members/uc009/admin-members.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5024,
+    "parentQaseCaseId": 4899,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "MEM_004_AT": {
+    "title": "Sĩ số 150 theo max đã chốt 150",
+    "requirement": "UC009",
+    "parentId": "MEM_004",
+    "variant": {
+      "offset": 0
+    },
+    "role": "admin",
+    "sourceFile": "cases/03-classes-members/uc009/admin-members.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5025,
+    "parentQaseCaseId": 4899,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "MEM_004_ABOVE": {
+    "title": "Sĩ số 151 theo max đã chốt 150",
+    "requirement": "UC009",
+    "parentId": "MEM_004",
+    "variant": {
+      "offset": 1
+    },
+    "role": "admin",
+    "sourceFile": "cases/03-classes-members/uc009/admin-members.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5026,
+    "parentQaseCaseId": 4899,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "MEM_005": {
+    "title": "Giáo viên chỉ quản lý lớp mình phụ trách",
+    "requirement": "UC009",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/03-classes-members/uc009/teacher-members.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4900,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "CLV_001": {
+    "title": "Học viên chỉ thấy lớp mình tham gia",
+    "requirement": "UC010",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/03-classes-members/uc010/student-classes.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4901,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "CLV_002": {
+    "title": "Giáo viên chỉ thấy lớp mình phụ trách",
+    "requirement": "UC010",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/03-classes-members/uc010/teacher-classes.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4902,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "CLV_003": {
+    "title": "Chưa thuộc lớp nào",
+    "requirement": "UC010",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/03-classes-members/uc010/student-classes.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4903,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_001_WRITING": {
+    "title": "Lọc bài theo kỹ năng Writing",
+    "requirement": "UC011",
+    "parentId": "ASG_001",
+    "variant": {
+      "skill": "Writing"
+    },
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc011/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5027,
+    "parentQaseCaseId": 4904,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_001_SPEAKING": {
+    "title": "Lọc bài theo kỹ năng Speaking",
+    "requirement": "UC011",
+    "parentId": "ASG_001",
+    "variant": {
+      "skill": "Speaking"
+    },
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc011/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5028,
+    "parentQaseCaseId": 4904,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_001_READING": {
+    "title": "Lọc bài theo kỹ năng Reading",
+    "requirement": "UC011",
+    "parentId": "ASG_001",
+    "variant": {
+      "skill": "Reading"
+    },
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc011/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5029,
+    "parentQaseCaseId": 4904,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_001_LISTENING": {
+    "title": "Lọc bài theo kỹ năng Listening",
+    "requirement": "UC011",
+    "parentId": "ASG_001",
+    "variant": {
+      "skill": "Listening"
+    },
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc011/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5030,
+    "parentQaseCaseId": 4904,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_002": {
+    "title": "Lọc theo trạng thái mở/đóng + tìm từ khóa",
+    "requirement": "UC011",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc011/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4905,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_003_CANCEL": {
+    "title": "Xóa bài có bài nộp: cancel",
+    "requirement": "UC011",
+    "parentId": "ASG_003",
+    "variant": {
+      "action": "cancel"
+    },
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc011/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5031,
+    "parentQaseCaseId": 4906,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_003_CONFIRM": {
+    "title": "Xóa bài có bài nộp: confirm",
+    "requirement": "UC011",
+    "parentId": "ASG_003",
+    "variant": {
+      "action": "confirm"
+    },
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc011/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5032,
+    "parentQaseCaseId": 4906,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_004": {
+    "title": "Tạo bài tập Viết hợp lệ và lưu nháp",
+    "requirement": "UC012",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4907,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_005": {
+    "title": "Tạo bài tập Đọc trắc nghiệm có đáp án + thang điểm",
+    "requirement": "UC012",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4908,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_006": {
+    "title": "Tạo bài tập Nghe tải file âm thanh hợp lệ",
+    "requirement": "UC012",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4909,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_007": {
+    "title": "Upload tệp sai định dạng (.exe) cho bài Nghe",
+    "requirement": "UC012",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4910,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_008_BELOW": {
+    "title": "Biên ASG_008: max-1",
+    "requirement": "UC012",
+    "parentId": "ASG_008",
+    "variant": {
+      "offset": -1
+    },
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5033,
+    "parentQaseCaseId": 4911,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_008_AT": {
+    "title": "Biên ASG_008: max+0",
+    "requirement": "UC012",
+    "parentId": "ASG_008",
+    "variant": {
+      "offset": 0
+    },
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5034,
+    "parentQaseCaseId": 4911,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_008_ABOVE": {
+    "title": "Biên ASG_008: max+1",
+    "requirement": "UC012",
+    "parentId": "ASG_008",
+    "variant": {
+      "offset": 1
+    },
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5035,
+    "parentQaseCaseId": 4911,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_009": {
+    "title": "Thiếu tiêu đề bắt buộc",
+    "requirement": "UC012",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4912,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_010": {
+    "title": "Số lần làm tối đa = -1",
+    "requirement": "UC012",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4913,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_011": {
+    "title": "Số lần làm tối đa = 0",
+    "requirement": "UC012",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4914,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_012": {
+    "title": "Số lần làm tối đa = 1",
+    "requirement": "UC012",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4915,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_013": {
+    "title": "Số lần làm tối đa = 2",
+    "requirement": "UC012",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4916,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_014": {
+    "title": "Số lần làm: giới hạn UI 1–10 theo PR390",
+    "requirement": "UC012",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4917,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_015_MAXIMUMSCORE_NEG_1": {
+    "title": "Điểm maximumScore = -1",
+    "requirement": "UC012",
+    "parentId": "ASG_015",
+    "variant": {
+      "field": "maximumScore",
+      "value": -1
+    },
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5036,
+    "parentQaseCaseId": 4918,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_015_MAXIMUMSCORE_0": {
+    "title": "Điểm maximumScore = 0",
+    "requirement": "UC012",
+    "parentId": "ASG_015",
+    "variant": {
+      "field": "maximumScore",
+      "value": 0
+    },
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5037,
+    "parentQaseCaseId": 4918,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_015_MAXIMUMSCORE_0_5": {
+    "title": "Điểm maximumScore = 0.5",
+    "requirement": "UC012",
+    "parentId": "ASG_015",
+    "variant": {
+      "field": "maximumScore",
+      "value": 0.5
+    },
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5038,
+    "parentQaseCaseId": 4918,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_015_MAXIMUMSCORE_1000": {
+    "title": "Điểm maximumScore = 1000",
+    "requirement": "UC012",
+    "parentId": "ASG_015",
+    "variant": {
+      "field": "maximumScore",
+      "value": 1000
+    },
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5039,
+    "parentQaseCaseId": 4918,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_015_QUESTIONSCORE_NEG_1": {
+    "title": "Điểm questionScore = -1",
+    "requirement": "UC012",
+    "parentId": "ASG_015",
+    "variant": {
+      "field": "questionScore",
+      "value": -1
+    },
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5040,
+    "parentQaseCaseId": 4918,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_015_QUESTIONSCORE_0": {
+    "title": "Điểm questionScore = 0",
+    "requirement": "UC012",
+    "parentId": "ASG_015",
+    "variant": {
+      "field": "questionScore",
+      "value": 0
+    },
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5041,
+    "parentQaseCaseId": 4918,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_015_QUESTIONSCORE_0_5": {
+    "title": "Điểm questionScore = 0.5",
+    "requirement": "UC012",
+    "parentId": "ASG_015",
+    "variant": {
+      "field": "questionScore",
+      "value": 0.5
+    },
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5042,
+    "parentQaseCaseId": 4918,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_015_QUESTIONSCORE_1000": {
+    "title": "Điểm questionScore = 1000",
+    "requirement": "UC012",
+    "parentId": "ASG_015",
+    "variant": {
+      "field": "questionScore",
+      "value": 1000
+    },
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5043,
+    "parentQaseCaseId": 4918,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_016": {
+    "title": "Hạn nộp ở quá khứ",
+    "requirement": "UC012",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4919,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_017": {
+    "title": "Nháp → Mở bài tập (có hộp xác nhận)",
+    "requirement": "UC013",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc013/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4920,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_018": {
+    "title": "Mở bài khi hạn nộp đã qua",
+    "requirement": "UC013",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc013/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4921,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_019": {
+    "title": "Mở → Khóa bài tập; HV không nộp mới được",
+    "requirement": "UC014",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc014/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4922,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_020": {
+    "title": "Hủy xác nhận khóa",
+    "requirement": "UC014",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc014/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4923,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_021": {
+    "title": "Khóa → Mở lại",
+    "requirement": "UC013/14",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc013/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4924,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_022": {
+    "title": "HV không thấy bài ở trạng thái Nháp",
+    "requirement": "UC011",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/04-assignments/uc011/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4925,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_001": {
+    "title": "Xem chi tiết bài tập",
+    "requirement": "UC015",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc015/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4926,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_002": {
+    "title": "Xem bài đã khóa / chưa mở",
+    "requirement": "UC015",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc015/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4927,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_003": {
+    "title": "Làm bài Viết: nhập nội dung và lưu",
+    "requirement": "UC016",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc016/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4928,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_004_MIN_BELOW": {
+    "title": "DO_004: MIN_BELOW",
+    "requirement": "UC016",
+    "parentId": "DO_004",
+    "variant": {
+      "boundary": "min-1"
+    },
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc016/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5044,
+    "parentQaseCaseId": 4929,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_004_MIN_AT": {
+    "title": "DO_004: MIN_AT",
+    "requirement": "UC016",
+    "parentId": "DO_004",
+    "variant": {
+      "boundary": "min"
+    },
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc016/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5045,
+    "parentQaseCaseId": 4929,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_004_MAX_AT": {
+    "title": "DO_004: MAX_AT",
+    "requirement": "UC016",
+    "parentId": "DO_004",
+    "variant": {
+      "boundary": "max"
+    },
+    "role": "shared",
+    "sourceFile": null,
+    "scope": "excluded",
+    "qaseCaseId": 5046,
+    "parentQaseCaseId": 4929,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_004_MAX_ABOVE": {
+    "title": "DO_004: MAX_ABOVE",
+    "requirement": "UC016",
+    "parentId": "DO_004",
+    "variant": {
+      "boundary": "max+1"
+    },
+    "role": "shared",
+    "sourceFile": null,
+    "scope": "excluded",
+    "qaseCaseId": 5047,
+    "parentQaseCaseId": 4929,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_005": {
+    "title": "Tải tệp bài viết sai định dạng",
+    "requirement": "UC016",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc016/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4930,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_006": {
+    "title": "Bài Nói: ghi âm → nghe lại → lưu",
+    "requirement": "UC017",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc017/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4931,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_007": {
+    "title": "Ghi âm lại sau khi hủy bản tạm",
+    "requirement": "UC017",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc017/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4932,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_008": {
+    "title": "Từ chối quyền micro",
+    "requirement": "UC017",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc017/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4933,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_009": {
+    "title": "Bài Đọc: trả lời đủ và lưu",
+    "requirement": "UC018",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc018/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4934,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_010": {
+    "title": "Chưa trả lời hết: cảnh báo số câu trống",
+    "requirement": "UC018/19",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc018/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4935,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_011": {
+    "title": "Bài Nghe: phát audio + chọn đáp án",
+    "requirement": "UC019",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc019/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4936,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_012_FIRST": {
+    "title": "Phát audio 1 lần, không áp giới hạn lượt nghe",
+    "requirement": "UC019",
+    "parentId": "DO_012",
+    "variant": {
+      "boundary": "first",
+      "replays": 1
+    },
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc019/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5048,
+    "parentQaseCaseId": 4937,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_012_LAST": {
+    "title": "Phát audio 3 lần, không áp giới hạn lượt nghe",
+    "requirement": "UC019",
+    "parentId": "DO_012",
+    "variant": {
+      "boundary": "last",
+      "replays": 3
+    },
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc019/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5049,
+    "parentQaseCaseId": 4937,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_012_EXCEEDED": {
+    "title": "Phát audio 5 lần, không áp giới hạn lượt nghe",
+    "requirement": "UC019",
+    "parentId": "DO_012",
+    "variant": {
+      "boundary": "last+1",
+      "replays": 5
+    },
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc019/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5050,
+    "parentQaseCaseId": 4937,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_013": {
+    "title": "Nộp bài: hộp thoại xác nhận → Xác nhận",
+    "requirement": "UC021",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc021/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4938,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_014": {
+    "title": "Nộp bài: Hủy xác nhận",
+    "requirement": "UC021",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc021/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4939,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_015": {
+    "title": "Nhấn nộp bài hai lần liên tiếp",
+    "requirement": "UC021",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc021/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4940,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_016": {
+    "title": "Mất mạng khi nộp",
+    "requirement": "UC021",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc021/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4941,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_017": {
+    "title": "Hết giờ tự động thu bài",
+    "requirement": "UC021",
+    "parentId": null,
+    "variant": null,
+    "role": "shared",
+    "sourceFile": null,
+    "scope": "excluded",
+    "qaseCaseId": 4942,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_018": {
+    "title": "Sau khi nộp, số lần làm tăng 1; bài trắc nghiệm được chấm sơ bộ",
+    "requirement": "UC021",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc021/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4943,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_019_FIRST": {
+    "title": "Lượt làm bài: FIRST",
+    "requirement": "UC022",
+    "parentId": "DO_019",
+    "variant": {
+      "seed": 0
+    },
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc022/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5051,
+    "parentQaseCaseId": 4944,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_019_LAST": {
+    "title": "Lượt làm bài: LAST",
+    "requirement": "UC022",
+    "parentId": "DO_019",
+    "variant": {
+      "seed": 1
+    },
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc022/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5052,
+    "parentQaseCaseId": 4944,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_019_EXHAUSTED": {
+    "title": "Lượt làm bài: EXHAUSTED",
+    "requirement": "UC022",
+    "parentId": "DO_019",
+    "variant": {
+      "seed": 2
+    },
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc022/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5053,
+    "parentQaseCaseId": 4944,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_020": {
+    "title": "Làm lại khi bài đã bị khóa",
+    "requirement": "UC022",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc022/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4945,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_021": {
+    "title": "Lịch sử các lần nộp hiển thị đúng",
+    "requirement": "UC022",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc022/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4946,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_022": {
+    "title": "Rà soát bài làm trước khi nộp chính thức theo UC020",
+    "requirement": "UC020",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc020/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4947,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "DO_023": {
+    "title": "Trạng thái bài làm: Chưa làm → Đang làm → Chờ chấm → Đã có điểm",
+    "requirement": "UC023",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc023/student-attempts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4948,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_001": {
+    "title": "Chấm thủ công hợp lệ",
+    "requirement": "UC024",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc024/teacher-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4949,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_002": {
+    "title": "Nhập điểm -0.1 (thang tối đa 10 - giả định)",
+    "requirement": "UC024",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc024/teacher-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4950,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_003": {
+    "title": "Nhập điểm 0 (thang tối đa 10 - giả định)",
+    "requirement": "UC024",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc024/teacher-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4951,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_004": {
+    "title": "Nhập điểm 10 (thang tối đa 10 - giả định)",
+    "requirement": "UC024",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc024/teacher-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4952,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_005": {
+    "title": "Nhập điểm 10.1 (thang tối đa 10 - giả định)",
+    "requirement": "UC024",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc024/teacher-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4953,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_006": {
+    "title": "Điểm không phải số",
+    "requirement": "UC024",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc024/teacher-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4954,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_007": {
+    "title": "Nhận xét trống",
+    "requirement": "UC024",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc024/teacher-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4955,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_008_ACCEPTED": {
+    "title": "Duyệt gợi ý AI: ACCEPTED",
+    "requirement": "UC025",
+    "parentId": "GRD_008",
+    "variant": {
+      "review": "ACCEPTED"
+    },
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc025/teacher-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5054,
+    "parentQaseCaseId": 4956,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_008_REJECTED": {
+    "title": "Duyệt gợi ý AI: REJECTED",
+    "requirement": "UC025",
+    "parentId": "GRD_008",
+    "variant": {
+      "review": "REJECTED"
+    },
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc025/teacher-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5055,
+    "parentQaseCaseId": 4956,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_009": {
+    "title": "AI chậm/gián đoạn → cho chấm thủ công / gửi lại",
+    "requirement": "UC025",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc025/teacher-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4957,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_010_EMPTY": {
+    "title": "GRD_010: EMPTY",
+    "requirement": "UC025",
+    "parentId": "GRD_010",
+    "variant": {
+      "input": ""
+    },
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc025/teacher-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5056,
+    "parentQaseCaseId": 4958,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_010_SHORT": {
+    "title": "GRD_010: SHORT",
+    "requirement": "UC025",
+    "parentId": "GRD_010",
+    "variant": {
+      "input": "Hi"
+    },
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc025/teacher-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5057,
+    "parentQaseCaseId": 4958,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_010_OTHER_LANGUAGE": {
+    "title": "GRD_010: OTHER_LANGUAGE",
+    "requirement": "UC025",
+    "parentId": "GRD_010",
+    "variant": {
+      "input": "Đây là bài viết tiếng Việt."
+    },
+    "role": "shared",
+    "sourceFile": null,
+    "scope": "excluded",
+    "qaseCaseId": 5058,
+    "parentQaseCaseId": 4958,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_011": {
+    "title": "AI hỗ trợ chấm Nói: transcript + IPA + điểm đề xuất",
+    "requirement": "UC026",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc026/teacher-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4959,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_012": {
+    "title": "Ghi âm chất lượng kém/nhiều tạp âm",
+    "requirement": "UC026",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc026/teacher-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4960,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_013_SCORE_0": {
+    "title": "Chấm Đọc: 0/10",
+    "requirement": "UC027",
+    "parentId": "GRD_013",
+    "variant": {
+      "correctCount": 0
+    },
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc027/student-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5059,
+    "parentQaseCaseId": 4961,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_013_SCORE_5": {
+    "title": "Chấm Đọc: 5/10",
+    "requirement": "UC027",
+    "parentId": "GRD_013",
+    "variant": {
+      "correctCount": 1
+    },
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc027/student-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5060,
+    "parentQaseCaseId": 4961,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_013_SCORE_10": {
+    "title": "Chấm Đọc: 10/10",
+    "requirement": "UC027",
+    "parentId": "GRD_013",
+    "variant": {
+      "correctCount": 2
+    },
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc027/student-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5061,
+    "parentQaseCaseId": 4961,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_014_EXACT": {
+    "title": "GRD_014: EXACT",
+    "requirement": "UC028",
+    "parentId": "GRD_014",
+    "variant": {
+      "comparison": "exact"
+    },
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc028/student-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5062,
+    "parentQaseCaseId": 4962,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_014_CASE": {
+    "title": "GRD_014: CASE",
+    "requirement": "UC028",
+    "parentId": "GRD_014",
+    "variant": {
+      "comparison": "case"
+    },
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc028/student-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5063,
+    "parentQaseCaseId": 4962,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_014_WHITESPACE": {
+    "title": "GRD_014: WHITESPACE",
+    "requirement": "UC028",
+    "parentId": "GRD_014",
+    "variant": {
+      "comparison": "whitespace"
+    },
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc028/student-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5064,
+    "parentQaseCaseId": 4962,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_015": {
+    "title": "Bài Đọc/Nghe chưa có đáp án chuẩn",
+    "requirement": "UC027/28",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc027/student-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4963,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_016": {
+    "title": "GV không chấm được bài của lớp không phụ trách",
+    "requirement": "UC024",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc024/student-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4964,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "SCR_001": {
+    "title": "Học viên chỉ thấy điểm của mình",
+    "requirement": "UC029",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc029/student-results.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4965,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "SCR_002": {
+    "title": "Giáo viên xem điểm cả lớp; lọc theo bài/khoảng thời gian",
+    "requirement": "UC029",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc029/teacher-progress.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4966,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "SCR_003": {
+    "title": "Bài chưa chấm hiển thị 'Đang chấm'",
+    "requirement": "UC029",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc029/student-results.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4967,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "SCR_004": {
+    "title": "Điều chỉnh điểm kèm lý do; lưu lịch sử",
+    "requirement": "UC030",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc030/teacher-progress.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4968,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "SCR_005_OUT_OF_RANGE": {
+    "title": "Điều chỉnh điểm: OUT_OF_RANGE",
+    "requirement": "UC030",
+    "parentId": "SCR_005",
+    "variant": {
+      "mode": "OUT_OF_RANGE"
+    },
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc030/teacher-progress.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5065,
+    "parentQaseCaseId": 4969,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "SCR_005_MISSING_REASON": {
+    "title": "Điều chỉnh điểm: MISSING_REASON",
+    "requirement": "UC030",
+    "parentId": "SCR_005",
+    "variant": {
+      "mode": "MISSING_REASON"
+    },
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc030/teacher-progress.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5066,
+    "parentQaseCaseId": 4969,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RES_001": {
+    "title": "Bảng điểm tổng quan học viên và số liệu đúng với kết quả đã chấm",
+    "requirement": "UC031",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/07-results-reports/uc031/student-results.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4970,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RES_002": {
+    "title": "Chưa có bài được chấm",
+    "requirement": "UC031",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/07-results-reports/uc031/student-results.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4971,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RES_003": {
+    "title": "Xem bài chữa: đáp án, nhận xét GV, lỗi AI",
+    "requirement": "UC032",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/07-results-reports/uc032/student-results.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4972,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RES_004": {
+    "title": "Không xem được bài chữa khi chưa chấm",
+    "requirement": "UC032",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/07-results-reports/uc032/student-results.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4973,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RES_005": {
+    "title": "Giáo viên đánh giá năng lực học viên",
+    "requirement": "UC033",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/07-results-reports/uc033/teacher-progress.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4974,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RES_006": {
+    "title": "Học viên mới thiếu dữ liệu",
+    "requirement": "UC033",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/07-results-reports/uc033/teacher-progress.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4975,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RES_007": {
+    "title": "Theo dõi tiến độ lớp: % hoàn thành, chưa nộp, nộp muộn",
+    "requirement": "UC034",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/07-results-reports/uc034/teacher-progress.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4976,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RES_008_CLASS_COUNT": {
+    "title": "Báo cáo tổng: classCount",
+    "requirement": "UC035",
+    "parentId": "RES_008",
+    "variant": {
+      "metric": "classCount"
+    },
+    "role": "admin",
+    "sourceFile": "cases/07-results-reports/uc035/admin-reports.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5067,
+    "parentQaseCaseId": 4977,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RES_008_COMPLETION_RATE_PERCENT": {
+    "title": "Báo cáo tổng: completionRatePercent",
+    "requirement": "UC035",
+    "parentId": "RES_008",
+    "variant": {
+      "metric": "completionRatePercent"
+    },
+    "role": "admin",
+    "sourceFile": "cases/07-results-reports/uc035/admin-reports.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5068,
+    "parentQaseCaseId": 4977,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RES_008_AVERAGE_SCORE_PERCENT": {
+    "title": "Báo cáo tổng: averageScorePercent",
+    "requirement": "UC035",
+    "parentId": "RES_008",
+    "variant": {
+      "metric": "averageScorePercent"
+    },
+    "role": "admin",
+    "sourceFile": "cases/07-results-reports/uc035/admin-reports.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5069,
+    "parentQaseCaseId": 4977,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RES_008_PENDING_GRADING_COUNT": {
+    "title": "Báo cáo tổng: pendingGradingCount",
+    "requirement": "UC035",
+    "parentId": "RES_008",
+    "variant": {
+      "metric": "pendingGradingCount"
+    },
+    "role": "admin",
+    "sourceFile": "cases/07-results-reports/uc035/admin-reports.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5070,
+    "parentQaseCaseId": 4977,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RES_008_USERS": {
+    "title": "Báo cáo tổng: users",
+    "requirement": "UC035",
+    "parentId": "RES_008",
+    "variant": {
+      "metric": "users"
+    },
+    "role": "admin",
+    "sourceFile": "cases/07-results-reports/uc035/admin-reports.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5071,
+    "parentQaseCaseId": 4977,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RES_008_SUBMISSIONS": {
+    "title": "Báo cáo tổng: submissions",
+    "requirement": "UC035",
+    "parentId": "RES_008",
+    "variant": {
+      "metric": "submissions"
+    },
+    "role": "admin",
+    "sourceFile": "cases/07-results-reports/uc035/admin-reports.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5072,
+    "parentQaseCaseId": 4977,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RES_008_DISTRIBUTION": {
+    "title": "Báo cáo tổng: distribution",
+    "requirement": "UC035",
+    "parentId": "RES_008",
+    "variant": {
+      "metric": "distribution"
+    },
+    "role": "admin",
+    "sourceFile": "cases/07-results-reports/uc035/admin-reports.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5073,
+    "parentQaseCaseId": 4977,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RES_009": {
+    "title": "Lọc theo thời gian không có dữ liệu",
+    "requirement": "UC035",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/07-results-reports/uc035/admin-reports.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4978,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RES_010": {
+    "title": "Xuất báo cáo",
+    "requirement": "UC035",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/07-results-reports/uc035/admin-reports.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4979,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_001_LOGIN": {
+    "title": "Nhãn form login",
+    "requirement": "USA01",
+    "parentId": "NFR_001",
+    "variant": {
+      "form": "login",
+      "skipInitialLogin": true
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5074,
+    "parentQaseCaseId": 4980,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_001_CLASS_STEP1": {
+    "title": "Nhãn form class-step1",
+    "requirement": "USA01",
+    "parentId": "NFR_001",
+    "variant": {
+      "form": "class-step1"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5075,
+    "parentQaseCaseId": 4980,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_001_CLASS_STEP2": {
+    "title": "Nhãn form class-step2",
+    "requirement": "USA01",
+    "parentId": "NFR_001",
+    "variant": {
+      "form": "class-step2"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5076,
+    "parentQaseCaseId": 4980,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_001_CLASS": {
+    "title": "Nhãn form class",
+    "requirement": "USA01",
+    "parentId": "NFR_001",
+    "variant": {
+      "form": "class"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5077,
+    "parentQaseCaseId": 4980,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_001_ASSIGNMENT": {
+    "title": "Nhãn form assignment",
+    "requirement": "USA01",
+    "parentId": "NFR_001",
+    "variant": {
+      "form": "assignment"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5078,
+    "parentQaseCaseId": 4980,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_001_GRADING": {
+    "title": "Nhãn form grading",
+    "requirement": "USA01",
+    "parentId": "NFR_001",
+    "variant": {
+      "form": "grading"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5079,
+    "parentQaseCaseId": 4980,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_002_LOGIN": {
+    "title": "Loading và chống lặp: login",
+    "requirement": "USA02",
+    "parentId": "NFR_002",
+    "variant": {
+      "action": "login",
+      "skipInitialLogin": true
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5080,
+    "parentQaseCaseId": 4981,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_002_CREATE": {
+    "title": "Loading và chống lặp: create",
+    "requirement": "USA02",
+    "parentId": "NFR_002",
+    "variant": {
+      "action": "create"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5081,
+    "parentQaseCaseId": 4981,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_002_SUBMIT": {
+    "title": "Loading và chống lặp: submit",
+    "requirement": "USA02",
+    "parentId": "NFR_002",
+    "variant": {
+      "action": "submit"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5082,
+    "parentQaseCaseId": 4981,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_002_GRADING": {
+    "title": "Loading và chống lặp: grading",
+    "requirement": "USA02",
+    "parentId": "NFR_002",
+    "variant": {
+      "action": "grading"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5083,
+    "parentQaseCaseId": 4981,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_002_LOGIN_FAIL": {
+    "title": "Phản hồi lỗi khi thất bại: login",
+    "requirement": "USA02",
+    "parentId": "NFR_002",
+    "variant": {
+      "action": "login-fail",
+      "skipInitialLogin": true
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4981,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_002_CREATE_FAIL": {
+    "title": "Phản hồi lỗi khi thất bại: create",
+    "requirement": "USA02",
+    "parentId": "NFR_002",
+    "variant": {
+      "action": "create-fail"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4981,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_002_SUBMIT_FAIL": {
+    "title": "Phản hồi lỗi khi thất bại: submit",
+    "requirement": "USA02",
+    "parentId": "NFR_002",
+    "variant": {
+      "action": "submit-fail"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4981,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_002_GRADING_FAIL": {
+    "title": "Phản hồi lỗi khi thất bại: grading",
+    "requirement": "USA02",
+    "parentId": "NFR_002",
+    "variant": {
+      "action": "grading-fail"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4981,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_003_BACK_CLASS": {
+    "title": "Nút quay lại class",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "screen": "class",
+      "kind": "back"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5084,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_003_BACK_GRADING": {
+    "title": "Nút quay lại grading",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "screen": "grading",
+      "kind": "back"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5085,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_003_BACK_RESULT": {
+    "title": "Nút quay lại result",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "screen": "result",
+      "kind": "back"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5086,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_003_MENU_ADMIN_DASHBOARD": {
+    "title": "Menu admin: dashboard",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "kind": "menu",
+      "role": "admin",
+      "route": "/admin/dashboard",
+      "loginRole": "admin"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5087,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_003_MENU_ADMIN_ACCOUNTS": {
+    "title": "Menu admin: accounts",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "kind": "menu",
+      "role": "admin",
+      "route": "/admin/accounts",
+      "loginRole": "admin"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5088,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_003_MENU_ADMIN_CLASSES": {
+    "title": "Menu admin: classes",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "kind": "menu",
+      "role": "admin",
+      "route": "/admin/classes",
+      "loginRole": "admin"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5089,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_003_MENU_ADMIN_TEACHERS": {
+    "title": "Menu admin: teachers",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "kind": "menu",
+      "role": "admin",
+      "route": "/admin/teachers",
+      "loginRole": "admin"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5090,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_003_MENU_ADMIN_STUDENTS": {
+    "title": "Menu admin: students",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "kind": "menu",
+      "role": "admin",
+      "route": "/admin/students",
+      "loginRole": "admin"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5091,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_003_MENU_ADMIN_REPORTS": {
+    "title": "Menu admin: reports",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "kind": "menu",
+      "role": "admin",
+      "route": "/admin/reports",
+      "loginRole": "admin"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5092,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_003_MENU_ADMIN_AUDIT_GRADINGS": {
+    "title": "Menu admin: audit/gradings",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "kind": "menu",
+      "role": "admin",
+      "route": "/admin/audit/gradings",
+      "loginRole": "admin"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5093,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_003_MENU_ADMIN_COVERAGE": {
+    "title": "Kiểm kê phạm vi menu admin",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "kind": "inventory",
+      "role": "admin",
+      "routes": [
+        "/admin/dashboard",
+        "/admin/accounts",
+        "/admin/classes",
+        "/admin/teachers",
+        "/admin/students",
+        "/admin/reports",
+        "/admin/audit/gradings",
+        "/admin/settings"
+      ],
+      "loginRole": "admin"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5094,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_003_MENU_TEACHER_DASHBOARD": {
+    "title": "Menu teacher: dashboard",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "kind": "menu",
+      "role": "teacher",
+      "route": "/teacher/dashboard",
+      "loginRole": "teacher"
+    },
+    "role": "teacher",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5095,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_003_MENU_TEACHER_CLASSES": {
+    "title": "Menu teacher: classes",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "kind": "menu",
+      "role": "teacher",
+      "route": "/teacher/classes",
+      "loginRole": "teacher"
+    },
+    "role": "teacher",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5096,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_003_MENU_TEACHER_ASSIGNMENTS": {
+    "title": "Menu teacher: assignments",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "kind": "menu",
+      "role": "teacher",
+      "route": "/teacher/assignments",
+      "loginRole": "teacher"
+    },
+    "role": "teacher",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5097,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_003_MENU_TEACHER_PROGRESS": {
+    "title": "Menu teacher: progress",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "kind": "menu",
+      "role": "teacher",
+      "route": "/teacher/progress",
+      "loginRole": "teacher"
+    },
+    "role": "teacher",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5098,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_003_MENU_TEACHER_COVERAGE": {
+    "title": "Kiểm kê phạm vi menu teacher",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "kind": "inventory",
+      "role": "teacher",
+      "routes": [
+        "/teacher/dashboard",
+        "/teacher/classes",
+        "/teacher/assignments",
+        "/teacher/progress"
+      ],
+      "loginRole": "teacher"
+    },
+    "role": "teacher",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5099,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_003_MENU_STUDENT_DASHBOARD": {
+    "title": "Menu student: dashboard",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "kind": "menu",
+      "role": "student",
+      "route": "/student/dashboard",
+      "loginRole": "student"
+    },
+    "role": "student",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5100,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_003_MENU_STUDENT_CLASSES": {
+    "title": "Menu student: classes",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "kind": "menu",
+      "role": "student",
+      "route": "/student/classes",
+      "loginRole": "student"
+    },
+    "role": "student",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5101,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_003_MENU_STUDENT_ASSIGNMENTS": {
+    "title": "Menu student: assignments",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "kind": "menu",
+      "role": "student",
+      "route": "/student/assignments",
+      "loginRole": "student"
+    },
+    "role": "student",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5102,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_003_MENU_STUDENT_GRADES": {
+    "title": "Menu student: grades",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "kind": "menu",
+      "role": "student",
+      "route": "/student/grades",
+      "loginRole": "student"
+    },
+    "role": "student",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5103,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_003_MENU_STUDENT_FEEDBACK": {
+    "title": "Menu student: feedback",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "kind": "menu",
+      "role": "student",
+      "route": "/student/feedback",
+      "loginRole": "student"
+    },
+    "role": "student",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5104,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_003_MENU_STUDENT_COVERAGE": {
+    "title": "Kiểm kê phạm vi menu student",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "kind": "inventory",
+      "role": "student",
+      "routes": [
+        "/student/dashboard",
+        "/student/classes",
+        "/student/assignments",
+        "/student/grades",
+        "/student/feedback",
+        "/student/analytics"
+      ],
+      "loginRole": "student"
+    },
+    "role": "student",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5105,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_003_MENU_ADMIN_SETTINGS": {
+    "title": "Menu /admin/settings",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "kind": "menu",
+      "role": "admin",
+      "route": "/admin/settings",
+      "loginRole": "admin"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5189,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_003_MENU_STUDENT_ANALYTICS": {
+    "title": "Menu /student/analytics",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "kind": "menu",
+      "role": "student",
+      "route": "/student/analytics",
+      "loginRole": "student"
+    },
+    "role": "student",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5190,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_003_BACK_STUDENT_OVERVIEW": {
+    "title": "Nút quay lại từ chi tiết tổng quan bài tập học viên",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "screen": "student-overview",
+      "kind": "back"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_003_BACK_WRITING": {
+    "title": "Điều hướng quay lại từ không gian làm bài Writing",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "screen": "writing",
+      "kind": "back"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_003_BACK_SPEAKING": {
+    "title": "Điều hướng quay lại từ không gian làm bài Speaking",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "screen": "speaking",
+      "kind": "back"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_003_BACK_READING": {
+    "title": "Điều hướng quay lại từ không gian làm bài Reading",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "screen": "reading",
+      "kind": "back"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_003_BACK_LISTENING": {
+    "title": "Điều hướng quay lại từ không gian làm bài Listening",
+    "requirement": "USA03",
+    "parentId": "NFR_003",
+    "variant": {
+      "screen": "listening",
+      "kind": "back"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4982,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_004_DRAFT": {
+    "title": "Nhãn cùng hành động draft",
+    "requirement": "USA04",
+    "parentId": "NFR_004",
+    "variant": {
+      "intent": "draft"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5106,
+    "parentQaseCaseId": 4983,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_004_CANCEL": {
+    "title": "Nhãn cùng hành động cancel",
+    "requirement": "USA04",
+    "parentId": "NFR_004",
+    "variant": {
+      "intent": "cancel"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5107,
+    "parentQaseCaseId": 4983,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_005_EDIT": {
+    "title": "Biểu tượng hành động edit",
+    "requirement": "USA04",
+    "parentId": "NFR_005",
+    "variant": {
+      "action": "edit"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5108,
+    "parentQaseCaseId": 4984,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_005_DELETE": {
+    "title": "Biểu tượng hành động delete",
+    "requirement": "USA04",
+    "parentId": "NFR_005",
+    "variant": {
+      "action": "delete"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5109,
+    "parentQaseCaseId": 4984,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_005_LOCK": {
+    "title": "Biểu tượng hành động lock",
+    "requirement": "USA04",
+    "parentId": "NFR_005",
+    "variant": {
+      "action": "lock"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5110,
+    "parentQaseCaseId": 4984,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_006": {
+    "title": "Nhãn trạng thái nghiệp vụ cùng ý nghĩa thì hiển thị giống nhau",
+    "requirement": "USA04",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 4985,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_007_ACCOUNTS_ACTIVE": {
+    "title": "Badge accounts ACTIVE",
+    "requirement": "USA04",
+    "parentId": "NFR_007",
+    "variant": {
+      "role": "admin",
+      "route": "accounts",
+      "status": "ACTIVE",
+      "loginRole": "admin"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5111,
+    "parentQaseCaseId": 4986,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_007_ACCOUNTS_LOCKED": {
+    "title": "Badge accounts LOCKED",
+    "requirement": "USA04",
+    "parentId": "NFR_007",
+    "variant": {
+      "role": "admin",
+      "route": "accounts",
+      "status": "LOCKED",
+      "loginRole": "admin"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5112,
+    "parentQaseCaseId": 4986,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_007_ASSIGNMENTS_DRAFT": {
+    "title": "Badge assignments DRAFT",
+    "requirement": "USA04",
+    "parentId": "NFR_007",
+    "variant": {
+      "role": "teacher",
+      "route": "assignments",
+      "status": "DRAFT",
+      "loginRole": "teacher"
+    },
+    "role": "teacher",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5113,
+    "parentQaseCaseId": 4986,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_007_ASSIGNMENTS_PUBLISHED": {
+    "title": "Badge assignments PUBLISHED",
+    "requirement": "USA04",
+    "parentId": "NFR_007",
+    "variant": {
+      "role": "teacher",
+      "route": "assignments",
+      "status": "PUBLISHED",
+      "loginRole": "teacher"
+    },
+    "role": "teacher",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5114,
+    "parentQaseCaseId": 4986,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_007_ASSIGNMENTS_CLOSED": {
+    "title": "Badge assignments CLOSED",
+    "requirement": "USA04",
+    "parentId": "NFR_007",
+    "variant": {
+      "role": "teacher",
+      "route": "assignments",
+      "status": "CLOSED",
+      "loginRole": "teacher"
+    },
+    "role": "teacher",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5115,
+    "parentQaseCaseId": 4986,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_008_CHROME_1920_LOGIN": {
+    "title": "Bố cục chrome 1920x1080: login",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "form": "login",
+      "skipInitialLogin": true
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5116,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_008_CHROME_1920_CLASS_STEP1": {
+    "title": "Bố cục chrome 1920x1080: class-step1",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "form": "class-step1"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5117,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_008_CHROME_1920_CLASS_STEP2": {
+    "title": "Bố cục chrome 1920x1080: class-step2",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "form": "class-step2"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5118,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_008_CHROME_1920_CLASS": {
+    "title": "Bố cục chrome 1920x1080: class",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "form": "class"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5119,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_008_CHROME_1920_ASSIGNMENT": {
+    "title": "Bố cục chrome 1920x1080: assignment",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "form": "assignment"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5120,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_008_CHROME_1920_GRADING": {
+    "title": "Bố cục chrome 1920x1080: grading",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "form": "grading"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5121,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_008_CHROME_1366_LOGIN": {
+    "title": "Bố cục chrome 1366x768: login",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "chrome",
+      "width": 1366,
+      "height": 768,
+      "form": "login",
+      "skipInitialLogin": true
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5122,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_008_CHROME_1366_CLASS_STEP1": {
+    "title": "Bố cục chrome 1366x768: class-step1",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "chrome",
+      "width": 1366,
+      "height": 768,
+      "form": "class-step1"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5123,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_008_CHROME_1366_CLASS_STEP2": {
+    "title": "Bố cục chrome 1366x768: class-step2",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "chrome",
+      "width": 1366,
+      "height": 768,
+      "form": "class-step2"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5124,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_008_CHROME_1366_CLASS": {
+    "title": "Bố cục chrome 1366x768: class",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "chrome",
+      "width": 1366,
+      "height": 768,
+      "form": "class"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5125,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_008_CHROME_1366_ASSIGNMENT": {
+    "title": "Bố cục chrome 1366x768: assignment",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "chrome",
+      "width": 1366,
+      "height": 768,
+      "form": "assignment"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5126,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_008_CHROME_1366_GRADING": {
+    "title": "Bố cục chrome 1366x768: grading",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "chrome",
+      "width": 1366,
+      "height": 768,
+      "form": "grading"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5127,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_008_EDGE_1920_LOGIN": {
+    "title": "Bố cục edge 1920x1080: login",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "edge",
+      "width": 1920,
+      "height": 1080,
+      "form": "login",
+      "skipInitialLogin": true
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5128,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_008_EDGE_1920_CLASS_STEP1": {
+    "title": "Bố cục edge 1920x1080: class-step1",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "edge",
+      "width": 1920,
+      "height": 1080,
+      "form": "class-step1"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5129,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_008_EDGE_1920_CLASS_STEP2": {
+    "title": "Bố cục edge 1920x1080: class-step2",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "edge",
+      "width": 1920,
+      "height": 1080,
+      "form": "class-step2"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5130,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_008_EDGE_1920_CLASS": {
+    "title": "Bố cục edge 1920x1080: class",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "edge",
+      "width": 1920,
+      "height": 1080,
+      "form": "class"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5131,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_008_EDGE_1920_ASSIGNMENT": {
+    "title": "Bố cục edge 1920x1080: assignment",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "edge",
+      "width": 1920,
+      "height": 1080,
+      "form": "assignment"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5132,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_008_EDGE_1920_GRADING": {
+    "title": "Bố cục edge 1920x1080: grading",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "edge",
+      "width": 1920,
+      "height": 1080,
+      "form": "grading"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5133,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_008_EDGE_1366_LOGIN": {
+    "title": "Bố cục edge 1366x768: login",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "edge",
+      "width": 1366,
+      "height": 768,
+      "form": "login",
+      "skipInitialLogin": true
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5134,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_008_EDGE_1366_CLASS_STEP1": {
+    "title": "Bố cục edge 1366x768: class-step1",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "edge",
+      "width": 1366,
+      "height": 768,
+      "form": "class-step1"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5135,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_008_EDGE_1366_CLASS_STEP2": {
+    "title": "Bố cục edge 1366x768: class-step2",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "edge",
+      "width": 1366,
+      "height": 768,
+      "form": "class-step2"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5136,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_008_EDGE_1366_CLASS": {
+    "title": "Bố cục edge 1366x768: class",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "edge",
+      "width": 1366,
+      "height": 768,
+      "form": "class"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5137,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_008_EDGE_1366_ASSIGNMENT": {
+    "title": "Bố cục edge 1366x768: assignment",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "edge",
+      "width": 1366,
+      "height": 768,
+      "form": "assignment"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5138,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_008_EDGE_1366_GRADING": {
+    "title": "Bố cục edge 1366x768: grading",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "edge",
+      "width": 1366,
+      "height": 768,
+      "form": "grading"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5139,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_008_CHROME_1920_WRITING": {
+    "title": "Bố cục chrome 1920x1080: writing",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "form": "writing"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_008_CHROME_1920_SPEAKING": {
+    "title": "Bố cục chrome 1920x1080: speaking",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "form": "speaking"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_008_CHROME_1920_READING": {
+    "title": "Bố cục chrome 1920x1080: reading",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "form": "reading"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_008_CHROME_1920_LISTENING": {
+    "title": "Bố cục chrome 1920x1080: listening",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "form": "listening"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_008_CHROME_1920_RESULT": {
+    "title": "Bố cục chrome 1920x1080: result",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "form": "result"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_008_CHROME_1920_ACCOUNTS_TABLE": {
+    "title": "Bố cục chrome 1920x1080: accounts-table",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "form": "accounts-table"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_008_CHROME_1366_WRITING": {
+    "title": "Bố cục chrome 1366x768: writing",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "chrome",
+      "width": 1366,
+      "height": 768,
+      "form": "writing"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_008_CHROME_1366_SPEAKING": {
+    "title": "Bố cục chrome 1366x768: speaking",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "chrome",
+      "width": 1366,
+      "height": 768,
+      "form": "speaking"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_008_CHROME_1366_READING": {
+    "title": "Bố cục chrome 1366x768: reading",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "chrome",
+      "width": 1366,
+      "height": 768,
+      "form": "reading"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_008_CHROME_1366_LISTENING": {
+    "title": "Bố cục chrome 1366x768: listening",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "chrome",
+      "width": 1366,
+      "height": 768,
+      "form": "listening"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_008_CHROME_1366_RESULT": {
+    "title": "Bố cục chrome 1366x768: result",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "chrome",
+      "width": 1366,
+      "height": 768,
+      "form": "result"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_008_CHROME_1366_ACCOUNTS_TABLE": {
+    "title": "Bố cục chrome 1366x768: accounts-table",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "chrome",
+      "width": 1366,
+      "height": 768,
+      "form": "accounts-table"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_008_EDGE_1920_WRITING": {
+    "title": "Bố cục edge 1920x1080: writing",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "edge",
+      "width": 1920,
+      "height": 1080,
+      "form": "writing"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_008_EDGE_1920_SPEAKING": {
+    "title": "Bố cục edge 1920x1080: speaking",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "edge",
+      "width": 1920,
+      "height": 1080,
+      "form": "speaking"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_008_EDGE_1920_READING": {
+    "title": "Bố cục edge 1920x1080: reading",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "edge",
+      "width": 1920,
+      "height": 1080,
+      "form": "reading"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_008_EDGE_1920_LISTENING": {
+    "title": "Bố cục edge 1920x1080: listening",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "edge",
+      "width": 1920,
+      "height": 1080,
+      "form": "listening"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_008_EDGE_1920_RESULT": {
+    "title": "Bố cục edge 1920x1080: result",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "edge",
+      "width": 1920,
+      "height": 1080,
+      "form": "result"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_008_EDGE_1920_ACCOUNTS_TABLE": {
+    "title": "Bố cục edge 1920x1080: accounts-table",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "edge",
+      "width": 1920,
+      "height": 1080,
+      "form": "accounts-table"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_008_EDGE_1366_WRITING": {
+    "title": "Bố cục edge 1366x768: writing",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "edge",
+      "width": 1366,
+      "height": 768,
+      "form": "writing"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_008_EDGE_1366_SPEAKING": {
+    "title": "Bố cục edge 1366x768: speaking",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "edge",
+      "width": 1366,
+      "height": 768,
+      "form": "speaking"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_008_EDGE_1366_READING": {
+    "title": "Bố cục edge 1366x768: reading",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "edge",
+      "width": 1366,
+      "height": 768,
+      "form": "reading"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_008_EDGE_1366_LISTENING": {
+    "title": "Bố cục edge 1366x768: listening",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "edge",
+      "width": 1366,
+      "height": 768,
+      "form": "listening"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_008_EDGE_1366_RESULT": {
+    "title": "Bố cục edge 1366x768: result",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "edge",
+      "width": 1366,
+      "height": 768,
+      "form": "result"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_008_EDGE_1366_ACCOUNTS_TABLE": {
+    "title": "Bố cục edge 1366x768: accounts-table",
+    "requirement": "USA05",
+    "parentId": "NFR_008",
+    "variant": {
+      "browser": "edge",
+      "width": 1366,
+      "height": 768,
+      "form": "accounts-table"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4987,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_009_ACCOUNTS": {
+    "title": "Tìm rỗng và khôi phục: accounts",
+    "requirement": "USA06",
+    "parentId": "NFR_009",
+    "variant": {
+      "role": "admin",
+      "route": "accounts",
+      "loginRole": "admin"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5140,
+    "parentQaseCaseId": 4988,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_009_CLASSES": {
+    "title": "Tìm rỗng và khôi phục: classes",
+    "requirement": "USA06",
+    "parentId": "NFR_009",
+    "variant": {
+      "role": "admin",
+      "route": "classes",
+      "loginRole": "admin"
+    },
+    "role": "admin",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5141,
+    "parentQaseCaseId": 4988,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_009_ASSIGNMENTS": {
+    "title": "Tìm rỗng và khôi phục: assignments",
+    "requirement": "USA06",
+    "parentId": "NFR_009",
+    "variant": {
+      "role": "teacher",
+      "route": "assignments",
+      "loginRole": "teacher"
+    },
+    "role": "teacher",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5142,
+    "parentQaseCaseId": 4988,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "NFR_009_STUDENT_CLASSES": {
+    "title": "Tìm rỗng và khôi phục: student classes",
+    "requirement": "USA06",
+    "parentId": "NFR_009",
+    "variant": {
+      "role": "student",
+      "route": "classes",
+      "loginRole": "student"
+    },
+    "role": "student",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4988,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "NFR_009_STUDENT_ASSIGNMENTS": {
+    "title": "Tìm rỗng và khôi phục: student assignments",
+    "requirement": "USA06",
+    "parentId": "NFR_009",
+    "variant": {
+      "role": "student",
+      "route": "assignments",
+      "loginRole": "student"
+    },
+    "role": "student",
+    "sourceFile": "cases/08-nfr/nfr.cases.js",
+    "scope": "active",
+    "qaseCaseId": null,
+    "parentQaseCaseId": 4988,
+    "qaseSyncStatus": "PENDING_CHILD_CASE_CREATION"
+  },
+  "LOGIN_026_STUDENT": {
+    "title": "Học viên nhập sai mật khẩu rồi sửa đúng trên cùng form",
+    "requirement": "UC001",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5145,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_028_LOCKED_TEACHER": {
+    "title": "Từ chối đăng nhập giáo viên bị khóa với mật khẩu đúng",
+    "requirement": "UC001",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5146,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGIN_028_LOCKED_ADMIN": {
+    "title": "Từ chối đăng nhập admin thử nghiệm bị khóa với mật khẩu đúng",
+    "requirement": "UC001",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5147,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGOUT_006_TEACHER": {
+    "title": "Đăng xuất giáo viên, kết thúc phiên và chặn dashboard",
+    "requirement": "UC002",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/01-auth-profile/uc002/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5148,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGOUT_006_STUDENT": {
+    "title": "Đăng xuất học viên, kết thúc phiên và chặn dashboard",
+    "requirement": "UC002",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/01-auth-profile/uc002/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5149,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "LOGOUT_007_ADMIN": {
+    "title": "Phiên admin đã đăng xuất thu hồi refresh token, không cấp lại phiên mới",
+    "requirement": "UC002",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc002/auth.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5150,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "PROF_013_MIN_BELOW": {
+    "title": "Họ tên 1 ký tự, biên tối thiểu đã chốt 2",
+    "requirement": "UC003",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5153,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "PROF_013_MIN_AT": {
+    "title": "Họ tên 2 ký tự, biên tối thiểu đã chốt 2",
+    "requirement": "UC003",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5154,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "PROF_013_MIN_ABOVE": {
+    "title": "Họ tên 3 ký tự, biên tối thiểu đã chốt 2",
+    "requirement": "UC003",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5155,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "PROF_014_NO_UPPERCASE": {
+    "title": "Mật khẩu mới 8 ký tự thiếu chữ hoa",
+    "requirement": "UC003",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5156,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "PROF_014_NO_DIGIT": {
+    "title": "Mật khẩu mới 8 ký tự thiếu số",
+    "requirement": "UC003",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5157,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "PROF_015_TEACHER": {
+    "title": "Giáo viên đọc và cập nhật hồ sơ của mình",
+    "requirement": "UC003",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5158,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "PROF_015_STUDENT": {
+    "title": "Học viên đọc và cập nhật hồ sơ của mình",
+    "requirement": "UC003",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5159,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "USER_014_TEACHER": {
+    "title": "Tạo tài khoản giáo viên từ Quản lý tài khoản",
+    "requirement": "UC004",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5160,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "USER_014_ADMIN": {
+    "title": "Tạo tài khoản admin thử nghiệm từ Quản lý tài khoản",
+    "requirement": "UC004",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5161,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "USER_015_CANCEL_LOCK": {
+    "title": "Hủy khóa tài khoản giữ trạng thái ACTIVE",
+    "requirement": "UC004",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5162,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "USER_015_CANCEL_UNLOCK": {
+    "title": "Hủy mở khóa tài khoản giữ trạng thái LOCKED",
+    "requirement": "UC004",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5163,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RBAC_007_TEACHER_ADMIN": {
+    "title": "Đổi vai trò TEACHER sang ADMIN, kiểm tra phiên tiếp theo",
+    "requirement": "UC005",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc005/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5166,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RBAC_007_ADMIN_STUDENT": {
+    "title": "Đổi vai trò ADMIN sang STUDENT, kiểm tra phiên tiếp theo",
+    "requirement": "UC005",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc005/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5168,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RBAC_008_TEACHER": {
+    "title": "TEACHER không có quyền đọc danh sách quản trị qua API",
+    "requirement": "UC005",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/02-users-permissions/uc005/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5169,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "RBAC_008_STUDENT": {
+    "title": "STUDENT không có quyền đọc danh sách quản trị qua API",
+    "requirement": "UC005",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/02-users-permissions/uc005/admin-accounts.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5170,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "TCHR_005": {
+    "title": "Tìm giáo viên không tồn tại rồi xóa bộ lọc",
+    "requirement": "UC006",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc006/admin-teachers.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5171,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "TCHR_006": {
+    "title": "Xem hồ sơ đúng giáo viên, đối chiếu API",
+    "requirement": "UC006",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc006/admin-teachers.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5172,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "STDT_005_NAME": {
+    "title": "Tạo học viên thiếu họ tên",
+    "requirement": "UC007",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc007/admin-students.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5173,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "STDT_005_EMAIL": {
+    "title": "Tạo học viên thiếu email",
+    "requirement": "UC007",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc007/admin-students.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5174,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "STDT_005_INVALID_EMAIL": {
+    "title": "Tạo học viên có email sai định dạng",
+    "requirement": "UC007",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc007/admin-students.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5175,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "CLV_004_EMPTY_TEACHER": {
+    "title": "Giáo viên chưa phụ trách lớp có thông báo và gợi ý liên hệ",
+    "requirement": "UC010",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/03-classes-members/uc010/teacher-classes.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5176,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "CLV_005_STUDENT": {
+    "title": "Học viên chọn lớp của mình từ danh sách để mở chi tiết",
+    "requirement": "UC010",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/03-classes-members/uc010/student-classes.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5177,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "CLV_005_TEACHER": {
+    "title": "Giáo viên chọn lớp phụ trách từ danh sách để quản lý",
+    "requirement": "UC010",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/03-classes-members/uc010/teacher-classes.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5178,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_023_SPEAKING": {
+    "title": "Tạo bài Nói và lưu bản nháp",
+    "requirement": "UC012",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5179,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_024_TITLE_BELOW": {
+    "title": "Tiêu đề 199 ký tự theo max đã chốt 200",
+    "requirement": "UC012",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5180,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_024_TITLE_AT": {
+    "title": "Tiêu đề 200 ký tự theo max đã chốt 200",
+    "requirement": "UC012",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5181,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_024_TITLE_ABOVE": {
+    "title": "Tiêu đề 201 ký tự không được lưu vượt max 200",
+    "requirement": "UC012",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5182,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_025_CANCEL_PUBLISH": {
+    "title": "Hủy xác nhận mở bản nháp không xuất bản bài",
+    "requirement": "UC013",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc013/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5183,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_026_BLOCK_EXISTING_ATTEMPT": {
+    "title": "Khóa bài chặn nộp cuối lượt làm đã bắt đầu trước đó",
+    "requirement": "UC014",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc014/teacher-assignments.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5184,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_017_SPEAKING": {
+    "title": "Chấm Nói thủ công, nghe lại và lưu điểm/nhận xét",
+    "requirement": "UC024",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc024/teacher-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5185,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_018_LISTENING_ZERO": {
+    "title": "Chấm tự động Nghe: không câu nào đúng, điểm 0/10",
+    "requirement": "UC028",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc028/student-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5186,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_018_LISTENING_HALF": {
+    "title": "Chấm tự động Nghe: một trong hai câu đúng, điểm 5/10",
+    "requirement": "UC028",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc028/student-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5187,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "GRD_018_LISTENING_FULL": {
+    "title": "Chấm tự động Nghe: cả hai câu đúng, điểm 10/10",
+    "requirement": "UC028",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc028/student-grading.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5188,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "WRT_FILE_SIZE_BELOW": {
+    "title": "Tệp Writing 9999999 byte",
+    "requirement": "UC016",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5191,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "WRT_FILE_SIZE_AT": {
+    "title": "Tệp Writing 10000000 byte",
+    "requirement": "UC016",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5192,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "WRT_FILE_SIZE_ABOVE": {
+    "title": "Tệp Writing 10000001 byte",
+    "requirement": "UC016",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5193,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "WRT_PDF_WORDS_0": {
+    "title": "Tệp PDF chứa 0 từ",
+    "requirement": "UC016",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5194,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "WRT_PDF_WORDS_19": {
+    "title": "Tệp PDF chứa 19 từ",
+    "requirement": "UC016",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5195,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "WRT_PDF_WORDS_20": {
+    "title": "Tệp PDF chứa 20 từ",
+    "requirement": "UC016",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5196,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "WRT_PDF_WORDS_21": {
+    "title": "Tệp PDF chứa 21 từ",
+    "requirement": "UC016",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5197,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "WRT_DOCX_WORDS_20": {
+    "title": "Tệp DOCX chứa 20 từ",
+    "requirement": "UC016",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5200,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "WRT_DOCX_WORDS_21": {
+    "title": "Tệp DOCX chứa 21 từ",
+    "requirement": "UC016",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5201,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "WRT_FILE_FORMAT_TXT": {
+    "title": "Nộp Writing định dạng TXT hợp lệ",
+    "requirement": "UC016",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5202,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "WRT_FILE_FORMAT_DOC": {
+    "title": "Nộp Writing định dạng DOC hợp lệ",
+    "requirement": "UC016",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5203,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "WRT_FILE_FORMAT_PDF": {
+    "title": "Nộp Writing định dạng PDF hợp lệ",
+    "requirement": "UC016",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5204,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "WRT_FILE_FORMAT_DOCX": {
+    "title": "Nộp Writing định dạng DOCX hợp lệ",
+    "requirement": "UC016",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5205,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "STDT_006_CODE_CREATE": {
+    "title": "Tạo học viên: mã chỉ đọc/disabled",
+    "requirement": "UC007",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc007/pm-decisions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5206,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "STDT_007_CODE_EDIT": {
+    "title": "Sửa học viên: không sửa tay mã",
+    "requirement": "UC007",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc007/pm-decisions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5207,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "STDT_008_CODE_GENERATED": {
+    "title": "Mã học viên tự sinh đúng chuẩn STD + 6 chữ số và không trùng",
+    "requirement": "UC007",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/02-users-permissions/uc007/pm-decisions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5208,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "CLS_013_CODE_SUGGESTION": {
+    "title": "Để trống mã lớp khi tạo mới: hệ thống cho phép tạo và tự sinh mã duy nhất",
+    "requirement": "UC008",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/03-classes-members/uc008/pm-decisions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5209,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "CLS_014_CODE_CUSTOM": {
+    "title": "Admin nhập mã lớp tùy chỉnh trên form",
+    "requirement": "UC008",
+    "parentId": null,
+    "variant": null,
+    "role": "admin",
+    "sourceFile": "cases/03-classes-members/uc008/pm-decisions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5210,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_026_DELETE_WARNING": {
+    "title": "Modal xóa bài có bài nộp giải thích đủ ảnh hưởng",
+    "requirement": "UC011",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc011/pm-decisions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5211,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_027_DELETE_HISTORY": {
+    "title": "Xóa bài có bài nộp vẫn giữ bài và điểm lịch sử qua API",
+    "requirement": "UC011",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc011/pm-decisions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5212,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_028_CAP_BELOW_USED": {
+    "title": "Giảm cap xuống1 khi đã làm2 lượt",
+    "requirement": "UC013",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/04-assignments/uc013/pm-decisions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5213,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_029_CAP_EQUAL_USED": {
+    "title": "Giảm cap xuống2 khi đã làm2 lượt",
+    "requirement": "UC013",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/04-assignments/uc013/pm-decisions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5214,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "ASG_030_CAP_ABOVE_USED": {
+    "title": "Giảm cap xuống3 khi đã làm2 lượt",
+    "requirement": "UC013",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/04-assignments/uc013/pm-decisions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5215,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC020_NEW_COMPLETION_STATES": {
+    "title": "Rà trạng thái hai câu đã làm và hai câu còn trống",
+    "requirement": "UC020",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc020/review-additions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5361,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC020_NEW_UNANSWERED_WARNING": {
+    "title": "Cảnh báo đúng ba câu trống trước khi xác nhận nộp",
+    "requirement": "UC020",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc020/review-additions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5362,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC020_NEW_FLAGGED_STATE": {
+    "title": "Đánh dấu đúng câu cần xem lại và giữ sau điều hướng",
+    "requirement": "UC020",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc020/review-additions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5363,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC020_NEW_JUMP_TO_QUESTION": {
+    "title": "Điều hướng đến đúng câu 4 và giữ nội dung riêng",
+    "requirement": "UC020",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc020/review-additions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5364,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC020_NEW_EDIT_AND_RETURN": {
+    "title": "Sửa đáp án và quay lại rà soát không mất dữ liệu",
+    "requirement": "UC020",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc020/review-additions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5365,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC023_NEW_NOT_STARTED": {
+    "title": "Nhãn Chưa làm khi chưa tồn tại lượt làm",
+    "requirement": "UC023",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc023/status-additions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5380,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC023_NEW_IN_PROGRESS": {
+    "title": "Nhãn Đang làm cho lượt dở thực tế",
+    "requirement": "UC023",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc023/status-additions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5381,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC023_NEW_SUBMITTED_PENDING": {
+    "title": "Nhãn Chờ chấm cho bài đã nộp chưa có điểm",
+    "requirement": "UC023",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc023/status-additions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5382,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC023_NEW_GRADED_SUMMARY": {
+    "title": "Bài chấm 7/10 có nhãn và điểm chính thức đúng",
+    "requirement": "UC023",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc023/status-additions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5383,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC023_NEW_GRADED_ZERO": {
+    "title": "Điểm chính thức 0 không bị coi là chưa chấm",
+    "requirement": "UC023",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc023/status-additions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5384,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC023_NEW_CORRECTION_LINK": {
+    "title": "Liên kết bài chữa mở đúng lần nộp và nhận xét",
+    "requirement": "UC023",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc023/status-additions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5385,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC034_NEW_COMPLETION_RATE": {
+    "title": "Một trong hai học viên nộp bài: tiến độ 50%",
+    "requirement": "UC034",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/07-results-reports/uc034/progress-additions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5453,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC034_NEW_NOT_STARTED_GROUP": {
+    "title": "Đúng học viên chưa làm và học viên đã nộp",
+    "requirement": "UC034",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/07-results-reports/uc034/progress-additions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5454,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC034_NEW_EMPTY_CLASS_DATA": {
+    "title": "Báo cáo lớp có học viên nhưng không có bài tập",
+    "requirement": "UC034",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/07-results-reports/uc034/progress-additions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5458,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC034_NEW_ZERO_STUDENTS": {
+    "title": "Báo cáo lớp không có học viên",
+    "requirement": "UC034",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/07-results-reports/uc034/progress-additions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5474,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC034_NEW_FOREIGN_CLASS_REPORT": {
+    "title": "Giáo viên ngoài lớp không đọc được báo cáo đích",
+    "requirement": "UC034",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/07-results-reports/uc034/progress-additions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5459,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC034_AUTO_ZERO_VS_PENDING": {
+    "title": "Tiến độ lớp phân biệt điểm 0 đã chấm với điểm chờ chấm",
+    "requirement": "UC034",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/07-results-reports/uc034/progress-additions.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5475,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC014_AUTO_CANCEL_STILL_SUBMIT": {
+    "title": "Hủy đóng bài rồi học viên thực sự nộp được bài",
+    "requirement": "UC014",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc014/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5476,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC014_AUTO_CLOSED_RELOAD": {
+    "title": "Trạng thái đóng được lưu sau tải lại và đồng bộ tới học viên",
+    "requirement": "UC014",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc014/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5477,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC015_AUTO_EXACT_DEADLINE": {
+    "title": "Hạn nộp trên tổng quan khớp đúng bài được mở",
+    "requirement": "UC015",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc015/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5478,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC015_AUTO_REFRESH_NO_ATTEMPT": {
+    "title": "Chỉ xem và tải lại tổng quan không tiêu hao lượt làm",
+    "requirement": "UC015",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc015/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5479,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC015_AUTO_FOREIGN_OVERVIEW": {
+    "title": "URL tổng quan bài ngoài lớp không lộ đề hoặc tạo lượt",
+    "requirement": "UC015",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc015/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5480,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC017_AUTO_PERMISSION_RECOVERY": {
+    "title": "Từ chối micro, cấp lại quyền rồi ghi và nộp bản ghi thật",
+    "requirement": "UC017",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc017/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5481,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC017_AUTO_SAVED_PLAYBACK_RELOAD": {
+    "title": "Phát bản ghi đã lưu sau tải lại kết quả, không dùng blob tạm",
+    "requirement": "UC017",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc017/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5482,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC018_AUTO_DISTINCT_ANSWERS": {
+    "title": "Ba câu trả lời khác nhau được lưu đúng questionId",
+    "requirement": "UC018",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc018/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5483,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC018_AUTO_EDIT_BEFORE_SUBMIT": {
+    "title": "Sửa đáp án trước nộp: chỉ lưu giá trị cuối",
+    "requirement": "UC018",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc018/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5484,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC018_AUTO_NAVIGATION_RETAINS": {
+    "title": "Chuyển câu qua lại giữ đúng đáp án từng câu đến khi nộp",
+    "requirement": "UC018",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc018/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5485,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC019_AUTO_DISTINCT_GAPS": {
+    "title": "Nghe audio thật và lưu ba chỗ trống khác nhau đúng câu",
+    "requirement": "UC019",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc019/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5486,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC026_AUTO_FULL_TRANSCRIPT": {
+    "title": "Toàn bộ transcript Speaking trên UI khớp kết quả AI thực",
+    "requirement": "UC026",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc026/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5487,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC026_AUTO_SUGGESTION_NOT_OFFICIAL": {
+    "title": "Điểm AI Speaking hiển thị đúng nhưng chưa thành điểm chính thức",
+    "requirement": "UC026",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc026/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5488,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC026_AUTO_TEACHER_OVERRIDES_AI": {
+    "title": "Giáo viên quyết định điểm khác đề xuất AI và học viên nhận đúng điểm đó",
+    "requirement": "UC026",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc026/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5489,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC027_AUTO_UNEQUAL_QUESTION_WEIGHTS": {
+    "title": "Hai câu trọng số 3 và 7: chỉ đúng câu đầu phải được 3/10",
+    "requirement": "UC027",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc027/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5490,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC029_AUTO_ZERO_VS_PENDING": {
+    "title": "Bảng điểm phân biệt điểm 0 đã chấm và ô chờ chấm của bài khác",
+    "requirement": "UC029",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc029/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5491,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC029_AUTO_DISTINCT_SKILL_SCORES": {
+    "title": "Điểm từng bài và kỹ năng không bị gán chéo giữa hai hàng",
+    "requirement": "UC029",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc029/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5492,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC030_AUTO_ADJUST_TO_ZERO": {
+    "title": "Điều chỉnh điểm 5 xuống 0, lưu lý do và lịch sử chính xác",
+    "requirement": "UC030",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc030/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5493,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC030_AUTO_MULTIPLE_AUDIT_ENTRIES": {
+    "title": "Hai lần điều chỉnh giữ cả hai mốc điểm và lý do riêng",
+    "requirement": "UC030",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc030/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5494,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC031_AUTO_OFFICIAL_ZERO": {
+    "title": "Reading đã chấm 0 phải hiển thị 0/10 trên đúng thẻ kỹ năng",
+    "requirement": "UC031",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/07-results-reports/uc031/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5495,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC031_AUTO_DISTINCT_SKILL_AVERAGES": {
+    "title": "Hai kỹ năng điểm 3 và 8 được thống kê độc lập đúng thẻ",
+    "requirement": "UC031",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/07-results-reports/uc031/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5496,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC031_AUTO_FOREIGN_REPORT_DENIED": {
+    "title": "Học viên xem được báo cáo mình và bị từ chối báo cáo người khác",
+    "requirement": "UC031",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/07-results-reports/uc031/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5497,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC032_AUTO_WRONG_ANSWER_COMPARISON": {
+    "title": "Bài chữa hiển thị đáp án sai của học viên và đáp án đúng riêng biệt",
+    "requirement": "UC032",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/07-results-reports/uc032/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5498,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC032_AUTO_ATTEMPT_SPECIFIC_FEEDBACK": {
+    "title": "Hai lượt cùng bài có điểm và nhận xét riêng, không lấy nhầm lượt mới nhất",
+    "requirement": "UC032",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/07-results-reports/uc032/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5499,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC032_AUTO_WRITING_UNICODE_FEEDBACK": {
+    "title": "Nhận xét Writing tiếng Việt nhiều dòng được lưu và đọc lại nguyên nội dung",
+    "requirement": "UC032",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/07-results-reports/uc032/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5500,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC033_AUTO_STUDENT_ISOLATION": {
+    "title": "Hai học viên cùng lớp có lịch sử nhận xét tách biệt",
+    "requirement": "UC033",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/07-results-reports/uc033/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5501,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC033_AUTO_UNICODE_RELOAD": {
+    "title": "Nhận xét nhiều dòng được lưu đúng lớp và còn nguyên sau tải lại",
+    "requirement": "UC033",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/07-results-reports/uc033/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5502,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC033_AUTO_FOREIGN_TEACHER_WRITE": {
+    "title": "Giáo viên ngoài lớp không thêm được nhận xét vào học viên đích",
+    "requirement": "UC033",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/07-results-reports/uc033/low-coverage.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5503,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC010_EXT_FOREIGN_CLASS_STUDENT_DENIED": {
+    "title": "Học viên ngoài lớp không xem được chi tiết lớp học không tham gia",
+    "requirement": "UC010",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/03-classes-members/uc010/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5517,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC010_EXT_SEARCH_FILTER_CLASS": {
+    "title": "Giáo viên tìm kiếm lớp phụ trách theo tên lớp và khôi phục danh sách khi xóa lọc",
+    "requirement": "UC010",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/03-classes-members/uc010/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5518,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC013_EXT_EDIT_PUBLISHED_METADATA": {
+    "title": "Cập nhật tiêu đề và gia hạn hạn nộp bài tập đang mở đồng bộ sang Học viên",
+    "requirement": "UC013",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc013/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5519,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC013_EXT_FOREIGN_TEACHER_PUBLISH_DENIED": {
+    "title": "Giáo viên không phụ trách lớp bị chặn sửa hoặc xuất bản bản nháp của lớp khác",
+    "requirement": "UC013",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/04-assignments/uc013/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5520,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC014_EXT_CLOSED_PRESERVES_SUBMITTED": {
+    "title": "Khóa bài tập bảo toàn nguyên vẹn bài đã nộp trước đó và khóa tạo lượt mới",
+    "requirement": "UC014",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc014/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5521,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC014_EXT_FOREIGN_TEACHER_CLOSE_DENIED": {
+    "title": "Giáo viên ngoài lớp không thể đóng bài tập đang mở của lớp khác",
+    "requirement": "UC014",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/04-assignments/uc014/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5522,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC014_EXT_STUDENT_START_AFTER_CLOSE_API": {
+    "title": "Sau khi khóa bài tập, cả nút giao diện lẫn API khởi tạo lượt làm mới đều bị chặn",
+    "requirement": "UC014",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/04-assignments/uc014/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5523,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC015_EXT_DRAFT_HIDDEN_FROM_STUDENT": {
+    "title": "Bài tập ở trạng thái Nháp (DRAFT) ẩn hoàn toàn khỏi Học viên trên cả danh sách và URL trực tiếp",
+    "requirement": "UC015",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc015/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5524,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC015_EXT_SKILL_AND_SEARCH_FILTER": {
+    "title": "Học viên tìm kiếm bài tập theo từ khóa tiêu đề lọc chính xác từng bài",
+    "requirement": "UC015",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc015/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5525,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC015_EXT_REMAINING_ATTEMPTS_DISPLAY": {
+    "title": "Trang tổng quan bài tập hiển thị đúng tỷ lệ lượt làm theo maxSubmissions thực tế từ API",
+    "requirement": "UC015",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc015/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5526,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC017_EXT_SUBMIT_DISABLED_WITHOUT_AUDIO": {
+    "title": "Chưa thực hiện thu âm bài Nói thì nút Nộp bài bị khóa disabled và không tạo lượt nộp",
+    "requirement": "UC017",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc017/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5527,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC017_EXT_AUDIO_MIME_BOUNDARY": {
+    "title": "Kiểm tra biên định dạng MIME khi xin cấp URL tải lên bản thu Speaking",
+    "requirement": "UC017",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc017/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5528,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC017_EXT_SECOND_ATTEMPT_SPEAKING": {
+    "title": "Học viên thu âm và nộp lại lượt thứ 2 bài Speaking thành công với tệp lưu trữ độc lập",
+    "requirement": "UC017",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc017/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5529,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC018_EXT_MCQ_OPTION_SELECTION": {
+    "title": "Làm bài Đọc dạng trắc nghiệm 4 lựa chọn (MCQ): chọn và đổi đáp án trước khi nộp",
+    "requirement": "UC018",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc018/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5530,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC018_EXT_MIXED_QUESTION_TYPES": {
+    "title": "Làm bài Đọc kết hợp cả câu trắc nghiệm MCQ và câu điền từ ngắn trong cùng module",
+    "requirement": "UC018",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc018/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5531,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC018_EXT_PREV_NEXT_BOUNDARY_NAV": {
+    "title": "Điều hướng tuần tự bằng nút Câu sau và Câu trước giữ nguyên đoạn văn và đáp án đã nhập",
+    "requirement": "UC018",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc018/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5532,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC018_EXT_SUBMITTED_READONLY_LOCK": {
+    "title": "Bài Đọc đã nộp hết lượt tự động khóa chỉnh sửa trên UI và từ chối nộp đè qua API",
+    "requirement": "UC018",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc018/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5533,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC019_EXT_MCQ_WITH_AUDIO_PLAYBACK": {
+    "title": "Làm bài Nghe dạng trắc nghiệm MCQ: phát audio đề bài và lưu phương án đã chọn",
+    "requirement": "UC019",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc019/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5534,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC019_EXT_PAUSE_SEEK_KEEPS_ANSWERS": {
+    "title": "Tạm dừng và tua thời gian phát audio bài Nghe không làm mất đáp án đã điền",
+    "requirement": "UC019",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc019/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5535,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC019_EXT_SUBMITTED_LISTENING_LOCK": {
+    "title": "Chặn gửi đè đáp án mới lên bài Nghe đã hoàn tất nộp chính thức",
+    "requirement": "UC019",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc019/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5536,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC020_EXT_CONFIRM_PARTIAL_SUBMIT": {
+    "title": "Xác nhận nộp bài khi vẫn còn câu bỏ trống cho phép chốt nộp và lưu đúng câu đã làm",
+    "requirement": "UC020",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc020/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5537,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC020_EXT_MULTIMODULE_STEPPER_STATUS": {
+    "title": "Rà soát tiến độ bài tập đa kỹ năng (Đọc + Viết) khi mới hoàn thành phần Đọc",
+    "requirement": "UC020",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc020/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5538,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC021_EXT_MULTIMODULE_PARTIAL_NO_FINALIZE": {
+    "title": "Nộp xong 1 kỹ năng trong bài tập đa kỹ năng không tự động khóa phần thi còn lại (#355)",
+    "requirement": "UC021",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc021/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5539,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC021_EXT_MULTIMODULE_COMPLETE_FINALIZE": {
+    "title": "Hoàn tất đủ cả hai phần Đọc và Viết rồi xác nhận nộp chốt toàn bộ bài tập",
+    "requirement": "UC021",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc021/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5540,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC021_EXT_FOREIGN_SUBMISSION_SUBMIT_DENIED": {
+    "title": "Học viên khác cùng lớp bị chặn gọi API nộp hộ hoặc phá lượt làm đang dở của bạn",
+    "requirement": "UC021",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc021/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5541,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC022_EXT_PRESERVE_PREVIOUS_ATTEMPT_DATA": {
+    "title": "Làm lại lượt thứ 2 với đáp án mới vẫn bảo toàn nguyên vẹn dữ liệu đáp án của lượt 1",
+    "requirement": "UC022",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc022/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5542,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC022_EXT_SINGLE_ACTIVE_IN_PROGRESS": {
+    "title": "Mở lại bài tập khi đang có lượt làm dở tiếp tục đúng lượt cũ, không sinh 2 lượt IN_PROGRESS",
+    "requirement": "UC022",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc022/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5543,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC022_EXT_RETRY_MULTIMODULE_FRESH_STATE": {
+    "title": "Tạo lượt làm lại thứ 2 trên bài tập đa kỹ năng khởi tạo mới các module sạch sẽ",
+    "requirement": "UC022",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc022/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5544,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC023_EXT_MULTIMODULE_MIXED_GRADING_STATUS": {
+    "title": "Bài tập Đọc + Viết đã nộp hiển thị trạng thái Chờ chấm khi phần Viết chưa được chấm",
+    "requirement": "UC023",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/05-attempts-submissions/uc023/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5545,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC025_EXT_CRITERIA_SUGGESTION_NON_FINAL": {
+    "title": "AI phân tích bài Viết trả về điểm gợi ý và nhận xét nhưng giữ nguyên trạng thái chưa chốt điểm",
+    "requirement": "UC025",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc025/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5546,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC025_EXT_TEACHER_OVERRIDE_AI_WRITING": {
+    "title": "Giáo viên chấm điểm khác đề xuất của AI Writing, Học viên nhận đúng điểm Giáo viên quyết định",
+    "requirement": "UC025",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc025/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5547,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC025_EXT_MANUAL_GRADING_WITHOUT_AI": {
+    "title": "Giáo viên chấm điểm và lưu nhận xét bài Viết trực tiếp mà không cần kích hoạt AI",
+    "requirement": "UC025",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc025/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5548,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC026_EXT_MANUAL_SPEAKING_WITHOUT_AI": {
+    "title": "Giáo viên nghe và chấm điểm bài Nói thủ công trực tiếp không cần kích hoạt AI (Fallback)",
+    "requirement": "UC026",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc026/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5549,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC026_EXT_FOREIGN_TEACHER_AI_GRADING_DENIED": {
+    "title": "Giáo viên ngoài lớp bị chặn kích hoạt AI hoặc lưu điểm trên bài Nói của lớp khác",
+    "requirement": "UC026",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc026/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5550,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC026_EXT_SPEAKING_BOUNDARY_SCORE_VALIDATION": {
+    "title": "Chặn lưu điểm bài Nói nằm ngoài biên thang điểm 0..10 (-1 và 11)",
+    "requirement": "UC026",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc026/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5551,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC027_EXT_MCQ_AUTO_GRADE_ACCURACY": {
+    "title": "Tự động chấm bài Đọc gồm 4 câu MCQ (2.5 điểm/câu): đúng 3/4 câu đạt chính xác 7.5/10",
+    "requirement": "UC027",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc027/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5552,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC027_EXT_BLANK_SUBMISSION_ZERO_SCORE": {
+    "title": "Nộp bài Đọc để trống toàn bộ câu hỏi tự động hoàn tất chấm 0/10, không kẹt chờ chấm",
+    "requirement": "UC027",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc027/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5553,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC027_EXT_SCALE_NORMALIZATION_TO_10": {
+    "title": "Quy đổi chuẩn hóa thang điểm về thang 10 khi tổng điểm thô câu hỏi khác 10 (#360)",
+    "requirement": "UC027",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc027/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5554,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC027_EXT_MIXED_READING_WRITING_AUTO_PARTIAL": {
+    "title": "Bài tập ghép Đọc + Viết tự động chấm ngay phần Đọc trong khi giữ phần Viết chờ chấm tay",
+    "requirement": "UC027",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc027/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5555,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC028_EXT_LISTENING_MCQ_AUTO_GRADE": {
+    "title": "Tự động chấm bài Nghe 4 câu MCQ: trả lời đúng 3/4 câu đạt chính xác 7.5/10",
+    "requirement": "UC028",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc028/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5556,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC028_EXT_LISTENING_UNEQUAL_WEIGHTS": {
+    "title": "Tự động chấm bài Nghe có trọng số câu hỏi lệch nhau (2 điểm và 8 điểm)",
+    "requirement": "UC028",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc028/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5557,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC029_EXT_STUDENT_CLASS_AND_SKILL_FILTER": {
+    "title": "Học viên lọc theo kỹ năng và tìm kiếm tên bài trên Bảng điểm cá nhân",
+    "requirement": "UC029",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc029/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5558,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC029_EXT_RAW_AND_SCALED_10_COLUMNS": {
+    "title": "Bảng điểm hiển thị đồng thời cột Điểm gốc và cột chuẩn hóa Thang 10 để đối soát (#360)",
+    "requirement": "UC029",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc029/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5559,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC029_EXT_FOREIGN_CLASS_GRADEBOOK_DENIED": {
+    "title": "Giáo viên ngoài lớp bị từ chối xem sổ điểm và danh sách thành viên của lớp khác",
+    "requirement": "UC029",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc029/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5560,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC030_EXT_DECIMAL_SCORE_ADJUSTMENT": {
+    "title": "Điều chỉnh điểm sang số thập phân lẻ (7.5) kèm lý do bảo toàn chính xác phần thập phân",
+    "requirement": "UC030",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc030/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5561,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC030_EXT_STUDENT_SEES_UPDATED_SCORE": {
+    "title": "Điểm số sau khi Giáo viên điều chỉnh được đồng bộ ngay sang trang Kết quả và Bảng điểm Học viên",
+    "requirement": "UC030",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/06-grading-scores/uc030/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5562,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC030_EXT_FOREIGN_TEACHER_ADJUST_DENIED": {
+    "title": "Giáo viên ngoài lớp không thể gửi yêu cầu sửa điểm hoặc ghi thêm lịch sử audit trái phép",
+    "requirement": "UC030",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/06-grading-scores/uc030/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5563,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC031_EXT_PENDING_EXCLUDED_FROM_AVERAGE": {
+    "title": "Bài nộp đang Chờ chấm không bị tính thành 0 làm giảm điểm trung bình kỹ năng của Học viên",
+    "requirement": "UC031",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/07-results-reports/uc031/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5564,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC031_EXT_UPDATED_GRADE_REFLECTS_IN_KPI": {
+    "title": "Thẻ điểm trung bình kỹ năng tự cập nhật chính xác ngay sau khi Giáo viên chấm thêm bài mới",
+    "requirement": "UC031",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/07-results-reports/uc031/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5565,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC031_EXT_MULTI_ATTEMPT_RESULT_CONSISTENCY": {
+    "title": "Thống kê kết quả học tập cá nhân nhất quán giữa UI và API khi bài tập có nhiều lượt nộp đã chấm",
+    "requirement": "UC031",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/07-results-reports/uc031/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5566,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC032_EXT_DOCUMENT_SUBMISSION_VIEW_DOWNLOAD": {
+    "title": "Xem bài chữa Writing nộp bằng tệp PDF: hiển thị đủ điểm, nhận xét và cho phép tải lại tệp (#27)",
+    "requirement": "UC032",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/07-results-reports/uc032/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5567,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC032_EXT_FOREIGN_STUDENT_SUBMISSION_DENIED": {
+    "title": "Học viên khác bị chặn xem trộm bài chữa và nhận xét riêng tư của bạn cùng lớp",
+    "requirement": "UC032",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/07-results-reports/uc032/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5568,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC032_EXT_SPEAKING_FEEDBACK_AND_AUDIO": {
+    "title": "Xem bài chữa Speaking đã chấm hiển thị đúng điểm, nhận xét và trình phát lại bản thu âm (#27)",
+    "requirement": "UC032",
+    "parentId": null,
+    "variant": null,
+    "role": "student",
+    "sourceFile": "cases/07-results-reports/uc032/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5569,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC033_EXT_EMPTY_EVALUATION_REJECTED": {
+    "title": "Chặn gửi nhận xét đánh giá học viên rỗng hoặc chỉ toàn khoảng trắng trên cả Drawer và API",
+    "requirement": "UC033",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/07-results-reports/uc033/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5570,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC033_EXT_DELETE_OWN_EVALUATION": {
+    "title": "Giáo viên xóa nhận xét đánh giá đã tạo và xác nhận lịch sử cập nhật sạch khi mở lại",
+    "requirement": "UC033",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/07-results-reports/uc033/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5571,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC033_EXT_MULTIPLE_CHRONOLOGICAL_HISTORY": {
+    "title": "Lưu liên tiếp nhiều nhận xét cho cùng học viên giữ đầy đủ các mốc lịch sử không ghi đè",
+    "requirement": "UC033",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/07-results-reports/uc033/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5572,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  },
+  "UC034_EXT_SEARCH_AND_STATUS_FILTER": {
+    "title": "Tìm kiếm học viên theo họ tên trên bảng Tiến độ lớp lọc chính xác và khôi phục khi xóa lọc",
+    "requirement": "UC034",
+    "parentId": null,
+    "variant": null,
+    "role": "teacher",
+    "sourceFile": "cases/07-results-reports/uc034/comprehensive.cases.js",
+    "scope": "active",
+    "qaseCaseId": 5573,
+    "parentQaseCaseId": null,
+    "qaseSyncStatus": "SYNCHRONIZED"
+  }
+}

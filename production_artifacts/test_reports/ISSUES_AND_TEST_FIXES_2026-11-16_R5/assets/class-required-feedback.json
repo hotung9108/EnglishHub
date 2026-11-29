@@ -1,0 +1,46 @@
+{
+  "key": "class-required-feedback",
+  "caseIds": [
+    "CLS_002"
+  ],
+  "records": [
+    {
+      "id": "class-required-name",
+      "caseIds": [
+        "CLS_002"
+      ],
+      "startedAt": "2026-11-16T13:18:52.591Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\class-required-name",
+      "steps": [],
+      "status": "OBSERVED",
+      "actual": {
+        "before": "Tạo lớp học mới\n1\nBƯỚC 1\nThông tin lớp học\n2\nBƯỚC 2\nGiáo viên & Lịch học\n3\nBƯỚC 3\nSĩ số & Hoàn tất\nTên lớp học đầy đủ *\nMã định danh lớp\nTrình độ / Level\nSơ cấp (A2 - B1)\nTrung cấp (B1 - B2)\nCao cấp (C1)\nGiao tiếp 4 kỹ năng\nNgày bắt đầu (Khai giảng) *\nNgày kết thúc dự kiến\nPhòng học / Link trực tuyến\nTiếp theo: Phân công giáo viên\nXEM TRƯỚC THẺ LỚP HỌC (LIVE PREVIEW)\nENG-NEW\nTrung cấp (B1-B2)\nSắp mở\nTên lớp học...\nChưa chọn giáo viên\nT2 - T4 - T6 (18:00 - 20:00)\nKhai giảng: 2026-11-16\nSĩ số tối đa: 20 học viên",
+        "controls": [
+          {
+            "disabled": false,
+            "text": ""
+          },
+          {
+            "disabled": true,
+            "text": "Tiếp theo: Phân công giáo viên"
+          }
+        ],
+        "after": "Tạo lớp học mới\n1\nBƯỚC 1\nThông tin lớp học\n2\nBƯỚC 2\nGiáo viên & Lịch học\n3\nBƯỚC 3\nSĩ số & Hoàn tất\nTên lớp học đầy đủ *\nMã định danh lớp\nTrình độ / Level\nSơ cấp (A2 - B1)\nTrung cấp (B1 - B2)\nCao cấp (C1)\nGiao tiếp 4 kỹ năng\nNgày bắt đầu (Khai giảng) *\nNgày kết thúc dự kiến\nPhòng học / Link trực tuyến\nTiếp theo: Phân công giáo viên\nXEM TRƯỚC THẺ LỚP HỌC (LIVE PREVIEW)\nENG-NEW\nTrung cấp (B1-B2)\nSắp mở\nTên lớp học...\nTrần Anh Thắng\nT2 - T4 - T6 (18:00 - 20:00)\nKhai giảng: 2026-11-16\nSĩ số tối đa: 20 học viên",
+        "url": "https://staging.hotung9108.me/admin/classes/create",
+        "validation": {
+          "message": "Vui lòng điền vào trường này.",
+          "required": true,
+          "valid": false
+        }
+      },
+      "events": [],
+      "finishedAt": "2026-11-16T13:18:57.377Z"
+    }
+  ],
+  "sourcePdfSha256": "959de04b0ccdfbe89e946c1909dea8d5bab0ee5e346464dd2ec193de2a98b7ff",
+  "pdfPages": [
+    38,
+    114
+  ],
+  "approvedClarificationsSha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c"
+}

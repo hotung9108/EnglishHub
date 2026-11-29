@@ -1,0 +1,2547 @@
+diff --git a/backend/src/main/java/com/english_hub/core/infrastructure/security/ApiRoutePolicy.java b/backend/src/main/java/com/english_hub/core/infrastructure/security/ApiRoutePolicy.java
+index 36c86191..1d732cd7 100644
+--- a/backend/src/main/java/com/english_hub/core/infrastructure/security/ApiRoutePolicy.java
++++ b/backend/src/main/java/com/english_hub/core/infrastructure/security/ApiRoutePolicy.java
+@@ -22,6 +22,7 @@ public final class ApiRoutePolicy {
+ 			new RouteRule(HttpMethod.GET, "/api/v1/admin/users", List.of("ADMIN")),
+ 			new RouteRule(HttpMethod.GET, "/api/v1/admin/users/{id}", List.of("ADMIN")),
+ 			new RouteRule(HttpMethod.POST, "/api/v1/admin/users", List.of("ADMIN")),
++			new RouteRule(HttpMethod.POST, "/api/v1/admin/users/{id}/reset-password", List.of("ADMIN")),
+ 			new RouteRule(HttpMethod.PUT, "/api/v1/admin/users/{id}", List.of("ADMIN")),
+ 			new RouteRule(HttpMethod.DELETE, "/api/v1/admin/users/{id}", List.of("ADMIN")),
+ 			new RouteRule(HttpMethod.PATCH, "/api/v1/admin/users/{id}/status", List.of("ADMIN")),
+diff --git a/backend/src/main/java/com/english_hub/core/modules/auth/application/event/AdminUserPasswordResetListener.java b/backend/src/main/java/com/english_hub/core/modules/auth/application/event/AdminUserPasswordResetListener.java
+new file mode 100644
+index 00000000..73e8f161
+--- /dev/null
++++ b/backend/src/main/java/com/english_hub/core/modules/auth/application/event/AdminUserPasswordResetListener.java
+@@ -0,0 +1,47 @@
++package com.english_hub.core.modules.auth.application.event;
++
++import com.english_hub.core.modules.auth.domain.repository.RefreshTokenRepository;
++import com.english_hub.core.modules.user.domain.event.AdminUserPasswordResetEvent;
++import java.time.Instant;
++import org.slf4j.Logger;
++import org.slf4j.LoggerFactory;
++import org.springframework.context.event.EventListener;
++import org.springframework.stereotype.Component;
++import org.springframework.transaction.support.TransactionSynchronization;
++import org.springframework.transaction.support.TransactionSynchronizationManager;
++
++@Component
++public class AdminUserPasswordResetListener {
++
++	private static final Logger LOGGER = LoggerFactory.getLogger(AdminUserPasswordResetListener.class);
++
++	private final RefreshTokenRepository refreshTokenRepository;
++
++	public AdminUserPasswordResetListener(RefreshTokenRepository refreshTokenRepository) {
++		this.refreshTokenRepository = refreshTokenRepository;
++	}
++
++	@EventListener
++	public void onAdminUserPasswordReset(AdminUserPasswordResetEvent event) {
++		int revokedRefreshTokens = refreshTokenRepository.revokeAllByUserId(event.targetUserId());
++		long adminId = event.adminId();
++		long targetUserId = event.targetUserId();
++		Instant occurredAt = event.occurredAt();
++		if (!TransactionSynchronizationManager.isSynchronizationActive()) {
++			LOGGER.warn("Admin password reset audit skipped: transaction synchronization is inactive adminId={} targetUserId={}",
++					adminId, targetUserId);
++			return;
++		}
++		registerAudit(adminId, targetUserId, occurredAt, revokedRefreshTokens);
++	}
++
++	private static void registerAudit(long adminId, long targetUserId, Instant occurredAt, int revokedRefreshTokens) {
++		TransactionSynchronizationManager.registerSynchronization(new TransactionSynchronization() {
++			@Override
++			public void afterCommit() {
++				LOGGER.info("event=ADMIN_PASSWORD_RESET adminId={} targetUserId={} occurredAt={} revokedRefreshTokens={}",
++						adminId, targetUserId, occurredAt, revokedRefreshTokens);
++			}
++		});
++	}
++}
+diff --git a/backend/src/main/java/com/english_hub/core/modules/user/application/port/PasswordGenerator.java b/backend/src/main/java/com/english_hub/core/modules/user/application/port/PasswordGenerator.java
+new file mode 100644
+index 00000000..bea1e8ae
+--- /dev/null
++++ b/backend/src/main/java/com/english_hub/core/modules/user/application/port/PasswordGenerator.java
+@@ -0,0 +1,6 @@
++package com.english_hub.core.modules.user.application.port;
++
++public interface PasswordGenerator {
++
++	String generate();
++}
+diff --git a/backend/src/main/java/com/english_hub/core/modules/user/application/service/AdminUserService.java b/backend/src/main/java/com/english_hub/core/modules/user/application/service/AdminUserService.java
+index 8c094b65..019279dc 100644
+--- a/backend/src/main/java/com/english_hub/core/modules/user/application/service/AdminUserService.java
++++ b/backend/src/main/java/com/english_hub/core/modules/user/application/service/AdminUserService.java
+@@ -8,6 +8,8 @@
+ import com.english_hub.core.modules.user.application.command.UpdateUserStatusCommand;
+ import com.english_hub.core.modules.user.application.page.UserPageRequest;
+ import com.english_hub.core.modules.user.application.port.CurrentUserProvider;
++import com.english_hub.core.modules.user.application.port.PasswordGenerator;
++import com.english_hub.core.modules.user.domain.event.AdminUserPasswordResetEvent;
+ import com.english_hub.core.modules.user.domain.event.UserSoftDeletedEvent;
+ import com.english_hub.core.modules.user.domain.model.FullNameValidator;
+ import com.english_hub.core.modules.user.domain.model.User;
+@@ -20,6 +22,7 @@
+ import org.springframework.stereotype.Service;
+ import org.springframework.transaction.annotation.Transactional;
+ 
++import java.time.Instant;
+ import java.util.Locale;
+ import java.util.regex.Pattern;
+ 
+@@ -34,16 +37,19 @@ public class AdminUserService {
+ 	private final CurrentUserProvider currentUserProvider;
+ 	private final PasswordEncoder passwordEncoder;
+ 	private final ApplicationEventPublisher eventPublisher;
++	private final PasswordGenerator passwordGenerator;
+ 
+ 	public AdminUserService(
+ 			UserRepository userRepository,
+ 			CurrentUserProvider currentUserProvider,
+ 			PasswordEncoder passwordEncoder,
+-			ApplicationEventPublisher eventPublisher) {
++			ApplicationEventPublisher eventPublisher,
++			PasswordGenerator passwordGenerator) {
+ 		this.userRepository = userRepository;
+ 		this.currentUserProvider = currentUserProvider;
+ 		this.passwordEncoder = passwordEncoder;
+ 		this.eventPublisher = eventPublisher;
++		this.passwordGenerator = passwordGenerator;
+ 	}
+ 
+ 	@Transactional(readOnly = true)
+@@ -63,6 +69,25 @@ public User getUser(long userId) {
+ 		return findUserOrThrow(userId);
+ 	}
+ 
++	@Transactional
++	public ResetPasswordData resetPassword(long userId) {
++		User admin = currentUserProvider.requireAdmin();
++		if (userId <= 0) {
++			throw ApiException.notFound(USER_NOT_FOUND_MESSAGE);
++		}
++		User target = findUserOrThrow(userId);
++		if (userId == admin.id()) {
++			throw ApiException.badRequest("Vui lòng sử dụng chức năng đổi mật khẩu của chính mình.");
++		}
++
++		String newPassword = passwordGenerator.generate();
++		String passwordHash = passwordEncoder.encode(newPassword);
++		target.changePassword(passwordHash);
++		userRepository.save(target);
++		eventPublisher.publishEvent(new AdminUserPasswordResetEvent(admin.id(), userId, Instant.now()));
++		return new ResetPasswordData(newPassword);
++	}
++
+ 	@Transactional
+ 	public CreatedUserData createUser(CreateUserCommand request) {
+ 		currentUserProvider.requireAdmin();
+@@ -235,4 +260,22 @@ private String emptyToNull(String value) {
+ 
+ 	public record CreatedUserData(long id, String email, String role) {
+ 	}
++
++	public static final class ResetPasswordData {
++
++		private final String newPassword;
++
++		private ResetPasswordData(String newPassword) {
++			this.newPassword = newPassword;
++		}
++
++		public String newPassword() {
++			return newPassword;
++		}
++
++		@Override
++		public String toString() {
++			return "ResetPasswordData[newPassword=<redacted>]";
++		}
++	}
+ }
+diff --git a/backend/src/main/java/com/english_hub/core/modules/user/domain/event/AdminUserPasswordResetEvent.java b/backend/src/main/java/com/english_hub/core/modules/user/domain/event/AdminUserPasswordResetEvent.java
+new file mode 100644
+index 00000000..3029d289
+--- /dev/null
++++ b/backend/src/main/java/com/english_hub/core/modules/user/domain/event/AdminUserPasswordResetEvent.java
+@@ -0,0 +1,6 @@
++package com.english_hub.core.modules.user.domain.event;
++
++import java.time.Instant;
++
++public record AdminUserPasswordResetEvent(long adminId, long targetUserId, Instant occurredAt) {
++}
+diff --git a/backend/src/main/java/com/english_hub/core/modules/user/infrastructure/security/SecureRandomPasswordGenerator.java b/backend/src/main/java/com/english_hub/core/modules/user/infrastructure/security/SecureRandomPasswordGenerator.java
+new file mode 100644
+index 00000000..9df483bf
+--- /dev/null
++++ b/backend/src/main/java/com/english_hub/core/modules/user/infrastructure/security/SecureRandomPasswordGenerator.java
+@@ -0,0 +1,47 @@
++package com.english_hub.core.modules.user.infrastructure.security;
++
++import com.english_hub.core.modules.user.application.port.PasswordGenerator;
++import java.security.SecureRandom;
++import org.springframework.stereotype.Component;
++
++@Component
++public class SecureRandomPasswordGenerator implements PasswordGenerator {
++
++	private static final int PASSWORD_LENGTH = 16;
++	private static final String UPPERCASE = "ABCDEFGHJKLMNPQRSTUVWXYZ";
++	private static final String LOWERCASE = "abcdefghjkmnpqrstuvwxyz";
++	private static final String DIGITS = "23456789";
++	private static final String ALPHABET = UPPERCASE + LOWERCASE + DIGITS;
++
++	private final SecureRandom random;
++
++	public SecureRandomPasswordGenerator() {
++		this(new SecureRandom());
++	}
++
++	public SecureRandomPasswordGenerator(SecureRandom random) {
++		this.random = random;
++	}
++
++	@Override
++	public String generate() {
++		char[] password = new char[PASSWORD_LENGTH];
++		password[0] = choose(UPPERCASE);
++		password[1] = choose(LOWERCASE);
++		password[2] = choose(DIGITS);
++		for (int index = 3; index < password.length; index++) {
++			password[index] = choose(ALPHABET);
++		}
++		for (int index = password.length - 1; index > 0; index--) {
++			int swapIndex = random.nextInt(index + 1);
++			char character = password[index];
++			password[index] = password[swapIndex];
++			password[swapIndex] = character;
++		}
++		return new String(password);
++	}
++
++	private char choose(String alphabet) {
++		return alphabet.charAt(random.nextInt(alphabet.length()));
++	}
++}
+diff --git a/backend/src/main/java/com/english_hub/core/modules/user/presentation/rest/AdminUserController.java b/backend/src/main/java/com/english_hub/core/modules/user/presentation/rest/AdminUserController.java
+index 7f8ffbde..d9ac8cdf 100644
+--- a/backend/src/main/java/com/english_hub/core/modules/user/presentation/rest/AdminUserController.java
++++ b/backend/src/main/java/com/english_hub/core/modules/user/presentation/rest/AdminUserController.java
+@@ -8,6 +8,7 @@
+ import com.english_hub.core.modules.user.domain.model.User;
+ import com.english_hub.core.modules.user.domain.model.UserPage;
+ import com.english_hub.core.modules.user.presentation.rest.dto.AdminUserListResponse;
++import com.english_hub.core.modules.user.presentation.rest.dto.AdminResetPasswordResponse;
+ import com.english_hub.core.modules.user.presentation.rest.dto.AdminUserSummary;
+ import com.english_hub.core.modules.user.presentation.rest.dto.CreateUserRequest;
+ import com.english_hub.core.modules.user.presentation.rest.dto.CreatedUserResponse;
+@@ -17,6 +18,7 @@
+ import com.english_hub.core.modules.user.presentation.rest.dto.UpdateUserStatusRequest;
+ import com.english_hub.core.modules.user.presentation.rest.dto.UserResponse;
+ 
++import org.springframework.http.HttpHeaders;
+ import org.springframework.http.HttpStatus;
+ import org.springframework.http.ResponseEntity;
+ import org.springframework.web.bind.annotation.DeleteMapping;
+@@ -59,6 +61,18 @@ public ResponseEntity<UserResponse> getUser(@PathVariable long id) {
+ 		return ResponseEntity.ok(UserResponse.from(user));
+ 	}
+ 
++	@PostMapping("/{id}/reset-password")
++	public ResponseEntity<AdminResetPasswordResponse> resetPassword(@PathVariable long id) {
++		AdminUserService.ResetPasswordData result = adminUserService.resetPassword(id);
++		AdminResetPasswordResponse response = new AdminResetPasswordResponse(
++				"Đặt lại mật khẩu thành công.", result.newPassword());
++		HttpHeaders headers = new HttpHeaders();
++		headers.set(HttpHeaders.CACHE_CONTROL, "no-store");
++		headers.set(HttpHeaders.PRAGMA, "no-cache");
++		headers.set(HttpHeaders.EXPIRES, "0");
++		return new ResponseEntity<>(response, headers, HttpStatus.OK);
++	}
++
+ 	@PostMapping
+ 	public ResponseEntity<CreatedUserResponse> createUser(@RequestBody CreateUserRequest request) {
+ 		AdminUserService.CreatedUserData created = adminUserService.createUser(new CreateUserCommand(
+diff --git a/backend/src/main/java/com/english_hub/core/modules/user/presentation/rest/dto/AdminResetPasswordResponse.java b/backend/src/main/java/com/english_hub/core/modules/user/presentation/rest/dto/AdminResetPasswordResponse.java
+new file mode 100644
+index 00000000..2e50d51d
+--- /dev/null
++++ b/backend/src/main/java/com/english_hub/core/modules/user/presentation/rest/dto/AdminResetPasswordResponse.java
+@@ -0,0 +1,25 @@
++package com.english_hub.core.modules.user.presentation.rest.dto;
++
++public final class AdminResetPasswordResponse {
++
++	private final String message;
++	private final String newPassword;
++
++	public AdminResetPasswordResponse(String message, String newPassword) {
++		this.message = message;
++		this.newPassword = newPassword;
++	}
++
++	public String getMessage() {
++		return message;
++	}
++
++	public String getNewPassword() {
++		return newPassword;
++	}
++
++	@Override
++	public String toString() {
++		return "AdminResetPasswordResponse[newPassword=<redacted>]";
++	}
++}
+diff --git a/backend/src/test/java/com/english_hub/core/features/user/application/service/AdminUserDetailServiceTest.java b/backend/src/test/java/com/english_hub/core/features/user/application/service/AdminUserDetailServiceTest.java
+index 668a5e4e..12db125b 100644
+--- a/backend/src/test/java/com/english_hub/core/features/user/application/service/AdminUserDetailServiceTest.java
++++ b/backend/src/test/java/com/english_hub/core/features/user/application/service/AdminUserDetailServiceTest.java
+@@ -4,6 +4,7 @@
+ import com.english_hub.core.common.domain.UserRole;
+ import com.english_hub.core.common.domain.UserStatus;
+ import com.english_hub.core.modules.user.application.port.CurrentUserProvider;
++import com.english_hub.core.modules.user.application.port.PasswordGenerator;
+ import com.english_hub.core.modules.user.application.service.AdminUserService;
+ import com.english_hub.core.modules.user.domain.model.User;
+ import com.english_hub.core.modules.user.domain.repository.UserRepository;
+@@ -39,12 +40,15 @@ class AdminUserDetailServiceTest {
+ 	private PasswordEncoder passwordEncoder;
+ 	@Mock
+ 	private ApplicationEventPublisher eventPublisher;
++	@Mock
++	private PasswordGenerator passwordGenerator;
+ 
+ 	private AdminUserService service;
+ 
+ 	@BeforeEach
+ 	void setUp() {
+-		service = new AdminUserService(userRepository, currentUserProvider, passwordEncoder, eventPublisher);
++		service = new AdminUserService(userRepository, currentUserProvider, passwordEncoder, eventPublisher,
++				passwordGenerator);
+ 	}
+ 
+ 	@ParameterizedTest
+diff --git a/backend/src/test/java/com/english_hub/core/features/user/application/service/AdminUserServiceTest.java b/backend/src/test/java/com/english_hub/core/features/user/application/service/AdminUserServiceTest.java
+index 63210607..dea374e7 100644
+--- a/backend/src/test/java/com/english_hub/core/features/user/application/service/AdminUserServiceTest.java
++++ b/backend/src/test/java/com/english_hub/core/features/user/application/service/AdminUserServiceTest.java
+@@ -8,21 +8,29 @@
+ import com.english_hub.core.modules.user.application.command.UpdateUserStatusCommand;
+ import com.english_hub.core.modules.user.application.page.UserPageRequest;
+ import com.english_hub.core.modules.user.application.port.CurrentUserProvider;
++import com.english_hub.core.modules.user.application.port.PasswordGenerator;
+ import com.english_hub.core.modules.user.application.service.AdminUserService;
++import com.english_hub.core.modules.user.domain.event.AdminUserPasswordResetEvent;
+ import com.english_hub.core.modules.user.domain.model.User;
+ import com.english_hub.core.modules.user.domain.model.UserPage;
+ import com.english_hub.core.modules.user.domain.repository.UserRepository;
++import com.english_hub.core.modules.user.infrastructure.security.SecureRandomPasswordGenerator;
+ 
++import java.time.Instant;
+ import java.time.LocalDate;
++import java.util.Arrays;
+ import java.util.List;
+ import java.util.Optional;
+ import java.util.UUID;
++import java.util.concurrent.atomic.AtomicReference;
+ import java.util.stream.Stream;
+ import org.junit.jupiter.api.BeforeEach;
+ import org.junit.jupiter.api.Test;
++import org.junit.jupiter.api.Nested;
+ import org.junit.jupiter.api.extension.ExtendWith;
+ import org.junit.jupiter.params.ParameterizedTest;
+ import org.junit.jupiter.params.provider.Arguments;
++import org.junit.jupiter.params.provider.EnumSource;
+ import org.junit.jupiter.params.provider.CsvSource;
+ import org.junit.jupiter.params.provider.MethodSource;
+ import org.junit.jupiter.params.provider.ValueSource;
+@@ -38,6 +46,7 @@
+ 
+ import static org.assertj.core.api.Assertions.assertThat;
+ import static org.assertj.core.api.Assertions.assertThatThrownBy;
++import static org.assertj.core.api.Assertions.catchThrowable;
+ import static org.mockito.ArgumentMatchers.any;
+ import static org.mockito.ArgumentMatchers.eq;
+ import static org.mockito.Mockito.never;
+@@ -47,6 +56,8 @@
+ import static org.mockito.Mockito.times;
+ import static org.mockito.Mockito.verify;
+ import static org.mockito.Mockito.when;
++import static org.mockito.Mockito.spy;
++import static org.mockito.Mockito.mockingDetails;
+ 
+ @ExtendWith(MockitoExtension.class)
+ class AdminUserServiceTest {
+@@ -64,12 +75,16 @@ class AdminUserServiceTest {
+ 	@Mock
+ 	private ApplicationEventPublisher eventPublisher;
+ 
++	@Mock
++	private PasswordGenerator passwordGenerator;
++
+ 	private final PasswordEncoder passwordEncoder = new BCryptPasswordEncoder(4);
+ 	private AdminUserService adminUserService;
+ 
+ 	@BeforeEach
+ 	void setUp() {
+-		adminUserService = new AdminUserService(userRepository, currentUserProvider, passwordEncoder, eventPublisher);
++		adminUserService = new AdminUserService(userRepository, currentUserProvider, passwordEncoder, eventPublisher,
++				passwordGenerator);
+ 	}
+ 
+ 	@Test
+@@ -463,6 +478,234 @@ void deleteDoesNotPublishWhenPersistenceFails() {
+ 		verifyNoInteractions(eventPublisher);
+ 	}
+ 
++	@Nested
++	class ResetPassword {
++
++		private PasswordEncoder resetEncoder;
++
++		@BeforeEach
++		void setUpReset() {
++			resetEncoder = spy(passwordEncoder);
++			adminUserService = new AdminUserService(userRepository, currentUserProvider, resetEncoder,
++					eventPublisher, passwordGenerator);
++		}
++
++		@ParameterizedTest(name = "target {0}: {3}, {4}")
++		@MethodSource("com.english_hub.core.features.user.application.service.AdminUserServiceTest#resetTargets")
++		void resetsTheTargetWithBcryptAndPublishesOnlyAuditMetadata(
++				long id, String fullName, String email, UserRole role, UserStatus status) {
++			User target = spy(resetFixture(id, fullName, email, role, status));
++			String oldHash = target.passwordHash();
++			String generated = generatedPassword();
++			when(currentUserProvider.requireAdmin()).thenReturn(resetAdmin());
++			when(userRepository.findById(id)).thenReturn(Optional.of(target));
++			when(passwordGenerator.generate()).thenReturn(generated);
++			AtomicReference<String> hashAtSave = new AtomicReference<>();
++			when(userRepository.save(any(User.class))).thenAnswer(invocation -> {
++				User userToSave = invocation.getArgument(0);
++				hashAtSave.set(userToSave.passwordHash());
++				return userToSave;
++			});
++			Instant startedAt = Instant.now();
++
++			AdminUserService.ResetPasswordData result = adminUserService.resetPassword(id);
++
++			ArgumentCaptor<User> saved = ArgumentCaptor.forClass(User.class);
++			ArgumentCaptor<AdminUserPasswordResetEvent> event = ArgumentCaptor.forClass(AdminUserPasswordResetEvent.class);
++			var order = inOrder(currentUserProvider, userRepository, passwordGenerator, eventPublisher);
++			order.verify(currentUserProvider).requireAdmin();
++			order.verify(userRepository).findById(id);
++			order.verify(passwordGenerator).generate();
++			order.verify(userRepository).save(saved.capture());
++			order.verify(eventPublisher).publishEvent(event.capture());
++			verify(userRepository, never()).revokeActiveRefreshTokens(any(Long.class));
++			assertThat(result.newPassword().equals(generated)).isTrue();
++			assertThat(resetEncoder.matches(generated, saved.getValue().passwordHash())).isTrue();
++			assertThat(resetEncoder.matches(generated, hashAtSave.get())).isTrue();
++			assertThat(saved.getValue().passwordHash().equals(generated)).isFalse();
++			assertThat(saved.getValue().passwordHash().equals(oldHash)).isFalse();
++			assertThat(saved.getValue().status()).isEqualTo(status);
++			assertThat(saved.getValue().role()).isEqualTo(role);
++			assertThat(saved.getValue().deleted()).isFalse();
++			var encodeCalls = mockingDetails(resetEncoder).getInvocations().stream()
++					.filter(invocation -> invocation.getMethod().getName().equals("encode")).toList();
++			assertThat(encodeCalls.size()).isEqualTo(1);
++			assertThat(generated.equals(encodeCalls.getFirst().getArgument(0))).isTrue();
++			var passwordChanges = mockingDetails(target).getInvocations().stream()
++					.filter(invocation -> invocation.getMethod().getName().equals("changePassword")).toList();
++			assertThat(passwordChanges.size()).isEqualTo(1);
++			assertThat(saved.getValue().passwordHash().equals(passwordChanges.getFirst().getArgument(0))).isTrue();
++			assertThat(event.getValue().adminId()).isEqualTo(1L);
++			assertThat(event.getValue().targetUserId()).isEqualTo(id);
++			assertThat(event.getValue().occurredAt().isBefore(startedAt)).isFalse();
++			assertThat(event.getValue().occurredAt().isAfter(Instant.now())).isFalse();
++			assertThat(event.getValue().toString().contains(generated)).isFalse();
++			assertThat(event.getValue().toString().contains(saved.getValue().passwordHash())).isFalse();
++			String[] eventFields = Arrays.stream(AdminUserPasswordResetEvent.class.getRecordComponents())
++					.map(component -> component.getName()).toArray(String[]::new);
++			assertThat(Arrays.equals(eventFields, new String[]{"adminId", "targetUserId", "occurredAt"})).isTrue();
++			assertThat(result.toString().contains(generated)).isFalse();
++			assertThat(result.toString().equals("ResetPasswordData[newPassword=<redacted>]")).isTrue();
++		}
++
++		@ParameterizedTest
++		@ValueSource(longs = {0L, -1L, Long.MIN_VALUE})
++		void rejectsNonpositiveIdsWithoutLookingUpTheTarget(long id) {
++			when(currentUserProvider.requireAdmin()).thenReturn(resetAdmin());
++
++			assertResetError(id, HttpStatus.NOT_FOUND, "Không tìm thấy người dùng.");
++
++			verifyNoInteractions(userRepository, passwordGenerator, resetEncoder, eventPublisher);
++		}
++
++		@ParameterizedTest(name = "{0}")
++		@CsvSource({"missing,9223372036854775807", "soft-deleted,12"})
++		void rejectsMissingOrSoftDeletedTargetsWithoutChangingAnything(String condition, long id) {
++			when(currentUserProvider.requireAdmin()).thenReturn(resetAdmin());
++			when(userRepository.findById(id)).thenReturn(Optional.empty());
++
++			assertResetError(id, HttpStatus.NOT_FOUND, "Không tìm thấy người dùng.");
++
++			verify(userRepository).findById(id);
++			verify(userRepository, never()).save(any(User.class));
++			verifyNoInteractions(passwordGenerator, resetEncoder, eventPublisher);
++		}
++
++		@Test
++		void rejectsSelfResetAfterFindingTheTarget() {
++			User admin = resetAdmin();
++			when(currentUserProvider.requireAdmin()).thenReturn(admin);
++			when(userRepository.findById(1L)).thenReturn(Optional.of(admin));
++
++			assertResetError(1L, HttpStatus.BAD_REQUEST,
++					"Vui lòng sử dụng chức năng đổi mật khẩu của chính mình.");
++
++			var order = inOrder(currentUserProvider, userRepository);
++			order.verify(currentUserProvider).requireAdmin();
++			order.verify(userRepository).findById(1L);
++			verify(userRepository, never()).save(any(User.class));
++			verifyNoInteractions(passwordGenerator, resetEncoder, eventPublisher);
++		}
++
++		@Test
++		void missingTargetTakesPriorityOverTheSelfResetCheck() {
++			when(currentUserProvider.requireAdmin()).thenReturn(resetAdmin());
++			when(userRepository.findById(1L)).thenReturn(Optional.empty());
++
++			assertResetError(1L, HttpStatus.NOT_FOUND, "Không tìm thấy người dùng.");
++
++			verifyNoInteractions(passwordGenerator, resetEncoder, eventPublisher);
++		}
++
++		@ParameterizedTest
++		@EnumSource(value = HttpStatus.class, names = {"UNAUTHORIZED", "FORBIDDEN"})
++		void rejectsTheCallerBeforeEvenCheckingAnInvalidId(HttpStatus status) {
++			ApiException failure = new ApiException(status, "Access rejected");
++			when(currentUserProvider.requireAdmin()).thenThrow(failure);
++
++			Throwable actual = catchThrowable(() -> adminUserService.resetPassword(0L));
++
++			assertThat(actual == failure).isTrue();
++			verifyNoInteractions(userRepository, passwordGenerator, resetEncoder, eventPublisher);
++		}
++
++		@ParameterizedTest
++		@ValueSource(strings = {"generator", "encoder", "save"})
++		void propagatesFailureWithoutPublishingTheResetEvent(String step) {
++			User target = resetStudent();
++			String oldHash = target.passwordHash();
++			String generated = generatedPassword();
++			IllegalStateException failure = new IllegalStateException("Reset step failed");
++			when(currentUserProvider.requireAdmin()).thenReturn(resetAdmin());
++			when(userRepository.findById(12L)).thenReturn(Optional.of(target));
++			if (step.equals("generator")) {
++				when(passwordGenerator.generate()).thenThrow(failure);
++			} else {
++				when(passwordGenerator.generate()).thenReturn(generated);
++			}
++			if (step.equals("encoder")) {
++				doThrow(failure).when(resetEncoder).encode(any(String.class));
++			}
++			if (step.equals("save")) {
++				when(userRepository.save(any(User.class))).thenThrow(failure);
++			}
++
++			Throwable actual = catchThrowable(() -> adminUserService.resetPassword(12L));
++
++			assertThat(actual == failure).isTrue();
++			assertThat(actual.getMessage().contains(generated)).isFalse();
++			verifyNoInteractions(eventPublisher);
++			if (step.equals("generator")) {
++				verifyNoInteractions(resetEncoder);
++			}
++			if (!step.equals("save")) {
++				verify(userRepository, never()).save(any(User.class));
++				assertThat(target.passwordHash().equals(oldHash)).isTrue();
++			}
++		}
++
++		@Test
++		void targetLookupFailurePropagatesBeforeGeneratingAPassword() {
++			IllegalStateException failure = new IllegalStateException("User lookup failed");
++			when(currentUserProvider.requireAdmin()).thenReturn(resetAdmin());
++			when(userRepository.findById(12L)).thenThrow(failure);
++
++			Throwable actual = catchThrowable(() -> adminUserService.resetPassword(12L));
++
++			assertThat(actual == failure).isTrue();
++			verifyNoInteractions(passwordGenerator, resetEncoder, eventPublisher);
++		}
++
++		@Test
++		void eventPublicationFailurePropagatesWithoutReturningThePassword() {
++			String generated = generatedPassword();
++			IllegalStateException failure = new IllegalStateException("Reset event failed");
++			when(currentUserProvider.requireAdmin()).thenReturn(resetAdmin());
++			when(userRepository.findById(12L)).thenReturn(Optional.of(resetStudent()));
++			when(passwordGenerator.generate()).thenReturn(generated);
++			doThrow(failure).when(eventPublisher).publishEvent(any(AdminUserPasswordResetEvent.class));
++
++			Throwable actual = catchThrowable(() -> adminUserService.resetPassword(12L));
++
++			assertThat(actual == failure).isTrue();
++			assertThat(actual.getMessage().contains(generated)).isFalse();
++		}
++
++		private void assertResetError(long id, HttpStatus status, String message) {
++			Throwable actual = catchThrowable(() -> adminUserService.resetPassword(id));
++			assertThat(actual instanceof ApiException).isTrue();
++			ApiException error = (ApiException) actual;
++			assertThat(error.getStatus()).isEqualTo(status);
++			assertThat(error.getMessage().equals(message)).isTrue();
++			assertThat(error.getMessage().contains("passwordHash")).isFalse();
++		}
++
++		private User resetAdmin() {
++			return resetFixture(1L, ADMIN_FULL_NAME, ADMIN_EMAIL, UserRole.ADMIN, UserStatus.ACTIVE);
++		}
++
++		private User resetStudent() {
++			return resetFixture(12L, "Ngô Thị Phương", "ngo.thi.phuong@gmail.com", UserRole.STUDENT, UserStatus.ACTIVE);
++		}
++
++		private User resetFixture(long id, String fullName, String email, UserRole role, UserStatus status) {
++			return new User(id, fullName, email, null, null, passwordEncoder.encode(newTestPassword()),
++					role, status, false, null, null, null, null);
++		}
++
++		private String generatedPassword() {
++			return new SecureRandomPasswordGenerator().generate();
++		}
++	}
++
++	private static Stream<Arguments> resetTargets() {
++		return Stream.of(
++				Arguments.of(2L, "Ngô Hoàng Vinh", "ngo.hoang.vinh@utc-polyglot.edu.vn", UserRole.ADMIN, UserStatus.ACTIVE),
++				Arguments.of(4L, "Phạm Diệu Anh", "pham.dieu.anh@gmail.com", UserRole.TEACHER, UserStatus.ACTIVE),
++				Arguments.of(12L, "Ngô Thị Phương", "ngo.thi.phuong@gmail.com", UserRole.STUDENT, UserStatus.ACTIVE),
++				Arguments.of(27L, "Phan Quốc Tùng", "phan.quoc.tung@gmail.com", UserRole.STUDENT, UserStatus.LOCKED));
++	}
++
+ 	private static Stream<Arguments> invalidAdminRequests() {
+ 		String password = newTestPassword();
+ 		return Stream.of(
+diff --git a/backend/src/test/java/com/english_hub/core/features/user/interfaces/rest/AdminUserControllerTest.java b/backend/src/test/java/com/english_hub/core/features/user/interfaces/rest/AdminUserControllerTest.java
+index 88dcd63a..c5778a6d 100644
+--- a/backend/src/test/java/com/english_hub/core/features/user/interfaces/rest/AdminUserControllerTest.java
++++ b/backend/src/test/java/com/english_hub/core/features/user/interfaces/rest/AdminUserControllerTest.java
+@@ -2,6 +2,7 @@
+ 
+ import com.english_hub.core.common.domain.UserRole;
+ import com.english_hub.core.common.domain.UserStatus;
++import com.english_hub.core.common.ApiException;
+ import com.english_hub.core.modules.user.application.command.CreateUserCommand;
+ import com.english_hub.core.modules.user.application.command.UpdateUserCommand;
+ import com.english_hub.core.modules.user.application.command.UpdateUserStatusCommand;
+@@ -10,6 +11,8 @@
+ import com.english_hub.core.modules.user.domain.model.UserPage;
+ import com.english_hub.core.modules.user.presentation.rest.AdminUserController;
+ import com.english_hub.core.modules.user.presentation.rest.dto.AdminUserListResponse;
++import com.english_hub.core.modules.user.presentation.rest.dto.AdminResetPasswordResponse;
++import com.english_hub.core.modules.user.infrastructure.security.SecureRandomPasswordGenerator;
+ import com.english_hub.core.modules.user.presentation.rest.dto.CreateUserRequest;
+ import com.english_hub.core.modules.user.presentation.rest.dto.CreatedUserResponse;
+ import com.english_hub.core.modules.user.presentation.rest.dto.MessageResponse;
+@@ -19,17 +22,26 @@
+ 
+ import org.junit.jupiter.api.BeforeEach;
+ import org.junit.jupiter.api.Test;
++import org.junit.jupiter.params.ParameterizedTest;
++import org.junit.jupiter.params.provider.EnumSource;
+ import org.junit.jupiter.api.extension.ExtendWith;
+ import org.mockito.Mock;
+ import org.mockito.junit.jupiter.MockitoExtension;
+ import org.springframework.http.HttpStatus;
++import org.springframework.http.HttpHeaders;
+ import org.springframework.http.ResponseEntity;
+ 
+ import java.time.LocalDate;
+ import java.util.List;
++import java.util.Set;
++import tools.jackson.databind.JsonNode;
++import tools.jackson.databind.json.JsonMapper;
+ 
+ import static org.assertj.core.api.Assertions.assertThat;
++import static org.assertj.core.api.Assertions.catchThrowable;
++import static org.mockito.Mockito.mock;
+ import static org.mockito.Mockito.verify;
++import static org.mockito.Mockito.verifyNoMoreInteractions;
+ import static org.mockito.Mockito.when;
+ 
+ @ExtendWith(MockitoExtension.class)
+@@ -135,6 +147,59 @@ void getUser_whenStudentExists_returnsTheRequestedUserResponse() {
+ 		verify(adminUserService).getUser(12L);
+ 	}
+ 
++	@Test
++	void resetPasswordMapsTheServiceResultAndSetsAllThreeCacheHeaders() {
++		String generated = new SecureRandomPasswordGenerator().generate();
++		AdminUserService.ResetPasswordData result = mock(AdminUserService.ResetPasswordData.class);
++		when(result.newPassword()).thenReturn(generated);
++		when(adminUserService.resetPassword(12L)).thenReturn(result);
++
++		ResponseEntity<AdminResetPasswordResponse> response = adminUserController.resetPassword(12L);
++
++		verify(adminUserService).resetPassword(12L);
++		verifyNoMoreInteractions(adminUserService);
++		assertThat(response.getStatusCode()).isEqualTo(HttpStatus.OK);
++		assertThat(response.getBody().getMessage().equals("Đặt lại mật khẩu thành công.")).isTrue();
++		assertThat(response.getBody().getNewPassword().equals(generated)).isTrue();
++		assertThat(response.getHeaders().getFirst(HttpHeaders.CACHE_CONTROL)).isEqualTo("no-store");
++		assertThat(response.getHeaders().getFirst(HttpHeaders.PRAGMA)).isEqualTo("no-cache");
++		assertThat(response.getHeaders().getFirst(HttpHeaders.EXPIRES)).isEqualTo("0");
++	}
++
++	@ParameterizedTest
++	@EnumSource(value = HttpStatus.class, names = {"NOT_FOUND", "BAD_REQUEST", "UNAUTHORIZED", "FORBIDDEN"})
++	void resetPasswordPropagatesTheServiceApiException(HttpStatus status) {
++		ApiException failure = new ApiException(status, "Reset request rejected");
++		when(adminUserService.resetPassword(12L)).thenThrow(failure);
++
++		Throwable actual = catchThrowable(() -> adminUserController.resetPassword(12L));
++
++		assertThat(actual == failure).isTrue();
++		assertThat(((ApiException) actual).getStatus()).isEqualTo(status);
++		verify(adminUserService).resetPassword(12L);
++		verifyNoMoreInteractions(adminUserService);
++	}
++
++	@Test
++	void resetPasswordResponseSerializesExactlyTwoPropertiesAndRedactsItsStringRepresentation() throws Exception {
++		String generated = new SecureRandomPasswordGenerator().generate();
++		AdminResetPasswordResponse response = new AdminResetPasswordResponse("Đặt lại mật khẩu thành công.", generated);
++		JsonMapper mapper = JsonMapper.builder().build();
++
++		String serialized = mapper.writeValueAsString(response);
++		JsonNode body = mapper.readTree(serialized);
++
++		Set<String> fields = body.properties().stream().map(field -> field.getKey())
++				.collect(java.util.stream.Collectors.toSet());
++		assertThat(fields.equals(Set.of("message", "newPassword"))).isTrue();
++		assertThat(body.size()).isEqualTo(2);
++		assertThat(body.path("message").asString().equals("Đặt lại mật khẩu thành công.")).isTrue();
++		assertThat(body.path("newPassword").asString().equals(generated)).isTrue();
++		assertThat(serialized.split("\"newPassword\"\\s*:", -1).length - 1).isEqualTo(1);
++		assertThat(response.toString().contains(generated)).isFalse();
++		assertThat(response.toString().equals("AdminResetPasswordResponse[newPassword=<redacted>]")).isTrue();
++	}
++
+ 	private User user(long id) {
+ 		return new User(id, "Teacher", "teacher@example.com", null, null, "hash", UserRole.TEACHER,
+ 				UserStatus.ACTIVE, false, "IELTS Writing", null, null, null);
+diff --git a/backend/src/test/java/com/english_hub/core/modules/auth/application/event/AdminUserPasswordResetListenerTest.java b/backend/src/test/java/com/english_hub/core/modules/auth/application/event/AdminUserPasswordResetListenerTest.java
+new file mode 100644
+index 00000000..fe819e81
+--- /dev/null
++++ b/backend/src/test/java/com/english_hub/core/modules/auth/application/event/AdminUserPasswordResetListenerTest.java
+@@ -0,0 +1,157 @@
++package com.english_hub.core.modules.auth.application.event;
++
++import ch.qos.logback.classic.Level;
++import ch.qos.logback.classic.Logger;
++import ch.qos.logback.classic.spi.ILoggingEvent;
++import ch.qos.logback.core.read.ListAppender;
++import com.english_hub.core.modules.auth.domain.repository.RefreshTokenRepository;
++import com.english_hub.core.modules.user.domain.event.AdminUserPasswordResetEvent;
++import java.time.Instant;
++import org.junit.jupiter.api.AfterEach;
++import org.junit.jupiter.api.BeforeEach;
++import org.junit.jupiter.api.Test;
++import org.junit.jupiter.api.extension.ExtendWith;
++import org.junit.jupiter.params.ParameterizedTest;
++import org.junit.jupiter.params.provider.ValueSource;
++import org.mockito.Mock;
++import org.mockito.junit.jupiter.MockitoExtension;
++import org.slf4j.LoggerFactory;
++import org.springframework.transaction.support.TransactionSynchronization;
++import org.springframework.transaction.support.TransactionSynchronizationManager;
++
++import static org.assertj.core.api.Assertions.assertThat;
++import static org.assertj.core.api.Assertions.catchThrowable;
++import static org.mockito.Mockito.doThrow;
++import static org.mockito.Mockito.verify;
++import static org.mockito.Mockito.verifyNoMoreInteractions;
++import static org.mockito.Mockito.when;
++
++@ExtendWith(MockitoExtension.class)
++class AdminUserPasswordResetListenerTest {
++
++	private static final Instant OCCURRED_AT = Instant.parse("2026-11-15T10:00:00Z");
++	private static final AdminUserPasswordResetEvent EVENT = new AdminUserPasswordResetEvent(1L, 12L, OCCURRED_AT);
++
++	@Mock
++	private RefreshTokenRepository tokens;
++
++	private AdminUserPasswordResetListener listener;
++	private Logger logger;
++	private Level originalLevel;
++	private boolean originalAdditive;
++	private ListAppender<ILoggingEvent> logs;
++
++	@BeforeEach
++	void setUp() {
++		listener = new AdminUserPasswordResetListener(tokens);
++		logger = (Logger) LoggerFactory.getLogger(AdminUserPasswordResetListener.class);
++		originalLevel = logger.getLevel();
++		originalAdditive = logger.isAdditive();
++		logger.setLevel(Level.INFO);
++		logger.setAdditive(false);
++		logs = new ListAppender<>();
++		logs.start();
++		logger.addAppender(logs);
++		TransactionSynchronizationManager.initSynchronization();
++	}
++
++	@AfterEach
++	void tearDown() {
++		if (TransactionSynchronizationManager.isSynchronizationActive()) {
++			TransactionSynchronizationManager.clearSynchronization();
++		}
++		logger.detachAppender(logs);
++		logs.stop();
++		logger.setLevel(originalLevel);
++		logger.setAdditive(originalAdditive);
++	}
++
++	@ParameterizedTest
++	@ValueSource(ints = {0, 1, 7})
++	void revokesOnlyTheTargetAndLogsTheReturnedCountOnlyAfterCommit(int count) {
++		when(tokens.revokeAllByUserId(12L)).thenReturn(count);
++
++		listener.onAdminUserPasswordReset(EVENT);
++
++		verify(tokens).revokeAllByUserId(12L);
++		verifyNoMoreInteractions(tokens);
++		assertThat(logs.list.isEmpty()).isTrue();
++		var callbacks = TransactionSynchronizationManager.getSynchronizations();
++		assertThat(callbacks.size()).isEqualTo(1);
++		for (TransactionSynchronization callback : callbacks) {
++			callback.beforeCommit(false);
++			callback.beforeCompletion();
++		}
++		assertThat(logs.list.isEmpty()).isTrue();
++		for (TransactionSynchronization callback : callbacks) {
++			callback.afterCommit();
++			callback.afterCompletion(TransactionSynchronization.STATUS_COMMITTED);
++		}
++
++		assertThat(logs.list.size()).isEqualTo(1);
++		ILoggingEvent log = logs.list.getFirst();
++		String expected = "event=ADMIN_PASSWORD_RESET adminId=1 targetUserId=12 occurredAt="
++				+ OCCURRED_AT + " revokedRefreshTokens=" + count;
++		assertThat(log.getLevel()).isEqualTo(Level.INFO);
++		assertThat(log.getFormattedMessage().equals(expected)).isTrue();
++		assertThat(log.getArgumentArray().length).isEqualTo(4);
++		assertThat(log.getMDCPropertyMap().isEmpty()).isTrue();
++		assertThat(log.getThrowableProxy() == null).isTrue();
++		assertNoSensitiveLogFields();
++	}
++
++	@Test
++	void rollbackDoesNotWriteASuccessAudit() {
++		when(tokens.revokeAllByUserId(12L)).thenReturn(2);
++		listener.onAdminUserPasswordReset(EVENT);
++
++		for (TransactionSynchronization callback : TransactionSynchronizationManager.getSynchronizations()) {
++			callback.beforeCompletion();
++			callback.afterCompletion(TransactionSynchronization.STATUS_ROLLED_BACK);
++		}
++		assertThat(logs.list.isEmpty()).isTrue();
++	}
++
++	@Test
++	void revocationFailurePropagatesWithoutRegisteringOrLoggingSuccess() {
++		IllegalStateException failure = new IllegalStateException("Revocation failed");
++		doThrow(failure).when(tokens).revokeAllByUserId(12L);
++
++		Throwable actual = catchThrowable(() -> listener.onAdminUserPasswordReset(EVENT));
++
++		assertThat(actual == failure).isTrue();
++		assertThat(TransactionSynchronizationManager.getSynchronizations().isEmpty()).isTrue();
++		assertThat(logs.list.isEmpty()).isTrue();
++	}
++
++	@Test
++	void inactiveSynchronizationStillRevokesButOnlyWritesASafeWarning() {
++		TransactionSynchronizationManager.clearSynchronization();
++		when(tokens.revokeAllByUserId(12L)).thenReturn(1);
++
++		listener.onAdminUserPasswordReset(EVENT);
++
++		verify(tokens).revokeAllByUserId(12L);
++		verifyNoMoreInteractions(tokens);
++		assertThat(TransactionSynchronizationManager.isSynchronizationActive()).isFalse();
++		assertThat(logs.list.size()).isEqualTo(1);
++		assertThat(logs.list.getFirst().getLevel()).isEqualTo(Level.WARN);
++		String expected = "Admin password reset audit skipped: transaction synchronization is inactive adminId=1 targetUserId=12";
++		assertThat(logs.list.getFirst().getFormattedMessage().equals(expected)).isTrue();
++		assertThat(logs.list.getFirst().getArgumentArray().length).isEqualTo(2);
++		assertNoSensitiveLogFields();
++	}
++
++	private void assertNoSensitiveLogFields() {
++		for (ILoggingEvent log : logs.list) {
++			String message = log.getFormattedMessage();
++			assertThat(message.contains("newPassword")).isFalse();
++			assertThat(message.contains("passwordHash")).isFalse();
++			assertThat(message.contains("$2")).isFalse();
++			for (Object argument : log.getArgumentArray()) {
++				assertThat(argument instanceof Long || argument instanceof Integer || argument instanceof Instant)
++						.as("Audit argument is metadata only").isTrue();
++			}
++		}
++	}
++}
+diff --git a/backend/src/test/java/com/english_hub/core/modules/user/infrastructure/security/SecureRandomPasswordGeneratorTest.java b/backend/src/test/java/com/english_hub/core/modules/user/infrastructure/security/SecureRandomPasswordGeneratorTest.java
+new file mode 100644
+index 00000000..9d2c654f
+--- /dev/null
++++ b/backend/src/test/java/com/english_hub/core/modules/user/infrastructure/security/SecureRandomPasswordGeneratorTest.java
+@@ -0,0 +1,125 @@
++package com.english_hub.core.modules.user.infrastructure.security;
++
++import com.english_hub.core.modules.user.application.command.ChangePasswordCommand;
++import com.english_hub.core.modules.user.application.port.CurrentUserProvider;
++import com.english_hub.core.modules.user.application.service.UserProfileService;
++import com.english_hub.core.modules.user.domain.model.User;
++import com.english_hub.core.modules.user.domain.repository.UserRepository;
++import java.security.SecureRandom;
++import java.util.HashSet;
++import java.util.Set;
++import java.util.concurrent.atomic.AtomicInteger;
++import org.junit.jupiter.api.Test;
++import org.mockito.ArgumentCaptor;
++import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
++import org.springframework.security.crypto.password.PasswordEncoder;
++
++import static org.assertj.core.api.Assertions.assertThat;
++import static org.mockito.ArgumentMatchers.anyInt;
++import static org.mockito.Mockito.mock;
++import static org.mockito.Mockito.verify;
++import static org.mockito.Mockito.when;
++
++class SecureRandomPasswordGeneratorTest {
++
++	private static final String UPPERCASE = "ABCDEFGHJKLMNPQRSTUVWXYZ";
++	private static final String LOWERCASE = "abcdefghjkmnpqrstuvwxyz";
++	private static final String DIGITS = "23456789";
++	private static final String ALPHABET = UPPERCASE + LOWERCASE + DIGITS;
++
++	@Test
++	void defaultConstructorGeneratesSixteenAllowedCharactersWithEveryRequiredGroup() {
++		String password = new SecureRandomPasswordGenerator().generate();
++
++		assertValidPassword(password);
++		boolean hasExcludedCharacter = password.chars().anyMatch(character ->
++				"IOilo01".indexOf(character) >= 0 || Character.isWhitespace(character)
++						|| !Character.isLetterOrDigit(character));
++		assertThat(hasExcludedCharacter).isFalse();
++	}
++
++	@Test
++	void tenThousandGeneratedPasswordsMeetThePolicyAndAreDistinctWithinTheSample() {
++		SecureRandomPasswordGenerator generator = new SecureRandomPasswordGenerator(new SecureRandom());
++		Set<String> passwords = new HashSet<>();
++
++		for (int sample = 0; sample < 10_000; sample++) {
++			String password = generator.generate();
++			assertValidPassword(password);
++			assertThat(passwords.add(password)).as("Distinct password sample").isTrue();
++		}
++	}
++
++	@Test
++	void canChooseTheFirstCharacterOfEveryAlphabetWithoutChangingShufflePositions() {
++		SecureRandom random = mock(SecureRandom.class);
++		AtomicInteger calls = new AtomicInteger();
++		when(random.nextInt(anyInt())).thenAnswer(invocation -> {
++			int bound = invocation.getArgument(0);
++			return calls.getAndIncrement() < 16 ? 0 : bound - 1;
++		});
++
++		String password = new SecureRandomPasswordGenerator(random).generate();
++
++		assertThat(password.equals("Aa2" + "A".repeat(13))).isTrue();
++		assertThat(calls.get()).isEqualTo(31);
++		assertValidPassword(password);
++	}
++
++	@Test
++	void canChooseTheLastCharacterOfEveryAlphabetWithoutChangingShufflePositions() {
++		SecureRandom random = mock(SecureRandom.class);
++		when(random.nextInt(anyInt())).thenAnswer(invocation -> (int) invocation.getArgument(0) - 1);
++
++		String password = new SecureRandomPasswordGenerator(random).generate();
++
++		assertThat(password.equals("Zz9" + "9".repeat(13))).isTrue();
++		assertValidPassword(password);
++	}
++
++	@Test
++	void fisherYatesCanSwapWithTheFirstPositionAndPreservesTheRequiredGroups() {
++		SecureRandom random = mock(SecureRandom.class);
++		when(random.nextInt(anyInt())).thenReturn(0);
++
++		String password = new SecureRandomPasswordGenerator(random).generate();
++
++		assertThat(password.equals("a2" + "A".repeat(14))).isTrue();
++		assertValidPassword(password);
++	}
++
++	@Test
++	void generatedPasswordIsAcceptedByTheExistingUserProfilePasswordPolicy() {
++		User user = mock(User.class);
++		UserRepository users = mock(UserRepository.class);
++		CurrentUserProvider currentUser = mock(CurrentUserProvider.class);
++		PasswordEncoder encoder = new BCryptPasswordEncoder(4);
++		SecureRandomPasswordGenerator generator = new SecureRandomPasswordGenerator();
++		String currentPassword = generator.generate();
++		String newPassword = generator.generate();
++		when(currentUser.requireActiveUser()).thenReturn(user);
++		when(user.passwordHash()).thenReturn(encoder.encode(currentPassword));
++		UserProfileService profiles = new UserProfileService(users, currentUser, encoder);
++
++		profiles.changePassword(new ChangePasswordCommand(currentPassword, newPassword));
++
++		ArgumentCaptor<String> hash = ArgumentCaptor.forClass(String.class);
++		verify(user).changePassword(hash.capture());
++		verify(users).save(user);
++		assertThat(encoder.matches(newPassword, hash.getValue())).isTrue();
++	}
++
++	private static void assertValidPassword(String password) {
++		assertThat(password.length() == 16).as("Password length").isTrue();
++		assertThat(password.chars().allMatch(character -> ALPHABET.indexOf(character) >= 0))
++				.as("Password alphabet").isTrue();
++		assertThat(password.chars().anyMatch(character -> UPPERCASE.indexOf(character) >= 0))
++				.as("Uppercase character").isTrue();
++		assertThat(password.chars().anyMatch(character -> LOWERCASE.indexOf(character) >= 0))
++				.as("Lowercase character").isTrue();
++		assertThat(password.chars().anyMatch(character -> DIGITS.indexOf(character) >= 0))
++				.as("Digit character").isTrue();
++		assertThat(password.matches("^(?=.*[A-Z])(?=.*\\d).{8,}$"))
++				.as("User profile password policy").isTrue();
++	}
++}
+diff --git a/backend/src/test/java/com/english_hub/core/modules/user/integration/AdminPasswordResetApiIntegrationTest.java b/backend/src/test/java/com/english_hub/core/modules/user/integration/AdminPasswordResetApiIntegrationTest.java
+new file mode 100644
+index 00000000..b2a87b2d
+--- /dev/null
++++ b/backend/src/test/java/com/english_hub/core/modules/user/integration/AdminPasswordResetApiIntegrationTest.java
+@@ -0,0 +1,812 @@
++package com.english_hub.core.modules.user.integration;
++
++import static org.assertj.core.api.Assertions.assertThat;
++import static org.assertj.core.api.Assertions.assertThatThrownBy;
++import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
++
++import ch.qos.logback.classic.Level;
++import ch.qos.logback.classic.Logger;
++import ch.qos.logback.classic.spi.ILoggingEvent;
++import ch.qos.logback.core.read.ListAppender;
++import com.english_hub.core.common.domain.UserRole;
++import com.english_hub.core.common.domain.UserStatus;
++import com.english_hub.core.modules.auth.domain.service.TokenHasher;
++import com.english_hub.core.modules.auth.application.event.AdminUserPasswordResetListener;
++import com.english_hub.core.modules.auth.infrastructure.persistence.entity.RefreshTokenJpaEntity;
++import com.english_hub.core.modules.auth.infrastructure.persistence.repository.RefreshTokenRepository;
++import com.english_hub.core.modules.user.application.service.AdminUserService;
++import com.english_hub.core.infrastructure.security.JwtPrincipal;
++import com.english_hub.core.infrastructure.persistence.repository.UserRepository;
++import com.english_hub.core.modules.user.infrastructure.persistence.entity.User;
++import java.time.Instant;
++import java.time.OffsetDateTime;
++import java.time.ZoneOffset;
++import java.util.ArrayList;
++import java.util.Comparator;
++import java.util.List;
++import java.util.UUID;
++import java.util.concurrent.CountDownLatch;
++import java.util.concurrent.ExecutorService;
++import java.util.concurrent.Executors;
++import java.util.concurrent.Future;
++import java.util.concurrent.TimeUnit;
++import java.util.concurrent.atomic.AtomicReference;
++import java.util.stream.Stream;
++import jakarta.persistence.EntityManager;
++import org.junit.jupiter.api.AfterEach;
++import org.junit.jupiter.api.BeforeEach;
++import org.junit.jupiter.api.Test;
++import org.junit.jupiter.params.ParameterizedTest;
++import org.junit.jupiter.params.provider.Arguments;
++import org.junit.jupiter.params.provider.EnumSource;
++import org.junit.jupiter.params.provider.MethodSource;
++import org.slf4j.LoggerFactory;
++import org.springframework.beans.factory.annotation.Autowired;
++import org.springframework.boot.test.context.SpringBootTest;
++import org.springframework.boot.webmvc.test.autoconfigure.AutoConfigureMockMvc;
++import org.springframework.http.HttpHeaders;
++import org.springframework.http.MediaType;
++import org.springframework.jdbc.core.JdbcTemplate;
++import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
++import org.springframework.security.core.authority.SimpleGrantedAuthority;
++import org.springframework.security.core.context.SecurityContextHolder;
++import org.springframework.security.crypto.password.PasswordEncoder;
++import org.springframework.test.context.DynamicPropertyRegistry;
++import org.springframework.test.context.DynamicPropertySource;
++import org.springframework.test.web.servlet.MockMvc;
++import org.springframework.test.web.servlet.MvcResult;
++import org.springframework.transaction.PlatformTransactionManager;
++import org.springframework.transaction.support.TransactionSynchronization;
++import org.springframework.transaction.support.TransactionSynchronizationManager;
++import org.springframework.transaction.support.TransactionTemplate;
++import org.testcontainers.containers.PostgreSQLContainer;
++import org.testcontainers.junit.jupiter.Container;
++import org.testcontainers.junit.jupiter.Testcontainers;
++import tools.jackson.databind.JsonNode;
++import tools.jackson.databind.ObjectMapper;
++
++@Testcontainers
++@SpringBootTest(properties = {
++		"spring.jpa.hibernate.ddl-auto=validate",
++		"spring.flyway.enabled=true",
++		"spring.jpa.properties.hibernate.cache.use_second_level_cache=false",
++		"spring.jpa.properties.hibernate.cache.use_query_cache=false",
++		"app.cache.enabled=false",
++		"spring.cache.type=none"
++})
++@AutoConfigureMockMvc
++class AdminPasswordResetApiIntegrationTest {
++
++	private static final String RESET_PATH = "/api/v1/admin/users/%d/reset-password";
++	private static final String LOGIN_PATH = "/api/v1/auth/login";
++	private static final String REFRESH_PATH = "/api/v1/auth/refresh";
++	private static final String ADMIN_RESET_LOG_PREFIX = "event=ADMIN_PASSWORD_RESET adminId=";
++	private static final String UPPERCASE = "ABCDEFGHJKLMNPQRSTUVWXYZ";
++	private static final String LOWERCASE = "abcdefghjkmnpqrstuvwxyz";
++	private static final String DIGITS = "23456789";
++
++	private static final SnapshotIdentity ADMIN_ACTIVE = new SnapshotIdentity(
++			"Hoàng Thanh Ngân", "hoang.thanh.ngan@utc-polyglot.edu.vn", UserRole.ADMIN, UserStatus.ACTIVE);
++	private static final SnapshotIdentity OTHER_ADMIN_ACTIVE = new SnapshotIdentity(
++			"Ngô Hoàng Vinh", "ngo.hoang.vinh@utc-polyglot.edu.vn", UserRole.ADMIN, UserStatus.ACTIVE);
++	private static final SnapshotIdentity TEACHER_ACTIVE = new SnapshotIdentity(
++			"Phạm Diệu Anh", "pham.dieu.anh@gmail.com", UserRole.TEACHER, UserStatus.ACTIVE);
++	private static final SnapshotIdentity STUDENT_ACTIVE = new SnapshotIdentity(
++			"Ngô Thị Phương", "ngo.thi.phuong@gmail.com", UserRole.STUDENT, UserStatus.ACTIVE);
++	private static final SnapshotIdentity STUDENT_LOCKED = new SnapshotIdentity(
++			"Phan Quốc Tùng", "phan.quoc.tung@gmail.com", UserRole.STUDENT, UserStatus.LOCKED);
++
++	@Container
++	static final PostgreSQLContainer<?> POSTGRES = new PostgreSQLContainer<>("postgres:16-alpine")
++			.withDatabaseName("englishhub_admin_password_reset_test")
++			.withUsername("test")
++			.withPassword("test");
++
++	@DynamicPropertySource
++	static void registerPostgresProperties(DynamicPropertyRegistry registry) {
++		registry.add("spring.datasource.url", POSTGRES::getJdbcUrl);
++		registry.add("spring.datasource.username", POSTGRES::getUsername);
++		registry.add("spring.datasource.password", POSTGRES::getPassword);
++	}
++
++	@Autowired
++	private MockMvc mockMvc;
++
++	@Autowired
++	private ObjectMapper objectMapper;
++
++	@Autowired
++	private UserRepository userRepository;
++
++	@Autowired
++	private RefreshTokenRepository refreshTokenRepository;
++
++	@Autowired
++	private PasswordEncoder passwordEncoder;
++
++	@Autowired
++	private AdminUserService adminUserService;
++
++	@Autowired
++	private PlatformTransactionManager transactionManager;
++
++	@Autowired
++	private EntityManager entityManager;
++
++	@Autowired
++	private JdbcTemplate jdbc;
++
++	private TransactionTemplate transactionTemplate;
++	private Account admin;
++	private String adminAccessToken;
++	private Logger auditLogger;
++	private Level originalLogLevel;
++	private boolean originalAdditive;
++	private ListAppender<ILoggingEvent> auditLogs;
++
++	@BeforeEach
++	void setUp() throws Exception {
++		transactionTemplate = new TransactionTemplate(transactionManager);
++		startAuditCapture();
++		admin = createAccount(ADMIN_ACTIVE);
++		LoginResult adminLogin = login(admin.email(), admin.password());
++		adminAccessToken = adminLogin.accessToken();
++		assertThat(adminLogin.status() == 200 && adminAccessToken != null && !adminAccessToken.isBlank())
++				.as("Admin fixture can log in")
++				.isTrue();
++	}
++
++	@AfterEach
++	void tearDown() {
++		SecurityContextHolder.clearContext();
++		if (auditLogger != null && auditLogs != null) {
++			auditLogger.detachAppender(auditLogs);
++			auditLogs.stop();
++			auditLogger.setLevel(originalLogLevel);
++			auditLogger.setAdditive(originalAdditive);
++		}
++	}
++
++	@Test
++	void postgres16RunsFlywayV1ToV5AndHibernateValidatesTheSchema() {
++		assertThat(jdbc.queryForObject("select current_database()", String.class))
++				.isEqualTo(POSTGRES.getDatabaseName());
++		assertThat(jdbc.queryForObject("show server_version", String.class)).startsWith("16.");
++		assertThat(jdbc.queryForList(
++				"select version from flyway_schema_history where success and version is not null order by installed_rank",
++				String.class)).containsExactly("1", "2", "3", "4", "5");
++		assertThat(jdbc.queryForObject("select count(*) from flyway_schema_history where not success", Long.class))
++				.isZero();
++	}
++
++	@Test
++	void activeTargetResetPersistsBcryptRevokesApplicableTokensAndAllowsNewLogin() throws Exception {
++		Account target = createAccount(STUDENT_ACTIVE);
++		LoginResult firstTargetLogin = login(target.email(), target.password());
++		LoginResult secondTargetLogin = login(target.email(), target.password());
++		assertThat(firstTargetLogin.status() == 200 && secondTargetLogin.status() == 200)
++				.as("Active target can create two refresh sessions")
++				.isTrue();
++
++		long expiredTokenId = createToken(target.id(), Instant.now().minusSeconds(60), null);
++		Instant oldRevocation = Instant.now().minusSeconds(600);
++		long alreadyRevokedTokenId = createToken(target.id(), Instant.now().plusSeconds(600),
++				oldRevocation.atOffset(ZoneOffset.UTC));
++		Account other = createAccount(TEACHER_ACTIVE);
++		LoginResult otherLogin = login(other.email(), other.password());
++		assertThat(otherLogin.status() == 200).as("Other user can log in").isTrue();
++
++		long otherRefreshId = tokenIdFor(otherLogin.refreshToken());
++		List<TokenState> beforeTargetTokens = readTokensForUser(target.id());
++		List<TokenState> beforeOtherTokens = readTokenStates(List.of(otherRefreshId));
++		UserState beforeUser = readUserState(target.id());
++
++		ResetResult reset = reset(target.id(), adminAccessToken);
++		assertResetResponse(reset);
++		UserState afterUser = readUserState(target.id());
++		List<TokenState> afterTargetTokens = readTokensForUser(target.id());
++		List<TokenState> afterOtherTokens = readTokenStates(List.of(otherRefreshId));
++
++		boolean storedHashIsNewBcrypt = !beforeUser.passwordHash().equals(afterUser.passwordHash())
++				&& afterUser.passwordHash().startsWith("$2")
++				&& passwordEncoder.matches(reset.newPassword(), afterUser.passwordHash());
++		assertThat(storedHashIsNewBcrypt).as("Database stores a BCrypt hash for the returned password").isTrue();
++		boolean activeAndExpiredTokensWereRevoked = afterTargetTokens.size() == 4 && afterTargetTokens.stream()
++				.filter(token -> token.id() != alreadyRevokedTokenId)
++				.allMatch(token -> token.revokedAt() != null)
++				&& stateFor(afterTargetTokens, expiredTokenId).expiresAt().isBefore(Instant.now())
++				&& stateFor(afterTargetTokens, expiredTokenId).revokedAt() != null;
++		assertThat(activeAndExpiredTokensWereRevoked)
++				.as("All unrevoked target tokens, including expired tokens, are revoked")
++				.isTrue();
++		boolean oldRevocationWasPreserved = stateFor(afterTargetTokens, alreadyRevokedTokenId).revokedAt()
++				.equals(stateFor(beforeTargetTokens, alreadyRevokedTokenId).revokedAt());
++		assertThat(oldRevocationWasPreserved).as("Previously revoked token keeps its original timestamp").isTrue();
++		assertThat(afterOtherTokens.equals(beforeOtherTokens)).as("Other user's refresh token is unchanged").isTrue();
++
++		LoginResult newPasswordLogin = login(target.email(), reset.newPassword());
++		LoginResult oldPasswordLogin = login(target.email(), target.password());
++		int oldRefreshStatus = refresh(firstTargetLogin.refreshToken());
++		assertThat(newPasswordLogin.status()).as("New password logs in successfully").isEqualTo(200);
++		assertThat(oldPasswordLogin.status()).as("Old password is rejected").isEqualTo(401);
++		assertThat(oldRefreshStatus).as("Old refresh token is rejected").isEqualTo(401);
++		assertAuditCounts(target.id(), List.of(3), target.password(), reset.newPassword(),
++				beforeUser.passwordHash(), afterUser.passwordHash());
++	}
++
++	@ParameterizedTest(name = "active target role {0} can be reset")
++	@MethodSource("activeTargetIdentities")
++	void activeTeacherStudentAndOtherAdminCanBeReset(SnapshotIdentity identity) throws Exception {
++		Account target = createAccount(identity);
++		LoginResult oldLogin = login(target.email(), target.password());
++		assertThat(oldLogin.status() == 200).as("Active target can log in before reset").isTrue();
++		String oldHash = readUserState(target.id()).passwordHash();
++
++		ResetResult reset = reset(target.id(), adminAccessToken);
++		assertResetResponse(reset);
++		UserState after = readUserState(target.id());
++		boolean passwordWasUpdated = !oldHash.equals(after.passwordHash())
++				&& passwordEncoder.matches(reset.newPassword(), after.passwordHash());
++		assertThat(passwordWasUpdated).as("Reset password was stored as a matching BCrypt hash").isTrue();
++		assertThat(login(target.email(), reset.newPassword()).status()).as("New password is accepted").isEqualTo(200);
++		assertThat(login(target.email(), target.password()).status()).as("Old password is rejected").isEqualTo(401);
++		assertAuditCounts(target.id(), List.of(1), target.password(), reset.newPassword(), oldHash, after.passwordHash());
++	}
++
++	@Test
++	void lockedTargetCanBeResetAndRemainsLocked() throws Exception {
++		Account target = createAccount(STUDENT_LOCKED);
++		long oldSessionId = createToken(target.id(), Instant.now().plusSeconds(600), null);
++		String oldHash = readUserState(target.id()).passwordHash();
++
++		ResetResult reset = reset(target.id(), adminAccessToken);
++		assertResetResponse(reset);
++		UserState after = readUserState(target.id());
++		boolean passwordWasUpdatedAndStatusPreserved = !oldHash.equals(after.passwordHash())
++				&& passwordEncoder.matches(reset.newPassword(), after.passwordHash())
++				&& after.status() == UserStatus.LOCKED;
++		assertThat(passwordWasUpdatedAndStatusPreserved)
++				.as("Locked target gets a new hash without being unlocked")
++				.isTrue();
++		assertThat(login(target.email(), reset.newPassword()).status())
++				.as("Locked target cannot log in after reset")
++				.isEqualTo(403);
++		assertThat(stateFor(readTokenStates(List.of(oldSessionId)), oldSessionId).revokedAt() != null)
++				.as("Locked target's active refresh token is revoked")
++				.isTrue();
++		assertAuditCounts(target.id(), List.of(1), target.password(), reset.newPassword(), oldHash, after.passwordHash());
++	}
++
++	@Test
++	void targetWithoutRefreshTokensCanStillBeReset() throws Exception {
++		Account target = createAccount(STUDENT_ACTIVE);
++		String oldHash = readUserState(target.id()).passwordHash();
++
++		ResetResult reset = reset(target.id(), adminAccessToken);
++		assertResetResponse(reset);
++		UserState after = readUserState(target.id());
++		boolean updatedWithoutTokens = !oldHash.equals(after.passwordHash())
++				&& passwordEncoder.matches(reset.newPassword(), after.passwordHash())
++				&& readTokensForUser(target.id()).isEmpty();
++		assertThat(updatedWithoutTokens).as("Password reset succeeds when target has no refresh tokens").isTrue();
++		assertAuditCounts(target.id(), List.of(0), target.password(), reset.newPassword(), oldHash, after.passwordHash());
++	}
++
++	@Test
++	void missingTargetReturns404WithoutChangingDatabaseState() throws Exception {
++		Account unchanged = createAccount(STUDENT_ACTIVE);
++		LoginResult session = login(unchanged.email(), unchanged.password());
++		long tokenId = tokenIdFor(session.refreshToken());
++		UserState beforeUser = readUserState(unchanged.id());
++		List<TokenState> beforeTokens = readTokenStates(List.of(tokenId));
++
++		int responseStatus = reset(Long.MAX_VALUE, adminAccessToken).status();
++
++		assertThat(responseStatus).as("Unknown target returns 404").isEqualTo(404);
++		assertThat(stateIsUnchanged(unchanged.id(), beforeUser, beforeTokens))
++				.as("Missing target request changes no stored password or token")
++				.isTrue();
++		assertNoAuditLogs();
++	}
++
++	@Test
++	void softDeletedTargetReturns404WithoutChangingDatabaseState() throws Exception {
++		Account target = createAccount(STUDENT_ACTIVE);
++		LoginResult session = login(target.email(), target.password());
++		long tokenId = tokenIdFor(session.refreshToken());
++		markDeleted(target.id());
++		UserState beforeUser = readUserState(target.id());
++		List<TokenState> beforeTokens = readTokenStates(List.of(tokenId));
++
++		int responseStatus = reset(target.id(), adminAccessToken).status();
++
++		assertThat(responseStatus).as("Soft-deleted target returns 404").isEqualTo(404);
++		assertThat(stateIsUnchanged(target.id(), beforeUser, beforeTokens))
++				.as("Soft-deleted target's password and refresh token remain unchanged")
++				.isTrue();
++		assertNoAuditLogs();
++	}
++
++	@Test
++	void adminCannotResetOwnPasswordAndNoDatabaseStateChanges() throws Exception {
++		UserState beforeUser = readUserState(admin.id());
++		List<TokenState> beforeTokens = readTokensForUser(admin.id());
++
++		int responseStatus = reset(admin.id(), adminAccessToken).status();
++
++		assertThat(responseStatus).as("Admin self-reset returns 400").isEqualTo(400);
++		assertThat(stateIsUnchanged(admin.id(), beforeUser, beforeTokens))
++				.as("Self-reset does not change the password or refresh tokens")
++				.isTrue();
++		assertNoAuditLogs();
++	}
++
++	@ParameterizedTest(name = "non-admin {0} receives forbidden")
++	@EnumSource(value = UserRole.class, names = {"TEACHER", "STUDENT"})
++	void teacherAndStudentCannotResetAnotherUsersPassword(UserRole role) throws Exception {
++		SnapshotIdentity identity = role == UserRole.TEACHER ? TEACHER_ACTIVE : STUDENT_ACTIVE;
++		Account caller = createAccount(identity);
++		LoginResult callerLogin = login(caller.email(), caller.password());
++		Account target = createAccount(OTHER_ADMIN_ACTIVE);
++		LoginResult targetLogin = login(target.email(), target.password());
++		UserState beforeUser = readUserState(target.id());
++		List<TokenState> beforeTokens = readTokensForUser(target.id());
++
++		int responseStatus = reset(target.id(), callerLogin.accessToken()).status();
++
++		assertThat(callerLogin.status() == 200 && responseStatus == 403)
++				.as("Authenticated non-admin cannot reset another user")
++				.isTrue();
++		assertThat(stateIsUnchanged(target.id(), beforeUser, beforeTokens))
++				.as("Forbidden request leaves target password and tokens unchanged")
++				.isTrue();
++		assertThat(targetLogin.status() == 200).as("Target fixture logged in before the rejected request").isTrue();
++		assertNoAuditLogs();
++	}
++
++	@Test
++	void missingAccessTokenReturns401WithoutChangingDatabaseState() throws Exception {
++		Account target = createAccount(OTHER_ADMIN_ACTIVE);
++		LoginResult targetLogin = login(target.email(), target.password());
++		UserState beforeUser = readUserState(target.id());
++		List<TokenState> beforeTokens = readTokensForUser(target.id());
++
++		int responseStatus = reset(target.id(), null).status();
++
++		assertThat(responseStatus).as("Unauthenticated reset request returns 401").isEqualTo(401);
++		assertThat(stateIsUnchanged(target.id(), beforeUser, beforeTokens))
++				.as("Unauthenticated request leaves target password and tokens unchanged")
++				.isTrue();
++		assertThat(targetLogin.status() == 200).as("Target fixture logged in before the rejected request").isTrue();
++		assertNoAuditLogs();
++	}
++
++	@Test
++	void sequentialResetsLeaveOnlyTheLastPasswordUsable() throws Exception {
++		Account target = createAccount(STUDENT_ACTIVE);
++		LoginResult originalLogin = login(target.email(), target.password());
++		String originalHash = readUserState(target.id()).passwordHash();
++
++		ResetResult firstReset = reset(target.id(), adminAccessToken);
++		assertResetResponse(firstReset);
++		String firstHash = readUserState(target.id()).passwordHash();
++		LoginResult firstPasswordLogin = login(target.email(), firstReset.newPassword());
++		assertThat(firstPasswordLogin.status()).as("First generated password works before the second reset").isEqualTo(200);
++
++		ResetResult secondReset = reset(target.id(), adminAccessToken);
++		assertResetResponse(secondReset);
++		String finalHash = readUserState(target.id()).passwordHash();
++		int firstPasswordStatus = login(target.email(), firstReset.newPassword()).status();
++		int originalPasswordStatus = login(target.email(), target.password()).status();
++		int finalPasswordStatus = login(target.email(), secondReset.newPassword()).status();
++		int originalRefreshStatus = refresh(originalLogin.refreshToken());
++
++		boolean finalHashMatchesOnlyLatest = passwordEncoder.matches(secondReset.newPassword(), finalHash)
++				&& !passwordEncoder.matches(firstReset.newPassword(), finalHash)
++				&& !passwordEncoder.matches(target.password(), finalHash)
++				&& !originalHash.equals(finalHash)
++				&& !firstHash.equals(finalHash);
++		assertThat(finalHashMatchesOnlyLatest).as("Final BCrypt hash matches only the last generated password").isTrue();
++		assertThat(firstPasswordStatus == 401 && originalPasswordStatus == 401 && finalPasswordStatus == 200
++				&& originalRefreshStatus == 401)
++				.as("Only the latest password can log in and old refresh tokens are rejected")
++				.isTrue();
++		assertAuditCounts(target.id(), List.of(1, 1), target.password(), firstReset.newPassword(),
++				secondReset.newPassword(), originalHash, firstHash, finalHash);
++	}
++
++	@Test
++	void beforeCommitFailureRollsBackPasswordTokenRevocationAndSuccessAudit() throws Exception {
++		Account target = createAccount(STUDENT_ACTIVE);
++		LoginResult originalLogin = login(target.email(), target.password());
++		long oldTokenId = tokenIdFor(originalLogin.refreshToken());
++		String originalHash = readUserState(target.id()).passwordHash();
++		AtomicReference<String> generatedPassword = new AtomicReference<>();
++
++		SecurityContextHolder.getContext().setAuthentication(new UsernamePasswordAuthenticationToken(
++				new JwtPrincipal(admin.id(), com.english_hub.core.modules.user.domain.model.UserRole.ADMIN),
++				"integration-test",
++				List.of(new SimpleGrantedAuthority("ROLE_ADMIN"))));
++		try {
++			assertThatThrownBy(() -> transactionTemplate.execute(status -> {
++				AdminUserService.ResetPasswordData resetData = adminUserService.resetPassword(target.id());
++				generatedPassword.set(resetData.newPassword());
++				TransactionSynchronizationManager.registerSynchronization(new TransactionSynchronization() {
++					@Override
++					public void beforeCommit(boolean readOnly) {
++						entityManager.flush();
++						User userInTransaction = userRepository.findById(target.id()).orElseThrow();
++						RefreshTokenJpaEntity tokenInTransaction = refreshTokenRepository.findById(oldTokenId).orElseThrow();
++						boolean writesAreVisibleBeforeCommit = passwordEncoder.matches(
++								generatedPassword.get(), userInTransaction.getPasswordHash())
++								&& tokenInTransaction.getRevokedAt() != null;
++						assertThat(writesAreVisibleBeforeCommit)
++								.as("Password and token updates are visible inside beforeCommit")
++								.isTrue();
++						throw new ControlledRollbackException();
++					}
++				});
++				return null;
++			})).isInstanceOf(ControlledRollbackException.class);
++		} finally {
++			SecurityContextHolder.clearContext();
++		}
++
++		UserState afterRollback = readUserState(target.id());
++		TokenState tokenAfterRollback = stateFor(readTokenStates(List.of(oldTokenId)), oldTokenId);
++		boolean databaseWasRolledBack = originalHash.equals(afterRollback.passwordHash())
++				&& tokenAfterRollback.revokedAt() == null;
++		assertThat(databaseWasRolledBack).as("Password and refresh token changes were rolled back").isTrue();
++		assertThat(login(target.email(), target.password()).status()).as("Original password still works after rollback").isEqualTo(200);
++		assertThat(refresh(originalLogin.refreshToken())).as("Original refresh token still works after rollback").isEqualTo(200);
++		assertNoAuditLogs();
++	}
++
++	@Test
++	void twoConcurrentAdminResetsBothSucceedAndOnlyOnePasswordWins() throws Exception {
++		Account target = createAccount(STUDENT_ACTIVE);
++		LoginResult originalLogin = login(target.email(), target.password());
++		long oldTokenId = tokenIdFor(originalLogin.refreshToken());
++		String originalHash = readUserState(target.id()).passwordHash();
++
++		ExecutorService executor = Executors.newFixedThreadPool(2);
++		CountDownLatch ready = new CountDownLatch(2);
++		CountDownLatch start = new CountDownLatch(1);
++		Future<ResetResult> firstFuture = executor.submit(() -> resetAfterBarrier(target.id(), ready, start));
++		Future<ResetResult> secondFuture = executor.submit(() -> resetAfterBarrier(target.id(), ready, start));
++		ResetResult first;
++		ResetResult second;
++		try {
++			boolean bothRequestsReady = ready.await(10, TimeUnit.SECONDS);
++			start.countDown();
++			assertThat(bothRequestsReady).as("Both independent HTTP requests reach the start barrier").isTrue();
++			first = firstFuture.get(30, TimeUnit.SECONDS);
++			second = secondFuture.get(30, TimeUnit.SECONDS);
++		} finally {
++			start.countDown();
++			executor.shutdownNow();
++			executor.awaitTermination(10, TimeUnit.SECONDS);
++		}
++
++		assertThat(first.status() == 200 && second.status() == 200)
++				.as("Both concurrent reset requests succeed")
++				.isTrue();
++		assertResetResponse(first);
++		assertResetResponse(second);
++		UserState finalState = readUserState(target.id());
++		boolean exactlyOneReturnedPasswordWon = passwordEncoder.matches(first.newPassword(), finalState.passwordHash())
++				!= passwordEncoder.matches(second.newPassword(), finalState.passwordHash());
++		assertThat(exactlyOneReturnedPasswordWon)
++				.as("Final BCrypt hash matches exactly one concurrent response")
++				.isTrue();
++		assertThat(!passwordEncoder.matches(target.password(), finalState.passwordHash()))
++				.as("Original password no longer matches after concurrent resets")
++				.isTrue();
++		assertThat(stateFor(readTokenStates(List.of(oldTokenId)), oldTokenId).revokedAt() != null)
++				.as("Original refresh token is revoked after concurrent resets")
++				.isTrue();
++		int firstLoginStatus = login(target.email(), first.newPassword()).status();
++		int secondLoginStatus = login(target.email(), second.newPassword()).status();
++		assertThat((firstLoginStatus == 200) != (secondLoginStatus == 200))
++				.as("Exactly one returned password remains usable")
++				.isTrue();
++		assertThat(login(target.email(), target.password()).status()).as("Original password is rejected").isEqualTo(401);
++		List<Integer> auditCounts = auditCountsFor(target.id());
++		boolean auditCountsAreCorrect = auditCounts.size() == 2
++				&& auditCounts.stream().mapToInt(Integer::intValue).sum() == 1;
++		assertThat(auditCountsAreCorrect).as("Both successful requests wrote one audit line with the actual revoke count").isTrue();
++		assertNoSensitiveAuditValues(target.password(), first.newPassword(), second.newPassword(),
++				originalHash, finalState.passwordHash());
++	}
++
++	private static Stream<Arguments> activeTargetIdentities() {
++		return Stream.of(Arguments.of(TEACHER_ACTIVE), Arguments.of(STUDENT_ACTIVE), Arguments.of(OTHER_ADMIN_ACTIVE));
++	}
++
++	private Account createAccount(SnapshotIdentity identity) {
++		String email = uniqueEmail(identity.email());
++		String password = runtimePassword();
++		String hash = passwordEncoder.encode(password);
++		return inTransaction(() -> {
++			User saved = userRepository.saveAndFlush(new User(
++					identity.fullName(), email, null, hash, identity.role(), identity.status(), false));
++			return new Account(saved.getId(), email, password);
++		});
++	}
++
++	private long createToken(long userId, Instant expiresAt, OffsetDateTime revokedAt) {
++		String rawToken = "be78-" + UUID.randomUUID();
++		return inTransaction(() -> {
++			RefreshTokenJpaEntity token = new RefreshTokenJpaEntity(
++					userId,
++					TokenHasher.sha256(rawToken),
++					expiresAt.atOffset(ZoneOffset.UTC),
++					"integration-test",
++					"127.0.0.1");
++			token.setRevokedAt(revokedAt);
++			return refreshTokenRepository.saveAndFlush(token).getId();
++		});
++	}
++
++	private void markDeleted(long userId) {
++		inTransaction(() -> {
++			User user = userRepository.findById(userId).orElseThrow();
++			user.updateFrom(user.getFullName(), user.getEmail(), user.getPhone(), user.getAvatarUrl(),
++					user.getPasswordHash(), user.getRole(), user.getStatus(), true);
++			userRepository.saveAndFlush(user);
++			return null;
++		});
++	}
++
++	private LoginResult login(String email, String password) throws Exception {
++		String requestBody = objectMapper.writeValueAsString(new LoginRequestBody(email, password));
++		MvcResult result = mockMvc.perform(post(LOGIN_PATH)
++				.contentType(MediaType.APPLICATION_JSON)
++				.content(requestBody)).andReturn();
++		int status = result.getResponse().getStatus();
++		if (status != 200) {
++			return new LoginResult(status, null, null);
++		}
++		JsonNode body = objectMapper.readTree(result.getResponse().getContentAsString());
++		return new LoginResult(status, body.path("accessToken").asText(), body.path("refreshToken").asText());
++	}
++
++	private int refresh(String rawToken) throws Exception {
++		String requestBody = objectMapper.writeValueAsString(new RefreshRequestBody(rawToken));
++		return mockMvc.perform(post(REFRESH_PATH)
++				.contentType(MediaType.APPLICATION_JSON)
++				.content(requestBody)).andReturn().getResponse().getStatus();
++	}
++
++	private ResetResult reset(long targetId, String accessToken) throws Exception {
++		var request = post(RESET_PATH.formatted(targetId));
++		if (accessToken != null) {
++			request.header(HttpHeaders.AUTHORIZATION, "Bearer " + accessToken);
++		}
++		MvcResult result = mockMvc.perform(request).andReturn();
++		int status = result.getResponse().getStatus();
++		if (status != 200) {
++			return new ResetResult(status, null, null);
++		}
++		String responseBody = result.getResponse().getContentAsString();
++		JsonNode json = objectMapper.readTree(responseBody);
++		return new ResetResult(status, json.path("newPassword").asText(), json);
++	}
++
++	private void assertResetResponse(ResetResult result) {
++		boolean correctShape = result.status() == 200
++				&& result.body().isObject()
++				&& result.body().size() == 2
++				&& result.body().has("message")
++				&& result.body().has("newPassword")
++				&& result.body().path("message").asText().equals("Đặt lại mật khẩu thành công.")
++				&& result.body().path("newPassword").asText().length() == 16;
++		assertThat(correctShape).as("Reset response contains message and one 16-character password").isTrue();
++		boolean passwordMeetsPolicy = hasPasswordPolicy(result.newPassword());
++		assertThat(passwordMeetsPolicy).as("Generated password follows the selected character policy").isTrue();
++	}
++
++	private boolean hasPasswordPolicy(String password) {
++		if (password == null || password.length() != 16) {
++			return false;
++		}
++		boolean hasUpper = false;
++		boolean hasLower = false;
++		boolean hasDigit = false;
++		for (int index = 0; index < password.length(); index++) {
++			char character = password.charAt(index);
++			if (UPPERCASE.indexOf(character) >= 0) {
++				hasUpper = true;
++			} else if (LOWERCASE.indexOf(character) >= 0) {
++				hasLower = true;
++			} else if (DIGITS.indexOf(character) >= 0) {
++				hasDigit = true;
++			} else {
++				return false;
++			}
++		}
++		return hasUpper && hasLower && hasDigit;
++	}
++
++	private ResetResult resetAfterBarrier(long targetId, CountDownLatch ready, CountDownLatch start) throws Exception {
++		ready.countDown();
++		if (!start.await(10, TimeUnit.SECONDS)) {
++			throw new IllegalStateException("Concurrent reset start timed out");
++		}
++		return reset(targetId, adminAccessToken);
++	}
++
++	private long tokenIdFor(String rawToken) {
++		String tokenHash = TokenHasher.sha256(rawToken);
++		return inTransaction(() -> refreshTokenRepository.findByTokenHash(tokenHash)
++				.orElseThrow()
++				.getId());
++	}
++
++	private UserState readUserState(long userId) {
++		return inTransaction(() -> {
++			User user = userRepository.findById(userId).orElseThrow();
++			return new UserState(user.getPasswordHash(), user.getStatus(), user.isDeleted());
++		});
++	}
++
++	private List<TokenState> readTokensForUser(long userId) {
++		List<Long> ids = inTransaction(() -> refreshTokenRepository.findAll().stream()
++				.filter(token -> token.getUserId().equals(userId))
++				.map(RefreshTokenJpaEntity::getId)
++				.toList());
++		return readTokenStates(ids);
++	}
++
++	private List<TokenState> readTokenStates(List<Long> ids) {
++		if (ids.isEmpty()) {
++			return List.of();
++		}
++		return inTransaction(() -> refreshTokenRepository.findAllById(ids).stream()
++				.map(token -> new TokenState(
++						token.getId(),
++						token.getUserId(),
++						token.getRevokedAt() == null ? null : token.getRevokedAt().toInstant(),
++						token.getExpiresAt().toInstant()))
++				.sorted(Comparator.comparing(TokenState::id))
++				.toList());
++	}
++
++	private boolean stateIsUnchanged(long userId, UserState beforeUser, List<TokenState> beforeTokens) {
++		return beforeUser.equals(readUserState(userId)) && beforeTokens.equals(readTokensForUser(userId));
++	}
++
++	private TokenState stateFor(List<TokenState> tokens, long tokenId) {
++		return tokens.stream().filter(token -> token.id() == tokenId).findFirst().orElseThrow();
++	}
++
++	private void assertAuditCounts(long targetId, List<Integer> expectedCounts, String... secrets) {
++		List<Integer> actualCounts = auditCountsFor(targetId);
++		List<Integer> expected = new ArrayList<>(expectedCounts);
++		actualCounts.sort(Integer::compareTo);
++		expected.sort(Integer::compareTo);
++		assertThat(actualCounts.equals(expected)).as("Each successful reset has one correctly formatted audit line").isTrue();
++		assertNoSensitiveAuditValues(secrets);
++	}
++
++	private List<Integer> auditCountsFor(long targetId) {
++		List<Integer> counts = new ArrayList<>();
++		boolean allLinesAreValid = true;
++		for (ILoggingEvent event : auditLogs.list) {
++			String line = event.getFormattedMessage();
++			Integer revokedCount = parseAuditLine(line, targetId);
++			if (event.getLevel() != Level.INFO || revokedCount == null) {
++				allLinesAreValid = false;
++			} else {
++				counts.add(revokedCount);
++			}
++		}
++		assertThat(allLinesAreValid).as("Audit log fields match the reset event contract").isTrue();
++		return counts;
++	}
++
++	private Integer parseAuditLine(String line, long targetId) {
++		String prefix = ADMIN_RESET_LOG_PREFIX + admin.id() + " targetUserId=" + targetId + " occurredAt=";
++		String countMarker = " revokedRefreshTokens=";
++		if (!line.startsWith(prefix)) {
++			return null;
++		}
++		int countPosition = line.lastIndexOf(countMarker);
++		if (countPosition <= prefix.length()) {
++			return null;
++		}
++		String occurredAt = line.substring(prefix.length(), countPosition);
++		String countValue = line.substring(countPosition + countMarker.length());
++		try {
++			Instant.parse(occurredAt);
++			return Integer.valueOf(countValue);
++		} catch (RuntimeException exception) {
++			return null;
++		}
++	}
++
++	private void assertNoSensitiveAuditValues(String... secrets) {
++		boolean containsSensitiveValue = auditLogs.list.stream()
++				.map(ILoggingEvent::getFormattedMessage)
++				.anyMatch(line -> containsAny(line, secrets));
++		assertThat(containsSensitiveValue).as("Audit log does not contain passwords or password hashes").isFalse();
++	}
++
++	private boolean containsAny(String value, String... candidates) {
++		for (String candidate : candidates) {
++			if (candidate != null && !candidate.isBlank() && value.contains(candidate)) {
++				return true;
++			}
++		}
++		return false;
++	}
++
++	private void assertNoAuditLogs() {
++		assertThat(auditLogs.list.isEmpty()).as("Rejected or rolled-back reset has no success audit log").isTrue();
++	}
++
++	private void startAuditCapture() {
++		auditLogger = (Logger) LoggerFactory.getLogger(AdminUserPasswordResetListener.class);
++		originalLogLevel = auditLogger.getLevel();
++		originalAdditive = auditLogger.isAdditive();
++		auditLogger.setLevel(Level.INFO);
++		auditLogger.setAdditive(false);
++		auditLogs = new ListAppender<>();
++		auditLogs.start();
++		auditLogger.addAppender(auditLogs);
++	}
++
++	private <T> T inTransaction(java.util.function.Supplier<T> work) {
++		return transactionTemplate.execute(status -> work.get());
++	}
++
++	private String uniqueEmail(String snapshotEmail) {
++		int atPosition = snapshotEmail.indexOf('@');
++		String suffix = "+be78-" + UUID.randomUUID().toString().replace("-", "");
++		return snapshotEmail.substring(0, atPosition) + suffix + snapshotEmail.substring(atPosition);
++	}
++
++	private String runtimePassword() {
++		return "Be78A1" + UUID.randomUUID();
++	}
++
++	private record SnapshotIdentity(String fullName, String email, UserRole role, UserStatus status) {
++	}
++
++	private static final class Account {
++		private final long id;
++		private final String email;
++		private final String password;
++
++		private Account(long id, String email, String password) {
++			this.id = id;
++			this.email = email;
++			this.password = password;
++		}
++
++		long id() { return id; }
++		String email() { return email; }
++		String password() { return password; }
++	}
++
++	private record TokenState(long id, long userId, Instant revokedAt, Instant expiresAt) {
++	}
++
++	private record UserState(String passwordHash, UserStatus status, boolean deleted) {
++	}
++
++	private record LoginResult(int status, String accessToken, String refreshToken) {
++	}
++
++	private record ResetResult(int status, String newPassword, JsonNode body) {
++	}
++
++	private record LoginRequestBody(String email, String password) {
++	}
++
++	private record RefreshRequestBody(String refreshToken) {
++	}
++
++	private static final class ControlledRollbackException extends RuntimeException {
++	}
++}
+diff --git a/backend/src/test/java/com/english_hub/core/modules/user/integration/AdminUserDetailWebIntegrationTest.java b/backend/src/test/java/com/english_hub/core/modules/user/integration/AdminUserDetailWebIntegrationTest.java
+index d6212a86..cee792b1 100644
+--- a/backend/src/test/java/com/english_hub/core/modules/user/integration/AdminUserDetailWebIntegrationTest.java
++++ b/backend/src/test/java/com/english_hub/core/modules/user/integration/AdminUserDetailWebIntegrationTest.java
+@@ -12,6 +12,7 @@
+ import com.english_hub.core.infrastructure.security.SecurityConfig;
+ import com.english_hub.core.modules.user.application.command.UpdateUserCommand;
+ import com.english_hub.core.modules.user.application.page.UserPageRequest;
++import com.english_hub.core.modules.user.application.port.PasswordGenerator;
+ import com.english_hub.core.modules.user.application.service.AdminUserService;
+ import com.english_hub.core.modules.user.application.service.UserProfileService;
+ import com.english_hub.core.modules.user.domain.model.User;
+@@ -82,7 +83,7 @@
+ 		ApiAuthenticationEntryPoint.class, ApiAccessDeniedHandler.class, GlobalExceptionHandler.class,
+ 		AdminUserService.class, UserProfileService.class, AuthenticatedUserProvider.class,
+ 		UserSnapshotCache.class, CacheConfig.class, AdminUserDetailWebIntegrationTest.JsonConfiguration.class})
+-@MockitoBean(types = UserRepository.class)
++@MockitoBean(types = {UserRepository.class, PasswordGenerator.class})
+ @MockitoSpyBean(types = AdminUserService.class)
+ class AdminUserDetailWebIntegrationTest {
+ 
+diff --git a/backend/src/test/java/com/english_hub/core/modules/user/presentation/rest/AdminPasswordResetWebTest.java b/backend/src/test/java/com/english_hub/core/modules/user/presentation/rest/AdminPasswordResetWebTest.java
+new file mode 100644
+index 00000000..efb126ac
+--- /dev/null
++++ b/backend/src/test/java/com/english_hub/core/modules/user/presentation/rest/AdminPasswordResetWebTest.java
+@@ -0,0 +1,415 @@
++package com.english_hub.core.modules.user.presentation.rest;
++
++import com.english_hub.core.common.GlobalExceptionHandler;
++import com.english_hub.core.common.config.CacheConfig;
++import com.english_hub.core.common.domain.UserRole;
++import com.english_hub.core.common.domain.UserStatus;
++import com.english_hub.core.infrastructure.security.ApiAccessDeniedHandler;
++import com.english_hub.core.infrastructure.security.ApiAuthenticationEntryPoint;
++import com.english_hub.core.infrastructure.security.JwtAuthenticationFilter;
++import com.english_hub.core.infrastructure.security.JwtTokenService;
++import com.english_hub.core.infrastructure.security.SecurityConfig;
++import com.english_hub.core.modules.user.application.port.PasswordGenerator;
++import com.english_hub.core.modules.user.application.service.AdminUserService;
++import com.english_hub.core.modules.user.domain.model.User;
++import com.english_hub.core.modules.user.domain.repository.UserRepository;
++import com.english_hub.core.modules.user.infrastructure.cache.UserSnapshotCache;
++import com.english_hub.core.modules.user.infrastructure.security.AuthenticatedUserProvider;
++import com.english_hub.core.modules.user.infrastructure.security.SecureRandomPasswordGenerator;
++import java.util.HashMap;
++import java.util.Map;
++import java.util.Optional;
++import java.util.Set;
++import org.junit.jupiter.api.BeforeEach;
++import org.junit.jupiter.api.Test;
++import org.junit.jupiter.params.ParameterizedTest;
++import org.junit.jupiter.params.provider.ValueSource;
++import org.springframework.beans.factory.annotation.Autowired;
++import org.springframework.boot.test.context.TestConfiguration;
++import org.springframework.boot.web.servlet.FilterRegistrationBean;
++import org.springframework.boot.webmvc.test.autoconfigure.WebMvcTest;
++import org.springframework.cache.CacheManager;
++import org.springframework.cache.caffeine.CaffeineCache;
++import org.springframework.context.annotation.Bean;
++import org.springframework.context.annotation.Import;
++import org.springframework.http.HttpHeaders;
++import org.springframework.http.HttpMethod;
++import org.springframework.http.MediaType;
++import org.springframework.security.config.annotation.web.configuration.EnableWebSecurity;
++import org.springframework.test.context.bean.override.mockito.MockitoBean;
++import org.springframework.test.context.bean.override.mockito.MockitoSpyBean;
++import org.springframework.test.web.servlet.MockMvc;
++import org.springframework.test.web.servlet.MvcResult;
++import tools.jackson.databind.JsonNode;
++import tools.jackson.databind.ObjectMapper;
++import tools.jackson.databind.json.JsonMapper;
++
++import static org.assertj.core.api.Assertions.assertThat;
++import static org.mockito.ArgumentMatchers.any;
++import static org.mockito.ArgumentMatchers.anyLong;
++import static org.mockito.Mockito.never;
++import static org.mockito.Mockito.verify;
++import static org.mockito.Mockito.verifyNoInteractions;
++import static org.mockito.Mockito.when;
++import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
++import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.request;
++import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
++
++@WebMvcTest(controllers = AdminUserController.class, properties = {
++		"app.security.jwt-secret=englishhub-be78-test-secret-with-at-least-32-bytes",
++		"app.security.jwt-issuer=englishhub-be78-test",
++		"app.security.access-token-ttl-seconds=900",
++		"app.cache.enabled=true",
++		"spring.cache.type=caffeine"
++})
++@Import({SecurityConfig.class, JwtAuthenticationFilter.class, JwtTokenService.class,
++		ApiAuthenticationEntryPoint.class, ApiAccessDeniedHandler.class, GlobalExceptionHandler.class,
++		AdminUserService.class, AuthenticatedUserProvider.class, UserSnapshotCache.class, CacheConfig.class,
++		AdminPasswordResetWebTest.JsonConfiguration.class})
++@MockitoBean(types = {UserRepository.class, PasswordGenerator.class})
++@MockitoSpyBean(types = AdminUserService.class)
++class AdminPasswordResetWebTest {
++
++	private static final String SECRET = "englishhub-be78-test-secret-with-at-least-32-bytes";
++	private static final String ISSUER = "englishhub-be78-test";
++	private static final String RESET_PATH = "/api/v1/admin/users/%s/reset-password";
++	private static final String GENERATED_PASSWORD = new SecureRandomPasswordGenerator().generate();
++	private static final Set<String> EXPECTED_RESPONSE_FIELDS = Set.of("message", "newPassword");
++
++	private final MockMvc mockMvc;
++	private final JwtTokenService jwtTokenService;
++	private final UserRepository userRepository;
++	private final PasswordGenerator passwordGenerator;
++	private final AdminUserService adminUserService;
++	private final CacheManager cacheManager;
++	private final ObjectMapper objectMapper;
++	private final Map<Long, User> users = new HashMap<>();
++
++	@Autowired
++	AdminPasswordResetWebTest(
++			MockMvc mockMvc,
++			JwtTokenService jwtTokenService,
++			UserRepository userRepository,
++			PasswordGenerator passwordGenerator,
++			AdminUserService adminUserService,
++			CacheManager cacheManager,
++			ObjectMapper objectMapper) {
++		this.mockMvc = mockMvc;
++		this.jwtTokenService = jwtTokenService;
++		this.userRepository = userRepository;
++		this.passwordGenerator = passwordGenerator;
++		this.adminUserService = adminUserService;
++		this.cacheManager = cacheManager;
++		this.objectMapper = objectMapper;
++	}
++
++	@BeforeEach
++	void setUp() {
++		assertThat(cacheManager.getCache(CacheConfig.USERS)).isInstanceOf(CaffeineCache.class);
++		cacheManager.getCache(CacheConfig.USERS).clear();
++		users.clear();
++		users.put(1L, user(1L, "Hoàng Thanh Ngân", "hoang.thanh.ngan@utc-polyglot.edu.vn",
++				UserRole.ADMIN, UserStatus.ACTIVE));
++		users.put(2L, user(2L, "Ngô Hoàng Vinh", "ngo.hoang.vinh@utc-polyglot.edu.vn",
++				UserRole.ADMIN, UserStatus.ACTIVE));
++		users.put(4L, user(4L, "Phạm Diệu Anh", "pham.dieu.anh@gmail.com",
++				UserRole.TEACHER, UserStatus.ACTIVE));
++		users.put(12L, user(12L, "Ngô Thị Phương", "ngo.thi.phuong@gmail.com",
++				UserRole.STUDENT, UserStatus.ACTIVE));
++		users.put(27L, user(27L, "Phan Quốc Tùng", "phan.quoc.tung@gmail.com",
++				UserRole.STUDENT, UserStatus.LOCKED));
++		when(userRepository.findById(anyLong())).thenAnswer(invocation ->
++				Optional.ofNullable(users.get(invocation.getArgument(0, Long.class)))
++						.filter(candidate -> !candidate.deleted()));
++		when(passwordGenerator.generate()).thenReturn(GENERATED_PASSWORD);
++	}
++
++	@Test
++	void resetPassword_whenAdminCallsValidTarget_returnsPasswordAndNoStoreHeaders() throws Exception {
++		MvcResult result = mockMvc.perform(post(resetPath(12L)).header(HttpHeaders.AUTHORIZATION, bearer(1L)))
++				.andReturn();
++		JsonNode body = objectMapper.readTree(result.getResponse().getContentAsString());
++
++		assertThat(result.getResponse().getStatus()).isEqualTo(200);
++		assertResponseBody(body);
++		assertThat(result.getResponse().getHeader(HttpHeaders.CACHE_CONTROL)).isEqualTo("no-store");
++		assertThat(result.getResponse().getHeader(HttpHeaders.PRAGMA)).isEqualTo("no-cache");
++		assertThat(result.getResponse().getHeader(HttpHeaders.EXPIRES)).isEqualTo("0");
++		verify(userRepository).save(any(User.class));
++		verify(passwordGenerator).generate();
++	}
++
++	@Test
++	void resetPassword_whenTargetIsAnotherAdmin_returns200() throws Exception {
++		MvcResult result = mockMvc.perform(post(resetPath(2L)).header(HttpHeaders.AUTHORIZATION, bearer(1L)))
++				.andReturn();
++
++		assertThat(result.getResponse().getStatus()).isEqualTo(200);
++		assertResponseBody(objectMapper.readTree(result.getResponse().getContentAsString()));
++		verify(userRepository).save(any(User.class));
++	}
++
++	@Test
++	void resetPassword_whenTargetIsLocked_keepsItLocked() throws Exception {
++		MvcResult result = mockMvc.perform(post(resetPath(27L)).header(HttpHeaders.AUTHORIZATION, bearer(1L)))
++				.andReturn();
++
++		assertThat(result.getResponse().getStatus()).isEqualTo(200);
++		assertResponseBody(objectMapper.readTree(result.getResponse().getContentAsString()));
++		assertThat(users.get(27L).status()).isEqualTo(UserStatus.LOCKED);
++	}
++
++	@Test
++	void resetPassword_whenTokenIsMissing_returns401WithoutCallingReset() throws Exception {
++		mockMvc.perform(post(resetPath(12L))).andExpect(status().isUnauthorized());
++
++		verifyNoInteractions(userRepository, passwordGenerator);
++		verify(adminUserService, never()).resetPassword(anyLong());
++	}
++
++	@ParameterizedTest
++	@ValueSource(strings = {"Bearer ", "Bearer malformed-token"})
++	void resetPassword_whenBearerTokenIsEmptyOrMalformed_returns401(String authorization) throws Exception {
++		mockMvc.perform(post(resetPath(12L)).header(HttpHeaders.AUTHORIZATION, authorization))
++				.andExpect(status().isUnauthorized());
++
++		verifyNoInteractions(userRepository, passwordGenerator);
++		verify(adminUserService, never()).resetPassword(anyLong());
++	}
++
++	@Test
++	void resetPassword_whenSignatureIsInvalid_returns401() throws Exception {
++		JwtTokenService otherSigner = new JwtTokenService(
++				objectMapper, "englishhub-be78-other-test-secret-with-32-bytes", ISSUER, 900L);
++
++		assertUnauthorized(otherSigner.createAccessToken(1L, domainRole(UserRole.ADMIN)));
++	}
++
++	@Test
++	void resetPassword_whenTokenIsExpired_returns401() throws Exception {
++		JwtTokenService expiredSigner = new JwtTokenService(objectMapper, SECRET, ISSUER, -1L);
++
++		assertUnauthorized(expiredSigner.createAccessToken(1L, domainRole(UserRole.ADMIN)));
++	}
++
++	@ParameterizedTest
++	@ValueSource(longs = {4L, 12L})
++	void resetPassword_whenCallerIsTeacherOrStudent_returns403WithoutReset(long callerId) throws Exception {
++		mockMvc.perform(post(resetPath(12L)).header(HttpHeaders.AUTHORIZATION, bearer(callerId)))
++				.andExpect(status().isForbidden());
++
++		verifyNoInteractions(userRepository, passwordGenerator);
++		verify(adminUserService, never()).resetPassword(anyLong());
++	}
++
++	@Test
++	void resetPassword_whenNonAdminUsesMalformedId_returns403BeforeIdBinding() throws Exception {
++		mockMvc.perform(post(resetPath("abc")).header(HttpHeaders.AUTHORIZATION, bearer(4L)))
++				.andExpect(status().isForbidden());
++
++		verifyNoInteractions(userRepository, passwordGenerator);
++		verify(adminUserService, never()).resetPassword(anyLong());
++	}
++
++	@Test
++	void resetPassword_whenAdminCallerIsLocked_returns401() throws Exception {
++		users.get(1L).changeStatus(UserStatus.LOCKED);
++
++		assertRejectedAdmin();
++	}
++
++	@Test
++	void resetPassword_whenAdminCallerIsSoftDeleted_returns401() throws Exception {
++		users.get(1L).softDelete();
++
++		assertRejectedAdmin();
++	}
++
++	@Test
++	void resetPassword_whenAdminCallerNoLongerExists_returns401() throws Exception {
++		users.remove(1L);
++
++		assertRejectedAdmin();
++	}
++
++	@ParameterizedTest
++	@ValueSource(strings = {"abc", "1.5", "9223372036854775808", "-9223372036854775809"})
++	void resetPassword_whenIdCannotBindToLong_returns400WithExistingError(String id) throws Exception {
++		MvcResult result = mockMvc.perform(post(resetPath(id)).header(HttpHeaders.AUTHORIZATION, bearer(1L)))
++				.andReturn();
++		JsonNode body = objectMapper.readTree(result.getResponse().getContentAsString());
++
++		assertThat(result.getResponse().getStatus()).isEqualTo(400);
++		assertThat(body.path("error").asString().equals("Dữ liệu không hợp lệ.")).isTrue();
++		verify(adminUserService, never()).resetPassword(anyLong());
++		verifyNoInteractions(passwordGenerator);
++	}
++
++	@Test
++	void resetPassword_whenIdContainsWhitespace_returns400WithoutCallingReset() throws Exception {
++		String path = "/api/v1/admin/users/%20/reset-password";
++		mockMvc.perform(post(path).header(HttpHeaders.AUTHORIZATION, bearer(1L)))
++				.andExpect(status().isBadRequest());
++		verify(adminUserService, never()).resetPassword(anyLong());
++	}
++
++	@ParameterizedTest
++	@ValueSource(longs = {0L, -1L, Long.MIN_VALUE})
++	void resetPassword_whenIdIsNonpositive_returns404WithoutTargetLookup(long id) throws Exception {
++		assertNotFound(id);
++
++		verify(userRepository, never()).findById(id);
++		verify(passwordGenerator, never()).generate();
++	}
++
++	@Test
++	void resetPassword_whenLongMaxTargetDoesNotExist_returns404() throws Exception {
++		assertNotFound(Long.MAX_VALUE);
++		verify(userRepository).findById(Long.MAX_VALUE);
++	}
++
++	@Test
++	void resetPassword_whenTargetIsSoftDeleted_returns404() throws Exception {
++		users.get(12L).softDelete();
++
++		assertNotFound(12L);
++		verify(passwordGenerator, never()).generate();
++	}
++
++	@Test
++	void resetPassword_whenAdminResetsSelf_returns400() throws Exception {
++		MvcResult result = mockMvc.perform(post(resetPath(1L)).header(HttpHeaders.AUTHORIZATION, bearer(1L)))
++				.andReturn();
++		JsonNode body = objectMapper.readTree(result.getResponse().getContentAsString());
++
++		assertThat(result.getResponse().getStatus()).isEqualTo(400);
++		assertThat(body.path("error").asString().equals(
++				"Vui lòng sử dụng chức năng đổi mật khẩu của chính mình.")).isTrue();
++		verify(passwordGenerator, never()).generate();
++		verify(userRepository, never()).save(any(User.class));
++	}
++
++	@ParameterizedTest
++	@ValueSource(strings = {"GET", "PUT", "PATCH", "DELETE", "HEAD"})
++	void resetPassword_whenMethodIsNotPost_preservesRoutePolicyBehavior(String method) throws Exception {
++		mockMvc.perform(request(HttpMethod.valueOf(method), resetPath(12L))
++				.header(HttpHeaders.AUTHORIZATION, bearer(1L)))
++				.andExpect(status().isForbidden());
++
++		verify(adminUserService, never()).resetPassword(anyLong());
++		verify(passwordGenerator, never()).generate();
++	}
++
++	@Test
++	void resetPassword_whenBodyContainsPassword_ignoresBodyAndReturnsGeneratedPassword() throws Exception {
++		MvcResult result = mockMvc.perform(post(resetPath(12L))
++				.header(HttpHeaders.AUTHORIZATION, bearer(1L))
++				.contentType(MediaType.APPLICATION_JSON)
++				.content("{\"newPassword\":\"x\"}"))
++				.andReturn();
++
++		assertSuccessfulGeneratedResponse(result);
++	}
++
++	@Test
++	void resetPassword_whenContentTypeIsUnsupported_ignoresBodyAndReturnsGeneratedPassword() throws Exception {
++		MvcResult result = mockMvc.perform(post(resetPath(12L))
++				.header(HttpHeaders.AUTHORIZATION, bearer(1L))
++				.contentType(MediaType.parseMediaType("application/x-reset-password-test"))
++				.content("payload"))
++				.andReturn();
++
++		assertSuccessfulGeneratedResponse(result);
++	}
++
++	@Test
++	void resetPassword_whenAdminIsLockedAndIdIsMalformed_observesMvcBindingOrder() throws Exception {
++		users.get(1L).changeStatus(UserStatus.LOCKED);
++		MvcResult result = mockMvc.perform(post(resetPath("abc")).header(HttpHeaders.AUTHORIZATION, bearer(1L)))
++				.andReturn();
++
++		System.out.println("Observed locked-admin plus malformed ID response status: "
++				+ result.getResponse().getStatus());
++	}
++
++	private void assertSuccessfulGeneratedResponse(MvcResult result) throws Exception {
++		JsonNode body = objectMapper.readTree(result.getResponse().getContentAsString());
++		assertThat(result.getResponse().getStatus()).isEqualTo(200);
++		assertResponseBody(body);
++		assertThat(body.path("newPassword").asString().equals("x")).isFalse();
++	}
++
++	private void assertResponseBody(JsonNode body) {
++		Set<String> fields = body.properties().stream().map(field -> field.getKey())
++				.collect(java.util.stream.Collectors.toSet());
++		assertThat(body.isObject()).isTrue();
++		assertThat(fields.equals(EXPECTED_RESPONSE_FIELDS)).isTrue();
++		assertThat(body.size()).isEqualTo(2);
++		assertThat(body.path("message").asString().equals("Đặt lại mật khẩu thành công.")).isTrue();
++		assertThat(body.path("newPassword").asString().equals(GENERATED_PASSWORD)).isTrue();
++	}
++
++	private void assertUnauthorized(String token) throws Exception {
++		mockMvc.perform(post(resetPath(12L)).header(HttpHeaders.AUTHORIZATION, "Bearer " + token))
++				.andExpect(status().isUnauthorized());
++		verifyNoInteractions(userRepository, passwordGenerator);
++		verify(adminUserService, never()).resetPassword(anyLong());
++	}
++
++	private void assertRejectedAdmin() throws Exception {
++		mockMvc.perform(post(resetPath(12L)).header(HttpHeaders.AUTHORIZATION, bearer(1L)))
++				.andExpect(status().isUnauthorized());
++		verify(userRepository, never()).findById(12L);
++		verify(passwordGenerator, never()).generate();
++	}
++
++	private void assertNotFound(long id) throws Exception {
++		MvcResult result = mockMvc.perform(post(resetPath(id)).header(HttpHeaders.AUTHORIZATION, bearer(1L)))
++				.andReturn();
++		JsonNode body = objectMapper.readTree(result.getResponse().getContentAsString());
++		assertThat(result.getResponse().getStatus()).isEqualTo(404);
++		assertThat(body.path("error").asString().equals("Không tìm thấy người dùng.")).isTrue();
++		verify(passwordGenerator, never()).generate();
++	}
++
++	private String bearer(long userId) {
++		User user = users.get(userId);
++		UserRole role = user == null ? UserRole.ADMIN : user.role();
++		return "Bearer " + jwtTokenService.createAccessToken(userId, domainRole(role));
++	}
++
++	private String resetPath(long userId) {
++		return resetPath(Long.toString(userId));
++	}
++
++	private String resetPath(String id) {
++		return RESET_PATH.formatted(id);
++	}
++
++	private User user(long id, String fullName, String email, UserRole role, UserStatus status) {
++		return new User(id, fullName, email, null, null, "test-password-hash", role, status, false,
++				null, null, null, null);
++	}
++
++	private com.english_hub.core.modules.user.domain.model.UserRole domainRole(UserRole role) {
++		return com.english_hub.core.modules.user.domain.model.UserRole.valueOf(role.name());
++	}
++
++	@TestConfiguration(proxyBeanMethods = false)
++	@EnableWebSecurity
++	static class JsonConfiguration {
++
++		@Bean
++		FilterRegistrationBean<JwtAuthenticationFilter> jwtFilterRegistration(JwtAuthenticationFilter filter) {
++			FilterRegistrationBean<JwtAuthenticationFilter> registration = new FilterRegistrationBean<>(filter);
++			registration.setEnabled(false);
++			return registration;
++		}
++
++		@Bean
++		ObjectMapper objectMapper() {
++			return JsonMapper.builder().build();
++		}
++	}
++
++}
+diff --git a/docs/api/EnglishHub_API_docs_eng.md b/docs/api/EnglishHub_API_docs_eng.md
+index f3d2b88f..467fedb0 100644
+--- a/docs/api/EnglishHub_API_docs_eng.md
++++ b/docs/api/EnglishHub_API_docs_eng.md
+@@ -141,6 +141,71 @@ Read back the created user using `GET /api/v1/admin/users?q=<email>`; the return
+ 
+ ---
+ 
++### POST `/api/v1/admin/users/{id}/reset-password`
++Reset a user's password with a SecureRandom-generated password.
++
++**Authorization:** `ROLE_ADMIN` only. The route policy allows ADMIN and the service verifies that the caller is still an active Admin.
++
++**Path Params:** `id` (int64)
++
++**Request Body:** None. The server generates the new password; any supplied body is ignored and does not affect the result.
++
++**Response:** `200 OK` — `AdminResetPasswordResponse`.
++
++The response contains exactly two fields: `message` and `newPassword`.
++
++```json
++{
++  "message": "Đặt lại mật khẩu thành công.",
++  "newPassword": "<16 characters>"
++}
++```
++
++`newPassword` is returned once in this response. There is no endpoint to retrieve it later, and it is not sent by email. The 16-character password contains at least one uppercase letter, one lowercase letter, and one digit; it excludes ambiguous characters `I`, `O`, `i`, `l`, `o`, `0`, and `1`.
++
++**Response Headers:**
++
++| Name | Value |
++|------|-------|
++| `Cache-Control` | `no-store` |
++| `Pragma` | `no-cache` |
++| `Expires` | `0` |
++
++The password is BCrypt-hashed before storage. All unrevoked refresh tokens, including expired but unrevoked tokens, for the target are revoked in the same transaction; refreshing with an old token returns `401`. For an `ACTIVE` target, the new password can be used to log in immediately and the previous password is rejected. The target may be a Teacher, Student, or another Admin. A `LOCKED` target may be reset, but reset does not unlock the account; login with the new password still returns `403` while it remains locked.
++
++The audit event is written to the application log only after the transaction commits:
++
++```text
++event=ADMIN_PASSWORD_RESET adminId=<id> targetUserId=<id> occurredAt=<time> revokedRefreshTokens=<count>
++```
++
++The log does not contain the password. This endpoint does not write an Audit Trail database record or use a database Audit Trail table; the log is not a durable audit record.
++
++| Status | Description |
++|--------|-------------|
++| 400 | Admin cannot reset their own password; use `PATCH /api/v1/users/me/password`. Error: `{"error":"Vui lòng sử dụng chức năng đổi mật khẩu của chính mình."}` |
++| 400 | `id` cannot be converted to int64 (for example, text, decimal, or a value outside the `Long` range). Error: `{"error":"Dữ liệu không hợp lệ."}` |
++| 401 | Missing, invalid, or expired token; the Admin caller is locked or deleted |
++| 403 | The authenticated caller does not have the Admin role |
++| 404 | `id` is less than or equal to zero, or the target does not exist or is soft-deleted. Error: `{"error":"Không tìm thấy người dùng."}` |
++
++Error responses use the shape `{ "error": "<message>" }` unless a known limitation below states otherwise.
++
++**Known Limitations:**
++
++1. An unexpired access token belonging to the target is not blacklisted by reset and can remain usable until it expires.
++2. A login or refresh operation already running when reset begins may still complete. Login may create a session; an in-flight refresh may still issue an access token. These concurrent cases have not been tested.
++3. JDBC commit failures have not been tested separately.
++4. The endpoint is not idempotent. Retrying after a lost response performs another reset, and the password from the earlier response no longer works.
++5. If two Admins reset the same target concurrently, the last transaction to commit determines the final password. No row lock is used.
++6. In MockMvc, an ID containing only whitespace (`%20`) is rejected by Spring Security's default `StrictHttpFirewall` with `400` and an empty body, before MVC exception handling; it has no JSON error body.
++7. In MockMvc, a locked Admin caller with a malformed ID was observed to receive `400` before `401` because MVC binds the ID before calling the service.
++8. GET, PUT, PATCH, DELETE, and HEAD on this path were observed to return `403` through the route allowlist, not `405`.
++
++**FE-92 Integration Note:** Replace the empty update call `PUT /api/v1/admin/users/{id}` with this POST endpoint and display the server-generated `newPassword`. A form for entering the new password is no longer meaningful.
++
++---
++
+ ### PUT `/api/v1/admin/users/{id}`
+ Update a user's information by ID.
+ 
+@@ -1263,6 +1328,14 @@ Retrieve learning progress, skill breakdown (Listening, Speaking, Reading, Writi
+ 
+ ---
+ 
++#### `AdminResetPasswordResponse`
++| Field | Type | Description |
++|-------|------|-------------|
++| `message` | string | Confirmation message |
++| `newPassword` | string | One-time server-generated password; shown only in the reset response |
++
++---
++
+ #### `ClassSummaryResponse`
+ | Field | Type | Description |
+ |-------|------|-------------|
+diff --git a/docs/api/api-contract.md b/docs/api/api-contract.md
+index 7f9a9523..9cdb2e7a 100644
+--- a/docs/api/api-contract.md
++++ b/docs/api/api-contract.md
+@@ -33,7 +33,8 @@ commit. Các ví dụ là dữ liệu minh hoạ, không phải response thu đ
+   `401`. Caller không đủ quyền: `403`.
+ - Response thành công **không dùng một envelope chung**: GET detail trả object
+   trực tiếp; GET list trả `{ data, pagination }`; mutation trả `{ message }`,
+-  riêng create trả `{ message, user }`.
++  riêng create trả `{ message, user }` và Admin reset mật khẩu trả
++  `{ message, newPassword }`.
+ - Lỗi dùng `{ "error": "Thông báo lỗi" }`. FE đọc `error`, không đọc
+   `message` như response thành công.
+ - Role: `ADMIN | TEACHER | STUDENT`. Status: `ACTIVE | LOCKED`.
+@@ -55,6 +56,7 @@ Các path dưới đây đã bao gồm prefix `/api/v1`.
+ | GET | `/api/v1/admin/users/{id}` | 200 | `UserProfile` trực tiếp |
+ | POST | `/api/v1/admin/users` | 201 | `{ message, user: { id, email, role } }` |
+ | PUT | `/api/v1/admin/users/{id}` | 200 | `{ message }` |
++| POST | `/api/v1/admin/users/{id}/reset-password` | 200 | `{ message, newPassword }` |
+ | DELETE | `/api/v1/admin/users/{id}` | 200 | `{ message }` |
+ | PATCH | `/api/v1/admin/users/{id}/status` | 200 | `{ message }` |
+ 
+@@ -67,6 +69,7 @@ ghi trong tài liệu bàn giao.
+ type UserRole = 'ADMIN' | 'TEACHER' | 'STUDENT';
+ type UserStatus = 'ACTIVE' | 'LOCKED';
+ type MessageResponse = { message: string };
++type AdminResetPasswordResponse = { message: string; newPassword: string };
+ type UserSummary = {
+   id: number;
+   fullName: string;
+@@ -213,10 +216,78 @@ Mật khẩu mới áp dụng cùng policy với create. Sai mật khẩu hiện
+ thiếu field hoặc mật khẩu mới không hợp lệ trả `400`. Thành công trả
+ `{ "message": "Đổi mật khẩu thành công." }`.
+ 
+-**Không có API admin reset mật khẩu target trong User controller hiện tại.**
+-Gửi `PUT /admin/users/{id}` với `{}` hoặc `password` không reset mật khẩu.
++### Admin đặt lại mật khẩu người dùng
++
++`POST /api/v1/admin/users/{id}/reset-password` đặt lại mật khẩu target. Route
++được giới hạn cho `ROLE_ADMIN` ở `ApiRoutePolicy`; service tiếp tục gọi
++`requireAdmin()` để xác nhận caller còn hoạt động. Không có request body và
++client không gửi mật khẩu mới. Body thừa bị bỏ qua, không ảnh hưởng kết quả.
++
++Backend tự sinh mật khẩu ngẫu nhiên dài 16 ký tự: có chữ hoa, chữ thường và số;
++không dùng `I`, `O`, `i`, `l`, `o`, `0`, `1`. Mật khẩu rõ chỉ được trả trong
++response reset lần đó; trường `newPassword` chỉ xuất hiện một lần, không có API
++đọc lại và không gửi email.
++
++```json
++{
++  "message": "Đặt lại mật khẩu thành công.",
++  "newPassword": "<16 ký tự>"
++}
++```
++
++Response `200` có đúng hai field: `message` và `newPassword`.
++
++Response `200` có các header `Cache-Control: no-store`, `Pragma: no-cache` và
++`Expires: 0`. BE hash mật khẩu bằng BCrypt trước khi lưu. Sau khi reset, mọi
++refresh token chưa bị revoke của target bị thu hồi trong cùng transaction;
++dùng refresh token cũ trả `401`. Với target `ACTIVE`, mật khẩu mới đăng nhập
++được ngay và mật khẩu cũ bị từ chối. Có thể reset cho Teacher, Student, Admin
++khác và tài khoản `LOCKED`; reset không mở khoá tài khoản. Target `LOCKED` vẫn
++bị từ chối đăng nhập với `403`.
++
++Sự kiện audit chỉ được ghi vào application log sau khi transaction commit:
++
++```text
++event=ADMIN_PASSWORD_RESET adminId=<id> targetUserId=<id> occurredAt=<time> revokedRefreshTokens=<count>
++```
++
++Log không chứa mật khẩu. Endpoint không ghi bản ghi vào bảng Audit Trail trong
++database; đây là log ứng dụng, không phải audit record bền vững trong DB.
++
++| HTTP | Trường hợp | Lỗi |
++| --- | --- | --- |
++| 400 | Admin tự reset; dùng `PATCH /api/v1/users/me/password` để đổi mật khẩu của chính mình | `{"error":"Vui lòng sử dụng chức năng đổi mật khẩu của chính mình."}` |
++| 400 | ID không parse được thành `long` (chữ, số thập phân hoặc vượt giới hạn `Long`) | `{"error":"Dữ liệu không hợp lệ."}` |
++| 401 | Thiếu/sai/hết hạn token; caller Admin bị khoá hoặc đã bị xoá | `{"error":"..."}` |
++| 403 | Caller không có role Admin | `{"error":"..."}` |
++| 404 | ID không dương, target không tồn tại hoặc đã soft-delete | `{"error":"Không tìm thấy người dùng."}` |
++
++### Giới hạn đã biết
++
++1. Access token còn hạn của target không bị blacklist trong lúc reset và vẫn có
++   thể dùng đến khi hết hạn.
++2. Login đang chạy khi reset bắt đầu có thể vẫn hoàn tất và tạo phiên mới;
++   refresh đang chạy có thể vẫn hoàn tất và cấp access token. Các trường hợp
++   đồng thời này chưa được kiểm thử riêng.
++3. Lỗi xảy ra ở mức JDBC commit chưa được kiểm thử riêng.
++4. Endpoint không idempotent. Retry sau khi mất response tạo một lần reset mới;
++   mật khẩu trong response trước không còn dùng được.
++5. Hai Admin reset cùng target đồng thời: lần commit sau quyết định mật khẩu
++   cuối cùng; code không khóa dòng target.
++6. Trong MockMvc, ID chỉ gồm khoảng trắng (`%20`) bị Spring Security
++   `StrictHttpFirewall` từ chối trước MVC với `400` và body rỗng, không có JSON lỗi.
++7. Trong MockMvc, caller Admin bị khoá kèm ID sai kiểu đã được quan sát nhận
++   `400` trước `401` vì MVC bind ID trước khi gọi service.
++8. Các method GET/PUT/PATCH/DELETE/HEAD trên path này được quan sát trả `403`
++   theo allowlist, không phải `405`.
++
++**Tích hợp FE-92:** thay lời gọi update rỗng
++`PUT /api/v1/admin/users/{id}` bằng POST endpoint này và hiển thị
++`newPassword` backend trả về. Form nhập mật khẩu không còn ý nghĩa vì backend
++tự sinh mật khẩu.
++
+ Luồng tự khôi phục bằng OTP thuộc Auth; xem tài liệu Auth và yêu cầu token/OTP
+-của luồng đó, không dùng thay thế ngầm cho quyền admin reset.
++của luồng đó. Không dùng luồng OTP thay cho quyền Admin reset mật khẩu.
+ 
+ ## Khoá, mở khoá và xoá
+ 
+@@ -261,9 +332,13 @@ Ví dụ `400` khi update rỗng:
+ 
+ - BE routes, body và response: [UserController](../../backend/src/main/java/com/english_hub/core/modules/user/presentation/rest/UserController.java),
+   [AdminUserController](../../backend/src/main/java/com/english_hub/core/modules/user/presentation/rest/AdminUserController.java),
++  [ApiRoutePolicy](../../backend/src/main/java/com/english_hub/core/infrastructure/security/ApiRoutePolicy.java),
+   [DTOs](../../backend/src/main/java/com/english_hub/core/modules/user/presentation/rest/dto/).
+-- Validation và mutation: [UserProfileService](../../backend/src/main/java/com/english_hub/core/modules/user/application/service/UserProfileService.java),
+-  [AdminUserService](../../backend/src/main/java/com/english_hub/core/modules/user/application/service/AdminUserService.java).
++- Validation, password reset và audit log: [UserProfileService](../../backend/src/main/java/com/english_hub/core/modules/user/application/service/UserProfileService.java),
++  [AdminUserService](../../backend/src/main/java/com/english_hub/core/modules/user/application/service/AdminUserService.java),
++  [SecureRandomPasswordGenerator](../../backend/src/main/java/com/english_hub/core/modules/user/infrastructure/security/SecureRandomPasswordGenerator.java),
++  [AdminUserPasswordResetListener](../../backend/src/main/java/com/english_hub/core/modules/auth/application/event/AdminUserPasswordResetListener.java),
++  [AuthService](../../backend/src/main/java/com/english_hub/core/modules/auth/application/service/AuthService.java).
+ - FE hiện tại: [user.service.ts](../../frontend/src/api/services/user.service.ts),
+   [useStudentDetails.ts](../../frontend/src/hooks/useStudentDetails.ts),
+   [Accounts.tsx](../../frontend/src/pages/Accounts.tsx).
+diff --git a/docs/api/api_overview_v3.md b/docs/api/api_overview_v3.md
+index b21e3616..39269333 100644
+--- a/docs/api/api_overview_v3.md
++++ b/docs/api/api_overview_v3.md
+@@ -2,7 +2,7 @@
+ 
+ *Bản V3 = áp dụng schema V6 (V4 → V5 → V6) lên api_overview_v2. Chi tiết các thay đổi xem Changelog bên dưới. Vẫn chỉ ở mức sương sương: method + endpoint + mục đích, chưa thiết kế request/response chi tiết.*
+ 
+-**Tổng: 63 endpoint** (V3 ban đầu có 62 sau khi bỏ PATCH class_members; bổ sung GET /admin/users/{id} cho FE-71).
++**Tổng: 64 endpoint** (V3 ban đầu có 62 sau khi bỏ PATCH class_members; bổ sung GET /admin/users/{id} cho FE-71 và POST /admin/users/{id}/reset-password cho BE-78).
+ 
+ ---
+ 
+@@ -45,7 +45,7 @@
+ 
+ ---
+ 
+-## CỤM 2 — User (9 endpoint)
++## CỤM 2 — User (10 endpoint)
+ 
+ | # | Method + Endpoint | Mục đích |
+ |---|---|---|
+@@ -58,6 +58,7 @@
+ | 10 | DELETE /admin/users/{id} | Admin xoá (hoặc soft-delete) user |
+ | 11 | PATCH /admin/users/{id}/status | Admin khoá/mở khoá tài khoản |
+ | 11a | GET /admin/users/{id} | Admin xem chi tiết user theo ID (FE-71) |
++| 11b | POST /admin/users/{id}/reset-password | Admin đặt lại mật khẩu bằng mật khẩu ngẫu nhiên do server sinh (BE-78) |
+ 
+ ---
+ 

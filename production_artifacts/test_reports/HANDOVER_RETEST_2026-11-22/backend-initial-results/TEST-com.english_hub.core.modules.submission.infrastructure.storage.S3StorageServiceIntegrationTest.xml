@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.submission.infrastructure.storage.S3StorageServiceIntegrationTest" tests="2" skipped="2" failures="0" errors="0" timestamp="2026-11-22T10:41:35.622Z" hostname="TUS" time="0.0">
+  <properties/>
+  <testcase name="objectExists_returnsFalse_forMissingKey()" classname="com.english_hub.core.modules.submission.infrastructure.storage.S3StorageServiceIntegrationTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="presignedPutUrl_hasExpectedShape_andAllowsDirectUpload()" classname="com.english_hub.core.modules.submission.infrastructure.storage.S3StorageServiceIntegrationTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,143 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Suite 11 — Classes — 2026-09-26</title><style>body{font:16px/1.65 Segoe UI,Arial;max-width:1240px;margin:32px auto;padding:0 22px;color:#172b4d}a{color:#0758a6}table{width:100%;border-collapse:collapse}td,th{padding:10px;border:1px solid #d5dfe9;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#edf3fa}.note{padding:16px;background:#fff3d6}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f6f8;padding:14px}details{margin:14px 0}nav a{margin-right:18px}input{padding:10px;width:80%;margin:18px 0}code{overflow-wrap:anywhere}</style><body><h1>Suite 11 — Classes — 2026-09-26</h1><p><a href="../../index.html">← Tất cả suite</a> · <a href="original-reader.html">Đọc report gốc đã che thông tin</a> · <a href="cases.csv">Các ca từ export lịch sử</a> · <a href="summary.json">Metadata/nguồn</a></p><p class="note">HTML gốc có 11 assertion FAIL; export có 11 ca FAIL. Gồm quy tắc tên trùng cần xác nhận (#71), chưa mặc nhiên là 11 bug hợp lệ.</p><p><a href="https://trello.com/1/cards/6aaaa21332a2beb17423cd7c/attachments/6ab7f587e5d5621100443968/download/Bao_Cao_Classes_API.html">Tệp đính kèm gốc Trello</a> · <a href="https://trello.com/c/KPTFiWfx">[QA-11] API Classes test case</a></p><p>SHA-256: <code>572e5b1468af0d3d0ed070f28f7e7d251d73e859bf401d7a4ee1c8877c01db19</code>. Khớp hoàn toàn hash nguồn đã ghi trong TSR 08/10. Đây là report cũ thu hồi ngày 17/11, không phải chạy mới.</p><h2>Kết quả theo đúng đơn vị</h2><pre>{
+  &quot;Assessment cases from export&quot;: {
+    &quot;Failed&quot;: 11,
+    &quot;Passed&quot;: 49
+  },
+  &quot;Support from export&quot;: {
+    &quot;Passed&quot;: 8
+  },
+  &quot;Newman requests/assertions&quot;: {
+    &quot;Requests&quot;: {
+      &quot;total&quot;: 135,
+      &quot;failed&quot;: 0
+    },
+    &quot;Prerequest Scripts&quot;: {
+      &quot;total&quot;: 68,
+      &quot;failed&quot;: 0
+    },
+    &quot;Test Scripts&quot;: {
+      &quot;total&quot;: 68,
+      &quot;failed&quot;: 0
+    },
+    &quot;Assertions&quot;: {
+      &quot;total&quot;: 68,
+      &quot;failed&quot;: 11
+    },
+    &quot;Skipped Tests&quot;: {
+      &quot;total&quot;: 0,
+      &quot;failed&quot;: null
+    }
+  }
+}</pre><h2>Phiên bản được kiểm thử</h2><p>Build ứng dụng: <b>chưa xác minh</b>. HEAD local ứng viên: <code>c66ebe2f82e4a09d2d50bdede0b12186f07efb0a</code>. Không dùng commit sửa lỗi hoặc ngày commit làm bằng chứng build của lần test.</p><h2>Assertion FAIL trong report gốc</h2><pre>Go To Top
+Expand All Failed Tests
+Showing 11 Failures
+Iteration 1 - AssertionError - 02 - UC13 - EAM-1278 | Học viên không phải thành viên xem chi tiết lớp
+Failed Test:
+HTTP 403
+Assertion Error Message
+expected response to have status code 403 but got 200
+Iteration 1 - AssertionError - 02 - UC14 - EAM-1284 | Từ chối name 151 ký tự
+Failed Test:
+HTTP 400
+Assertion Error Message
+expected response to have status code 400 but got 201
+Iteration 1 - AssertionError - 02 - UC14 - EAM-1286 | Từ chối tên lớp trùng (cần xác nhận rule)
+Failed Test:
+HTTP 400
+Assertion Error Message
+expected response to have status code 400 but got 201
+Iteration 1 - AssertionError - 02 - UC14 - EAM-1287 | Giáo viên không được tạo lớp
+Failed Test:
+HTTP 403
+Assertion Error Message
+expected response to have status code 403 but got 201
+Iteration 1 - AssertionError - 02 - UC14 - EAM-1288 | Học viên không được tạo lớp
+Failed Test:
+HTTP 403
+Assertion Error Message
+expected response to have status code 403 but got 201
+Iteration 1 - AssertionError - 02 - UC15 - EAM-1297 | Giáo viên không được update lớp
+Failed Test:
+HTTP 403
+Assertion Error Message
+expected response to have status code 403 but got 200
+Iteration 1 - AssertionError - 02 - UC16 - EAM-1303 | Giáo viên không được xóa lớp
+Failed Test:
+HTTP 403
+Assertion Error Message
+expected response to have status code 403 but got 409
+Iteration 1 - AssertionError - 02 - UC17 - EAM-1306 | Học viên không phải thành viên xem thành viên lớp
+Failed Test:
+HTTP 403
+Assertion Error Message
+expected response to have status code 403 but got 200
+Iteration 1 - AssertionError - 02 - UC18 - EAM-1313 | Giáo viên không được thêm thành viên
+Failed Test:
+HTTP 403
+Assertion Error Message
+expected response to have status code 403 but got 201
+Iteration 1 - AssertionError - 02 - UC19 - EAM-1316 | Xóa thành viên thuộc lớp khác
+Failed Test:
+HTTP 404
+Assertion Error Message
+expected response to have status code 404 but got 200
+Iteration 1 - AssertionError - 02 - UC19 - EAM-1318 | Giáo viên không được xóa thành viên
+Failed Test:
+HTTP 403
+Assertion Error Message
+expected response to have status code 403 but got 200</pre><h2>Issue và lịch sử retest</h2><details><summary>#62: [API CLASSE]: EAM-1303 - Sai HTTP Status Code khi giáo viên xóa lớp (Expect 403, Get 409)</summary><p><a href="https://github.com/hotung9108/EnglishHub/issues/62">Issue gốc</a> · trạng thái snapshot hiện tại CLOSED; không dùng thay trạng thái tại lần test.</p><pre>[
+  {
+    &quot;url&quot;: &quot;https://github.com/hotung9108/EnglishHub/issues/62#issuecomment-6169744570&quot;,
+    &quot;text&quot;: &quot;Retest issue #62 trên staging ngày 13/10/2026: **PASS**.\n\n- Giáo viên xóa lớp đang có thành viên → HTTP 403, đúng kỳ vọng.\n- Kiểm tra lại: lớp vẫn tồn tại.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438198/BANG-CHUNG.html)&quot;
+  }
+]</pre></details><details><summary>#63: [Bug API] EAM-1306: Sai phân quyền, học viên ngoài lớp vẫn xem được danh sách thành viên (Expect 403, Got 200)</summary><p><a href="https://github.com/hotung9108/EnglishHub/issues/63">Issue gốc</a> · trạng thái snapshot hiện tại CLOSED; không dùng thay trạng thái tại lần test.</p><pre>[
+  {
+    &quot;url&quot;: &quot;https://github.com/hotung9108/EnglishHub/issues/63#issuecomment-6169757742&quot;,
+    &quot;text&quot;: &quot;Retest issue #63 trên staging ngày 13/10/2026: **PASS**.\n\n- Học viên không thuộc lớp đọc danh sách thành viên → HTTP 403, đúng kỳ vọng.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438223/BANG-CHUNG.html)\n&quot;
+  }
+]</pre></details><details><summary>#64: [Bug API] EAM-1313: Sai phân quyền, giáo viên thêm được thành viên vào lớp (Expect 403, Got 201)</summary><p><a href="https://github.com/hotung9108/EnglishHub/issues/64">Issue gốc</a> · trạng thái snapshot hiện tại CLOSED; không dùng thay trạng thái tại lần test.</p><pre>[
+  {
+    &quot;url&quot;: &quot;https://github.com/hotung9108/EnglishHub/issues/64#issuecomment-6169767944&quot;,
+    &quot;text&quot;: &quot;Retest issue #64 trên staging ngày 13/10/2026: **PASS**.\n\n- Giáo viên thêm học viên vào lớp → HTTP 403, đúng kỳ vọng.\n- Kiểm tra lại: thành viên không được thêm vào lớp.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438248/BANG-CHUNG.html)&quot;
+  }
+]</pre></details><details><summary>#65: [Bug API] EAM-1316: Xóa thành viên không thuộc lớp trả về 200 thay vì 404 (Expect 404, Got 200)</summary><p><a href="https://github.com/hotung9108/EnglishHub/issues/65">Issue gốc</a> · trạng thái snapshot hiện tại CLOSED; không dùng thay trạng thái tại lần test.</p><pre>[
+  {
+    &quot;url&quot;: &quot;https://github.com/hotung9108/EnglishHub/issues/65#issuecomment-6169776704&quot;,
+    &quot;text&quot;: &quot;Retest issue #65 trên staging ngày 13/10/2026: **PASS**.\n\n- Admin xóa thành viên bằng đường dẫn của một lớp khác → HTTP 404, đúng kỳ vọng.\n- Kiểm tra lại: thành viên ở lớp gốc vẫn còn.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438265/BANG-CHUNG.html)&quot;
+  }
+]</pre></details><details><summary>#66: [Bug API] EAM-1318: Sai phân quyền, giáo viên xóa được thành viên khỏi lớp (Expect 403, Got 200)</summary><p><a href="https://github.com/hotung9108/EnglishHub/issues/66">Issue gốc</a> · trạng thái snapshot hiện tại CLOSED; không dùng thay trạng thái tại lần test.</p><pre>[
+  {
+    &quot;url&quot;: &quot;https://github.com/hotung9108/EnglishHub/issues/66#issuecomment-6169785001&quot;,
+    &quot;text&quot;: &quot;Retest issue #66 trên staging ngày 13/10/2026: **PASS**.\n\n- Giáo viên xóa thành viên khỏi lớp → HTTP 403, đúng kỳ vọng.\n- Kiểm tra lại: thành viên vẫn còn trong lớp.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438292/BANG-CHUNG.html)&quot;
+  }
+]</pre></details><details><summary>#67: [Bug API] EAM-1278: Sai phân quyền, học viên ngoài lớp xem được chi tiết lớp (Expect 403/404, Got 200)</summary><p><a href="https://github.com/hotung9108/EnglishHub/issues/67">Issue gốc</a> · trạng thái snapshot hiện tại CLOSED; không dùng thay trạng thái tại lần test.</p><pre>[
+  {
+    &quot;url&quot;: &quot;https://github.com/hotung9108/EnglishHub/issues/67#issuecomment-6169798486&quot;,
+    &quot;text&quot;: &quot;Retest issue #67 trên staging ngày 13/10/2026: **PASS**.\n\n- Học viên không thuộc lớp đọc chi tiết lớp → HTTP 403, đáp ứng kỳ vọng 403/404.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438321/BANG-CHUNG.html)&quot;
+  }
+]</pre></details><details><summary>#68: [Bug API] EAM-1284: Thiếu validate độ dài tên lớp, cho phép tạo lớp 151 ký tự (Expect 400, Got 201)</summary><p><a href="https://github.com/hotung9108/EnglishHub/issues/68">Issue gốc</a> · trạng thái snapshot hiện tại CLOSED; không dùng thay trạng thái tại lần test.</p><pre>[
+  {
+    &quot;url&quot;: &quot;https://github.com/hotung9108/EnglishHub/issues/68#issuecomment-6169808300&quot;,
+    &quot;text&quot;: &quot;Retest issue #68 trên staging ngày 13/10/2026: **PASS**.\n\n- Admin tạo lớp với tên dài 151 ký tự → HTTP 400, đúng kỳ vọng.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438337/BANG-CHUNG.html)&quot;
+  }
+]</pre></details><details><summary>#69: [Bug API] EAM-1287: Sai phân quyền, giáo viên tạo được lớp học (Expect 403, Got 201)</summary><p><a href="https://github.com/hotung9108/EnglishHub/issues/69">Issue gốc</a> · trạng thái snapshot hiện tại CLOSED; không dùng thay trạng thái tại lần test.</p><pre>[
+  {
+    &quot;url&quot;: &quot;https://github.com/hotung9108/EnglishHub/issues/69#issuecomment-6169817882&quot;,
+    &quot;text&quot;: &quot;Retest issue #69 trên staging ngày 13/10/2026: **PASS**.\n\n- Giáo viên tạo lớp với payload hợp lệ → HTTP 403, đúng kỳ vọng.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438363/BANG-CHUNG.html)&quot;
+  }
+]</pre></details><details><summary>#70: [Bug API] EAM-1288: Sai phân quyền, học viên tạo được lớp học (Expect 403, Got 201)</summary><p><a href="https://github.com/hotung9108/EnglishHub/issues/70">Issue gốc</a> · trạng thái snapshot hiện tại CLOSED; không dùng thay trạng thái tại lần test.</p><pre>[
+  {
+    &quot;url&quot;: &quot;https://github.com/hotung9108/EnglishHub/issues/70#issuecomment-6169826578&quot;,
+    &quot;text&quot;: &quot;Retest issue #70 trên staging ngày 13/10/2026: **PASS**.\n\n- Học viên tạo lớp với payload hợp lệ → HTTP 403, đúng kỳ vọng.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438389/BANG-CHUNG.html)&quot;
+  }
+]</pre></details><details><summary>#71: [Bug API] EAM-1286: Thiếu validate tên lớp trùng lặp, cho phép tạo lớp mới (Expect 400, Got 201)</summary><p><a href="https://github.com/hotung9108/EnglishHub/issues/71">Issue gốc</a> · trạng thái snapshot hiện tại CLOSED; không dùng thay trạng thái tại lần test.</p><pre>[
+  {
+    &quot;url&quot;: &quot;https://github.com/hotung9108/EnglishHub/issues/71#issuecomment-6169838688&quot;,
+    &quot;text&quot;: &quot;Retest issue #71 trên staging ngày 13/10/2026: **PASS**.\n\n- Admin tạo lớp trùng tên với lớp QA đã tồn tại → HTTP 400, đúng kỳ vọng.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438421/BANG-CHUNG.html)&quot;
+  }
+]</pre></details><details><summary>#72: [Bug API] EAM-1297: Sai phân quyền, giáo viên cập nhật được thông tin lớp học (Expect 403, Got 200)</summary><p><a href="https://github.com/hotung9108/EnglishHub/issues/72">Issue gốc</a> · trạng thái snapshot hiện tại CLOSED; không dùng thay trạng thái tại lần test.</p><pre>[
+  {
+    &quot;url&quot;: &quot;https://github.com/hotung9108/EnglishHub/issues/72#issuecomment-6169847373&quot;,
+    &quot;text&quot;: &quot;Retest issue #72 trên staging ngày 13/10/2026: **PASS**.\n\n- Giáo viên sửa thông tin lớp → HTTP 403, đúng kỳ vọng.\n- Kiểm tra lại: description của lớp không thay đổi.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438436/BANG-CHUNG.html)&quot;
+  }
+]</pre></details><h2>Nếu cần chạy lại suite này</h2><p>Ưu tiên dùng report gốc vừa thu hồi làm minh chứng. Chỉ chạy lại như một đợt mới khi xác định đúng application build, collection, cấu hình và fixture. Khi thiếu build gốc, đánh dấu chưa đủ điều kiện chạy đúng phiên bản; không lấy kết quả probe riêng thay cho toàn suite.</p></body></html>

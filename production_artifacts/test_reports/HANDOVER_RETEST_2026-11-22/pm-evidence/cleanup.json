@@ -1,0 +1,941 @@
+{
+  "at": "2026-11-22T11:16:49.290Z",
+  "errors": [],
+  "resources": [
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-teacher-877a6c0c3c@example.invalid",
+      "fullName": "Selenium teacher ihhagcacdc",
+      "role": "TEACHER",
+      "state": "DELETED",
+      "id": 4901
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-student-dd07627a62@example.invalid",
+      "fullName": "Selenium student ddahgchagc",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4902
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-outsider-ea9eb7a6dd@example.invalid",
+      "fullName": "Selenium outsider eajebhagdd",
+      "role": "TEACHER",
+      "state": "DELETED",
+      "id": 4903
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-other-9d223e7707@example.invalid",
+      "fullName": "Selenium other jdccdehhah",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4905
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-locked-f083f6bfec@example.invalid",
+      "fullName": "Selenium locked faidfgbfec",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4906
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-profile-f14dc7faba@example.invalid",
+      "fullName": "Selenium profile fbedchfaba",
+      "role": "ADMIN",
+      "state": "DELETED",
+      "id": 4907
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-empty-81575f08af@example.invalid",
+      "fullName": "Selenium empty ibfhffaiaf",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4908
+    },
+    {
+      "type": "class",
+      "name": "SEL1795345985349697688-Main-a74339",
+      "teacherId": 4901,
+      "state": "ARCHIVED",
+      "id": 561,
+      "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+    },
+    {
+      "type": "class",
+      "name": "SEL1795345985349697688-Foreign-701af4",
+      "teacherId": 4903,
+      "state": "DELETED",
+      "id": 562
+    },
+    {
+      "type": "member",
+      "id": 2373,
+      "classId": 561,
+      "studentId": 4902,
+      "state": "DELETED"
+    },
+    {
+      "type": "member",
+      "id": 2374,
+      "classId": 561,
+      "studentId": 4905,
+      "state": "DELETED"
+    },
+    {
+      "type": "member",
+      "id": 2375,
+      "classId": 562,
+      "studentId": 4905,
+      "state": "DELETED"
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-uiadmin-dd31cd488c@example.invalid",
+      "fullName": "Selenium UiAdmin dddbcdeiic",
+      "role": "ADMIN",
+      "state": "DELETED",
+      "id": 4909
+    },
+    {
+      "type": "class",
+      "name": "SEL1795345985349697688-UIClass-1795345995266",
+      "teacherId": 4901,
+      "state": "DELETED",
+      "id": 563
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-beyond100target-111541a3fe@example.invalid",
+      "fullName": "Selenium BeyondTarget bbbfebadfe",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4910
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller0-b6ce317168@example.invalid",
+      "fullName": "Selenium PaginationFiller bgcedbhbgi",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4911
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller1-904a752acd@example.invalid",
+      "fullName": "Selenium PaginationFiller jaeahfcacd",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4912
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller2-4f3a8a35d4@example.invalid",
+      "fullName": "Selenium PaginationFiller efdaiadfde",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4913
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller3-a77e8f086c@example.invalid",
+      "fullName": "Selenium PaginationFiller ahheifaigc",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4914
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller4-740edebf31@example.invalid",
+      "fullName": "Selenium PaginationFiller heaedebfdb",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4915
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller5-a5cc37ffb8@example.invalid",
+      "fullName": "Selenium PaginationFiller afccdhffbi",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4916
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller6-bdde58a5ef@example.invalid",
+      "fullName": "Selenium PaginationFiller bddefiafef",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4917
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller7-d5a9440b93@example.invalid",
+      "fullName": "Selenium PaginationFiller dfajeeabjd",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4918
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller8-82355f186a@example.invalid",
+      "fullName": "Selenium PaginationFiller icdfffbiga",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4919
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller9-77618fe2d9@example.invalid",
+      "fullName": "Selenium PaginationFiller hhgbifecdj",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4920
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller10-8b8fd24802@example.invalid",
+      "fullName": "Selenium PaginationFiller ibifdceiac",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4921
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller11-c13af91ece@example.invalid",
+      "fullName": "Selenium PaginationFiller cbdafjbece",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4922
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller12-0493c3b56a@example.invalid",
+      "fullName": "Selenium PaginationFiller aejdcdbfga",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4923
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller13-4dee5719cf@example.invalid",
+      "fullName": "Selenium PaginationFiller edeefhbjcf",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4924
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller14-478c47fd2c@example.invalid",
+      "fullName": "Selenium PaginationFiller ehicehfdcc",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4925
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller15-5a84f1aeca@example.invalid",
+      "fullName": "Selenium PaginationFiller faiefbaeca",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4926
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller16-6a11f1cd6c@example.invalid",
+      "fullName": "Selenium PaginationFiller gabbfbcdgc",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4927
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller17-728cd04304@example.invalid",
+      "fullName": "Selenium PaginationFiller hcicdaedae",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4928
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller18-890e81772d@example.invalid",
+      "fullName": "Selenium PaginationFiller ijaeibhhcd",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4929
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller19-e751076a06@example.invalid",
+      "fullName": "Selenium PaginationFiller ehfbahgaag",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4930
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller20-46b441d9c1@example.invalid",
+      "fullName": "Selenium PaginationFiller egbeebdjcb",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4931
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller21-26012f56db@example.invalid",
+      "fullName": "Selenium PaginationFiller cgabcffgdb",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4932
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller22-8ae2a234e2@example.invalid",
+      "fullName": "Selenium PaginationFiller iaecacdeec",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4933
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller23-b227324871@example.invalid",
+      "fullName": "Selenium PaginationFiller bcchdceihb",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4934
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller24-4a80e04c46@example.invalid",
+      "fullName": "Selenium PaginationFiller eaiaeaeceg",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4935
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller25-5bc70a9828@example.invalid",
+      "fullName": "Selenium PaginationFiller fbchaajici",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4936
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller26-735680d692@example.invalid",
+      "fullName": "Selenium PaginationFiller hdfgiadgjc",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4937
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller27-297dd7410f@example.invalid",
+      "fullName": "Selenium PaginationFiller cjhddhebaf",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4938
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller28-ecdb7a96ac@example.invalid",
+      "fullName": "Selenium PaginationFiller ecdbhajgac",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4939
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller29-13fc2e5b38@example.invalid",
+      "fullName": "Selenium PaginationFiller bdfccefbdi",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4940
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller30-0ecd941eb9@example.invalid",
+      "fullName": "Selenium PaginationFiller aecdjebebj",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4941
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller31-45905fc237@example.invalid",
+      "fullName": "Selenium PaginationFiller efjaffccdh",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4942
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller32-7fbe6f1a18@example.invalid",
+      "fullName": "Selenium PaginationFiller hfbegfbabi",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4943
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller33-e5f4bf7b3c@example.invalid",
+      "fullName": "Selenium PaginationFiller effebfhbdc",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4944
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller34-7f2aba0583@example.invalid",
+      "fullName": "Selenium PaginationFiller hfcabaafid",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4945
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller35-4b665db25c@example.invalid",
+      "fullName": "Selenium PaginationFiller ebggfdbcfc",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4946
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller36-6dcfdc3a18@example.invalid",
+      "fullName": "Selenium PaginationFiller gdcfdcdabi",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4947
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller37-21d31d5126@example.invalid",
+      "fullName": "Selenium PaginationFiller cbddbdfbcg",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4948
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller38-a6fcdf257c@example.invalid",
+      "fullName": "Selenium PaginationFiller agfcdfcfhc",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4949
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller39-c2aa2e00a8@example.invalid",
+      "fullName": "Selenium PaginationFiller ccaaceaaai",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4950
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller40-85e34a5a5a@example.invalid",
+      "fullName": "Selenium PaginationFiller ifedeafafa",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4951
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller41-ba92911b43@example.invalid",
+      "fullName": "Selenium PaginationFiller bajcjbbbed",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4952
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller42-fddb4d025b@example.invalid",
+      "fullName": "Selenium PaginationFiller fddbedacfb",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4953
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller43-5c897bab83@example.invalid",
+      "fullName": "Selenium PaginationFiller fcijhbabid",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4954
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller44-ca1d79dd88@example.invalid",
+      "fullName": "Selenium PaginationFiller cabdhjddii",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4955
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller45-bf885cb443@example.invalid",
+      "fullName": "Selenium PaginationFiller bfiifcbeed",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4956
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller46-26d206c87e@example.invalid",
+      "fullName": "Selenium PaginationFiller cgdcagcihe",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4957
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller47-dacb718f6e@example.invalid",
+      "fullName": "Selenium PaginationFiller dacbhbifge",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4958
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller48-c746ca0d91@example.invalid",
+      "fullName": "Selenium PaginationFiller chegcaadjb",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4959
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller49-0494b2e836@example.invalid",
+      "fullName": "Selenium PaginationFiller aejebceidg",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4960
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller50-aecaf0ee0d@example.invalid",
+      "fullName": "Selenium PaginationFiller aecafaeead",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4961
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller51-465e9854b8@example.invalid",
+      "fullName": "Selenium PaginationFiller egfejifebi",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4962
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller52-3296d22550@example.invalid",
+      "fullName": "Selenium PaginationFiller dcjgdccffa",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4963
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller53-40d802235d@example.invalid",
+      "fullName": "Selenium PaginationFiller eadiaccdfd",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4964
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller54-cb706954bd@example.invalid",
+      "fullName": "Selenium PaginationFiller cbhagjfebd",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4965
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller55-b04a0c4e44@example.invalid",
+      "fullName": "Selenium PaginationFiller baeaaceeee",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4966
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller56-b73be458c9@example.invalid",
+      "fullName": "Selenium PaginationFiller bhdbeeficj",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4967
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller57-70a1858cb6@example.invalid",
+      "fullName": "Selenium PaginationFiller haabificbg",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4968
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller58-044521b07f@example.invalid",
+      "fullName": "Selenium PaginationFiller aeefcbbahf",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4969
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller59-6e88311fa5@example.invalid",
+      "fullName": "Selenium PaginationFiller geiidbbfaf",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4970
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller60-ff0cdebbe7@example.invalid",
+      "fullName": "Selenium PaginationFiller ffacdebbeh",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4971
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller61-24ff1921d4@example.invalid",
+      "fullName": "Selenium PaginationFiller ceffbjcbde",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4972
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller62-6b6ce5b06a@example.invalid",
+      "fullName": "Selenium PaginationFiller gbgcefbaga",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4973
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller63-f421f031f6@example.invalid",
+      "fullName": "Selenium PaginationFiller fecbfadbfg",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4974
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller64-948b4d463c@example.invalid",
+      "fullName": "Selenium PaginationFiller jeibedegdc",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4975
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller65-e61bc97291@example.invalid",
+      "fullName": "Selenium PaginationFiller egbbcjhcjb",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4976
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller66-70f3b0d1ff@example.invalid",
+      "fullName": "Selenium PaginationFiller hafdbadbff",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4977
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller67-9c4062852f@example.invalid",
+      "fullName": "Selenium PaginationFiller jceagcifcf",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4978
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller68-9b98950b51@example.invalid",
+      "fullName": "Selenium PaginationFiller jbjijfabfb",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4979
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller69-11beb77274@example.invalid",
+      "fullName": "Selenium PaginationFiller bbbebhhche",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4980
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller70-a88853b148@example.invalid",
+      "fullName": "Selenium PaginationFiller aiiifdbbei",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4981
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller71-dbaf7577c5@example.invalid",
+      "fullName": "Selenium PaginationFiller dbafhfhhcf",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4982
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller72-479d299dd2@example.invalid",
+      "fullName": "Selenium PaginationFiller ehjdcjjddc",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4983
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller73-6d33ca9d37@example.invalid",
+      "fullName": "Selenium PaginationFiller gdddcajddh",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4984
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller74-b35832627b@example.invalid",
+      "fullName": "Selenium PaginationFiller bdfidcgchb",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4985
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller75-2d1ab8e983@example.invalid",
+      "fullName": "Selenium PaginationFiller cdbabiejid",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4986
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller76-3bdbb69eb8@example.invalid",
+      "fullName": "Selenium PaginationFiller dbdbbgjebi",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4987
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller77-482f095de3@example.invalid",
+      "fullName": "Selenium PaginationFiller eicfajfded",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4988
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller78-db193e35ec@example.invalid",
+      "fullName": "Selenium PaginationFiller dbbjdedfec",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4989
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller79-4550cb4b11@example.invalid",
+      "fullName": "Selenium PaginationFiller effacbebbb",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4990
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller80-16e2477ce2@example.invalid",
+      "fullName": "Selenium PaginationFiller bgecehhcec",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4991
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller81-06373b5ea5@example.invalid",
+      "fullName": "Selenium PaginationFiller agdhdbfeaf",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4992
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller82-b4fa75b1f3@example.invalid",
+      "fullName": "Selenium PaginationFiller befahfbbfd",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4993
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller83-49c282b3b0@example.invalid",
+      "fullName": "Selenium PaginationFiller ejccicbdba",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4994
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller84-1149c93b88@example.invalid",
+      "fullName": "Selenium PaginationFiller bbejcjdbii",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4995
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller85-a213eba506@example.invalid",
+      "fullName": "Selenium PaginationFiller acbdebafag",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4996
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller86-87190ea409@example.invalid",
+      "fullName": "Selenium PaginationFiller ihbjaeaeaj",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4997
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller87-0add9f7e7f@example.invalid",
+      "fullName": "Selenium PaginationFiller aaddjfhehf",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4998
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller88-64f433850b@example.invalid",
+      "fullName": "Selenium PaginationFiller gefeddifab",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 4999
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller89-113ccfed1b@example.invalid",
+      "fullName": "Selenium PaginationFiller bbdccfedbb",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 5000
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller90-d1e05ce3de@example.invalid",
+      "fullName": "Selenium PaginationFiller dbeafcedde",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 5001
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller91-6847f9dad3@example.invalid",
+      "fullName": "Selenium PaginationFiller giehfjdadd",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 5002
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller92-6e9b171ace@example.invalid",
+      "fullName": "Selenium PaginationFiller gejbbhbace",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 5003
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller93-3707fa63d2@example.invalid",
+      "fullName": "Selenium PaginationFiller dhahfagddc",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 5004
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller94-5966e14a4b@example.invalid",
+      "fullName": "Selenium PaginationFiller fjggebeaeb",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 5005
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller95-30c1c6472a@example.invalid",
+      "fullName": "Selenium PaginationFiller dacbcgehca",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 5006
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller96-3d6eda72d0@example.invalid",
+      "fullName": "Selenium PaginationFiller ddgedahcda",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 5007
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller97-3072fa7401@example.invalid",
+      "fullName": "Selenium PaginationFiller dahcfaheab",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 5008
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller98-5070039524@example.invalid",
+      "fullName": "Selenium PaginationFiller fahaadjfce",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 5009
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller99-db4b082b5a@example.invalid",
+      "fullName": "Selenium PaginationFiller dbebaicbfa",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 5010
+    },
+    {
+      "type": "user",
+      "email": "sel1795345985349697688-paginationfiller100-41bbb8f90d@example.invalid",
+      "fullName": "Selenium PaginationFiller ebbbbifjad",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 5011
+    },
+    {
+      "type": "assignment",
+      "title": "SEL1795345985349697688-READING-48336a84e8",
+      "classId": 561,
+      "owner": "teacher",
+      "state": "DELETED",
+      "id": 1633
+    }
+  ],
+  "deletedCount": 116,
+  "retainedCount": 1,
+  "allFixturesDeleted": false,
+  "retentionPolicy": "ARCHIVED is retained data, not deleted. No approved automatic purge policy; environment owner follow-up required."
+}

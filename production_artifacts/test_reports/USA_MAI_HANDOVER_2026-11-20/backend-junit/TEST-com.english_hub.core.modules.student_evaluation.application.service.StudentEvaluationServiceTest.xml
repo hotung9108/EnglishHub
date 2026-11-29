@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" tests="28" skipped="0" failures="0" errors="0" timestamp="2026-11-20T15:29:39.893Z" hostname="TUS" time="0.309">
+  <properties/>
+  <testcase name="deleteAllowsInChargeTeacherWhoIsNotTheOriginalAuthor()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.224"/>
+  <testcase name="getByIdReturnsNotFoundWhenEvaluationDoesNotExist()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.004"/>
+  <testcase name="createRejectsStudentWhoIsNotCurrentlyInTheClass()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.005"/>
+  <testcase name="getByIdAllowsTeacherInChargeOfTheClass()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.005"/>
+  <testcase name="adminCanReadAnyEvaluationDetailWithoutClassScoping()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.003"/>
+  <testcase name="updateRejectsTeacherWhoDoesNotTeachTheClass()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.003"/>
+  <testcase name="studentCanOnlyListTheirOwnEvaluations()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.003"/>
+  <testcase name="updateChangesContentWhenCurrentTeacherIsInChargeOfTheClass()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.002"/>
+  <testcase name="createRejectsBlankContentWithContractMessage()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.003"/>
+  <testcase name="updateReturnsNotFoundBeforeOwnershipCheck()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.003"/>
+  <testcase name="deleteRejectsTeacherWhoDoesNotTeachTheClass()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.003"/>
+  <testcase name="updateAllowsInChargeTeacherWhoIsNotTheOriginalAuthor()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.002"/>
+  <testcase name="listingReturnsClassNotFoundWhenTeacherFiltersByMissingClass()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.002"/>
+  <testcase name="teacherCanListTheirOwnClassStudentWithOptionalClassFilterAndTeacherName()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.007"/>
+  <testcase name="updateRejectsOriginalAuthorWhoIsNoLongerTeachingTheClass()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.003"/>
+  <testcase name="createRejectsTeacherWhoDoesNotCurrentlyTeachTheClass()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.003"/>
+  <testcase name="teacherListWithoutClassFilterIsScopedToTheirOwnClasses()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.003"/>
+  <testcase name="updateRejectsEmptyContentWithContractMessage()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.002"/>
+  <testcase name="getByIdRejectsTeacherWhoDoesNotTeachTheClass()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.002"/>
+  <testcase name="deleteRemovesEvaluationWhenCurrentTeacherIsInChargeOfTheClass()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.002"/>
+  <testcase name="adminCanListAnyStudentEvaluationsWithoutClassScoping()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.001"/>
+  <testcase name="createReturnsCombinedNotFoundWhenStudentOrClassDoesNotExist()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.003"/>
+  <testcase name="teacherCannotListEvaluationsForAClassTheyDoNotTeach()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.002"/>
+  <testcase name="createStoresTheCurrentTeacherAsAuthorWhenStudentIsCurrentlyAMember()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.002"/>
+  <testcase name="adminCannotCreateUpdateOrDeleteEvaluations()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.003"/>
+  <testcase name="getByIdRejectsStudentReadingAnotherStudentsEvaluation()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.002"/>
+  <testcase name="listingReturnsNotFoundWhenStudentDoesNotExist()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.001"/>
+  <testcase name="getByIdAllowsStudentToReadTheirOwnEvaluation()" classname="com.english_hub.core.modules.student_evaluation.application.service.StudentEvaluationServiceTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

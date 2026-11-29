@@ -1,0 +1,26 @@
+{
+  "charset": "UTF-8",
+  "horizontalOverflow": false,
+  "images": [
+    {
+      "loaded": true,
+      "width": 1422
+    },
+    {
+      "loaded": true,
+      "width": 1422
+    },
+    {
+      "loaded": true,
+      "width": 1422
+    },
+    {
+      "loaded": true,
+      "width": 1422
+    }
+  ],
+  "vietnamese": true,
+  "cards": 68,
+  "falseTestsShown": 13,
+  "searchHits": 1
+}

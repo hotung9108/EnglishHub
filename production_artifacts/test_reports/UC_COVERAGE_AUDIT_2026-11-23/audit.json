@@ -1,0 +1,382 @@
+{
+  "checkedOn": "2026-11-23",
+  "project": "EAM",
+  "scope": "Audit of all 35 canonical Selenium UC suites; separate manual/API/archive suites are not included in these counts.",
+  "findings": {
+    "cause": "The 2026-11-19 reviews explicitly left additions as design proposals without implementing code/catalog/Qase. Later targeted additions did not complete that backlog.",
+    "twoCases": [
+      "UC015",
+      "UC018",
+      "UC026",
+      "UC031",
+      "UC032",
+      "UC033"
+    ],
+    "oneCase": [
+      "UC020",
+      "UC023",
+      "UC034"
+    ],
+    "comparison": "All 35 live Qase suite counts match the local case-index entries grouped by procedure source folder. No count mismatch in these canonical UC suites.",
+    "limitations": "Counts describe cases stored under the primary UC, not all cross-UC coverage. Proposal totals are not approved implementation counts. This audit did not execute tests or create cases."
+  },
+  "unchangedLowCoverageProposals": [
+    {
+      "uc": "UC015",
+      "proposedAdditional": 7,
+      "gaps": [
+        "Exact instruction/deadline/remaining-attempt values",
+        "Multiple modules",
+        "Published assignment before opening time",
+        "Foreign-class access",
+        "Repeated overview visits without creating an attempt"
+      ]
+    },
+    {
+      "uc": "UC018",
+      "proposedAdditional": 8,
+      "gaps": [
+        "Passage/question mapping",
+        "Multiple distinct answers",
+        "MCQ/matching",
+        "Editing and navigation",
+        "One/all unanswered counts"
+      ]
+    },
+    {
+      "uc": "UC031",
+      "proposedAdditional": 7,
+      "gaps": [
+        "Independent numeric checks",
+        "Completion rate",
+        "Pending versus graded zero",
+        "Class scope and foreign-student access"
+      ],
+      "caution": "Old strength/weakness and chart assumptions must be reconciled with final SRS and approved decisions; overall formula is already documented in DEC-OVERALL-EQUAL-WEIGHT."
+    },
+    {
+      "uc": "UC032",
+      "proposedAdditional": 7,
+      "gaps": [
+        "Wrong answer versus correct answer",
+        "Writing corrections and Speaking IPA",
+        "Before/after correction release",
+        "Navigation entrypoint",
+        "Attempt-specific feedback"
+      ]
+    },
+    {
+      "uc": "UC033",
+      "proposedAdditional": 6,
+      "gaps": [
+        "Student isolation",
+        "Skill data and score history",
+        "Exact evaluation persistence",
+        "Foreign read/write denial"
+      ],
+      "caution": "Final SRS does not require a chart; do not implement the old chart proposal as a mandatory chart assertion."
+    }
+  ],
+  "qaseSuites": [
+    {
+      "uc": "UC001",
+      "suiteId": 275,
+      "title": "UC001 — Đăng nhập",
+      "count": 35
+    },
+    {
+      "uc": "UC002",
+      "suiteId": 276,
+      "title": "UC002 — Đăng xuất",
+      "count": 10
+    },
+    {
+      "uc": "UC003",
+      "suiteId": 277,
+      "title": "UC003 — Quản lý tài khoản cá nhân",
+      "count": 23
+    },
+    {
+      "uc": "UC004",
+      "suiteId": 278,
+      "title": "UC004 — Quản lý tài khoản người dùng",
+      "count": 23
+    },
+    {
+      "uc": "UC005",
+      "suiteId": 279,
+      "title": "UC005 — Phân quyền người dùng",
+      "count": 14
+    },
+    {
+      "uc": "UC006",
+      "suiteId": 280,
+      "title": "UC006 — Quản lý giáo viên",
+      "count": 9
+    },
+    {
+      "uc": "UC007",
+      "suiteId": 281,
+      "title": "UC007 — Quản lý học viên",
+      "count": 10
+    },
+    {
+      "uc": "UC008",
+      "suiteId": 282,
+      "title": "UC008 — Quản lý lớp học",
+      "count": 11
+    },
+    {
+      "uc": "UC009",
+      "suiteId": 283,
+      "title": "UC009 — Quản lý thành viên lớp học",
+      "count": 8
+    },
+    {
+      "uc": "UC010",
+      "suiteId": 284,
+      "title": "UC010 — Xem danh sách lớp học",
+      "count": 6
+    },
+    {
+      "uc": "UC011",
+      "suiteId": 285,
+      "title": "UC011 — Quản lý bài tập",
+      "count": 10
+    },
+    {
+      "uc": "UC012",
+      "suiteId": 286,
+      "title": "UC012 — Tạo bài tập",
+      "count": 26
+    },
+    {
+      "uc": "UC013",
+      "suiteId": 287,
+      "title": "UC013 — Mởbài tập",
+      "count": 7
+    },
+    {
+      "uc": "UC014",
+      "suiteId": 288,
+      "title": "UC014 — Khóa bài tập",
+      "count": 3
+    },
+    {
+      "uc": "UC015",
+      "suiteId": 289,
+      "title": "UC015 — Xem bài tập",
+      "count": 2
+    },
+    {
+      "uc": "UC016",
+      "suiteId": 290,
+      "title": "UC016 — Làm bài tập viết",
+      "count": 19
+    },
+    {
+      "uc": "UC017",
+      "suiteId": 291,
+      "title": "UC017 — Làm bài tập nói",
+      "count": 3
+    },
+    {
+      "uc": "UC018",
+      "suiteId": 292,
+      "title": "UC018 — Làm bài tập đọc",
+      "count": 2
+    },
+    {
+      "uc": "UC019",
+      "suiteId": 293,
+      "title": "UC019 — Làm bài tập nghe",
+      "count": 4
+    },
+    {
+      "uc": "UC020",
+      "suiteId": 294,
+      "title": "UC020 — Xem lại bài làm",
+      "count": 1
+    },
+    {
+      "uc": "UC021",
+      "suiteId": 295,
+      "title": "UC021 — Nộp bài tập",
+      "count": 5
+    },
+    {
+      "uc": "UC022",
+      "suiteId": 296,
+      "title": "UC022 — Quản lý lần làm và làm lại bài",
+      "count": 5
+    },
+    {
+      "uc": "UC023",
+      "suiteId": 297,
+      "title": "UC023 — Xem trạng thái bài làm",
+      "count": 1
+    },
+    {
+      "uc": "UC024",
+      "suiteId": 298,
+      "title": "UC024 — Chấm bài thủcông",
+      "count": 9
+    },
+    {
+      "uc": "UC025",
+      "suiteId": 299,
+      "title": "UC025 — Hỗ trợ chấm chữa bài viết bằng AI",
+      "count": 5
+    },
+    {
+      "uc": "UC026",
+      "suiteId": 300,
+      "title": "UC026 — Hỗ trợ chấm chữa bài nói bằng AI",
+      "count": 2
+    },
+    {
+      "uc": "UC027",
+      "suiteId": 301,
+      "title": "UC027 — Chấm bài đọc",
+      "count": 4
+    },
+    {
+      "uc": "UC028",
+      "suiteId": 302,
+      "title": "UC028 — Chấm bài nghe",
+      "count": 6
+    },
+    {
+      "uc": "UC029",
+      "suiteId": 303,
+      "title": "UC029 — Xem điểm số",
+      "count": 3
+    },
+    {
+      "uc": "UC030",
+      "suiteId": 304,
+      "title": "UC030 — Quản lý điểm số",
+      "count": 3
+    },
+    {
+      "uc": "UC031",
+      "suiteId": 305,
+      "title": "UC031 — Xem kết quảhọc tập",
+      "count": 2
+    },
+    {
+      "uc": "UC032",
+      "suiteId": 306,
+      "title": "UC032 — Xem bài chữa",
+      "count": 2
+    },
+    {
+      "uc": "UC033",
+      "suiteId": 307,
+      "title": "UC033 — Xem và đánh giá kết quảhọc viên",
+      "count": 2
+    },
+    {
+      "uc": "UC034",
+      "suiteId": 308,
+      "title": "UC034 — Theo dõi tiến độhọc tập",
+      "count": 1
+    },
+    {
+      "uc": "UC035",
+      "suiteId": 309,
+      "title": "UC035 — Xem báo cáo và thống kê học tập",
+      "count": 9
+    }
+  ],
+  "qaseCasesForLowCountSuites": [
+    {
+      "id": 4926,
+      "title": "[DO_001] Xem chi tiết bài tập",
+      "suiteId": 289
+    },
+    {
+      "id": 4927,
+      "title": "[DO_002] Xem bài đã khóa / chưa mở",
+      "suiteId": 289
+    },
+    {
+      "id": 4934,
+      "title": "[DO_009] Bài Đọc: trả lời đủ và lưu",
+      "suiteId": 292
+    },
+    {
+      "id": 4935,
+      "title": "[DO_010] Chưa trả lời hết: cảnh báo số câu trống",
+      "suiteId": 292
+    },
+    {
+      "id": 4947,
+      "title": "[DO_022] Rà soát bài làm trước khi nộp chính thức theo UC020",
+      "suiteId": 294
+    },
+    {
+      "id": 4948,
+      "title": "[DO_023] Trạng thái bài làm: Chưa làm → Đang làm → Chờ chấm → Đã có điểm",
+      "suiteId": 297
+    },
+    {
+      "id": 4959,
+      "title": "[GRD_011] AI hỗ trợ chấm Nói: transcript + IPA + điểm đề xuất",
+      "suiteId": 300
+    },
+    {
+      "id": 4960,
+      "title": "[GRD_012] Ghi âm chất lượng kém/nhiều tạp âm",
+      "suiteId": 300
+    },
+    {
+      "id": 4970,
+      "title": "[RES_001] Bảng điểm tổng quan học viên và số liệu đúng với kết quả đã chấm",
+      "suiteId": 305
+    },
+    {
+      "id": 4971,
+      "title": "[RES_002] Chưa có bài được chấm",
+      "suiteId": 305
+    },
+    {
+      "id": 4972,
+      "title": "[RES_003] Xem bài chữa: đáp án, nhận xét GV, lỗi AI",
+      "suiteId": 306
+    },
+    {
+      "id": 4973,
+      "title": "[RES_004] Không xem được bài chữa khi chưa chấm",
+      "suiteId": 306
+    },
+    {
+      "id": 4974,
+      "title": "[RES_005] Giáo viên đánh giá năng lực học viên",
+      "suiteId": 307
+    },
+    {
+      "id": 4975,
+      "title": "[RES_006] Học viên mới thiếu dữ liệu",
+      "suiteId": 307
+    },
+    {
+      "id": 4976,
+      "title": "[RES_007] Theo dõi tiến độ lớp: % hoàn thành, chưa nộp, nộp muộn",
+      "suiteId": 308
+    }
+  ],
+  "sources": [
+    "test/selenium/catalog/case-index.json",
+    "test/selenium/catalog/cases.json",
+    "production_artifacts/test_reports/UC_REVIEW_2026-11-18/ALL_UC_OVERVIEW.md",
+    "production_artifacts/test_reports/UC_REVIEW_2026-11-18/UC015_REVIEW_2026-11-19.md",
+    "production_artifacts/test_reports/UC_REVIEW_2026-11-18/UC018_REVIEW_2026-11-19.md",
+    "production_artifacts/test_reports/UC_REVIEW_2026-11-18/UC031_REVIEW_2026-11-19.md",
+    "production_artifacts/test_reports/UC_REVIEW_2026-11-18/UC032_REVIEW_2026-11-19.md",
+    "production_artifacts/test_reports/UC_REVIEW_2026-11-18/UC033_REVIEW_2026-11-19.md",
+    "test/requirements/FINAL-SRS-2026-11-21.md",
+    "test/requirements/approved.json",
+    "Live Qase project context and QQL case readback"
+  ]
+}

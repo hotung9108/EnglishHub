@@ -1,0 +1,632 @@
+{
+  "task": "FE-106",
+  "card": "https://trello.com/c/DRDZd30S",
+  "pr": 412,
+  "sourceSHA": "454b635dd09e6024160080a4c1493d2291750598",
+  "baseUrl": "https://staging.hotung9108.me",
+  "businessStatus": "failed",
+  "actual": "5 KPI chính khớp response overview, đủ 7 thẻ chỉ số; CSV và các route Admin đã kiểm hoạt động. Nhưng ở đúng CSS viewport 390/414/768px, scrollWidth đều 804px: trang báo cáo tràn ngang. Desktop 1440px không tràn.",
+  "conclusion": "Nhờ sửa responsive rồi bàn giao retest, chuyển Ongoing. Không đánh lỗi vì bỏ AdminSettings: PM đã chấp nhận trong PR412. Còn 5 nhóm PM giao cần kiểm đủ: mã học viên STD+6 số; mã lớp nhập hoặc tự sinh; StudentPicker server/debounce/phân trang; điểm thang10 và cột raw được giữ; lọc ngày sổ điểm qua FE-105/PR405. Không dùng PASS KPI để nghiệm thu toàn module.",
+  "note": "Trạng thái thô PASSED chỉ có thể xác nhận phép thu thập. businessStatus là kết luận nghiệp vụ sau đối chiếu PM; không cộng PASS thô để nghiệm thu toàn thẻ. Network body/page text không được đưa vào gói chia sẻ.",
+  "observations": [
+    {
+      "source": "test/selenium/reports/testing-deep-exact-css-viewport-20261124/summary.json",
+      "sourceSha256": "272e65d26658d9692b7779ccc757887f7b0b1ea36d1cbf12bfd22ec2d706be25",
+      "runStartedAt": "2026-11-24T15:56:58.128Z",
+      "runFinishedAt": "2026-11-24T15:57:21.394Z",
+      "cleanupErrors": [],
+      "result": {
+        "id": "admin-reports-kpi-vs-api-and-responsive",
+        "task": "FE-106",
+        "startedAt": "2026-11-24T15:57:07.707Z",
+        "status": "PASSED",
+        "observed": {
+          "overview": {
+            "assignedAssignmentCount": 20,
+            "averageScorePercent": 91.38,
+            "classCount": 13,
+            "completionRatePercent": 48.65,
+            "pendingByStatus": {
+              "AI_GRADED": 1,
+              "FAILED": 7,
+              "PENDING": 17
+            },
+            "pendingGradingCount": 25
+          },
+          "cards": [
+            "TỔNG LỚP ĐANG THEO DÕI\n13",
+            "TỶ LỆ HOÀN THÀNH BÀI TẬP\n48.65%",
+            "ĐIỂM TRUNG BÌNH TOÀN KHÓA\n91.38%",
+            "BÀI TẬP CHỜ CHẤM\n25",
+            "TỔNG NGƯỜI DÙNG\n82",
+            "TỔNG BÀI NỘP\n1175",
+            "TỔNG BÀI TẬP ĐÃ GIAO\n20"
+          ],
+          "layouts": [
+            {
+              "clientWidth": 1425,
+              "devicePixelRatio": 1,
+              "errors": [],
+              "offenders": [],
+              "overflow": false,
+              "requestedWidth": 1440,
+              "scrollWidth": 1425,
+              "viewport": 1440,
+              "visualViewportWidth": 1425
+            },
+            {
+              "clientWidth": 753,
+              "devicePixelRatio": 1,
+              "errors": [],
+              "offenders": [
+                {
+                  "cls": "adm-container",
+                  "left": 16,
+                  "right": 787.90625,
+                  "tag": "DIV",
+                  "width": 771.90625
+                },
+                {
+                  "cls": "adm-header mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4",
+                  "left": 32,
+                  "right": 771.90625,
+                  "tag": "DIV",
+                  "width": 739.90625
+                },
+                {
+                  "cls": "",
+                  "left": 581.953125,
+                  "right": 771.90625,
+                  "tag": "DIV",
+                  "width": 189.953125
+                },
+                {
+                  "cls": "btn btn-secondary",
+                  "left": 581.953125,
+                  "right": 771.90625,
+                  "tag": "BUTTON",
+                  "width": 189.953125
+                },
+                {
+                  "cls": "adm-reports-kpi-tier1",
+                  "left": 32,
+                  "right": 771.90625,
+                  "tag": "DIV",
+                  "width": 739.90625
+                },
+                {
+                  "cls": "metric-card",
+                  "left": 409.953125,
+                  "right": 771.90625,
+                  "tag": "DIV",
+                  "width": 361.953125
+                },
+                {
+                  "cls": "metric-card",
+                  "left": 409.953125,
+                  "right": 771.90625,
+                  "tag": "DIV",
+                  "width": 361.953125
+                },
+                {
+                  "cls": "adm-reports-kpi-tier2",
+                  "left": 32,
+                  "right": 771.90625,
+                  "tag": "DIV",
+                  "width": 739.90625
+                },
+                {
+                  "cls": "metric-card",
+                  "left": 409.953125,
+                  "right": 771.90625,
+                  "tag": "DIV",
+                  "width": 361.953125
+                },
+                {
+                  "cls": "adm-reports-distribution-card",
+                  "left": 32,
+                  "right": 771.90625,
+                  "tag": "DIV",
+                  "width": 739.90625
+                },
+                {
+                  "cls": "adm-reports-filter-box",
+                  "left": 32,
+                  "right": 771.90625,
+                  "tag": "DIV",
+                  "width": 739.90625
+                },
+                {
+                  "cls": "adm-table-card",
+                  "left": 32,
+                  "right": 771.90625,
+                  "tag": "DIV",
+                  "width": 739.90625
+                },
+                {
+                  "cls": "overflow-x-auto",
+                  "left": 33,
+                  "right": 770.90625,
+                  "tag": "DIV",
+                  "width": 737.90625
+                },
+                {
+                  "cls": "adm-table",
+                  "left": 33,
+                  "right": 770.90625,
+                  "tag": "TABLE",
+                  "width": 737.90625
+                },
+                {
+                  "cls": "",
+                  "left": 33,
+                  "right": 770.90625,
+                  "tag": "THEAD",
+                  "width": 737.90625
+                },
+                {
+                  "cls": "",
+                  "left": 33,
+                  "right": 770.90625,
+                  "tag": "TR",
+                  "width": 737.90625
+                },
+                {
+                  "cls": "text-right",
+                  "left": 664.546875,
+                  "right": 770.90625,
+                  "tag": "TH",
+                  "width": 106.359375
+                },
+                {
+                  "cls": "",
+                  "left": 33,
+                  "right": 770.90625,
+                  "tag": "TBODY",
+                  "width": 737.90625
+                },
+                {
+                  "cls": "hover:bg-surface-hover/60 transition-colors",
+                  "left": 33,
+                  "right": 770.90625,
+                  "tag": "TR",
+                  "width": 737.90625
+                },
+                {
+                  "cls": "text-right",
+                  "left": 664.546875,
+                  "right": 770.90625,
+                  "tag": "TD",
+                  "width": 106.359375
+                }
+              ],
+              "overflow": true,
+              "requestedWidth": 768,
+              "scrollWidth": 804,
+              "viewport": 768,
+              "visualViewportWidth": 753
+            },
+            {
+              "clientWidth": 399,
+              "devicePixelRatio": 1,
+              "errors": [],
+              "offenders": [
+                {
+                  "cls": "adm-container",
+                  "left": 16,
+                  "right": 787.90625,
+                  "tag": "DIV",
+                  "width": 771.90625
+                },
+                {
+                  "cls": "adm-header mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4",
+                  "left": 32,
+                  "right": 771.90625,
+                  "tag": "DIV",
+                  "width": 739.90625
+                },
+                {
+                  "cls": "adm-title-group",
+                  "left": 32,
+                  "right": 771.90625,
+                  "tag": "DIV",
+                  "width": 739.90625
+                },
+                {
+                  "cls": "adm-title font-serif tracking-tight",
+                  "left": 32,
+                  "right": 771.90625,
+                  "tag": "H1",
+                  "width": 739.90625
+                },
+                {
+                  "cls": "",
+                  "left": 32,
+                  "right": 771.90625,
+                  "tag": "DIV",
+                  "width": 739.90625
+                },
+                {
+                  "cls": "adm-reports-kpi-tier1",
+                  "left": 32,
+                  "right": 771.90625,
+                  "tag": "DIV",
+                  "width": 739.90625
+                },
+                {
+                  "cls": "metric-card",
+                  "left": 32,
+                  "right": 771.90625,
+                  "tag": "DIV",
+                  "width": 739.90625
+                },
+                {
+                  "cls": "flex justify-between items-start gap-2",
+                  "left": 53,
+                  "right": 750.90625,
+                  "tag": "DIV",
+                  "width": 697.90625
+                },
+                {
+                  "cls": "metric-icon-wrap",
+                  "left": 714.90625,
+                  "right": 750.90625,
+                  "tag": "DIV",
+                  "width": 36
+                },
+                {
+                  "cls": {
+                    "animVal": "lucide lucide-school",
+                    "baseVal": "lucide lucide-school"
+                  },
+                  "left": 723.90625,
+                  "right": 741.90625,
+                  "tag": "svg",
+                  "width": 18
+                },
+                {
+                  "cls": {
+                    "animVal": "",
+                    "baseVal": ""
+                  },
+                  "left": 731.40625,
+                  "right": 734.40625,
+                  "tag": "path",
+                  "width": 3
+                },
+                {
+                  "cls": {
+                    "animVal": "",
+                    "baseVal": ""
+                  },
+                  "left": 726.90625,
+                  "right": 738.90625,
+                  "tag": "path",
+                  "width": 12
+                },
+                {
+                  "cls": {
+                    "animVal": "",
+                    "baseVal": ""
+                  },
+                  "left": 725.40625,
+                  "right": 740.40625,
+                  "tag": "path",
+                  "width": 15
+                },
+                {
+                  "cls": {
+                    "animVal": "",
+                    "baseVal": ""
+                  },
+                  "left": 731.40625,
+                  "right": 734.40625,
+                  "tag": "circle",
+                  "width": 3
+                },
+                {
+                  "cls": "",
+                  "left": 53,
+                  "right": 750.90625,
+                  "tag": "DIV",
+                  "width": 697.90625
+                },
+                {
+                  "cls": "metric-value-wrap",
+                  "left": 53,
+                  "right": 750.90625,
+                  "tag": "DIV",
+                  "width": 697.90625
+                },
+                {
+                  "cls": "metric-card",
+                  "left": 32,
+                  "right": 771.90625,
+                  "tag": "DIV",
+                  "width": 739.90625
+                },
+                {
+                  "cls": "flex justify-between items-start gap-2",
+                  "left": 53,
+                  "right": 750.90625,
+                  "tag": "DIV",
+                  "width": 697.90625
+                },
+                {
+                  "cls": "metric-icon-wrap",
+                  "left": 714.90625,
+                  "right": 750.90625,
+                  "tag": "DIV",
+                  "width": 36
+                },
+                {
+                  "cls": {
+                    "animVal": "lucide lucide-award",
+                    "baseVal": "lucide lucide-award"
+                  },
+                  "left": 723.90625,
+                  "right": 741.90625,
+                  "tag": "svg",
+                  "width": 18
+                }
+              ],
+              "overflow": true,
+              "requestedWidth": 414,
+              "scrollWidth": 804,
+              "viewport": 414,
+              "visualViewportWidth": 399
+            },
+            {
+              "clientWidth": 375,
+              "devicePixelRatio": 1,
+              "errors": [],
+              "offenders": [
+                {
+                  "cls": "adm-container",
+                  "left": 16,
+                  "right": 787.90625,
+                  "tag": "DIV",
+                  "width": 771.90625
+                },
+                {
+                  "cls": "adm-header mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4",
+                  "left": 32,
+                  "right": 771.90625,
+                  "tag": "DIV",
+                  "width": 739.90625
+                },
+                {
+                  "cls": "adm-title-group",
+                  "left": 32,
+                  "right": 771.90625,
+                  "tag": "DIV",
+                  "width": 739.90625
+                },
+                {
+                  "cls": "adm-title font-serif tracking-tight",
+                  "left": 32,
+                  "right": 771.90625,
+                  "tag": "H1",
+                  "width": 739.90625
+                },
+                {
+                  "cls": "",
+                  "left": 32,
+                  "right": 771.90625,
+                  "tag": "DIV",
+                  "width": 739.90625
+                },
+                {
+                  "cls": "adm-reports-kpi-tier1",
+                  "left": 32,
+                  "right": 771.90625,
+                  "tag": "DIV",
+                  "width": 739.90625
+                },
+                {
+                  "cls": "metric-card",
+                  "left": 32,
+                  "right": 771.90625,
+                  "tag": "DIV",
+                  "width": 739.90625
+                },
+                {
+                  "cls": "flex justify-between items-start gap-2",
+                  "left": 53,
+                  "right": 750.90625,
+                  "tag": "DIV",
+                  "width": 697.90625
+                },
+                {
+                  "cls": "metric-icon-wrap",
+                  "left": 714.90625,
+                  "right": 750.90625,
+                  "tag": "DIV",
+                  "width": 36
+                },
+                {
+                  "cls": {
+                    "animVal": "lucide lucide-school",
+                    "baseVal": "lucide lucide-school"
+                  },
+                  "left": 723.90625,
+                  "right": 741.90625,
+                  "tag": "svg",
+                  "width": 18
+                },
+                {
+                  "cls": {
+                    "animVal": "",
+                    "baseVal": ""
+                  },
+                  "left": 731.40625,
+                  "right": 734.40625,
+                  "tag": "path",
+                  "width": 3
+                },
+                {
+                  "cls": {
+                    "animVal": "",
+                    "baseVal": ""
+                  },
+                  "left": 726.90625,
+                  "right": 738.90625,
+                  "tag": "path",
+                  "width": 12
+                },
+                {
+                  "cls": {
+                    "animVal": "",
+                    "baseVal": ""
+                  },
+                  "left": 725.40625,
+                  "right": 740.40625,
+                  "tag": "path",
+                  "width": 15
+                },
+                {
+                  "cls": {
+                    "animVal": "",
+                    "baseVal": ""
+                  },
+                  "left": 731.40625,
+                  "right": 734.40625,
+                  "tag": "circle",
+                  "width": 3
+                },
+                {
+                  "cls": "",
+                  "left": 53,
+                  "right": 750.90625,
+                  "tag": "DIV",
+                  "width": 697.90625
+                },
+                {
+                  "cls": "metric-value-wrap",
+                  "left": 53,
+                  "right": 750.90625,
+                  "tag": "DIV",
+                  "width": 697.90625
+                },
+                {
+                  "cls": "metric-card",
+                  "left": 32,
+                  "right": 771.90625,
+                  "tag": "DIV",
+                  "width": 739.90625
+                },
+                {
+                  "cls": "flex justify-between items-start gap-2",
+                  "left": 53,
+                  "right": 750.90625,
+                  "tag": "DIV",
+                  "width": 697.90625
+                },
+                {
+                  "cls": "metric-icon-wrap",
+                  "left": 714.90625,
+                  "right": 750.90625,
+                  "tag": "DIV",
+                  "width": 36
+                },
+                {
+                  "cls": {
+                    "animVal": "lucide lucide-award",
+                    "baseVal": "lucide lucide-award"
+                  },
+                  "left": 723.90625,
+                  "right": 741.90625,
+                  "tag": "svg",
+                  "width": 18
+                }
+              ],
+              "overflow": true,
+              "requestedWidth": 390,
+              "scrollWidth": 804,
+              "viewport": 390,
+              "visualViewportWidth": 375
+            }
+          ]
+        },
+        "requirementDecisionIds": [
+          "SRS-UC035"
+        ],
+        "url": "https://staging.hotung9108.me/admin/reports"
+      }
+    },
+    {
+      "source": "test/selenium/reports/testing-deep-main-20261124/summary.json",
+      "sourceSha256": "e422c4e62817442fd1646410dde51aabbff5cf6d922f24ded23a7efdb6f2ef9a",
+      "runStartedAt": "2026-11-24T15:51:21.209Z",
+      "runFinishedAt": "2026-11-24T15:53:26.298Z",
+      "cleanupErrors": [],
+      "result": {
+        "id": "admin-pages-smoke-responsive-and-reports-csv",
+        "task": "FE-106",
+        "startedAt": "2026-11-24T15:52:50.003Z",
+        "status": "PASSED",
+        "observed": {
+          "pages": [
+            {
+              "route": "/admin/dashboard",
+              "actual": "/admin/dashboard",
+              "text": "Tổng quan hệ thống\nTạo lớp học mới\nQuản lý tài khoản\nBáo cáo thống kê\nTỔNG HỌC VIÊN\n38\nChi tiết\nGIẢNG VIÊN HOẠT ĐỘNG\n24\nChi tiết\nLỚP HỌC ĐANG MỞ\n206\nQuản lý\nBÀI TẬP ĐÃ GIAO\n27\nBáo cáo\nSo sánh hiệu suất & Hoàn thành theo lớp học\nĐiểm TB\nHoàn thành\nENG-644\nSEL1795535481217548c93-Foreign-a2ee70\n0%\n/\n0%\nENG-643\nSEL1795535481217548c93-Main-5ee4d2\n50%\n/\n30%\nENG-642\nSEL179553548120922497d-Foreign-b4e90d\n0%\n/\n0%\nENG-641\nSEL179553548120922497d-Main-a7a15f\n100%\n/\n8%\nENG-326\nSEL179510807102828222a-Foreign-77afbb\n0%\n/\n0%\nENG-325\nSEL179510807102828222a-Main-5a1dd8\n100%\n/\n50%\nBáo cáo chi tiết\nPhân bổ năng l",
+              "overflow": false
+            },
+            {
+              "route": "/admin/reports",
+              "actual": "/admin/reports",
+              "text": "Báo cáo & Thống kê\nXuất báo cáo (CSV)\nTỔNG LỚP ĐANG THEO DÕI\n9\nTỶ LỆ HOÀN THÀNH BÀI TẬP\n35.29%\nĐIỂM TRUNG BÌNH TOÀN KHÓA\n80.79%\nBÀI TẬP CHỜ CHẤM\n22\nTỔNG NGƯỜI DÙNG\n70\nTỔNG BÀI NỘP\n1167\nTỔNG BÀI TẬP ĐÃ GIAO\n27\nPhổ điểm thống kê theo lớp học\nDựa trên 9 lớp học trong phạm vi lọc\n44%\n4 lớp\nXuất sắc (≥ 85%)\n0%\n0 lớp\nKhá - Giỏi (70-84%)\n11%\n1 lớp\nTrung bình (50-69%)\n44%\n4 lớp\nCần cải thiện (< 50%)\nBộ lọc dữ liệu báo cáo\nTất cả\nHôm nay\n7 ngày qua\n30 ngày qua\nTháng này\nTỪ NGÀY\nĐẾN NGÀY\nGIÁO VIÊN PHỤ TRÁCH\nTất cả giảng viên\nTrần Anh Thắng (GV-002)\nGiáo viên Test Automation (GV-007)\nGiáo viên Test Autom",
+              "overflow": false
+            },
+            {
+              "route": "/admin/accounts",
+              "actual": "/admin/accounts",
+              "text": "Quản lý tài khoản\nThêm tài khoản mới\nTất cả\n70\nStudent\n6\nTeacher\n3\nAdmin\n1\nTrạng thái\nHoạt động\nKhóa\nID / AVATAR EMAIL & SĐT VAI TRÒ TRẠNG THÁI THAO TÁC\nTN\nHoàng Thanh Ngân\nAD-0001\nhoang.thanh.ngan@hotung9108.me\nADMIN\nHoạt động\nAT\nTrần Anh Thắng\nGV-0002\ntran.anh.thang@gmail.com\nTEACHER\nHoạt động\nDM\nNguyễn Diệu Mai\nHV-0003\nnguyen.dieu.mai@gmail.com\nSTUDENT\nHoạt động\nVT\nNguyen Van Test\nHV-0004\nabc@abc.abc\nSTUDENT\nHoạt động\nVT\nNguyễn Văn Tú\nHV-0005\nvantu@gmail.com\nSTUDENT\nHoạt động\nVT\nHo Viet Tung\nHV-0006\nnisit44280@nbasweeps.com\nSTUDENT\nHoạt động\nTA\nGiáo viên Test Automation\nGV-0007\nteacher_test",
+              "overflow": false
+            },
+            {
+              "route": "/admin/classes",
+              "actual": "/admin/classes",
+              "text": "Quản lý lớp học\nKho Lưu Trữ & Lịch Sử Lớp Học\nTạo lớp học mới\nTất cả lớp học\nĐang mở\nĐã hoàn thành\nĐã hủy\nMÃ LỚP TÊN LỚP HỌC GIẢNG VIÊN TRÌNH ĐỘ TRẠNG THÁI THAO TÁC\nENG-644 SEL1795535481217548c93-Foreign-a2ee70 GV #6198 Tiếng Anh Giao Tiếp Đang mở\nXem chi tiết\nĐóng lớp\nENG-643 SEL1795535481217548c93-Main-5ee4d2 GV #6193 Tiếng Anh Giao Tiếp Đang mở\nXem chi tiết\nĐóng lớp\nENG-642 SEL179553548120922497d-Foreign-b4e90d GV #6197 Tiếng Anh Giao Tiếp Đang mở\nXem chi tiết\nĐóng lớp\nENG-641 SEL179553548120922497d-Main-a7a15f GV #6194 Tiếng Anh Giao Tiếp Đang mở\nXem chi tiết\nĐóng lớp\nENG-639 SEL1795534508",
+              "overflow": false
+            },
+            {
+              "route": "/admin/teachers",
+              "actual": "/admin/teachers",
+              "text": "Quản Lý Giáo Viên\nThêm giáo viên\nTỔNG ĐỘI NGŨ GIẢNG VIÊN\n25\n24 đang hoạt động\nLỚP ĐANG GIẢNG DẠY\n100\n4.0 lớp/GV\nQUY CHUẨN ĐÀO TẠO\n100%\nĐạt chuẩn đào tạo\nAT\nTrần Anh Thắng\nGV-002\nĐang hoạt động\ntran.anh.thang@gmail.com\nChuyên môn\nChưa cập nhật\nLớp phụ trách: 0 lớp\nXem chi tiết\nTA\nGiáo viên Test Automation\nGV-007\nĐã khóa\nteacher_test_1794664147210@englishhub.com\nChuyên môn\nChưa cập nhật\nLớp phụ trách: 0 lớp\nXem chi tiết\nTA\nGiáo viên Test Automation\nGV-009\nĐang hoạt động\nteacher_test_1794665152339@englishhub.com\nChuyên môn\nChưa cập nhật\nLớp phụ trách: 0 lớp\nXem chi tiết\nTA\nGiáo viên Test Automati",
+              "overflow": false
+            },
+            {
+              "route": "/admin/students",
+              "actual": "/admin/students",
+              "text": "Quản Lý Học Viên\nThêm học viên\nTỔNG SỐ HỌC VIÊN\n40\n10 tài khoản đang hoạt động\nTRẠNG THÁI HỆ THỐNG\n100%\nTỷ lệ kích hoạt\nTÀI KHOẢN TẠM KHÓA\n0\nCần hỗ trợ học vụ\nTất cả trạng thái\nHoạt động\nBị khóa\nMÃ HV HỌ VÀ TÊN EMAIL TRẠNG THÁI THAO TÁC\nHV-0003\nNguyễn Diệu Mai\nnguyen.dieu.mai@gmail.com\nHoạt động\nKhóa\nChi tiết\nHV-0004\nNguyen Van Test\nabc@abc.abc\nHoạt động\nKhóa\nChi tiết\nHV-0005\nNguyễn Văn Tú\nvantu@gmail.com\nHoạt động\nKhóa\nChi tiết\nHV-0006\nHo Viet Tung\nnisit44280@nbasweeps.com\nHoạt động\nKhóa\nChi tiết\nHV-0008\nHọc viên Test Automation\nstudent_test_1794664155476@englishhub.com\nHoạt động\nKhóa\nChi tiế",
+              "overflow": false
+            },
+            {
+              "route": "/admin/audit/gradings",
+              "actual": "/admin/audit/gradings",
+              "text": "Lịch Sử Chấm Điểm\nXuất CSV Lịch Sử\nTất cả bài chấm\n100\nĐã hoàn tất\n58\nAI Đã chấm\n1\nChờ duyệt\n38\nThất bại\n3\nTất cả mức điểm\nĐã có điểm chốt\nChưa có điểm chốt\nMÃ CHẤM BÀI TẬP & LỚP HỌC GIÁO VIÊN HỌC VIÊN TRẠNG THÁI ĐIỂM CHỐT NHẬT KÝ SỬA ĐIỂM\nGR-1515\nSEL1795535481217548c93-WRITING-8d5230f5b9\nSEL1795535481217548c93-Main-5ee4d2\nSelenium teacher hhefbifaia Selenium student ddcfacafcd\nĐang chờ duyệt\nChưa có điểm\nXem lịch sử sửa điểm\nGR-1514\nSEL1795535481217548c93-WRITING-773d596d5b\nSEL1795535481217548c93-Main-5ee4d2\nSelenium teacher hhefbifaia Selenium student ddcfacafcd\nĐang chờ duyệt\nChưa có điểm\nX",
+              "overflow": false
+            },
+            {
+              "route": "/admin/settings",
+              "actual": "/admin/profile",
+              "text": "Quản Lý Tài Khoản Cá Nhân\nThông tin cá nhân\nBảo mật & Mật khẩu\nSF\nSelenium UiAdmin fidafhfdbh\nQuản trị viên\nChọn ảnh đại diện mẫu\nHọ và tên *\nChỉ gồm chữ cái, dấu cách, gạch nối hoặc dấu nháy đơn (2 - 50 ký tự), không chứa số hay ký tự đặc biệt.\nMã định danh\nEmail liên hệ *\nSố điện thoại\nĐơn vị / Phòng ban\nLưu thay đổi",
+              "overflow": false
+            }
+          ],
+          "csv": {
+            "file": "bao_cao_thong_ke_2026-11-24T15-53-05.csv",
+            "ms": 1210,
+            "bytes": 1247,
+            "bom": "efbbbf",
+            "text": "﻿BÁO CÁO THỐNG KÊ HỆ THỐNG ENGLIS开放\r\nThời gian xuất,22:53:05 24/11/2026\r\nKhoảng thời gian,Tất cả - Hiện tại\r\n\r\nTỔNG QUAN HỆ THỐNG\r\nTổng số lớp,11\r\nTổng bài tập đã giao,28\r\nTỷ lệ hoàn thành trung bình,35.85%\r\nĐiểm trung bình toàn hệ thống,80.79%\r\nBài tập chờ chấm,23\r\n\r\nCHI TIẾT CÁC LỚP HỌC\r\nMã lớp,Tên lớp học,Trạng thái,Bài tập đã giao,Tỷ lệ hoàn thành (%),Điểm trung bình (%)\r\n646,SEL1795535575743836c9c-Foreign-71360c,Đang hoạt động,0,0%,0%\r\n645,SEL1795535575743836c9c-Main-2a869f,Đang hoạt động,0,0%,0%\r\n644,SEL1795535481217548c93-Foreign-a2ee70,Đang hoạt động,0,0%,0%\r\n643,SEL1795535481217548c93-Main-5ee4d2,Đang hoạt động,6,33.33%,50%\r\n642,SEL179553548120922497d-Foreign-b4e90d,Đang hoạt động,0,0%,0%\r\n641,SEL179553548120922497d-Main-a7a15f,Đang hoạt động,6,8.33%,100%\r\n326,SEL179510807102828222a-Foreign-77afbb,Đang hoạt động,0,0%,0%\r\n325,SEL179510807102828222a-Main-5a1dd8,Đang hoạt động,1,50%,100%\r\n3,Lớp học Claude Code,Đang hoạt động,0,0%,0%\r\n2,IELTS Foundation – Lớp kiểm thử 01,Đang hoạt động,9,88.89%,88%\r\n1,Lớp TS276,Đang hoạt động,6,27.78%,89.5%"
+          },
+          "mobileOverflow": true
+        },
+        "url": "https://staging.hotung9108.me/admin/reports"
+      }
+    }
+  ]
+}

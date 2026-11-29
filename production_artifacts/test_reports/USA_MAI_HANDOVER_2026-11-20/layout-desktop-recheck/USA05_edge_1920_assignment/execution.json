@@ -1,0 +1,71 @@
+{
+  "id": "USA05_edge_1920_assignment",
+  "parentId": "NFR_008",
+  "title": "Edge desktop layout recheck assignment",
+  "requirement": "USA05",
+  "requirementDecisionIds": [
+    "SRS-USA-05"
+  ],
+  "variant": {
+    "browser": "edge",
+    "width": 1920,
+    "height": 1080,
+    "form": "assignment"
+  },
+  "startedAt": "2026-11-20T15:39:49.421Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:39:49.422Z",
+      "status": "PASSED",
+      "durationMs": 440
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:39:49.863Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-20T15:39:49.864Z",
+      "status": "PASSED",
+      "durationMs": 1730
+    },
+    {
+      "phase": "Execution",
+      "description": "Bố cục edge 1920x1080: assignment, zoom 100%",
+      "at": "2026-11-20T15:39:51.704Z",
+      "status": "PASSED",
+      "durationMs": 2832
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:39:54.722Z",
+      "status": "PASSED",
+      "durationMs": 46
+    }
+  ],
+  "screenshots": [
+    "USA05_edge_1920_assignment/001-step.png",
+    "USA05_edge_1920_assignment/002-assignment-form.png",
+    "USA05_edge_1920_assignment/003-step.png",
+    "USA05_edge_1920_assignment/004-final.png"
+  ],
+  "evidence": [
+    "USA05_edge_1920_assignment/actual-viewport.json",
+    "USA05_edge_1920_assignment/desktop-layout.json",
+    "USA05_edge_1920_assignment/browser-network-and-loading.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "PASSED",
+  "durationMs": 5347,
+  "finishedAt": "2026-11-20T15:39:54.769Z"
+}

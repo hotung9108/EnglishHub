@@ -1,0 +1,186 @@
+{
+  "updatedAt": "2026-11-21",
+  "refs": {
+    "HEAD": "ec5f9caed7c86cdba93fd2f7e8e31c2ebace2e3a",
+    "origin/develop": "c959bdc9bfefd08823098d90227f073c2acbbd2e",
+    "origin/staging": "8252cd6f5f5e85c1847d21a3cc6c4e66200eb33c"
+  },
+  "totalMatches": 5,
+  "rules": [
+    {
+      "id": "DEC-SUBMIT-MODULE-ONLY",
+      "title": "Nộp module không tự nộp toàn bài",
+      "uc": [
+        "UC016",
+        "UC017",
+        "UC018",
+        "UC019",
+        "UC021"
+      ],
+      "rule": "Nộp một module giữ parent IN_PROGRESS, trở về overview; cho review/sửa module, kể cả nghe lại/ghi lại Speaking.",
+      "examples": [
+        "Nộp Reading trong bàiReading+Writing → Writing vẫn làm được, parent chưa hoàn tất."
+      ],
+      "sources": [
+        {
+          "id": "issue:355",
+          "title": "[FE][Multi-module Submission][BUG-20] Kiểm chứng việc nộp một module làm hoàn tất cả bài khi còn phần khác",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/355",
+          "state": "CLOSED",
+          "date": "2026-11-17T14:32:59Z"
+        },
+        {
+          "id": "pr:387",
+          "title": "fix(FE-97): isolate module submission from whole assignment finalization (refs #355, #371)",
+          "url": "https://github.com/hotung9108/EnglishHub/pull/387",
+          "state": "MERGED",
+          "reviewDecision": "APPROVED",
+          "date": "2026-11-20T01:29:33Z",
+          "mergeCommit": "11a0b37c833ce6874f42f9f369be30bea5d546dc"
+        }
+      ],
+      "cases": [],
+      "status": "DECIDED",
+      "version": "Theo nguồn và phiên bản liên kết",
+      "notes": []
+    },
+    {
+      "id": "DEC-QUIZ-RENDER",
+      "title": "Trắc nghiệm hiển thị nội dung và ID thật",
+      "uc": [
+        "UC018",
+        "UC019"
+      ],
+      "rule": "Hiển thị nội dung options, không chỉA/B/C/D; SHORT_ANSWER dùng ô nhập. Payload dùng questionId/optionId thật, không ánh xạA→1 tùy ý.",
+      "examples": [
+        "Option cóID 42 vẫn gửi 42; SHORT_ANSWER không hiện options giả."
+      ],
+      "sources": [
+        {
+          "id": "issue:177",
+          "title": "[API/FE][Student Quiz] Câu trắc nghiệm chỉ hiện A/B/C/D, thiếu nội dung đáp án lựa chọn",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/177",
+          "state": "CLOSED",
+          "date": "2026-11-05T14:19:28Z"
+        },
+        {
+          "id": "issue:182",
+          "title": "[FE][Student Quiz] Câu SHORT_ANSWER hiển thị lựa chọn A/B/C/D thay vì ô nhập",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/182",
+          "state": "CLOSED",
+          "date": "2026-11-05T14:19:33Z"
+        },
+        {
+          "id": "pr:268",
+          "title": "fix(FE-60): harden rendering and submission recovery",
+          "url": "https://github.com/hotung9108/EnglishHub/pull/268",
+          "state": "MERGED",
+          "reviewDecision": "APPROVED",
+          "date": "2026-11-04T09:26:40Z",
+          "mergeCommit": "470c1eecacfe6f929b1046f721bd927766a1138a"
+        }
+      ],
+      "cases": [],
+      "status": "DECIDED",
+      "version": "Theo nguồn và phiên bản liên kết",
+      "notes": []
+    },
+    {
+      "id": "DEC-PRESIGNED-AUDIO",
+      "title": "Audio Listening/Speaking dùng signed URL",
+      "uc": [
+        "UC017",
+        "UC019",
+        "UC024",
+        "UC032"
+      ],
+      "rule": "Phát audio private qua presigned GET; giáo viên upload Listening và học viên upload bài dùng flow request URL→PUTS 3→confirm. Không dùng URL/s 3-upload tự nối cho private bucket.",
+      "examples": [
+        "Content-TypePUT khớp MIME đã ký; URLhết hạn yêu cầu URLmới."
+      ],
+      "sources": [
+        {
+          "id": "pr:311",
+          "title": "fix(FE-76): phát audio Listening và audio Speaking qua presigned URL",
+          "url": "https://github.com/hotung9108/EnglishHub/pull/311",
+          "state": "MERGED",
+          "reviewDecision": "APPROVED",
+          "date": "2026-11-09T00:52:17Z",
+          "mergeCommit": "c2535fd868a0becb1feb71a8fb4a42263763068a"
+        },
+        {
+          "id": "doc:docs/api/file-upload-guide-module-audio-and-submission-files.md",
+          "title": "docs/api/file-upload-guide-module-audio-and-submission-files.md",
+          "url": "https://github.com/hotung9108/EnglishHub/blob/ec5f9caed7c86cdba93fd2f7e8e31c2ebace2e3a/docs/api/file-upload-guide-module-audio-and-submission-files.md",
+          "path": "docs/api/file-upload-guide-module-audio-and-submission-files.md",
+          "date": "HEAD snapshot"
+        },
+        {
+          "id": "doc:docs/features/FE-76-listening-prompt-and-speaking-submission-audio.md",
+          "title": "docs/features/FE-76-listening-prompt-and-speaking-submission-audio.md",
+          "url": "https://github.com/hotung9108/EnglishHub/blob/ec5f9caed7c86cdba93fd2f7e8e31c2ebace2e3a/docs/features/FE-76-listening-prompt-and-speaking-submission-audio.md",
+          "path": "docs/features/FE-76-listening-prompt-and-speaking-submission-audio.md",
+          "date": "HEAD snapshot"
+        }
+      ],
+      "cases": [],
+      "status": "DECIDED",
+      "version": "Theo nguồn và phiên bản liên kết",
+      "notes": []
+    },
+    {
+      "id": "DEC-LISTEN-UNLIMITED",
+      "title": "Không giới hạn lượt nghe",
+      "uc": [
+        "UC019"
+      ],
+      "rule": "Không giới hạn số lần nghe bàiNghe; không giữ một ca fail chỉ vì nghe quáN lần vẫn được.",
+      "examples": [
+        "Nghe lại nhiều lần vẫn được trong điều kiện bài hợp lệ."
+      ],
+      "sources": [
+        {
+          "id": "user:confirmed",
+          "title": "đặc tả đã chốt.md",
+          "path": "D:\\tmp\\đặc tả đã chốt.md",
+          "date": "User supplied 2026-11-16"
+        },
+        {
+          "id": "issue:354",
+          "title": "[FE][Assignment Validation][BUG-19] Rà giới hạn tiêu đề, Writing và tệp theo đặc tả đã chốt",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/354",
+          "state": "OPEN",
+          "date": "2026-11-17T15:25:42Z"
+        }
+      ],
+      "cases": [],
+      "status": "DECIDED",
+      "version": "Theo nguồn và phiên bản liên kết",
+      "notes": []
+    },
+    {
+      "id": "SRS-UC019",
+      "title": "Làm bài tập nghe",
+      "uc": [
+        "UC019"
+      ],
+      "rule": "Mã Use case\nUC019\nTên Use case\nLàm bài tập nghe\nTác nhân\nHọc viên.\nMục tiêu\nNghe ngữliệu âm thanh và hoàn thành các câu hỏi kiểm tra kỹnăng Nghe.\nMô tảtổng quan\nHọc viên nghe file audio do bài tập cung cấp và chọn đáp án tương ứng.\nYêu cầu tham\nkhảo\nTiêu chuẩn bài kiểm tra kỹnăng Listening.\nTiền điều kiện\nThiết bịhọc viên có thiết bịphát âm thanh hoạt động bình thường.\nDòng sựkiện\nchính\n1. Học viên chọn phần bài tập kỹnăng Nghe.\n2. Hệthống hiển thịtrình phát âm thanh và các câu hỏi.\n3. Học viên bấm phát audio và tập trung nghe nội dung.\n4. Học viên chọn đáp án trắc nghiệm hoặc nhập từcòn thiếu vào ô trảlời.\n5. Học viên hoàn thành phần nghe và chọn Lưu câu trảlời bài Nghe.\n6. Hệthống kiểm tra và lưu trữđáp án của học viên.\nCác dòng sựkiện\nphụ\n- Học viên chưa trảlời hết câu hỏi: Hệthống hiển thịcảnh báo sốlượng câu\ncòn trống đểhọc viên kiểm tra lại.\nHậu điều kiện\nDanh sách câu trảlời của bài Nghe được ghi nhận vào hệthống.\nBảng 22: Đặc tảca sửdụng UC019: Làm bài tập nghe\nHình 39: UI làm bài tập nghe\n65",
+      "examples": [],
+      "sources": [
+        {
+          "id": "srs:final-pdf-2026-11-21",
+          "title": "01.-SRS-Đặc-tả-yêu-cầu-Group-04 (1).pdf",
+          "path": "D:\\tmp\\01.-SRS-Đặc-tả-yêu-cầu-Group-04 (1).pdf",
+          "date": "2026-11-21"
+        }
+      ],
+      "cases": [],
+      "status": "BASELINE_SRS",
+      "version": "Final PDF page 67 / printed 65",
+      "notes": [
+        "Bản PDF cuối người dùng chỉ định; các quyết định bổ sung đã chốt áp dụng phần tương ứng, không tự thêm yêu cầu đã bị PDF mới bỏ."
+      ],
+      "previousVersion": "final_2:814"
+    }
+  ]
+}

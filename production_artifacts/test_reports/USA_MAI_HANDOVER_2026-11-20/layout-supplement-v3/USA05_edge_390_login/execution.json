@@ -1,0 +1,65 @@
+{
+  "id": "USA05_edge_390_login",
+  "parentId": "NFR_008",
+  "title": "Layout login",
+  "requirement": "USA05",
+  "requirementDecisionIds": [
+    "SRS-USA-05"
+  ],
+  "variant": {
+    "browser": "edge",
+    "width": 390,
+    "height": 844,
+    "form": "login",
+    "skipInitialLogin": true
+  },
+  "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+  "startedAt": "2026-11-20T15:38:03.321Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:38:03.322Z",
+      "status": "PASSED",
+      "durationMs": 447
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:38:03.770Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Bố cục edge 390x844: login, zoom 100%",
+      "at": "2026-11-20T15:38:03.771Z",
+      "status": "PASSED",
+      "durationMs": 1094
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:38:05.027Z",
+      "status": "PASSED",
+      "durationMs": 81
+    }
+  ],
+  "screenshots": [
+    "USA05_edge_390_login/001-login-form.png",
+    "USA05_edge_390_login/002-step.png",
+    "USA05_edge_390_login/003-final.png"
+  ],
+  "evidence": [
+    "USA05_edge_390_login/actual-viewport.json",
+    "USA05_edge_390_login/desktop-layout.json",
+    "USA05_edge_390_login/browser-network-and-loading.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "PASSED",
+  "durationMs": 1787,
+  "finishedAt": "2026-11-20T15:38:05.109Z"
+}

@@ -1,0 +1,351 @@
+[
+  {
+    "name": "teacher-empty-email-before",
+    "at": "2026-11-16T12:54:22.834Z",
+    "data": {
+      "url": "https://staging.hotung9108.me/admin/teachers/create",
+      "text": "EnglishHub\nQuản trị viên\nTỔNG QUAN\nTổng quan\nQUẢN TRỊ HỆ THỐNG\nQuản lý tài khoản\nQuản lý Lớp học\nGiáo viên\nHọc viên\nKẾT QUẢ & TIẾN ĐỘ\nBáo cáo & Thống kê\nLịch Sử Chấm Điểm\nCài đặt hệ thống\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSE\nSelenium UiAdmin ecchehiffg\nQuản trị viên\nThêm giáo viên mới\n1\nBƯỚC 1\nThông tin cá nhân\n2\nBƯỚC 2\nChuyên môn & Chứng chỉ\n3\nBƯỚC 3\nPhân công lớp & Lưu\nHọ và tên giảng viên *\nChỉ gồm chữ cái, dấu cách, gạch nối hoặc dấu nháy đơn (2 - 50 ký tự)\nMã định danh (GV Code)\nSố điện thoại\nEmail *\nMật khẩu khởi tạo\nTiếp theo: Năng lực chuyên môn\nXEM TRƯỚC GIẢNG VIÊN\nRE\nIndependent Required Email\nGV-NEW\nEmail: —\nSĐT: —"
+    }
+  },
+  {
+    "name": "teacher-empty-email-control",
+    "at": "2026-11-16T12:54:22.865Z",
+    "data": {
+      "enabled": false,
+      "required": "true",
+      "ariaInvalid": null
+    }
+  },
+  {
+    "name": "teacher-empty-email-after-click",
+    "at": "2026-11-16T12:54:22.962Z",
+    "data": {
+      "url": "https://staging.hotung9108.me/admin/teachers/create",
+      "text": "EnglishHub\nQuản trị viên\nTỔNG QUAN\nTổng quan\nQUẢN TRỊ HỆ THỐNG\nQuản lý tài khoản\nQuản lý Lớp học\nGiáo viên\nHọc viên\nKẾT QUẢ & TIẾN ĐỘ\nBáo cáo & Thống kê\nLịch Sử Chấm Điểm\nCài đặt hệ thống\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSE\nSelenium UiAdmin ecchehiffg\nQuản trị viên\nThêm giáo viên mới\n1\nBƯỚC 1\nThông tin cá nhân\n2\nBƯỚC 2\nChuyên môn & Chứng chỉ\n3\nBƯỚC 3\nPhân công lớp & Lưu\nHọ và tên giảng viên *\nChỉ gồm chữ cái, dấu cách, gạch nối hoặc dấu nháy đơn (2 - 50 ký tự)\nMã định danh (GV Code)\nSố điện thoại\nEmail *\nMật khẩu khởi tạo\nTiếp theo: Năng lực chuyên môn\nXEM TRƯỚC GIẢNG VIÊN\nRE\nIndependent Required Email\nGV-NEW\nEmail: —\nSĐT: —"
+    }
+  },
+  {
+    "name": "teacher-empty-email-after-enter",
+    "at": "2026-11-16T12:54:23.089Z",
+    "data": {
+      "url": "https://staging.hotung9108.me/admin/teachers/create",
+      "text": "EnglishHub\nQuản trị viên\nTỔNG QUAN\nTổng quan\nQUẢN TRỊ HỆ THỐNG\nQuản lý tài khoản\nQuản lý Lớp học\nGiáo viên\nHọc viên\nKẾT QUẢ & TIẾN ĐỘ\nBáo cáo & Thống kê\nLịch Sử Chấm Điểm\nCài đặt hệ thống\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSE\nSelenium UiAdmin ecchehiffg\nQuản trị viên\nThêm giáo viên mới\n1\nBƯỚC 1\nThông tin cá nhân\n2\nBƯỚC 2\nChuyên môn & Chứng chỉ\n3\nBƯỚC 3\nPhân công lớp & Lưu\nHọ và tên giảng viên *\nChỉ gồm chữ cái, dấu cách, gạch nối hoặc dấu nháy đơn (2 - 50 ký tự)\nMã định danh (GV Code)\nSố điện thoại\nEmail *\nMật khẩu khởi tạo\nTiếp theo: Năng lực chuyên môn\nXEM TRƯỚC GIẢNG VIÊN\nRE\nIndependent Required Email\nGV-NEW\nEmail: —\nSĐT: —"
+    }
+  },
+  {
+    "name": "delete-list",
+    "at": "2026-11-16T12:54:29.105Z",
+    "data": {
+      "url": "https://staging.hotung9108.me/teacher/assignments",
+      "text": "EnglishHub\nGiáo viên\nTỔNG QUAN\nTổng quan\nGIẢNG DẠY\nLớp học của tôi\nQuản lý bài tập\nKẾT QUẢ & TIẾN ĐỘ\nTiến độ học tập lớp\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSE\nSelenium teacher eejhfdbeff\nGiáo viên\nQuản lý bài tập\nTất cả các lớp\nSEL17948336502943d6f33-Main-fe502e\nGiao bài tập mới\nTổng bài tập\n1\nĐang mở\n1\nChờ chấm điểm\n0\nTỷ lệ nộp bài\n50\n%\nTất cả kỹ năng\n1\nWriting\nSpeaking\nReading\nListening\nHW-467\nSEL17948336502943d6f33-Main-fe502e\nReading\nĐã chấm hoàn tất\nSEL17948336502943d6f33-READING-c839faf3c1\nHạn nộp: 19:54, 23/11\n(Còn 7 ngày)\n•\nĐã nộp: 1/2 (50%)\nChỉnh sửa\nQuản lý bài nộp\nHiển thị 1 - 1 trên tổng số 1 bài tập\nSố dòng:\n5\n10\n20\n50\n1"
+    }
+  },
+  {
+    "name": "delete-list-controls",
+    "at": "2026-11-16T12:54:29.386Z",
+    "data": [
+      {
+        "text": "Giao bài tập mới",
+        "title": "",
+        "label": null,
+        "href": null
+      },
+      {
+        "text": "Tất cả kỹ năng\n1",
+        "title": "",
+        "label": null,
+        "href": null
+      },
+      {
+        "text": "Writing",
+        "title": "",
+        "label": null,
+        "href": null
+      },
+      {
+        "text": "Speaking",
+        "title": "",
+        "label": null,
+        "href": null
+      },
+      {
+        "text": "Reading",
+        "title": "",
+        "label": null,
+        "href": null
+      },
+      {
+        "text": "Listening",
+        "title": "",
+        "label": null,
+        "href": null
+      },
+      {
+        "text": "Chỉnh sửa",
+        "title": "Chỉnh sửa bài tập này",
+        "label": null,
+        "href": null
+      },
+      {
+        "text": "Quản lý bài nộp",
+        "title": "",
+        "label": null,
+        "href": null
+      },
+      {
+        "text": "",
+        "title": "Trang đầu",
+        "label": "Trang đầu",
+        "href": null
+      },
+      {
+        "text": "",
+        "title": "Trang trước",
+        "label": "Trang trước",
+        "href": null
+      },
+      {
+        "text": "1",
+        "title": "",
+        "label": "Trang 1",
+        "href": null
+      },
+      {
+        "text": "",
+        "title": "Trang sau",
+        "label": "Trang sau",
+        "href": null
+      },
+      {
+        "text": "",
+        "title": "Trang cuối",
+        "label": "Trang cuối",
+        "href": null
+      }
+    ]
+  },
+  {
+    "name": "delete-detail",
+    "at": "2026-11-16T12:54:31.074Z",
+    "data": {
+      "url": "https://staging.hotung9108.me/teacher/assignments/467",
+      "text": "EnglishHub\nGiáo viên\nTỔNG QUAN\nTổng quan\nGIẢNG DẠY\nLớp học của tôi\nQuản lý bài tập\nKẾT QUẢ & TIẾN ĐỘ\nTiến độ học tập lớp\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSE\nSelenium teacher eejhfdbeff\nGiáo viên\nQuay lại Thư viện bài tập\nSEL17948336502943d6f33-READING-c839faf3c1\nĐang mở (Open)\nLớp: SEL17948336502943d6f33-Main-fe502e\n•\nHạn nộp: 19:54 23/11/2026\n•\nReading Task\nQuản lý bài nộp\nChỉnh sửa bài tập\nĐóng bài tập\nKỹ năng đánh giá\nReading\nSố câu hỏi / Phần thi\n1 câu hỏi\nThời hạn nộp bài\n19:54\n23/11/2026\nTiến độ nộp bài\n1/2\nNội dung đề bài\nSRS READING: describe daily practice in English.\nDanh sách câu hỏi đề bài\n1 câu\nBộ câu hỏi trắc nghiệm / tự luận học sinh phải hoàn thành\nChỉnh sửa bộ câu hỏi\n1\nĐIỀN TỪ / TỰ LUẬN\n10 điểm\nSRS question 1: type apple\nĐáp án chuẩn: apple\nQuản lý bài nộp & Chấm điểm học viên\nLớp hiện có 1/2 học sinh đã nộp bài (0 bài đang chờ chấm điểm).\nMở trang Quản lý chấm & Bảng điểm"
+    }
+  },
+  {
+    "name": "delete-detail-controls",
+    "at": "2026-11-16T12:54:31.205Z",
+    "data": [
+      {
+        "text": "Quay lại Thư viện bài tập",
+        "title": "",
+        "label": null,
+        "href": null
+      },
+      {
+        "text": "Quản lý bài nộp",
+        "title": "",
+        "label": null,
+        "href": null
+      },
+      {
+        "text": "Chỉnh sửa bài tập",
+        "title": "",
+        "label": null,
+        "href": null
+      },
+      {
+        "text": "Đóng bài tập",
+        "title": "",
+        "label": null,
+        "href": null
+      },
+      {
+        "text": "Chỉnh sửa bộ câu hỏi",
+        "title": "",
+        "label": null,
+        "href": null
+      },
+      {
+        "text": "Mở trang Quản lý chấm & Bảng điểm",
+        "title": "",
+        "label": null,
+        "href": null
+      }
+    ]
+  },
+  {
+    "name": "delete-edit",
+    "at": "2026-11-16T12:54:32.721Z",
+    "data": {
+      "url": "https://staging.hotung9108.me/teacher/assignments/467/edit",
+      "text": "EnglishHub\nGiáo viên\nTỔNG QUAN\nTổng quan\nGIẢNG DẠY\nLớp học của tôi\nQuản lý bài tập\nKẾT QUẢ & TIẾN ĐỘ\nTiến độ học tập lớp\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSE\nSelenium teacher eejhfdbeff\nGiáo viên\nQuản lý bài tập\n/\nSEL17948336502943d6f33-Main-fe502e\n/\nChỉnh sửa bài tập\nSEL17948336502943d6f33-Main-fe502e\nĐang mở (Active)\nCác phần thi / Modules của bài tập\n1 phần thi\nThêm module\n1\nĐọc (Reading)\nĐANG CHỈNH SỬA: PHẦN 1\nThang điểm:\nBài Đọc Hiểu\nNhập tiêu đề và toàn bộ nội dung văn bản bài đọc.\nTIÊU ĐỀ BÀI ĐỌC *\nNỘI DUNG VĂN BẢN BÀI ĐỌC *\nĐộ dài bài đọc: 7 từ\nSRS READING: describe daily practice in English.\nDanh Sách Câu Hỏi & Đáp Án\nTạo các câu hỏi trắc nghiệm hoặc điền từ cho bài đọc.\nTrắc nghiệm\nĐiền từ / Ngắn\nTổng điểm module: 10 điểm • Gồm 1 câu hỏi • Mỗi câu: 10 điểm\n(Điểm chia đều tự động theo thang điểm tổng module)\n1\nĐIỀN TỪ / NGẮN\n10 điểm\nNỘI DUNG CÂU HỎI *\nĐÁP ÁN CHÍNH XÁC *\nChèn câu hỏi ngay bên dưới câu này:\nTrắc nghiệm\nĐiền từ\nLịch Nộp Bài\nThời gian mở đề và hạn nộp.\nTHỜI GIAN MỞ ĐỀ (OPEN AT)\nHẠN CHÓT NỘP BÀI (CLOSE AT) *\nSỐ LẦN NỘP TỐI ĐA\nThống kê nộp bài lớp\nĐã nộp bài:\n1 / 2 học viên\nTổng quan đề thi\n#1\nĐọc (Reading)\n10 điểm\nXem trước đề thi\nLưu thay đổi bài tập\nĐóng nộp bài"
+    }
+  },
+  {
+    "name": "delete-edit-controls",
+    "at": "2026-11-16T12:54:32.944Z",
+    "data": [
+      {
+        "text": "Quản lý bài tập",
+        "title": "",
+        "label": null,
+        "href": null
+      },
+      {
+        "text": "Thêm module",
+        "title": "",
+        "label": null,
+        "href": null
+      },
+      {
+        "text": "Trắc nghiệm",
+        "title": "",
+        "label": null,
+        "href": null
+      },
+      {
+        "text": "Điền từ / Ngắn",
+        "title": "",
+        "label": null,
+        "href": null
+      },
+      {
+        "text": "",
+        "title": "Di chuyển câu hỏi lên trên",
+        "label": null,
+        "href": null
+      },
+      {
+        "text": "",
+        "title": "Di chuyển câu hỏi xuống dưới",
+        "label": null,
+        "href": null
+      },
+      {
+        "text": "",
+        "title": "Xóa câu hỏi này",
+        "label": null,
+        "href": null
+      },
+      {
+        "text": "Trắc nghiệm",
+        "title": "",
+        "label": null,
+        "href": null
+      },
+      {
+        "text": "Điền từ",
+        "title": "",
+        "label": null,
+        "href": null
+      },
+      {
+        "text": "Xem trước đề thi",
+        "title": "",
+        "label": null,
+        "href": null
+      },
+      {
+        "text": "Lưu thay đổi bài tập",
+        "title": "",
+        "label": null,
+        "href": null
+      },
+      {
+        "text": "Đóng nộp bài",
+        "title": "",
+        "label": null,
+        "href": null
+      }
+    ]
+  },
+  {
+    "name": "reading-fields",
+    "at": "2026-11-16T12:54:34.738Z",
+    "data": [
+      {
+        "placeholder": "Nhập tiêu đề bài tập mới...",
+        "tag": "INPUT",
+        "type": "text",
+        "value": "SEL17948336502943d6f33-IndependentMCQ"
+      },
+      {
+        "placeholder": "Tên gợi nhớ (VD: Passage 1, Task 1: Chart Description...)",
+        "tag": "INPUT",
+        "type": "text",
+        "value": ""
+      },
+      {
+        "placeholder": "10",
+        "tag": "INPUT",
+        "type": "text",
+        "value": "10"
+      },
+      {
+        "placeholder": "Ví dụ: THE EVOLUTION OF RENEWABLE ENERGY",
+        "tag": "INPUT",
+        "type": "text",
+        "value": "Independent keyboard reading"
+      },
+      {
+        "placeholder": "Dán hoặc gõ nội dung bài đọc tại đây. Bạn có thể tự do ngắt dòng giữa các đoạn văn...",
+        "tag": "TEXTAREA",
+        "type": "textarea",
+        "value": ""
+      },
+      {
+        "placeholder": "",
+        "tag": "INPUT",
+        "type": "datetime-local",
+        "value": "2026-11-16T19:54"
+      },
+      {
+        "placeholder": "",
+        "tag": "INPUT",
+        "type": "datetime-local",
+        "value": "2026-11-23T19:54"
+      },
+      {
+        "placeholder": "1",
+        "tag": "INPUT",
+        "type": "number",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "name": "probe-error",
+    "at": "2026-11-16T12:54:35.917Z",
+    "data": {
+      "name": "ElementClickInterceptedError",
+      "message": "element click intercepted: Element <button type=\"button\" class=\"btn btn-secondary bg-white btn-sm\">...</button> is not clickable at point (799, 717). Other element would receive the click: <div class=\"sticky-action-bar\">...</div>\n  (Session info: chrome=157.0.8103.52)"
+    }
+  },
+  {
+    "name": "probe-error-screen",
+    "at": "2026-11-16T12:54:35.997Z",
+    "data": {
+      "url": "https://staging.hotung9108.me/teacher/assignments/create",
+      "text": "EnglishHub\nGiáo viên\nTỔNG QUAN\nTổng quan\nGIẢNG DẠY\nLớp học của tôi\nQuản lý bài tập\nKẾT QUẢ & TIẾN ĐỘ\nTiến độ học tập lớp\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSE\nSelenium teacher eejhfdbeff\nGiáo viên\nQuản lý bài tập\n/\nSEL17948336502943d6f33-Main-fe502e\n/\nGiao bài tập mới\nLớp: SEL17948336502943d6f33-Main-fe502e\nCác phần thi / Modules của bài tập\n1 phần thi\nThêm module\n1\nĐọc (Reading)\nĐANG CHỈNH SỬA: PHẦN 1\nThang điểm:\nBài Đọc Hiểu\nNhập tiêu đề và toàn bộ nội dung văn bản bài đọc.\nTIÊU ĐỀ BÀI ĐỌC *\nNỘI DUNG VĂN BẢN BÀI ĐỌC *\nĐộ dài bài đọc: 9 từ\nAn apple is a fruit. Daily practice helps students.\nDanh Sách Câu Hỏi & Đáp Án\nTạo các câu hỏi trắc nghiệm hoặc điền từ cho bài đọc.\nTrắc nghiệm\nĐiền từ / Ngắn\nTổng điểm module: 10 điểm • Gồm 0 câu hỏi • Mỗi câu: 1 điểm\n(Điểm chia đều tự động theo thang điểm tổng module)\nChưa có câu hỏi nào. Vui lòng nhấn nút phía trên để thêm câu hỏi trắc nghiệm hoặc điền từ.\nLịch trình bài tập\nThời gian mở đề\nHạn chót nộp bài (Deadline)\nSố lần nộp tối đa\nTổng quan đề thi\n#1\nĐọc (Reading)\n10 điểm\nHủy bỏ\nXem thử giao diện học viên\nLưu bản nháp\nGiao bài tập\nĐã thêm phần thi Đọc (Reading) mới.\nĐã thêm phần thi Đọc (Reading) mới."
+    }
+  },
+  {
+    "name": "cleanup",
+    "at": "2026-11-16T12:54:46.576Z",
+    "data": {
+      "errors": [],
+      "retained": [
+        {
+          "type": "class",
+          "name": "SEL17948336502943d6f33-Main-fe502e",
+          "teacherId": 1138,
+          "state": "ARCHIVED",
+          "id": 142,
+          "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+        }
+      ],
+      "remaining": []
+    }
+  }
+]

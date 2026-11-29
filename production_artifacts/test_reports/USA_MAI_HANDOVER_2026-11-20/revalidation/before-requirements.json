@@ -1,0 +1,110 @@
+[
+  {
+    "id": "USA-01",
+    "verdict": "FAIL",
+    "title": "Nhãn và phản hồi biểu mẫu",
+    "tools": "NFR_001 + login-matrix + Vitest + Lighthouse",
+    "actual": "Đăng nhập có nhãn và native validation; 8/8 môi trường đăng nhập đạt. Màn tạo bài tập dùng placeholder thay nhãn cho tiêu đề, đã đối chiếu ảnh và Lighthouse. Các nhánh validation còn thiếu không được suy PASS.",
+    "cases": "RV-USA01-01..05",
+    "evidence": "lighthouse-v2/create-assignment-1366.html"
+  },
+  {
+    "id": "USA-02",
+    "verdict": "NOT VERIFIED",
+    "title": "Trạng thái và kết quả thao tác",
+    "tools": "NFR_002 + Vitest/RTL + snapshot hỗ trợ",
+    "actual": "4 ca Selenium pending/kết quả đạt; component test có API mock, pending và lỗi. Chưa đủ mọi instance thành công/thất bại trên UI-8; snapshot ban đầu không chứng minh trạng thái thoáng qua.",
+    "cases": "RV-USA02-01..04",
+    "evidence": "selenium-main/index.html"
+  },
+  {
+    "id": "USA-03",
+    "verdict": "NOT VERIFIED",
+    "title": "Điều hướng đúng vai trò và quay lại",
+    "tools": "NFR_003, Selenium bấm menu thật",
+    "actual": "Các menu và đường quay lại trong catalog đã chạy đạt. Chưa đủ đường đi tới cả bốn kỹ năng và mọi màn trên UI-8; không dùng mở URL trực tiếp của Lighthouse thay execution điều hướng.",
+    "cases": "RV-USA03-01..03",
+    "evidence": "selenium-main/index.html"
+  },
+  {
+    "id": "USA-04",
+    "verdict": "FAIL",
+    "title": "Nhất quán và tên truy cập",
+    "tools": "Checklist ảnh/DOM + NFR_004..007 + Lighthouse",
+    "actual": "Nút quay lại chỉ có biểu tượng tại AddClass không có tên truy cập, vi phạm tiêu chí nút icon có tên. Sai khác Bị khóa/Tạm khóa (Blocked) cần đánh giá ngữ nghĩa; không dùng assertion khớp chuỗi để tự kết luận thêm bug. Lỗi tương phản và heading là khuyến nghị theo audit, không tạo ngưỡng NFR mới.",
+    "cases": "RV-USA04-01",
+    "evidence": "lighthouse-v2/create-class-1366.html"
+  },
+  {
+    "id": "USA-05",
+    "verdict": "NOT VERIFIED",
+    "title": "Ma trận trình duyệt và viewport",
+    "tools": "Chrome/Edge WebDriver + ảnh + CSS viewport",
+    "actual": "Đã kiểm tra bố cục sáu form tại bốn viewport trên hai trình duyệt, xem ma trận kết quả mới nhất. Đây là probe controls/clipping, chưa chứng minh hoàn thành tất cả tác vụ/màn hình bắt buộc, đặc biệt bốn workspace kỹ năng. Lỗi native window sizing được tách thành lỗi runner và kiểm lại bằng CSS emulation.",
+    "cases": "RV-USA05-01",
+    "evidence": "layout-matrix.json"
+  },
+  {
+    "id": "USA-06",
+    "verdict": "NOT VERIFIED",
+    "title": "Danh sách rỗng và khôi phục bộ lọc",
+    "tools": "NFR_009 + thủ công/ảnh",
+    "actual": "Ba ca tìm không khớp và xóa từ khóa ở Accounts/Classes/TeacherAssignments đạt. Chưa đủ Student, rỗng tự nhiên, loading/error và mọi tổ hợp UI-8. Regex toàn trang không đủ để chứng minh dữ liệu baseline chính xác.",
+    "cases": "RV-USA06-01..02",
+    "evidence": "selenium-main/index.html"
+  },
+  {
+    "id": "MAI-01",
+    "verdict": "PASS",
+    "title": "Phân chia trách nhiệm và tài liệu module",
+    "tools": "Review repo, guideline/ADR, SonarQube hỗ trợ",
+    "actual": "Đạt trong phạm vi candidate local và diff HEAD^1→HEAD: bốn file thay đổi đều thuộc FE presentation/layout/styles; API đi qua services. FE/BE/AI tách riêng, có tài liệu trách nhiệm/module và convention. Sonar chỉ hỗ trợ ưu tiên bảo trì; không áp dụng Quality Gate làm điều kiện SRS.",
+    "cases": "RV-MAI01-01",
+    "evidence": "module-review.md"
+  },
+  {
+    "id": "MAI-02",
+    "verdict": "PASS",
+    "title": "Migration có phiên bản và kiểm tra Backend",
+    "tools": "Git + Flyway + JUnit/Mockito/PostgreSQL",
+    "actual": "Đạt trên candidate local: V1..V5 được Git theo dõi, Flyway áp dụng thành công trên DB riêng, JPA schema validation khởi chạy thành công; suite Backend không có failure/error. Kết quả không tự chuyển sang staging chưa xác nhận SHA.",
+    "cases": "RV-MAI02-01",
+    "evidence": "flyway-history.csv"
+  },
+  {
+    "id": "MAI-03",
+    "verdict": "NOT VERIFIED",
+    "title": "Truy vết commit/PR và review",
+    "tools": "Git/GitHub + ruleset và roster",
+    "actual": "HEAD là merge PR323 về develop, có FE-86/Trello. API reviews chỉ có APPROVED của hotung9108 (PM), chưa có APPROVED của Zawn-Tsu theo DoD hoặc ngoại lệ được ghi nhận. Có khả năng QA được ghi nơi khác; chưa đủ căn cứ đóng nghiệm thu quy trình.",
+    "cases": "RV-MAI03-01",
+    "evidence": "git-review.md"
+  },
+  {
+    "id": "MAI-04",
+    "verdict": "FAIL",
+    "title": "Hướng dẫn thiết lập và chạy lại",
+    "tools": "README + Compose config + khởi chạy thực tế",
+    "actual": "FE, BE, AI đã khởi chạy và trả HTTP 200; kiểm riêng bằng port QA, AI mock và dependencies đã cài. README mục 6 hướng dẫn admin@eh.com với mật khẩu bất kỳ nhưng DB mới trả 404, giao diện hiển thị lỗi. Thiếu bước chuẩn bị account khiến hướng dẫn sử dụng sau thiết lập không tái lập được. Chưa thay kiểm tra máy sạch bởi thành viên khác.",
+    "cases": "RV-MAI04-01",
+    "evidence": "setup-probes.json"
+  },
+  {
+    "id": "MAI-05",
+    "verdict": "NOT VERIFIED",
+    "title": "Hồi quy trọng yếu và coverage",
+    "tools": "Vitest/RTL + JUnit/Mockito + Pytest + Selenium",
+    "actual": "Coverage cả 4 file × 4 metric đạt ≥80%. FE 1022 passed/1 todo; Backend 1856 passed/26 skipped; AI 194 passed. Skip/todo không được tính PASS. Chưa có manifest hồi quy trọng yếu do PM chốt trên cùng release và chưa thực thi các ca bị skip.",
+    "cases": "RV-MAI05-01..02",
+    "evidence": "coverage/index.html"
+  },
+  {
+    "id": "MAI-06",
+    "verdict": "FAIL",
+    "title": "CI đúng commit và thành phần",
+    "tools": "GitHub Actions run/job/step theo SHA",
+    "actual": "CI lịch sử ngày 09/11/2026 trên HEAD ec5f9ca: Backend success; Frontend failure vì test “R3 delete old finally cannot unlock a new operation on the same answer” không tìm thấy nút Xóa. 1021 test passed, 1 failed, 1 todo; build skipped. Lượt local 20/11 đạt 1022 passed/1 todo. Chưa xác định nguyên nhân chênh lệch hoặc SHA staging hiện tại, nên không kết luận staging đang có cùng lỗi. Cần CI thành công trên commit release được chọn.",
+    "cases": "RV-MAI06-01",
+    "evidence": "ci-jobs-42653370189.json"
+  }
+]

@@ -1,0 +1,325 @@
+[
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "hoang.thanh.ngan@hotung9108.me",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 1,
+        "fullName": "Hoàng Thanh Ngân",
+        "email": "hoang.thanh.ngan@hotung9108.me",
+        "role": "ADMIN"
+      }
+    },
+    "durationMs": 340,
+    "at": "2026-11-28T16:18:08.465Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium RecoveryTeacher ahaafdeecb",
+      "email": "sel1795881914292321be6-recoveryteacher-a7005dee2b@example.invalid",
+      "password": "[REDACTED]",
+      "role": "TEACHER"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 6548,
+        "email": "sel1795881914292321be6-recoveryteacher-a7005dee2b@example.invalid",
+        "role": "TEACHER"
+      }
+    },
+    "durationMs": 482,
+    "at": "2026-11-28T16:18:08.949Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "sel1795881914292321be6-recoveryteacher-a7005dee2b@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 6548,
+        "fullName": "Selenium RecoveryTeacher ahaafdeecb",
+        "email": "sel1795881914292321be6-recoveryteacher-a7005dee2b@example.invalid",
+        "role": "TEACHER"
+      }
+    },
+    "durationMs": 322,
+    "at": "2026-11-28T16:18:09.273Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/719",
+    "status": 200,
+    "response": {
+      "id": 719,
+      "name": "SEL1795881914292321be6-Main-2d85d2",
+      "level": "B1",
+      "description": null,
+      "startDate": "2026-11-21",
+      "endDate": "2027-11-28",
+      "status": "COMPLETED",
+      "teacher": {
+        "id": 6480,
+        "fullName": "Selenium teacher ghadecddef"
+      },
+      "memberCount": 0
+    },
+    "durationMs": 295,
+    "at": "2026-11-28T16:18:09.569Z"
+  },
+  {
+    "role": "admin",
+    "method": "PUT",
+    "path": "/classes/719",
+    "request": {
+      "teacherId": 6548
+    },
+    "status": 200,
+    "response": {
+      "message": "Cập nhật lớp học thành công."
+    },
+    "durationMs": 343,
+    "at": "2026-11-28T16:18:09.913Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2177",
+    "status": 200,
+    "response": {
+      "id": 2177,
+      "title": "SEL1795881914292321be6-SPEAKING-a990330f6e",
+      "status": "PUBLISHED",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2246,
+          "skill": "SPEAKING"
+        }
+      ]
+    },
+    "durationMs": 398,
+    "at": "2026-11-28T16:18:10.314Z"
+  },
+  {
+    "role": "teacher",
+    "method": "DELETE",
+    "path": "/assignments/2177",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá bài tập."
+    },
+    "durationMs": 355,
+    "at": "2026-11-28T16:18:10.669Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2177",
+    "status": 404,
+    "response": {
+      "error": "Không tìm thấy bài tập."
+    },
+    "durationMs": 158,
+    "at": "2026-11-28T16:18:10.828Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2175",
+    "status": 200,
+    "response": {
+      "id": 2175,
+      "title": "SEL1795881914292321be6-WRITING-861b82c02e",
+      "status": "PUBLISHED",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2244,
+          "skill": "WRITING"
+        }
+      ]
+    },
+    "durationMs": 232,
+    "at": "2026-11-28T16:18:11.061Z"
+  },
+  {
+    "role": "teacher",
+    "method": "DELETE",
+    "path": "/assignments/2175",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá bài tập."
+    },
+    "durationMs": 362,
+    "at": "2026-11-28T16:18:11.424Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2175",
+    "status": 404,
+    "response": {
+      "error": "Không tìm thấy bài tập."
+    },
+    "durationMs": 179,
+    "at": "2026-11-28T16:18:11.604Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2165",
+    "status": 200,
+    "response": {
+      "id": 2165,
+      "title": "SEL1795881914292321be6-SPEAKING-5c1dd57d45",
+      "status": "PUBLISHED",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2233,
+          "skill": "SPEAKING"
+        }
+      ]
+    },
+    "durationMs": 207,
+    "at": "2026-11-28T16:18:11.813Z"
+  },
+  {
+    "role": "teacher",
+    "method": "DELETE",
+    "path": "/assignments/2165",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá bài tập."
+    },
+    "durationMs": 351,
+    "at": "2026-11-28T16:18:12.165Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2165",
+    "status": 404,
+    "response": {
+      "error": "Không tìm thấy bài tập."
+    },
+    "durationMs": 162,
+    "at": "2026-11-28T16:18:12.328Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2157",
+    "status": 200,
+    "response": {
+      "id": 2157,
+      "title": "SEL1795881914292321be6-WRITING-9d7f934540",
+      "status": "PUBLISHED",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2222,
+          "skill": "WRITING"
+        }
+      ]
+    },
+    "durationMs": 229,
+    "at": "2026-11-28T16:18:12.558Z"
+  },
+  {
+    "role": "teacher",
+    "method": "DELETE",
+    "path": "/assignments/2157",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá bài tập."
+    },
+    "durationMs": 351,
+    "at": "2026-11-28T16:18:12.910Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2157",
+    "status": 404,
+    "response": {
+      "error": "Không tìm thấy bài tập."
+    },
+    "durationMs": 159,
+    "at": "2026-11-28T16:18:13.070Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795881914292321be6-recoveryteacher-a7005dee2b%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 6548,
+          "fullName": "Selenium RecoveryTeacher ahaafdeecb",
+          "email": "sel1795881914292321be6-recoveryteacher-a7005dee2b@example.invalid",
+          "role": "TEACHER",
+          "status": "ACTIVE"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 164,
+    "at": "2026-11-28T16:18:13.236Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/6548",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 358,
+    "at": "2026-11-28T16:18:13.594Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795881914292321be6-recoveryteacher-a7005dee2b%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 171,
+    "at": "2026-11-28T16:18:13.766Z"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "offlineSearchCounts": {
+    "selenium": 170,
+    "api": 8,
+    "legacy": 133,
+    "bugs": 110,
+    "edges": 19
+  },
+  "apiRequests": 623,
+  "allIndexedSourcesExist": true,
+  "unknownExecutionFlagsRejected": true,
+  "qaseMappingsPreserved": 170,
+  "stagingExecuted": false,
+  "qaseWrites": false
+}

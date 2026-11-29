@@ -1,0 +1,3016 @@
+{
+  "parentTotal": 170,
+  "additionsTotal": 71,
+  "total": 361,
+  "selected": 361,
+  "active": 357,
+  "excluded": 4,
+  "procedures": 357,
+  "pendingOracleOrFixture": 0,
+  "cases": [
+    {
+      "id": "LOGIN_001",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_002",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_003",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_004",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_005",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_006",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_007",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_008",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_009",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_010_LEADING",
+      "parentId": "LOGIN_010",
+      "variant": {
+        "mode": "LEADING"
+      },
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_010_TRAILING",
+      "parentId": "LOGIN_010",
+      "variant": {
+        "mode": "TRAILING"
+      },
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_010_BOTH",
+      "parentId": "LOGIN_010",
+      "variant": {
+        "mode": "BOTH"
+      },
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_011",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_012",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_013",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_014",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_015",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_016",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_017",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_018",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_019",
+      "requirement": "UC001/USA02",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_020_EMAIL",
+      "parentId": "LOGIN_020",
+      "variant": {
+        "field": "email"
+      },
+      "requirement": "UC001/USA01",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_020_PASSWORD",
+      "parentId": "LOGIN_020",
+      "variant": {
+        "field": "password"
+      },
+      "requirement": "UC001/USA01",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_021_ADMIN",
+      "parentId": "LOGIN_021",
+      "variant": {
+        "role": "admin"
+      },
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_021_TEACHER",
+      "parentId": "LOGIN_021",
+      "variant": {
+        "role": "teacher"
+      },
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_021_STUDENT",
+      "parentId": "LOGIN_021",
+      "variant": {
+        "role": "student"
+      },
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_022",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_023",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_024",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_025",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGOUT_001",
+      "requirement": "UC002",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc002/auth.cases.js"
+    },
+    {
+      "id": "LOGOUT_002",
+      "requirement": "UC002",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc002/auth.cases.js"
+    },
+    {
+      "id": "LOGOUT_003",
+      "requirement": "UC002",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc002/auth.cases.js"
+    },
+    {
+      "id": "LOGOUT_004",
+      "requirement": "UC002",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc002/auth.cases.js"
+    },
+    {
+      "id": "LOGOUT_005",
+      "requirement": "UC002",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc002/auth.cases.js"
+    },
+    {
+      "id": "PROF_001_NAME",
+      "parentId": "PROF_001",
+      "variant": {
+        "field": "name"
+      },
+      "requirement": "UC003",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js"
+    },
+    {
+      "id": "PROF_001_EMAIL",
+      "parentId": "PROF_001",
+      "variant": {
+        "field": "email"
+      },
+      "requirement": "UC003",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js"
+    },
+    {
+      "id": "PROF_001_PHONE",
+      "parentId": "PROF_001",
+      "variant": {
+        "field": "phone"
+      },
+      "requirement": "UC003",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js"
+    },
+    {
+      "id": "PROF_002",
+      "requirement": "UC003",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js"
+    },
+    {
+      "id": "PROF_003",
+      "requirement": "UC003",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js"
+    },
+    {
+      "id": "PROF_004_BELOW",
+      "parentId": "PROF_004",
+      "variant": {
+        "offset": -1
+      },
+      "requirement": "UC003",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js"
+    },
+    {
+      "id": "PROF_004_AT",
+      "parentId": "PROF_004",
+      "variant": {
+        "offset": 0
+      },
+      "requirement": "UC003",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js"
+    },
+    {
+      "id": "PROF_004_ABOVE",
+      "parentId": "PROF_004",
+      "variant": {
+        "offset": 1
+      },
+      "requirement": "UC003",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js"
+    },
+    {
+      "id": "PROF_005",
+      "requirement": "UC003",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js"
+    },
+    {
+      "id": "PROF_006",
+      "requirement": "UC003",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js"
+    },
+    {
+      "id": "PROF_007",
+      "requirement": "UC003",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js"
+    },
+    {
+      "id": "PROF_008",
+      "requirement": "UC003",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js"
+    },
+    {
+      "id": "PROF_009",
+      "requirement": "UC003",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js"
+    },
+    {
+      "id": "PROF_010",
+      "requirement": "UC003",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js"
+    },
+    {
+      "id": "PROF_011",
+      "requirement": "UC003",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js"
+    },
+    {
+      "id": "PROF_012",
+      "requirement": "UC003",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js"
+    },
+    {
+      "id": "USER_001",
+      "requirement": "UC004",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js"
+    },
+    {
+      "id": "USER_002",
+      "requirement": "UC004",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js"
+    },
+    {
+      "id": "USER_003",
+      "requirement": "UC004",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js"
+    },
+    {
+      "id": "USER_004_STUDENT",
+      "parentId": "USER_004",
+      "variant": {
+        "role": "Student"
+      },
+      "requirement": "UC004",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js"
+    },
+    {
+      "id": "USER_004_TEACHER",
+      "parentId": "USER_004",
+      "variant": {
+        "role": "Teacher"
+      },
+      "requirement": "UC004",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js"
+    },
+    {
+      "id": "USER_004_ADMIN",
+      "parentId": "USER_004",
+      "variant": {
+        "role": "Admin"
+      },
+      "requirement": "UC004",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js"
+    },
+    {
+      "id": "USER_005",
+      "requirement": "UC004",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js"
+    },
+    {
+      "id": "USER_006",
+      "requirement": "UC004",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js"
+    },
+    {
+      "id": "USER_007_NAME",
+      "parentId": "USER_007",
+      "variant": {
+        "field": "name"
+      },
+      "requirement": "UC004",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js"
+    },
+    {
+      "id": "USER_007_EMAIL",
+      "parentId": "USER_007",
+      "variant": {
+        "field": "email"
+      },
+      "requirement": "UC004",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js"
+    },
+    {
+      "id": "USER_007_ROLE",
+      "parentId": "USER_007",
+      "variant": {
+        "field": "role"
+      },
+      "requirement": "UC004",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js"
+    },
+    {
+      "id": "USER_008",
+      "requirement": "UC004",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js"
+    },
+    {
+      "id": "USER_009",
+      "requirement": "UC004",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js"
+    },
+    {
+      "id": "USER_010_CREATE",
+      "parentId": "USER_010",
+      "variant": {
+        "action": "create"
+      },
+      "requirement": "UC004",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js"
+    },
+    {
+      "id": "USER_010_EDIT",
+      "parentId": "USER_010",
+      "variant": {
+        "action": "edit"
+      },
+      "requirement": "UC004",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js"
+    },
+    {
+      "id": "USER_011",
+      "requirement": "UC004",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js"
+    },
+    {
+      "id": "USER_012",
+      "requirement": "UC004",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js"
+    },
+    {
+      "id": "USER_013_PAGE",
+      "parentId": "USER_013",
+      "variant": {
+        "mode": "page"
+      },
+      "requirement": "UC004",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js"
+    },
+    {
+      "id": "USER_013_SIZE",
+      "parentId": "USER_013",
+      "variant": {
+        "mode": "size"
+      },
+      "requirement": "UC004",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js"
+    },
+    {
+      "id": "RBAC_001",
+      "requirement": "UC005",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc005/admin-accounts.cases.js"
+    },
+    {
+      "id": "RBAC_002",
+      "requirement": "UC005",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc005/admin-accounts.cases.js"
+    },
+    {
+      "id": "RBAC_003",
+      "requirement": "UC005",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc005/admin-accounts.cases.js"
+    },
+    {
+      "id": "RBAC_004",
+      "requirement": "UC005",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc005/admin-accounts.cases.js"
+    },
+    {
+      "id": "RBAC_005",
+      "requirement": "UC005",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc005/student-attempts.cases.js"
+    },
+    {
+      "id": "RBAC_006_MISSING",
+      "parentId": "RBAC_006",
+      "variant": {
+        "mode": "missing"
+      },
+      "requirement": "UC005",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc005/admin-accounts.cases.js"
+    },
+    {
+      "id": "RBAC_006_INVALID",
+      "parentId": "RBAC_006",
+      "variant": {
+        "mode": "invalid"
+      },
+      "requirement": "UC005",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc005/admin-accounts.cases.js"
+    },
+    {
+      "id": "TCHR_001",
+      "requirement": "UC006",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc006/admin-teachers.cases.js"
+    },
+    {
+      "id": "TCHR_002",
+      "requirement": "UC006",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc006/admin-teachers.cases.js"
+    },
+    {
+      "id": "TCHR_003_NAME",
+      "parentId": "TCHR_003",
+      "variant": {
+        "missing": "name"
+      },
+      "requirement": "UC006",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc006/admin-teachers.cases.js"
+    },
+    {
+      "id": "TCHR_003_EMAIL",
+      "parentId": "TCHR_003",
+      "variant": {
+        "missing": "email"
+      },
+      "requirement": "UC006",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc006/admin-teachers.cases.js"
+    },
+    {
+      "id": "TCHR_003_DUPLICATE",
+      "parentId": "TCHR_003",
+      "variant": {
+        "missing": "duplicate"
+      },
+      "requirement": "UC006",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc006/admin-teachers.cases.js"
+    },
+    {
+      "id": "TCHR_004_LOCK",
+      "parentId": "TCHR_004",
+      "variant": {
+        "action": "lock"
+      },
+      "requirement": "UC006",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc006/admin-teachers.cases.js"
+    },
+    {
+      "id": "TCHR_004_UNLOCK",
+      "parentId": "TCHR_004",
+      "variant": {
+        "action": "unlock"
+      },
+      "requirement": "UC006",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc006/admin-teachers.cases.js"
+    },
+    {
+      "id": "STDT_001",
+      "requirement": "UC007",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc007/admin-students.cases.js"
+    },
+    {
+      "id": "STDT_002",
+      "requirement": "UC007",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc007/admin-students.cases.js"
+    },
+    {
+      "id": "STDT_003",
+      "requirement": "UC007",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc007/admin-students.cases.js"
+    },
+    {
+      "id": "STDT_004",
+      "requirement": "UC007",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc007/admin-students.cases.js"
+    },
+    {
+      "id": "CLS_001",
+      "requirement": "UC008",
+      "procedure": true,
+      "sourceFile": "cases/03-classes-members/uc008/admin-classes.cases.js"
+    },
+    {
+      "id": "CLS_002",
+      "requirement": "UC008",
+      "procedure": true,
+      "sourceFile": "cases/03-classes-members/uc008/admin-classes.cases.js"
+    },
+    {
+      "id": "CLS_003",
+      "requirement": "UC008",
+      "procedure": true,
+      "sourceFile": "cases/03-classes-members/uc008/admin-classes.cases.js"
+    },
+    {
+      "id": "CLS_004",
+      "requirement": "UC008",
+      "procedure": true,
+      "sourceFile": "cases/03-classes-members/uc008/admin-classes.cases.js"
+    },
+    {
+      "id": "CLS_005",
+      "requirement": "UC008",
+      "procedure": true,
+      "sourceFile": "cases/03-classes-members/uc008/admin-classes.cases.js"
+    },
+    {
+      "id": "CLS_006",
+      "requirement": "UC008",
+      "procedure": true,
+      "sourceFile": "cases/03-classes-members/uc008/admin-classes.cases.js"
+    },
+    {
+      "id": "CLS_007_CLOSE",
+      "parentId": "CLS_007",
+      "variant": {
+        "action": "close"
+      },
+      "requirement": "UC008",
+      "procedure": true,
+      "sourceFile": "cases/03-classes-members/uc008/admin-classes.cases.js"
+    },
+    {
+      "id": "CLS_007_REOPEN",
+      "parentId": "CLS_007",
+      "variant": {
+        "action": "reopen"
+      },
+      "requirement": "UC008",
+      "procedure": true,
+      "sourceFile": "cases/03-classes-members/uc008/admin-classes.cases.js"
+    },
+    {
+      "id": "CLS_008",
+      "requirement": "UC008",
+      "procedure": true,
+      "sourceFile": "cases/03-classes-members/uc008/admin-classes.cases.js"
+    },
+    {
+      "id": "MEM_001",
+      "requirement": "UC009",
+      "procedure": true,
+      "sourceFile": "cases/03-classes-members/uc009/admin-members.cases.js"
+    },
+    {
+      "id": "MEM_002",
+      "requirement": "UC009",
+      "procedure": true,
+      "sourceFile": "cases/03-classes-members/uc009/admin-members.cases.js"
+    },
+    {
+      "id": "MEM_003_CANCEL",
+      "parentId": "MEM_003",
+      "variant": {
+        "action": "cancel"
+      },
+      "requirement": "UC009",
+      "procedure": true,
+      "sourceFile": "cases/03-classes-members/uc009/admin-members.cases.js"
+    },
+    {
+      "id": "MEM_003_CONFIRM",
+      "parentId": "MEM_003",
+      "variant": {
+        "action": "confirm"
+      },
+      "requirement": "UC009",
+      "procedure": true,
+      "sourceFile": "cases/03-classes-members/uc009/admin-members.cases.js"
+    },
+    {
+      "id": "MEM_004_BELOW",
+      "parentId": "MEM_004",
+      "variant": {
+        "offset": -1
+      },
+      "requirement": "UC009",
+      "procedure": true,
+      "sourceFile": "cases/03-classes-members/uc009/admin-members.cases.js"
+    },
+    {
+      "id": "MEM_004_AT",
+      "parentId": "MEM_004",
+      "variant": {
+        "offset": 0
+      },
+      "requirement": "UC009",
+      "procedure": true,
+      "sourceFile": "cases/03-classes-members/uc009/admin-members.cases.js"
+    },
+    {
+      "id": "MEM_004_ABOVE",
+      "parentId": "MEM_004",
+      "variant": {
+        "offset": 1
+      },
+      "requirement": "UC009",
+      "procedure": true,
+      "sourceFile": "cases/03-classes-members/uc009/admin-members.cases.js"
+    },
+    {
+      "id": "MEM_005",
+      "requirement": "UC009",
+      "procedure": true,
+      "sourceFile": "cases/03-classes-members/uc009/teacher-members.cases.js"
+    },
+    {
+      "id": "CLV_001",
+      "requirement": "UC010",
+      "procedure": true,
+      "sourceFile": "cases/03-classes-members/uc010/student-classes.cases.js"
+    },
+    {
+      "id": "CLV_002",
+      "requirement": "UC010",
+      "procedure": true,
+      "sourceFile": "cases/03-classes-members/uc010/teacher-classes.cases.js"
+    },
+    {
+      "id": "CLV_003",
+      "requirement": "UC010",
+      "procedure": true,
+      "sourceFile": "cases/03-classes-members/uc010/student-classes.cases.js"
+    },
+    {
+      "id": "ASG_001_WRITING",
+      "parentId": "ASG_001",
+      "variant": {
+        "skill": "Writing"
+      },
+      "requirement": "UC011",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc011/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_001_SPEAKING",
+      "parentId": "ASG_001",
+      "variant": {
+        "skill": "Speaking"
+      },
+      "requirement": "UC011",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc011/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_001_READING",
+      "parentId": "ASG_001",
+      "variant": {
+        "skill": "Reading"
+      },
+      "requirement": "UC011",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc011/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_001_LISTENING",
+      "parentId": "ASG_001",
+      "variant": {
+        "skill": "Listening"
+      },
+      "requirement": "UC011",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc011/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_002",
+      "requirement": "UC011",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc011/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_003_CANCEL",
+      "parentId": "ASG_003",
+      "variant": {
+        "action": "cancel"
+      },
+      "requirement": "UC011",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc011/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_003_CONFIRM",
+      "parentId": "ASG_003",
+      "variant": {
+        "action": "confirm"
+      },
+      "requirement": "UC011",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc011/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_004",
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_005",
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_006",
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_007",
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_008_BELOW",
+      "parentId": "ASG_008",
+      "variant": {
+        "offset": -1
+      },
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_008_AT",
+      "parentId": "ASG_008",
+      "variant": {
+        "offset": 0
+      },
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_008_ABOVE",
+      "parentId": "ASG_008",
+      "variant": {
+        "offset": 1
+      },
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_009",
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_010",
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_011",
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_012",
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_013",
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_014",
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_015_MAXIMUMSCORE_NEG_1",
+      "parentId": "ASG_015",
+      "variant": {
+        "field": "maximumScore",
+        "value": -1
+      },
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_015_MAXIMUMSCORE_0",
+      "parentId": "ASG_015",
+      "variant": {
+        "field": "maximumScore",
+        "value": 0
+      },
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_015_MAXIMUMSCORE_0_5",
+      "parentId": "ASG_015",
+      "variant": {
+        "field": "maximumScore",
+        "value": 0.5
+      },
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_015_MAXIMUMSCORE_1000",
+      "parentId": "ASG_015",
+      "variant": {
+        "field": "maximumScore",
+        "value": 1000
+      },
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_015_QUESTIONSCORE_NEG_1",
+      "parentId": "ASG_015",
+      "variant": {
+        "field": "questionScore",
+        "value": -1
+      },
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_015_QUESTIONSCORE_0",
+      "parentId": "ASG_015",
+      "variant": {
+        "field": "questionScore",
+        "value": 0
+      },
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_015_QUESTIONSCORE_0_5",
+      "parentId": "ASG_015",
+      "variant": {
+        "field": "questionScore",
+        "value": 0.5
+      },
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_015_QUESTIONSCORE_1000",
+      "parentId": "ASG_015",
+      "variant": {
+        "field": "questionScore",
+        "value": 1000
+      },
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_016",
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_017",
+      "requirement": "UC013",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc013/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_018",
+      "requirement": "UC013",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc013/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_019",
+      "requirement": "UC014",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc014/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_020",
+      "requirement": "UC014",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc014/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_021",
+      "requirement": "UC013/14",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc013/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_022",
+      "requirement": "UC011",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc011/teacher-assignments.cases.js"
+    },
+    {
+      "id": "DO_001",
+      "requirement": "UC015",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc015/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_002",
+      "requirement": "UC015",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc015/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_003",
+      "requirement": "UC016",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc016/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_004_MIN_BELOW",
+      "parentId": "DO_004",
+      "variant": {
+        "boundary": "min-1"
+      },
+      "requirement": "UC016",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc016/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_004_MIN_AT",
+      "parentId": "DO_004",
+      "variant": {
+        "boundary": "min"
+      },
+      "requirement": "UC016",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc016/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_004_MAX_AT",
+      "parentId": "DO_004",
+      "variant": {
+        "boundary": "max"
+      },
+      "requirement": "UC016",
+      "procedure": false,
+      "scopeExclusion": {
+        "reason": "Không có giới hạn số từ tối đa chung đã được yêu cầu; giữ ID lịch sử, không tự đặt ngưỡng.",
+        "source": "test/requirements/blocked-case-review.json"
+      },
+      "sourceFile": null
+    },
+    {
+      "id": "DO_004_MAX_ABOVE",
+      "parentId": "DO_004",
+      "variant": {
+        "boundary": "max+1"
+      },
+      "requirement": "UC016",
+      "procedure": false,
+      "scopeExclusion": {
+        "reason": "Không có giới hạn số từ tối đa chung đã được yêu cầu; giữ ID lịch sử, không tự đặt ngưỡng.",
+        "source": "test/requirements/blocked-case-review.json"
+      },
+      "sourceFile": null
+    },
+    {
+      "id": "DO_005",
+      "requirement": "UC016",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc016/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_006",
+      "requirement": "UC017",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc017/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_007",
+      "requirement": "UC017",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc017/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_008",
+      "requirement": "UC017",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc017/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_009",
+      "requirement": "UC018",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc018/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_010",
+      "requirement": "UC018/19",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc018/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_011",
+      "requirement": "UC019",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc019/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_012_FIRST",
+      "parentId": "DO_012",
+      "variant": {
+        "boundary": "first",
+        "replays": 1
+      },
+      "requirement": "UC019",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc019/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_012_LAST",
+      "parentId": "DO_012",
+      "variant": {
+        "boundary": "last",
+        "replays": 3
+      },
+      "requirement": "UC019",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc019/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_012_EXCEEDED",
+      "parentId": "DO_012",
+      "variant": {
+        "boundary": "last+1",
+        "replays": 5
+      },
+      "requirement": "UC019",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc019/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_013",
+      "requirement": "UC021",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc021/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_014",
+      "requirement": "UC021",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc021/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_015",
+      "requirement": "UC021",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc021/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_016",
+      "requirement": "UC021",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc021/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_017",
+      "requirement": "UC021",
+      "procedure": false,
+      "scopeExclusion": {
+        "source": "Final SRS PDF71/UC021, sha256 7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+        "date": "2026-11-21",
+        "reason": "Bản SRS cuối người dùng chỉ định đã bỏ dòng tự động thu/nộp khi hết giờ. Giữ ID lịch sử, ngoài phạm vi nghiệm thu hiện hành."
+      },
+      "sourceFile": null
+    },
+    {
+      "id": "DO_018",
+      "requirement": "UC021",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc021/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_019_FIRST",
+      "parentId": "DO_019",
+      "variant": {
+        "seed": 0
+      },
+      "requirement": "UC022",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc022/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_019_LAST",
+      "parentId": "DO_019",
+      "variant": {
+        "seed": 1
+      },
+      "requirement": "UC022",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc022/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_019_EXHAUSTED",
+      "parentId": "DO_019",
+      "variant": {
+        "seed": 2
+      },
+      "requirement": "UC022",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc022/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_020",
+      "requirement": "UC022",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc022/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_021",
+      "requirement": "UC022",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc022/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_022",
+      "requirement": "UC020",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc020/student-attempts.cases.js"
+    },
+    {
+      "id": "DO_023",
+      "requirement": "UC023",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc023/student-attempts.cases.js"
+    },
+    {
+      "id": "GRD_001",
+      "requirement": "UC024",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc024/teacher-grading.cases.js"
+    },
+    {
+      "id": "GRD_002",
+      "requirement": "UC024",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc024/teacher-grading.cases.js"
+    },
+    {
+      "id": "GRD_003",
+      "requirement": "UC024",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc024/teacher-grading.cases.js"
+    },
+    {
+      "id": "GRD_004",
+      "requirement": "UC024",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc024/teacher-grading.cases.js"
+    },
+    {
+      "id": "GRD_005",
+      "requirement": "UC024",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc024/teacher-grading.cases.js"
+    },
+    {
+      "id": "GRD_006",
+      "requirement": "UC024",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc024/teacher-grading.cases.js"
+    },
+    {
+      "id": "GRD_007",
+      "requirement": "UC024",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc024/teacher-grading.cases.js"
+    },
+    {
+      "id": "GRD_008_ACCEPTED",
+      "parentId": "GRD_008",
+      "variant": {
+        "review": "ACCEPTED"
+      },
+      "requirement": "UC025",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc025/teacher-grading.cases.js"
+    },
+    {
+      "id": "GRD_008_REJECTED",
+      "parentId": "GRD_008",
+      "variant": {
+        "review": "REJECTED"
+      },
+      "requirement": "UC025",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc025/teacher-grading.cases.js"
+    },
+    {
+      "id": "GRD_009",
+      "requirement": "UC025",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc025/teacher-grading.cases.js"
+    },
+    {
+      "id": "GRD_010_EMPTY",
+      "parentId": "GRD_010",
+      "variant": {
+        "input": ""
+      },
+      "requirement": "UC025",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc025/teacher-grading.cases.js"
+    },
+    {
+      "id": "GRD_010_SHORT",
+      "parentId": "GRD_010",
+      "variant": {
+        "input": "Hi"
+      },
+      "requirement": "UC025",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc025/teacher-grading.cases.js"
+    },
+    {
+      "id": "GRD_010_OTHER_LANGUAGE",
+      "parentId": "GRD_010",
+      "variant": {
+        "input": "Đây là bài viết tiếng Việt."
+      },
+      "requirement": "UC025",
+      "procedure": false,
+      "scopeExclusion": {
+        "reason": "Không có chính sách từ chối mọi bài khác ngôn ngữ; giữ ca khảo sát, không dùng chất lượng câu trả lời AI làm expected tự đặt.",
+        "source": "test/requirements/blocked-case-review.json"
+      },
+      "sourceFile": null
+    },
+    {
+      "id": "GRD_011",
+      "requirement": "UC026",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc026/teacher-grading.cases.js"
+    },
+    {
+      "id": "GRD_012",
+      "requirement": "UC026",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc026/teacher-grading.cases.js"
+    },
+    {
+      "id": "GRD_013_SCORE_0",
+      "parentId": "GRD_013",
+      "variant": {
+        "correctCount": 0
+      },
+      "requirement": "UC027",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc027/student-grading.cases.js"
+    },
+    {
+      "id": "GRD_013_SCORE_5",
+      "parentId": "GRD_013",
+      "variant": {
+        "correctCount": 1
+      },
+      "requirement": "UC027",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc027/student-grading.cases.js"
+    },
+    {
+      "id": "GRD_013_SCORE_10",
+      "parentId": "GRD_013",
+      "variant": {
+        "correctCount": 2
+      },
+      "requirement": "UC027",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc027/student-grading.cases.js"
+    },
+    {
+      "id": "GRD_014_EXACT",
+      "parentId": "GRD_014",
+      "variant": {
+        "comparison": "exact"
+      },
+      "requirement": "UC028",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc028/student-grading.cases.js"
+    },
+    {
+      "id": "GRD_014_CASE",
+      "parentId": "GRD_014",
+      "variant": {
+        "comparison": "case"
+      },
+      "requirement": "UC028",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc028/student-grading.cases.js"
+    },
+    {
+      "id": "GRD_014_WHITESPACE",
+      "parentId": "GRD_014",
+      "variant": {
+        "comparison": "whitespace"
+      },
+      "requirement": "UC028",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc028/student-grading.cases.js"
+    },
+    {
+      "id": "GRD_015",
+      "requirement": "UC027/28",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc027/student-grading.cases.js"
+    },
+    {
+      "id": "GRD_016",
+      "requirement": "UC024",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc024/student-grading.cases.js"
+    },
+    {
+      "id": "SCR_001",
+      "requirement": "UC029",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc029/student-results.cases.js"
+    },
+    {
+      "id": "SCR_002",
+      "requirement": "UC029",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc029/teacher-progress.cases.js"
+    },
+    {
+      "id": "SCR_003",
+      "requirement": "UC029",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc029/student-results.cases.js"
+    },
+    {
+      "id": "SCR_004",
+      "requirement": "UC030",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc030/teacher-progress.cases.js"
+    },
+    {
+      "id": "SCR_005_OUT_OF_RANGE",
+      "parentId": "SCR_005",
+      "variant": {
+        "mode": "OUT_OF_RANGE"
+      },
+      "requirement": "UC030",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc030/teacher-progress.cases.js"
+    },
+    {
+      "id": "SCR_005_MISSING_REASON",
+      "parentId": "SCR_005",
+      "variant": {
+        "mode": "MISSING_REASON"
+      },
+      "requirement": "UC030",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc030/teacher-progress.cases.js"
+    },
+    {
+      "id": "RES_001",
+      "requirement": "UC031",
+      "procedure": true,
+      "sourceFile": "cases/07-results-reports/uc031/student-results.cases.js"
+    },
+    {
+      "id": "RES_002",
+      "requirement": "UC031",
+      "procedure": true,
+      "sourceFile": "cases/07-results-reports/uc031/student-results.cases.js"
+    },
+    {
+      "id": "RES_003",
+      "requirement": "UC032",
+      "procedure": true,
+      "sourceFile": "cases/07-results-reports/uc032/student-results.cases.js"
+    },
+    {
+      "id": "RES_004",
+      "requirement": "UC032",
+      "procedure": true,
+      "sourceFile": "cases/07-results-reports/uc032/student-results.cases.js"
+    },
+    {
+      "id": "RES_005",
+      "requirement": "UC033",
+      "procedure": true,
+      "sourceFile": "cases/07-results-reports/uc033/teacher-progress.cases.js"
+    },
+    {
+      "id": "RES_006",
+      "requirement": "UC033",
+      "procedure": true,
+      "sourceFile": "cases/07-results-reports/uc033/teacher-progress.cases.js"
+    },
+    {
+      "id": "RES_007",
+      "requirement": "UC034",
+      "procedure": true,
+      "sourceFile": "cases/07-results-reports/uc034/teacher-progress.cases.js"
+    },
+    {
+      "id": "RES_008_CLASS_COUNT",
+      "parentId": "RES_008",
+      "variant": {
+        "metric": "classCount"
+      },
+      "requirement": "UC035",
+      "procedure": true,
+      "sourceFile": "cases/07-results-reports/uc035/admin-reports.cases.js"
+    },
+    {
+      "id": "RES_008_COMPLETION_RATE_PERCENT",
+      "parentId": "RES_008",
+      "variant": {
+        "metric": "completionRatePercent"
+      },
+      "requirement": "UC035",
+      "procedure": true,
+      "sourceFile": "cases/07-results-reports/uc035/admin-reports.cases.js"
+    },
+    {
+      "id": "RES_008_AVERAGE_SCORE_PERCENT",
+      "parentId": "RES_008",
+      "variant": {
+        "metric": "averageScorePercent"
+      },
+      "requirement": "UC035",
+      "procedure": true,
+      "sourceFile": "cases/07-results-reports/uc035/admin-reports.cases.js"
+    },
+    {
+      "id": "RES_008_PENDING_GRADING_COUNT",
+      "parentId": "RES_008",
+      "variant": {
+        "metric": "pendingGradingCount"
+      },
+      "requirement": "UC035",
+      "procedure": true,
+      "sourceFile": "cases/07-results-reports/uc035/admin-reports.cases.js"
+    },
+    {
+      "id": "RES_008_USERS",
+      "parentId": "RES_008",
+      "variant": {
+        "metric": "users"
+      },
+      "requirement": "UC035",
+      "procedure": true,
+      "sourceFile": "cases/07-results-reports/uc035/admin-reports.cases.js"
+    },
+    {
+      "id": "RES_008_SUBMISSIONS",
+      "parentId": "RES_008",
+      "variant": {
+        "metric": "submissions"
+      },
+      "requirement": "UC035",
+      "procedure": true,
+      "sourceFile": "cases/07-results-reports/uc035/admin-reports.cases.js"
+    },
+    {
+      "id": "RES_008_DISTRIBUTION",
+      "parentId": "RES_008",
+      "variant": {
+        "metric": "distribution"
+      },
+      "requirement": "UC035",
+      "procedure": true,
+      "sourceFile": "cases/07-results-reports/uc035/admin-reports.cases.js"
+    },
+    {
+      "id": "RES_009",
+      "requirement": "UC035",
+      "procedure": true,
+      "sourceFile": "cases/07-results-reports/uc035/admin-reports.cases.js"
+    },
+    {
+      "id": "RES_010",
+      "requirement": "UC035",
+      "procedure": true,
+      "sourceFile": "cases/07-results-reports/uc035/admin-reports.cases.js"
+    },
+    {
+      "id": "NFR_001_LOGIN",
+      "parentId": "NFR_001",
+      "variant": {
+        "form": "login",
+        "skipInitialLogin": true
+      },
+      "requirement": "USA01",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_001_CLASS_STEP1",
+      "parentId": "NFR_001",
+      "variant": {
+        "form": "class-step1"
+      },
+      "requirement": "USA01",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_001_CLASS_STEP2",
+      "parentId": "NFR_001",
+      "variant": {
+        "form": "class-step2"
+      },
+      "requirement": "USA01",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_001_CLASS",
+      "parentId": "NFR_001",
+      "variant": {
+        "form": "class"
+      },
+      "requirement": "USA01",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_001_ASSIGNMENT",
+      "parentId": "NFR_001",
+      "variant": {
+        "form": "assignment"
+      },
+      "requirement": "USA01",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_001_GRADING",
+      "parentId": "NFR_001",
+      "variant": {
+        "form": "grading"
+      },
+      "requirement": "USA01",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_002_LOGIN",
+      "parentId": "NFR_002",
+      "variant": {
+        "action": "login",
+        "skipInitialLogin": true
+      },
+      "requirement": "USA02",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_002_CREATE",
+      "parentId": "NFR_002",
+      "variant": {
+        "action": "create"
+      },
+      "requirement": "USA02",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_002_SUBMIT",
+      "parentId": "NFR_002",
+      "variant": {
+        "action": "submit"
+      },
+      "requirement": "USA02",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_002_GRADING",
+      "parentId": "NFR_002",
+      "variant": {
+        "action": "grading"
+      },
+      "requirement": "USA02",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_003_BACK_CLASS",
+      "parentId": "NFR_003",
+      "variant": {
+        "screen": "class",
+        "kind": "back"
+      },
+      "requirement": "USA03",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_003_BACK_GRADING",
+      "parentId": "NFR_003",
+      "variant": {
+        "screen": "grading",
+        "kind": "back"
+      },
+      "requirement": "USA03",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_003_BACK_RESULT",
+      "parentId": "NFR_003",
+      "variant": {
+        "screen": "result",
+        "kind": "back"
+      },
+      "requirement": "USA03",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_DASHBOARD",
+      "parentId": "NFR_003",
+      "variant": {
+        "kind": "menu",
+        "role": "admin",
+        "route": "/admin/dashboard",
+        "loginRole": "admin"
+      },
+      "requirement": "USA03",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_ACCOUNTS",
+      "parentId": "NFR_003",
+      "variant": {
+        "kind": "menu",
+        "role": "admin",
+        "route": "/admin/accounts",
+        "loginRole": "admin"
+      },
+      "requirement": "USA03",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_CLASSES",
+      "parentId": "NFR_003",
+      "variant": {
+        "kind": "menu",
+        "role": "admin",
+        "route": "/admin/classes",
+        "loginRole": "admin"
+      },
+      "requirement": "USA03",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_TEACHERS",
+      "parentId": "NFR_003",
+      "variant": {
+        "kind": "menu",
+        "role": "admin",
+        "route": "/admin/teachers",
+        "loginRole": "admin"
+      },
+      "requirement": "USA03",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_STUDENTS",
+      "parentId": "NFR_003",
+      "variant": {
+        "kind": "menu",
+        "role": "admin",
+        "route": "/admin/students",
+        "loginRole": "admin"
+      },
+      "requirement": "USA03",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_REPORTS",
+      "parentId": "NFR_003",
+      "variant": {
+        "kind": "menu",
+        "role": "admin",
+        "route": "/admin/reports",
+        "loginRole": "admin"
+      },
+      "requirement": "USA03",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_AUDIT_GRADINGS",
+      "parentId": "NFR_003",
+      "variant": {
+        "kind": "menu",
+        "role": "admin",
+        "route": "/admin/audit/gradings",
+        "loginRole": "admin"
+      },
+      "requirement": "USA03",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_COVERAGE",
+      "parentId": "NFR_003",
+      "variant": {
+        "kind": "inventory",
+        "role": "admin",
+        "routes": [
+          "/admin/dashboard",
+          "/admin/accounts",
+          "/admin/classes",
+          "/admin/teachers",
+          "/admin/students",
+          "/admin/reports",
+          "/admin/audit/gradings",
+          "/admin/settings"
+        ],
+        "loginRole": "admin"
+      },
+      "requirement": "USA03",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_003_MENU_TEACHER_DASHBOARD",
+      "parentId": "NFR_003",
+      "variant": {
+        "kind": "menu",
+        "role": "teacher",
+        "route": "/teacher/dashboard",
+        "loginRole": "teacher"
+      },
+      "requirement": "USA03",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_003_MENU_TEACHER_CLASSES",
+      "parentId": "NFR_003",
+      "variant": {
+        "kind": "menu",
+        "role": "teacher",
+        "route": "/teacher/classes",
+        "loginRole": "teacher"
+      },
+      "requirement": "USA03",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_003_MENU_TEACHER_ASSIGNMENTS",
+      "parentId": "NFR_003",
+      "variant": {
+        "kind": "menu",
+        "role": "teacher",
+        "route": "/teacher/assignments",
+        "loginRole": "teacher"
+      },
+      "requirement": "USA03",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_003_MENU_TEACHER_PROGRESS",
+      "parentId": "NFR_003",
+      "variant": {
+        "kind": "menu",
+        "role": "teacher",
+        "route": "/teacher/progress",
+        "loginRole": "teacher"
+      },
+      "requirement": "USA03",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_003_MENU_TEACHER_COVERAGE",
+      "parentId": "NFR_003",
+      "variant": {
+        "kind": "inventory",
+        "role": "teacher",
+        "routes": [
+          "/teacher/dashboard",
+          "/teacher/classes",
+          "/teacher/assignments",
+          "/teacher/progress"
+        ],
+        "loginRole": "teacher"
+      },
+      "requirement": "USA03",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_DASHBOARD",
+      "parentId": "NFR_003",
+      "variant": {
+        "kind": "menu",
+        "role": "student",
+        "route": "/student/dashboard",
+        "loginRole": "student"
+      },
+      "requirement": "USA03",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_CLASSES",
+      "parentId": "NFR_003",
+      "variant": {
+        "kind": "menu",
+        "role": "student",
+        "route": "/student/classes",
+        "loginRole": "student"
+      },
+      "requirement": "USA03",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_ASSIGNMENTS",
+      "parentId": "NFR_003",
+      "variant": {
+        "kind": "menu",
+        "role": "student",
+        "route": "/student/assignments",
+        "loginRole": "student"
+      },
+      "requirement": "USA03",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_GRADES",
+      "parentId": "NFR_003",
+      "variant": {
+        "kind": "menu",
+        "role": "student",
+        "route": "/student/grades",
+        "loginRole": "student"
+      },
+      "requirement": "USA03",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_FEEDBACK",
+      "parentId": "NFR_003",
+      "variant": {
+        "kind": "menu",
+        "role": "student",
+        "route": "/student/feedback",
+        "loginRole": "student"
+      },
+      "requirement": "USA03",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_COVERAGE",
+      "parentId": "NFR_003",
+      "variant": {
+        "kind": "inventory",
+        "role": "student",
+        "routes": [
+          "/student/dashboard",
+          "/student/classes",
+          "/student/assignments",
+          "/student/grades",
+          "/student/feedback",
+          "/student/analytics"
+        ],
+        "loginRole": "student"
+      },
+      "requirement": "USA03",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_SETTINGS",
+      "parentId": "NFR_003",
+      "variant": {
+        "kind": "menu",
+        "role": "admin",
+        "route": "/admin/settings",
+        "loginRole": "admin"
+      },
+      "requirement": "USA03",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_ANALYTICS",
+      "parentId": "NFR_003",
+      "variant": {
+        "kind": "menu",
+        "role": "student",
+        "route": "/student/analytics",
+        "loginRole": "student"
+      },
+      "requirement": "USA03",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_004_DRAFT",
+      "parentId": "NFR_004",
+      "variant": {
+        "intent": "draft"
+      },
+      "requirement": "USA04",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_004_CANCEL",
+      "parentId": "NFR_004",
+      "variant": {
+        "intent": "cancel"
+      },
+      "requirement": "USA04",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_005_EDIT",
+      "parentId": "NFR_005",
+      "variant": {
+        "action": "edit"
+      },
+      "requirement": "USA04",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_005_DELETE",
+      "parentId": "NFR_005",
+      "variant": {
+        "action": "delete"
+      },
+      "requirement": "USA04",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_005_LOCK",
+      "parentId": "NFR_005",
+      "variant": {
+        "action": "lock"
+      },
+      "requirement": "USA04",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_006",
+      "requirement": "USA04",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_007_ACCOUNTS_ACTIVE",
+      "parentId": "NFR_007",
+      "variant": {
+        "role": "admin",
+        "route": "accounts",
+        "status": "ACTIVE",
+        "loginRole": "admin"
+      },
+      "requirement": "USA04",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_007_ACCOUNTS_LOCKED",
+      "parentId": "NFR_007",
+      "variant": {
+        "role": "admin",
+        "route": "accounts",
+        "status": "LOCKED",
+        "loginRole": "admin"
+      },
+      "requirement": "USA04",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_007_ASSIGNMENTS_DRAFT",
+      "parentId": "NFR_007",
+      "variant": {
+        "role": "teacher",
+        "route": "assignments",
+        "status": "DRAFT",
+        "loginRole": "teacher"
+      },
+      "requirement": "USA04",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_007_ASSIGNMENTS_PUBLISHED",
+      "parentId": "NFR_007",
+      "variant": {
+        "role": "teacher",
+        "route": "assignments",
+        "status": "PUBLISHED",
+        "loginRole": "teacher"
+      },
+      "requirement": "USA04",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_007_ASSIGNMENTS_CLOSED",
+      "parentId": "NFR_007",
+      "variant": {
+        "role": "teacher",
+        "route": "assignments",
+        "status": "CLOSED",
+        "loginRole": "teacher"
+      },
+      "requirement": "USA04",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_008_CHROME_1920_LOGIN",
+      "parentId": "NFR_008",
+      "variant": {
+        "browser": "chrome",
+        "width": 1920,
+        "height": 1080,
+        "form": "login",
+        "skipInitialLogin": true
+      },
+      "requirement": "USA05",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_008_CHROME_1920_CLASS_STEP1",
+      "parentId": "NFR_008",
+      "variant": {
+        "browser": "chrome",
+        "width": 1920,
+        "height": 1080,
+        "form": "class-step1"
+      },
+      "requirement": "USA05",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_008_CHROME_1920_CLASS_STEP2",
+      "parentId": "NFR_008",
+      "variant": {
+        "browser": "chrome",
+        "width": 1920,
+        "height": 1080,
+        "form": "class-step2"
+      },
+      "requirement": "USA05",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_008_CHROME_1920_CLASS",
+      "parentId": "NFR_008",
+      "variant": {
+        "browser": "chrome",
+        "width": 1920,
+        "height": 1080,
+        "form": "class"
+      },
+      "requirement": "USA05",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_008_CHROME_1920_ASSIGNMENT",
+      "parentId": "NFR_008",
+      "variant": {
+        "browser": "chrome",
+        "width": 1920,
+        "height": 1080,
+        "form": "assignment"
+      },
+      "requirement": "USA05",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_008_CHROME_1920_GRADING",
+      "parentId": "NFR_008",
+      "variant": {
+        "browser": "chrome",
+        "width": 1920,
+        "height": 1080,
+        "form": "grading"
+      },
+      "requirement": "USA05",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_008_CHROME_1366_LOGIN",
+      "parentId": "NFR_008",
+      "variant": {
+        "browser": "chrome",
+        "width": 1366,
+        "height": 768,
+        "form": "login",
+        "skipInitialLogin": true
+      },
+      "requirement": "USA05",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_008_CHROME_1366_CLASS_STEP1",
+      "parentId": "NFR_008",
+      "variant": {
+        "browser": "chrome",
+        "width": 1366,
+        "height": 768,
+        "form": "class-step1"
+      },
+      "requirement": "USA05",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_008_CHROME_1366_CLASS_STEP2",
+      "parentId": "NFR_008",
+      "variant": {
+        "browser": "chrome",
+        "width": 1366,
+        "height": 768,
+        "form": "class-step2"
+      },
+      "requirement": "USA05",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_008_CHROME_1366_CLASS",
+      "parentId": "NFR_008",
+      "variant": {
+        "browser": "chrome",
+        "width": 1366,
+        "height": 768,
+        "form": "class"
+      },
+      "requirement": "USA05",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_008_CHROME_1366_ASSIGNMENT",
+      "parentId": "NFR_008",
+      "variant": {
+        "browser": "chrome",
+        "width": 1366,
+        "height": 768,
+        "form": "assignment"
+      },
+      "requirement": "USA05",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_008_CHROME_1366_GRADING",
+      "parentId": "NFR_008",
+      "variant": {
+        "browser": "chrome",
+        "width": 1366,
+        "height": 768,
+        "form": "grading"
+      },
+      "requirement": "USA05",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_008_EDGE_1920_LOGIN",
+      "parentId": "NFR_008",
+      "variant": {
+        "browser": "edge",
+        "width": 1920,
+        "height": 1080,
+        "form": "login",
+        "skipInitialLogin": true
+      },
+      "requirement": "USA05",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_008_EDGE_1920_CLASS_STEP1",
+      "parentId": "NFR_008",
+      "variant": {
+        "browser": "edge",
+        "width": 1920,
+        "height": 1080,
+        "form": "class-step1"
+      },
+      "requirement": "USA05",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_008_EDGE_1920_CLASS_STEP2",
+      "parentId": "NFR_008",
+      "variant": {
+        "browser": "edge",
+        "width": 1920,
+        "height": 1080,
+        "form": "class-step2"
+      },
+      "requirement": "USA05",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_008_EDGE_1920_CLASS",
+      "parentId": "NFR_008",
+      "variant": {
+        "browser": "edge",
+        "width": 1920,
+        "height": 1080,
+        "form": "class"
+      },
+      "requirement": "USA05",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_008_EDGE_1920_ASSIGNMENT",
+      "parentId": "NFR_008",
+      "variant": {
+        "browser": "edge",
+        "width": 1920,
+        "height": 1080,
+        "form": "assignment"
+      },
+      "requirement": "USA05",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_008_EDGE_1920_GRADING",
+      "parentId": "NFR_008",
+      "variant": {
+        "browser": "edge",
+        "width": 1920,
+        "height": 1080,
+        "form": "grading"
+      },
+      "requirement": "USA05",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_008_EDGE_1366_LOGIN",
+      "parentId": "NFR_008",
+      "variant": {
+        "browser": "edge",
+        "width": 1366,
+        "height": 768,
+        "form": "login",
+        "skipInitialLogin": true
+      },
+      "requirement": "USA05",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_008_EDGE_1366_CLASS_STEP1",
+      "parentId": "NFR_008",
+      "variant": {
+        "browser": "edge",
+        "width": 1366,
+        "height": 768,
+        "form": "class-step1"
+      },
+      "requirement": "USA05",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_008_EDGE_1366_CLASS_STEP2",
+      "parentId": "NFR_008",
+      "variant": {
+        "browser": "edge",
+        "width": 1366,
+        "height": 768,
+        "form": "class-step2"
+      },
+      "requirement": "USA05",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_008_EDGE_1366_CLASS",
+      "parentId": "NFR_008",
+      "variant": {
+        "browser": "edge",
+        "width": 1366,
+        "height": 768,
+        "form": "class"
+      },
+      "requirement": "USA05",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_008_EDGE_1366_ASSIGNMENT",
+      "parentId": "NFR_008",
+      "variant": {
+        "browser": "edge",
+        "width": 1366,
+        "height": 768,
+        "form": "assignment"
+      },
+      "requirement": "USA05",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_008_EDGE_1366_GRADING",
+      "parentId": "NFR_008",
+      "variant": {
+        "browser": "edge",
+        "width": 1366,
+        "height": 768,
+        "form": "grading"
+      },
+      "requirement": "USA05",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_009_ACCOUNTS",
+      "parentId": "NFR_009",
+      "variant": {
+        "role": "admin",
+        "route": "accounts",
+        "loginRole": "admin"
+      },
+      "requirement": "USA06",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_009_CLASSES",
+      "parentId": "NFR_009",
+      "variant": {
+        "role": "admin",
+        "route": "classes",
+        "loginRole": "admin"
+      },
+      "requirement": "USA06",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "NFR_009_ASSIGNMENTS",
+      "parentId": "NFR_009",
+      "variant": {
+        "role": "teacher",
+        "route": "assignments",
+        "loginRole": "teacher"
+      },
+      "requirement": "USA06",
+      "procedure": true,
+      "sourceFile": "cases/08-nfr/nfr.cases.js"
+    },
+    {
+      "id": "LOGIN_026_ADMIN",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_026_TEACHER",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_026_STUDENT",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_028_LOCKED_TEACHER",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGIN_028_LOCKED_ADMIN",
+      "requirement": "UC001",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc001/auth.cases.js"
+    },
+    {
+      "id": "LOGOUT_006_TEACHER",
+      "requirement": "UC002",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc002/auth.cases.js"
+    },
+    {
+      "id": "LOGOUT_006_STUDENT",
+      "requirement": "UC002",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc002/auth.cases.js"
+    },
+    {
+      "id": "LOGOUT_007_ADMIN",
+      "requirement": "UC002",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc002/auth.cases.js"
+    },
+    {
+      "id": "LOGOUT_007_TEACHER",
+      "requirement": "UC002",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc002/auth.cases.js"
+    },
+    {
+      "id": "LOGOUT_007_STUDENT",
+      "requirement": "UC002",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc002/auth.cases.js"
+    },
+    {
+      "id": "PROF_013_MIN_BELOW",
+      "requirement": "UC003",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js"
+    },
+    {
+      "id": "PROF_013_MIN_AT",
+      "requirement": "UC003",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js"
+    },
+    {
+      "id": "PROF_013_MIN_ABOVE",
+      "requirement": "UC003",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js"
+    },
+    {
+      "id": "PROF_014_NO_UPPERCASE",
+      "requirement": "UC003",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js"
+    },
+    {
+      "id": "PROF_014_NO_DIGIT",
+      "requirement": "UC003",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js"
+    },
+    {
+      "id": "PROF_015_TEACHER",
+      "requirement": "UC003",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js"
+    },
+    {
+      "id": "PROF_015_STUDENT",
+      "requirement": "UC003",
+      "procedure": true,
+      "sourceFile": "cases/01-auth-profile/uc003/profile.cases.js"
+    },
+    {
+      "id": "USER_014_TEACHER",
+      "requirement": "UC004",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js"
+    },
+    {
+      "id": "USER_014_ADMIN",
+      "requirement": "UC004",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js"
+    },
+    {
+      "id": "USER_015_CANCEL_LOCK",
+      "requirement": "UC004",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js"
+    },
+    {
+      "id": "USER_015_CANCEL_UNLOCK",
+      "requirement": "UC004",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc004/admin-accounts.cases.js"
+    },
+    {
+      "id": "RBAC_007_STUDENT_ADMIN",
+      "requirement": "UC005",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc005/admin-accounts.cases.js"
+    },
+    {
+      "id": "RBAC_007_TEACHER_STUDENT",
+      "requirement": "UC005",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc005/admin-accounts.cases.js"
+    },
+    {
+      "id": "RBAC_007_TEACHER_ADMIN",
+      "requirement": "UC005",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc005/admin-accounts.cases.js"
+    },
+    {
+      "id": "RBAC_007_ADMIN_TEACHER",
+      "requirement": "UC005",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc005/admin-accounts.cases.js"
+    },
+    {
+      "id": "RBAC_007_ADMIN_STUDENT",
+      "requirement": "UC005",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc005/admin-accounts.cases.js"
+    },
+    {
+      "id": "RBAC_008_TEACHER",
+      "requirement": "UC005",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc005/admin-accounts.cases.js"
+    },
+    {
+      "id": "RBAC_008_STUDENT",
+      "requirement": "UC005",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc005/admin-accounts.cases.js"
+    },
+    {
+      "id": "TCHR_005",
+      "requirement": "UC006",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc006/admin-teachers.cases.js"
+    },
+    {
+      "id": "TCHR_006",
+      "requirement": "UC006",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc006/admin-teachers.cases.js"
+    },
+    {
+      "id": "STDT_005_NAME",
+      "requirement": "UC007",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc007/admin-students.cases.js"
+    },
+    {
+      "id": "STDT_005_EMAIL",
+      "requirement": "UC007",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc007/admin-students.cases.js"
+    },
+    {
+      "id": "STDT_005_INVALID_EMAIL",
+      "requirement": "UC007",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc007/admin-students.cases.js"
+    },
+    {
+      "id": "CLV_004_EMPTY_TEACHER",
+      "requirement": "UC010",
+      "procedure": true,
+      "sourceFile": "cases/03-classes-members/uc010/teacher-classes.cases.js"
+    },
+    {
+      "id": "CLV_005_STUDENT",
+      "requirement": "UC010",
+      "procedure": true,
+      "sourceFile": "cases/03-classes-members/uc010/student-classes.cases.js"
+    },
+    {
+      "id": "CLV_005_TEACHER",
+      "requirement": "UC010",
+      "procedure": true,
+      "sourceFile": "cases/03-classes-members/uc010/teacher-classes.cases.js"
+    },
+    {
+      "id": "ASG_023_SPEAKING",
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_024_TITLE_BELOW",
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_024_TITLE_AT",
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_024_TITLE_ABOVE",
+      "requirement": "UC012",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc012/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_025_CANCEL_PUBLISH",
+      "requirement": "UC013",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc013/teacher-assignments.cases.js"
+    },
+    {
+      "id": "ASG_026_BLOCK_EXISTING_ATTEMPT",
+      "requirement": "UC014",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc014/teacher-assignments.cases.js"
+    },
+    {
+      "id": "GRD_017_SPEAKING",
+      "requirement": "UC024",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc024/teacher-grading.cases.js"
+    },
+    {
+      "id": "GRD_018_LISTENING_ZERO",
+      "requirement": "UC028",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc028/student-grading.cases.js"
+    },
+    {
+      "id": "GRD_018_LISTENING_HALF",
+      "requirement": "UC028",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc028/student-grading.cases.js"
+    },
+    {
+      "id": "GRD_018_LISTENING_FULL",
+      "requirement": "UC028",
+      "procedure": true,
+      "sourceFile": "cases/06-grading-scores/uc028/student-grading.cases.js"
+    },
+    {
+      "id": "WRT_FILE_SIZE_BELOW",
+      "requirement": "UC016",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js"
+    },
+    {
+      "id": "WRT_FILE_SIZE_AT",
+      "requirement": "UC016",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js"
+    },
+    {
+      "id": "WRT_FILE_SIZE_ABOVE",
+      "requirement": "UC016",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js"
+    },
+    {
+      "id": "WRT_PDF_WORDS_0",
+      "requirement": "UC016",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js"
+    },
+    {
+      "id": "WRT_PDF_WORDS_19",
+      "requirement": "UC016",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js"
+    },
+    {
+      "id": "WRT_PDF_WORDS_20",
+      "requirement": "UC016",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js"
+    },
+    {
+      "id": "WRT_PDF_WORDS_21",
+      "requirement": "UC016",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js"
+    },
+    {
+      "id": "WRT_DOCX_WORDS_0",
+      "requirement": "UC016",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js"
+    },
+    {
+      "id": "WRT_DOCX_WORDS_19",
+      "requirement": "UC016",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js"
+    },
+    {
+      "id": "WRT_DOCX_WORDS_20",
+      "requirement": "UC016",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js"
+    },
+    {
+      "id": "WRT_DOCX_WORDS_21",
+      "requirement": "UC016",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js"
+    },
+    {
+      "id": "WRT_FILE_FORMAT_TXT",
+      "requirement": "UC016",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js"
+    },
+    {
+      "id": "WRT_FILE_FORMAT_DOC",
+      "requirement": "UC016",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js"
+    },
+    {
+      "id": "WRT_FILE_FORMAT_PDF",
+      "requirement": "UC016",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js"
+    },
+    {
+      "id": "WRT_FILE_FORMAT_DOCX",
+      "requirement": "UC016",
+      "procedure": true,
+      "sourceFile": "cases/05-attempts-submissions/uc016/writing-files.cases.js"
+    },
+    {
+      "id": "STDT_006_CODE_CREATE",
+      "requirement": "UC007",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc007/pm-decisions.cases.js"
+    },
+    {
+      "id": "STDT_007_CODE_EDIT",
+      "requirement": "UC007",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc007/pm-decisions.cases.js"
+    },
+    {
+      "id": "STDT_008_CODE_GENERATED",
+      "requirement": "UC007",
+      "procedure": true,
+      "sourceFile": "cases/02-users-permissions/uc007/pm-decisions.cases.js"
+    },
+    {
+      "id": "CLS_013_CODE_SUGGESTION",
+      "requirement": "UC008",
+      "procedure": true,
+      "sourceFile": "cases/03-classes-members/uc008/pm-decisions.cases.js"
+    },
+    {
+      "id": "CLS_014_CODE_CUSTOM",
+      "requirement": "UC008",
+      "procedure": true,
+      "sourceFile": "cases/03-classes-members/uc008/pm-decisions.cases.js"
+    },
+    {
+      "id": "ASG_026_DELETE_WARNING",
+      "requirement": "UC011",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc011/pm-decisions.cases.js"
+    },
+    {
+      "id": "ASG_027_DELETE_HISTORY",
+      "requirement": "UC011",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc011/pm-decisions.cases.js"
+    },
+    {
+      "id": "ASG_028_CAP_BELOW_USED",
+      "requirement": "UC013",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc013/pm-decisions.cases.js"
+    },
+    {
+      "id": "ASG_029_CAP_EQUAL_USED",
+      "requirement": "UC013",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc013/pm-decisions.cases.js"
+    },
+    {
+      "id": "ASG_030_CAP_ABOVE_USED",
+      "requirement": "UC013",
+      "procedure": true,
+      "sourceFile": "cases/04-assignments/uc013/pm-decisions.cases.js"
+    }
+  ]
+}

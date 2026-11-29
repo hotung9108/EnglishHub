@@ -1,0 +1,43 @@
+{
+  "casesVerified": 361,
+  "errors": [],
+  "attachment": {
+    "filename": "QA29-history-evidence-reviewed-20261121.zip",
+    "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/196d9e42c67397879e52d6eed52a8bc9353795ba/QA29-history-evidence-reviewed-20261121.zip",
+    "extension": "zip",
+    "hash": "196d9e42c67397879e52d6eed52a8bc9353795ba",
+    "mime": "application/zip",
+    "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b"
+  },
+  "newCaseIds": [
+    5189,
+    5190,
+    5191,
+    5192,
+    5193,
+    5194,
+    5195,
+    5196,
+    5197,
+    5198,
+    5199,
+    5200,
+    5201,
+    5202,
+    5203,
+    5204,
+    5205,
+    5206,
+    5207,
+    5208,
+    5209,
+    5210,
+    5211,
+    5212,
+    5213,
+    5214,
+    5215
+  ],
+  "runUploaded": false,
+  "blocker": "Active run limit; awaiting explicit user selection before completing existing run 29."
+}

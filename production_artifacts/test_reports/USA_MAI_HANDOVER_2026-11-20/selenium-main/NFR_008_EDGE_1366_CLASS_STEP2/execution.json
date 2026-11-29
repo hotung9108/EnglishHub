@@ -1,0 +1,90 @@
+{
+  "row": 170,
+  "id": "NFR_008_EDGE_1366_CLASS_STEP2",
+  "group": "Phi chức năng",
+  "requirement": "USA05",
+  "technique": "Kiểm thử phi chức năng",
+  "title": "Bố cục edge 1366x768: class-step2",
+  "precondition": "Đăng nhập Quản lý",
+  "steps": "1. Chuẩn bị dữ liệu và phiên riêng.\n2. Bố cục edge 1366x768: class-step2.\n3. Kiểm tra kết quả, lưu bằng chứng và cleanup.",
+  "testData": "{\"browser\":\"edge\",\"width\":1366,\"height\":768,\"form\":\"class-step2\"}",
+  "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step2.",
+  "priority": "Trung bình",
+  "sourceReferences": {
+    "USA05": {
+      "pdfPages": [
+        114,
+        115
+      ],
+      "section": "4.1 Usability"
+    }
+  },
+  "parentId": "NFR_008",
+  "variant": {
+    "browser": "edge",
+    "width": 1366,
+    "height": 768,
+    "form": "class-step2"
+  },
+  "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
+  "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
+  "qaseSyncStatus": "SEE_QASE_MAPPING",
+  "startedAt": "2026-11-20T15:30:06.784Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:30:06.785Z",
+      "status": "PASSED",
+      "durationMs": 648
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:30:07.435Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-20T15:30:07.436Z",
+      "status": "PASSED",
+      "durationMs": 1905
+    },
+    {
+      "phase": "Execution",
+      "description": "Bố cục edge 1366x768: class-step2, zoom 100%",
+      "at": "2026-11-20T15:30:09.440Z",
+      "status": "FAILED",
+      "error": "AssertionError: Actual CSS viewport width\n\n1368 !== 1366\n",
+      "stack": "AssertionError [ERR_ASSERTION]: Actual CSS viewport width\n\n1368 !== 1366\n\n    at file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/08-nfr/nfr.cases.js:92:16\n    at async Object.step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:76:25)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/08-nfr/nfr.cases.js:79:55\n    at async Object.run (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/ui/ui.js:111:7)\n    at async executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:103:5)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/cli.js:70:22",
+      "durationMs": 1547
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:30:11.489Z",
+      "status": "PASSED",
+      "durationMs": 277
+    }
+  ],
+  "screenshots": [
+    "NFR_008_EDGE_1366_CLASS_STEP2/001-step.png",
+    "NFR_008_EDGE_1366_CLASS_STEP2/002-failure.png",
+    "NFR_008_EDGE_1366_CLASS_STEP2/003-final.png"
+  ],
+  "evidence": [
+    "NFR_008_EDGE_1366_CLASS_STEP2/actual-viewport.json",
+    "NFR_008_EDGE_1366_CLASS_STEP2/browser-network-and-loading.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "FAILED",
+  "reason": "AssertionError: Actual CSS viewport width\n\n1368 !== 1366\n",
+  "failureType": "ASSERTION_MISMATCH",
+  "durationMs": 4985,
+  "finishedAt": "2026-11-20T15:30:11.769Z"
+}

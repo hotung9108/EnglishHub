@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.assignment.infrastructure.adapter.AssignmentJpaAdapterTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-11-20T15:23:10.475Z" hostname="TUS" time="1.586">
+  <properties/>
+  <testcase name="[1] variant = ALL_STATUSES" classname="com.english_hub.core.modules.assignment.infrastructure.adapter.AssignmentJpaAdapterTest" time="1.01"/>
+  <testcase name="[2] variant = FILTERED_STATUS" classname="com.english_hub.core.modules.assignment.infrastructure.adapter.AssignmentJpaAdapterTest" time="0.006"/>
+  <testcase name="[3] variant = EXCLUDING_DRAFT" classname="com.english_hub.core.modules.assignment.infrastructure.adapter.AssignmentJpaAdapterTest" time="0.009"/>
+  <testcase name="[1] variant = &quot;ALL_STATUSES&quot;, page = &quot;1&quot;" classname="com.english_hub.core.modules.assignment.infrastructure.adapter.AssignmentJpaAdapterTest" time="0.376"/>
+  <testcase name="[2] variant = &quot;ALL_STATUSES&quot;, page = &quot;3&quot;" classname="com.english_hub.core.modules.assignment.infrastructure.adapter.AssignmentJpaAdapterTest" time="0.003"/>
+  <testcase name="[3] variant = &quot;FILTERED_STATUS&quot;, page = &quot;1&quot;" classname="com.english_hub.core.modules.assignment.infrastructure.adapter.AssignmentJpaAdapterTest" time="0.003"/>
+  <testcase name="[4] variant = &quot;FILTERED_STATUS&quot;, page = &quot;3&quot;" classname="com.english_hub.core.modules.assignment.infrastructure.adapter.AssignmentJpaAdapterTest" time="0.005"/>
+  <testcase name="[5] variant = &quot;EXCLUDING_DRAFT&quot;, page = &quot;1&quot;" classname="com.english_hub.core.modules.assignment.infrastructure.adapter.AssignmentJpaAdapterTest" time="0.005"/>
+  <testcase name="[6] variant = &quot;EXCLUDING_DRAFT&quot;, page = &quot;3&quot;" classname="com.english_hub.core.modules.assignment.infrastructure.adapter.AssignmentJpaAdapterTest" time="0.005"/>
+  <testcase name="emptyIdsDoNotCallJpaRepository()" classname="com.english_hub.core.modules.assignment.infrastructure.adapter.AssignmentJpaAdapterTest" time="0.001"/>
+  <testcase name="findPageExcludingDraftUsesRequestedPage()" classname="com.english_hub.core.modules.assignment.infrastructure.adapter.AssignmentJpaAdapterTest" time="0.004"/>
+  <testcase name="findSkillsUsesSingleBatchQuery()" classname="com.english_hub.core.modules.assignment.infrastructure.adapter.AssignmentJpaAdapterTest" time="0.136"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

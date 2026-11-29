@@ -1,0 +1,12 @@
+[
+  {
+    "role": "STUDENT",
+    "text": "Lớp học của tôi\nTất cả lớp học\n0\nĐang diễn ra\n0\nĐã hoàn thành\n0\nChứng chỉ hoàn thành\n0\nTất cả (0)\nĐang diễn ra (0)\nĐã hoàn thành (0)\nBạn chưa tham gia lớp học nào\nBạn chưa tham gia lớp học nào. Vui lòng liên hệ Quản trị viên để được phân lớp.",
+    "contact": true
+  },
+  {
+    "role": "TEACHER",
+    "text": "Quản lý lớp học\nGiao bài tập mới\n1 Lớp\nLớp đang dạy\n1 Học viên\nTổng học viên\n0 Bài nộp\nBài chờ chấm\nBand 0.0\nĐiểm trung bình\nTất cả lớp học\n1\nĐang diễn ra\n1\nĐã kết thúc\n0\nHọc kỳ hiện tại\nHọc kỳ trước\nCLASS-712\nĐang diễn ra\nSEL1795880621294396635-Foreign-6d7664\nLớp học trực tuyến\nTheo thời khóa biểu\n1 học viên\nĐÃ GIAO\n0 bài\nCHỜ CHẤM\n0 bài\nĐIỂM TB\n—\nTiến độ & Bảng điểm\nThành viên\nHiển thị 1 - 1 trên tổng số 1 lớp học\nSố dòng:\n6\n9\n18\n27\n1",
+    "contact": false
+  }
+]

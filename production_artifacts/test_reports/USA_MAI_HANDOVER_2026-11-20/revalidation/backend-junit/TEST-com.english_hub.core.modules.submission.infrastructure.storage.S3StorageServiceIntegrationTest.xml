@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.submission.infrastructure.storage.S3StorageServiceIntegrationTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-11-20T16:09:07.236Z" hostname="TUS" time="7.986">
+  <properties/>
+  <testcase name="objectExists_returnsFalse_forMissingKey()" classname="com.english_hub.core.modules.submission.infrastructure.storage.S3StorageServiceIntegrationTest" time="0.015"/>
+  <testcase name="presignedPutUrl_hasExpectedShape_andAllowsDirectUpload()" classname="com.english_hub.core.modules.submission.infrastructure.storage.S3StorageServiceIntegrationTest" time="0.086"/>
+  <system-out><![CDATA[2026-11-20T23:09:07.238+07:00  INFO 6620 --- [english_hub_backend_core] [    Test worker] tc.localstack/localstack:3               : Creating container for image: localstack/localstack:3
+2026-11-20T23:09:07.484+07:00  INFO 6620 --- [english_hub_backend_core] [    Test worker] tc.localstack/localstack:3               : Container localstack/localstack:3 is starting: 16f9119c02365add1870a8075162e78ba10e392a88ed71837de5bf7fb2f2e930
+2026-11-20T23:09:08.080+07:00  INFO 6620 --- [english_hub_backend_core] [    Test worker] o.t.c.wait.strategy.HttpWaitStrategy     : /jovial_haslett: Waiting for 180 seconds for URL: http://localhost:50715/_localstack/health (where port 50715 maps to container port 4566)
+2026-11-20T23:09:14.604+07:00  INFO 6620 --- [english_hub_backend_core] [    Test worker] tc.localstack/localstack:3               : Container localstack/localstack:3 started in PT7.3662076S
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

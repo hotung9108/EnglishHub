@@ -1,0 +1,49 @@
+{
+  "task": "FE-98",
+  "card": "https://trello.com/c/kHwBxdCK",
+  "pr": 398,
+  "sourceSHA": "454b635dd09e6024160080a4c1493d2291750598",
+  "baseUrl": "https://staging.hotung9108.me",
+  "businessStatus": "passed",
+  "actual": "Đã kiểm đúng thao tác trên danh sách: hủy mở giữ DRAFT, mở thành PUBLISHED; hủy khóa giữ PUBLISHED, khóa thành CLOSED; mở lại với hạn tương lai thành PUBLISHED. Có đọc API sau từng thao tác.",
+  "conclusion": "PASS luồng mở/khóa/mở lại từ danh sách. Chuyển Done (Sprint 10).",
+  "note": "Trạng thái thô PASSED chỉ có thể xác nhận phép thu thập. businessStatus là kết luận nghiệp vụ sau đối chiếu PM; không cộng PASS thô để nghiệm thu toàn thẻ. Network body/page text không được đưa vào gói chia sẻ.",
+  "observations": [
+    {
+      "source": "test/selenium/reports/testing-deep-extra-20261124/summary.json",
+      "sourceSha256": "18e61120a5a3e705fa4cef8fb8e4b53ce46e1adea7a756c2ba4f410125c2a8bf",
+      "runStartedAt": "2026-11-24T15:51:21.217Z",
+      "runFinishedAt": "2026-11-24T15:54:09.845Z",
+      "cleanupErrors": [],
+      "result": {
+        "id": "list-lifecycle-open-close-reopen",
+        "task": "FE-98",
+        "startedAt": "2026-11-24T15:52:01.094Z",
+        "status": "PASSED",
+        "observed": [
+          {
+            "accept": false,
+            "status": "DRAFT"
+          },
+          {
+            "accept": true,
+            "status": "PUBLISHED"
+          },
+          {
+            "accept": false,
+            "status": "PUBLISHED"
+          },
+          {
+            "accept": true,
+            "status": "CLOSED"
+          },
+          {
+            "accept": true,
+            "status": "PUBLISHED"
+          }
+        ],
+        "url": "https://staging.hotung9108.me/teacher/assignments"
+      }
+    }
+  ]
+}

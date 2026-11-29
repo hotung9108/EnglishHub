@@ -1,0 +1,37 @@
+[
+  {
+    "exists": true,
+    "for": "assignment-title",
+    "text": "Tiêu đề bài tập *"
+  },
+  {
+    "exists": true,
+    "for": "assignment-class-select",
+    "text": "Lớp học *"
+  },
+  {
+    "exists": true,
+    "for": "active-module-title",
+    "text": "PHẦN 1"
+  },
+  {
+    "exists": false,
+    "for": "",
+    "text": "CHỦ ĐỀ BÀI VIẾT *"
+  },
+  {
+    "exists": false,
+    "for": "",
+    "text": "Thời gian mở đề"
+  },
+  {
+    "exists": false,
+    "for": "",
+    "text": "Hạn chót nộp bài *"
+  },
+  {
+    "exists": false,
+    "for": "",
+    "text": "Số lần nộp tối đa"
+  }
+]

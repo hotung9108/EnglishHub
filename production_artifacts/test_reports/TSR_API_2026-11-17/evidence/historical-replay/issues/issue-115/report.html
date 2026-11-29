@@ -1,0 +1,432 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title># [BE19][Staging] Grading thiếu maxScoreSnapshot khiến giáo viên không lưu được điểm hợp lệ</title><style>body{font:16px/1.6 Segoe UI,Arial;max-width:1150px;margin:36px auto;padding:0 24px;color:#172b4d}a{color:#0756a5}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccd6e0;padding:10px;text-align:left;vertical-align:top}th{background:#edf3fa}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f2f5f8;padding:16px} .note{background:#fff4d6;padding:16px}details{margin:12px 0}</style><body><h1># [BE19][Staging] Grading thiếu maxScoreSnapshot khiến giáo viên không lưu được điểm hợp lệ</h1><p><a href="../../index.html">← Tổng hợp</a> · <a href="https://github.com/hotung9108/EnglishHub/issues/115">Issue gốc #115</a> · <a href="evidence.json">Bằng chứng JSON</a></p><p><b>Tái hiện triệu chứng lỗi lịch sử</b></p><p>Lưu điểm 6 trong module tối đa 10 trả 400. Tái hiện triệu chứng; không suy diễn maxScoreSnapshot trong DB từ DTO không chứa trường này.</p><p>Issue tạo: 2026-10-07T14:45:48Z. Tái hiện mới: 17/11/2026. Commit là ứng viên khôi phục từ lịch sử local, chưa xác minh trùng image từng triển khai.</p><h2>Commit 0b08836 — HTTP 400</h2><p>Teacher saves valid 6/10; historical expected200 actual400</p><p>Thời điểm UTC: 2026-11-17T08:13:54.467203+00:00</p><pre>{
+  &quot;issue&quot;: 115,
+  &quot;caseId&quot;: &quot;GRADING-VALID-SCORE&quot;,
+  &quot;label&quot;: &quot;Teacher saves valid 6/10; historical expected200 actual400&quot;,
+  &quot;eventIndex&quot;: 16,
+  &quot;expectedSatisfied&quot;: false,
+  &quot;replayStatus&quot;: &quot;HISTORICAL_FAILURE_REPRODUCED&quot;,
+  &quot;actualHttpStatus&quot;: 400,
+  &quot;gradingBeforeUpdate&quot;: {
+    &quot;id&quot;: 1,
+    &quot;method&quot;: &quot;AUTO&quot;,
+    &quot;status&quot;: &quot;PENDING&quot;,
+    &quot;finalScore&quot;: null
+  },
+  &quot;moduleMaxScore&quot;: 10,
+  &quot;artifact&quot;: &quot;0b08836/regression-v4/issue-reproductions.json&quot;,
+  &quot;commit&quot;: &quot;0b08836fe89261e11a5b931588c24c6184f4bd88&quot;
+}</pre><h3>Request / response kiểm chứng</h3><pre>{
+  &quot;at&quot;: &quot;2026-11-17T08:13:54.467203+00:00&quot;,
+  &quot;method&quot;: &quot;PUT&quot;,
+  &quot;path&quot;: &quot;/gradings/1&quot;,
+  &quot;role&quot;: &quot;teacher&quot;,
+  &quot;request&quot;: {
+    &quot;finalScore&quot;: 6,
+    &quot;finalFeedback&quot;: &quot;Replay feedback&quot;,
+    &quot;note&quot;: &quot;Historical issue115 audit&quot;
+  },
+  &quot;headers&quot;: {
+    &quot;Content-Type&quot;: &quot;application/json&quot;,
+    &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+  },
+  &quot;status&quot;: 400,
+  &quot;response&quot;: {
+    &quot;error&quot;: &quot;Điểm số không hợp lệ so với thang điểm tối đa.&quot;
+  },
+  &quot;elapsedMs&quot;: 31
+}</pre><details><summary>Toàn bộ bước chuẩn bị theo thứ tự (đăng nhập, tạo dữ liệu, thao tác)</summary><pre>[
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:13:53.505437+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/auth/login&quot;,
+    &quot;role&quot;: null,
+    &quot;request&quot;: {
+      &quot;email&quot;: &quot;admin-0b08836@example.invalid&quot;,
+      &quot;password&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đăng nhập thành công.&quot;,
+      &quot;accessToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;refreshToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;user&quot;: {
+        &quot;id&quot;: 1,
+        &quot;fullName&quot;: &quot;Replay admin&quot;,
+        &quot;email&quot;: &quot;admin-0b08836@example.invalid&quot;,
+        &quot;role&quot;: &quot;ADMIN&quot;
+      }
+    },
+    &quot;elapsedMs&quot;: 313
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:13:53.595229+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/auth/login&quot;,
+    &quot;role&quot;: null,
+    &quot;request&quot;: {
+      &quot;email&quot;: &quot;teacher-0b08836@example.invalid&quot;,
+      &quot;password&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đăng nhập thành công.&quot;,
+      &quot;accessToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;refreshToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;user&quot;: {
+        &quot;id&quot;: 2,
+        &quot;fullName&quot;: &quot;Replay teacher&quot;,
+        &quot;email&quot;: &quot;teacher-0b08836@example.invalid&quot;,
+        &quot;role&quot;: &quot;TEACHER&quot;
+      }
+    },
+    &quot;elapsedMs&quot;: 93
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:13:53.665255+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/auth/login&quot;,
+    &quot;role&quot;: null,
+    &quot;request&quot;: {
+      &quot;email&quot;: &quot;otherteacher-0b08836@example.invalid&quot;,
+      &quot;password&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đăng nhập thành công.&quot;,
+      &quot;accessToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;refreshToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;user&quot;: {
+        &quot;id&quot;: 3,
+        &quot;fullName&quot;: &quot;Replay otherTeacher&quot;,
+        &quot;email&quot;: &quot;otherteacher-0b08836@example.invalid&quot;,
+        &quot;role&quot;: &quot;TEACHER&quot;
+      }
+    },
+    &quot;elapsedMs&quot;: 79
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:13:53.753925+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/auth/login&quot;,
+    &quot;role&quot;: null,
+    &quot;request&quot;: {
+      &quot;email&quot;: &quot;member-0b08836@example.invalid&quot;,
+      &quot;password&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đăng nhập thành công.&quot;,
+      &quot;accessToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;refreshToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;user&quot;: {
+        &quot;id&quot;: 4,
+        &quot;fullName&quot;: &quot;Replay member&quot;,
+        &quot;email&quot;: &quot;member-0b08836@example.invalid&quot;,
+        &quot;role&quot;: &quot;STUDENT&quot;
+      }
+    },
+    &quot;elapsedMs&quot;: 78
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:13:53.834133+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/auth/login&quot;,
+    &quot;role&quot;: null,
+    &quot;request&quot;: {
+      &quot;email&quot;: &quot;nonmember-0b08836@example.invalid&quot;,
+      &quot;password&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đăng nhập thành công.&quot;,
+      &quot;accessToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;refreshToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;user&quot;: {
+        &quot;id&quot;: 5,
+        &quot;fullName&quot;: &quot;Replay nonMember&quot;,
+        &quot;email&quot;: &quot;nonmember-0b08836@example.invalid&quot;,
+        &quot;role&quot;: &quot;STUDENT&quot;
+      }
+    },
+    &quot;elapsedMs&quot;: 78
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:13:53.906943+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/auth/login&quot;,
+    &quot;role&quot;: null,
+    &quot;request&quot;: {
+      &quot;email&quot;: &quot;available-0b08836@example.invalid&quot;,
+      &quot;password&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đăng nhập thành công.&quot;,
+      &quot;accessToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;refreshToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;user&quot;: {
+        &quot;id&quot;: 6,
+        &quot;fullName&quot;: &quot;Replay available&quot;,
+        &quot;email&quot;: &quot;available-0b08836@example.invalid&quot;,
+        &quot;role&quot;: &quot;STUDENT&quot;
+      }
+    },
+    &quot;elapsedMs&quot;: 78
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:13:53.940743+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/classes&quot;,
+    &quot;role&quot;: &quot;admin&quot;,
+    &quot;request&quot;: {
+      &quot;name&quot;: &quot;Replay grading snapshot 41980c55&quot;,
+      &quot;level&quot;: &quot;B1&quot;,
+      &quot;teacherId&quot;: 2,
+      &quot;startDate&quot;: &quot;2026-09-01&quot;,
+      &quot;endDate&quot;: &quot;2027-09-01&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 201,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Tạo lớp thành công.&quot;,
+      &quot;id&quot;: 1
+    },
+    &quot;elapsedMs&quot;: 31
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:13:53.965711+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/classes/1/members&quot;,
+    &quot;role&quot;: &quot;admin&quot;,
+    &quot;request&quot;: {
+      &quot;studentId&quot;: 4
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 201,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đã thêm học viên vào lớp.&quot;,
+      &quot;memberId&quot;: 1
+    },
+    &quot;elapsedMs&quot;: 31
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:13:54.059512+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/classes/1/assignments&quot;,
+    &quot;role&quot;: &quot;teacher&quot;,
+    &quot;request&quot;: {
+      &quot;title&quot;: &quot;Replay issue115&quot;,
+      &quot;description&quot;: &quot;Synthetic grading audit&quot;,
+      &quot;maxSubmissions&quot;: 2,
+      &quot;openAt&quot;: &quot;2026-09-01T00:00:00Z&quot;,
+      &quot;closeAt&quot;: &quot;2027-09-01T00:00:00Z&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 201,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Tạo bài tập thành công.&quot;,
+      &quot;id&quot;: 1
+    },
+    &quot;elapsedMs&quot;: 94
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:13:54.114144+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/assignments/1/modules&quot;,
+    &quot;role&quot;: &quot;teacher&quot;,
+    &quot;request&quot;: {
+      &quot;skill&quot;: &quot;READING&quot;,
+      &quot;taskType&quot;: &quot;QUIZ&quot;,
+      &quot;instructions&quot;: &quot;Type apple&quot;,
+      &quot;orderIndex&quot;: 1,
+      &quot;maxScore&quot;: 10
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 201,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Thêm module thành công.&quot;,
+      &quot;id&quot;: 1
+    },
+    &quot;elapsedMs&quot;: 47
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:13:54.201363+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/modules/1/questions&quot;,
+    &quot;role&quot;: &quot;teacher&quot;,
+    &quot;request&quot;: {
+      &quot;content&quot;: &quot;Type apple&quot;,
+      &quot;questionType&quot;: &quot;SHORT_ANSWER&quot;,
+      &quot;correctAnswer&quot;: {
+        &quot;correctAnswer&quot;: &quot;apple&quot;
+      },
+      &quot;score&quot;: 10,
+      &quot;orderIndex&quot;: 1
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 201,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Tạo câu hỏi thành công.&quot;,
+      &quot;id&quot;: 1
+    },
+    &quot;elapsedMs&quot;: 94
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:13:54.250868+00:00&quot;,
+    &quot;method&quot;: &quot;PATCH&quot;,
+    &quot;path&quot;: &quot;/assignments/1/status&quot;,
+    &quot;role&quot;: &quot;teacher&quot;,
+    &quot;request&quot;: {
+      &quot;status&quot;: &quot;PUBLISHED&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đã công bố bài tập.&quot;
+    },
+    &quot;elapsedMs&quot;: 47
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:13:54.319798+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/assignments/1/submissions&quot;,
+    &quot;role&quot;: &quot;member&quot;,
+    &quot;request&quot;: null,
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 201,
+    &quot;response&quot;: {
+      &quot;id&quot;: 1,
+      &quot;assignmentId&quot;: 1,
+      &quot;attemptNumber&quot;: 1,
+      &quot;status&quot;: &quot;IN_PROGRESS&quot;,
+      &quot;createdAt&quot;: &quot;2026-11-17T08:13:54.285228552Z&quot;,
+      &quot;modules&quot;: [
+        {
+          &quot;id&quot;: 1,
+          &quot;moduleId&quot;: 1,
+          &quot;skill&quot;: &quot;READING&quot;,
+          &quot;status&quot;: &quot;IN_PROGRESS&quot;
+        }
+      ]
+    },
+    &quot;elapsedMs&quot;: 78
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:13:54.393598+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/submission-modules/1/submit&quot;,
+    &quot;role&quot;: &quot;member&quot;,
+    &quot;request&quot;: {
+      &quot;answers&quot;: [
+        {
+          &quot;questionId&quot;: 1,
+          &quot;content&quot;: {
+            &quot;text&quot;: &quot;apple&quot;
+          }
+        }
+      ]
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đã nộp phần làm bài.&quot;,
+      &quot;submissionModuleId&quot;: 1,
+      &quot;status&quot;: &quot;SUBMITTED&quot;,
+      &quot;answers&quot;: [
+        {
+          &quot;id&quot;: 1,
+          &quot;questionId&quot;: 1,
+          &quot;content&quot;: {
+            &quot;text&quot;: &quot;apple&quot;
+          },
+          &quot;docStorageKey&quot;: null,
+          &quot;docMimeType&quot;: null,
+          &quot;docUploadStatus&quot;: null,
+          &quot;audioStorageKey&quot;: null,
+          &quot;audioMimeType&quot;: null,
+          &quot;audioUploadStatus&quot;: null
+        }
+      ]
+    },
+    &quot;elapsedMs&quot;: 62
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:13:54.413656+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/submissions/1/submit&quot;,
+    &quot;role&quot;: &quot;member&quot;,
+    &quot;request&quot;: null,
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Nộp bài thành công.&quot;,
+      &quot;status&quot;: &quot;SUBMITTED&quot;,
+      &quot;submittedAt&quot;: &quot;2026-11-17T08:13:54.401260763Z&quot;
+    },
+    &quot;elapsedMs&quot;: 32
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:13:54.438422+00:00&quot;,
+    &quot;method&quot;: &quot;GET&quot;,
+    &quot;path&quot;: &quot;/submission-modules/1/grading&quot;,
+    &quot;role&quot;: &quot;teacher&quot;,
+    &quot;request&quot;: null,
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;id&quot;: 1,
+      &quot;method&quot;: &quot;AUTO&quot;,
+      &quot;status&quot;: &quot;PENDING&quot;,
+      &quot;finalScore&quot;: null
+    },
+    &quot;elapsedMs&quot;: 15
+  }
+]</pre></details><h2>Nguồn đính kèm gốc</h2><p>Tệp từ phần mô tả và bình luận có thể là phát hiện ban đầu hoặc retest sau sửa. Giữ nguồn và hash, không coi mọi tệp là bằng chứng FAIL ban đầu.</p><p><a href="https://github.com/user-attachments/files/33438056/BANG-CHUNG.html">Tệp gốc</a> · nguồn: https://github.com/hotung9108/EnglishHub/issues/115#issuecomment-6169683510 · SHA-256: <code>2f00db1c6f7ece6bfab84f834d95bc7ada62486086a100cfa3027c07e8b50535</code></p></body></html>

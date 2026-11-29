@@ -1,0 +1,6 @@
+FE-111 locked-badge-across-accounts-and-profiles PASSED 
+FE-112 normalized-score-READING FAILED Teacher grading studio must also show normalized 5.0/10 for raw 10/20
+FE-112 normalized-score-LISTENING FAILED Teacher grading studio must also show normalized 5.0/10 for raw 10/20
+FE-112 normalized-score-WRITING FAILED Teacher grading studio must also show normalized 5.0/10 for raw 10/20
+FE-112 normalized-score-SPEAKING FAILED Teacher grading studio must also show normalized 5.0/10 for raw 10/20
+D:\ki7\prj1\BTL_PRJ1\EnglishHub\production_artifacts\test_reports\STAGING_RETEST_2026-11-28\runtime-normalized-badges

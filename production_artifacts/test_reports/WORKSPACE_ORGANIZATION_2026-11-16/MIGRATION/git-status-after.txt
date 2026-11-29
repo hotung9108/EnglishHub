@@ -1,0 +1,180 @@
+ M docs/core/01.SRS.md
+ M docs/core/02.PP.md
+ M docs/core/03.TP.md
+ M test/README.md
+ M test/package.json
+ D test/scripts/QA29-Cleanup.cmd
+ D test/scripts/QA29-Prepare-Fixtures.cmd
+ D test/scripts/QA29-Run-Report.cmd
+ D test/scripts/QA29-Run-Teacher.cmd
+ D test/scripts/QA29-Watch-Teacher.cmd
+ D test/scripts/QA30-Run-Report.cmd
+ D test/scripts/QA30-Run-Student.cmd
+ D test/scripts/QA30-Watch-Student.cmd
+ D test/scripts/QA31-Run-Report.cmd
+ D test/scripts/QA31-Watch-Admin.cmd
+ M test/scripts/README.md
+ M test/scripts/Run-Admin.ps1
+ M test/scripts/run-selenium-audio-staging.sh
+ M test/scripts/run-selenium-login.bat
+ M test/selenium/.gitignore
+ D test/selenium/QA29-README.md
+ D test/selenium/QA29-TEST-CASES.md
+ D test/selenium/QA30-README.md
+ D test/selenium/QA30-TEST-CASES.md
+ D test/selenium/QA30-UI-MAP.md
+ D test/selenium/QA31-README.md
+ D test/selenium/QA31-TEST-CASES.md
+ M test/selenium/README.md
+ D test/selenium/config/env.js
+ D test/selenium/legacy/README.md
+ D test/selenium/legacy/config.json
+ D test/selenium/legacy/pages/auth/LoginPage.js
+ D test/selenium/legacy/pages/teacher/AssignmentPreviewModal.js
+ D test/selenium/legacy/pages/teacher/TeacherAssignmentsPage.js
+ D test/selenium/legacy/pages/teacher/TeacherEditAssignmentPage.js
+ D test/selenium/legacy/suites/dev/auth-flow.spec.js
+ D test/selenium/legacy/suites/dev/run-dev.js
+ D test/selenium/legacy/suites/dev/teacher-assignment-edit.spec.js
+ D test/selenium/legacy/suites/staging/auth-flow.spec.js
+ D test/selenium/legacy/suites/staging/run-staging.js
+ D test/selenium/legacy/suites/staging/teacher-assignment-edit.spec.js
+ D test/selenium/legacy/tests/login.test.js
+ D test/selenium/legacy/tests/run-all.js
+ D test/selenium/legacy/utils/browser-factory.js
+ D test/selenium/legacy/utils/env-helper.js
+ M test/selenium/package.json
+ D test/selenium/pages/BasePage.js
+ D test/selenium/pages/admin/.gitkeep
+ D test/selenium/pages/admin/AdminPage.js
+ D test/selenium/pages/auth/LoginPage.js
+ D test/selenium/pages/student/.gitkeep
+ D test/selenium/pages/student/StudentPage.js
+ D test/selenium/pages/teacher/.gitkeep
+ D test/selenium/pages/teacher/TeacherExtendedPage.js
+ D test/selenium/pages/teacher/TeacherPage.js
+ D test/selenium/run-admin.js
+ D test/selenium/run-student.js
+ D test/selenium/run-teacher.js
+ M test/selenium/run.js
+ D test/selenium/support/admin/assertions.js
+ D test/selenium/support/admin/extended-scenarios.js
+ D test/selenium/support/admin/fixtures.js
+ D test/selenium/support/admin/issue-registry.js
+ D test/selenium/support/admin/network.js
+ D test/selenium/support/admin/options.js
+ D test/selenium/support/admin/runtime.js
+ D test/selenium/support/admin/staging-health.js
+ D test/selenium/support/student/failure-policy.js
+ D test/selenium/support/student/fixtures.js
+ D test/selenium/support/student/issue-links.json
+ D test/selenium/support/student/network.js
+ D test/selenium/support/student/quick-fixtures.js
+ D test/selenium/support/student/runtime.js
+ D test/selenium/support/student/scenario-plan.js
+ D test/selenium/support/student/staging-health.js
+ D test/selenium/support/student/ui-contract.js
+ D test/selenium/support/teacher/classification.js
+ D test/selenium/support/teacher/cleanup-fixtures.js
+ D test/selenium/support/teacher/cleanup.js
+ D test/selenium/support/teacher/config.js
+ D test/selenium/support/teacher/expanded-api.js
+ D test/selenium/support/teacher/prepare-fixtures.js
+ D test/selenium/support/teacher/report.js
+ D test/selenium/support/teacher/run-lock.js
+ D test/selenium/tests/admin/cases.js
+ D test/selenium/tests/admin/procedures.js
+ D test/selenium/tests/auth/login.test.js
+ D test/selenium/tests/framework/admin-extensions.test.js
+ D test/selenium/tests/framework/admin.test.js
+ D test/selenium/tests/framework/cleanup.test.js
+ D test/selenium/tests/framework/config.test.js
+ D test/selenium/tests/framework/harness.test.js
+ D test/selenium/tests/framework/outside-class.test.js
+ D test/selenium/tests/framework/postman-039.test.js
+ D test/selenium/tests/framework/student-contract.test.js
+ D test/selenium/tests/framework/student-health.test.js
+ D test/selenium/tests/framework/student-menu.test.js
+ D test/selenium/tests/framework/student-module-contract.test.js
+ D test/selenium/tests/framework/student-quick.test.js
+ D test/selenium/tests/framework/student-runtime.test.js
+ D test/selenium/tests/framework/student.test.js
+ D test/selenium/tests/framework/teacher.test.js
+ D test/selenium/tests/student/cases.js
+ D test/selenium/tests/student/navigation-cases.js
+ D test/selenium/tests/teacher/cases.js
+ D test/selenium/tests/teacher/expanded-cases.js
+ D test/selenium/tools/Run-Report.ps1
+ D test/selenium/tools/Run-Student.ps1
+ D test/selenium/tools/Student-Menu.ps1
+ D test/selenium/tools/Test-Student-Menu.ps1
+ D test/selenium/tools/Watch-Student.ps1
+ D test/selenium/tools/Watch-Teacher.ps1
+ D test/selenium/tools/build-039-postman.mjs
+ D test/selenium/tools/check-student-runtime.mjs
+ D test/selenium/tools/check-student-staging.mjs
+ D test/selenium/tools/document-admin-cases.mjs
+ D test/selenium/tools/document-student-cases.mjs
+ D test/selenium/tools/document-teacher-cases.mjs
+ D test/selenium/tools/inspect-student.mjs
+ D test/selenium/tools/map-admin-ui.mjs
+ D test/selenium/tools/map-student-ui.mjs
+ D test/selenium/tools/recheck-admin-create-api.mjs
+ D test/selenium/tools/verify-admin-created-users.mjs
+ D test/selenium/tools/watch-admin.mjs
+ D test/selenium/utils/browser-factory.js
+ D test/selenium/utils/reporter.js
+ D test/selenium/utils/suite-reporter.js
+?? production_artifacts/assignment_packs/
+?? production_artifacts/test_reports/ALL_BUGS_VALIDITY_2026-11-16_R4/
+?? production_artifacts/test_reports/FULL_RERUN_2026-11-16_R6/
+?? production_artifacts/test_reports/INDEPENDENT_FAIL_CHECK_2026-11-16/
+?? production_artifacts/test_reports/ISSUES_AND_TEST_FIXES_2026-11-16_R5/
+?? production_artifacts/test_reports/MANUAL_FULL_RECHECK_2026-11-16_R2/
+?? production_artifacts/test_reports/QA30_UI_2026-11-16/
+?? production_artifacts/test_reports/SELENIUM_REVIEW_CORRECTIONS_2026-11-16_R3/
+?? production_artifacts/test_reports/SELENIUM_SRS_REMAKE_2026-11-15/
+?? production_artifacts/test_reports/WORKSPACE_ORGANIZATION_2026-11-16/
+?? test/EnglishHub_Selenium_Automation_Suite_113_Cases.zip
+?? test/archive/
+?? test/docs/WORKSPACE.md
+?? test/selenium/admin/
+?? test/selenium/catalog/
+?? test/selenium/common/
+?? test/selenium/config/runtime.js
+?? test/selenium/fixtures/srs/
+?? test/selenium/integrations/
+?? test/selenium/tests/core.test.js
+?? test/selenium/tests/csv-evidence.test.js
+?? test/selenium/tests/layout.test.js
+?? test/selenium/tests/mapping-review.test.js
+?? test/selenium/tools/audit-failure-validity.mjs
+?? test/selenium/tools/build-case-index.js
+?? test/selenium/tools/find-cases.js
+?? test/selenium/tools/independent-fail-check.mjs
+?? test/selenium/tools/manual-issue-retest.mjs
+?? test/selenium/tools/manual-retest-report-preview.mjs
+?? test/selenium/tools/preview-independent-report.mjs
+?? test/selenium/tools/qa30-ui-acceptance.mjs
+?? test/selenium/tools/test-essay.pdf
+?? test/selenium/tools/verify-full-rerun-report.mjs
+?? test/selenium/tools/verify-issue-handoff.mjs
+?? test/selenium/tools/verify-manual-recheck-handoff.mjs
+?? test_manual/
+?? test_reborn/docs/BAO_CAO_SELENIUM_ADMIN.html
+?? test_reborn/docs/BAO_CAO_SELENIUM_GRADING.html
+?? test_reborn/docs/BAO_CAO_SELENIUM_STUDENT.html
+?? test_reborn/docs/BAO_CAO_SELENIUM_TEACHER.html
+?? test_reborn/docs/CHUONG_4_YEU_CAU_PHI_CHUC_NANG.md
+?? test_reborn/docs/DOI_CHIEU_NFR_TRUOC_NGHIEM_THU_2026-11-10.md
+?? test_reborn/docs/GIAI_THICH_CHI_TIET_TEST_REBORN.md
+?? test_reborn/docs/GIAI_THICH_TASK_SPRINT_8_TRELLO.md
+?? test_reborn/docs/KIEM_TRA_NFR_TRUC_TIEP_EDGE_2026-11-10.md
+?? test_reborn/docs/MINH_CHUNG_GIT_CI_CHO_NFR_2026-11-10.md
+?? test_reborn/docs/MINH_CHUNG_TOAN_BO_SELENIUM.md
+?? test_reborn/docs/THONG_KE_TEST_CASE_SELENIUM.md
+?? test_reborn/docs/TONG_HOP_MINH_CHUNG_SELENIUM.html
+?? test_reborn/docs/YeuCauPhiChucNang.tex
+?? test_reborn/scripts/capture_evidence_and_screenshots.mjs
+?? test_reborn/scripts/staging_ui_retest.mjs
+?? test_reborn/tools/build_evidence_report.py

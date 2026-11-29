@@ -1,0 +1,1852 @@
+[
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "hoang.thanh.ngan@hotung9108.me",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 1,
+        "fullName": "Hoàng Thanh Ngân",
+        "email": "hoang.thanh.ngan@hotung9108.me",
+        "role": "ADMIN"
+      }
+    },
+    "durationMs": 514,
+    "at": "2026-11-28T16:09:46.670Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium teacher hafchfjhch",
+      "email": "sel1795882186154480c12-teacher-705c7f9727@example.invalid",
+      "password": "[REDACTED]",
+      "role": "TEACHER"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 6523,
+        "email": "sel1795882186154480c12-teacher-705c7f9727@example.invalid",
+        "role": "TEACHER"
+      }
+    },
+    "durationMs": 418,
+    "at": "2026-11-28T16:09:47.093Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "sel1795882186154480c12-teacher-705c7f9727@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 6523,
+        "fullName": "Selenium teacher hafchfjhch",
+        "email": "sel1795882186154480c12-teacher-705c7f9727@example.invalid",
+        "role": "TEACHER"
+      }
+    },
+    "durationMs": 343,
+    "at": "2026-11-28T16:09:47.438Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium student iecdgfgejc",
+      "email": "sel1795882186154480c12-student-8e2d65649c@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 6524,
+        "email": "sel1795882186154480c12-student-8e2d65649c@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 515,
+    "at": "2026-11-28T16:09:47.954Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "sel1795882186154480c12-student-8e2d65649c@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 6524,
+        "fullName": "Selenium student iecdgfgejc",
+        "email": "sel1795882186154480c12-student-8e2d65649c@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 367,
+    "at": "2026-11-28T16:09:48.323Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium outsider iejjfgjfcd",
+      "email": "sel1795882186154480c12-outsider-8499569f2d@example.invalid",
+      "password": "[REDACTED]",
+      "role": "TEACHER"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 6525,
+        "email": "sel1795882186154480c12-outsider-8499569f2d@example.invalid",
+        "role": "TEACHER"
+      }
+    },
+    "durationMs": 469,
+    "at": "2026-11-28T16:09:48.794Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "sel1795882186154480c12-outsider-8499569f2d@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 6525,
+        "fullName": "Selenium outsider iejjfgjfcd",
+        "email": "sel1795882186154480c12-outsider-8499569f2d@example.invalid",
+        "role": "TEACHER"
+      }
+    },
+    "durationMs": 385,
+    "at": "2026-11-28T16:09:49.180Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium other gdfbajfcbe",
+      "email": "sel1795882186154480c12-other-63fb09f2b4@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 6526,
+        "email": "sel1795882186154480c12-other-63fb09f2b4@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 541,
+    "at": "2026-11-28T16:09:49.723Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "sel1795882186154480c12-other-63fb09f2b4@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 6526,
+        "fullName": "Selenium other gdfbajfcbe",
+        "email": "sel1795882186154480c12-other-63fb09f2b4@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 379,
+    "at": "2026-11-28T16:09:50.104Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium locked cieafhdfif",
+      "email": "sel1795882186154480c12-locked-c8e0f73f8f@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 6527,
+        "email": "sel1795882186154480c12-locked-c8e0f73f8f@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 476,
+    "at": "2026-11-28T16:09:50.583Z"
+  },
+  {
+    "role": "admin",
+    "method": "PATCH",
+    "path": "/admin/users/6527/status",
+    "request": {
+      "status": "LOCKED"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã khoá tài khoản."
+    },
+    "durationMs": 317,
+    "at": "2026-11-28T16:09:50.901Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795882186154480c12-locked-c8e0f73f8f%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 6527,
+          "fullName": "Selenium locked cieafhdfif",
+          "email": "sel1795882186154480c12-locked-c8e0f73f8f@example.invalid",
+          "role": "STUDENT",
+          "status": "LOCKED"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 403,
+    "at": "2026-11-28T16:09:51.305Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium profile cfgfaedcie",
+      "email": "sel1795882186154480c12-profile-256f0e3c8e@example.invalid",
+      "password": "[REDACTED]",
+      "role": "ADMIN"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 6528,
+        "email": "sel1795882186154480c12-profile-256f0e3c8e@example.invalid",
+        "role": "ADMIN"
+      }
+    },
+    "durationMs": 397,
+    "at": "2026-11-28T16:09:51.703Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "sel1795882186154480c12-profile-256f0e3c8e@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 6528,
+        "fullName": "Selenium profile cfgfaedcie",
+        "email": "sel1795882186154480c12-profile-256f0e3c8e@example.invalid",
+        "role": "ADMIN"
+      }
+    },
+    "durationMs": 334,
+    "at": "2026-11-28T16:09:52.038Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium empty bigbidfhef",
+      "email": "sel1795882186154480c12-empty-b86b8357ef@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 6529,
+        "email": "sel1795882186154480c12-empty-b86b8357ef@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 485,
+    "at": "2026-11-28T16:09:52.524Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "sel1795882186154480c12-empty-b86b8357ef@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 6529,
+        "fullName": "Selenium empty bigbidfhef",
+        "email": "sel1795882186154480c12-empty-b86b8357ef@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 341,
+    "at": "2026-11-28T16:09:52.866Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/classes",
+    "request": {
+      "name": "SEL1795882186154480c12-Main-a2da39",
+      "level": "B1",
+      "teacherId": 6523,
+      "startDate": "2026-11-21",
+      "endDate": "2027-11-28"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo lớp thành công.",
+      "id": 727
+    },
+    "durationMs": 310,
+    "at": "2026-11-28T16:09:53.191Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/classes",
+    "request": {
+      "name": "SEL1795882186154480c12-Foreign-d6df15",
+      "level": "B1",
+      "teacherId": 6525,
+      "startDate": "2026-11-21",
+      "endDate": "2027-11-28"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo lớp thành công.",
+      "id": 728
+    },
+    "durationMs": 334,
+    "at": "2026-11-28T16:09:53.527Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/classes/727/members",
+    "request": {
+      "studentId": 6524
+    },
+    "status": 201,
+    "response": {
+      "message": "Đã thêm học viên vào lớp.",
+      "memberId": 3056
+    },
+    "durationMs": 317,
+    "at": "2026-11-28T16:09:53.845Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/classes/727/members",
+    "request": {
+      "studentId": 6526
+    },
+    "status": 201,
+    "response": {
+      "message": "Đã thêm học viên vào lớp.",
+      "memberId": 3057
+    },
+    "durationMs": 377,
+    "at": "2026-11-28T16:09:54.223Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/classes/728/members",
+    "request": {
+      "studentId": 6526
+    },
+    "status": 201,
+    "response": {
+      "message": "Đã thêm học viên vào lớp.",
+      "memberId": 3058
+    },
+    "durationMs": 307,
+    "at": "2026-11-28T16:09:54.531Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium UiAdmin eddbbbafcj",
+      "email": "sel1795882186154480c12-uiadmin-433bbb0529@example.invalid",
+      "password": "[REDACTED]",
+      "role": "ADMIN"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 6530,
+        "email": "sel1795882186154480c12-uiadmin-433bbb0529@example.invalid",
+        "role": "ADMIN"
+      }
+    },
+    "durationMs": 351,
+    "at": "2026-11-28T16:09:54.884Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/classes/727/assignments",
+    "request": {
+      "title": "SEL1795882186154480c12-WRITING-9eeb07dfb7",
+      "description": "Isolated SRS Selenium fixture",
+      "maxSubmissions": 2,
+      "openAt": "2026-11-27T16:09:55.300Z",
+      "closeAt": "2026-12-05T16:09:55.299Z"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo bài tập thành công.",
+      "id": 2180
+    },
+    "durationMs": 326,
+    "at": "2026-11-28T16:09:55.627Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/assignments/2180/modules",
+    "request": {
+      "skill": "WRITING",
+      "taskType": "ESSAY",
+      "orderIndex": 1,
+      "instructions": "SRS WRITING: describe daily practice in English.",
+      "maxScore": 10
+    },
+    "status": 201,
+    "response": {
+      "message": "Thêm module thành công.",
+      "id": 2250
+    },
+    "durationMs": 494,
+    "at": "2026-11-28T16:09:56.123Z"
+  },
+  {
+    "role": "teacher",
+    "method": "PATCH",
+    "path": "/assignments/2180/status",
+    "request": {
+      "status": "PUBLISHED"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã công bố bài tập."
+    },
+    "durationMs": 400,
+    "at": "2026-11-28T16:09:56.524Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/assignments/2180/submissions",
+    "status": 201,
+    "response": {
+      "id": 1587,
+      "assignmentId": 2180,
+      "attemptNumber": 1,
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-11-28T16:09:56.682290808Z",
+      "modules": [
+        {
+          "id": 1661,
+          "moduleId": 2250,
+          "skill": "WRITING",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    "durationMs": 682,
+    "at": "2026-11-28T16:09:57.207Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submission-modules/1661/document-upload-url",
+    "request": {
+      "mimeType": "text/plain"
+    },
+    "status": 200,
+    "response": {
+      "uploadUrl": "[REDACTED]",
+      "storageKey": "submissions/1587/module-1661/essay.txt",
+      "expiresAt": "2026-11-28T16:24:57.203476589Z"
+    },
+    "durationMs": 373,
+    "at": "2026-11-28T16:09:57.581Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submission-modules/1661/submit",
+    "request": {
+      "answers": [],
+      "storageKey": "submissions/1587/module-1661/essay.txt"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã nộp phần làm bài.",
+      "submissionModuleId": 1661,
+      "status": "SUBMITTED",
+      "answers": [
+        {
+          "id": 1520,
+          "questionId": null,
+          "content": null,
+          "docStorageKey": "submissions/1587/module-1661/essay.txt",
+          "docMimeType": "text/plain",
+          "docUploadStatus": "READY",
+          "audioStorageKey": null,
+          "audioMimeType": null,
+          "audioUploadStatus": null
+        }
+      ]
+    },
+    "durationMs": 1088,
+    "at": "2026-11-28T16:09:58.958Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submissions/1587/submit",
+    "status": 200,
+    "response": {
+      "message": "Nộp bài thành công.",
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-28T16:09:58.93850771Z"
+    },
+    "durationMs": 366,
+    "at": "2026-11-28T16:09:59.325Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1661/grading",
+    "status": 200,
+    "response": {
+      "id": 1661,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "finalScore": null
+    },
+    "durationMs": 405,
+    "at": "2026-11-28T16:09:59.731Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/submission-modules/1661/grading/ai-analyze",
+    "status": 202,
+    "response": {
+      "message": "Đã gửi yêu cầu phân tích, vui lòng chờ."
+    },
+    "durationMs": 675,
+    "at": "2026-11-28T16:10:05.489Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1661",
+    "status": 200,
+    "response": {
+      "id": 1661,
+      "submissionModuleId": 1661,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 427,
+    "at": "2026-11-28T16:10:05.917Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1661",
+    "status": 200,
+    "response": {
+      "id": 1661,
+      "submissionModuleId": 1661,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 431,
+    "at": "2026-11-28T16:10:06.563Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1661",
+    "status": 200,
+    "response": {
+      "id": 1661,
+      "submissionModuleId": 1661,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 404,
+    "at": "2026-11-28T16:10:07.170Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1661",
+    "status": 200,
+    "response": {
+      "id": 1661,
+      "submissionModuleId": 1661,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 715,
+    "at": "2026-11-28T16:10:08.099Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1661",
+    "status": 200,
+    "response": {
+      "id": 1661,
+      "submissionModuleId": 1661,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 454,
+    "at": "2026-11-28T16:10:08.764Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1661",
+    "status": 200,
+    "response": {
+      "id": 1661,
+      "submissionModuleId": 1661,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 497,
+    "at": "2026-11-28T16:10:09.466Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1661",
+    "status": 200,
+    "response": {
+      "id": 1661,
+      "submissionModuleId": 1661,
+      "method": "AUTO",
+      "status": "AI_GRADED",
+      "aiFeedback": "### Đánh giá Tổng quan Kỹ năng Viết (IELTS Writing)\n\n#### Điểm mạnh nổi bật:\n- Các câu đơn lẻ được viết đúng ngữ pháp và có nghĩa rõ ràng.\n\n#### Điểm yếu cần khắc phục:\n- **Sự lặp lại cực đoan:** Bài viết chỉ lặp đi lặp lại cùng một nội dung, không có sự phát triển ý tưởng, thiếu cấu trúc đoạn văn và không đáp ứng được yêu cầu của một bài luận học thuật.\n- **Thiếu tính liên kết:** Không có sự kết nối giữa các câu hoặc các đoạn văn để tạo thành một lập luận logic.\n\n#### Kế hoạch hành động 3 bước nâng band điểm:\n1. **Phát triển ý tưởng:** Học cách mở rộng luận điểm bằng cách sử dụng các ví dụ, giải thích và kết quả thay vì lặp lại thông tin.\n2. **Cấu trúc bài viết:** Tuân thủ cấu trúc chuẩn của một bài luận (Mở bài, Thân bài, Kết bài) để đảm bảo tính mạch lạc.\n3. **Đa dạng hóa từ vựng và ngữ pháp:** Sử dụng các từ nối (linking words) và các cấu trúc câu phức để làm phong phú bài viết.",
+      "aiTranscript": "{\"modelUsed\":\"gemini-3.1-flash-lite\",\"textMetrics\":{\"wordCount\":360,\"sentenceCount\":36,\"lexicalDiversity\":0.0806,\"fleschKincaidGrade\":12.7,\"averageSentenceLength\":10.0},\"providerUsed\":\"gemini\",\"criteriaScores\":{\"overallScore\":3.5,\"taskResponse\":3.0,\"lexicalResource\":4.0,\"coherenceAndCohesion\":3.0,\"grammaticalRangeAndAccuracy\":4.0}}",
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 454,
+    "at": "2026-11-28T16:10:10.131Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/classes/727/assignments",
+    "request": {
+      "title": "SEL1795882186154480c12-SPEAKING-bc5fd63ea5",
+      "description": "Isolated SRS Selenium fixture",
+      "maxSubmissions": 2,
+      "openAt": "2026-11-27T16:10:15.559Z",
+      "closeAt": "2026-12-05T16:10:15.558Z"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo bài tập thành công.",
+      "id": 2181
+    },
+    "durationMs": 395,
+    "at": "2026-11-28T16:10:15.954Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/assignments/2181/modules",
+    "request": {
+      "skill": "SPEAKING",
+      "taskType": "RECORDING",
+      "orderIndex": 1,
+      "instructions": "SRS SPEAKING: describe daily practice in English.",
+      "maxScore": 10
+    },
+    "status": 201,
+    "response": {
+      "message": "Thêm module thành công.",
+      "id": 2251
+    },
+    "durationMs": 548,
+    "at": "2026-11-28T16:10:16.503Z"
+  },
+  {
+    "role": "teacher",
+    "method": "PATCH",
+    "path": "/assignments/2181/status",
+    "request": {
+      "status": "PUBLISHED"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã công bố bài tập."
+    },
+    "durationMs": 407,
+    "at": "2026-11-28T16:10:16.911Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/assignments/2181/submissions",
+    "status": 201,
+    "response": {
+      "id": 1588,
+      "assignmentId": 2181,
+      "attemptNumber": 1,
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-11-28T16:10:17.028244936Z",
+      "modules": [
+        {
+          "id": 1662,
+          "moduleId": 2251,
+          "skill": "SPEAKING",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    "durationMs": 639,
+    "at": "2026-11-28T16:10:17.552Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submission-modules/1662/audio-upload-url",
+    "request": {
+      "mimeType": "audio/wav"
+    },
+    "status": 200,
+    "response": {
+      "uploadUrl": "[REDACTED]",
+      "storageKey": "submissions/1588/module-1662/audio.wav",
+      "expiresAt": "2026-11-28T16:25:17.561932305Z"
+    },
+    "durationMs": 345,
+    "at": "2026-11-28T16:10:17.898Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submission-modules/1662/submit",
+    "request": {
+      "answers": [],
+      "audioStorageKey": "submissions/1588/module-1662/audio.wav"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã nộp phần làm bài.",
+      "submissionModuleId": 1662,
+      "status": "SUBMITTED",
+      "answers": [
+        {
+          "id": 1521,
+          "questionId": null,
+          "content": null,
+          "docStorageKey": null,
+          "docMimeType": null,
+          "docUploadStatus": null,
+          "audioStorageKey": "submissions/1588/module-1662/audio.wav",
+          "audioMimeType": "audio/wav",
+          "audioUploadStatus": "READY"
+        }
+      ]
+    },
+    "durationMs": 758,
+    "at": "2026-11-28T16:10:19.594Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submissions/1588/submit",
+    "status": 200,
+    "response": {
+      "message": "Nộp bài thành công.",
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-28T16:10:19.568782633Z"
+    },
+    "durationMs": 355,
+    "at": "2026-11-28T16:10:19.950Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1662/grading",
+    "status": 200,
+    "response": {
+      "id": 1662,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "finalScore": null
+    },
+    "durationMs": 482,
+    "at": "2026-11-28T16:10:20.433Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/submission-modules/1662/grading/ai-analyze",
+    "status": 202,
+    "response": {
+      "message": "Đã gửi yêu cầu phân tích, vui lòng chờ."
+    },
+    "durationMs": 670,
+    "at": "2026-11-28T16:10:25.131Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1662",
+    "status": 200,
+    "response": {
+      "id": 1662,
+      "submissionModuleId": 1662,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 426,
+    "at": "2026-11-28T16:10:25.558Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1662",
+    "status": 200,
+    "response": {
+      "id": 1662,
+      "submissionModuleId": 1662,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 399,
+    "at": "2026-11-28T16:10:26.169Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1662",
+    "status": 200,
+    "response": {
+      "id": 1662,
+      "submissionModuleId": 1662,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 416,
+    "at": "2026-11-28T16:10:26.789Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1662",
+    "status": 200,
+    "response": {
+      "id": 1662,
+      "submissionModuleId": 1662,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 407,
+    "at": "2026-11-28T16:10:27.405Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1662",
+    "status": 200,
+    "response": {
+      "id": 1662,
+      "submissionModuleId": 1662,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 440,
+    "at": "2026-11-28T16:10:28.056Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1662",
+    "status": 200,
+    "response": {
+      "id": 1662,
+      "submissionModuleId": 1662,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 441,
+    "at": "2026-11-28T16:10:28.712Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1662",
+    "status": 200,
+    "response": {
+      "id": 1662,
+      "submissionModuleId": 1662,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 438,
+    "at": "2026-11-28T16:10:29.362Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1662",
+    "status": 200,
+    "response": {
+      "id": 1662,
+      "submissionModuleId": 1662,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 466,
+    "at": "2026-11-28T16:10:30.038Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1662",
+    "status": 200,
+    "response": {
+      "id": 1662,
+      "submissionModuleId": 1662,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 460,
+    "at": "2026-11-28T16:10:30.701Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1662",
+    "status": 200,
+    "response": {
+      "id": 1662,
+      "submissionModuleId": 1662,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 521,
+    "at": "2026-11-28T16:10:31.428Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1662",
+    "status": 200,
+    "response": {
+      "id": 1662,
+      "submissionModuleId": 1662,
+      "method": "AUTO",
+      "status": "AI_GRADED",
+      "aiFeedback": "### Đánh giá Tổng quan Kỹ năng Nói (IELTS Speaking)\n\n#### Điểm mạnh:\n- Phát âm rõ ràng, tốc độ nói tự nhiên và trôi chảy.\n- Sử dụng từ vựng phù hợp với chủ đề học tập.\n- Cấu trúc câu đơn giản nhưng chính xác về ngữ pháp.\n\n#### Cần cải thiện:\n- Mặc dù bài nói rất tốt, bạn có thể nâng cao điểm số bằng cách sử dụng các từ nối (discourse markers) phức tạp hơn để tăng tính liên kết.\n- Cần chú ý nhấn trọng âm vào các từ đa âm tiết như 'interesting' để bài nói tự nhiên hơn.",
+      "aiTranscript": "{\"modelUsed\":\"gemini-3.1-flash-lite\",\"transcript\":[{\"end\":0.3,\"word\":\"Today\",\"start\":0.0,\"confidence\":0.99},{\"end\":0.4,\"word\":\"I\",\"start\":0.3,\"confidence\":0.99},{\"end\":0.6,\"word\":\"would\",\"start\":0.4,\"confidence\":0.99},{\"end\":0.8,\"word\":\"like\",\"start\":0.6,\"confidence\":0.99},{\"end\":0.9,\"word\":\"to\",\"start\":0.8,\"confidence\":0.99},{\"end\":1.2,\"word\":\"talk\",\"start\":0.9,\"confidence\":0.99},{\"end\":1.4,\"word\":\"about\",\"start\":1.2,\"confidence\":0.99},{\"end\":1.8,\"word\":\"learning\",\"start\":1.4,\"confidence\":0.99},{\"end\":2.2,\"word\":\"English.\",\"start\":1.8,\"confidence\":0.99},{\"end\":3.7,\"word\":\"Daily\",\"start\":3.3,\"confidence\":0.99},{\"end\":4.1,\"word\":\"practice\",\"start\":3.7,\"confidence\":0.99},{\"end\":4.4,\"word\":\"helps\",\"start\":4.1,\"confidence\":0.99},{\"end\":4.8,\"word\":\"students\",\"start\":4.4,\"confidence\":0.99},{\"end\":5.1,\"word\":\"build\",\"start\":4.8,\"confidence\":0.99},{\"end\":5.6,\"word\":\"confidence\",\"start\":5.1,\"confidence\":0.99},{\"end\":5.8,\"word\":\"and\",\"start\":5.6,\"confidence\":0.99},{\"end\":6.2,\"word\":\"improve\",\"start\":5.8,\"confidence\":0.99},{\"end\":7.0,\"word\":\"communication.\",\"start\":6.2,\"confidence\":0.99},{\"end\":8.3,\"word\":\"We\",\"start\":8.1,\"confidence\":0.99},{\"end\":8.5,\"word\":\"can\",\"start\":8.3,\"confidence\":0.99},{\"end\":8.8,\"word\":\"read\",\"start\":8.5,\"confidence\":0.99},{\"end\":9.2,\"word\":\"interesting\",\"start\":8.8,\"confidence\":0.99},{\"end\":9.6,\"word\":\"books\",\"start\":9.2,\"confidence\":0.99},{\"end\":9.8,\"word\":\"and\",\"start\":9.6,\"confidence\":0.99},{\"end\":10.2,\"word\":\"discuss\",\"start\":9.8,\"confidence\":0.99},{\"end\":10.4,\"word\":\"new\",\"start\":10.2,\"confidence\":0.99},{\"end\":10.8,\"word\":\"ideas\",\"start\":10.4,\"confidence\":0.99},{\"end\":11.0,\"word\":\"with\",\"start\":10.8,\"confidence\":0.99},{\"end\":11.2,\"word\":\"our\",\"start\":11.0,\"confidence\":0.99},{\"end\":11.7,\"word\":\"teachers.\",\"start\":11.2,\"confidence\":0.99}],\"providerUsed\":\"gemini\",\"criteriaScores\":{\"overallScore\":7.9,\"pronunciation\":8.0,\"lexicalResource\":7.5,\"fluencyAndCoherence\":8.0,\"grammaticalRangeAndAccuracy\":8.0},\"fluencyMetrics\":{\"pauseCount\":2,\"wordsPerMinute\":153.8,\"phonationTimeRatio\":0.81,\"totalDurationSeconds\":11.7}}",
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 406,
+    "at": "2026-11-28T16:10:32.045Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2181",
+    "status": 200,
+    "response": {
+      "id": 2181,
+      "title": "SEL1795882186154480c12-SPEAKING-bc5fd63ea5",
+      "status": "PUBLISHED",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2251,
+          "skill": "SPEAKING"
+        }
+      ]
+    },
+    "durationMs": 307,
+    "at": "2026-11-28T16:10:40.023Z"
+  },
+  {
+    "role": "teacher",
+    "method": "DELETE",
+    "path": "/assignments/2181",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá bài tập."
+    },
+    "durationMs": 358,
+    "at": "2026-11-28T16:10:40.382Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2181",
+    "status": 404,
+    "response": {
+      "error": "Không tìm thấy bài tập."
+    },
+    "durationMs": 238,
+    "at": "2026-11-28T16:10:40.621Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2180",
+    "status": 200,
+    "response": {
+      "id": 2180,
+      "title": "SEL1795882186154480c12-WRITING-9eeb07dfb7",
+      "status": "PUBLISHED",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2250,
+          "skill": "WRITING"
+        }
+      ]
+    },
+    "durationMs": 250,
+    "at": "2026-11-28T16:10:40.872Z"
+  },
+  {
+    "role": "teacher",
+    "method": "DELETE",
+    "path": "/assignments/2180",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá bài tập."
+    },
+    "durationMs": 393,
+    "at": "2026-11-28T16:10:41.266Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2180",
+    "status": 404,
+    "response": {
+      "error": "Không tìm thấy bài tập."
+    },
+    "durationMs": 187,
+    "at": "2026-11-28T16:10:41.454Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/classes/728/members/3058",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá học viên khỏi lớp."
+    },
+    "durationMs": 255,
+    "at": "2026-11-28T16:10:41.710Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/classes/727/members/3057",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá học viên khỏi lớp."
+    },
+    "durationMs": 220,
+    "at": "2026-11-28T16:10:41.932Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/classes/727/members/3056",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá học viên khỏi lớp."
+    },
+    "durationMs": 230,
+    "at": "2026-11-28T16:10:42.164Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/728",
+    "status": 200,
+    "response": {
+      "id": 728,
+      "name": "SEL1795882186154480c12-Foreign-d6df15",
+      "level": "B1",
+      "description": null,
+      "startDate": "2026-11-21",
+      "endDate": "2027-11-28",
+      "status": "ACTIVE",
+      "teacher": {
+        "id": 6525,
+        "fullName": "Selenium outsider iejjfgjfcd"
+      },
+      "memberCount": 0
+    },
+    "durationMs": 271,
+    "at": "2026-11-28T16:10:42.436Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/728/members",
+    "status": 200,
+    "response": {
+      "data": []
+    },
+    "durationMs": 261,
+    "at": "2026-11-28T16:10:42.699Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/classes/728",
+    "status": 200,
+    "response": {
+      "message": "Xoá lớp học thành công."
+    },
+    "durationMs": 364,
+    "at": "2026-11-28T16:10:43.064Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/728",
+    "status": 404,
+    "response": {
+      "error": "Không tìm thấy lớp học."
+    },
+    "durationMs": 166,
+    "at": "2026-11-28T16:10:43.231Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/727",
+    "status": 200,
+    "response": {
+      "id": 727,
+      "name": "SEL1795882186154480c12-Main-a2da39",
+      "level": "B1",
+      "description": null,
+      "startDate": "2026-11-21",
+      "endDate": "2027-11-28",
+      "status": "ACTIVE",
+      "teacher": {
+        "id": 6523,
+        "fullName": "Selenium teacher hafchfjhch"
+      },
+      "memberCount": 0
+    },
+    "durationMs": 279,
+    "at": "2026-11-28T16:10:43.512Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/727/members",
+    "status": 200,
+    "response": {
+      "data": []
+    },
+    "durationMs": 267,
+    "at": "2026-11-28T16:10:43.780Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/classes/727",
+    "status": 409,
+    "response": {
+      "error": "Không thể xoá: lớp học vẫn còn dữ liệu liên quan."
+    },
+    "durationMs": 245,
+    "at": "2026-11-28T16:10:44.026Z"
+  },
+  {
+    "role": "admin",
+    "method": "PUT",
+    "path": "/classes/727",
+    "request": {
+      "status": "COMPLETED"
+    },
+    "status": 200,
+    "response": {
+      "message": "Cập nhật lớp học thành công."
+    },
+    "durationMs": 204,
+    "at": "2026-11-28T16:10:44.231Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/727",
+    "status": 200,
+    "response": {
+      "id": 727,
+      "name": "SEL1795882186154480c12-Main-a2da39",
+      "level": "B1",
+      "description": null,
+      "startDate": "2026-11-21",
+      "endDate": "2027-11-28",
+      "status": "COMPLETED",
+      "teacher": {
+        "id": 6523,
+        "fullName": "Selenium teacher hafchfjhch"
+      },
+      "memberCount": 0
+    },
+    "durationMs": 301,
+    "at": "2026-11-28T16:10:44.533Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795882186154480c12-uiadmin-433bbb0529%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 6530,
+          "fullName": "Selenium UiAdmin eddbbbafcj",
+          "email": "sel1795882186154480c12-uiadmin-433bbb0529@example.invalid",
+          "role": "ADMIN",
+          "status": "ACTIVE"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 183,
+    "at": "2026-11-28T16:10:44.718Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/6530",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 304,
+    "at": "2026-11-28T16:10:45.023Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795882186154480c12-uiadmin-433bbb0529%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 175,
+    "at": "2026-11-28T16:10:45.199Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795882186154480c12-empty-b86b8357ef%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 6529,
+          "fullName": "Selenium empty bigbidfhef",
+          "email": "sel1795882186154480c12-empty-b86b8357ef@example.invalid",
+          "role": "STUDENT",
+          "status": "ACTIVE"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 157,
+    "at": "2026-11-28T16:10:45.357Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/6529",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 363,
+    "at": "2026-11-28T16:10:45.721Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795882186154480c12-empty-b86b8357ef%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 215,
+    "at": "2026-11-28T16:10:45.937Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795882186154480c12-profile-256f0e3c8e%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 6528,
+          "fullName": "Selenium profile cfgfaedcie",
+          "email": "sel1795882186154480c12-profile-256f0e3c8e@example.invalid",
+          "role": "ADMIN",
+          "status": "ACTIVE"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 205,
+    "at": "2026-11-28T16:10:46.143Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/6528",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 373,
+    "at": "2026-11-28T16:10:46.517Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795882186154480c12-profile-256f0e3c8e%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 199,
+    "at": "2026-11-28T16:10:46.717Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795882186154480c12-locked-c8e0f73f8f%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 6527,
+          "fullName": "Selenium locked cieafhdfif",
+          "email": "sel1795882186154480c12-locked-c8e0f73f8f@example.invalid",
+          "role": "STUDENT",
+          "status": "LOCKED"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 203,
+    "at": "2026-11-28T16:10:46.922Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/6527",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 421,
+    "at": "2026-11-28T16:10:47.344Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795882186154480c12-locked-c8e0f73f8f%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 212,
+    "at": "2026-11-28T16:10:47.557Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795882186154480c12-other-63fb09f2b4%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 6526,
+          "fullName": "Selenium other gdfbajfcbe",
+          "email": "sel1795882186154480c12-other-63fb09f2b4@example.invalid",
+          "role": "STUDENT",
+          "status": "ACTIVE"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 181,
+    "at": "2026-11-28T16:10:47.740Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/6526",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 352,
+    "at": "2026-11-28T16:10:48.093Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795882186154480c12-other-63fb09f2b4%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 169,
+    "at": "2026-11-28T16:10:48.263Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795882186154480c12-outsider-8499569f2d%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 6525,
+          "fullName": "Selenium outsider iejjfgjfcd",
+          "email": "sel1795882186154480c12-outsider-8499569f2d@example.invalid",
+          "role": "TEACHER",
+          "status": "ACTIVE"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 160,
+    "at": "2026-11-28T16:10:48.425Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/6525",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 349,
+    "at": "2026-11-28T16:10:48.779Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795882186154480c12-outsider-8499569f2d%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 208,
+    "at": "2026-11-28T16:10:48.988Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795882186154480c12-student-8e2d65649c%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 6524,
+          "fullName": "Selenium student iecdgfgejc",
+          "email": "sel1795882186154480c12-student-8e2d65649c@example.invalid",
+          "role": "STUDENT",
+          "status": "ACTIVE"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 162,
+    "at": "2026-11-28T16:10:49.152Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/6524",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 366,
+    "at": "2026-11-28T16:10:49.519Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795882186154480c12-student-8e2d65649c%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 161,
+    "at": "2026-11-28T16:10:49.682Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795882186154480c12-teacher-705c7f9727%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 6523,
+          "fullName": "Selenium teacher hafchfjhch",
+          "email": "sel1795882186154480c12-teacher-705c7f9727@example.invalid",
+          "role": "TEACHER",
+          "status": "ACTIVE"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 163,
+    "at": "2026-11-28T16:10:49.847Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/6523",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 358,
+    "at": "2026-11-28T16:10:50.207Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795882186154480c12-teacher-705c7f9727%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 209,
+    "at": "2026-11-28T16:10:50.417Z"
+  }
+]

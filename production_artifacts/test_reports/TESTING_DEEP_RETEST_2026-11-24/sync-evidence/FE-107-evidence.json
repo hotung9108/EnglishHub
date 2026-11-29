@@ -1,0 +1,217 @@
+{
+  "task": "FE-107",
+  "card": "https://trello.com/c/iEk3fEQu",
+  "pr": 419,
+  "sourceSHA": "454b635dd09e6024160080a4c1493d2291750598",
+  "baseUrl": "https://staging.hotung9108.me",
+  "businessStatus": "failed",
+  "actual": "Đã đạt: dấu sao Email/Mật khẩu login; chặn mật khẩu mới trùng trên UI; nhãn tiêu đề/module; tên lớp trống có lỗi chữ và chặn bước tiếp; học viên chưa có bài có ghi chú hạn chế dữ liệu. Còn 2 điểm: Giáo viên chưa có lớp chỉ được gợi ý đổi bộ lọc, thiếu hướng dẫn liên hệ; submit email trống chưa hiện lỗi chữ đỏ ngay, chỉ hiện sau blur.",
+  "conclusion": "Nhờ kiểm tra lại 2 nhánh trên; chuyển Ongoing. Đóng riêng #376/#366/#378/#408 đã đạt; giữ #377/#368. #406 mới xác nhận guard UI, chưa đủ kiểm Backend/3 vai trò theo BE-91 nên giữ mở.",
+  "note": "Trạng thái thô PASSED chỉ có thể xác nhận phép thu thập. businessStatus là kết luận nghiệp vụ sau đối chiếu PM; không cộng PASS thô để nghiệm thu toàn thẻ. Network body/page text không được đưa vào gói chia sẻ.",
+  "observations": [
+    {
+      "source": "test/selenium/reports/testing-deep-main-20261124/summary.json",
+      "sourceSha256": "e422c4e62817442fd1646410dde51aabbff5cf6d922f24ded23a7efdb6f2ef9a",
+      "runStartedAt": "2026-11-24T15:51:21.209Z",
+      "runFinishedAt": "2026-11-24T15:53:26.298Z",
+      "cleanupErrors": [],
+      "result": {
+        "id": "required-login-labels",
+        "task": "FE-107",
+        "startedAt": "2026-11-24T15:52:19.103Z",
+        "status": "PASSED",
+        "observed": [
+          {
+            "for": "login-email",
+            "text": "Email\n*"
+          },
+          {
+            "for": "login-password",
+            "text": "Mật khẩu\n*"
+          },
+          {
+            "for": "",
+            "text": "Ghi nhớ đăng nhập"
+          }
+        ],
+        "url": "https://staging.hotung9108.me/login"
+      }
+    },
+    {
+      "source": "test/selenium/reports/testing-deep-main-20261124/summary.json",
+      "sourceSha256": "e422c4e62817442fd1646410dde51aabbff5cf6d922f24ded23a7efdb6f2ef9a",
+      "runStartedAt": "2026-11-24T15:51:21.209Z",
+      "runFinishedAt": "2026-11-24T15:53:26.298Z",
+      "cleanupErrors": [],
+      "result": {
+        "id": "student-teacher-empty-class-guidance",
+        "task": "FE-107",
+        "startedAt": "2026-11-24T15:52:33.732Z",
+        "status": "FAILED",
+        "reason": "The input did not match the regular expression /liên hệ|contact/i. Input:\n\n'Quản lý lớp học\\n' +\n  'Giao bài tập mới\\n' +\n  '0 Lớp\\n' +\n  'Lớp đang dạy\\n' +\n  '0 Học viên\\n' +\n  'Tổng học viên\\n' +\n  '0 Bài nộp\\n' +\n  'Bài chờ chấm\\n' +\n  'Band 0.0\\n' +\n  'Điểm trung bình\\n' +\n  'Tất cả lớp học\\n' +\n  '0\\n' +\n  'Đang diễn ra\\n' +\n  '0\\n' +\n  'Đã kết thúc\\n' +\n  '0\\n' +\n  'Học kỳ hiện tại\\n' +\n  'Học kỳ trước\\n' +\n  'Không tìm thấy lớp học nào\\n' +\n  'Vui lòng thay đổi từ khóa tìm kiếm hoặc chọn bộ lọc khác.'\n",
+        "url": "https://staging.hotung9108.me/teacher/classes"
+      }
+    },
+    {
+      "source": "test/selenium/reports/testing-deep-independent-20261124/summary.json",
+      "sourceSha256": "7ff852e2034632534b78e2cee9da9c72568e5e5ed44a36a6320aef127e96ae6b",
+      "runStartedAt": "2026-11-24T15:52:55.743Z",
+      "runFinishedAt": "2026-11-24T15:54:11.351Z",
+      "cleanupErrors": [],
+      "result": {
+        "id": "email-empty-submit-vs-blur",
+        "task": "FE-107",
+        "startedAt": "2026-11-24T15:53:20.467Z",
+        "status": "PASSED",
+        "observed": {
+          "afterSubmit": {
+            "active": true,
+            "message": "Vui lòng điền vào trường này.",
+            "nativeInvalid": true,
+            "redErrors": [
+              {
+                "color": "rgb(156, 39, 39)",
+                "text": "*"
+              },
+              {
+                "color": "rgb(156, 39, 39)",
+                "text": "*"
+              }
+            ]
+          },
+          "afterBlur": {
+            "active": false,
+            "message": "Vui lòng điền vào trường này.",
+            "nativeInvalid": true,
+            "redErrors": [
+              {
+                "color": "rgb(156, 39, 39)",
+                "text": "*"
+              },
+              {
+                "color": "rgb(156, 39, 39)",
+                "text": "*"
+              },
+              {
+                "color": "rgb(156, 39, 39)",
+                "text": "Vui lòng nhập địa chỉ email."
+              }
+            ]
+          }
+        },
+        "requirementDecisionIds": [
+          "SRS-UC001",
+          "SRS-UC010"
+        ],
+        "url": "https://staging.hotung9108.me/admin/accounts"
+      }
+    },
+    {
+      "source": "test/selenium/reports/testing-deep-mobile-and-validation-20261124/summary.json",
+      "sourceSha256": "f69df80bbaa90238498430d61c200c847b1357cd3ecf5aa9b7646e3d1884a996",
+      "runStartedAt": "2026-11-24T15:55:21.597Z",
+      "runFinishedAt": "2026-11-24T15:55:49.429Z",
+      "cleanupErrors": [],
+      "result": {
+        "id": "empty-class-name-inline-and-no-create",
+        "task": "FE-107",
+        "startedAt": "2026-11-24T15:55:31.384Z",
+        "status": "PASSED",
+        "observed": {
+          "message": "Vui lòng nhập tên lớp học.",
+          "color": "rgba(156, 39, 39, 1)",
+          "createRequests": []
+        },
+        "requirementDecisionIds": [
+          "SRS-UC001",
+          "SRS-UC010"
+        ],
+        "url": "https://staging.hotung9108.me/admin/classes/create"
+      }
+    },
+    {
+      "source": "test/selenium/reports/testing-deep-independent-20261124/summary.json",
+      "sourceSha256": "7ff852e2034632534b78e2cee9da9c72568e5e5ed44a36a6320aef127e96ae6b",
+      "runStartedAt": "2026-11-24T15:52:55.743Z",
+      "runFinishedAt": "2026-11-24T15:54:11.351Z",
+      "cleanupErrors": [],
+      "result": {
+        "id": "assignment-title-module-labels-linked",
+        "task": "FE-107",
+        "startedAt": "2026-11-24T15:53:36.483Z",
+        "status": "PASSED",
+        "observed": {
+          "labels": [
+            {
+              "for": "assignment-title",
+              "tag": "INPUT",
+              "text": "Tiêu đề bài tập *"
+            },
+            {
+              "for": "assignment-class-select",
+              "tag": "SELECT",
+              "text": "Lớp học *"
+            },
+            {
+              "for": "active-module-title",
+              "tag": "INPUT",
+              "text": "PHẦN 1"
+            },
+            {
+              "for": "",
+              "tag": null,
+              "text": "CHỦ ĐỀ BÀI VIẾT *"
+            },
+            {
+              "for": "",
+              "tag": null,
+              "text": "Thời gian mở đề"
+            },
+            {
+              "for": "",
+              "tag": null,
+              "text": "Hạn chót nộp bài *"
+            },
+            {
+              "for": "",
+              "tag": null,
+              "text": "Số lần nộp tối đa"
+            }
+          ],
+          "title": {
+            "id": "assignment-title",
+            "labels": [
+              "Tiêu đề bài tập *"
+            ]
+          }
+        },
+        "requirementDecisionIds": [
+          "SRS-UC001",
+          "SRS-UC010"
+        ],
+        "url": "https://staging.hotung9108.me/teacher/assignments/create"
+      }
+    },
+    {
+      "source": "test/selenium/reports/testing-deep-independent-20261124/summary.json",
+      "sourceSha256": "7ff852e2034632534b78e2cee9da9c72568e5e5ed44a36a6320aef127e96ae6b",
+      "runStartedAt": "2026-11-24T15:52:55.743Z",
+      "runFinishedAt": "2026-11-24T15:54:11.351Z",
+      "cleanupErrors": [],
+      "result": {
+        "id": "no-submissions-student-explanation",
+        "task": "FE-107",
+        "startedAt": "2026-11-24T15:53:39.384Z",
+        "status": "PASSED",
+        "observed": {
+          "text": "Quay lại danh sách\nEC\nSelenium empty cbiccdbfge\nHV-6219\nHoạt động\nSửa\nKhóa tài khoản\nsel1795535575743836c9c-empty-2b8c2d1564@example.invalid\nBài đã hoàn thành:\n0 bài\nĐiểm TB: 0%\n0 kỹ năng\nThông tin cá nhân & Hồ sơ\nTiến độ học tập\nNhận xét định kỳ\n0\nBảo mật & Tài khoản\nDòng Thời Gian Điểm Số Bài Tập\nChưa có kết quả bài nộp nào cho học viên này\nHọc viên chưa có dữ liệu bài nộp để tổng hợp đánh giá năng lực."
+        },
+        "requirementDecisionIds": [
+          "SRS-UC001",
+          "SRS-UC010"
+        ],
+        "url": "https://staging.hotung9108.me/admin/students/6219"
+      }
+    }
+  ]
+}

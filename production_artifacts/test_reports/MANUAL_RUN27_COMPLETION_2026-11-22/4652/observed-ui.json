@@ -1,0 +1,92 @@
+{
+  "actions": [
+    {
+      "href": "/teacher/dashboard",
+      "text": "Tổng quan",
+      "title": ""
+    },
+    {
+      "href": "/teacher/classes",
+      "text": "Lớp học của tôi",
+      "title": ""
+    },
+    {
+      "href": "/teacher/assignments",
+      "text": "Quản lý bài tập",
+      "title": ""
+    },
+    {
+      "href": "/teacher/progress",
+      "text": "Tiến độ học tập lớp",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "VI",
+      "title": "Tiếng Việt"
+    },
+    {
+      "href": null,
+      "text": "EN",
+      "title": "English"
+    },
+    {
+      "href": null,
+      "text": "Sáng",
+      "title": "Giao diện Sáng (Alabaster)"
+    },
+    {
+      "href": null,
+      "text": "Tối",
+      "title": "Giao diện Tối (Obsidian)"
+    },
+    {
+      "href": null,
+      "text": "SH\nSelenium teacher hfedidbbia\nGiáo viên",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Giao bài tập mới",
+      "title": ""
+    }
+  ],
+  "network": [
+    {
+      "at": "2026-11-22T05:20:51.150Z",
+      "durationMs": 549,
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "query": "",
+      "response": {
+        "accessToken": "[REDACTED]",
+        "message": "Đăng nhập thành công.",
+        "refreshToken": "[REDACTED]",
+        "user": {
+          "email": "sel1795324833669c05f2c-teacher-7fed83bb80@example.invalid",
+          "fullName": "Selenium teacher hfedidbbia",
+          "id": 4228,
+          "role": "TEACHER"
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T05:20:51.363Z",
+      "durationMs": 213,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1795324833669c05f2c-teacher-7fed83bb80@example.invalid",
+        "fullName": "Selenium teacher hfedidbbia",
+        "id": 4228,
+        "role": "TEACHER",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    }
+  ],
+  "text": "EnglishHub\nGiáo viên\nTỔNG QUAN\nTổng quan\nGIẢNG DẠY\nLớp học của tôi\nQuản lý bài tập\nKẾT QUẢ & TIẾN ĐỘ\nTiến độ học tập lớp\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSH\nSelenium teacher hfedidbbia\nGiáo viên\nChào mừng trở lại, Selenium teacher hfedidbbia!\n\nTất cả bài nộp đã được chấm hoàn tất.\n\nGiao bài tập mới\nĐang đồng bộ dữ liệu lớp học & bài nộp...\n\nĐang tải hàng đợi bài nộp cần chấm và tiến độ hoàn thành các lớp.",
+  "url": "https://staging.hotung9108.me/teacher/dashboard"
+}

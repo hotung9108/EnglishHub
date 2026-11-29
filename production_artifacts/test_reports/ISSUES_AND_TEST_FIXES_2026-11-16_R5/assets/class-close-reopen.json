@@ -1,0 +1,65 @@
+{
+  "key": "class-close-reopen",
+  "caseIds": [
+    "CLS_007"
+  ],
+  "records": [
+    {
+      "id": "class-close-path",
+      "caseIds": [
+        "CLS_007"
+      ],
+      "startedAt": "2026-11-16T13:21:32.180Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-followup\\class-close-path",
+      "steps": [],
+      "status": "OBSERVED",
+      "actual": {
+        "settingsClicked": true,
+        "class": {
+          "id": 156,
+          "name": "SEL179483527565247a9fa-Main-05adbb",
+          "level": "B1",
+          "description": null,
+          "startDate": "2026-11-09",
+          "endDate": "2027-11-16",
+          "status": "ACTIVE",
+          "teacher": {
+            "id": 1382,
+            "fullName": "Selenium teacher agfabbbhfj"
+          },
+          "memberCount": 2
+        }
+      },
+      "events": [
+        {
+          "role": "admin",
+          "method": "GET",
+          "path": "/classes/156",
+          "status": 200,
+          "response": {
+            "id": 156,
+            "name": "SEL179483527565247a9fa-Main-05adbb",
+            "level": "B1",
+            "description": null,
+            "startDate": "2026-11-09",
+            "endDate": "2027-11-16",
+            "status": "ACTIVE",
+            "teacher": {
+              "id": 1382,
+              "fullName": "Selenium teacher agfabbbhfj"
+            },
+            "memberCount": 2
+          },
+          "durationMs": 351,
+          "at": "2026-11-16T13:21:39.464Z"
+        }
+      ],
+      "finishedAt": "2026-11-16T13:21:39.515Z"
+    }
+  ],
+  "sourcePdfSha256": "959de04b0ccdfbe89e946c1909dea8d5bab0ee5e346464dd2ec193de2a98b7ff",
+  "pdfPages": [
+    38
+  ],
+  "approvedClarificationsSha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c"
+}

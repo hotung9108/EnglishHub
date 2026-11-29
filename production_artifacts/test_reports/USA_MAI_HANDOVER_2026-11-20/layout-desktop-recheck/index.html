@@ -1,0 +1,628 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><title>EnglishHub Selenium SRS</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <style>body{font:15px system-ui;margin:32px;max-width:1300px;background:#f5f7fa;color:#132238}details{background:white;padding:16px;margin:12px 0;border-radius:8px}summary{cursor:pointer;font-weight:bold}.FAILED{color:#b91c1c}.PASSED{color:#047857}.BLOCKED,.SKIPPED{color:#92400e}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}img{max-width:600px;width:100%;margin:8px;border:1px solid #ccc}
+  .evidence-image{display:inline-block;max-width:600px;width:100%;cursor:zoom-in}
+  .evidence-image img{margin:8px 0;display:block}
+  #evidence-viewer{width:95vw;max-width:none;height:92vh;max-height:95vh;padding:0;border:0;border-radius:10px;background:#101827;color:#fff}
+  #evidence-viewer::backdrop{background:#000b}
+  .viewer-toolbar{display:flex;align-items:center;gap:12px;padding:12px;flex-wrap:wrap}
+  #viewer-caption{flex:1;overflow-wrap:anywhere}
+  .viewer-toolbar button,.viewer-toolbar a{font:inherit;color:#fff;background:#24344d;border:1px solid #64748b;border-radius:6px;padding:8px;cursor:pointer}
+  .viewer-toolbar button:disabled{opacity:.4;cursor:default}
+  #viewer-stage{height:calc(100% - 90px);overflow:auto;text-align:center}
+  #viewer-image{width:auto;height:auto;max-width:100%;max-height:100%;margin:0;border:0;cursor:zoom-in}
+  #viewer-image.zoomed{max-width:none;max-height:none;cursor:zoom-out}
+</style>
+    <h1>EnglishHub — Selenium / SRS</h1><p>Run usa-layout-supplement-2026-11-20T15:38:34.870Z · https://staging.hotung9108.me · 10/10</p>
+    <p><strong class="PASSED">PASSED: 9</strong> · <strong class="FAILED">FAILED: 1</strong> · <strong class="BLOCKED">BLOCKED: 0</strong> · <strong class="SKIPPED">SKIPPED: 0</strong></p>
+    
+    <p>Run status: RUNNING · Cleanup errors: 0 · Archived fixture classes retained by API: 0. <a href="cleanup.json">Cleanup details</a> · <a href="fixture-journal.json">Fixture journal</a></p>
+    <p>FAILED: assertion or execution mismatch, requires triage. BLOCKED: prerequisite/spec/evidence unavailable. SKIPPED: excluded or not implemented. No failure is converted into a pass.</p>
+    <p>Bấm ảnh để xem ngay tại đây; Esc để đóng, ← → để chuyển ảnh trong ca, bấm ảnh lớn để phóng to. Log và ảnh gốc mở ở tab riêng.</p><details data-case-id="USA05_edge_1366_class-step1"><summary class="PASSED">USA05_edge_1366_class-step1 — PASSED — Edge desktop layout recheck class-step1 (10395 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:1366,&quot;height&quot;:768,&quot;form&quot;:&quot;class-step1&quot;}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:38:42.883Z · Nguồn: usa-layout-supplement-2026-11-20T15:38:34.870Z · Code: 2161af24b04a</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre></pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:42.910Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 786
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:43.698Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:43.700Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 4161
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 1366x768: class-step1, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:47.907Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 4085
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:52.200Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1076
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_1366_class-step1/001-step.png" aria-label="Xem ảnh USA05_edge_1366_class-step1"><img loading="lazy" src="USA05_edge_1366_class-step1/001-step.png" alt="USA05_edge_1366_class-step1 evidence"></a><a class="evidence-image" href="USA05_edge_1366_class-step1/002-class-form.png" aria-label="Xem ảnh USA05_edge_1366_class-step1"><img loading="lazy" src="USA05_edge_1366_class-step1/002-class-form.png" alt="USA05_edge_1366_class-step1 evidence"></a><a class="evidence-image" href="USA05_edge_1366_class-step1/003-step.png" aria-label="Xem ảnh USA05_edge_1366_class-step1"><img loading="lazy" src="USA05_edge_1366_class-step1/003-step.png" alt="USA05_edge_1366_class-step1 evidence"></a><a class="evidence-image" href="USA05_edge_1366_class-step1/004-final.png" aria-label="Xem ảnh USA05_edge_1366_class-step1"><img loading="lazy" src="USA05_edge_1366_class-step1/004-final.png" alt="USA05_edge_1366_class-step1 evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_1366_class-step1/actual-viewport.json">USA05_edge_1366_class-step1/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1366_class-step1/desktop-layout.json">USA05_edge_1366_class-step1/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1366_class-step1/browser-network-and-loading.json">USA05_edge_1366_class-step1/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_1366_class-step2"><summary class="PASSED">USA05_edge_1366_class-step2 — PASSED — Edge desktop layout recheck class-step2 (6511 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:1366,&quot;height&quot;:768,&quot;form&quot;:&quot;class-step2&quot;}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:38:53.282Z · Nguồn: usa-layout-supplement-2026-11-20T15:38:34.870Z · Code: 2161af24b04a</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre></pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:53.282Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 855
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:54.138Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:54.139Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 2189
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 1366x768: class-step2, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:56.457Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 3118
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:59.746Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 46
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_1366_class-step2/001-step.png" aria-label="Xem ảnh USA05_edge_1366_class-step2"><img loading="lazy" src="USA05_edge_1366_class-step2/001-step.png" alt="USA05_edge_1366_class-step2 evidence"></a><a class="evidence-image" href="USA05_edge_1366_class-step2/002-class-step2.png" aria-label="Xem ảnh USA05_edge_1366_class-step2"><img loading="lazy" src="USA05_edge_1366_class-step2/002-class-step2.png" alt="USA05_edge_1366_class-step2 evidence"></a><a class="evidence-image" href="USA05_edge_1366_class-step2/003-step.png" aria-label="Xem ảnh USA05_edge_1366_class-step2"><img loading="lazy" src="USA05_edge_1366_class-step2/003-step.png" alt="USA05_edge_1366_class-step2 evidence"></a><a class="evidence-image" href="USA05_edge_1366_class-step2/004-final.png" aria-label="Xem ảnh USA05_edge_1366_class-step2"><img loading="lazy" src="USA05_edge_1366_class-step2/004-final.png" alt="USA05_edge_1366_class-step2 evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_1366_class-step2/actual-viewport.json">USA05_edge_1366_class-step2/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1366_class-step2/desktop-layout.json">USA05_edge_1366_class-step2/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1366_class-step2/browser-network-and-loading.json">USA05_edge_1366_class-step2/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_1366_class"><summary class="PASSED">USA05_edge_1366_class — PASSED — Edge desktop layout recheck class (7874 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:1366,&quot;height&quot;:768,&quot;form&quot;:&quot;class&quot;}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:38:59.795Z · Nguồn: usa-layout-supplement-2026-11-20T15:38:34.870Z · Code: 2161af24b04a</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre></pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:59.796Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 610
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:00.407Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:00.408Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 2102
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 1366x768: class, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:02.568Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 4770
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:07.483Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 185
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_1366_class/001-step.png" aria-label="Xem ảnh USA05_edge_1366_class"><img loading="lazy" src="USA05_edge_1366_class/001-step.png" alt="USA05_edge_1366_class evidence"></a><a class="evidence-image" href="USA05_edge_1366_class/002-class-step3.png" aria-label="Xem ảnh USA05_edge_1366_class"><img loading="lazy" src="USA05_edge_1366_class/002-class-step3.png" alt="USA05_edge_1366_class evidence"></a><a class="evidence-image" href="USA05_edge_1366_class/003-step.png" aria-label="Xem ảnh USA05_edge_1366_class"><img loading="lazy" src="USA05_edge_1366_class/003-step.png" alt="USA05_edge_1366_class evidence"></a><a class="evidence-image" href="USA05_edge_1366_class/004-final.png" aria-label="Xem ảnh USA05_edge_1366_class"><img loading="lazy" src="USA05_edge_1366_class/004-final.png" alt="USA05_edge_1366_class evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_1366_class/actual-viewport.json">USA05_edge_1366_class/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1366_class/desktop-layout.json">USA05_edge_1366_class/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1366_class/browser-network-and-loading.json">USA05_edge_1366_class/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_1366_assignment"><summary class="PASSED">USA05_edge_1366_assignment — PASSED — Edge desktop layout recheck assignment (5829 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:1366,&quot;height&quot;:768,&quot;form&quot;:&quot;assignment&quot;}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:39:07.674Z · Nguồn: usa-layout-supplement-2026-11-20T15:38:34.870Z · Code: 2161af24b04a</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre></pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:07.675Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 811
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:08.487Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:08.487Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1926
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 1366x768: assignment, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:10.485Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 2809
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:13.459Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 42
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_1366_assignment/001-step.png" aria-label="Xem ảnh USA05_edge_1366_assignment"><img loading="lazy" src="USA05_edge_1366_assignment/001-step.png" alt="USA05_edge_1366_assignment evidence"></a><a class="evidence-image" href="USA05_edge_1366_assignment/002-assignment-form.png" aria-label="Xem ảnh USA05_edge_1366_assignment"><img loading="lazy" src="USA05_edge_1366_assignment/002-assignment-form.png" alt="USA05_edge_1366_assignment evidence"></a><a class="evidence-image" href="USA05_edge_1366_assignment/003-step.png" aria-label="Xem ảnh USA05_edge_1366_assignment"><img loading="lazy" src="USA05_edge_1366_assignment/003-step.png" alt="USA05_edge_1366_assignment evidence"></a><a class="evidence-image" href="USA05_edge_1366_assignment/004-final.png" aria-label="Xem ảnh USA05_edge_1366_assignment"><img loading="lazy" src="USA05_edge_1366_assignment/004-final.png" alt="USA05_edge_1366_assignment evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_1366_assignment/actual-viewport.json">USA05_edge_1366_assignment/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1366_assignment/desktop-layout.json">USA05_edge_1366_assignment/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1366_assignment/browser-network-and-loading.json">USA05_edge_1366_assignment/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_1366_grading"><summary class="FAILED">USA05_edge_1366_grading — FAILED — Edge desktop layout recheck grading (16328 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:1366,&quot;height&quot;:768,&quot;form&quot;:&quot;grading&quot;}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:39:13.505Z · Nguồn: usa-layout-supplement-2026-11-20T15:38:34.870Z · Code: 2161af24b04a</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;assignmentId&quot;: 1287,
+  &quot;title&quot;: &quot;SEL1795189114808c75f6d-WRITING-14cd7524ba&quot;,
+  &quot;submissionId&quot;: 910,
+  &quot;skill&quot;: &quot;WRITING&quot;,
+  &quot;maxScore&quot;: 10
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre></pre>
+    <b>Actual / reason</b><pre>TimeoutError: Missing visible control #login-email
+Wait timed out after 10034ms</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:13.506Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 599
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:14.107Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 4245
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:18.353Z&quot;,
+    &quot;status&quot;: &quot;FAILED&quot;,
+    &quot;error&quot;: &quot;TimeoutError: Missing visible control #login-email\nWait timed out after 10034ms&quot;,
+    &quot;stack&quot;: &quot;TimeoutError: Missing visible control #login-email\nWait timed out after 10034ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)&quot;,
+    &quot;durationMs&quot;: 11063
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:29.706Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 126
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_1366_grading/001-failure.png" aria-label="Xem ảnh USA05_edge_1366_grading"><img loading="lazy" src="USA05_edge_1366_grading/001-failure.png" alt="USA05_edge_1366_grading evidence"></a><a class="evidence-image" href="USA05_edge_1366_grading/002-final.png" aria-label="Xem ảnh USA05_edge_1366_grading"><img loading="lazy" src="USA05_edge_1366_grading/002-final.png" alt="USA05_edge_1366_grading evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_1366_grading/browser-network-and-loading.json">USA05_edge_1366_grading/browser-network-and-loading.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1366_grading/api-responses.json">USA05_edge_1366_grading/api-responses.json</a></p></details>
+<details data-case-id="USA05_edge_1920_class-step1"><summary class="PASSED">USA05_edge_1920_class-step1 — PASSED — Edge desktop layout recheck class-step1 (6439 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:1920,&quot;height&quot;:1080,&quot;form&quot;:&quot;class-step1&quot;}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:39:29.838Z · Nguồn: usa-layout-supplement-2026-11-20T15:38:34.870Z · Code: 2161af24b04a</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre></pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:29.839Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 590
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:30.429Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:30.431Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 2242
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 1920x1080: class-step1, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:32.820Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 3213
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:36.212Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 64
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_1920_class-step1/001-step.png" aria-label="Xem ảnh USA05_edge_1920_class-step1"><img loading="lazy" src="USA05_edge_1920_class-step1/001-step.png" alt="USA05_edge_1920_class-step1 evidence"></a><a class="evidence-image" href="USA05_edge_1920_class-step1/002-class-form.png" aria-label="Xem ảnh USA05_edge_1920_class-step1"><img loading="lazy" src="USA05_edge_1920_class-step1/002-class-form.png" alt="USA05_edge_1920_class-step1 evidence"></a><a class="evidence-image" href="USA05_edge_1920_class-step1/003-step.png" aria-label="Xem ảnh USA05_edge_1920_class-step1"><img loading="lazy" src="USA05_edge_1920_class-step1/003-step.png" alt="USA05_edge_1920_class-step1 evidence"></a><a class="evidence-image" href="USA05_edge_1920_class-step1/004-final.png" aria-label="Xem ảnh USA05_edge_1920_class-step1"><img loading="lazy" src="USA05_edge_1920_class-step1/004-final.png" alt="USA05_edge_1920_class-step1 evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_1920_class-step1/actual-viewport.json">USA05_edge_1920_class-step1/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1920_class-step1/desktop-layout.json">USA05_edge_1920_class-step1/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1920_class-step1/browser-network-and-loading.json">USA05_edge_1920_class-step1/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_1920_class-step2"><summary class="PASSED">USA05_edge_1920_class-step2 — PASSED — Edge desktop layout recheck class-step2 (5932 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:1920,&quot;height&quot;:1080,&quot;form&quot;:&quot;class-step2&quot;}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:39:36.279Z · Nguồn: usa-layout-supplement-2026-11-20T15:38:34.870Z · Code: 2161af24b04a</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre></pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:36.279Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 586
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:36.866Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:36.868Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1850
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 1920x1080: class-step2, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:38.803Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 3093
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:42.152Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 58
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_1920_class-step2/001-step.png" aria-label="Xem ảnh USA05_edge_1920_class-step2"><img loading="lazy" src="USA05_edge_1920_class-step2/001-step.png" alt="USA05_edge_1920_class-step2 evidence"></a><a class="evidence-image" href="USA05_edge_1920_class-step2/002-class-step2.png" aria-label="Xem ảnh USA05_edge_1920_class-step2"><img loading="lazy" src="USA05_edge_1920_class-step2/002-class-step2.png" alt="USA05_edge_1920_class-step2 evidence"></a><a class="evidence-image" href="USA05_edge_1920_class-step2/003-step.png" aria-label="Xem ảnh USA05_edge_1920_class-step2"><img loading="lazy" src="USA05_edge_1920_class-step2/003-step.png" alt="USA05_edge_1920_class-step2 evidence"></a><a class="evidence-image" href="USA05_edge_1920_class-step2/004-final.png" aria-label="Xem ảnh USA05_edge_1920_class-step2"><img loading="lazy" src="USA05_edge_1920_class-step2/004-final.png" alt="USA05_edge_1920_class-step2 evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_1920_class-step2/actual-viewport.json">USA05_edge_1920_class-step2/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1920_class-step2/desktop-layout.json">USA05_edge_1920_class-step2/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1920_class-step2/browser-network-and-loading.json">USA05_edge_1920_class-step2/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_1920_class"><summary class="PASSED">USA05_edge_1920_class — PASSED — Edge desktop layout recheck class (7204 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:1920,&quot;height&quot;:1080,&quot;form&quot;:&quot;class&quot;}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:39:42.214Z · Nguồn: usa-layout-supplement-2026-11-20T15:38:34.870Z · Code: 2161af24b04a</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre></pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:42.215Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 807
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:43.024Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:43.025Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1983
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 1920x1080: class, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:45.143Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 4027
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:49.377Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 39
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_1920_class/001-step.png" aria-label="Xem ảnh USA05_edge_1920_class"><img loading="lazy" src="USA05_edge_1920_class/001-step.png" alt="USA05_edge_1920_class evidence"></a><a class="evidence-image" href="USA05_edge_1920_class/002-class-step3.png" aria-label="Xem ảnh USA05_edge_1920_class"><img loading="lazy" src="USA05_edge_1920_class/002-class-step3.png" alt="USA05_edge_1920_class evidence"></a><a class="evidence-image" href="USA05_edge_1920_class/003-step.png" aria-label="Xem ảnh USA05_edge_1920_class"><img loading="lazy" src="USA05_edge_1920_class/003-step.png" alt="USA05_edge_1920_class evidence"></a><a class="evidence-image" href="USA05_edge_1920_class/004-final.png" aria-label="Xem ảnh USA05_edge_1920_class"><img loading="lazy" src="USA05_edge_1920_class/004-final.png" alt="USA05_edge_1920_class evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_1920_class/actual-viewport.json">USA05_edge_1920_class/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1920_class/desktop-layout.json">USA05_edge_1920_class/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1920_class/browser-network-and-loading.json">USA05_edge_1920_class/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_1920_assignment"><summary class="PASSED">USA05_edge_1920_assignment — PASSED — Edge desktop layout recheck assignment (5347 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:1920,&quot;height&quot;:1080,&quot;form&quot;:&quot;assignment&quot;}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:39:49.421Z · Nguồn: usa-layout-supplement-2026-11-20T15:38:34.870Z · Code: 2161af24b04a</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre></pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:49.422Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 440
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:49.863Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:49.864Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1730
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 1920x1080: assignment, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:51.704Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 2832
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:54.722Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 46
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_1920_assignment/001-step.png" aria-label="Xem ảnh USA05_edge_1920_assignment"><img loading="lazy" src="USA05_edge_1920_assignment/001-step.png" alt="USA05_edge_1920_assignment evidence"></a><a class="evidence-image" href="USA05_edge_1920_assignment/002-assignment-form.png" aria-label="Xem ảnh USA05_edge_1920_assignment"><img loading="lazy" src="USA05_edge_1920_assignment/002-assignment-form.png" alt="USA05_edge_1920_assignment evidence"></a><a class="evidence-image" href="USA05_edge_1920_assignment/003-step.png" aria-label="Xem ảnh USA05_edge_1920_assignment"><img loading="lazy" src="USA05_edge_1920_assignment/003-step.png" alt="USA05_edge_1920_assignment evidence"></a><a class="evidence-image" href="USA05_edge_1920_assignment/004-final.png" aria-label="Xem ảnh USA05_edge_1920_assignment"><img loading="lazy" src="USA05_edge_1920_assignment/004-final.png" alt="USA05_edge_1920_assignment evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_1920_assignment/actual-viewport.json">USA05_edge_1920_assignment/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1920_assignment/desktop-layout.json">USA05_edge_1920_assignment/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1920_assignment/browser-network-and-loading.json">USA05_edge_1920_assignment/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_1920_grading"><summary class="PASSED">USA05_edge_1920_grading — PASSED — Edge desktop layout recheck grading (16129 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:1920,&quot;height&quot;:1080,&quot;form&quot;:&quot;grading&quot;}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:39:54.774Z · Nguồn: usa-layout-supplement-2026-11-20T15:38:34.870Z · Code: 2161af24b04a</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;assignmentId&quot;: 1288,
+  &quot;title&quot;: &quot;SEL1795189114808c75f6d-WRITING-95801c72e2&quot;,
+  &quot;submissionId&quot;: 911,
+  &quot;skill&quot;: &quot;WRITING&quot;,
+  &quot;maxScore&quot;: 10
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre></pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:54.774Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 480
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:55.255Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 3996
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:39:59.252Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1550
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 1920x1080: grading, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:40:00.934Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 9688
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:40:10.854Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 48
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_1920_grading/001-step.png" aria-label="Xem ảnh USA05_edge_1920_grading"><img loading="lazy" src="USA05_edge_1920_grading/001-step.png" alt="USA05_edge_1920_grading evidence"></a><a class="evidence-image" href="USA05_edge_1920_grading/002-grading-form.png" aria-label="Xem ảnh USA05_edge_1920_grading"><img loading="lazy" src="USA05_edge_1920_grading/002-grading-form.png" alt="USA05_edge_1920_grading evidence"></a><a class="evidence-image" href="USA05_edge_1920_grading/003-step.png" aria-label="Xem ảnh USA05_edge_1920_grading"><img loading="lazy" src="USA05_edge_1920_grading/003-step.png" alt="USA05_edge_1920_grading evidence"></a><a class="evidence-image" href="USA05_edge_1920_grading/004-final.png" aria-label="Xem ảnh USA05_edge_1920_grading"><img loading="lazy" src="USA05_edge_1920_grading/004-final.png" alt="USA05_edge_1920_grading evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_1920_grading/actual-viewport.json">USA05_edge_1920_grading/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1920_grading/desktop-layout.json">USA05_edge_1920_grading/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1920_grading/browser-network-and-loading.json">USA05_edge_1920_grading/browser-network-and-loading.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1920_grading/api-responses.json">USA05_edge_1920_grading/api-responses.json</a></p></details>
+<dialog id="evidence-viewer" aria-label="Ảnh minh chứng">
+  <div class="viewer-toolbar">
+    <button id="viewer-prev" type="button" aria-label="Ảnh trước">←</button>
+    <button id="viewer-next" type="button" aria-label="Ảnh tiếp">→</button>
+    <span id="viewer-caption" aria-live="polite"></span>
+    <a id="viewer-original" target="_blank" rel="noopener">Mở ảnh gốc ↗</a>
+    <button id="viewer-close" type="button">Đóng (Esc)</button>
+  </div>
+  <div id="viewer-stage"><img id="viewer-image" alt=""></div>
+</dialog>
+<script>
+(() => {
+  const dialog = document.getElementById('evidence-viewer');
+  const image = document.getElementById('viewer-image');
+  const caption = document.getElementById('viewer-caption');
+  const previous = document.getElementById('viewer-prev');
+  const next = document.getElementById('viewer-next');
+  const sections = [...document.querySelectorAll('details[data-case-id]')];
+  const key = 'englishhub-report:' + location.pathname;
+  let links = [], index = 0, opener, position = 0, restoring = true;
+  function save() {
+    if (restoring) return;
+    const state = {open: sections.filter(s => s.open).map(s => s.dataset.caseId), y: dialog.open ? position : scrollY};
+    try { sessionStorage.setItem(key, JSON.stringify(state)); } catch {}
+  }
+  try {
+    const saved = JSON.parse(sessionStorage.getItem(key) || 'null');
+    if (saved) {
+      sections.forEach(s => { s.open = saved.open.includes(s.dataset.caseId); });
+      requestAnimationFrame(() => requestAnimationFrame(() => { scrollTo(0, saved.y); restoring = false; }));
+    } else restoring = false;
+  } catch { restoring = false; }
+  sections.forEach(s => s.addEventListener('toggle', save));
+  let timer;
+  addEventListener('scroll', () => { clearTimeout(timer); timer = setTimeout(save, 150); }, {passive:true});
+  addEventListener('pagehide', save);
+  function show() {
+    const link = links[index];
+    image.classList.remove('zoomed');
+    image.src = link.href;
+    image.alt = link.querySelector('img').alt;
+    caption.textContent = opener.closest('details').dataset.caseId + ' · ' + (index + 1) + '/' + links.length + ' · ' + link.getAttribute('href').split('/').pop();
+    document.getElementById('viewer-original').href = link.href;
+    previous.disabled = index === 0;
+    next.disabled = index === links.length - 1;
+    document.getElementById('viewer-stage').scrollTo(0, 0);
+  }
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a.evidence-image');
+    if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+    event.preventDefault();
+    opener = link;
+    position = scrollY;
+    save();
+    links = [...link.closest('details').querySelectorAll('a.evidence-image')];
+    index = links.indexOf(link);
+    show();
+    dialog.showModal();
+    document.getElementById('viewer-close').focus({preventScroll:true});
+  });
+  previous.onclick = () => { if (index > 0) { index--; show(); } };
+  next.onclick = () => { if (index < links.length - 1) { index++; show(); } };
+  image.onclick = () => image.classList.toggle('zoomed');
+  document.getElementById('viewer-close').onclick = () => dialog.close();
+  dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft') { event.preventDefault(); previous.click(); }
+    if (event.key === 'ArrowRight') { event.preventDefault(); next.click(); }
+  });
+  dialog.addEventListener('close', () => {
+    opener?.focus({preventScroll:true});
+    scrollTo(0, position);
+    save();
+  });
+})();
+</script></html>

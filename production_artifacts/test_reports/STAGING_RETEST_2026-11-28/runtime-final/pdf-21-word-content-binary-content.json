@@ -1,0 +1,33 @@
+{
+  "words": 21,
+  "ext": "pdf",
+  "bytes": 1497,
+  "accepted": true,
+  "after": {
+    "id": 1573,
+    "assignmentId": 2166,
+    "studentId": 6481,
+    "attemptNumber": 1,
+    "status": "SUBMITTED",
+    "submittedAt": "2026-11-28T16:06:54.083782Z",
+    "createdAt": "2026-11-28T16:06:47.937030Z",
+    "modules": [
+      {
+        "id": 1645,
+        "moduleId": 2234,
+        "skill": "WRITING",
+        "taskType": "ESSAY",
+        "status": "SUBMITTED",
+        "grading": {
+          "id": 1645,
+          "method": "TEACHER_MANUAL",
+          "status": "PENDING",
+          "finalScore": null,
+          "maxScoreSnapshot": 10,
+          "aiFeedback": null,
+          "finalFeedback": null
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "reset-teacher",
+  "bugs": [
+    "BUG-01"
+  ],
+  "startedAt": "2026-11-17T07:31:30.473Z",
+  "steps": [
+    "Admin mở hồ sơ giáo viên fixture → Bảo mật.",
+    "Nhập mật khẩu mới hợp lệ, bấm Lưu mật khẩu mới.",
+    "Thử đăng nhập bằng mật khẩu mới và cũ."
+  ],
+  "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\LIVE_REPLAY_2026-11-17_R7\\manual-priority\\reset-teacher",
+  "status": "REPRODUCED",
+  "url": "https://staging.hotung9108.me/admin/teachers/1587",
+  "actual": {
+    "targetId": 1587,
+    "email": "sel17949006742526a58d4-resetteacher-d6c9139e28@example.invalid",
+    "newCredentialStatus": 401,
+    "oldCredentialStatus": 200
+  },
+  "conclusion": "Mật khẩu mới HTTP 401; cũ HTTP 200.",
+  "apiEvents": [
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium ResetTeacher dgcjbdjeci",
+        "email": "sel17949006742526a58d4-resetteacher-d6c9139e28@example.invalid",
+        "password": "[REDACTED]",
+        "role": "TEACHER"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1587,
+          "email": "sel17949006742526a58d4-resetteacher-d6c9139e28@example.invalid",
+          "role": "TEACHER"
+        }
+      },
+      "durationMs": 492,
+      "at": "2026-11-17T07:31:30.967Z"
+    },
+    {
+      "role": null,
+      "method": "POST",
+      "path": "/auth/login",
+      "request": {
+        "email": "sel17949006742526a58d4-resetteacher-d6c9139e28@example.invalid",
+        "password": "[REDACTED]"
+      },
+      "status": 401,
+      "response": {
+        "error": "Email hoặc mật khẩu không chính xác."
+      },
+      "durationMs": 414,
+      "at": "2026-11-17T07:31:35.475Z"
+    },
+    {
+      "role": null,
+      "method": "POST",
+      "path": "/auth/login",
+      "request": {
+        "email": "sel17949006742526a58d4-resetteacher-d6c9139e28@example.invalid",
+        "password": "[REDACTED]"
+      },
+      "status": 200,
+      "response": {
+        "message": "Đăng nhập thành công.",
+        "accessToken": "[REDACTED]",
+        "refreshToken": "[REDACTED]",
+        "user": {
+          "id": 1587,
+          "fullName": "Selenium ResetTeacher dgcjbdjeci",
+          "email": "sel17949006742526a58d4-resetteacher-d6c9139e28@example.invalid",
+          "role": "TEACHER"
+        }
+      },
+      "durationMs": 369,
+      "at": "2026-11-17T07:31:35.844Z"
+    }
+  ]
+}

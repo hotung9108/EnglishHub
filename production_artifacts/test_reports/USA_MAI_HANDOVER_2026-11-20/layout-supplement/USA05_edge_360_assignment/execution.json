@@ -1,0 +1,54 @@
+{
+  "id": "USA05_edge_360_assignment",
+  "parentId": "NFR_008",
+  "title": "Layout assignment",
+  "requirement": "USA05",
+  "requirementDecisionIds": [
+    "SRS-USA-05"
+  ],
+  "variant": {
+    "browser": "edge",
+    "width": 360,
+    "height": 800,
+    "form": "assignment",
+    "skipInitialLogin": false
+  },
+  "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+  "startedAt": "2026-11-20T15:30:38.931Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:30:38.931Z",
+      "status": "PASSED",
+      "durationMs": 920
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:30:39.860Z",
+      "status": "BLOCKED",
+      "error": "TypeError: Cannot read properties of undefined (reading 'form')",
+      "stack": "TypeError: Cannot read properties of undefined (reading 'form')\n    at file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/08-nfr/nfr.cases.js:91:25\n    at Object.prepare (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/ui/ui.js:105:23)\n    at file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:100:102\n    at step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:76:31)\n    at executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:100:27)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/tools/usa-layout-supplement.mjs:32:43",
+      "durationMs": 0
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:30:39.987Z",
+      "status": "PASSED",
+      "durationMs": 75
+    }
+  ],
+  "screenshots": [
+    "USA05_edge_360_assignment/001-final.png"
+  ],
+  "evidence": [
+    "USA05_edge_360_assignment/browser-network-and-loading.json"
+  ],
+  "status": "BLOCKED",
+  "reason": "TypeError: Cannot read properties of undefined (reading 'form')",
+  "failureType": "PREREQUISITE_OR_ORACLE",
+  "durationMs": 1133,
+  "finishedAt": "2026-11-20T15:30:40.064Z"
+}

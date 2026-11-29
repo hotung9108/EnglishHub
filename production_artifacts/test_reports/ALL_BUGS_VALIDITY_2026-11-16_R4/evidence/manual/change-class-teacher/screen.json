@@ -1,0 +1,159 @@
+{
+  "actions": [
+    {
+      "disabled": null,
+      "href": "/admin/dashboard",
+      "text": "Admin",
+      "title": ""
+    },
+    {
+      "disabled": null,
+      "href": "/admin/classes",
+      "text": "Quản lý lớp học",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Danh sách học viên\n2",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Bài tập & Điểm số\n0",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Cài đặt lớp học",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Lưu thay đổi lớp học",
+      "title": ""
+    }
+  ],
+  "errors": [],
+  "fields": [
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "text"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "text"
+    },
+    {
+      "max": "150",
+      "maxLength": -1,
+      "min": "1",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "number"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "text"
+    }
+  ],
+  "network": [
+    {
+      "at": "2026-11-16T13:15:58.238Z",
+      "durationMs": 189,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel17948349003523fbb03-uiadmin-5715c04d8d@example.invalid",
+        "fullName": "Selenium UiAdmin fhbfcaedid",
+        "id": 1177,
+        "role": "ADMIN",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:15:58.801Z",
+      "durationMs": 257,
+      "method": "GET",
+      "path": "/api/v1/classes/150/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student hfgacecach",
+            "memberId": 351,
+            "studentCode": null,
+            "studentId": 1171
+          },
+          {
+            "fullName": "Selenium other ahgaededib",
+            "memberId": 352,
+            "studentCode": null,
+            "studentId": 1173
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:15:58.805Z",
+      "durationMs": 261,
+      "method": "GET",
+      "path": "/api/v1/classes/150/assignments",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:15:58.995Z",
+      "durationMs": 451,
+      "method": "GET",
+      "path": "/api/v1/classes/150",
+      "query": "",
+      "response": {
+        "description": null,
+        "endDate": "2027-11-16",
+        "id": 150,
+        "level": "B1",
+        "memberCount": 2,
+        "name": "SEL17948349003523fbb03-Main-8d80cf",
+        "startDate": "2026-11-09",
+        "status": "ACTIVE",
+        "teacher": {
+          "fullName": "Selenium teacher daecdaibfj",
+          "id": 1170
+        }
+      },
+      "status": 200
+    }
+  ],
+  "text": "EnglishHub\nQuản trị viên\nTỔNG QUAN\nTổng quan\nQUẢN TRỊ HỆ THỐNG\nQuản lý tài khoản\nQuản lý Lớp học\nGiáo viên\nHọc viên\nKẾT QUẢ & TIẾN ĐỘ\nBáo cáo & Thống kê\nLịch Sử Chấm Điểm\nCài đặt hệ thống\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSF\nSelenium UiAdmin fhbfcaedid\nQuản trị viên\nAdmin\nQuản lý lớp học\nSEL17948349003523fbb03-Main-8d80cf\nENG-150\nACTIVE\nSEL17948349003523fbb03-Main-8d80cf\nGIÁO VIÊN PHỤ TRÁCH\nSelenium teacher daecdaibfj\nLịch học tiêu chuẩn\nSĨ SỐ HIỆN TẠI\n2/25\n8% lấp đầy\n(23 chỗ trống)\nBÀI TẬP ĐÃ GIAO\n0\n0 đang mở\nDanh sách học viên\n2\nBài tập & Điểm số\n0\nCài đặt lớp học\nCài đặt lớp học\nTên lớp học\nTrình độ / Level\nSĩ số tối đa (Học viên)\nMô tả / Lịch học\nLưu thay đổi lớp học"
+}

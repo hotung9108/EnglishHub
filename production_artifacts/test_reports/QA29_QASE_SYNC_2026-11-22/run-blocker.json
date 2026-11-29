@@ -1,0 +1,43 @@
+{
+  "code": "EAM",
+  "newRunCreated": false,
+  "resultsUploaded": false,
+  "reason": "Plan restriction: reached active test run limit",
+  "activeRuns": [
+    {
+      "id": 27,
+      "title": "Manual UI Testing Run - EnglishHub Staging (hotung9108.me)",
+      "status": "in_progress",
+      "stats": {
+        "total": 62,
+        "untested": 8,
+        "passed": 45,
+        "failed": 8,
+        "blocked": 0,
+        "skipped": 1,
+        "retest": 0,
+        "in_progress": 0,
+        "invalid": 0
+      }
+    },
+    {
+      "id": 29,
+      "title": "QA-30 UI coverage revalidation — 2026-11-16",
+      "status": "in_progress",
+      "stats": {
+        "total": 28,
+        "untested": 4,
+        "passed": 8,
+        "failed": 4,
+        "blocked": 11,
+        "skipped": 1,
+        "retest": 0,
+        "in_progress": 0,
+        "invalid": 0
+      }
+    }
+  ],
+  "preparedResultCount": 361,
+  "requestedUserChoice": "Complete run 29 with existing outcomes, preserve 4 Untested, then create QA-29 run",
+  "existingRunsChanged": false
+}

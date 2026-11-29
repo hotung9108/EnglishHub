@@ -1,0 +1,300 @@
+{
+  "STDT_003": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/338",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "MEM_004_ABOVE": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/348",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "CLV_003": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/368",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "ASG_002": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/369",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "ASG_003_CANCEL": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/351",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "ASG_003_CONFIRM": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/351",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "ASG_016": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/349",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "ASG_017": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/349",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "ASG_018": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/349",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "ASG_021": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/350",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "DO_010": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/356",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "DO_013": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/371",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "DO_014": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/371",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "GRD_008_ACCEPTED": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/379",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "GRD_010_EMPTY": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/361",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "GRD_010_SHORT": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/361",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "GRD_011": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/379",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "SCR_002": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/372",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "RES_006": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/378",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "RES_008_USERS": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/374",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "RES_008_SUBMISSIONS": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/374",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "RES_008_DISTRIBUTION": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/374",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "RES_009": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/375",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "NFR_006": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/341",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "LOGOUT_007_ADMIN": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/157",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "LOGOUT_007_TEACHER": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/157",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "LOGOUT_007_STUDENT": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/157",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "ASG_024_TITLE_ABOVE": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/354",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "ASG_025_CANCEL_PUBLISH": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/349",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "STDT_006_CODE_CREATE": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/340",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "STDT_007_CODE_EDIT": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/340",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "STDT_008_CODE_GENERATED": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/340",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "CLS_013_CODE_SUGGESTION": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/343",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "ASG_026_DELETE_WARNING": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/351",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "ASG_027_DELETE_HISTORY": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/351",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "ASG_028_CAP_BELOW_USED": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/352",
+      "relation": "existing_issue_scope"
+    }
+  ],
+  "NFR_001_ASSIGNMENT": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/408",
+      "relation": "explicit_case_reference",
+      "state": "OPEN"
+    }
+  ],
+  "ASG_015_MAXIMUMSCORE_1000": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/407",
+      "relation": "explicit_case_reference",
+      "state": "OPEN"
+    }
+  ],
+  "ASG_015_QUESTIONSCORE_1000": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/407",
+      "relation": "explicit_case_reference",
+      "state": "OPEN"
+    }
+  ],
+  "PROF_012": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/406",
+      "relation": "explicit_case_reference",
+      "state": "OPEN"
+    }
+  ],
+  "WRT_FILE_SIZE_ABOVE": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/354",
+      "relation": "validation_scope_and_20261121_comment"
+    }
+  ],
+  "WRT_PDF_WORDS_0": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/354",
+      "relation": "validation_scope_and_20261121_comment"
+    }
+  ],
+  "WRT_PDF_WORDS_19": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/354",
+      "relation": "validation_scope_and_20261121_comment"
+    }
+  ],
+  "WRT_PDF_WORDS_20": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/354",
+      "relation": "validation_scope_and_20261121_comment"
+    }
+  ],
+  "WRT_DOCX_WORDS_0": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/354",
+      "relation": "validation_scope_and_20261121_comment"
+    }
+  ],
+  "WRT_DOCX_WORDS_19": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/354",
+      "relation": "validation_scope_and_20261121_comment"
+    }
+  ],
+  "WRT_DOCX_WORDS_20": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/354",
+      "relation": "validation_scope_and_20261121_comment"
+    }
+  ],
+  "ASG_008_ABOVE": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/354",
+      "relation": "validation_scope_and_20261121_comment"
+    }
+  ],
+  "CLV_004_EMPTY_TEACHER": [
+    {
+      "url": "https://github.com/hotung9108/EnglishHub/issues/368",
+      "relation": "shared_empty_class_guidance_scope"
+    }
+  ]
+}

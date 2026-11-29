@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-11-22 12:28:29 UTC",
+  "testingCards": [],
+  "ongoingMatches": [
+    {
+      "id": "6ad1e89417b93a28a6d5dca4",
+      "name": "[QA-29] Viết lại test suite thật và khai báo toàn bộ bug vào hệ thống",
+      "idList": "6aa8f41831b247e7c6b297c9",
+      "shortLink": "Zbv6a6Pw",
+      "url": "https://trello.com/c/Zbv6a6Pw/238-qa-29-vi%E1%BA%BFt-l%E1%BA%A1i-test-suite-th%E1%BA%ADt-v%C3%A0-khai-b%C3%A1o-to%C3%A0n-b%E1%BB%99-bug-v%C3%A0o-h%E1%BB%87-th%E1%BB%91ng"
+    },
+    {
+      "id": "6af15efc8df9694e39cd221d",
+      "name": "[FE-83][ISSUE #154] Khắc phục và tối ưu hóa luồng xuất file Excel danh sách bài nộp Giáo viên",
+      "idList": "6aa8f41831b247e7c6b297c9",
+      "shortLink": "5lLwWPCV",
+      "url": "https://trello.com/c/5lLwWPCV/522-fe-83issue-154-kh%E1%BA%AFc-ph%E1%BB%A5c-v%C3%A0-t%E1%BB%91i-%C6%B0u-h%C3%B3a-lu%E1%BB%93ng-xu%E1%BA%A5t-file-excel-danh-s%C3%A1ch-b%C3%A0i-n%E1%BB%99p-gi%C3%A1o-vi%C3%AAn"
+    },
+    {
+      "id": "6af7e29f57a83ecd1f240bf8",
+      "name": "[BE-78] Hiện thực hóa API Quản trị viên Đổi mật khẩu Người dùng (Admin Reset Password)",
+      "idList": "6aa8f41831b247e7c6b297c9",
+      "shortLink": "KLVLfq2Z",
+      "url": "https://trello.com/c/KLVLfq2Z/532-be-78-hi%E1%BB%87n-th%E1%BB%B1c-h%C3%B3a-api-qu%E1%BA%A3n-tr%E1%BB%8B-vi%C3%AAn-%C4%91%E1%BB%95i-m%E1%BA%ADt-kh%E1%BA%A9u-ng%C6%B0%E1%BB%9Di-d%C3%B9ng-admin-reset-password"
+    },
+    {
+      "id": "6afb0ece6636584c5ce3cb02",
+      "name": "[FE-102][ISSUE #361] Kiểm tra độ dài bài viết Writing tối thiểu 20 từ cả text và file (UC025)",
+      "idList": "6aa8f41831b247e7c6b297c9",
+      "shortLink": "NUwfwIzi",
+      "url": "https://trello.com/c/NUwfwIzi/558-fe-102issue-361-ki%E1%BB%83m-tra-%C4%91%E1%BB%99-d%C3%A0i-b%C3%A0i-vi%E1%BA%BFt-writing-t%E1%BB%91i-thi%E1%BB%83u-20-t%E1%BB%AB-c%E1%BA%A3-text-v%C3%A0-file-uc025"
+    },
+    {
+      "id": "6afb0ed1d60351be776e152c",
+      "name": "[FE-97][ISSUE #355] Tách biệt triệt để luồng nộp một module và nộp toàn bộ bài tập (UC021) (P0)",
+      "idList": "6aa8f41831b247e7c6b297c9",
+      "shortLink": "86BPMipV",
+      "url": "https://trello.com/c/86BPMipV/559-fe-97issue-355-t%C3%A1ch-bi%E1%BB%87t-tri%E1%BB%87t-%C4%91%E1%BB%83-lu%E1%BB%93ng-n%E1%BB%99p-m%E1%BB%99t-module-v%C3%A0-n%E1%BB%99p-to%C3%A0n-b%E1%BB%99-b%C3%A0i-t%E1%BA%ADp-uc021-p0"
+    },
+    {
+      "id": "6afb1c4dc2614f0e45a63af8",
+      "name": "[FE-103][ISSUE #370] Sửa lỗi mất chữ Reading Option A và tự động cập nhật kết quả AI grading (UC025) (P0)",
+      "idList": "6aa8f41831b247e7c6b297c9",
+      "shortLink": "aMoGms4j",
+      "url": "https://trello.com/c/aMoGms4j/567-fe-103issue-370-s%E1%BB%ADa-l%E1%BB%97i-m%E1%BA%A5t-ch%E1%BB%AF-reading-option-a-v%C3%A0-t%E1%BB%B1-%C4%91%E1%BB%99ng-c%E1%BA%ADp-nh%E1%BA%ADt-k%E1%BA%BFt-qu%E1%BA%A3-ai-grading-uc025-p0"
+    }
+  ],
+  "noWritesPerformed": true
+}

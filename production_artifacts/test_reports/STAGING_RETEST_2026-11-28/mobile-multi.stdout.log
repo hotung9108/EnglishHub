@@ -1,0 +1,14 @@
+FE-97 multimodule-ui-submit-and-finalize FAILED A module submit must return to overview
++ actual - expected
+
++ '/student/assignments/reading/2170'
+- '/student/assignments/2170/overview'
+                        ^
+
+FE-109 mobile-exam-READING BLOCKED Missing visible control .exam-short-answer-input
+Wait timed out after 10004ms
+FE-109 mobile-exam-LISTENING PASSED 
+FE-109 mobile-exam-WRITING PASSED 
+FE-109 mobile-exam-SPEAKING BLOCKED Missing action /^(Xác nhận|Xác nhận nộp bài|Confirm|Đóng bài tập|Close Assignment|Khóa tài khoản|Mở khóa tài khoản|Mở khóa|Xóa khỏi lớp|Xóa|Remove|Delete|Confirm.*)$/i
+Wait timed out after 10142ms
+D:\ki7\prj1\BTL_PRJ1\EnglishHub\production_artifacts\test_reports\STAGING_RETEST_2026-11-28\runtime-mobile-multi

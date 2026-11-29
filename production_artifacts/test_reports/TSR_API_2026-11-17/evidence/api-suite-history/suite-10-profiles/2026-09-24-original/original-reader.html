@@ -1,0 +1,3707 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Report gốc suite 10 — bản đọc đã che thông tin</title><style>body{font:16px/1.65 Segoe UI,Arial;max-width:1240px;margin:32px auto;padding:0 22px;color:#172b4d}a{color:#0758a6}table{width:100%;border-collapse:collapse}td,th{padding:10px;border:1px solid #d5dfe9;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#edf3fa}.note{padding:16px;background:#fff3d6}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f6f8;padding:14px}details{margin:14px 0}nav a{margin-right:18px}input{padding:10px;width:80%;margin:18px 0}code{overflow-wrap:anywhere}</style><body><h1>Report gốc suite 10 — bản đọc đã che thông tin</h1><p>Bản trích văn bản từ report gốc. Không chạy lại và không sửa kết quả. Bố cục/JavaScript gốc không được giữ trong bản đọc; bản nhị phân nguyên gốc lưu riêng, có SHA-256.</p><pre>Newman Summary Report
+Light
+Dark
+Summary
+Total Requests
+96
+Failed Tests
+0
+Skipped Tests
+2
+Newman Run Dashboard
+Thursday, 24 September 2026 21:36:11
+Total Iterations
+1
+Total Assertions
+87
+Total Failed Tests
+0
+Total Skipped Tests
+2
+File Information
+Collection:
+SUITE 10: USER PROFILE API (parallel-safe v2)
+Environment:
+EnglishHub - Local
+Collection Description
+Postman collection v2 cho Suite 10 - User Profile API (EAM system).
+
+THIẾT KẾ CHỐNG RACE CONDITION KHI CHẠY SONG SONG:
+1) Không còn phụ thuộc token đặt sẵn ở collection variables. Mỗi request tự đăng nhập (Pre-request Script) bằng tài khoản seed riêng, lưu token vào pm.variables (biến cục bộ theo từng lần chạy - KHÔNG dùng pm.environment.set/pm.collectionVariables.set cho token).
+2) Mỗi test case GHI DỮ LIỆU THẬT (PUT/PATCH thành công) dùng MỘT tài khoản seed RIÊNG BIỆT (xem bảng phân bổ tài khoản trong description của từng folder) để tránh đụng độ dữ liệu.
+3) Mỗi test ghi dữ liệu thành công đều có bước Teardown (trong Tests script) tự phục hồi giá trị gốc ngay sau khi assert xong.
+4) Folder &#x27;03 - Password Management&#x27; PHẢI chạy tuần tự (không chạy song song nội bộ) vì chuỗi 1049-&gt;1050-&gt;1051 phụ thuộc trạng thái mật khẩu của nhau. Các folder khác an toàn để chạy song song với nhau và giữa các item trong cùng folder.
+
+Giả định: tất cả tài khoản seed dùng chung mật khẩu mặc định &#x27;[MẬT KHẨU ĐÃ CHE]&#x27; (khớp với precondition gốc của TC_UC03_26 và việc toàn bộ password_hash trong seed giống hệt nhau).
+Timings and Data
+Total run duration:
+7.4s
+Total data received:
+18.74KB
+Average response time:
+37ms
+Summary Item
+Total
+Failed
+Requests
+96
+0
+Prerequest Scripts
+31
+0
+Test Scripts
+41
+0
+Assertions
+87
+0
+Skipped Tests
+2
+-
+Go To Top
+There are no failed tests
+Go To Top
+Expand All Skipped Tests
+Showing 2 Skipped Tests
+Iteration 1 - BE-14: Chưa có endpoint upload multipart avatar - test tạm dừng, chờ backend triển khai.
+Request Name:
+QaseID=1047 - [TC_UC03_24] Upload avatar file đúng định dạng
+Iteration 1 - BE-14: Chưa có endpoint upload/validation format cho avatar - test tạm dừng, chờ backend triển khai.
+Request Name:
+QaseID=1048 - [TC_UC03_25] Upload avatar file sai định dạng
+Go To Top
+Expand Folders
+Expand Requests
+1 Iteration available to view
+01 - READ &amp; NEGATIVE (parallel-safe, không mutate dữ liệu) - 14 Requests in the folder
+Iteration: 1 - QaseID=1024 - [TC_UC03_01] Teacher lấy profile của chính mình
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/users/me
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+6ms
+Mean size per request:
+166B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:03 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;email&quot;:&quot;[EMAIL ĐÃ CHE]&quot;,&quot;fullName&quot;:&quot;Phạm Diệu Anh&quot;,&quot;id&quot;:4,&quot;phone&quot;:&quot;0774462913&quot;,&quot;role&quot;:&quot;TEACHER&quot;,&quot;specialization&quot;:&quot;Luyện thi IELTS&quot;,&quot;status&quot;:&quot;ACTIVE&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 200
+2
+0
+0
+id equals 4
+2
+0
+0
+email equals [EMAIL ĐÃ CHE]
+2
+0
+0
+role equals TEACHER
+2
+0
+0
+status equals ACTIVE
+2
+0
+0
+Total
+10
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1025 - [TC_UC03_02] Student lấy profile của chính mình
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/users/me
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+5ms
+Mean size per request:
+212B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:03 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;dateOfBirth&quot;:&quot;2002-08-16&quot;,&quot;email&quot;:&quot;[EMAIL ĐÃ CHE]&quot;,&quot;fullName&quot;:&quot;Ngô Thị Phương&quot;,&quot;id&quot;:12,&quot;parentPhone&quot;:&quot;0773030984&quot;,&quot;phone&quot;:&quot;0362741866&quot;,&quot;role&quot;:&quot;STUDENT&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;studentCode&quot;:&quot;SV000001&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 200
+2
+0
+0
+id equals 12
+2
+0
+0
+email equals [EMAIL ĐÃ CHE]
+2
+0
+0
+role equals STUDENT
+2
+0
+0
+Total
+8
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1026 - [TC_UC03_03] Get profile không có token
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/users/me
+Response Information
+Response Code:
+401 - Unauthorized
+Mean time per request:
+3ms
+Mean size per request:
+77B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json;charset=UTF-8
+Content-Length
+77
+Date
+Thu, 24 Sep 2026 14:36:03 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;error&quot;:&quot;Chưa đăng nhập hoặc phiên đăng nhập đã hết hạn.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 401
+1
+0
+0
+No profile data returned
+1
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1027 - [TC_UC03_04] Get profile với token không hợp lệ
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/users/me
+Response Information
+Response Code:
+401 - Unauthorized
+Mean time per request:
+4ms
+Mean size per request:
+77B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json;charset=UTF-8
+Content-Length
+77
+Date
+Thu, 24 Sep 2026 14:36:04 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;error&quot;:&quot;Chưa đăng nhập hoặc phiên đăng nhập đã hết hạn.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 401
+1
+0
+0
+No profile data returned
+1
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1028 - [TC_UC03_05] Profile không lộ dữ liệu nhạy cảm
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/users/me
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+5ms
+Mean size per request:
+166B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:04 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;email&quot;:&quot;[EMAIL ĐÃ CHE]&quot;,&quot;fullName&quot;:&quot;Phạm Diệu Anh&quot;,&quot;id&quot;:4,&quot;phone&quot;:&quot;0774462913&quot;,&quot;role&quot;:&quot;TEACHER&quot;,&quot;specialization&quot;:&quot;Luyện thi IELTS&quot;,&quot;status&quot;:&quot;ACTIVE&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 200
+2
+0
+0
+Response does not expose sensitive fields
+2
+0
+0
+Total
+4
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1029 - [TC_UC03_06] Token teacher chỉ trả profile teacher
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/users/me
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+5ms
+Mean size per request:
+166B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:04 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;email&quot;:&quot;[EMAIL ĐÃ CHE]&quot;,&quot;fullName&quot;:&quot;Phạm Diệu Anh&quot;,&quot;id&quot;:4,&quot;phone&quot;:&quot;0774462913&quot;,&quot;role&quot;:&quot;TEACHER&quot;,&quot;specialization&quot;:&quot;Luyện thi IELTS&quot;,&quot;status&quot;:&quot;ACTIVE&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 200
+2
+0
+0
+role equals TEACHER
+2
+0
+0
+Email is not a student email
+2
+0
+0
+Total
+6
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1030 - [TC_UC03_07] User LOCKED không lấy được profile
+Request Description
+ADAPTED: Seed data đã có sẵn user LOCKED (không thể tạo token &#x27;trước khi khóa&#x27; từ dữ liệu tĩnh). Test thay thế bằng cách xác nhận tài khoản LOCKED bị từ chối ngay tại bước đăng nhập.
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/auth/login
+Response Information
+Response Code:
+403 - Forbidden
+Mean time per request:
+61ms
+Mean size per request:
+41B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+71
+Request Body
+{
+          &quot;email&quot;: &quot;[EMAIL ĐÃ CHE]&quot;,
+          &quot;password&quot;: &quot;[ĐÃ CHE]&quot;
+        }
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:04 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;error&quot;:&quot;Tài khoản đã bị khoá.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is one of [401, 403]
+1
+0
+0
+Response does not contain accessToken
+1
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1039 - [TC_UC03_16] Reject body rỗng khi update profile
+Request Information
+Request Method:
+PUT
+Request URL:
+http://localhost:8080/api/v1/users/me
+Response Information
+Response Code:
+400 - Bad Request
+Mean time per request:
+6ms
+Mean size per request:
+54B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+2
+Request Body
+{}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:04 GMT
+Connection
+close
+Response Body
+{&quot;error&quot;:&quot;Không có dữ liệu để cập nhật.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 400
+2
+0
+0
+Response message includes expected text
+2
+0
+0
+Total
+4
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1040 - [TC_UC03_17] Reject tất cả field null
+Request Information
+Request Method:
+PUT
+Request URL:
+http://localhost:8080/api/v1/users/me
+Response Information
+Response Code:
+400 - Bad Request
+Mean time per request:
+6ms
+Mean size per request:
+54B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+60
+Request Body
+{
+          &quot;fullName&quot;: null,
+          &quot;phone&quot;: null,
+          &quot;avatarUrl&quot;: null
+        }
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:04 GMT
+Connection
+close
+Response Body
+{&quot;error&quot;:&quot;Không có dữ liệu để cập nhật.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 400
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1041 - [TC_UC03_18] Reject fullName rỗng
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/users/me
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+7ms
+Mean size per request:
+166B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:05 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;email&quot;:&quot;[EMAIL ĐÃ CHE]&quot;,&quot;fullName&quot;:&quot;Phạm Diệu Anh&quot;,&quot;id&quot;:4,&quot;phone&quot;:&quot;0774462913&quot;,&quot;role&quot;:&quot;TEACHER&quot;,&quot;specialization&quot;:&quot;Luyện thi IELTS&quot;,&quot;status&quot;:&quot;ACTIVE&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 400
+3
+0
+0
+Chained GET /api/v1/users/me succeeded
+3
+0
+0
+fullName was not changed to empty
+3
+0
+0
+Total
+9
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1042 - [TC_UC03_19] Reject fullName chỉ whitespace
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/users/me
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+7ms
+Mean size per request:
+166B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:05 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;email&quot;:&quot;[EMAIL ĐÃ CHE]&quot;,&quot;fullName&quot;:&quot;Phạm Diệu Anh&quot;,&quot;id&quot;:4,&quot;phone&quot;:&quot;0774462913&quot;,&quot;role&quot;:&quot;TEACHER&quot;,&quot;specialization&quot;:&quot;Luyện thi IELTS&quot;,&quot;status&quot;:&quot;ACTIVE&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 400
+3
+0
+0
+Chained GET /api/v1/users/me succeeded
+3
+0
+0
+fullName was not changed to whitespace
+3
+0
+0
+Total
+9
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1043 - [TC_UC03_20] Update profile không có token
+Request Information
+Request Method:
+PUT
+Request URL:
+http://localhost:8080/api/v1/users/me
+Response Information
+Response Code:
+401 - Unauthorized
+Mean time per request:
+3ms
+Mean size per request:
+77B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+39
+Request Body
+{
+          &quot;fullName&quot;: &quot;Unauthorized Update&quot;
+        }
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json;charset=UTF-8
+Content-Length
+77
+Date
+Thu, 24 Sep 2026 14:36:05 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;error&quot;:&quot;Chưa đăng nhập hoặc phiên đăng nhập đã hết hạn.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 401
+1
+0
+0
+Total
+1
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1044 - [TC_UC03_21] Update profile với token sai
+Request Information
+Request Method:
+PUT
+Request URL:
+http://localhost:8080/api/v1/users/me
+Response Information
+Response Code:
+401 - Unauthorized
+Mean time per request:
+3ms
+Mean size per request:
+77B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+39
+Request Body
+{
+          &quot;fullName&quot;: &quot;Unauthorized Update&quot;
+        }
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json;charset=UTF-8
+Content-Length
+77
+Date
+Thu, 24 Sep 2026 14:36:05 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;error&quot;:&quot;Chưa đăng nhập hoặc phiên đăng nhập đã hết hạn.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 401
+1
+0
+0
+Total
+1
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1045 - [TC_UC03_22] Update profile với JSON malformed
+Request Information
+Request Method:
+PUT
+Request URL:
+http://localhost:8080/api/v1/users/me
+Response Information
+Response Code:
+400 - Bad Request
+Mean time per request:
+4ms
+Mean size per request:
+42B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+12
+Request Body
+{&quot;fullName&quot;:
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:05 GMT
+Connection
+close
+Response Body
+{&quot;error&quot;:&quot;Dữ liệu không hợp lệ.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 400
+2
+0
+0
+Server does not crash with HTTP 500
+2
+0
+0
+Total
+4
+0
+0
+Test Failure
+Test Name
+Assertion Error
+02 - PROFILE WRITE (parallel-safe, mỗi test 1 tài khoản riêng + tự phục hồi) - 9 Requests in the folder
+Iteration: 1 - QaseID=1031 - [TC_UC03_08] Cập nhật fullName hợp lệ
+Request Information
+Request Method:
+PUT
+Request URL:
+http://localhost:8080/api/v1/users/me
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+17ms
+Mean size per request:
+51B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+33
+Request Body
+{&quot;fullName&quot;: &quot;Cao Ngọc Thảo&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:05 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Cập nhật thông tin thành công.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 200
+4
+0
+0
+Chained GET /api/v1/users/me succeeded
+4
+0
+0
+fullName was updated correctly
+4
+0
+0
+Total
+12
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1032 - [TC_UC03_09] Cập nhật phone hợp lệ
+Request Information
+Request Method:
+PUT
+Request URL:
+http://localhost:8080/api/v1/users/me
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+7ms
+Mean size per request:
+51B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+23
+Request Body
+{&quot;phone&quot;: &quot;0994177727&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:06 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Cập nhật thông tin thành công.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 200
+4
+0
+0
+Chained GET /api/v1/users/me succeeded
+4
+0
+0
+phone was updated correctly
+4
+0
+0
+Total
+12
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1033 - [TC_UC03_10] Cập nhật avatarUrl hợp lệ
+Request Information
+Request Method:
+PUT
+Request URL:
+http://localhost:8080/api/v1/users/me
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+8ms
+Mean size per request:
+51B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+17
+Request Body
+{&quot;avatarUrl&quot;: &quot;&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:06 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Cập nhật thông tin thành công.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 200
+4
+0
+0
+Chained GET /api/v1/users/me succeeded
+4
+0
+0
+avatarUrl was updated correctly
+4
+0
+0
+Total
+12
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1034 - [TC_UC03_11] Cập nhật nhiều field profile
+Request Information
+Request Method:
+PUT
+Request URL:
+http://localhost:8080/api/v1/users/me
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+6ms
+Mean size per request:
+51B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+76
+Request Body
+{&quot;fullName&quot;: &quot;Dương Quỳnh Hân&quot;, &quot;phone&quot;: &quot;0335016935&quot;, &quot;avatarUrl&quot;: &quot;&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:06 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Cập nhật thông tin thành công.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 200
+4
+0
+0
+Chained GET /api/v1/users/me succeeded
+4
+0
+0
+fullName equals Profile Tester
+4
+0
+0
+phone equals 0901111222
+4
+0
+0
+avatarUrl equals https://example.com/a.png
+4
+0
+0
+Total
+20
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1035 - [TC_UC03_12] Trim giá trị profile
+Request Information
+Request Method:
+PUT
+Request URL:
+http://localhost:8080/api/v1/users/me
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+7ms
+Mean size per request:
+51B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+78
+Request Body
+{&quot;fullName&quot;: &quot;Nguyễn Đức Tuấn&quot;, &quot;phone&quot;: &quot;0523764756&quot;, &quot;avatarUrl&quot;: &quot;&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:06 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Cập nhật thông tin thành công.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 200
+4
+0
+0
+Chained GET /api/v1/users/me succeeded
+4
+0
+0
+fullName is trimmed
+4
+0
+0
+phone is trimmed
+4
+0
+0
+avatarUrl is trimmed
+4
+0
+0
+Total
+20
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1036 - [TC_UC03_13] Xóa phone bằng chuỗi rỗng
+Request Information
+Request Method:
+PUT
+Request URL:
+http://localhost:8080/api/v1/users/me
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+8ms
+Mean size per request:
+51B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+23
+Request Body
+{&quot;phone&quot;: &quot;0934626003&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:06 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Cập nhật thông tin thành công.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 200
+4
+0
+0
+Chained GET /api/v1/users/me succeeded
+4
+0
+0
+phone no longer holds old value
+4
+0
+0
+Total
+12
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1037 - [TC_UC03_14] Xóa avatarUrl bằng whitespace
+Request Information
+Request Method:
+PUT
+Request URL:
+http://localhost:8080/api/v1/users/me
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+5ms
+Mean size per request:
+51B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+17
+Request Body
+{&quot;avatarUrl&quot;: &quot;&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:06 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Cập nhật thông tin thành công.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 200
+4
+0
+0
+Chained GET /api/v1/users/me succeeded
+4
+0
+0
+avatarUrl no longer holds old value
+4
+0
+0
+Total
+12
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1038 - [TC_UC03_15] Không thay đổi field immutable
+Request Information
+Request Method:
+PUT
+Request URL:
+http://localhost:8080/api/v1/users/me
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+6ms
+Mean size per request:
+51B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+33
+Request Body
+{&quot;fullName&quot;: &quot;Lý Đức Việt&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:07 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Cập nhật thông tin thành công.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Request completes (either accepted with fields ignored, or rejected)
+4
+0
+0
+Chained GET /api/v1/users/me succeeded
+4
+0
+0
+email (immutable) is unchanged
+4
+0
+0
+role (immutable) is unchanged
+4
+0
+0
+id (immutable) is unchanged
+4
+0
+0
+Total
+20
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1046 - [TC_UC03_23] AvatarUrl sai định dạng
+Request Information
+Request Method:
+PUT
+Request URL:
+http://localhost:8080/api/v1/users/me
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+7ms
+Mean size per request:
+51B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+17
+Request Body
+{&quot;avatarUrl&quot;: &quot;&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:07 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Cập nhật thông tin thành công.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Record actual result for manual review
+8
+0
+0
+Chained GET /api/v1/users/me succeeded
+4
+0
+0
+AvatarUrl format check - do NOT auto-pass if invalid URL accepted (manual review required)
+4
+0
+0
+Total
+16
+0
+0
+Test Failure
+Test Name
+Assertion Error
+03 - PASSWORD MANAGEMENT (CHỈ CHẠY TUẦN TỰ - KHÔNG SONG SONG NỘI BỘ) - 16 Requests in the folder
+Iteration: 1 - QaseID=1053 - [TC_UC03_30] Sai current password
+Request Information
+Request Method:
+PATCH
+Request URL:
+http://localhost:8080/api/v1/users/me/password
+Response Information
+Response Code:
+401 - Unauthorized
+Mean time per request:
+65ms
+Mean size per request:
+57B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+70
+Request Body
+{
+          &quot;currentPassword&quot;: &quot;[ĐÃ CHE]&quot;,
+          &quot;newPassword&quot;: &quot;[ĐÃ CHE]&quot;
+        }
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:07 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;error&quot;:&quot;Mật khẩu hiện tại không chính xác.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 401
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1054 - [TC_UC03_31] Đổi password với body rỗng
+Request Information
+Request Method:
+PATCH
+Request URL:
+http://localhost:8080/api/v1/users/me/password
+Response Information
+Response Code:
+400 - Bad Request
+Mean time per request:
+5ms
+Mean size per request:
+91B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+2
+Request Body
+{}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:07 GMT
+Connection
+close
+Response Body
+{&quot;error&quot;:&quot;Vui lòng nhập đầy đủ mật khẩu hiện tại và mật khẩu mới.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 400
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1055 - [TC_UC03_32] Thiếu currentPassword
+Request Information
+Request Method:
+PATCH
+Request URL:
+http://localhost:8080/api/v1/users/me/password
+Response Information
+Response Code:
+400 - Bad Request
+Mean time per request:
+5ms
+Mean size per request:
+91B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+35
+Request Body
+{
+          &quot;newPassword&quot;: &quot;[ĐÃ CHE]&quot;
+        }
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:07 GMT
+Connection
+close
+Response Body
+{&quot;error&quot;:&quot;Vui lòng nhập đầy đủ mật khẩu hiện tại và mật khẩu mới.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 400
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1056 - [TC_UC03_33] Thiếu newPassword
+Request Information
+Request Method:
+PATCH
+Request URL:
+http://localhost:8080/api/v1/users/me/password
+Response Information
+Response Code:
+400 - Bad Request
+Mean time per request:
+6ms
+Mean size per request:
+91B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+39
+Request Body
+{
+          &quot;currentPassword&quot;: &quot;[ĐÃ CHE]&quot;
+        }
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:08 GMT
+Connection
+close
+Response Body
+{&quot;error&quot;:&quot;Vui lòng nhập đầy đủ mật khẩu hiện tại và mật khẩu mới.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 400
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1057 - [TC_UC03_34] Current password rỗng
+Request Information
+Request Method:
+PATCH
+Request URL:
+http://localhost:8080/api/v1/users/me/password
+Response Information
+Response Code:
+400 - Bad Request
+Mean time per request:
+6ms
+Mean size per request:
+91B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+60
+Request Body
+{
+          &quot;currentPassword&quot;: &quot;[ĐÃ CHE]&quot;,
+          &quot;newPassword&quot;: &quot;[ĐÃ CHE]&quot;
+        }
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:08 GMT
+Connection
+close
+Response Body
+{&quot;error&quot;:&quot;Vui lòng nhập đầy đủ mật khẩu hiện tại và mật khẩu mới.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 400
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1058 - [TC_UC03_35] New password rỗng
+Request Information
+Request Method:
+PATCH
+Request URL:
+http://localhost:8080/api/v1/users/me/password
+Response Information
+Response Code:
+400 - Bad Request
+Mean time per request:
+5ms
+Mean size per request:
+91B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+60
+Request Body
+{
+          &quot;currentPassword&quot;: &quot;[ĐÃ CHE]&quot;,
+          &quot;newPassword&quot;: &quot;[ĐÃ CHE]&quot;
+        }
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:08 GMT
+Connection
+close
+Response Body
+{&quot;error&quot;:&quot;Vui lòng nhập đầy đủ mật khẩu hiện tại và mật khẩu mới.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 400
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1059 - [TC_UC03_36] New password dưới 8 ký tự
+Request Information
+Request Method:
+PATCH
+Request URL:
+http://localhost:8080/api/v1/users/me/password
+Response Information
+Response Code:
+400 - Bad Request
+Mean time per request:
+68ms
+Mean size per request:
+84B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+67
+Request Body
+{
+          &quot;currentPassword&quot;: &quot;[ĐÃ CHE]&quot;,
+          &quot;newPassword&quot;: &quot;[ĐÃ CHE]&quot;
+        }
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:08 GMT
+Connection
+close
+Response Body
+{&quot;error&quot;:&quot;Mật khẩu mới phải từ 8 ký tự, có chữ hoa và chữ số.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 400
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1060 - [TC_UC03_37] New password thiếu chữ hoa
+Request Information
+Request Method:
+PATCH
+Request URL:
+http://localhost:8080/api/v1/users/me/password
+Response Information
+Response Code:
+400 - Bad Request
+Mean time per request:
+62ms
+Mean size per request:
+84B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+70
+Request Body
+{
+          &quot;currentPassword&quot;: &quot;[ĐÃ CHE]&quot;,
+          &quot;newPassword&quot;: &quot;[ĐÃ CHE]&quot;
+        }
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:08 GMT
+Connection
+close
+Response Body
+{&quot;error&quot;:&quot;Mật khẩu mới phải từ 8 ký tự, có chữ hoa và chữ số.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 400
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1061 - [TC_UC03_38] New password thiếu chữ số
+Request Information
+Request Method:
+PATCH
+Request URL:
+http://localhost:8080/api/v1/users/me/password
+Response Information
+Response Code:
+400 - Bad Request
+Mean time per request:
+62ms
+Mean size per request:
+84B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+72
+Request Body
+{
+          &quot;currentPassword&quot;: &quot;[ĐÃ CHE]&quot;,
+          &quot;newPassword&quot;: &quot;[ĐÃ CHE]&quot;
+        }
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:09 GMT
+Connection
+close
+Response Body
+{&quot;error&quot;:&quot;Mật khẩu mới phải từ 8 ký tự, có chữ hoa và chữ số.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 400
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1049 - [TC_UC03_26] Đổi mật khẩu với current password đúng
+Request Description
+SEQUENTIAL: phải chạy trước 1050 và 1051. Không phục hồi mật khẩu ở đây vì 1050/1051 cần mật khẩu mới đang có hiệu lực.
+Request Information
+Request Method:
+PATCH
+Request URL:
+http://localhost:8080/api/v1/users/me/password
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+121ms
+Mean size per request:
+47B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+72
+Request Body
+{
+          &quot;currentPassword&quot;: &quot;[ĐÃ CHE]&quot;,
+          &quot;newPassword&quot;: &quot;[ĐÃ CHE]&quot;
+        }
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:09 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Đổi mật khẩu thành công.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 200
+2
+0
+0
+Response message includes expected text
+2
+0
+0
+Total
+4
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1050 - [TC_UC03_27] Login bằng password mới
+Request Description
+SEQUENTIAL: phải chạy ngay sau 1049 (mật khẩu đã đổi thành NewPassword1).
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/auth/login
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+62ms
+Mean size per request:
+404B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+71
+Request Body
+{
+          &quot;email&quot;: &quot;[EMAIL ĐÃ CHE]&quot;,
+          &quot;password&quot;: &quot;[ĐÃ CHE]&quot;
+        }
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:09 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Đăng nhập thành công.&quot;,&quot;accessToken&quot;:&quot;[ĐÃ CHE]&quot;,&quot;refreshToken&quot;:&quot;[ĐÃ CHE]&quot;,&quot;user&quot;:{&quot;id&quot;:11,&quot;fullName&quot;:&quot;Trần Anh Thắng&quot;,&quot;email&quot;:&quot;[EMAIL ĐÃ CHE]&quot;,&quot;role&quot;:&quot;TEACHER&quot;}}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 200
+1
+0
+0
+Response contains accessToken and refreshToken
+1
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1051 - [TC_UC03_28] Password cũ bị từ chối
+Request Information
+Request Method:
+PATCH
+Request URL:
+http://localhost:8080/api/v1/users/me/password
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+123ms
+Mean size per request:
+47B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+63
+Request Body
+{&quot;currentPassword&quot;:&quot;[ĐÃ CHE]&quot;,&quot;newPassword&quot;:&quot;[ĐÃ CHE]&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:09 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Đổi mật khẩu thành công.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 401
+3
+0
+0
+Response does not contain accessToken
+3
+0
+0
+Total
+6
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1052 - [TC_UC03_29] Password mới đúng giới hạn tối thiểu
+Request Information
+Request Method:
+PATCH
+Request URL:
+http://localhost:8080/api/v1/users/me/password
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+120ms
+Mean size per request:
+47B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+59
+Request Body
+{&quot;currentPassword&quot;:&quot;[ĐÃ CHE]&quot;,&quot;newPassword&quot;:&quot;[ĐÃ CHE]&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:10 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Đổi mật khẩu thành công.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 200
+4
+0
+0
+Total
+4
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1062 - [TC_UC03_39] Đổi password không có token
+Request Information
+Request Method:
+PATCH
+Request URL:
+http://localhost:8080/api/v1/users/me/password
+Response Information
+Response Code:
+401 - Unauthorized
+Mean time per request:
+2ms
+Mean size per request:
+77B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+72
+Request Body
+{
+          &quot;currentPassword&quot;: &quot;[ĐÃ CHE]&quot;,
+          &quot;newPassword&quot;: &quot;[ĐÃ CHE]&quot;
+        }
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json;charset=UTF-8
+Content-Length
+77
+Date
+Thu, 24 Sep 2026 14:36:10 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;error&quot;:&quot;Chưa đăng nhập hoặc phiên đăng nhập đã hết hạn.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 401
+1
+0
+0
+Total
+1
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1063 - [TC_UC03_40] Đổi password với token sai
+Request Information
+Request Method:
+PATCH
+Request URL:
+http://localhost:8080/api/v1/users/me/password
+Response Information
+Response Code:
+401 - Unauthorized
+Mean time per request:
+2ms
+Mean size per request:
+77B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+72
+Request Body
+{
+          &quot;currentPassword&quot;: &quot;[ĐÃ CHE]&quot;,
+          &quot;newPassword&quot;: &quot;[ĐÃ CHE]&quot;
+        }
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json;charset=UTF-8
+Content-Length
+77
+Date
+Thu, 24 Sep 2026 14:36:10 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;error&quot;:&quot;Chưa đăng nhập hoặc phiên đăng nhập đã hết hạn.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is 401
+1
+0
+0
+Total
+1
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1064 - [TC_UC03_41] User LOCKED không đổi password
+Request Description
+ADAPTED: tương tự 1030 - xác nhận tài khoản LOCKED bị từ chối tại bước đăng nhập (seed data không cho phép mô phỏng &#x27;token cấp trước khi khóa&#x27;).
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/auth/login
+Response Information
+Response Code:
+403 - Forbidden
+Mean time per request:
+62ms
+Mean size per request:
+41B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+71
+Request Body
+{
+          &quot;email&quot;: &quot;[EMAIL ĐÃ CHE]&quot;,
+          &quot;password&quot;: &quot;[ĐÃ CHE]&quot;
+        }
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:10 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;error&quot;:&quot;Tài khoản đã bị khoá.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Status code is one of [401, 403]
+1
+0
+0
+Response does not contain accessToken
+1
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+04 - BLOCKED (chờ backend - BE-14) - 2 Requests in the folder
+Iteration: 1 - QaseID=1047 - [TC_UC03_24] Upload avatar file đúng định dạng
+2 Skipped Tests
+Request Description
+BLOCKED: Endpoint multipart upload avatar chưa được backend triển khai (BE-14).
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/users/me/avatar
+Response Information
+Response Code:
+500 - Internal Server Error
+Mean time per request:
+4ms
+Mean size per request:
+29B
+Test Pass Percentage
+0 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+0
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:10 GMT
+Connection
+close
+Response Body
+{&quot;error&quot;:&quot;Lỗi máy chủ.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+BE-14: Chưa có endpoint upload multipart avatar - test tạm dừng, chờ backend triển khai.
+0
+0
+2
+Total
+0
+0
+2
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - QaseID=1048 - [TC_UC03_25] Upload avatar file sai định dạng
+2 Skipped Tests
+Request Description
+BLOCKED: Endpoint multipart upload avatar chưa được backend triển khai (BE-14).
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/users/me/avatar
+Response Information
+Response Code:
+500 - Internal Server Error
+Mean time per request:
+4ms
+Mean size per request:
+29B
+Test Pass Percentage
+0 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+0
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Thu, 24 Sep 2026 14:36:10 GMT
+Connection
+close
+Response Body
+{&quot;error&quot;:&quot;Lỗi máy chủ.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+BE-14: Chưa có endpoint upload/validation format cho avatar - test tạm dừng, chờ backend triển khai.
+0
+0
+2
+Total
+0
+0
+2
+Test Failure
+Test Name
+Assertion Error</pre></body></html>

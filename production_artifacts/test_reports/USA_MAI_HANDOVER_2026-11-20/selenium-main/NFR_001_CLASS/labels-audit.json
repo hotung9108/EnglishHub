@@ -1,0 +1,20 @@
+{
+  "class": [
+    {
+      "label": "Sĩ số tối đa",
+      "nativeRequiredFeedback": false,
+      "placeholder": "",
+      "required": false,
+      "type": "number",
+      "visible": true
+    },
+    {
+      "label": "Ghi chú lớp học",
+      "nativeRequiredFeedback": false,
+      "placeholder": "Mục tiêu khóa học, tài liệu hoặc thông tin bổ sung...",
+      "required": false,
+      "type": "textarea",
+      "visible": true
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.grading.infrastructure.service.AutoGradingServiceTest" tests="18" skipped="0" failures="0" errors="0" timestamp="2026-11-20T15:24:57.782Z" hostname="TUS" time="0.586">
+  <properties/>
+  <testcase name="locksTheGradingRowAndSkipsAnAlreadyGradedModule()" classname="com.english_hub.core.modules.grading.infrastructure.service.AutoGradingServiceTest" time="0.509"/>
+  <testcase name="skipsAnAiGradedResultAfterLockingWithoutWritingAnything()" classname="com.english_hub.core.modules.grading.infrastructure.service.AutoGradingServiceTest" time="0.003"/>
+  <testcase name="skipsAModuleThatTheTeacherGrades()" classname="com.english_hub.core.modules.grading.infrastructure.service.AutoGradingServiceTest" time="0.004"/>
+  <testcase name="skipsAModuleThatIsNotSubmittedYet()" classname="com.english_hub.core.modules.grading.infrastructure.service.AutoGradingServiceTest" time="0.007"/>
+  <testcase name="writesTheModuleMaxScoreAsTheSnapshot()" classname="com.english_hub.core.modules.grading.infrastructure.service.AutoGradingServiceTest" time="0.006"/>
+  <testcase name="gradesRewriteModulesTheSameWayAsQuizModules()" classname="com.english_hub.core.modules.grading.infrastructure.service.AutoGradingServiceTest" time="0.003"/>
+  <testcase name="completesAnEmptyModuleWithZeroAndNoAnswerOutcomes()" classname="com.english_hub.core.modules.grading.infrastructure.service.AutoGradingServiceTest" time="0.005"/>
+  <testcase name="ignoresAnAnswerWhoseQuestionDoesNotBelongToTheModule()" classname="com.english_hub.core.modules.grading.infrastructure.service.AutoGradingServiceTest" time="0.007"/>
+  <testcase name="skipsWhenTheGradingContextIsMissing()" classname="com.english_hub.core.modules.grading.infrastructure.service.AutoGradingServiceTest" time="0.003"/>
+  <testcase name="null max score is rejected, has answer: false" classname="com.english_hub.core.modules.grading.infrastructure.service.AutoGradingServiceTest" time="0.004"/>
+  <testcase name="null max score is rejected, has answer: true" classname="com.english_hub.core.modules.grading.infrastructure.service.AutoGradingServiceTest" time="0.004"/>
+  <testcase name="skipsListeningRewriteBecauseItIsNotASupportedPair()" classname="com.english_hub.core.modules.grading.infrastructure.service.AutoGradingServiceTest" time="0.005"/>
+  <testcase name="skipsADuplicateEventAfterTheFirstEventCompletesGrading()" classname="com.english_hub.core.modules.grading.infrastructure.service.AutoGradingServiceTest" time="0.003"/>
+  <testcase name="skipsAPreviouslyFailedGradingInsteadOfRetryingIt()" classname="com.english_hub.core.modules.grading.infrastructure.service.AutoGradingServiceTest" time="0.005"/>
+  <testcase name="failsLoudlyWhenTheGradingRowIsMissingBecauseTheLockMustNotBeOptional()" classname="com.english_hub.core.modules.grading.infrastructure.service.AutoGradingServiceTest" time="0.002"/>
+  <testcase name="scoresACorrectAnswerAndMarksTheModuleGraded()" classname="com.english_hub.core.modules.grading.infrastructure.service.AutoGradingServiceTest" time="0.003"/>
+  <testcase name="doesNotLetOneDuplicateAnswerForAQuestionDoubleCount()" classname="com.english_hub.core.modules.grading.infrastructure.service.AutoGradingServiceTest" time="0.002"/>
+  <testcase name="writesZeroWhenTheStudentAnsweredNothing()" classname="com.english_hub.core.modules.grading.infrastructure.service.AutoGradingServiceTest" time="0.004"/>
+  <system-out><![CDATA[2026-11-20T22:24:58.291+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.s.AutoGradingServiceImpl     : Skipped auto grading of submission module 14: grading is already COMPLETED.
+2026-11-20T22:24:58.295+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.s.AutoGradingServiceImpl     : Skipped auto grading of submission module 14: grading is already AI_GRADED.
+2026-11-20T22:24:58.299+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.s.AutoGradingServiceImpl     : Skipped auto grading of submission module 14: skill WRITING with task type ESSAY is teacher graded.
+2026-11-20T22:24:58.306+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.s.AutoGradingServiceImpl     : Skipped auto grading of submission module 14: skill READING with task type QUIZ is teacher graded.
+2026-11-20T22:24:58.312+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.s.AutoGradingServiceImpl     : Auto graded submission module 14 with score 7.50 out of max score 7.50.
+2026-11-20T22:24:58.316+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.s.AutoGradingServiceImpl     : Auto graded submission module 14 with score 1.00 out of max score 10.00.
+2026-11-20T22:24:58.320+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.s.AutoGradingServiceImpl     : Auto graded submission module 14 with score 0 out of max score 10.00.
+2026-11-20T22:24:58.326+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.s.AutoGradingServiceImpl     : Auto graded submission module 14 with score 0 out of max score 10.00.
+2026-11-20T22:24:58.330+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.s.AutoGradingServiceImpl     : Skipped auto grading of submission module 14: no grading context.
+2026-11-20T22:24:58.347+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.s.AutoGradingServiceImpl     : Skipped auto grading of submission module 14: skill LISTENING with task type REWRITE is teacher graded.
+2026-11-20T22:24:58.349+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.s.AutoGradingServiceImpl     : Auto graded submission module 14 with score 0 out of max score 10.00.
+2026-11-20T22:24:58.350+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.s.AutoGradingServiceImpl     : Skipped auto grading of submission module 14: grading is already COMPLETED.
+2026-11-20T22:24:58.355+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.s.AutoGradingServiceImpl     : Skipped auto grading of submission module 14: grading is already FAILED.
+2026-11-20T22:24:58.362+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.s.AutoGradingServiceImpl     : Auto graded submission module 14 with score 1.00 out of max score 10.00.
+2026-11-20T22:24:58.364+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.s.AutoGradingServiceImpl     : Auto graded submission module 14 with score 1.00 out of max score 10.00.
+2026-11-20T22:24:58.367+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.s.AutoGradingServiceImpl     : Auto graded submission module 14 with score 0 out of max score 10.00.
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

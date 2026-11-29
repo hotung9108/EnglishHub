@@ -1,0 +1,10 @@
+{
+  "updatedAt": "2026-11-20T22:30:35.423827+07:00",
+  "refs": {
+    "HEAD": "ec5f9caed7c86cdba93fd2f7e8e31c2ebace2e3a",
+    "origin/develop": "c959bdc9bfefd08823098d90227f073c2acbbd2e",
+    "origin/staging": "8252cd6f5f5e85c1847d21a3cc6c4e66200eb33c"
+  },
+  "totalMatches": 0,
+  "rules": []
+}

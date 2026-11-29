@@ -1,0 +1,249 @@
+{
+  "controls": [
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Quay lại Thư viện bài tập",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Quản lý bài nộp",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Chỉnh sửa bài tập",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Đóng bài tập",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Mở trang Quản lý chấm & Bảng điểm",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Hủy",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Đóng bài tập",
+      "title": ""
+    }
+  ],
+  "fields": [],
+  "network": [
+    {
+      "at": "2026-11-16T13:24:32.792Z",
+      "durationMs": 126,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel179483540013330fc1c-teacher-2c16a6b4db@example.invalid",
+        "fullName": "Selenium teacher ccbgagbedb",
+        "id": 1423,
+        "role": "TEACHER",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:24:33.277Z",
+      "durationMs": 176,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "id": 158,
+            "name": "SEL179483540013330fc1c-Main-db7f2d",
+            "status": "ACTIVE",
+            "teacherId": 1423
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:24:33.353Z",
+      "durationMs": 253,
+      "method": "GET",
+      "path": "/api/v1/assignments/493",
+      "query": "",
+      "response": {
+        "id": 493,
+        "maxSubmissions": 2,
+        "modules": [
+          {
+            "id": 522,
+            "skill": "WRITING"
+          }
+        ],
+        "status": "PUBLISHED",
+        "title": "SEL179483540013330fc1c-WRITING-5de3c7ecf0"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:24:33.362Z",
+      "durationMs": 261,
+      "method": "GET",
+      "path": "/api/v1/assignments/493/modules",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "id": 522,
+            "maxScore": 10,
+            "orderIndex": 1,
+            "skill": "WRITING"
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:24:33.368Z",
+      "durationMs": 267,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?assignmentId=493&page=1&limit=100",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:24:33.571Z",
+      "durationMs": 203,
+      "method": "GET",
+      "path": "/api/v1/classes/158/assignments",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-11-23T13:24:00Z",
+            "id": 493,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL179483540013330fc1c-WRITING-5de3c7ecf0"
+          },
+          {
+            "closeAt": "2026-11-23T13:24:12.197Z",
+            "id": 492,
+            "skills": [
+              "READING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL179483540013330fc1c-READING-ff09fde6e1"
+          },
+          {
+            "closeAt": "2026-11-23T13:23:59.676Z",
+            "id": 491,
+            "skills": [
+              "READING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL179483540013330fc1c-READING-c20c1d9258"
+          },
+          {
+            "closeAt": "2026-11-23T13:23:31Z",
+            "id": 490,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL179483540013330fc1c-WRITING-07fdeb0fc4"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 4
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:24:33.632Z",
+      "durationMs": 264,
+      "method": "GET",
+      "path": "/api/v1/modules/522",
+      "query": "",
+      "response": {
+        "aiInstruction": null,
+        "id": 522,
+        "instructions": "SRS WRITING: describe daily practice in English.",
+        "maxScore": 10,
+        "orderIndex": 1,
+        "skill": "WRITING",
+        "sourceAudioDownloadUrl": "[REDACTED]",
+        "sourceAudioDurationSeconds": null,
+        "sourceAudioMimeType": null,
+        "sourceAudioStorageKey": null,
+        "sourceAudioUploadStatus": null,
+        "taskType": "ESSAY"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:24:33.903Z",
+      "durationMs": 271,
+      "method": "GET",
+      "path": "/api/v1/classes/158/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student eeidjcbefe",
+            "memberId": 512,
+            "studentCode": null,
+            "studentId": 1424
+          },
+          {
+            "fullName": "Selenium other agjbeifaca",
+            "memberId": 513,
+            "studentCode": null,
+            "studentId": 1426
+          }
+        ]
+      },
+      "status": 200
+    }
+  ],
+  "text": "EnglishHub\nGiáo viên\nTỔNG QUAN\nTổng quan\nGIẢNG DẠY\nLớp học của tôi\nQuản lý bài tập\nKẾT QUẢ & TIẾN ĐỘ\nTiến độ học tập lớp\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSC\nSelenium teacher ccbgagbedb\nGiáo viên\nQuay lại Thư viện bài tập\nSEL179483540013330fc1c-WRITING-5de3c7ecf0\nĐang mở (Open)\nLớp: SEL179483540013330fc1c-Main-db7f2d\n•\nHạn nộp: 20:24 23/11/2026\n•\nWriting Task\nQuản lý bài nộp\nChỉnh sửa bài tập\nĐóng bài tập\nKỹ năng đánh giá\nWriting\nSố câu hỏi / Phần thi\n1 bài tự luận\nThời hạn nộp bài\n20:24\n23/11/2026\nTiến độ nộp bài\n0/2\nNội dung đề bài\nSRS WRITING: describe daily practice in English.\nQuản lý bài nộp & Chấm điểm học viên\n\nLớp hiện có 0/2 học sinh đã nộp bài (0 bài đang chờ chấm điểm).\n\nMở trang Quản lý chấm & Bảng điểm\nĐóng bài tập\n\nBạn có chắc chắn muốn đóng bài tập này không? Học viên sẽ không thể nộp bài sau khi đóng.\n\nHủy\nĐóng bài tập",
+  "url": "https://staging.hotung9108.me/teacher/assignments/493"
+}

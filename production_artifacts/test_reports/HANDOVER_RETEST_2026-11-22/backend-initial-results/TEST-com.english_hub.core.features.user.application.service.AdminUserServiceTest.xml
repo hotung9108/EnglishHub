@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.features.user.application.service.AdminUserServiceTest" tests="47" skipped="0" failures="0" errors="0" timestamp="2026-11-22T10:41:13.323Z" hostname="TUS" time="0.692">
+  <properties/>
+  <testcase name="locksAnAccountAndRevokesItsRefreshTokens()" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.045"/>
+  <testcase name="[1] phone = &quot;11111111111111111111&quot;, expected = &quot;11111111111111111111&quot;" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.023"/>
+  <testcase name="[2] phone = &quot; 11111111111111111111 &quot;, expected = &quot;11111111111111111111&quot;" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.008"/>
+  <testcase name="[3] phone = &quot;&quot;, expected = null" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.01"/>
+  <testcase name="[4] phone = &quot;   &quot;, expected = null" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.009"/>
+  <testcase name="refusesDuplicateEmailWhenCreatingAnAdminAccount()" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.01"/>
+  <testcase name="updatesStudentBaseAndProfileFieldsForAnAdmin()" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.018"/>
+  <testcase name="rejectsAnUpdateForAMissingUser()" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.006"/>
+  <testcase name="rejectsAnAdminUpdateWithoutAnyField()" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.009"/>
+  <testcase name="listsAllRolesWhenRoleFilterIsBlank()" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.023"/>
+  <testcase name="adminCanCreateAStudentAccountAndItsProfileData()" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.02"/>
+  <testcase name="deleteDoesNotPublishWhenCallerIsForbidden()" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.006"/>
+  <testcase name="returnsForbiddenWhenTheAdminBoundaryRejectsTheCaller()" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.004"/>
+  <testcase name="convertsAConcurrentDuplicateEmailIntoAConflict()" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.009"/>
+  <testcase name="[1] role = &quot;ADMIN&quot;" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.011"/>
+  <testcase name="[2] role = &quot; admin &quot;" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.008"/>
+  <testcase name="updatesTeacherProfileFieldsForAnAdmin()" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.005"/>
+  <testcase name="&quot;missing full name&quot;" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.01"/>
+  <testcase name="&quot;missing email&quot;" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.005"/>
+  <testcase name="&quot;missing password&quot;" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.004"/>
+  <testcase name="&quot;missing role&quot;" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.004"/>
+  <testcase name="&quot;invalid email&quot;" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.005"/>
+  <testcase name="&quot;password too short&quot;" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.006"/>
+  <testcase name="&quot;password without uppercase&quot;" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.006"/>
+  <testcase name="&quot;password without digit&quot;" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.005"/>
+  <testcase name="&quot;full name with digit&quot;" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.005"/>
+  <testcase name="&quot;full name with invalid character&quot;" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.005"/>
+  <testcase name="unlocksAnAccountWithoutRevokingRefreshTokens()" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.006"/>
+  <testcase name="[1] page = &quot;0&quot;, limit = &quot;20&quot;" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.087"/>
+  <testcase name="[2] page = &quot;-1&quot;, limit = &quot;20&quot;" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.007"/>
+  <testcase name="[3] page = &quot;1&quot;, limit = &quot;0&quot;" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.01"/>
+  <testcase name="[4] page = &quot;1&quot;, limit = &quot;-1&quot;" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.005"/>
+  <testcase name="[5] page = &quot;1&quot;, limit = &quot;101&quot;" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.006"/>
+  <testcase name="rejectsCreateUserWithInvalidFullName()" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.011"/>
+  <testcase name="softDeletesAnExistingUser()" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.013"/>
+  <testcase name="nullPhoneKeepsAnExistingPhoneWhileUpdatingAnotherField()" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.009"/>
+  <testcase name="adminCanListUsersWithRoleAndPaginationFilters()" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.013"/>
+  <testcase name="rejectsUnknownRoleFilter()" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.007"/>
+  <testcase name="refusesUnknownRoleWhenCreatingAnAccount()" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.008"/>
+  <testcase name="[1] phone = &quot;123456789012345678901&quot;" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.011"/>
+  <testcase name="[2] phone = &quot; 123456789012345678901 &quot;" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.008"/>
+  <testcase name="deleteDoesNotPublishWhenPersistenceFails()" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.012"/>
+  <testcase name="deleteDoesNotPublishWhenTargetIsMissing()" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.007"/>
+  <testcase name="refusesDuplicateEmailBeforeCreatingAnAccount()" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.006"/>
+  <testcase name="refusesInvalidEmailOrPasswordWhenCreatingAnAccount()" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.005"/>
+  <testcase name="rejectsUnknownAccountStatus()" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.004"/>
+  <testcase name="adminCanCreateATeacherAccountWithNormalizedValues()" classname="com.english_hub.core.features.user.application.service.AdminUserServiceTest" time="0.008"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

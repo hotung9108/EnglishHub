@@ -1,0 +1,52 @@
+{
+  "key": "locked-login",
+  "caseIds": [
+    "LOGIN_004"
+  ],
+  "records": [
+    {
+      "id": "locked-login",
+      "caseIds": [
+        "LOGIN_004"
+      ],
+      "startedAt": "2026-11-16T13:18:26.118Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\locked-login",
+      "steps": [],
+      "status": "OBSERVED",
+      "actual": {
+        "locked": {
+          "email": "sel179483509561254d3c6-locked-14a08a3285@example.invalid",
+          "fullName": "Selenium locked beaaiadcif",
+          "id": 1259,
+          "role": "STUDENT",
+          "status": "LOCKED"
+        },
+        "url": "https://staging.hotung9108.me/login",
+        "visible": "Tiếng Việt\nEnglishHub\nĐăng nhập vào tài khoản của bạn\nTài khoản hoặc mật khẩu không chính xác.\nEmail\nMật khẩu\nQuên mật khẩu?\nGhi nhớ đăng nhập\nĐăng nhập\n© 2026 EnglishHub"
+      },
+      "events": [
+        {
+          "role": "admin",
+          "method": "GET",
+          "path": "/admin/users/1259",
+          "status": 200,
+          "response": {
+            "email": "sel179483509561254d3c6-locked-14a08a3285@example.invalid",
+            "fullName": "Selenium locked beaaiadcif",
+            "id": 1259,
+            "role": "STUDENT",
+            "status": "LOCKED"
+          },
+          "durationMs": 287,
+          "at": "2026-11-16T13:18:27.507Z"
+        }
+      ],
+      "finishedAt": "2026-11-16T13:18:27.621Z"
+    }
+  ],
+  "sourcePdfSha256": "959de04b0ccdfbe89e946c1909dea8d5bab0ee5e346464dd2ec193de2a98b7ff",
+  "pdfPages": [
+    19
+  ],
+  "approvedClarificationsSha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c"
+}

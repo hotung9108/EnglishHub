@@ -1,0 +1,213 @@
+{
+  "id": "agreed-profile-validation",
+  "bugs": [
+    "BUG-03"
+  ],
+  "startedAt": "2026-11-16T13:19:14.552Z",
+  "steps": [
+    "Dùng tài khoản Admin fixture riêng mở Hồ sơ cá nhân.",
+    "Nhập tên dài1,2,50,51 ký tự, lưu và đọc API; đối chiếu giới hạn2–50.",
+    "Đổi mật khẩu:7 ký tự, thiếu chữ hoa, thiếu số, hợp lệ8 ký tự; đối chiếu đăng nhập bằng mật khẩu mới/cũ."
+  ],
+  "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-manual\\agreed-profile-validation",
+  "status": "NOT_REPRODUCED",
+  "url": "https://staging.hotung9108.me/admin/profile?tab=security",
+  "actual": {
+    "userId": 1175,
+    "names": [
+      {
+        "inputLength": 1,
+        "savedLength": 27,
+        "validity": {
+          "maxLength": -1,
+          "message": "",
+          "minLength": -1,
+          "valid": true
+        }
+      },
+      {
+        "inputLength": 2,
+        "savedLength": 2,
+        "validity": {
+          "maxLength": -1,
+          "message": "",
+          "minLength": -1,
+          "valid": true
+        }
+      },
+      {
+        "inputLength": 50,
+        "savedLength": 50,
+        "validity": {
+          "maxLength": -1,
+          "message": "",
+          "minLength": -1,
+          "valid": true
+        }
+      },
+      {
+        "inputLength": 51,
+        "savedLength": 50,
+        "validity": {
+          "maxLength": -1,
+          "message": "",
+          "minLength": -1,
+          "valid": true
+        }
+      }
+    ],
+    "policyChecks": [
+      {
+        "label": "short7",
+        "expectedAccepted": false,
+        "newCredentialStatus": 401
+      },
+      {
+        "label": "no-uppercase",
+        "expectedAccepted": false,
+        "newCredentialStatus": 401
+      },
+      {
+        "label": "no-digit",
+        "expectedAccepted": false,
+        "newCredentialStatus": 401
+      },
+      {
+        "label": "valid8",
+        "expectedAccepted": true,
+        "newCredentialStatus": 200
+      }
+    ]
+  },
+  "conclusion": "Kiểm bổ sung trực tiếp UI hồ sơ cá nhân theo file đã chốt; phân biệt với API Admin sửa hồ sơ. Mỗi đổi mật khẩu được kiểm bằng đăng nhập thật.",
+  "apiEvents": [
+    {
+      "role": "profile",
+      "method": "GET",
+      "path": "/users/me",
+      "status": 200,
+      "response": {
+        "email": "sel17948349003523fbb03-profile-21eb53734a@example.invalid",
+        "fullName": "Selenium profile cbebfdhdea",
+        "id": 1175,
+        "role": "ADMIN",
+        "status": "ACTIVE"
+      },
+      "durationMs": 226,
+      "at": "2026-11-16T13:19:19.876Z"
+    },
+    {
+      "role": "profile",
+      "method": "GET",
+      "path": "/users/me",
+      "status": 200,
+      "response": {
+        "email": "sel17948349003523fbb03-profile-21eb53734a@example.invalid",
+        "fullName": "An",
+        "id": 1175,
+        "role": "ADMIN",
+        "status": "ACTIVE"
+      },
+      "durationMs": 61,
+      "at": "2026-11-16T13:19:21.049Z"
+    },
+    {
+      "role": "profile",
+      "method": "GET",
+      "path": "/users/me",
+      "status": 200,
+      "response": {
+        "email": "sel17948349003523fbb03-profile-21eb53734a@example.invalid",
+        "fullName": "Annnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+        "id": 1175,
+        "role": "ADMIN",
+        "status": "ACTIVE"
+      },
+      "durationMs": 206,
+      "at": "2026-11-16T13:19:22.392Z"
+    },
+    {
+      "role": "profile",
+      "method": "GET",
+      "path": "/users/me",
+      "status": 200,
+      "response": {
+        "email": "sel17948349003523fbb03-profile-21eb53734a@example.invalid",
+        "fullName": "Annnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+        "id": 1175,
+        "role": "ADMIN",
+        "status": "ACTIVE"
+      },
+      "durationMs": 135,
+      "at": "2026-11-16T13:19:23.645Z"
+    },
+    {
+      "role": null,
+      "method": "POST",
+      "path": "/auth/login",
+      "request": {
+        "email": "sel17948349003523fbb03-profile-21eb53734a@example.invalid",
+        "password": "[REDACTED]"
+      },
+      "status": 401,
+      "response": {
+        "error": "Email hoặc mật khẩu không chính xác."
+      },
+      "durationMs": 336,
+      "at": "2026-11-16T13:19:26.778Z"
+    },
+    {
+      "role": null,
+      "method": "POST",
+      "path": "/auth/login",
+      "request": {
+        "email": "sel17948349003523fbb03-profile-21eb53734a@example.invalid",
+        "password": "[REDACTED]"
+      },
+      "status": 401,
+      "response": {
+        "error": "Email hoặc mật khẩu không chính xác."
+      },
+      "durationMs": 293,
+      "at": "2026-11-16T13:19:29.836Z"
+    },
+    {
+      "role": null,
+      "method": "POST",
+      "path": "/auth/login",
+      "request": {
+        "email": "sel17948349003523fbb03-profile-21eb53734a@example.invalid",
+        "password": "[REDACTED]"
+      },
+      "status": 401,
+      "response": {
+        "error": "Email hoặc mật khẩu không chính xác."
+      },
+      "durationMs": 289,
+      "at": "2026-11-16T13:19:33.122Z"
+    },
+    {
+      "role": null,
+      "method": "POST",
+      "path": "/auth/login",
+      "request": {
+        "email": "sel17948349003523fbb03-profile-21eb53734a@example.invalid",
+        "password": "[REDACTED]"
+      },
+      "status": 200,
+      "response": {
+        "message": "Đăng nhập thành công.",
+        "accessToken": "[REDACTED]",
+        "refreshToken": "[REDACTED]",
+        "user": {
+          "id": 1175,
+          "fullName": "Annnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+          "email": "sel17948349003523fbb03-profile-21eb53734a@example.invalid",
+          "role": "ADMIN"
+        }
+      },
+      "durationMs": 436,
+      "at": "2026-11-16T13:19:36.428Z"
+    }
+  ]
+}

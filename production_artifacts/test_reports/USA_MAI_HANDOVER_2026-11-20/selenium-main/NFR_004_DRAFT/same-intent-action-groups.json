@@ -1,0 +1,24 @@
+{
+  "draft": [
+    {
+      "screen": "assignment",
+      "labels": [
+        "Lưu bản nháp"
+      ]
+    },
+    {
+      "screen": "grading",
+      "labels": [
+        "Lưu bản nháp nhận xét"
+      ]
+    }
+  ],
+  "cancel": [
+    {
+      "screen": "assignment",
+      "labels": [
+        "Hủy bỏ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "startedAt": "2026-11-27T15:26:19.091Z",
+  "baseUrl": "https://staging.hotung9108.me",
+  "results": [
+    {
+      "group": "TESTING-FE-101-DIAG",
+      "id": "fe101-soft-delete-diagnostic",
+      "startedAt": "2026-11-27T15:26:29.242Z",
+      "observed": {
+        "beforeTimelineCount": 1,
+        "beforeHasItem": true,
+        "afterTeacherTimelineCount": 0,
+        "afterTeacherHasItem": false,
+        "afterStudentHasItem": false
+      },
+      "status": "PASSED",
+      "finishedAt": "2026-11-27T15:26:35.836Z"
+    },
+    {
+      "group": "TESTING-FE-97",
+      "id": "fe97-multimodule-separate-submit",
+      "startedAt": "2026-11-27T15:26:35.837Z",
+      "status": "FAILED",
+      "reason": "POST /classes/697/assignments: HTTP 400 {\"error\":\"Dữ liệu thời gian hoặc số lần nộp không hợp lệ.\"}",
+      "finishedAt": "2026-11-27T15:26:35.971Z"
+    },
+    {
+      "group": "TESTING-BE-91",
+      "id": "be91-password-reuse-and-score-1000",
+      "startedAt": "2026-11-27T15:26:35.973Z",
+      "status": "FAILED",
+      "reason": "Same password expected 400/422, got 403: {\"error\":\"Bạn không có quyền thực hiện thao tác này.\"}",
+      "finishedAt": "2026-11-27T15:26:38.914Z"
+    },
+    {
+      "group": "TESTING-FE-102-REJECT",
+      "id": "fe102-writing-lt20-rejected",
+      "startedAt": "2026-11-27T15:26:38.915Z",
+      "observed": {
+        "rejected": true,
+        "snippet": "(Tối thiểu hệ thống: 20 từ)"
+      },
+      "status": "PASSED",
+      "finishedAt": "2026-11-27T15:26:49.704Z"
+    },
+    {
+      "group": "TESTING-FE-103-OPTIONA",
+      "id": "fe103-reading-option-a-apple",
+      "startedAt": "2026-11-27T15:26:49.705Z",
+      "observed": {
+        "inputCount": 0,
+        "note": "Checked create page"
+      },
+      "status": "PASSED",
+      "finishedAt": "2026-11-27T15:27:13.275Z"
+    },
+    {
+      "group": "QASE-DEFECTS",
+      "id": "defects-3-4-5-24-25-and-438",
+      "startedAt": "2026-11-27T15:27:13.276Z",
+      "status": "FAILED",
+      "reason": "Expected values to be strictly equal:\n+ actual - expected\n\n+ undefined\n- 'Trimmed QA Name'\n",
+      "finishedAt": "2026-11-27T15:27:14.713Z"
+    }
+  ],
+  "cleanupErrors": [],
+  "finishedAt": "2026-11-27T15:27:28.722Z"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "teacher-csv-export",
+  "bugs": [
+    "BUG-18"
+  ],
+  "startedAt": "2026-11-16T13:17:49.354Z",
+  "steps": [
+    "Giáo viên chủ lớp mở tiến độ/bảng điểm lớp fixture.",
+    "Bấm Xuất CSV, đợi file trong thư mục tải xuống riêng tối đa30 giây.",
+    "Đọc bytes BOM/header và đối chiếu tên học viên fixture trong file."
+  ],
+  "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-manual\\teacher-csv-export",
+  "status": "NOT_REPRODUCED",
+  "actual": {
+    "files": [
+      "Bang_Diem_SEL17948349003523fbb03-Main-8d80cf.csv"
+    ],
+    "bytes": 244,
+    "utf8Bom": true,
+    "header": "﻿Mã học viên,Họ và tên,Bài nộp,Writing,Speaking,Reading,Listening,Điểm trung bình,Trạng thái",
+    "containsStudent": true
+  },
+  "conclusion": "Đã tải CSV thật, ghi BOM/header và đối chiếu fixture. Không tự suy ra nút xuất ở mọi màn đều hoạt động.",
+  "url": "https://staging.hotung9108.me/teacher/classes/150",
+  "apiEvents": []
+}

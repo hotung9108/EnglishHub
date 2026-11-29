@@ -1,0 +1,171 @@
+﻿Case,Kết quả ghi nhận gần nhất(R2/R3 khác lượt),Phạm vi R4,Kết luận R4,Không phải lượt chạy170 mới
+LOGIN_001,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGIN_002,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGIN_003,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGIN_004,FAILED,Rà FAIL độc lập,Lỗi xác nhận,TRUE
+LOGIN_005,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGIN_006,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGIN_007,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGIN_008,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGIN_009,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGIN_010,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGIN_011,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGIN_012,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGIN_013,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGIN_014,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGIN_015,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGIN_016,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGIN_017,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGIN_018,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGIN_019,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGIN_020,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGIN_021,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGIN_022,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGIN_023,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGIN_024,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGIN_025,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGOUT_001,FAILED,Rà FAIL độc lập,FAIL do test,TRUE
+LOGOUT_002,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGOUT_003,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGOUT_004,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+LOGOUT_005,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+PROF_001,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+PROF_002,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+PROF_003,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+PROF_004,BLOCKED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+PROF_005,FAILED,Rà FAIL độc lập,Lỗi xác nhận,TRUE
+PROF_006,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+PROF_007,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+PROF_008,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+PROF_009,BLOCKED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+PROF_010,BLOCKED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+PROF_011,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+PROF_012,BLOCKED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+USER_001,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+USER_002,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+USER_003,FAILED,Rà FAIL độc lập,FAIL do test,TRUE
+USER_004,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+USER_005,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+USER_006,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+USER_007,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+USER_008,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+USER_009,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+USER_010,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+USER_011,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+USER_012,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+USER_013,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+RBAC_001,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+RBAC_002,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+RBAC_003,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+RBAC_004,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+RBAC_005,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+RBAC_006,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+TCHR_001,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+TCHR_002,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+TCHR_003,FAILED,Rà FAIL độc lập,Lỗi xác nhận,TRUE
+TCHR_004,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+STDT_001,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+STDT_002,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+STDT_003,FAILED,Rà FAIL độc lập,Lỗi xác nhận,TRUE
+STDT_004,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+CLS_001,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+CLS_002,FAILED,Rà FAIL độc lập,Lỗi xác nhận,TRUE
+CLS_003,BLOCKED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+CLS_004,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+CLS_005,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+CLS_006,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+CLS_007,FAILED,Rà FAIL độc lập,Lỗi xác nhận,TRUE
+CLS_008,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+MEM_001,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+MEM_002,FAILED,Rà FAIL độc lập,FAIL do test,TRUE
+MEM_003,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+MEM_004,BLOCKED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+MEM_005,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+CLV_001,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+CLV_002,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+CLV_003,FAILED,Rà FAIL độc lập,Lỗi xác nhận,TRUE
+ASG_001,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+ASG_002,FAILED,Rà FAIL độc lập,Lỗi xác nhận,TRUE
+ASG_003,FAILED,Rà FAIL độc lập,Lỗi xác nhận,TRUE
+ASG_004,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+ASG_005,FAILED,Rà FAIL độc lập,Lỗi xác nhận,TRUE
+ASG_006,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+ASG_007,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+ASG_008,BLOCKED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+ASG_009,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+ASG_010,BLOCKED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+ASG_011,BLOCKED,Rà FAIL độc lập,Test chưa đưa được dữ liệu mục tiêu,TRUE
+ASG_012,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+ASG_013,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+ASG_014,BLOCKED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+ASG_015,BLOCKED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+ASG_016,FAILED,Rà FAIL độc lập,Lỗi xác nhận,TRUE
+ASG_017,FAILED,Rà FAIL độc lập,Lỗi xác nhận,TRUE
+ASG_018,FAILED,Rà FAIL độc lập,Lỗi xác nhận,TRUE
+ASG_019,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+ASG_020,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+ASG_021,FAILED,Rà FAIL độc lập,Lỗi xác nhận,TRUE
+ASG_022,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+DO_001,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+DO_002,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+DO_003,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+DO_004,BLOCKED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+DO_005,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+DO_006,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+DO_007,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+DO_008,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+DO_009,FAILED,Rà FAIL độc lập,FAIL do test,TRUE
+DO_010,FAILED,Rà FAIL độc lập,Lỗi xác nhận,TRUE
+DO_011,FAILED,Rà FAIL độc lập,FAIL do test,TRUE
+DO_012,BLOCKED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+DO_013,FAILED,Rà FAIL độc lập,Lỗi xác nhận,TRUE
+DO_014,FAILED,Rà FAIL độc lập,Lỗi xác nhận,TRUE
+DO_015,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+DO_016,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+DO_017,SKIPPED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+DO_018,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+DO_019,FAILED,Rà FAIL độc lập,FAIL do test,TRUE
+DO_020,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+DO_021,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+DO_022,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+DO_023,BLOCKED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+GRD_001,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+GRD_002,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+GRD_003,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+GRD_004,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+GRD_005,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+GRD_006,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+GRD_007,BLOCKED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+GRD_008,FAILED,Rà FAIL độc lập,FAIL do test,TRUE
+GRD_009,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+GRD_010,BLOCKED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+GRD_011,FAILED,Rà FAIL độc lập,FAIL do test,TRUE
+GRD_012,SKIPPED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+GRD_013,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+GRD_014,BLOCKED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+GRD_015,BLOCKED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+GRD_016,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+SCR_001,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+SCR_002,FAILED,Rà FAIL độc lập,Lỗi xác nhận,TRUE
+SCR_003,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+SCR_004,FAILED,Rà FAIL độc lập,FAIL do test,TRUE
+SCR_005,FAILED,Rà FAIL độc lập,FAIL do test,TRUE
+RES_001,FAILED,Rà FAIL độc lập,Lỗi xác nhận,TRUE
+RES_002,FAILED,Rà FAIL độc lập,Lỗi xác nhận,TRUE
+RES_003,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+RES_004,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+RES_005,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+RES_006,FAILED,Rà FAIL độc lập,Lỗi xác nhận,TRUE
+RES_007,FAILED,Rà FAIL độc lập,"Có lỗi thật, mô tả/test sai một phần",TRUE
+RES_008,FAILED,Rà FAIL độc lập,Lỗi xác nhận,TRUE
+RES_009,FAILED,Rà FAIL độc lập,Lỗi xác nhận,TRUE
+RES_010,FAILED,Rà FAIL độc lập,FAIL do test,TRUE
+NFR_001,FAILED,Rà FAIL độc lập,Lỗi xác nhận,TRUE
+NFR_002,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+NFR_003,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+NFR_004,FAILED,Rà FAIL độc lập,FAIL do test,TRUE
+NFR_005,BLOCKED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+NFR_006,FAILED,Rà FAIL độc lập,Chưa đủ căn cứ,TRUE
+NFR_007,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+NFR_008,PASSED,Không tái nghiệm thu trongR4,Giữ bằng chứng lịch sử; xem đính chínhR3,TRUE
+NFR_009,FAILED,Rà FAIL độc lập,FAIL do test,TRUE

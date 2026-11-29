@@ -1,0 +1,73 @@
+{
+  "id": "USA05_edge_360_class-step2",
+  "parentId": "NFR_008",
+  "title": "Layout class-step2",
+  "requirement": "USA05",
+  "requirementDecisionIds": [
+    "SRS-USA-05"
+  ],
+  "variant": {
+    "browser": "edge",
+    "width": 360,
+    "height": 800,
+    "form": "class-step2",
+    "skipInitialLogin": false
+  },
+  "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+  "startedAt": "2026-11-20T15:37:07.377Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:37:07.377Z",
+      "status": "PASSED",
+      "durationMs": 522
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:37:07.900Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-20T15:37:07.901Z",
+      "status": "PASSED",
+      "durationMs": 1667
+    },
+    {
+      "phase": "Execution",
+      "description": "Bố cục edge 360x800: class-step2, zoom 100%",
+      "at": "2026-11-20T15:37:09.665Z",
+      "status": "PASSED",
+      "durationMs": 3487
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:37:13.270Z",
+      "status": "PASSED",
+      "durationMs": 130
+    }
+  ],
+  "screenshots": [
+    "USA05_edge_360_class-step2/001-step.png",
+    "USA05_edge_360_class-step2/002-class-step2.png",
+    "USA05_edge_360_class-step2/003-step.png",
+    "USA05_edge_360_class-step2/004-final.png"
+  ],
+  "evidence": [
+    "USA05_edge_360_class-step2/actual-viewport.json",
+    "USA05_edge_360_class-step2/desktop-layout.json",
+    "USA05_edge_360_class-step2/browser-network-and-loading.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "PASSED",
+  "durationMs": 6025,
+  "finishedAt": "2026-11-20T15:37:13.402Z"
+}

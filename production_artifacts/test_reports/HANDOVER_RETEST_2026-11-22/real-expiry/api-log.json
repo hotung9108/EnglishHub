@@ -1,0 +1,121 @@
+[
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "hoang.thanh.ngan@hotung9108.me",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 1,
+        "fullName": "Hoàng Thanh Ngân",
+        "email": "hoang.thanh.ngan@hotung9108.me",
+        "role": "ADMIN"
+      }
+    },
+    "durationMs": 460,
+    "at": "2026-11-22T11:42:17.293Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium RealExpiry chdijbaccf",
+      "email": "sel17953477368301ddfd4-realexpiry-2738910cc5@example.invalid",
+      "password": "[REDACTED]",
+      "role": "ADMIN"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 5164,
+        "email": "sel17953477368301ddfd4-realexpiry-2738910cc5@example.invalid",
+        "role": "ADMIN"
+      }
+    },
+    "durationMs": 437,
+    "at": "2026-11-22T11:42:17.733Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "hoang.thanh.ngan@hotung9108.me",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 1,
+        "fullName": "Hoàng Thanh Ngân",
+        "email": "hoang.thanh.ngan@hotung9108.me",
+        "role": "ADMIN"
+      }
+    },
+    "durationMs": 427,
+    "at": "2026-11-22T11:57:21.891Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel17953477368301ddfd4-realexpiry-2738910cc5%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 5164,
+          "fullName": "Selenium RealExpiry chdijbaccf",
+          "email": "sel17953477368301ddfd4-realexpiry-2738910cc5@example.invalid",
+          "role": "ADMIN",
+          "status": "ACTIVE"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 227,
+    "at": "2026-11-22T11:57:22.118Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/5164",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 398,
+    "at": "2026-11-22T11:57:22.517Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel17953477368301ddfd4-realexpiry-2738910cc5%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 200,
+    "at": "2026-11-22T11:57:22.718Z"
+  }
+]

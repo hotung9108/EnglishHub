@@ -1,0 +1,1014 @@
+{
+  "actions": [
+    {
+      "disabled": null,
+      "href": "/admin/dashboard",
+      "text": "Admin",
+      "title": ""
+    },
+    {
+      "disabled": null,
+      "href": "/admin/classes",
+      "text": "Quản lý lớp học",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Danh sách học viên\n2",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Bài tập & Điểm số\n7",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Cài đặt lớp học",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Chọn học viên có sẵn",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Thêm mới",
+      "title": "Thêm học viên mới"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Hồ sơ",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Chuyển lớp",
+      "title": "Điều chuyển học viên sang lớp khác"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "",
+      "title": "Xóa khỏi lớp"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Hồ sơ",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Chuyển lớp",
+      "title": "Điều chuyển học viên sang lớp khác"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "",
+      "title": "Xóa khỏi lớp"
+    },
+    {
+      "disabled": true,
+      "href": null,
+      "text": "",
+      "title": "Trang đầu"
+    },
+    {
+      "disabled": true,
+      "href": null,
+      "text": "",
+      "title": "Trang trước"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "1",
+      "title": ""
+    },
+    {
+      "disabled": true,
+      "href": null,
+      "text": "",
+      "title": "Trang sau"
+    },
+    {
+      "disabled": true,
+      "href": null,
+      "text": "",
+      "title": "Trang cuối"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Hủy",
+      "title": ""
+    },
+    {
+      "disabled": true,
+      "href": null,
+      "text": "Thêm vào lớp",
+      "title": ""
+    }
+  ],
+  "errors": [],
+  "fields": [
+    {
+      "max": null,
+      "maxLength": null,
+      "min": null,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "SELECT",
+      "type": "select-one"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "Tìm kiếm học viên theo tên, email, mã HV...",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "text"
+    }
+  ],
+  "network": [
+    {
+      "at": "2026-11-16T13:17:41.777Z",
+      "durationMs": 132,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel17948349003523fbb03-uiadmin-5715c04d8d@example.invalid",
+        "fullName": "Selenium UiAdmin fhbfcaedid",
+        "id": 1177,
+        "role": "ADMIN",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:17:42.419Z",
+      "durationMs": 336,
+      "method": "GET",
+      "path": "/api/v1/classes/150/assignments",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-11-23T13:16:55.722Z",
+            "id": 475,
+            "skills": [
+              "SPEAKING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL17948349003523fbb03-SPEAKING-1f2df8de71"
+          },
+          {
+            "closeAt": "2026-11-23T13:16:48.764Z",
+            "id": 474,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL17948349003523fbb03-WRITING-56290ea7f6"
+          },
+          {
+            "closeAt": "2026-11-23T13:16:36.967Z",
+            "id": 473,
+            "skills": [
+              "READING",
+              "WRITING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL17948349003523fbb03-READING-47deee15cb"
+          },
+          {
+            "closeAt": "2026-11-23T13:16:34.278Z",
+            "id": 472,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "DRAFT",
+            "title": "SEL17948349003523fbb03-WRITING-698af44cd5"
+          },
+          {
+            "closeAt": "2026-11-23T13:16:23.639Z",
+            "id": 471,
+            "skills": [
+              "READING",
+              "WRITING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL17948349003523fbb03-READING-93fd3a6995"
+          },
+          {
+            "closeAt": "2026-11-23T13:16:18.521Z",
+            "id": 470,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "CLOSED",
+            "title": "SEL17948349003523fbb03-WRITING-a8961c3b68"
+          },
+          {
+            "closeAt": "2026-11-23T13:16:11.624Z",
+            "id": 469,
+            "skills": [
+              "READING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL17948349003523fbb03-READING-fb4d628470"
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 7
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:17:42.529Z",
+      "durationMs": 446,
+      "method": "GET",
+      "path": "/api/v1/classes/150",
+      "query": "",
+      "response": {
+        "description": null,
+        "endDate": "2027-11-16",
+        "id": 150,
+        "level": "B1",
+        "memberCount": 2,
+        "name": "SEL17948349003523fbb03-Main-8d80cf",
+        "startDate": "2026-11-09",
+        "status": "ACTIVE",
+        "teacher": {
+          "fullName": "Selenium teacher daecdaibfj",
+          "id": 1170
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:17:42.553Z",
+      "durationMs": 470,
+      "method": "GET",
+      "path": "/api/v1/classes/150/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student hfgacecach",
+            "memberId": 351,
+            "studentCode": null,
+            "studentId": 1171
+          },
+          {
+            "fullName": "Selenium other ahgaededib",
+            "memberId": 352,
+            "studentCode": null,
+            "studentId": 1173
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:17:43.898Z",
+      "durationMs": 376,
+      "method": "GET",
+      "path": "/api/v1/admin/users",
+      "query": "?page=1&limit=100&role=STUDENT",
+      "response": {
+        "data": [
+          {
+            "email": "user-bae1efd1f6@redacted.invalid",
+            "fullName": "Nguyễn Diệu Mai",
+            "id": 3,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-f40da9508a@redacted.invalid",
+            "fullName": "Nguyen Van Test",
+            "id": 4,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-eab85c9a9d@redacted.invalid",
+            "fullName": "Nguyễn Văn Tú",
+            "id": 5,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-a78b814f7c@redacted.invalid",
+            "fullName": "Ho Viet Tung",
+            "id": 6,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-0de1a66a6c@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 8,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-1ea168c9cf@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 10,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-77611f9b5f@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 12,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-4e95903395@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 14,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-d01e0d3161@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 17,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-9adfccbcb4@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 19,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-60aaad0d55@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 21,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-b7bef3aeed@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 23,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-f204c89601@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 25,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-84a4041377@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 27,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-6bbe6ceee6@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 29,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-a81ae1ebd9@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 31,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-7d0c11d0d3@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 33,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-ca2489a7fa@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 35,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-4ea93e34d8@redacted.invalid",
+            "fullName": "Nguyễn Diệu Mai",
+            "id": 36,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-16832cbc26@redacted.invalid",
+            "fullName": "Nguyễn Văn Hoàng",
+            "id": 37,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-d9308eb9a9@redacted.invalid",
+            "fullName": "test ban",
+            "id": 241,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-50d6bf8053@redacted.invalid",
+            "fullName": "nguyen van tu",
+            "id": 242,
+            "role": "STUDENT",
+            "status": "LOCKED"
+          },
+          {
+            "email": "sel17948349003523fbb03-student-7560ceca27@example.invalid",
+            "fullName": "Selenium student hfgacecach",
+            "id": 1171,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-other-a76a4de381@example.invalid",
+            "fullName": "Selenium other ahgaededib",
+            "id": 1173,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-locked-9677039a9f@example.invalid",
+            "fullName": "Selenium locked jghhadjajf",
+            "id": 1174,
+            "role": "STUDENT",
+            "status": "LOCKED"
+          },
+          {
+            "email": "sel17948349003523fbb03-empty-103b466dd7@example.invalid",
+            "fullName": "Selenium empty badbeggddh",
+            "id": 1176,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-resettarget-5898af7d0c@example.invalid",
+            "fullName": "Selenium ResetTarget fijiafhdac",
+            "id": 1178,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-uname0@example.invalid",
+            "fullName": "Manual Username Tester",
+            "id": 1180,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-uname1@example.invalid",
+            "fullName": "Manual Username Tester",
+            "id": 1181,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-codeone-05e2893d3c@example.invalid",
+            "fullName": "Selenium CodeOne afecijdddc",
+            "id": 1182,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-codetwo-98f34e401a@example.invalid",
+            "fullName": "Selenium CodeTwo jifdeeeaba",
+            "id": 1183,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-nameboundary-c29587d14f@example.invalid",
+            "fullName": "Annnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+            "id": 1184,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page0-58e74c6d50@example.invalid",
+            "fullName": "Selenium Page fiehecgdfa",
+            "id": 1185,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page1-e97a5276a0@example.invalid",
+            "fullName": "Selenium Page ejhafchgaa",
+            "id": 1186,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page2-76b75a95e1@example.invalid",
+            "fullName": "Selenium Page hgbhfajfeb",
+            "id": 1187,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page3-45916783f5@example.invalid",
+            "fullName": "Selenium Page efjbghidff",
+            "id": 1188,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page4-bc13f8f01e@example.invalid",
+            "fullName": "Selenium Page bcbdfifabe",
+            "id": 1189,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page5-1d13dd4262@example.invalid",
+            "fullName": "Selenium Page bdbdddecgc",
+            "id": 1190,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page6-6926db2ddb@example.invalid",
+            "fullName": "Selenium Page gjcgdbcddb",
+            "id": 1191,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page7-bdc011c692@example.invalid",
+            "fullName": "Selenium Page bdcabbcgjc",
+            "id": 1192,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page8-e09261379d@example.invalid",
+            "fullName": "Selenium Page eajcgbdhjd",
+            "id": 1193,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page9-5d09865308@example.invalid",
+            "fullName": "Selenium Page fdajigfdai",
+            "id": 1194,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page10-28a4d77b18@example.invalid",
+            "fullName": "Selenium Page ciaedhhbbi",
+            "id": 1195,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page11-eca4a7c4bd@example.invalid",
+            "fullName": "Selenium Page ecaeahcebd",
+            "id": 1196,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page12-145587446c@example.invalid",
+            "fullName": "Selenium Page beffiheegc",
+            "id": 1197,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page13-fcb56312bf@example.invalid",
+            "fullName": "Selenium Page fcbfgdbcbf",
+            "id": 1198,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page14-84fe744b55@example.invalid",
+            "fullName": "Selenium Page iefeheebff",
+            "id": 1199,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page15-239739240b@example.invalid",
+            "fullName": "Selenium Page cdjhdjceab",
+            "id": 1200,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page16-6627e8ea4f@example.invalid",
+            "fullName": "Selenium Page ggcheieaef",
+            "id": 1201,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page17-8d6a9c46e1@example.invalid",
+            "fullName": "Selenium Page idgajcegeb",
+            "id": 1202,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page18-8d953e0308@example.invalid",
+            "fullName": "Selenium Page idjfdeadai",
+            "id": 1203,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page19-e5b2a0044f@example.invalid",
+            "fullName": "Selenium Page efbcaaaeef",
+            "id": 1204,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page20-edc3cd4eb8@example.invalid",
+            "fullName": "Selenium Page edcdcdeebi",
+            "id": 1205,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page21-872648252e@example.invalid",
+            "fullName": "Selenium Page ihcgeicfce",
+            "id": 1206,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page22-fee299dab6@example.invalid",
+            "fullName": "Selenium Page feecjjdabg",
+            "id": 1207,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page23-7a4ba511df@example.invalid",
+            "fullName": "Selenium Page haebafbbdf",
+            "id": 1208,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page24-260304aa88@example.invalid",
+            "fullName": "Selenium Page cgadaeaaii",
+            "id": 1209,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page25-a510649889@example.invalid",
+            "fullName": "Selenium Page afbagejiij",
+            "id": 1210,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page26-8313eeef3a@example.invalid",
+            "fullName": "Selenium Page idbdeeefda",
+            "id": 1211,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page27-4d2d4620ec@example.invalid",
+            "fullName": "Selenium Page edcdegcaec",
+            "id": 1212,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page28-8a6b61cddb@example.invalid",
+            "fullName": "Selenium Page iagbgbcddb",
+            "id": 1213,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page29-318f798465@example.invalid",
+            "fullName": "Selenium Page dbifhjiegf",
+            "id": 1214,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page30-3791f69a9b@example.invalid",
+            "fullName": "Selenium Page dhjbfgjajb",
+            "id": 1215,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page31-a032a9b06e@example.invalid",
+            "fullName": "Selenium Page aadcajbage",
+            "id": 1216,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page32-ea8cb63649@example.invalid",
+            "fullName": "Selenium Page eaicbgdgej",
+            "id": 1217,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page33-6595682007@example.invalid",
+            "fullName": "Selenium Page gfjfgicaah",
+            "id": 1218,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page34-4c0496a83e@example.invalid",
+            "fullName": "Selenium Page ecaejgaide",
+            "id": 1219,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page35-991468daf4@example.invalid",
+            "fullName": "Selenium Page jjbegidafe",
+            "id": 1220,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page36-839428f8dc@example.invalid",
+            "fullName": "Selenium Page idjecifidc",
+            "id": 1221,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page37-e14a183ac2@example.invalid",
+            "fullName": "Selenium Page ebeabidacc",
+            "id": 1222,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page38-d9ee864a1a@example.invalid",
+            "fullName": "Selenium Page djeeigeaba",
+            "id": 1223,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page39-0647380530@example.invalid",
+            "fullName": "Selenium Page agehdiafda",
+            "id": 1224,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page40-e99cbb4897@example.invalid",
+            "fullName": "Selenium Page ejjcbbeijh",
+            "id": 1225,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page41-4e2c0dd3c5@example.invalid",
+            "fullName": "Selenium Page eeccadddcf",
+            "id": 1226,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page42-29a4471de6@example.invalid",
+            "fullName": "Selenium Page cjaeehbdeg",
+            "id": 1227,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page43-a832b24839@example.invalid",
+            "fullName": "Selenium Page aidcbceidj",
+            "id": 1228,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page44-6fd7303f96@example.invalid",
+            "fullName": "Selenium Page gfdhdadfjg",
+            "id": 1229,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page45-52c6f3faac@example.invalid",
+            "fullName": "Selenium Page fccgfdfaac",
+            "id": 1230,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page46-5193ec49d9@example.invalid",
+            "fullName": "Selenium Page fbjdecejdj",
+            "id": 1231,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page47-93c4b85492@example.invalid",
+            "fullName": "Selenium Page jdcebifejc",
+            "id": 1232,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page48-cc0e259b7c@example.invalid",
+            "fullName": "Selenium Page ccaecfjbhc",
+            "id": 1233,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page49-b0de517609@example.invalid",
+            "fullName": "Selenium Page badefbhgaj",
+            "id": 1234,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page50-6c813e44df@example.invalid",
+            "fullName": "Selenium Page gcibdeeedf",
+            "id": 1235,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page51-2933604a12@example.invalid",
+            "fullName": "Selenium Page cjddgaeabc",
+            "id": 1236,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page52-39a494bd87@example.invalid",
+            "fullName": "Selenium Page djaejebdih",
+            "id": 1237,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page53-25130b9eb6@example.invalid",
+            "fullName": "Selenium Page cfbdabjebg",
+            "id": 1238,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page54-ced64f0afa@example.invalid",
+            "fullName": "Selenium Page cedgefaafa",
+            "id": 1239,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page55-bef7056c7d@example.invalid",
+            "fullName": "Selenium Page befhafgchd",
+            "id": 1240,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page56-b3faad444c@example.invalid",
+            "fullName": "Selenium Page bdfaadeeec",
+            "id": 1241,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page57-2694e3d7f4@example.invalid",
+            "fullName": "Selenium Page cgjeeddhfe",
+            "id": 1242,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page58-47cf883618@example.invalid",
+            "fullName": "Selenium Page ehcfiidgbi",
+            "id": 1243,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page59-85548d7392@example.invalid",
+            "fullName": "Selenium Page iffeidhdjc",
+            "id": 1244,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page60-2088d3de0f@example.invalid",
+            "fullName": "Selenium Page caiidddeaf",
+            "id": 1245,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page61-f80d12b313@example.invalid",
+            "fullName": "Selenium Page fiadbcbdbd",
+            "id": 1246,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page62-86feeb2737@example.invalid",
+            "fullName": "Selenium Page igfeebchdh",
+            "id": 1247,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page63-73d55d51f0@example.invalid",
+            "fullName": "Selenium Page hddffdfbfa",
+            "id": 1248,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page64-97c279e6d5@example.invalid",
+            "fullName": "Selenium Page jhcchjegdf",
+            "id": 1249,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page65-9a28fadbb0@example.invalid",
+            "fullName": "Selenium Page jacifadbba",
+            "id": 1250,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page66-f0ff5e1209@example.invalid",
+            "fullName": "Selenium Page fafffebcaj",
+            "id": 1251,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-page67-5147c80faa@example.invalid",
+            "fullName": "Selenium Page fbehciafaa",
+            "id": 1252,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 102
+        }
+      },
+      "status": 200
+    }
+  ],
+  "text": "EnglishHub\nQuản trị viên\nTỔNG QUAN\nTổng quan\nQUẢN TRỊ HỆ THỐNG\nQuản lý tài khoản\nQuản lý Lớp học\nGiáo viên\nHọc viên\nKẾT QUẢ & TIẾN ĐỘ\nBáo cáo & Thống kê\nLịch Sử Chấm Điểm\nCài đặt hệ thống\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSF\nSelenium UiAdmin fhbfcaedid\nQuản trị viên\nAdmin\nQuản lý lớp học\nSEL17948349003523fbb03-Main-8d80cf\nENG-150\nACTIVE\nSEL17948349003523fbb03-Main-8d80cf\nGIÁO VIÊN PHỤ TRÁCH\nSelenium teacher daecdaibfj\nLịch học tiêu chuẩn\nSĨ SỐ HIỆN TẠI\n2/25\n8% lấp đầy\n(23 chỗ trống)\nBÀI TẬP ĐÃ GIAO\n7\n5 đang mở\nDanh sách học viên\n2\nBài tập & Điểm số\n7\nCài đặt lớp học\nDanh Sách Học Viên Đang Theo Học\nChọn học viên có sẵn\nThêm mới\nMÃ HV\tHỌ VÀ TÊN\tTHAO TÁC\nHV-1171\t\nSH\nSelenium student hfgacecach\n\t\nHồ sơ\nChuyển lớp\n\nHV-1173\t\nOA\nSelenium other ahgaededib\n\t\nHồ sơ\nChuyển lớp\nHiển thị 1 - 2 trên tổng số 2 học viên\nSố dòng:\n5\n10\n20\n1\nChọn học viên đã có trong hệ thống\n\nGhi danh học viên vào lớp \"SEL17948349003523fbb03-Main-8d80cf\"\n\nSĩ số hiện tại: 2/25 học viên • Còn trống 23 chỗ\nTìm thấy 0 học viên khả dụng\nKhông tìm thấy học viên nào phù hợp\nThử từ khóa tìm kiếm khác.\nĐã chọn: 0 học viên\nHủy\nThêm vào lớp"
+}

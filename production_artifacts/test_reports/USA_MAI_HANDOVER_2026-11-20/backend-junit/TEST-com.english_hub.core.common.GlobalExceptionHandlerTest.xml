@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.common.GlobalExceptionHandlerTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-20T15:22:14.469Z" hostname="TUS" time="0.136">
+  <properties/>
+  <testcase name="duplicateEmailConstraint_stillMapsToEmailConflictMessage()" classname="com.english_hub.core.common.GlobalExceptionHandlerTest" time="0.128"/>
+  <testcase name="uniqueViolationWithSqlState23505_mapsTo409()" classname="com.english_hub.core.common.GlobalExceptionHandlerTest" time="0.001"/>
+  <testcase name="nonUniqueIntegrityViolation_stays500()" classname="com.english_hub.core.common.GlobalExceptionHandlerTest" time="0.001"/>
+  <testcase name="unknownUniqueConstraint_mapsToGeneric409()" classname="com.english_hub.core.common.GlobalExceptionHandlerTest" time="0.001"/>
+  <testcase name="nestedCauseIsInspectedForSqlState()" classname="com.english_hub.core.common.GlobalExceptionHandlerTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

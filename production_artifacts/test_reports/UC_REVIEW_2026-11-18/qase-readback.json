@@ -1,0 +1,3018 @@
+{
+  "verification": {
+    "cases": 334,
+    "added": 46,
+    "mismatches": [],
+    "verifiedAt": "2026-11-18T00:41:41.397Z",
+    "remoteReadCount": 460,
+    "suiteMismatches": []
+  },
+  "cases": [
+    {
+      "id": "LOGIN_001",
+      "qase": 4819,
+      "suite": 275,
+      "title": "[LOGIN_001] Đăng nhập thành công (email đúng, mật khẩu đúng, tài khoản hoạt động)",
+      "status": 1,
+      "automation": 2,
+      "expected": "Đăng nhập admin thành công; dashboard admin; API /users/me chấp nhận phiên và trả đúng ID/email/role của fixture."
+    },
+    {
+      "id": "LOGIN_002",
+      "qase": 4820,
+      "suite": 275,
+      "title": "[LOGIN_002] Email đúng, mật khẩu sai",
+      "status": 1,
+      "automation": 2,
+      "expected": "Báo lỗi tài khoản/mật khẩu không chính xác; ở lại /login; không lộ trường nào sai"
+    },
+    {
+      "id": "LOGIN_003",
+      "qase": 4821,
+      "suite": 275,
+      "title": "[LOGIN_003] Email chưa đăng ký",
+      "status": 1,
+      "automation": 2,
+      "expected": "Cùng thông báo lỗi như trường hợp sai mật khẩu (không lộ email có tồn tại hay không)"
+    },
+    {
+      "id": "LOGIN_004",
+      "qase": 4822,
+      "suite": 275,
+      "title": "[LOGIN_004] Tài khoản bị khóa",
+      "status": 1,
+      "automation": 2,
+      "expected": "Thông báo tài khoản đang bị tạm khóa; không cấp quyền truy cập"
+    },
+    {
+      "id": "LOGIN_005",
+      "qase": 4823,
+      "suite": 275,
+      "title": "[LOGIN_005] Để trống cả hai trường",
+      "status": 1,
+      "automation": 2,
+      "expected": "Không gửi đăng nhập; báo lỗi bắt buộc gắn đúng trường (USA01)"
+    },
+    {
+      "id": "LOGIN_006",
+      "qase": 4824,
+      "suite": 275,
+      "title": "[LOGIN_006] Chỉ trống email",
+      "status": 1,
+      "automation": 2,
+      "expected": "Báo lỗi bắt buộc ở trường email"
+    },
+    {
+      "id": "LOGIN_007",
+      "qase": 4825,
+      "suite": 275,
+      "title": "[LOGIN_007] Chỉ trống mật khẩu",
+      "status": 1,
+      "automation": 2,
+      "expected": "Báo lỗi bắt buộc ở trường mật khẩu"
+    },
+    {
+      "id": "LOGIN_008",
+      "qase": 4826,
+      "suite": 275,
+      "title": "[LOGIN_008] Email sai định dạng - thiếu @",
+      "status": 1,
+      "automation": 2,
+      "expected": "Báo lỗi định dạng email, không gọi API (hoặc API trả lỗi rõ ràng)"
+    },
+    {
+      "id": "LOGIN_009",
+      "qase": 4827,
+      "suite": 275,
+      "title": "[LOGIN_009] Email sai định dạng - thiếu tên miền",
+      "status": 1,
+      "automation": 2,
+      "expected": "Báo lỗi định dạng email"
+    },
+    {
+      "id": "LOGIN_010_LEADING",
+      "qase": 4989,
+      "suite": 275,
+      "title": "[LOGIN_010_LEADING] Email có khoảng trắng: LEADING",
+      "status": 1,
+      "automation": 2,
+      "expected": "Ghi nhận hành vi khoảng trắng; BLOCKED nghiệm thu vì chưa chốt chính sách trim hoặc từ chối. Không báo PASS từ hai kỳ vọng thay thế."
+    },
+    {
+      "id": "LOGIN_010_TRAILING",
+      "qase": 4990,
+      "suite": 275,
+      "title": "[LOGIN_010_TRAILING] Email có khoảng trắng: TRAILING",
+      "status": 1,
+      "automation": 2,
+      "expected": "Ghi nhận hành vi khoảng trắng; BLOCKED nghiệm thu vì chưa chốt chính sách trim hoặc từ chối. Không báo PASS từ hai kỳ vọng thay thế."
+    },
+    {
+      "id": "LOGIN_010_BOTH",
+      "qase": 4991,
+      "suite": 275,
+      "title": "[LOGIN_010_BOTH] Email có khoảng trắng: BOTH",
+      "status": 1,
+      "automation": 2,
+      "expected": "Ghi nhận hành vi khoảng trắng; BLOCKED nghiệm thu vì chưa chốt chính sách trim hoặc từ chối. Không báo PASS từ hai kỳ vọng thay thế."
+    },
+    {
+      "id": "LOGIN_011",
+      "qase": 4829,
+      "suite": 275,
+      "title": "[LOGIN_011] Email viết hoa/thường khác nhau",
+      "status": 1,
+      "automation": 2,
+      "expected": "Email phân biệt hoa/thường: email đổi hoa/thường với mật khẩu đúng bị từ chối, thông báo tài khoản hoặc mật khẩu không chính xác; ở lại /login và không cấp phiên đăng nhập."
+    },
+    {
+      "id": "LOGIN_012",
+      "qase": 4830,
+      "suite": 275,
+      "title": "[LOGIN_012] Mật khẩu phân biệt hoa/thường",
+      "status": 1,
+      "automation": 2,
+      "expected": "Đăng nhập thất bại, báo lỗi"
+    },
+    {
+      "id": "LOGIN_013",
+      "qase": 4831,
+      "suite": 275,
+      "title": "[LOGIN_013] Mật khẩu rất dài (256 ký tự)",
+      "status": 1,
+      "automation": 2,
+      "expected": "Không crash/500; báo lỗi đăng nhập hoặc giới hạn độ dài"
+    },
+    {
+      "id": "LOGIN_014",
+      "qase": 4832,
+      "suite": 275,
+      "title": "[LOGIN_014] Mật khẩu 1 ký tự",
+      "status": 1,
+      "automation": 2,
+      "expected": "Đăng nhập thất bại, báo lỗi, không crash"
+    },
+    {
+      "id": "LOGIN_015",
+      "qase": 4833,
+      "suite": 275,
+      "title": "[LOGIN_015] Trình duyệt chặn email sai định dạng chứa payload SQL injection",
+      "status": 1,
+      "automation": 2,
+      "expected": "Validation email từ chối payload sai định dạng; không submit form, không cấp phiên. Không dùng kết quả này để xác nhận chống SQL injection ở backend."
+    },
+    {
+      "id": "LOGIN_016",
+      "qase": 4834,
+      "suite": 275,
+      "title": "[LOGIN_016] Validation email và script không thực thi với payload XSS nhập vào form",
+      "status": 1,
+      "automation": 2,
+      "expected": "Email bị chặn do sai định dạng; payload không thực thi, không cấp phiên. Không dùng kết quả này để xác nhận toàn bộ chống XSS."
+    },
+    {
+      "id": "LOGIN_017",
+      "qase": 4835,
+      "suite": 275,
+      "title": "[LOGIN_017] Nhấn Enter để đăng nhập",
+      "status": 1,
+      "automation": 2,
+      "expected": "Đăng nhập như bấm nút"
+    },
+    {
+      "id": "LOGIN_018",
+      "qase": 4836,
+      "suite": 275,
+      "title": "[LOGIN_018] Mật khẩu được che; nút hiện/ẩn mật khẩu (nếu có)",
+      "status": 1,
+      "automation": 2,
+      "expected": "Mặc định type=password; icon đổi hiển thị đúng"
+    },
+    {
+      "id": "LOGIN_019",
+      "qase": 4837,
+      "suite": 275,
+      "title": "[LOGIN_019] Nút đăng nhập bị vô hiệu hóa khi đang xử lý",
+      "status": 1,
+      "automation": 2,
+      "expected": "Có chỉ báo đang xử lý, nút disabled, chỉ gửi 1 request"
+    },
+    {
+      "id": "LOGIN_020_EMAIL",
+      "qase": 4992,
+      "suite": 275,
+      "title": "[LOGIN_020_EMAIL] Nhãn và thuộc tính bắt buộc: email",
+      "status": 1,
+      "automation": 2,
+      "expected": "Nhãn email hiển thị, liên kết đúng input bằng for/id; input có required."
+    },
+    {
+      "id": "LOGIN_020_PASSWORD",
+      "qase": 4993,
+      "suite": 275,
+      "title": "[LOGIN_020_PASSWORD] Nhãn và thuộc tính bắt buộc: password",
+      "status": 1,
+      "automation": 2,
+      "expected": "Nhãn password hiển thị, liên kết đúng input bằng for/id; input có required."
+    },
+    {
+      "id": "LOGIN_021_ADMIN",
+      "qase": 4994,
+      "suite": 275,
+      "title": "[LOGIN_021_ADMIN] Chưa đăng nhập truy cập dashboard admin",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chưa đăng nhập phải chuyển về /login khi mở dashboard admin."
+    },
+    {
+      "id": "LOGIN_021_TEACHER",
+      "qase": 4995,
+      "suite": 275,
+      "title": "[LOGIN_021_TEACHER] Chưa đăng nhập truy cập dashboard teacher",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chưa đăng nhập phải chuyển về /login khi mở dashboard teacher."
+    },
+    {
+      "id": "LOGIN_021_STUDENT",
+      "qase": 4996,
+      "suite": 275,
+      "title": "[LOGIN_021_STUDENT] Chưa đăng nhập truy cập dashboard student",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chưa đăng nhập phải chuyển về /login khi mở dashboard student."
+    },
+    {
+      "id": "LOGIN_022",
+      "qase": 4840,
+      "suite": 275,
+      "title": "[LOGIN_022] Duy trì phiên sau khi tải lại trang",
+      "status": 1,
+      "automation": 2,
+      "expected": "Sau tải lại, phiên được API chấp nhận và danh tính vẫn khớp fixture admin."
+    },
+    {
+      "id": "LOGIN_023",
+      "qase": 4841,
+      "suite": 275,
+      "title": "[LOGIN_023] Đăng nhập Giáo viên điều hướng đúng không gian",
+      "status": 1,
+      "automation": 2,
+      "expected": "Dashboard teacher; API /users/me trả đúng ID/email/role TEACHER của fixture."
+    },
+    {
+      "id": "LOGIN_024",
+      "qase": 4842,
+      "suite": 275,
+      "title": "[LOGIN_024] Đăng nhập Học viên điều hướng đúng không gian",
+      "status": 1,
+      "automation": 2,
+      "expected": "Dashboard student; API /users/me trả đúng ID/email/role STUDENT của fixture."
+    },
+    {
+      "id": "LOGIN_025",
+      "qase": 4843,
+      "suite": 275,
+      "title": "[LOGIN_025] Đăng nhập Quản lý điều hướng đúng không gian",
+      "status": 1,
+      "automation": 2,
+      "expected": "Vào giao diện quản trị; menu của Quản lý"
+    },
+    {
+      "id": "LOGOUT_001",
+      "qase": 4844,
+      "suite": 276,
+      "title": "[LOGOUT_001] Đăng xuất thành công",
+      "status": 1,
+      "automation": 2,
+      "expected": "Về /login, kết thúc quyền truy cập; không bắt buộc thông báo đăng xuất thành công."
+    },
+    {
+      "id": "LOGOUT_002",
+      "qase": 4845,
+      "suite": 276,
+      "title": "[LOGOUT_002] Xóa thông tin xác thực trên trình duyệt sau đăng xuất",
+      "status": 1,
+      "automation": 2,
+      "expected": "Token/phiên bị xóa hoàn toàn"
+    },
+    {
+      "id": "LOGOUT_003",
+      "qase": 4846,
+      "suite": 276,
+      "title": "[LOGOUT_003] Nút Back sau đăng xuất không vào lại được trang nội bộ",
+      "status": 1,
+      "automation": 2,
+      "expected": "Không xem được dữ liệu; chuyển về /login"
+    },
+    {
+      "id": "LOGOUT_004",
+      "qase": 4847,
+      "suite": 276,
+      "title": "[LOGOUT_004] Phiên hết hạn tự chuyển về đăng nhập",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chuyển về đăng nhập và từ chối phiên hết hạn. Không dùng xóa localStorage để chứng minh hết hạn."
+    },
+    {
+      "id": "LOGOUT_005",
+      "qase": 4848,
+      "suite": 276,
+      "title": "[LOGOUT_005] Đăng xuất ở tab này, tab kia gọi API",
+      "status": 1,
+      "automation": 2,
+      "expected": "Tab 2 bị từ chối và chuyển /login"
+    },
+    {
+      "id": "PROF_001_NAME",
+      "qase": 4997,
+      "suite": 277,
+      "title": "[PROF_001_NAME] Đọc đúng thông tin hồ sơ: name",
+      "status": 1,
+      "automation": 2,
+      "expected": "Giá trị trường name trên giao diện khớp API của đúng chủ hồ sơ."
+    },
+    {
+      "id": "PROF_001_EMAIL",
+      "qase": 4998,
+      "suite": 277,
+      "title": "[PROF_001_EMAIL] Đọc đúng thông tin hồ sơ: email",
+      "status": 1,
+      "automation": 2,
+      "expected": "Giá trị trường email trên giao diện khớp API của đúng chủ hồ sơ."
+    },
+    {
+      "id": "PROF_001_PHONE",
+      "qase": 4999,
+      "suite": 277,
+      "title": "[PROF_001_PHONE] Đọc đúng thông tin hồ sơ: phone",
+      "status": 1,
+      "automation": 2,
+      "expected": "Giá trị trường phone trên giao diện khớp API của đúng chủ hồ sơ."
+    },
+    {
+      "id": "PROF_002",
+      "qase": 4850,
+      "suite": 277,
+      "title": "[PROF_002] Cập nhật họ tên hợp lệ",
+      "status": 1,
+      "automation": 2,
+      "expected": "Thông báo thành công; tải lại vẫn thấy tên mới"
+    },
+    {
+      "id": "PROF_003",
+      "qase": 4851,
+      "suite": 277,
+      "title": "[PROF_003] Họ tên để trống",
+      "status": 1,
+      "automation": 2,
+      "expected": "Báo lỗi bắt buộc, không lưu"
+    },
+    {
+      "id": "PROF_004_BELOW",
+      "qase": 5000,
+      "suite": 277,
+      "title": "[PROF_004_BELOW] Họ tên 49 ký tự theo max đã chốt 50",
+      "status": 1,
+      "automation": 2,
+      "expected": "Tên 49 ký tự lưu đúng, API và F5 khớp."
+    },
+    {
+      "id": "PROF_004_AT",
+      "qase": 5001,
+      "suite": 277,
+      "title": "[PROF_004_AT] Họ tên 50 ký tự theo max đã chốt 50",
+      "status": 1,
+      "automation": 2,
+      "expected": "Tên 50 ký tự lưu đúng, API và F5 khớp."
+    },
+    {
+      "id": "PROF_004_ABOVE",
+      "qase": 5002,
+      "suite": 277,
+      "title": "[PROF_004_ABOVE] Họ tên 51 ký tự theo max đã chốt 50",
+      "status": 1,
+      "automation": 2,
+      "expected": "Không lưu tên vượt 50; nếu trình duyệt giới hạn nhập, chỉ lưu đúng tiền tố 50 ký tự; nếu nhập đủ 51, báo lỗi và giữ dữ liệu cũ."
+    },
+    {
+      "id": "PROF_005",
+      "qase": 4853,
+      "suite": 277,
+      "title": "[PROF_005] Số điện thoại sai định dạng",
+      "status": 1,
+      "automation": 2,
+      "expected": "Báo lỗi định dạng liên hệ"
+    },
+    {
+      "id": "PROF_006",
+      "qase": 4854,
+      "suite": 277,
+      "title": "[PROF_006] XSS trong họ tên",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chuỗi được escape, không thực thi script"
+    },
+    {
+      "id": "PROF_007",
+      "qase": 4855,
+      "suite": 277,
+      "title": "[PROF_007] Đổi mật khẩu hợp lệ",
+      "status": 1,
+      "automation": 2,
+      "expected": "Thành công; đăng nhập lại bằng mật khẩu mới được (nhớ khôi phục dữ liệu test)"
+    },
+    {
+      "id": "PROF_008",
+      "qase": 4856,
+      "suite": 277,
+      "title": "[PROF_008] Mật khẩu cũ sai",
+      "status": 1,
+      "automation": 2,
+      "expected": "Báo lỗi, giữ nguyên form"
+    },
+    {
+      "id": "PROF_009",
+      "qase": 4857,
+      "suite": 277,
+      "title": "[PROF_009] Mật khẩu mới 7 ký tự dưới ngưỡng đã chốt 8",
+      "status": 1,
+      "automation": 2,
+      "expected": "Không lưu; báo lỗi tại ô mật khẩu mới nêu tối thiểu 8 ký tự; mật khẩu cũ vẫn dùng được"
+    },
+    {
+      "id": "PROF_010",
+      "qase": 4858,
+      "suite": 277,
+      "title": "[PROF_010] Mật khẩu mới 8 ký tự có chữ hoa và số",
+      "status": 1,
+      "automation": 2,
+      "expected": "Mật khẩu 8 ký tự có chữ hoa và số được chấp nhận theo tài liệu đã chốt; mật khẩu mới xác thực đúng tài khoản. Fixture được xóa khi cleanup."
+    },
+    {
+      "id": "PROF_011",
+      "qase": 4859,
+      "suite": 277,
+      "title": "[PROF_011] Mật khẩu mới không khớp xác nhận",
+      "status": 1,
+      "automation": 2,
+      "expected": "Báo lỗi không khớp"
+    },
+    {
+      "id": "PROF_012",
+      "qase": 4860,
+      "suite": 277,
+      "title": "[PROF_012] Mật khẩu mới trùng mật khẩu cũ",
+      "status": 1,
+      "automation": 2,
+      "expected": "Hệ thống từ chối hoặc ghi nhận hành vi"
+    },
+    {
+      "id": "USER_001",
+      "qase": 4861,
+      "suite": 278,
+      "title": "[USER_001] Hiển thị danh sách tài khoản + ô tìm kiếm + bộ lọc",
+      "status": 1,
+      "automation": 2,
+      "expected": "Có danh sách, tìm kiếm, bộ lọc"
+    },
+    {
+      "id": "USER_002",
+      "qase": 4862,
+      "suite": 278,
+      "title": "[USER_002] Tìm kiếm theo email có kết quả",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chỉ hiển thị tài khoản khớp"
+    },
+    {
+      "id": "USER_003",
+      "qase": 4863,
+      "suite": 278,
+      "title": "[USER_003] Tìm kiếm không có kết quả → thông báo + xóa điều kiện",
+      "status": 1,
+      "automation": 2,
+      "expected": "Thông báo không có kết quả; xóa điều kiện tìm kiếm được và khôi phục danh sách."
+    },
+    {
+      "id": "USER_004_STUDENT",
+      "qase": 5003,
+      "suite": 278,
+      "title": "[USER_004_STUDENT] Lọc tài khoản vai trò Student",
+      "status": 1,
+      "automation": 2,
+      "expected": "Danh sách có dữ liệu và mọi dòng đều thuộc vai trò Student."
+    },
+    {
+      "id": "USER_004_TEACHER",
+      "qase": 5004,
+      "suite": 278,
+      "title": "[USER_004_TEACHER] Lọc tài khoản vai trò Teacher",
+      "status": 1,
+      "automation": 2,
+      "expected": "Danh sách có dữ liệu và mọi dòng đều thuộc vai trò Teacher."
+    },
+    {
+      "id": "USER_004_ADMIN",
+      "qase": 5005,
+      "suite": 278,
+      "title": "[USER_004_ADMIN] Lọc tài khoản vai trò Admin",
+      "status": 1,
+      "automation": 2,
+      "expected": "Danh sách có dữ liệu và mọi dòng đều thuộc vai trò Admin."
+    },
+    {
+      "id": "USER_005",
+      "qase": 4865,
+      "suite": 278,
+      "title": "[USER_005] Tạo tài khoản hợp lệ",
+      "status": 1,
+      "automation": 2,
+      "expected": "Tạo thành công; xuất hiện trong danh sách"
+    },
+    {
+      "id": "USER_006",
+      "qase": 4866,
+      "suite": 278,
+      "title": "[USER_006] Tạo tài khoản trùng email",
+      "status": 1,
+      "automation": 2,
+      "expected": "Báo lỗi trùng lặp, không tạo"
+    },
+    {
+      "id": "USER_007_NAME",
+      "qase": 5006,
+      "suite": 278,
+      "title": "[USER_007_NAME] Thiếu họ tên",
+      "status": 1,
+      "automation": 2,
+      "expected": "Trường name bị đánh dấu thiếu dữ liệu và có thông báo bắt buộc."
+    },
+    {
+      "id": "USER_007_EMAIL",
+      "qase": 5007,
+      "suite": 278,
+      "title": "[USER_007_EMAIL] Thiếu email",
+      "status": 1,
+      "automation": 2,
+      "expected": "Trường email bị đánh dấu thiếu dữ liệu và có thông báo bắt buộc."
+    },
+    {
+      "id": "USER_007_ROLE",
+      "qase": 5008,
+      "suite": 278,
+      "title": "[USER_007_ROLE] Vai trò mặc định hợp lệ",
+      "status": 1,
+      "automation": 2,
+      "expected": "Vai trò mặc định hợp lệ, không có lựa chọn rỗng."
+    },
+    {
+      "id": "USER_008",
+      "qase": 4868,
+      "suite": 278,
+      "title": "[USER_008] Email sai định dạng khi tạo",
+      "status": 1,
+      "automation": 2,
+      "expected": "Báo lỗi định dạng"
+    },
+    {
+      "id": "USER_009",
+      "qase": 4869,
+      "suite": 278,
+      "title": "[USER_009] Sửa thông tin tài khoản",
+      "status": 1,
+      "automation": 2,
+      "expected": "Cập nhật thành công, danh sách làm mới"
+    },
+    {
+      "id": "USER_010_CREATE",
+      "qase": 5009,
+      "suite": 278,
+      "title": "[USER_010_CREATE] Hủy thao tác create",
+      "status": 1,
+      "automation": 2,
+      "expected": "Hủy create không tạo tài khoản hoặc thay đổi dữ liệu tài khoản cũ; đối chiếu API."
+    },
+    {
+      "id": "USER_010_EDIT",
+      "qase": 5010,
+      "suite": 278,
+      "title": "[USER_010_EDIT] Hủy thao tác edit",
+      "status": 1,
+      "automation": 2,
+      "expected": "Hủy edit không tạo tài khoản hoặc thay đổi dữ liệu tài khoản cũ; đối chiếu API."
+    },
+    {
+      "id": "USER_011",
+      "qase": 4871,
+      "suite": 278,
+      "title": "[USER_011] Khóa tài khoản rồi đăng nhập bằng tài khoản đó",
+      "status": 1,
+      "automation": 2,
+      "expected": "Trạng thái Khóa hiển thị; đăng nhập bị từ chối"
+    },
+    {
+      "id": "USER_012",
+      "qase": 4872,
+      "suite": 278,
+      "title": "[USER_012] Mở khóa tài khoản rồi đăng nhập lại",
+      "status": 1,
+      "automation": 2,
+      "expected": "Đăng nhập thành công"
+    },
+    {
+      "id": "USER_013_PAGE",
+      "qase": 5011,
+      "suite": 278,
+      "title": "[USER_013_PAGE] Phân trang: page",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chuyển trang có danh sách khác, email không trùng giữa hai trang."
+    },
+    {
+      "id": "USER_013_SIZE",
+      "qase": 5012,
+      "suite": 278,
+      "title": "[USER_013_SIZE] Phân trang: size",
+      "status": 1,
+      "automation": 2,
+      "expected": "Đổi kích thước trang sang 20: hiển thị đúng 20 email không trùng."
+    },
+    {
+      "id": "RBAC_001",
+      "qase": 4874,
+      "suite": 279,
+      "title": "[RBAC_001] Đổi vai trò Học viên → Giáo viên",
+      "status": 1,
+      "automation": 2,
+      "expected": "Thành công; đăng nhập lại thấy menu Giáo viên"
+    },
+    {
+      "id": "RBAC_002",
+      "qase": 4875,
+      "suite": 279,
+      "title": "[RBAC_002] Quản lý tự tước quyền quản trị của chính mình",
+      "status": 1,
+      "automation": 2,
+      "expected": "Hệ thống cảnh báo và từ chối"
+    },
+    {
+      "id": "RBAC_003",
+      "qase": 4876,
+      "suite": 279,
+      "title": "[RBAC_003] Giáo viên truy cập URL quản trị",
+      "status": 1,
+      "automation": 2,
+      "expected": "403 hoặc chuyển hướng; không thấy dữ liệu"
+    },
+    {
+      "id": "RBAC_004",
+      "qase": 4877,
+      "suite": 279,
+      "title": "[RBAC_004] Học viên truy cập URL giảng dạy (tạo bài tập)",
+      "status": 1,
+      "automation": 2,
+      "expected": "Bị từ chối"
+    },
+    {
+      "id": "RBAC_005",
+      "qase": 4878,
+      "suite": 279,
+      "title": "[RBAC_005] IDOR: Học viên A xem bài làm của Học viên B qua URL/ID",
+      "status": 1,
+      "automation": 2,
+      "expected": "403/404; không lộ dữ liệu"
+    },
+    {
+      "id": "RBAC_006_MISSING",
+      "qase": 5013,
+      "suite": 279,
+      "title": "[RBAC_006_MISSING] API từ chối token missing",
+      "status": 1,
+      "automation": 2,
+      "expected": "API /users/me trả 401 hoặc 403, không lộ dữ liệu hồ sơ khi token missing."
+    },
+    {
+      "id": "RBAC_006_INVALID",
+      "qase": 5014,
+      "suite": 279,
+      "title": "[RBAC_006_INVALID] API từ chối token invalid",
+      "status": 1,
+      "automation": 2,
+      "expected": "API /users/me trả 401 hoặc 403, không lộ dữ liệu hồ sơ khi token invalid."
+    },
+    {
+      "id": "TCHR_001",
+      "qase": 4880,
+      "suite": 280,
+      "title": "[TCHR_001] Xem danh sách giáo viên + tìm kiếm/lọc",
+      "status": 1,
+      "automation": 2,
+      "expected": "Danh sách đúng"
+    },
+    {
+      "id": "TCHR_002",
+      "qase": 4881,
+      "suite": 280,
+      "title": "[TCHR_002] Thêm giáo viên hợp lệ",
+      "status": 1,
+      "automation": 2,
+      "expected": "Thành công, xuất hiện trong danh sách"
+    },
+    {
+      "id": "TCHR_003_NAME",
+      "qase": 5015,
+      "suite": 280,
+      "title": "[TCHR_003_NAME] Tạo giáo viên: name",
+      "status": 1,
+      "automation": 2,
+      "expected": "Thiếu name: hiển thị lỗi trường bắt buộc và không tạo giáo viên."
+    },
+    {
+      "id": "TCHR_003_EMAIL",
+      "qase": 5016,
+      "suite": 280,
+      "title": "[TCHR_003_EMAIL] Tạo giáo viên: email",
+      "status": 1,
+      "automation": 2,
+      "expected": "Thiếu email: hiển thị lỗi trường bắt buộc và không tạo giáo viên."
+    },
+    {
+      "id": "TCHR_003_DUPLICATE",
+      "qase": 5017,
+      "suite": 280,
+      "title": "[TCHR_003_DUPLICATE] Tạo giáo viên: duplicate",
+      "status": 1,
+      "automation": 2,
+      "expected": "Email đã tồn tại bị từ chối và báo trùng."
+    },
+    {
+      "id": "TCHR_004_LOCK",
+      "qase": 5018,
+      "suite": 280,
+      "title": "[TCHR_004_LOCK] Giáo viên: lock",
+      "status": 1,
+      "automation": 2,
+      "expected": "Trạng thái LOCKED, đăng nhập bị từ chối."
+    },
+    {
+      "id": "TCHR_004_UNLOCK",
+      "qase": 5019,
+      "suite": 280,
+      "title": "[TCHR_004_UNLOCK] Giáo viên: unlock",
+      "status": 1,
+      "automation": 2,
+      "expected": "Trạng thái ACTIVE, đăng nhập lại thành công đúng tài khoản."
+    },
+    {
+      "id": "STDT_001",
+      "qase": 4884,
+      "suite": 281,
+      "title": "[STDT_001] Thêm học viên hợp lệ",
+      "status": 1,
+      "automation": 2,
+      "expected": "Tạo thành công"
+    },
+    {
+      "id": "STDT_002",
+      "qase": 4885,
+      "suite": 281,
+      "title": "[STDT_002] Trùng mã học viên hoặc email",
+      "status": 1,
+      "automation": 2,
+      "expected": "Báo lỗi trùng, không lưu"
+    },
+    {
+      "id": "STDT_003",
+      "qase": 4886,
+      "suite": 281,
+      "title": "[STDT_003] Sửa thông tin học viên",
+      "status": 1,
+      "automation": 2,
+      "expected": "Cập nhật thành công"
+    },
+    {
+      "id": "STDT_004",
+      "qase": 4887,
+      "suite": 281,
+      "title": "[STDT_004] Tìm kiếm học viên không có kết quả",
+      "status": 1,
+      "automation": 2,
+      "expected": "Thông báo rỗng (USA06)"
+    },
+    {
+      "id": "CLS_001",
+      "qase": 4888,
+      "suite": 282,
+      "title": "[CLS_001] Tạo lớp mới hợp lệ và gán giáo viên phụ trách",
+      "status": 1,
+      "automation": 2,
+      "expected": "Hiện thông báo tạo lớp thành công; form đóng; danh sách có dòng TOEIC-K1-AUTO-001 đúng GV, đúng thời gian, trạng thái 'Đang mở'; sau F5 dòng này vẫn còn"
+    },
+    {
+      "id": "CLS_002",
+      "qase": 4889,
+      "suite": 282,
+      "title": "[CLS_002] Tạo lớp thiếu tên",
+      "status": 1,
+      "automation": 2,
+      "expected": "Báo lỗi bắt buộc (USA01)"
+    },
+    {
+      "id": "CLS_003",
+      "qase": 4890,
+      "suite": 282,
+      "title": "[CLS_003] Ngày kết thúc TRƯỚC ngày bắt đầu (ngoài biên) bị từ chối",
+      "status": 1,
+      "automation": 2,
+      "expected": "Không lưu; hiện thông báo ngay tại trường Ngày kết thúc nêu rõ ngày kết thúc phải sau hoặc bằng ngày bắt đầu; form giữ nguyên dữ liệu đã nhập; lớp AUTO-DATE-01 không xuất hiện trong danh sách (giả định quy tắc: kết thúc ≥ bắt đầu - cần xác nhận)"
+    },
+    {
+      "id": "CLS_004",
+      "qase": 4891,
+      "suite": 282,
+      "title": "[CLS_004] Ngày kết thúc BẰNG ngày bắt đầu (đúng biên)",
+      "status": 1,
+      "automation": 2,
+      "expected": "Lưu thành công, lớp AUTO-DATE-02 có mặt trong danh sách (nếu nhóm quy định kết thúc phải > bắt đầu thì đổi thành: bị từ chối với thông báo tại trường Ngày kết thúc)"
+    },
+    {
+      "id": "CLS_005",
+      "qase": 4892,
+      "suite": 282,
+      "title": "[CLS_005] Ngày kết thúc SAU ngày bắt đầu 1 ngày (trong biên)",
+      "status": 1,
+      "automation": 2,
+      "expected": "Lưu thành công, danh sách hiển thị đúng khoảng thời gian 2 ngày"
+    },
+    {
+      "id": "CLS_006",
+      "qase": 4893,
+      "suite": 282,
+      "title": "[CLS_006] Phân công giáo viên bị khóa/không khả dụng",
+      "status": 1,
+      "automation": 2,
+      "expected": "Cảnh báo để chọn GV khác"
+    },
+    {
+      "id": "CLS_007_CLOSE",
+      "qase": 5020,
+      "suite": 282,
+      "title": "[CLS_007_CLOSE] Trạng thái lớp: close",
+      "status": 1,
+      "automation": 2,
+      "expected": "Sau thao tác UI, đọc lại API có trạng thái COMPLETED."
+    },
+    {
+      "id": "CLS_007_REOPEN",
+      "qase": 5021,
+      "suite": 282,
+      "title": "[CLS_007_REOPEN] Trạng thái lớp: reopen",
+      "status": 1,
+      "automation": 2,
+      "expected": "Sau thao tác UI, đọc lại API có trạng thái ACTIVE."
+    },
+    {
+      "id": "CLS_008",
+      "qase": 4895,
+      "suite": 282,
+      "title": "[CLS_008] Sửa thông tin lớp",
+      "status": 1,
+      "automation": 2,
+      "expected": "Cập nhật thành công"
+    },
+    {
+      "id": "MEM_001",
+      "qase": 4896,
+      "suite": 283,
+      "title": "[MEM_001] Thêm học viên vào lớp",
+      "status": 1,
+      "automation": 2,
+      "expected": "HV xuất hiện trong danh sách"
+    },
+    {
+      "id": "MEM_002",
+      "qase": 4897,
+      "suite": 283,
+      "title": "[MEM_002] Thêm học viên đã có trong lớp",
+      "status": 1,
+      "automation": 2,
+      "expected": "Không ghi danh trùng; khi thực sự yêu cầu thêm trùng, thông báo đã có trong lớp và giữ nguyên roster."
+    },
+    {
+      "id": "MEM_003_CANCEL",
+      "qase": 5022,
+      "suite": 283,
+      "title": "[MEM_003_CANCEL] Xóa thành viên: cancel",
+      "status": 1,
+      "automation": 2,
+      "expected": "Hủy giữ nguyên thành viên của lớp riêng."
+    },
+    {
+      "id": "MEM_003_CONFIRM",
+      "qase": 5023,
+      "suite": 283,
+      "title": "[MEM_003_CONFIRM] Xóa thành viên: confirm",
+      "status": 1,
+      "automation": 2,
+      "expected": "Xác nhận xóa: roster lớp riêng không còn thành viên đó."
+    },
+    {
+      "id": "MEM_004_BELOW",
+      "qase": 5024,
+      "suite": 283,
+      "title": "[MEM_004_BELOW] Sĩ số 149 theo max đã chốt 150",
+      "status": 1,
+      "automation": 2,
+      "expected": "Mục tiêu: thêm thành149 được phép. Hiện BLOCKED do chưa triển khai fixture/procedure; không phải thiếu ngưỡng yêu cầu."
+    },
+    {
+      "id": "MEM_004_AT",
+      "qase": 5025,
+      "suite": 283,
+      "title": "[MEM_004_AT] Sĩ số 150 theo max đã chốt 150",
+      "status": 1,
+      "automation": 2,
+      "expected": "Mục tiêu: thêm thành150 được phép. Hiện BLOCKED do chưa triển khai fixture/procedure; không phải thiếu ngưỡng yêu cầu."
+    },
+    {
+      "id": "MEM_004_ABOVE",
+      "qase": 5026,
+      "suite": 283,
+      "title": "[MEM_004_ABOVE] Sĩ số 151 theo max đã chốt 150",
+      "status": 1,
+      "automation": 2,
+      "expected": "Mục tiêu: thêm thành151 phải bị từ chối, giữ150. Hiện BLOCKED do chưa triển khai fixture/procedure; không phải thiếu ngưỡng yêu cầu."
+    },
+    {
+      "id": "MEM_005",
+      "qase": 4900,
+      "suite": 283,
+      "title": "[MEM_005] Giáo viên chỉ quản lý lớp mình phụ trách",
+      "status": 1,
+      "automation": 2,
+      "expected": "Bị từ chối"
+    },
+    {
+      "id": "CLV_001",
+      "qase": 4901,
+      "suite": 284,
+      "title": "[CLV_001] Học viên chỉ thấy lớp mình tham gia",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chỉ lớp của HV; có tên lớp, GV, sĩ số, trạng thái"
+    },
+    {
+      "id": "CLV_002",
+      "qase": 4902,
+      "suite": 284,
+      "title": "[CLV_002] Giáo viên chỉ thấy lớp mình phụ trách",
+      "status": 1,
+      "automation": 2,
+      "expected": "Đúng lớp phụ trách"
+    },
+    {
+      "id": "CLV_003",
+      "qase": 4903,
+      "suite": 284,
+      "title": "[CLV_003] Chưa thuộc lớp nào",
+      "status": 1,
+      "automation": 2,
+      "expected": "Thông báo chưa có lớp + gợi ý liên hệ"
+    },
+    {
+      "id": "ASG_001_WRITING",
+      "qase": 5027,
+      "suite": 285,
+      "title": "[ASG_001_WRITING] Lọc bài theo kỹ năng Writing",
+      "status": 1,
+      "automation": 2,
+      "expected": "Danh sách có bài tập và mọi thẻ đều thuộc kỹ năng Writing."
+    },
+    {
+      "id": "ASG_001_SPEAKING",
+      "qase": 5028,
+      "suite": 285,
+      "title": "[ASG_001_SPEAKING] Lọc bài theo kỹ năng Speaking",
+      "status": 1,
+      "automation": 2,
+      "expected": "Danh sách có bài tập và mọi thẻ đều thuộc kỹ năng Speaking."
+    },
+    {
+      "id": "ASG_001_READING",
+      "qase": 5029,
+      "suite": 285,
+      "title": "[ASG_001_READING] Lọc bài theo kỹ năng Reading",
+      "status": 1,
+      "automation": 2,
+      "expected": "Danh sách có bài tập và mọi thẻ đều thuộc kỹ năng Reading."
+    },
+    {
+      "id": "ASG_001_LISTENING",
+      "qase": 5030,
+      "suite": 285,
+      "title": "[ASG_001_LISTENING] Lọc bài theo kỹ năng Listening",
+      "status": 1,
+      "automation": 2,
+      "expected": "Danh sách có bài tập và mọi thẻ đều thuộc kỹ năng Listening."
+    },
+    {
+      "id": "ASG_002",
+      "qase": 4905,
+      "suite": 285,
+      "title": "[ASG_002] Lọc theo trạng thái mở/đóng + tìm từ khóa",
+      "status": 1,
+      "automation": 2,
+      "expected": "Kết quả đúng; xóa lọc trả danh sách đầy đủ (USA06)"
+    },
+    {
+      "id": "ASG_003_CANCEL",
+      "qase": 5031,
+      "suite": 285,
+      "title": "[ASG_003_CANCEL] Xóa bài có bài nộp: cancel",
+      "status": 1,
+      "automation": 2,
+      "expected": "Có cảnh báo dữ liệu bài nộp; Hủy giữ nguyên bài."
+    },
+    {
+      "id": "ASG_003_CONFIRM",
+      "qase": 5032,
+      "suite": 285,
+      "title": "[ASG_003_CONFIRM] Xóa bài có bài nộp: confirm",
+      "status": 1,
+      "automation": 2,
+      "expected": "Có cảnh báo; sau Xác nhận, GET bài trả 404 và danh sách không còn bài đó."
+    },
+    {
+      "id": "ASG_004",
+      "qase": 4907,
+      "suite": 286,
+      "title": "[ASG_004] Tạo bài tập Viết hợp lệ và lưu nháp",
+      "status": 1,
+      "automation": 2,
+      "expected": "Tạo thành công ở trạng thái Nháp"
+    },
+    {
+      "id": "ASG_005",
+      "qase": 4908,
+      "suite": 286,
+      "title": "[ASG_005] Tạo bài tập Đọc trắc nghiệm có đáp án + thang điểm",
+      "status": 1,
+      "automation": 2,
+      "expected": "Tạo thành công; hiển thị đúng với HV"
+    },
+    {
+      "id": "ASG_006",
+      "qase": 4909,
+      "suite": 286,
+      "title": "[ASG_006] Tạo bài tập Nghe tải file âm thanh hợp lệ",
+      "status": 1,
+      "automation": 2,
+      "expected": "Tải lên được; trình phát hoạt động"
+    },
+    {
+      "id": "ASG_007",
+      "qase": 4910,
+      "suite": 286,
+      "title": "[ASG_007] Upload tệp sai định dạng (.exe) cho bài Nghe",
+      "status": 1,
+      "automation": 2,
+      "expected": "Bị từ chối, báo lỗi cụ thể"
+    },
+    {
+      "id": "ASG_008_BELOW",
+      "qase": 5033,
+      "suite": 286,
+      "title": "[ASG_008_BELOW] Biên ASG_008: max-1",
+      "status": 1,
+      "automation": 2,
+      "expected": "BLOCKED nếu chưa có ngưỡng tối đa được phê duyệt; không tự lấy ngưỡng từ code."
+    },
+    {
+      "id": "ASG_008_AT",
+      "qase": 5034,
+      "suite": 286,
+      "title": "[ASG_008_AT] Biên ASG_008: max+0",
+      "status": 1,
+      "automation": 2,
+      "expected": "BLOCKED nếu chưa có ngưỡng tối đa được phê duyệt; không tự lấy ngưỡng từ code."
+    },
+    {
+      "id": "ASG_008_ABOVE",
+      "qase": 5035,
+      "suite": 286,
+      "title": "[ASG_008_ABOVE] Biên ASG_008: max+1",
+      "status": 1,
+      "automation": 2,
+      "expected": "BLOCKED nếu chưa có ngưỡng tối đa được phê duyệt; không tự lấy ngưỡng từ code."
+    },
+    {
+      "id": "ASG_009",
+      "qase": 4912,
+      "suite": 286,
+      "title": "[ASG_009] Thiếu tiêu đề bắt buộc",
+      "status": 1,
+      "automation": 2,
+      "expected": "Báo lỗi trường bắt buộc"
+    },
+    {
+      "id": "ASG_010",
+      "qase": 4913,
+      "suite": 286,
+      "title": "[ASG_010] Số lần làm tối đa = -1",
+      "status": 1,
+      "automation": 2,
+      "expected": "Không lưu; thông báo tại trường 'Số lần làm tối đa' nêu phải là số nguyên ≥ 1"
+    },
+    {
+      "id": "ASG_011",
+      "qase": 4914,
+      "suite": 286,
+      "title": "[ASG_011] Số lần làm tối đa = 0",
+      "status": 1,
+      "automation": 2,
+      "expected": "Không lưu; thông báo tại trường 'Số lần làm tối đa' nêu phải ≥ 1"
+    },
+    {
+      "id": "ASG_012",
+      "qase": 4915,
+      "suite": 286,
+      "title": "[ASG_012] Số lần làm tối đa = 1",
+      "status": 1,
+      "automation": 2,
+      "expected": "Lưu thành công; bài xuất hiện ở danh sách, chi tiết hiển thị số lần tối đa = 1"
+    },
+    {
+      "id": "ASG_013",
+      "qase": 4916,
+      "suite": 286,
+      "title": "[ASG_013] Số lần làm tối đa = 2",
+      "status": 1,
+      "automation": 2,
+      "expected": "Lưu thành công; chi tiết hiển thị số lần tối đa = 2"
+    },
+    {
+      "id": "ASG_014",
+      "qase": 4917,
+      "suite": 286,
+      "title": "[ASG_014] Số lần làm tối đa = 1000",
+      "status": 1,
+      "automation": 2,
+      "expected": "Hệ thống chấp nhận hoặc báo giới hạn trên rõ ràng (cần xác nhận giới hạn); không lỗi 500"
+    },
+    {
+      "id": "ASG_015_MAXIMUMSCORE_NEG_1",
+      "qase": 5036,
+      "suite": 286,
+      "title": "[ASG_015_MAXIMUMSCORE_NEG_1] Điểm maximumScore = -1",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chưa có miền giá trị được phê duyệt: BLOCKED, không lấy hành vi sản phẩm làm đáp án."
+    },
+    {
+      "id": "ASG_015_MAXIMUMSCORE_0",
+      "qase": 5037,
+      "suite": 286,
+      "title": "[ASG_015_MAXIMUMSCORE_0] Điểm maximumScore = 0",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chưa có miền giá trị được phê duyệt: BLOCKED, không lấy hành vi sản phẩm làm đáp án."
+    },
+    {
+      "id": "ASG_015_MAXIMUMSCORE_0_5",
+      "qase": 5038,
+      "suite": 286,
+      "title": "[ASG_015_MAXIMUMSCORE_0_5] Điểm maximumScore = 0.5",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chưa có miền giá trị được phê duyệt: BLOCKED, không lấy hành vi sản phẩm làm đáp án."
+    },
+    {
+      "id": "ASG_015_MAXIMUMSCORE_1000",
+      "qase": 5039,
+      "suite": 286,
+      "title": "[ASG_015_MAXIMUMSCORE_1000] Điểm maximumScore = 1000",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chưa có miền giá trị được phê duyệt: BLOCKED, không lấy hành vi sản phẩm làm đáp án."
+    },
+    {
+      "id": "ASG_015_QUESTIONSCORE_NEG_1",
+      "qase": 5040,
+      "suite": 286,
+      "title": "[ASG_015_QUESTIONSCORE_NEG_1] Điểm questionScore = -1",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chưa có miền giá trị được phê duyệt: BLOCKED, không lấy hành vi sản phẩm làm đáp án."
+    },
+    {
+      "id": "ASG_015_QUESTIONSCORE_0",
+      "qase": 5041,
+      "suite": 286,
+      "title": "[ASG_015_QUESTIONSCORE_0] Điểm questionScore = 0",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chưa có miền giá trị được phê duyệt: BLOCKED, không lấy hành vi sản phẩm làm đáp án."
+    },
+    {
+      "id": "ASG_015_QUESTIONSCORE_0_5",
+      "qase": 5042,
+      "suite": 286,
+      "title": "[ASG_015_QUESTIONSCORE_0_5] Điểm questionScore = 0.5",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chưa có miền giá trị được phê duyệt: BLOCKED, không lấy hành vi sản phẩm làm đáp án."
+    },
+    {
+      "id": "ASG_015_QUESTIONSCORE_1000",
+      "qase": 5043,
+      "suite": 286,
+      "title": "[ASG_015_QUESTIONSCORE_1000] Điểm questionScore = 1000",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chưa có miền giá trị được phê duyệt: BLOCKED, không lấy hành vi sản phẩm làm đáp án."
+    },
+    {
+      "id": "ASG_016",
+      "qase": 4919,
+      "suite": 286,
+      "title": "[ASG_016] Hạn nộp ở quá khứ",
+      "status": 1,
+      "automation": 2,
+      "expected": "Cảnh báo/từ chối"
+    },
+    {
+      "id": "ASG_017",
+      "qase": 4920,
+      "suite": 287,
+      "title": "[ASG_017] Nháp → Mở bài tập (có hộp xác nhận)",
+      "status": 1,
+      "automation": 2,
+      "expected": "Trạng thái Mở; HV thấy bài"
+    },
+    {
+      "id": "ASG_018",
+      "qase": 4921,
+      "suite": 287,
+      "title": "[ASG_018] Mở bài khi hạn nộp đã qua",
+      "status": 1,
+      "automation": 2,
+      "expected": "Yêu cầu cập nhật hạn nộp trước khi mở"
+    },
+    {
+      "id": "ASG_019",
+      "qase": 4922,
+      "suite": 288,
+      "title": "[ASG_019] Mở → Khóa bài tập; HV không nộp mới được",
+      "status": 1,
+      "automation": 2,
+      "expected": "Trạng thái Đã khóa; HV bị chặn"
+    },
+    {
+      "id": "ASG_020",
+      "qase": 4923,
+      "suite": 288,
+      "title": "[ASG_020] Hủy xác nhận khóa",
+      "status": 1,
+      "automation": 2,
+      "expected": "Giữ nguyên trạng thái Mở"
+    },
+    {
+      "id": "ASG_021",
+      "qase": 4924,
+      "suite": 287,
+      "title": "[ASG_021] Khóa → Mở lại",
+      "status": 1,
+      "automation": 2,
+      "expected": "Trạng thái Mở; HV làm được"
+    },
+    {
+      "id": "ASG_022",
+      "qase": 4925,
+      "suite": 285,
+      "title": "[ASG_022] HV không thấy bài ở trạng thái Nháp",
+      "status": 1,
+      "automation": 2,
+      "expected": "Không hiển thị bài Nháp"
+    },
+    {
+      "id": "DO_001",
+      "qase": 4926,
+      "suite": 289,
+      "title": "[DO_001] Xem chi tiết bài tập",
+      "status": 1,
+      "automation": 2,
+      "expected": "Thấy tên, hạn nộp, kỹ năng, số lần còn lại, lịch sử nộp"
+    },
+    {
+      "id": "DO_002",
+      "qase": 4927,
+      "suite": 289,
+      "title": "[DO_002] Xem bài đã khóa / chưa mở",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chỉ xem tổng quan; không cho làm bài"
+    },
+    {
+      "id": "DO_003",
+      "qase": 4928,
+      "suite": 290,
+      "title": "[DO_003] Làm bài Viết: nhập nội dung và lưu",
+      "status": 1,
+      "automation": 2,
+      "expected": "Lưu thành công; reload vẫn còn nội dung"
+    },
+    {
+      "id": "DO_004_MIN_BELOW",
+      "qase": 5044,
+      "suite": 290,
+      "title": "[DO_004_MIN_BELOW] DO_004: MIN_BELOW",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chưa có quy tắc/dữ liệu được phê duyệt thì ghi BLOCKED riêng cho tình huống; không coi đã chạy thao tác thực tế."
+    },
+    {
+      "id": "DO_004_MIN_AT",
+      "qase": 5045,
+      "suite": 290,
+      "title": "[DO_004_MIN_AT] DO_004: MIN_AT",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chưa có quy tắc/dữ liệu được phê duyệt thì ghi BLOCKED riêng cho tình huống; không coi đã chạy thao tác thực tế."
+    },
+    {
+      "id": "DO_004_MAX_AT",
+      "qase": 5046,
+      "suite": 290,
+      "title": "[DO_004_MAX_AT] DO_004: MAX_AT",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chưa có quy tắc/dữ liệu được phê duyệt thì ghi BLOCKED riêng cho tình huống; không coi đã chạy thao tác thực tế."
+    },
+    {
+      "id": "DO_004_MAX_ABOVE",
+      "qase": 5047,
+      "suite": 290,
+      "title": "[DO_004_MAX_ABOVE] DO_004: MAX_ABOVE",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chưa có quy tắc/dữ liệu được phê duyệt thì ghi BLOCKED riêng cho tình huống; không coi đã chạy thao tác thực tế."
+    },
+    {
+      "id": "DO_005",
+      "qase": 4930,
+      "suite": 290,
+      "title": "[DO_005] Tải tệp bài viết sai định dạng",
+      "status": 1,
+      "automation": 2,
+      "expected": "Báo lỗi định dạng"
+    },
+    {
+      "id": "DO_006",
+      "qase": 4931,
+      "suite": 291,
+      "title": "[DO_006] Bài Nói: ghi âm → nghe lại → lưu",
+      "status": 1,
+      "automation": 2,
+      "expected": "Tệp tải lên và liên kết vào bài làm"
+    },
+    {
+      "id": "DO_007",
+      "qase": 4932,
+      "suite": 291,
+      "title": "[DO_007] Ghi âm lại sau khi hủy bản tạm",
+      "status": 1,
+      "automation": 2,
+      "expected": "Bản mới thay thế bản cũ"
+    },
+    {
+      "id": "DO_008",
+      "qase": 4933,
+      "suite": 291,
+      "title": "[DO_008] Từ chối quyền micro",
+      "status": 1,
+      "automation": 2,
+      "expected": "Nhắc cấp quyền micro"
+    },
+    {
+      "id": "DO_009",
+      "qase": 4934,
+      "suite": 292,
+      "title": "[DO_009] Bài Đọc: trả lời đủ và lưu",
+      "status": 1,
+      "automation": 2,
+      "expected": "Đáp án Đọc được ghi nhận đúng; đối chiếu chính xác bài nộp và câu hỏi."
+    },
+    {
+      "id": "DO_010",
+      "qase": 4935,
+      "suite": 292,
+      "title": "[DO_010] Chưa trả lời hết: cảnh báo số câu trống",
+      "status": 1,
+      "automation": 2,
+      "expected": "Cảnh báo đúng số câu còn trống"
+    },
+    {
+      "id": "DO_011",
+      "qase": 4936,
+      "suite": 293,
+      "title": "[DO_011] Bài Nghe: phát audio + chọn đáp án",
+      "status": 1,
+      "automation": 2,
+      "expected": "Audio phát được; đáp án Nghe được lưu đúng bài nộp/module."
+    },
+    {
+      "id": "DO_012_FIRST",
+      "qase": 5048,
+      "suite": 293,
+      "title": "[DO_012_FIRST] Phát audio 1 lần, không áp giới hạn lượt nghe",
+      "status": 1,
+      "automation": 2,
+      "expected": "1 lần phát audio thành công, nút phát vẫn bật và không mất thêm lượt làm bài. Chỉ kết luận cho số lần đã lấy mẫu."
+    },
+    {
+      "id": "DO_012_LAST",
+      "qase": 5049,
+      "suite": 293,
+      "title": "[DO_012_LAST] Phát audio 3 lần, không áp giới hạn lượt nghe",
+      "status": 1,
+      "automation": 2,
+      "expected": "3 lần phát audio thành công, nút phát vẫn bật và không mất thêm lượt làm bài. Chỉ kết luận cho số lần đã lấy mẫu."
+    },
+    {
+      "id": "DO_012_EXCEEDED",
+      "qase": 5050,
+      "suite": 293,
+      "title": "[DO_012_EXCEEDED] Phát audio 5 lần, không áp giới hạn lượt nghe",
+      "status": 1,
+      "automation": 2,
+      "expected": "5 lần phát audio thành công, nút phát vẫn bật và không mất thêm lượt làm bài. Chỉ kết luận cho số lần đã lấy mẫu."
+    },
+    {
+      "id": "DO_013",
+      "qase": 4938,
+      "suite": 295,
+      "title": "[DO_013] Nộp bài: hộp thoại xác nhận → Xác nhận",
+      "status": 1,
+      "automation": 2,
+      "expected": "Trạng thái Đã nộp; ghi thời gian nộp; chuyển trang kết quả nộp"
+    },
+    {
+      "id": "DO_014",
+      "qase": 4939,
+      "suite": 295,
+      "title": "[DO_014] Nộp bài: Hủy xác nhận",
+      "status": 1,
+      "automation": 2,
+      "expected": "Quay lại màn làm bài, bài chưa nộp"
+    },
+    {
+      "id": "DO_015",
+      "qase": 4940,
+      "suite": 295,
+      "title": "[DO_015] Nhấn nộp bài hai lần liên tiếp",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chỉ tạo 1 bài nộp; không tăng 2 lần số lần làm"
+    },
+    {
+      "id": "DO_016",
+      "qase": 4941,
+      "suite": 295,
+      "title": "[DO_016] Mất mạng khi nộp",
+      "status": 1,
+      "automation": 2,
+      "expected": "Báo lỗi đường truyền; gửi lại không mất nội dung"
+    },
+    {
+      "id": "DO_017",
+      "qase": 4942,
+      "suite": 260,
+      "title": "[DO_017] Hết giờ tự động thu bài",
+      "status": 2,
+      "automation": 0,
+      "expected": "Hệ thống tự nộp bài"
+    },
+    {
+      "id": "DO_018",
+      "qase": 4943,
+      "suite": 295,
+      "title": "[DO_018] Sau khi nộp, số lần làm tăng 1; bài trắc nghiệm được chấm sơ bộ",
+      "status": 1,
+      "automation": 2,
+      "expected": "Số lần +1; Đọc/Nghe có điểm tự động"
+    },
+    {
+      "id": "DO_019_FIRST",
+      "qase": 5051,
+      "suite": 296,
+      "title": "[DO_019_FIRST] Lượt làm bài: FIRST",
+      "status": 1,
+      "automation": 2,
+      "expected": "Lượt còn lại được làm/nộp; khi đủ 2 lượt không tạo được lượt mới, vẫn xem được kết quả."
+    },
+    {
+      "id": "DO_019_LAST",
+      "qase": 5052,
+      "suite": 296,
+      "title": "[DO_019_LAST] Lượt làm bài: LAST",
+      "status": 1,
+      "automation": 2,
+      "expected": "Lượt còn lại được làm/nộp; khi đủ 2 lượt không tạo được lượt mới, vẫn xem được kết quả."
+    },
+    {
+      "id": "DO_019_EXHAUSTED",
+      "qase": 5053,
+      "suite": 296,
+      "title": "[DO_019_EXHAUSTED] Lượt làm bài: EXHAUSTED",
+      "status": 1,
+      "automation": 2,
+      "expected": "Lượt còn lại được làm/nộp; khi đủ 2 lượt không tạo được lượt mới, vẫn xem được kết quả."
+    },
+    {
+      "id": "DO_020",
+      "qase": 4945,
+      "suite": 296,
+      "title": "[DO_020] Làm lại khi bài đã bị khóa",
+      "status": 1,
+      "automation": 2,
+      "expected": "Thông báo bài không còn mở"
+    },
+    {
+      "id": "DO_021",
+      "qase": 4946,
+      "suite": 296,
+      "title": "[DO_021] Lịch sử các lần nộp hiển thị đúng",
+      "status": 1,
+      "automation": 2,
+      "expected": "Thấy thời gian nộp, điểm từng lần, số lượt còn lại"
+    },
+    {
+      "id": "DO_022",
+      "qase": 4947,
+      "suite": 294,
+      "title": "[DO_022] Rà soát bài làm trước khi nộp chính thức theo UC020",
+      "status": 1,
+      "automation": 2,
+      "expected": "Khi chưa nộp, học viên xem được trạng thái câu hỏi và quay lại chỉnh sửa; câu bỏ trống được cảnh báo; bài vẫn chưa nộp."
+    },
+    {
+      "id": "DO_023",
+      "qase": 4948,
+      "suite": 297,
+      "title": "[DO_023] Nhãn trạng thái: Chưa làm → Đang làm → Đã nộp → Đang chấm → Đã chấm",
+      "status": 1,
+      "automation": 2,
+      "expected": "Nhãn có chữ mô tả (không chỉ màu) (USA04)"
+    },
+    {
+      "id": "GRD_001",
+      "qase": 4949,
+      "suite": 298,
+      "title": "[GRD_001] Chấm thủ công hợp lệ",
+      "status": 1,
+      "automation": 2,
+      "expected": "Lưu thành công; trạng thái Đã chấm"
+    },
+    {
+      "id": "GRD_002",
+      "qase": 4950,
+      "suite": 298,
+      "title": "[GRD_002] Nhập điểm -0.1 (thang tối đa 10 - giả định)",
+      "status": 1,
+      "automation": 2,
+      "expected": "Không lưu; báo lỗi điểm phải trong khoảng 0-10 tại ô điểm; trạng thái bài vẫn là Chờ chấm"
+    },
+    {
+      "id": "GRD_003",
+      "qase": 4951,
+      "suite": 298,
+      "title": "[GRD_003] Nhập điểm 0 (thang tối đa 10 - giả định)",
+      "status": 1,
+      "automation": 2,
+      "expected": "Lưu thành công; bài chuyển 'Đã chấm' với điểm 0"
+    },
+    {
+      "id": "GRD_004",
+      "qase": 4952,
+      "suite": 298,
+      "title": "[GRD_004] Nhập điểm 10 (thang tối đa 10 - giả định)",
+      "status": 1,
+      "automation": 2,
+      "expected": "Lưu thành công; bài chuyển 'Đã chấm' với điểm 10"
+    },
+    {
+      "id": "GRD_005",
+      "qase": 4953,
+      "suite": 298,
+      "title": "[GRD_005] Nhập điểm 10.1 (thang tối đa 10 - giả định)",
+      "status": 1,
+      "automation": 2,
+      "expected": "Không lưu; báo lỗi điểm vượt thang tối đa 10; trạng thái bài vẫn là Chờ chấm"
+    },
+    {
+      "id": "GRD_006",
+      "qase": 4954,
+      "suite": 298,
+      "title": "[GRD_006] Điểm không phải số",
+      "status": 1,
+      "automation": 2,
+      "expected": "Báo lỗi hoặc không nhận"
+    },
+    {
+      "id": "GRD_007",
+      "qase": 4955,
+      "suite": 298,
+      "title": "[GRD_007] Nhận xét trống",
+      "status": 1,
+      "automation": 2,
+      "expected": "Hành vi theo quy định (ghi nhận)"
+    },
+    {
+      "id": "GRD_008_ACCEPTED",
+      "qase": 5054,
+      "suite": 299,
+      "title": "[GRD_008_ACCEPTED] Duyệt gợi ý AI: ACCEPTED",
+      "status": 1,
+      "automation": 2,
+      "expected": "Annotation AI được cập nhật đúng trạng thái do giáo viên chọn; AI không tự hoàn tất điểm, giáo viên vẫn lưu được điểm."
+    },
+    {
+      "id": "GRD_008_REJECTED",
+      "qase": 5055,
+      "suite": 299,
+      "title": "[GRD_008_REJECTED] Duyệt gợi ý AI: REJECTED",
+      "status": 1,
+      "automation": 2,
+      "expected": "Annotation AI được cập nhật đúng trạng thái do giáo viên chọn; AI không tự hoàn tất điểm, giáo viên vẫn lưu được điểm."
+    },
+    {
+      "id": "GRD_009",
+      "qase": 4957,
+      "suite": 299,
+      "title": "[GRD_009] AI chậm/gián đoạn → cho chấm thủ công / gửi lại",
+      "status": 1,
+      "automation": 2,
+      "expected": "Báo lỗi tạm thời; vẫn chấm thủ công được"
+    },
+    {
+      "id": "GRD_010_EMPTY",
+      "qase": 5056,
+      "suite": 299,
+      "title": "[GRD_010_EMPTY] GRD_010: EMPTY",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chưa có quy tắc/dữ liệu được phê duyệt thì ghi BLOCKED riêng cho tình huống; không coi đã chạy thao tác thực tế."
+    },
+    {
+      "id": "GRD_010_SHORT",
+      "qase": 5057,
+      "suite": 299,
+      "title": "[GRD_010_SHORT] GRD_010: SHORT",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chưa có quy tắc/dữ liệu được phê duyệt thì ghi BLOCKED riêng cho tình huống; không coi đã chạy thao tác thực tế."
+    },
+    {
+      "id": "GRD_010_OTHER_LANGUAGE",
+      "qase": 5058,
+      "suite": 299,
+      "title": "[GRD_010_OTHER_LANGUAGE] GRD_010: OTHER_LANGUAGE",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chưa có quy tắc/dữ liệu được phê duyệt thì ghi BLOCKED riêng cho tình huống; không coi đã chạy thao tác thực tế."
+    },
+    {
+      "id": "GRD_011",
+      "qase": 4959,
+      "suite": 300,
+      "title": "[GRD_011] AI hỗ trợ chấm Nói: transcript + IPA + điểm đề xuất",
+      "status": 1,
+      "automation": 2,
+      "expected": "Hiển thị transcript, từ sai kèm phiên âm thực và điểm đề xuất."
+    },
+    {
+      "id": "GRD_012",
+      "qase": 4960,
+      "suite": 260,
+      "title": "[GRD_012] Ghi âm chất lượng kém/nhiều tạp âm",
+      "status": 2,
+      "automation": 0,
+      "expected": "Cảnh báo độ chính xác giảm"
+    },
+    {
+      "id": "GRD_013_SCORE_0",
+      "qase": 5059,
+      "suite": 301,
+      "title": "[GRD_013_SCORE_0] Chấm Đọc: 0/10",
+      "status": 1,
+      "automation": 2,
+      "expected": "Hai câu bằng điểm: 0 đáp án đúng phải cho 0/10; đọc lại điểm đã lưu."
+    },
+    {
+      "id": "GRD_013_SCORE_5",
+      "qase": 5060,
+      "suite": 301,
+      "title": "[GRD_013_SCORE_5] Chấm Đọc: 5/10",
+      "status": 1,
+      "automation": 2,
+      "expected": "Hai câu bằng điểm: 1 đáp án đúng phải cho 5/10; đọc lại điểm đã lưu."
+    },
+    {
+      "id": "GRD_013_SCORE_10",
+      "qase": 5061,
+      "suite": 301,
+      "title": "[GRD_013_SCORE_10] Chấm Đọc: 10/10",
+      "status": 1,
+      "automation": 2,
+      "expected": "Hai câu bằng điểm: 2 đáp án đúng phải cho 10/10; đọc lại điểm đã lưu."
+    },
+    {
+      "id": "GRD_014_EXACT",
+      "qase": 5062,
+      "suite": 302,
+      "title": "[GRD_014_EXACT] GRD_014: EXACT",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chưa có quy tắc/dữ liệu được phê duyệt thì ghi BLOCKED riêng cho tình huống; không coi đã chạy thao tác thực tế."
+    },
+    {
+      "id": "GRD_014_CASE",
+      "qase": 5063,
+      "suite": 302,
+      "title": "[GRD_014_CASE] GRD_014: CASE",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chưa có quy tắc/dữ liệu được phê duyệt thì ghi BLOCKED riêng cho tình huống; không coi đã chạy thao tác thực tế."
+    },
+    {
+      "id": "GRD_014_WHITESPACE",
+      "qase": 5064,
+      "suite": 302,
+      "title": "[GRD_014_WHITESPACE] GRD_014: WHITESPACE",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chưa có quy tắc/dữ liệu được phê duyệt thì ghi BLOCKED riêng cho tình huống; không coi đã chạy thao tác thực tế."
+    },
+    {
+      "id": "GRD_015",
+      "qase": 4963,
+      "suite": 301,
+      "title": "[GRD_015] Bài Đọc/Nghe chưa có đáp án chuẩn",
+      "status": 1,
+      "automation": 2,
+      "expected": "Không crash; trạng thái chờ chấm"
+    },
+    {
+      "id": "GRD_016",
+      "qase": 4964,
+      "suite": 298,
+      "title": "[GRD_016] GV không chấm được bài của lớp không phụ trách",
+      "status": 1,
+      "automation": 2,
+      "expected": "Bị từ chối"
+    },
+    {
+      "id": "SCR_001",
+      "qase": 4965,
+      "suite": 303,
+      "title": "[SCR_001] Học viên chỉ thấy điểm của mình",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chỉ điểm cá nhân"
+    },
+    {
+      "id": "SCR_002",
+      "qase": 4966,
+      "suite": 303,
+      "title": "[SCR_002] Giáo viên xem điểm cả lớp; lọc theo bài/khoảng thời gian",
+      "status": 1,
+      "automation": 2,
+      "expected": "Dữ liệu đúng bộ lọc"
+    },
+    {
+      "id": "SCR_003",
+      "qase": 4967,
+      "suite": 303,
+      "title": "[SCR_003] Bài chưa chấm hiển thị 'Đang chấm'",
+      "status": 1,
+      "automation": 2,
+      "expected": "Hiển thị trạng thái thay cho điểm"
+    },
+    {
+      "id": "SCR_004",
+      "qase": 4968,
+      "suite": 304,
+      "title": "[SCR_004] Điều chỉnh điểm kèm lý do; lưu lịch sử",
+      "status": 1,
+      "automation": 2,
+      "expected": "Điều chỉnh điểm kèm lý do; lưu đúng điểm mới và lịch sử oldScore/newScore/note."
+    },
+    {
+      "id": "SCR_005_OUT_OF_RANGE",
+      "qase": 5065,
+      "suite": 304,
+      "title": "[SCR_005_OUT_OF_RANGE] Điều chỉnh điểm: OUT_OF_RANGE",
+      "status": 1,
+      "automation": 2,
+      "expected": "Từ chối điều chỉnh không hợp lệ và giữ nguyên điểm 5 đã lưu."
+    },
+    {
+      "id": "SCR_005_MISSING_REASON",
+      "qase": 5066,
+      "suite": 304,
+      "title": "[SCR_005_MISSING_REASON] Điều chỉnh điểm: MISSING_REASON",
+      "status": 1,
+      "automation": 2,
+      "expected": "Từ chối điều chỉnh không hợp lệ và giữ nguyên điểm 5 đã lưu."
+    },
+    {
+      "id": "RES_001",
+      "qase": 4970,
+      "suite": 305,
+      "title": "[RES_001] Học viên xem kết quả học tập (biểu đồ, TB kỹ năng, % hoàn thành)",
+      "status": 1,
+      "automation": 2,
+      "expected": "Có số liệu đúng so với bảng điểm"
+    },
+    {
+      "id": "RES_002",
+      "qase": 4971,
+      "suite": 305,
+      "title": "[RES_002] Chưa có bài được chấm",
+      "status": 1,
+      "automation": 2,
+      "expected": "Thông báo chưa đủ dữ liệu"
+    },
+    {
+      "id": "RES_003",
+      "qase": 4972,
+      "suite": 306,
+      "title": "[RES_003] Xem bài chữa: đáp án, nhận xét GV, lỗi AI",
+      "status": 1,
+      "automation": 2,
+      "expected": "Hiển thị song song bài làm - đáp án; nhận xét GV; lỗi từ vựng/ngữ pháp/phát âm"
+    },
+    {
+      "id": "RES_004",
+      "qase": 4973,
+      "suite": 306,
+      "title": "[RES_004] Không xem được bài chữa khi chưa chấm",
+      "status": 1,
+      "automation": 2,
+      "expected": "Bị chặn/hiển thị thông báo"
+    },
+    {
+      "id": "RES_005",
+      "qase": 4974,
+      "suite": 307,
+      "title": "[RES_005] Giáo viên đánh giá năng lực học viên",
+      "status": 1,
+      "automation": 2,
+      "expected": "Lưu vào hồ sơ HV"
+    },
+    {
+      "id": "RES_006",
+      "qase": 4975,
+      "suite": 307,
+      "title": "[RES_006] Học viên mới thiếu dữ liệu",
+      "status": 1,
+      "automation": 2,
+      "expected": "Nhắc dữ liệu hạn chế"
+    },
+    {
+      "id": "RES_007",
+      "qase": 4976,
+      "suite": 308,
+      "title": "[RES_007] Theo dõi tiến độ lớp: % hoàn thành, chưa nộp, nộp muộn",
+      "status": 1,
+      "automation": 2,
+      "expected": "Số liệu khớp dữ liệu nộp bài"
+    },
+    {
+      "id": "RES_008_CLASS_COUNT",
+      "qase": 5067,
+      "suite": 309,
+      "title": "[RES_008_CLASS_COUNT] Báo cáo tổng: classCount",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chỉ số classCount hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng."
+    },
+    {
+      "id": "RES_008_COMPLETION_RATE_PERCENT",
+      "qase": 5068,
+      "suite": 309,
+      "title": "[RES_008_COMPLETION_RATE_PERCENT] Báo cáo tổng: completionRatePercent",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chỉ số completionRatePercent hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng."
+    },
+    {
+      "id": "RES_008_AVERAGE_SCORE_PERCENT",
+      "qase": 5069,
+      "suite": 309,
+      "title": "[RES_008_AVERAGE_SCORE_PERCENT] Báo cáo tổng: averageScorePercent",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chỉ số averageScorePercent hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng."
+    },
+    {
+      "id": "RES_008_PENDING_GRADING_COUNT",
+      "qase": 5070,
+      "suite": 309,
+      "title": "[RES_008_PENDING_GRADING_COUNT] Báo cáo tổng: pendingGradingCount",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chỉ số pendingGradingCount hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng."
+    },
+    {
+      "id": "RES_008_USERS",
+      "qase": 5071,
+      "suite": 309,
+      "title": "[RES_008_USERS] Báo cáo tổng: users",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chỉ số users hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng."
+    },
+    {
+      "id": "RES_008_SUBMISSIONS",
+      "qase": 5072,
+      "suite": 309,
+      "title": "[RES_008_SUBMISSIONS] Báo cáo tổng: submissions",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chỉ số submissions hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng."
+    },
+    {
+      "id": "RES_008_DISTRIBUTION",
+      "qase": 5073,
+      "suite": 309,
+      "title": "[RES_008_DISTRIBUTION] Báo cáo tổng: distribution",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chỉ số distribution hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng."
+    },
+    {
+      "id": "RES_009",
+      "qase": 4978,
+      "suite": 309,
+      "title": "[RES_009] Lọc theo thời gian không có dữ liệu",
+      "status": 1,
+      "automation": 2,
+      "expected": "Thông báo chưa có dữ liệu + hướng dẫn mở rộng lọc"
+    },
+    {
+      "id": "RES_010",
+      "qase": 4979,
+      "suite": 309,
+      "title": "[RES_010] Xuất báo cáo",
+      "status": 1,
+      "automation": 2,
+      "expected": "Tải được báo cáo đúng bộ lọc, đọc được nội dung và các số liệu khớp response nguồn của cùng bộ lọc."
+    },
+    {
+      "id": "NFR_001_LOGIN",
+      "qase": 5074,
+      "suite": 310,
+      "title": "[NFR_001_LOGIN] Nhãn form login",
+      "status": 1,
+      "automation": 2,
+      "expected": "Trường trên form login có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc."
+    },
+    {
+      "id": "NFR_001_CLASS_STEP1",
+      "qase": 5075,
+      "suite": 310,
+      "title": "[NFR_001_CLASS_STEP1] Nhãn form class-step1",
+      "status": 1,
+      "automation": 2,
+      "expected": "Trường trên form class-step1 có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc."
+    },
+    {
+      "id": "NFR_001_CLASS_STEP2",
+      "qase": 5076,
+      "suite": 310,
+      "title": "[NFR_001_CLASS_STEP2] Nhãn form class-step2",
+      "status": 1,
+      "automation": 2,
+      "expected": "Trường trên form class-step2 có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc."
+    },
+    {
+      "id": "NFR_001_CLASS",
+      "qase": 5077,
+      "suite": 310,
+      "title": "[NFR_001_CLASS] Nhãn form class",
+      "status": 1,
+      "automation": 2,
+      "expected": "Trường trên form class có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc."
+    },
+    {
+      "id": "NFR_001_ASSIGNMENT",
+      "qase": 5078,
+      "suite": 310,
+      "title": "[NFR_001_ASSIGNMENT] Nhãn form assignment",
+      "status": 1,
+      "automation": 2,
+      "expected": "Trường trên form assignment có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc."
+    },
+    {
+      "id": "NFR_001_GRADING",
+      "qase": 5079,
+      "suite": 310,
+      "title": "[NFR_001_GRADING] Nhãn form grading",
+      "status": 1,
+      "automation": 2,
+      "expected": "Trường trên form grading có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc."
+    },
+    {
+      "id": "NFR_002_LOGIN",
+      "qase": 5080,
+      "suite": 310,
+      "title": "[NFR_002_LOGIN] Loading và chống lặp: login",
+      "status": 1,
+      "automation": 2,
+      "expected": "Thao tác login thành công với dữ liệu đúng và có trạng thái loading/disabled thực tế; nhánh đăng nhập kiểm tra chống gửi lặp."
+    },
+    {
+      "id": "NFR_002_CREATE",
+      "qase": 5081,
+      "suite": 310,
+      "title": "[NFR_002_CREATE] Loading và chống lặp: create",
+      "status": 1,
+      "automation": 2,
+      "expected": "Thao tác create thành công với dữ liệu đúng và có trạng thái loading/disabled thực tế; nhánh đăng nhập kiểm tra chống gửi lặp."
+    },
+    {
+      "id": "NFR_002_SUBMIT",
+      "qase": 5082,
+      "suite": 310,
+      "title": "[NFR_002_SUBMIT] Loading và chống lặp: submit",
+      "status": 1,
+      "automation": 2,
+      "expected": "Thao tác submit thành công với dữ liệu đúng và có trạng thái loading/disabled thực tế; nhánh đăng nhập kiểm tra chống gửi lặp."
+    },
+    {
+      "id": "NFR_002_GRADING",
+      "qase": 5083,
+      "suite": 310,
+      "title": "[NFR_002_GRADING] Loading và chống lặp: grading",
+      "status": 1,
+      "automation": 2,
+      "expected": "Thao tác grading thành công với dữ liệu đúng và có trạng thái loading/disabled thực tế; nhánh đăng nhập kiểm tra chống gửi lặp."
+    },
+    {
+      "id": "NFR_003_BACK_CLASS",
+      "qase": 5084,
+      "suite": 310,
+      "title": "[NFR_003_BACK_CLASS] Nút quay lại class",
+      "status": 1,
+      "automation": 2,
+      "expected": "Nút quay lại class; kết quả đúng yêu cầu của ca gốc và nguồn đặc tả được giữ kèm."
+    },
+    {
+      "id": "NFR_003_BACK_GRADING",
+      "qase": 5085,
+      "suite": 310,
+      "title": "[NFR_003_BACK_GRADING] Nút quay lại grading",
+      "status": 1,
+      "automation": 2,
+      "expected": "Nút quay lại grading; kết quả đúng yêu cầu của ca gốc và nguồn đặc tả được giữ kèm."
+    },
+    {
+      "id": "NFR_003_BACK_RESULT",
+      "qase": 5086,
+      "suite": 310,
+      "title": "[NFR_003_BACK_RESULT] Nút quay lại result",
+      "status": 1,
+      "automation": 2,
+      "expected": "Nút quay lại result; kết quả đúng yêu cầu của ca gốc và nguồn đặc tả được giữ kèm."
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_DASHBOARD",
+      "qase": 5087,
+      "suite": 310,
+      "title": "[NFR_003_MENU_ADMIN_DASHBOARD] Menu admin: dashboard",
+      "status": 1,
+      "automation": 2,
+      "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_ACCOUNTS",
+      "qase": 5088,
+      "suite": 310,
+      "title": "[NFR_003_MENU_ADMIN_ACCOUNTS] Menu admin: accounts",
+      "status": 1,
+      "automation": 2,
+      "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_CLASSES",
+      "qase": 5089,
+      "suite": 310,
+      "title": "[NFR_003_MENU_ADMIN_CLASSES] Menu admin: classes",
+      "status": 1,
+      "automation": 2,
+      "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_TEACHERS",
+      "qase": 5090,
+      "suite": 310,
+      "title": "[NFR_003_MENU_ADMIN_TEACHERS] Menu admin: teachers",
+      "status": 1,
+      "automation": 2,
+      "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_STUDENTS",
+      "qase": 5091,
+      "suite": 310,
+      "title": "[NFR_003_MENU_ADMIN_STUDENTS] Menu admin: students",
+      "status": 1,
+      "automation": 2,
+      "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_REPORTS",
+      "qase": 5092,
+      "suite": 310,
+      "title": "[NFR_003_MENU_ADMIN_REPORTS] Menu admin: reports",
+      "status": 1,
+      "automation": 2,
+      "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_AUDIT_GRADINGS",
+      "qase": 5093,
+      "suite": 310,
+      "title": "[NFR_003_MENU_ADMIN_AUDIT_GRADINGS] Menu admin: audit/gradings",
+      "status": 1,
+      "automation": 2,
+      "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_COVERAGE",
+      "qase": 5094,
+      "suite": 310,
+      "title": "[NFR_003_MENU_ADMIN_COVERAGE] Kiểm kê phạm vi menu admin",
+      "status": 1,
+      "automation": 2,
+      "expected": "Các liên kết menu thực tế đều có ca độc lập; menu mới chưa được khai báo phải ghi BLOCKED để rà bổ sung."
+    },
+    {
+      "id": "NFR_003_MENU_TEACHER_DASHBOARD",
+      "qase": 5095,
+      "suite": 310,
+      "title": "[NFR_003_MENU_TEACHER_DASHBOARD] Menu teacher: dashboard",
+      "status": 1,
+      "automation": 2,
+      "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+    },
+    {
+      "id": "NFR_003_MENU_TEACHER_CLASSES",
+      "qase": 5096,
+      "suite": 310,
+      "title": "[NFR_003_MENU_TEACHER_CLASSES] Menu teacher: classes",
+      "status": 1,
+      "automation": 2,
+      "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+    },
+    {
+      "id": "NFR_003_MENU_TEACHER_ASSIGNMENTS",
+      "qase": 5097,
+      "suite": 310,
+      "title": "[NFR_003_MENU_TEACHER_ASSIGNMENTS] Menu teacher: assignments",
+      "status": 1,
+      "automation": 2,
+      "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+    },
+    {
+      "id": "NFR_003_MENU_TEACHER_PROGRESS",
+      "qase": 5098,
+      "suite": 310,
+      "title": "[NFR_003_MENU_TEACHER_PROGRESS] Menu teacher: progress",
+      "status": 1,
+      "automation": 2,
+      "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+    },
+    {
+      "id": "NFR_003_MENU_TEACHER_COVERAGE",
+      "qase": 5099,
+      "suite": 310,
+      "title": "[NFR_003_MENU_TEACHER_COVERAGE] Kiểm kê phạm vi menu teacher",
+      "status": 1,
+      "automation": 2,
+      "expected": "Các liên kết menu thực tế đều có ca độc lập; menu mới chưa được khai báo phải ghi BLOCKED để rà bổ sung."
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_DASHBOARD",
+      "qase": 5100,
+      "suite": 310,
+      "title": "[NFR_003_MENU_STUDENT_DASHBOARD] Menu student: dashboard",
+      "status": 1,
+      "automation": 2,
+      "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_CLASSES",
+      "qase": 5101,
+      "suite": 310,
+      "title": "[NFR_003_MENU_STUDENT_CLASSES] Menu student: classes",
+      "status": 1,
+      "automation": 2,
+      "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_ASSIGNMENTS",
+      "qase": 5102,
+      "suite": 310,
+      "title": "[NFR_003_MENU_STUDENT_ASSIGNMENTS] Menu student: assignments",
+      "status": 1,
+      "automation": 2,
+      "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_GRADES",
+      "qase": 5103,
+      "suite": 310,
+      "title": "[NFR_003_MENU_STUDENT_GRADES] Menu student: grades",
+      "status": 1,
+      "automation": 2,
+      "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_FEEDBACK",
+      "qase": 5104,
+      "suite": 310,
+      "title": "[NFR_003_MENU_STUDENT_FEEDBACK] Menu student: feedback",
+      "status": 1,
+      "automation": 2,
+      "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_COVERAGE",
+      "qase": 5105,
+      "suite": 310,
+      "title": "[NFR_003_MENU_STUDENT_COVERAGE] Kiểm kê phạm vi menu student",
+      "status": 1,
+      "automation": 2,
+      "expected": "Các liên kết menu thực tế đều có ca độc lập; menu mới chưa được khai báo phải ghi BLOCKED để rà bổ sung."
+    },
+    {
+      "id": "NFR_004_DRAFT",
+      "qase": 5106,
+      "suite": 310,
+      "title": "[NFR_004_DRAFT] Nhãn cùng hành động draft",
+      "status": 1,
+      "automation": 2,
+      "expected": "Hai màn hình cùng hành động draft có nhãn tương đương sau chuẩn hóa từ chỉ đối tượng."
+    },
+    {
+      "id": "NFR_004_CANCEL",
+      "qase": 5107,
+      "suite": 310,
+      "title": "[NFR_004_CANCEL] Nhãn cùng hành động cancel",
+      "status": 1,
+      "automation": 2,
+      "expected": "Hai màn hình cùng hành động cancel có nhãn tương đương sau chuẩn hóa từ chỉ đối tượng."
+    },
+    {
+      "id": "NFR_005_EDIT",
+      "qase": 5108,
+      "suite": 310,
+      "title": "[NFR_005_EDIT] Biểu tượng hành động edit",
+      "status": 1,
+      "automation": 2,
+      "expected": "Biểu tượng hành động edit thống nhất giữa ba danh sách; thiếu dữ liệu so sánh phải BLOCKED."
+    },
+    {
+      "id": "NFR_005_DELETE",
+      "qase": 5109,
+      "suite": 310,
+      "title": "[NFR_005_DELETE] Biểu tượng hành động delete",
+      "status": 1,
+      "automation": 2,
+      "expected": "Biểu tượng hành động delete thống nhất giữa ba danh sách; thiếu dữ liệu so sánh phải BLOCKED."
+    },
+    {
+      "id": "NFR_005_LOCK",
+      "qase": 5110,
+      "suite": 310,
+      "title": "[NFR_005_LOCK] Biểu tượng hành động lock",
+      "status": 1,
+      "automation": 2,
+      "expected": "Biểu tượng hành động lock thống nhất giữa ba danh sách; thiếu dữ liệu so sánh phải BLOCKED."
+    },
+    {
+      "id": "NFR_006",
+      "qase": 4985,
+      "suite": 310,
+      "title": "[NFR_006] Nhãn trạng thái nghiệp vụ cùng ý nghĩa thì hiển thị giống nhau",
+      "status": 1,
+      "automation": 2,
+      "expected": "Cùng một trạng thái có cùng chữ và kiểu hiển thị ở danh sách và chi tiết; trạng thái khác nhau có chữ khác nhau"
+    },
+    {
+      "id": "NFR_007_ACCOUNTS_ACTIVE",
+      "qase": 5111,
+      "suite": 310,
+      "title": "[NFR_007_ACCOUNTS_ACTIVE] Badge accounts ACTIVE",
+      "status": 1,
+      "automation": 2,
+      "expected": "Badge trạng thái đã chọn vẫn có chữ mô tả khi chuyển thang xám."
+    },
+    {
+      "id": "NFR_007_ACCOUNTS_LOCKED",
+      "qase": 5112,
+      "suite": 310,
+      "title": "[NFR_007_ACCOUNTS_LOCKED] Badge accounts LOCKED",
+      "status": 1,
+      "automation": 2,
+      "expected": "Badge trạng thái đã chọn vẫn có chữ mô tả khi chuyển thang xám."
+    },
+    {
+      "id": "NFR_007_ASSIGNMENTS_DRAFT",
+      "qase": 5113,
+      "suite": 310,
+      "title": "[NFR_007_ASSIGNMENTS_DRAFT] Badge assignments DRAFT",
+      "status": 1,
+      "automation": 2,
+      "expected": "Badge trạng thái đã chọn vẫn có chữ mô tả khi chuyển thang xám."
+    },
+    {
+      "id": "NFR_007_ASSIGNMENTS_PUBLISHED",
+      "qase": 5114,
+      "suite": 310,
+      "title": "[NFR_007_ASSIGNMENTS_PUBLISHED] Badge assignments PUBLISHED",
+      "status": 1,
+      "automation": 2,
+      "expected": "Badge trạng thái đã chọn vẫn có chữ mô tả khi chuyển thang xám."
+    },
+    {
+      "id": "NFR_007_ASSIGNMENTS_CLOSED",
+      "qase": 5115,
+      "suite": 310,
+      "title": "[NFR_007_ASSIGNMENTS_CLOSED] Badge assignments CLOSED",
+      "status": 1,
+      "automation": 2,
+      "expected": "Badge trạng thái đã chọn vẫn có chữ mô tả khi chuyển thang xám."
+    },
+    {
+      "id": "NFR_008_CHROME_1920_LOGIN",
+      "qase": 5116,
+      "suite": 310,
+      "title": "[NFR_008_CHROME_1920_LOGIN] Bố cục chrome 1920x1080: login",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form login."
+    },
+    {
+      "id": "NFR_008_CHROME_1920_CLASS_STEP1",
+      "qase": 5117,
+      "suite": 310,
+      "title": "[NFR_008_CHROME_1920_CLASS_STEP1] Bố cục chrome 1920x1080: class-step1",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step1."
+    },
+    {
+      "id": "NFR_008_CHROME_1920_CLASS_STEP2",
+      "qase": 5118,
+      "suite": 310,
+      "title": "[NFR_008_CHROME_1920_CLASS_STEP2] Bố cục chrome 1920x1080: class-step2",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step2."
+    },
+    {
+      "id": "NFR_008_CHROME_1920_CLASS",
+      "qase": 5119,
+      "suite": 310,
+      "title": "[NFR_008_CHROME_1920_CLASS] Bố cục chrome 1920x1080: class",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class."
+    },
+    {
+      "id": "NFR_008_CHROME_1920_ASSIGNMENT",
+      "qase": 5120,
+      "suite": 310,
+      "title": "[NFR_008_CHROME_1920_ASSIGNMENT] Bố cục chrome 1920x1080: assignment",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form assignment."
+    },
+    {
+      "id": "NFR_008_CHROME_1920_GRADING",
+      "qase": 5121,
+      "suite": 310,
+      "title": "[NFR_008_CHROME_1920_GRADING] Bố cục chrome 1920x1080: grading",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form grading."
+    },
+    {
+      "id": "NFR_008_CHROME_1366_LOGIN",
+      "qase": 5122,
+      "suite": 310,
+      "title": "[NFR_008_CHROME_1366_LOGIN] Bố cục chrome 1366x768: login",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form login."
+    },
+    {
+      "id": "NFR_008_CHROME_1366_CLASS_STEP1",
+      "qase": 5123,
+      "suite": 310,
+      "title": "[NFR_008_CHROME_1366_CLASS_STEP1] Bố cục chrome 1366x768: class-step1",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step1."
+    },
+    {
+      "id": "NFR_008_CHROME_1366_CLASS_STEP2",
+      "qase": 5124,
+      "suite": 310,
+      "title": "[NFR_008_CHROME_1366_CLASS_STEP2] Bố cục chrome 1366x768: class-step2",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step2."
+    },
+    {
+      "id": "NFR_008_CHROME_1366_CLASS",
+      "qase": 5125,
+      "suite": 310,
+      "title": "[NFR_008_CHROME_1366_CLASS] Bố cục chrome 1366x768: class",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class."
+    },
+    {
+      "id": "NFR_008_CHROME_1366_ASSIGNMENT",
+      "qase": 5126,
+      "suite": 310,
+      "title": "[NFR_008_CHROME_1366_ASSIGNMENT] Bố cục chrome 1366x768: assignment",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form assignment."
+    },
+    {
+      "id": "NFR_008_CHROME_1366_GRADING",
+      "qase": 5127,
+      "suite": 310,
+      "title": "[NFR_008_CHROME_1366_GRADING] Bố cục chrome 1366x768: grading",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form grading."
+    },
+    {
+      "id": "NFR_008_EDGE_1920_LOGIN",
+      "qase": 5128,
+      "suite": 310,
+      "title": "[NFR_008_EDGE_1920_LOGIN] Bố cục edge 1920x1080: login",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form login."
+    },
+    {
+      "id": "NFR_008_EDGE_1920_CLASS_STEP1",
+      "qase": 5129,
+      "suite": 310,
+      "title": "[NFR_008_EDGE_1920_CLASS_STEP1] Bố cục edge 1920x1080: class-step1",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step1."
+    },
+    {
+      "id": "NFR_008_EDGE_1920_CLASS_STEP2",
+      "qase": 5130,
+      "suite": 310,
+      "title": "[NFR_008_EDGE_1920_CLASS_STEP2] Bố cục edge 1920x1080: class-step2",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step2."
+    },
+    {
+      "id": "NFR_008_EDGE_1920_CLASS",
+      "qase": 5131,
+      "suite": 310,
+      "title": "[NFR_008_EDGE_1920_CLASS] Bố cục edge 1920x1080: class",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class."
+    },
+    {
+      "id": "NFR_008_EDGE_1920_ASSIGNMENT",
+      "qase": 5132,
+      "suite": 310,
+      "title": "[NFR_008_EDGE_1920_ASSIGNMENT] Bố cục edge 1920x1080: assignment",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form assignment."
+    },
+    {
+      "id": "NFR_008_EDGE_1920_GRADING",
+      "qase": 5133,
+      "suite": 310,
+      "title": "[NFR_008_EDGE_1920_GRADING] Bố cục edge 1920x1080: grading",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form grading."
+    },
+    {
+      "id": "NFR_008_EDGE_1366_LOGIN",
+      "qase": 5134,
+      "suite": 310,
+      "title": "[NFR_008_EDGE_1366_LOGIN] Bố cục edge 1366x768: login",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form login."
+    },
+    {
+      "id": "NFR_008_EDGE_1366_CLASS_STEP1",
+      "qase": 5135,
+      "suite": 310,
+      "title": "[NFR_008_EDGE_1366_CLASS_STEP1] Bố cục edge 1366x768: class-step1",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step1."
+    },
+    {
+      "id": "NFR_008_EDGE_1366_CLASS_STEP2",
+      "qase": 5136,
+      "suite": 310,
+      "title": "[NFR_008_EDGE_1366_CLASS_STEP2] Bố cục edge 1366x768: class-step2",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step2."
+    },
+    {
+      "id": "NFR_008_EDGE_1366_CLASS",
+      "qase": 5137,
+      "suite": 310,
+      "title": "[NFR_008_EDGE_1366_CLASS] Bố cục edge 1366x768: class",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class."
+    },
+    {
+      "id": "NFR_008_EDGE_1366_ASSIGNMENT",
+      "qase": 5138,
+      "suite": 310,
+      "title": "[NFR_008_EDGE_1366_ASSIGNMENT] Bố cục edge 1366x768: assignment",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form assignment."
+    },
+    {
+      "id": "NFR_008_EDGE_1366_GRADING",
+      "qase": 5139,
+      "suite": 310,
+      "title": "[NFR_008_EDGE_1366_GRADING] Bố cục edge 1366x768: grading",
+      "status": 1,
+      "automation": 2,
+      "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form grading."
+    },
+    {
+      "id": "NFR_009_ACCOUNTS",
+      "qase": 5140,
+      "suite": 310,
+      "title": "[NFR_009_ACCOUNTS] Tìm rỗng và khôi phục: accounts",
+      "status": 1,
+      "automation": 2,
+      "expected": "Tìm chuỗi không khớp có thông báo rỗng; xóa tìm kiếm khôi phục danh sách có dữ liệu."
+    },
+    {
+      "id": "NFR_009_CLASSES",
+      "qase": 5141,
+      "suite": 310,
+      "title": "[NFR_009_CLASSES] Tìm rỗng và khôi phục: classes",
+      "status": 1,
+      "automation": 2,
+      "expected": "Tìm chuỗi không khớp có thông báo rỗng; xóa tìm kiếm khôi phục danh sách có dữ liệu."
+    },
+    {
+      "id": "NFR_009_ASSIGNMENTS",
+      "qase": 5142,
+      "suite": 310,
+      "title": "[NFR_009_ASSIGNMENTS] Tìm rỗng và khôi phục: assignments",
+      "status": 1,
+      "automation": 2,
+      "expected": "Tìm chuỗi không khớp có thông báo rỗng; xóa tìm kiếm khôi phục danh sách có dữ liệu."
+    },
+    {
+      "id": "LOGIN_026_ADMIN",
+      "qase": 5143,
+      "suite": 275,
+      "title": "[LOGIN_026_ADMIN] Admin nhập sai mật khẩu rồi sửa đúng trên cùng form",
+      "status": 1,
+      "automation": 2,
+      "expected": "Lần đầu từ chối; sau sửa đúng, xác thực đúng ID/email/vai trò ADMIN và vào dashboard admin."
+    },
+    {
+      "id": "LOGIN_026_TEACHER",
+      "qase": 5144,
+      "suite": 275,
+      "title": "[LOGIN_026_TEACHER] Giáo viên nhập sai mật khẩu rồi sửa đúng trên cùng form",
+      "status": 1,
+      "automation": 2,
+      "expected": "Lần đầu từ chối; sau sửa đúng, xác thực đúng ID/email/vai trò TEACHER và vào dashboard teacher."
+    },
+    {
+      "id": "LOGIN_026_STUDENT",
+      "qase": 5145,
+      "suite": 275,
+      "title": "[LOGIN_026_STUDENT] Học viên nhập sai mật khẩu rồi sửa đúng trên cùng form",
+      "status": 1,
+      "automation": 2,
+      "expected": "Lần đầu từ chối; sau sửa đúng, xác thực đúng ID/email/vai trò STUDENT và vào dashboard student."
+    },
+    {
+      "id": "LOGIN_028_LOCKED_TEACHER",
+      "qase": 5146,
+      "suite": 275,
+      "title": "[LOGIN_028_LOCKED_TEACHER] Từ chối đăng nhập giáo viên bị khóa với mật khẩu đúng",
+      "status": 1,
+      "automation": 2,
+      "expected": "Không cấp phiên, ở lại login; hiển thị tài khoản đang bị tạm khóa."
+    },
+    {
+      "id": "LOGIN_028_LOCKED_ADMIN",
+      "qase": 5147,
+      "suite": 275,
+      "title": "[LOGIN_028_LOCKED_ADMIN] Từ chối đăng nhập admin thử nghiệm bị khóa với mật khẩu đúng",
+      "status": 1,
+      "automation": 2,
+      "expected": "Không cấp phiên, ở lại login; hiển thị tài khoản đang bị tạm khóa."
+    },
+    {
+      "id": "LOGOUT_006_TEACHER",
+      "qase": 5148,
+      "suite": 276,
+      "title": "[LOGOUT_006_TEACHER] Đăng xuất giáo viên, kết thúc phiên và chặn dashboard",
+      "status": 1,
+      "automation": 2,
+      "expected": "Phiên cục bộ kết thúc; về login; không truy cập được dashboard yêu cầu xác thực. Không bắt buộc thông báo theo tài liệu đã chốt."
+    },
+    {
+      "id": "LOGOUT_006_STUDENT",
+      "qase": 5149,
+      "suite": 276,
+      "title": "[LOGOUT_006_STUDENT] Đăng xuất học viên, kết thúc phiên và chặn dashboard",
+      "status": 1,
+      "automation": 2,
+      "expected": "Phiên cục bộ kết thúc; về login; không truy cập được dashboard yêu cầu xác thực. Không bắt buộc thông báo theo tài liệu đã chốt."
+    },
+    {
+      "id": "LOGOUT_007_ADMIN",
+      "qase": 5150,
+      "suite": 276,
+      "title": "[LOGOUT_007_ADMIN] Phiên admin đã đăng xuất không còn quyền gọi API",
+      "status": 1,
+      "automation": 2,
+      "expected": "API từ chối quyền truy cập hồ sơ bằng phiên đã đăng xuất (401/403); không trả dữ liệu xác thực."
+    },
+    {
+      "id": "LOGOUT_007_TEACHER",
+      "qase": 5151,
+      "suite": 276,
+      "title": "[LOGOUT_007_TEACHER] Phiên giáo viên đã đăng xuất không còn quyền gọi API",
+      "status": 1,
+      "automation": 2,
+      "expected": "API từ chối quyền truy cập hồ sơ bằng phiên đã đăng xuất (401/403); không trả dữ liệu xác thực."
+    },
+    {
+      "id": "LOGOUT_007_STUDENT",
+      "qase": 5152,
+      "suite": 276,
+      "title": "[LOGOUT_007_STUDENT] Phiên học viên đã đăng xuất không còn quyền gọi API",
+      "status": 1,
+      "automation": 2,
+      "expected": "API từ chối quyền truy cập hồ sơ bằng phiên đã đăng xuất (401/403); không trả dữ liệu xác thực."
+    },
+    {
+      "id": "PROF_013_MIN_BELOW",
+      "qase": 5153,
+      "suite": 277,
+      "title": "[PROF_013_MIN_BELOW] Họ tên 1 ký tự, biên tối thiểu đã chốt 2",
+      "status": 1,
+      "automation": 2,
+      "expected": "Tên một ký tự bị từ chối, không đổi dữ liệu cũ."
+    },
+    {
+      "id": "PROF_013_MIN_AT",
+      "qase": 5154,
+      "suite": 277,
+      "title": "[PROF_013_MIN_AT] Họ tên 2 ký tự, biên tối thiểu đã chốt 2",
+      "status": 1,
+      "automation": 2,
+      "expected": "Tên 2 ký tự được lưu đúng; API và F5 khớp."
+    },
+    {
+      "id": "PROF_013_MIN_ABOVE",
+      "qase": 5155,
+      "suite": 277,
+      "title": "[PROF_013_MIN_ABOVE] Họ tên 3 ký tự, biên tối thiểu đã chốt 2",
+      "status": 1,
+      "automation": 2,
+      "expected": "Tên 3 ký tự được lưu đúng; API và F5 khớp."
+    },
+    {
+      "id": "PROF_014_NO_UPPERCASE",
+      "qase": 5156,
+      "suite": 277,
+      "title": "[PROF_014_NO_UPPERCASE] Mật khẩu mới 8 ký tự thiếu chữ hoa",
+      "status": 1,
+      "automation": 2,
+      "expected": "Từ chối mật khẩu không đạt chính sách đã chốt; giữ mật khẩu cũ và form nhập."
+    },
+    {
+      "id": "PROF_014_NO_DIGIT",
+      "qase": 5157,
+      "suite": 277,
+      "title": "[PROF_014_NO_DIGIT] Mật khẩu mới 8 ký tự thiếu số",
+      "status": 1,
+      "automation": 2,
+      "expected": "Từ chối mật khẩu không đạt chính sách đã chốt; giữ mật khẩu cũ và form nhập."
+    },
+    {
+      "id": "PROF_015_TEACHER",
+      "qase": 5158,
+      "suite": 277,
+      "title": "[PROF_015_TEACHER] Giáo viên đọc và cập nhật hồ sơ của mình",
+      "status": 1,
+      "automation": 2,
+      "expected": "Đúng chủ hồ sơ và vai trò; tên được cập nhật bền vững, không đổi ID/vai trò."
+    },
+    {
+      "id": "PROF_015_STUDENT",
+      "qase": 5159,
+      "suite": 277,
+      "title": "[PROF_015_STUDENT] Học viên đọc và cập nhật hồ sơ của mình",
+      "status": 1,
+      "automation": 2,
+      "expected": "Đúng chủ hồ sơ và vai trò; tên được cập nhật bền vững, không đổi ID/vai trò."
+    },
+    {
+      "id": "USER_014_TEACHER",
+      "qase": 5160,
+      "suite": 278,
+      "title": "[USER_014_TEACHER] Tạo tài khoản giáo viên từ Quản lý tài khoản",
+      "status": 1,
+      "automation": 2,
+      "expected": "Tạo đúng tài khoản TEACHER, hiển thị sau tải lại."
+    },
+    {
+      "id": "USER_014_ADMIN",
+      "qase": 5161,
+      "suite": 278,
+      "title": "[USER_014_ADMIN] Tạo tài khoản admin thử nghiệm từ Quản lý tài khoản",
+      "status": 1,
+      "automation": 2,
+      "expected": "Tạo đúng tài khoản ADMIN riêng, hiển thị sau tải lại; cleanup tài khoản mới."
+    },
+    {
+      "id": "USER_015_CANCEL_LOCK",
+      "qase": 5162,
+      "suite": 278,
+      "title": "[USER_015_CANCEL_LOCK] Hủy khóa tài khoản giữ trạng thái ACTIVE",
+      "status": 1,
+      "automation": 2,
+      "expected": "Không đổi trạng thái ACTIVE, không lưu thao tác bị hủy."
+    },
+    {
+      "id": "USER_015_CANCEL_UNLOCK",
+      "qase": 5163,
+      "suite": 278,
+      "title": "[USER_015_CANCEL_UNLOCK] Hủy mở khóa tài khoản giữ trạng thái LOCKED",
+      "status": 1,
+      "automation": 2,
+      "expected": "Không đổi trạng thái LOCKED, không lưu thao tác bị hủy."
+    },
+    {
+      "id": "RBAC_007_STUDENT_ADMIN",
+      "qase": 5164,
+      "suite": 279,
+      "title": "[RBAC_007_STUDENT_ADMIN] Đổi vai trò STUDENT sang ADMIN, kiểm tra phiên tiếp theo",
+      "status": 1,
+      "automation": 2,
+      "expected": "Đúng ID tài khoản được đổi sang ADMIN; phiên đăng nhập tiếp theo nhận đúng role và dashboard ADMIN."
+    },
+    {
+      "id": "RBAC_007_TEACHER_STUDENT",
+      "qase": 5165,
+      "suite": 279,
+      "title": "[RBAC_007_TEACHER_STUDENT] Đổi vai trò TEACHER sang STUDENT, kiểm tra phiên tiếp theo",
+      "status": 1,
+      "automation": 2,
+      "expected": "Đúng ID tài khoản được đổi sang STUDENT; phiên đăng nhập tiếp theo nhận đúng role và dashboard STUDENT."
+    },
+    {
+      "id": "RBAC_007_TEACHER_ADMIN",
+      "qase": 5166,
+      "suite": 279,
+      "title": "[RBAC_007_TEACHER_ADMIN] Đổi vai trò TEACHER sang ADMIN, kiểm tra phiên tiếp theo",
+      "status": 1,
+      "automation": 2,
+      "expected": "Đúng ID tài khoản được đổi sang ADMIN; phiên đăng nhập tiếp theo nhận đúng role và dashboard ADMIN."
+    },
+    {
+      "id": "RBAC_007_ADMIN_TEACHER",
+      "qase": 5167,
+      "suite": 279,
+      "title": "[RBAC_007_ADMIN_TEACHER] Đổi vai trò ADMIN sang TEACHER, kiểm tra phiên tiếp theo",
+      "status": 1,
+      "automation": 2,
+      "expected": "Đúng ID tài khoản được đổi sang TEACHER; phiên đăng nhập tiếp theo nhận đúng role và dashboard TEACHER."
+    },
+    {
+      "id": "RBAC_007_ADMIN_STUDENT",
+      "qase": 5168,
+      "suite": 279,
+      "title": "[RBAC_007_ADMIN_STUDENT] Đổi vai trò ADMIN sang STUDENT, kiểm tra phiên tiếp theo",
+      "status": 1,
+      "automation": 2,
+      "expected": "Đúng ID tài khoản được đổi sang STUDENT; phiên đăng nhập tiếp theo nhận đúng role và dashboard STUDENT."
+    },
+    {
+      "id": "RBAC_008_TEACHER",
+      "qase": 5169,
+      "suite": 279,
+      "title": "[RBAC_008_TEACHER] TEACHER không có quyền đọc danh sách quản trị qua API",
+      "status": 1,
+      "automation": 2,
+      "expected": "Request bị từ chối quyền (401/403), không trả danh sách tài khoản quản trị."
+    },
+    {
+      "id": "RBAC_008_STUDENT",
+      "qase": 5170,
+      "suite": 279,
+      "title": "[RBAC_008_STUDENT] STUDENT không có quyền đọc danh sách quản trị qua API",
+      "status": 1,
+      "automation": 2,
+      "expected": "Request bị từ chối quyền (401/403), không trả danh sách tài khoản quản trị."
+    },
+    {
+      "id": "TCHR_005",
+      "qase": 5171,
+      "suite": 280,
+      "title": "[TCHR_005] Tìm giáo viên không tồn tại rồi xóa bộ lọc",
+      "status": 1,
+      "automation": 2,
+      "expected": "Không hiển thị giáo viên không khớp; bỏ điều kiện tìm kiếm hoạt động; tìm lại được fixture."
+    },
+    {
+      "id": "TCHR_006",
+      "qase": 5172,
+      "suite": 280,
+      "title": "[TCHR_006] Xem hồ sơ đúng giáo viên, đối chiếu API",
+      "status": 1,
+      "automation": 2,
+      "expected": "Thông tin trên hồ sơ khớp giáo viên đã chọn, không lẫn người khác."
+    },
+    {
+      "id": "STDT_005_NAME",
+      "qase": 5173,
+      "suite": 281,
+      "title": "[STDT_005_NAME] Tạo học viên thiếu họ tên",
+      "status": 1,
+      "automation": 2,
+      "expected": "Không tạo học viên thiếu họ tên; không ghi dữ liệu sai vào API."
+    },
+    {
+      "id": "STDT_005_EMAIL",
+      "qase": 5174,
+      "suite": 281,
+      "title": "[STDT_005_EMAIL] Tạo học viên thiếu email",
+      "status": 1,
+      "automation": 2,
+      "expected": "Không tạo học viên thiếu email; không ghi dữ liệu sai vào API."
+    },
+    {
+      "id": "STDT_005_INVALID_EMAIL",
+      "qase": 5175,
+      "suite": 281,
+      "title": "[STDT_005_INVALID_EMAIL] Tạo học viên có email sai định dạng",
+      "status": 1,
+      "automation": 2,
+      "expected": "Email sai định dạng bị chặn; tài khoản không được tạo, đọc API xác minh."
+    },
+    {
+      "id": "CLV_004_EMPTY_TEACHER",
+      "qase": 5176,
+      "suite": 284,
+      "title": "[CLV_004_EMPTY_TEACHER] Giáo viên chưa phụ trách lớp có thông báo và gợi ý liên hệ",
+      "status": 1,
+      "automation": 2,
+      "expected": "Thông báo chưa có lớp và gợi ý liên hệ người phụ trách; không lấy lỗi mạng làm dữ liệu rỗng."
+    },
+    {
+      "id": "CLV_005_STUDENT",
+      "qase": 5177,
+      "suite": 284,
+      "title": "[CLV_005_STUDENT] Học viên chọn lớp của mình từ danh sách để mở chi tiết",
+      "status": 1,
+      "automation": 2,
+      "expected": "Điều hướng đến đúng lớp học viên đã tham gia, thông tin đúng lớp."
+    },
+    {
+      "id": "CLV_005_TEACHER",
+      "qase": 5178,
+      "suite": 284,
+      "title": "[CLV_005_TEACHER] Giáo viên chọn lớp phụ trách từ danh sách để quản lý",
+      "status": 1,
+      "automation": 2,
+      "expected": "Điều hướng đúng lớp giáo viên phụ trách, thông tin đúng lớp."
+    },
+    {
+      "id": "ASG_023_SPEAKING",
+      "qase": 5179,
+      "suite": 286,
+      "title": "[ASG_023_SPEAKING] Tạo bài Nói và lưu bản nháp",
+      "status": 1,
+      "automation": 2,
+      "expected": "Một bài DRAFT được tạo đúng lớp, đúng module SPEAKING và nội dung đã nhập."
+    },
+    {
+      "id": "ASG_024_TITLE_BELOW",
+      "qase": 5180,
+      "suite": 286,
+      "title": "[ASG_024_TITLE_BELOW] Tiêu đề 199 ký tự theo max đã chốt 200",
+      "status": 1,
+      "automation": 2,
+      "expected": "Tiêu đề 199 ký tự được lưu nguyên vẹn."
+    },
+    {
+      "id": "ASG_024_TITLE_AT",
+      "qase": 5181,
+      "suite": 286,
+      "title": "[ASG_024_TITLE_AT] Tiêu đề 200 ký tự theo max đã chốt 200",
+      "status": 1,
+      "automation": 2,
+      "expected": "Tiêu đề 200 ký tự được lưu nguyên vẹn."
+    },
+    {
+      "id": "ASG_024_TITLE_ABOVE",
+      "qase": 5182,
+      "suite": 286,
+      "title": "[ASG_024_TITLE_ABOVE] Tiêu đề 201 ký tự không được lưu vượt max 200",
+      "status": 1,
+      "automation": 2,
+      "expected": "Không lưu tiêu đề vượt 200. UI chặn nhập thì lưu đúng 200 ký tự; nếu nhận đủ 201 thì báo lỗi và không tạo bài với tiêu đề đó."
+    },
+    {
+      "id": "ASG_025_CANCEL_PUBLISH",
+      "qase": 5183,
+      "suite": 287,
+      "title": "[ASG_025_CANCEL_PUBLISH] Hủy xác nhận mở bản nháp không xuất bản bài",
+      "status": 1,
+      "automation": 2,
+      "expected": "Bài giữ DRAFT; student không được truy cập (403/404)."
+    },
+    {
+      "id": "ASG_026_BLOCK_EXISTING_ATTEMPT",
+      "qase": 5184,
+      "suite": 288,
+      "title": "[ASG_026_BLOCK_EXISTING_ATTEMPT] Khóa bài chặn nộp cuối lượt làm đã bắt đầu trước đó",
+      "status": 1,
+      "automation": 2,
+      "expected": "Từ chối nộp cuối sau khóa (400/403/409/422), không ghi submittedAt; không nhầm lỗi thiếu nội dung với lỗi khóa."
+    },
+    {
+      "id": "GRD_017_SPEAKING",
+      "qase": 5185,
+      "suite": 298,
+      "title": "[GRD_017_SPEAKING] Chấm Nói thủ công, nghe lại và lưu điểm/nhận xét",
+      "status": 1,
+      "automation": 2,
+      "expected": "Lưu đúng điểm 7.5 và nhận xét cho đúng module Nói; mở lại không mất dữ liệu."
+    },
+    {
+      "id": "GRD_018_LISTENING_ZERO",
+      "qase": 5186,
+      "suite": 302,
+      "title": "[GRD_018_LISTENING_ZERO] Chấm tự động Nghe: không câu nào đúng, điểm 0/10",
+      "status": 1,
+      "automation": 2,
+      "expected": "Điểm bằng 0, từ phép tính độc lập 0 câu đúng × 5 điểm."
+    },
+    {
+      "id": "GRD_018_LISTENING_HALF",
+      "qase": 5187,
+      "suite": 302,
+      "title": "[GRD_018_LISTENING_HALF] Chấm tự động Nghe: một trong hai câu đúng, điểm 5/10",
+      "status": 1,
+      "automation": 2,
+      "expected": "Điểm bằng 5, từ phép tính độc lập 1 câu đúng × 5 điểm."
+    },
+    {
+      "id": "GRD_018_LISTENING_FULL",
+      "qase": 5188,
+      "suite": 302,
+      "title": "[GRD_018_LISTENING_FULL] Chấm tự động Nghe: cả hai câu đúng, điểm 10/10",
+      "status": 1,
+      "automation": 2,
+      "expected": "Điểm bằng 10, từ phép tính độc lập 2 câu đúng × 5 điểm."
+    }
+  ]
+}

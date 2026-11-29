@@ -1,0 +1,78 @@
+{
+  "row": 163,
+  "id": "NFR_001_LOGIN",
+  "group": "Phi chức năng",
+  "requirement": "USA01",
+  "technique": "Kiểm thử phi chức năng",
+  "title": "Nhãn form login",
+  "precondition": "Đăng nhập Quản lý",
+  "steps": "1. Chuẩn bị dữ liệu và phiên riêng.\n2. Nhãn form login.\n3. Kiểm tra kết quả, lưu bằng chứng và cleanup.",
+  "testData": "{\"form\":\"login\",\"skipInitialLogin\":true}",
+  "expected": "Trường trên form login có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc.",
+  "priority": "Cao",
+  "sourceReferences": {
+    "USA01": {
+      "pdfPages": [
+        114,
+        115
+      ],
+      "section": "4.1 Usability"
+    }
+  },
+  "parentId": "NFR_001",
+  "variant": {
+    "form": "login",
+    "skipInitialLogin": true
+  },
+  "originalSteps": "Duyệt form đăng nhập, tạo lớp, tạo bài tập, nhập điểm",
+  "originalExpected": "Đủ label hiển thị; lỗi chỉ rõ trường/nguyên nhân",
+  "qaseSyncStatus": "SEE_QASE_MAPPING",
+  "startedAt": "2026-11-20T15:20:02.561Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:20:02.561Z",
+      "status": "PASSED",
+      "durationMs": 422
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:20:02.985Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Nhãn và dấu bắt buộc: login",
+      "at": "2026-11-20T15:20:02.986Z",
+      "status": "PASSED",
+      "durationMs": 620
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:20:03.774Z",
+      "status": "PASSED",
+      "durationMs": 51
+    }
+  ],
+  "screenshots": [
+    "NFR_001_LOGIN/001-login-form.png",
+    "NFR_001_LOGIN/002-step.png",
+    "NFR_001_LOGIN/003-final.png"
+  ],
+  "evidence": [
+    "NFR_001_LOGIN/labels-audit.json",
+    "NFR_001_LOGIN/labels-audit.json",
+    "NFR_001_LOGIN/browser-network-and-loading.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "PASSED",
+  "durationMs": 1266,
+  "finishedAt": "2026-11-20T15:20:03.826Z"
+}

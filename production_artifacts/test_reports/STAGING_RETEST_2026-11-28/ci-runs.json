@@ -1,0 +1,805 @@
+{
+  "total_count": 362,
+  "workflow_runs": [
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-28T16:01:07Z",
+      "head_branch": "staging",
+      "head_sha": "639f942ac94a51709e86759982b10b62f354823d",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/46162883419",
+      "id": 46162883419
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-28T16:00:59Z",
+      "head_branch": "develop",
+      "head_sha": "42b972d62fb51e1ff4a5eefbbd442db62936e600",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/46162869206",
+      "id": 46162869206
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-27T02:34:44Z",
+      "head_branch": "staging",
+      "head_sha": "ae651d4844e128137c8d805cba95730b5ccc05f9",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45929151795",
+      "id": 45929151795
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-27T02:29:48Z",
+      "head_branch": "develop",
+      "head_sha": "3cede781c318896cc65e3b2a88ee40e2f3a92b25",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45928657507",
+      "id": 45928657507
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-27T02:24:54Z",
+      "head_branch": "fix/FE-113-toast-timer-cleanup",
+      "head_sha": "21cbf9ae2c919f6b44b0b30ffe78105cf6892178",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45928183049",
+      "id": 45928183049
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-26T16:00:26Z",
+      "head_branch": "feat/FE-110-class-code-persistence",
+      "head_sha": "1ff3377438e0be8f9552588bf874081048e693ad",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45854618387",
+      "id": 45854618387
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-26T15:43:37Z",
+      "head_branch": "fix/FE-112-submission-result-normalized-score-display",
+      "head_sha": "3c531c120fd62662f334412c8db824ce267a7b8e",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45851942907",
+      "id": 45851942907
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-26T14:54:23Z",
+      "head_branch": "fix/FE-111-admin-users-locked-badge-standardization",
+      "head_sha": "7b0101958b808f00b8d0c56b92dc3e104522c7e6",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45843686662",
+      "id": 45843686662
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-25T14:30:45Z",
+      "head_branch": "staging",
+      "head_sha": "3c4c239bb8f26ee666202e8de5d1c5ecda2766af",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45634855793",
+      "id": 45634855793
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-25T14:00:56Z",
+      "head_branch": "develop",
+      "head_sha": "0c34f3c8aeaf68166a96e1975b4c3128e448c63d",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45629463118",
+      "id": 45629463118
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-25T12:59:34Z",
+      "head_branch": "fix/FE-108-assignment-filters-and-ai-refresh",
+      "head_sha": "ebcdcf85691de25513c657c089bca809afcd7173",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45619071639",
+      "id": 45619071639
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-25T12:47:43Z",
+      "head_branch": "fix/FE-108-assignment-filters-and-ai-refresh",
+      "head_sha": "52309090de3924a9bea3ede7c6e215388569621d",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45617193023",
+      "id": 45617193023
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-25T12:47:42Z",
+      "head_branch": "fix/FE-107-validation-and-empty-states",
+      "head_sha": "427e2fb54bf1b123750f6cbf093b5d54cb37f00b",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45617188700",
+      "id": 45617188700
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-25T12:40:55Z",
+      "head_branch": "fix/FE-108-assignment-filters-and-ai-refresh",
+      "head_sha": "52309090de3924a9bea3ede7c6e215388569621d",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45616094061",
+      "id": 45616094061
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-25T12:40:40Z",
+      "head_branch": "fix/FE-107-validation-and-empty-states",
+      "head_sha": "427e2fb54bf1b123750f6cbf093b5d54cb37f00b",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45616054478",
+      "id": 45616054478
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-25T10:02:37Z",
+      "head_branch": "fix/FE-108-FE-107-tester-defects-resolution",
+      "head_sha": "332fc7e5913639e4c4e8946034963754188f21d6",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45591138046",
+      "id": 45591138046
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-25T08:22:53Z",
+      "head_branch": "staging",
+      "head_sha": "4e5e00e0596ae57a3ef394c99303f00387427821",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45575760329",
+      "id": 45575760329
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-25T08:22:43Z",
+      "head_branch": "develop",
+      "head_sha": "7dde2cd15d932cbeecee54ee38b822ef0c02c00e",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45575737932",
+      "id": 45575737932
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-25T04:48:38Z",
+      "head_branch": "fix/FE-107-tester-defects-resolution",
+      "head_sha": "4a479c16abf92c3bd3fbfa1faafda3157c194b4e",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45549294102",
+      "id": 45549294102
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-25T04:30:22Z",
+      "head_branch": "fix/FE-107-tester-defects-resolution",
+      "head_sha": "6f377255a8280c8c3707de4316c659709c1058cf",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45547230903",
+      "id": 45547230903
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-25T03:58:28Z",
+      "head_branch": "feat/FE-109-mobile-responsive-ui-ux",
+      "head_sha": "0a6fbea3f48a384a742f87d5d1a9cd295cc86d21",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45543582208",
+      "id": 45543582208
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-25T03:48:29Z",
+      "head_branch": "fix/FE-102-writing-minimum-words-validation",
+      "head_sha": "706f47d7c950eeaf98e97c36f6f6f3820e5d7b24",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45542494590",
+      "id": 45542494590
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-25T03:45:35Z",
+      "head_branch": "fix/FE-97-single-module-overview-navigation",
+      "head_sha": "e455b2c5ab9405ab60ff4c00b30ed7392e03d8a5",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45542172051",
+      "id": 45542172051
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-25T03:32:14Z",
+      "head_branch": "feat/FE-109-mobile-responsive-ui-ux",
+      "head_sha": "e8c4e81b044f0d0f4f070d77a64b76b254557782",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45540659430",
+      "id": 45540659430
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-25T03:22:46Z",
+      "head_branch": "feat/FE-109-mobile-responsive-ui-ux",
+      "head_sha": "23c93cfe652eb136ed314c139006edfc08229e28",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45539561318",
+      "id": 45539561318
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-25T03:13:19Z",
+      "head_branch": "feat/FE-109-mobile-responsive-ui-ux",
+      "head_sha": "04aabafa3b1a4e28b9d3779c28110ee9748c60ce",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45538447818",
+      "id": 45538447818
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-25T02:55:42Z",
+      "head_branch": "feat/FE-109-mobile-responsive-ui-ux",
+      "head_sha": "7ac67c4d5ed7604fe621a5782f9773a490c4e858",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45536382268",
+      "id": 45536382268
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-25T02:48:38Z",
+      "head_branch": "feat/FE-109-mobile-responsive-ui-ux",
+      "head_sha": "a8b9f94f87d577081d95ad6f171aca54fd1a0d58",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45535579225",
+      "id": 45535579225
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-25T02:42:11Z",
+      "head_branch": "feat/FE-109-mobile-responsive-ui-ux",
+      "head_sha": "946212ec4b20aa1db2ad1abc13074b32040448f3",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45534835909",
+      "id": 45534835909
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-25T02:26:07Z",
+      "head_branch": "feat/FE-109-mobile-responsive-ui-ux",
+      "head_sha": "ca71caeaaf6289f458f3358d9abfc64013f1d3c6",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45532910541",
+      "id": 45532910541
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-25T02:26:05Z",
+      "head_branch": "fix/FE-97-single-module-overview-navigation",
+      "head_sha": "6854c368946b9bb215ba089e086b58de7c24a14b",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45532905107",
+      "id": 45532905107
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-25T02:26:03Z",
+      "head_branch": "fix/FE-102-writing-minimum-words-validation",
+      "head_sha": "7b88985a881a4a5d8c803dfea63563cdeb5b9b4c",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45532901919",
+      "id": 45532901919
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-24T17:46:31Z",
+      "head_branch": "feat/FE-109-mobile-responsive-ui-ux",
+      "head_sha": "5e1f9245beab2ed7a6eff26228a45b8cdb211a3d",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45452265647",
+      "id": 45452265647
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-24T17:29:05Z",
+      "head_branch": "feat/FE-109-mobile-responsive-ui-ux",
+      "head_sha": "1a13484d24d91123b232df3ed9501f414687625c",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45449070069",
+      "id": 45449070069
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-24T17:12:52Z",
+      "head_branch": "feat/FE-109-mobile-responsive-ui-ux",
+      "head_sha": "167a28c3c64ac1479338f1d98764380679ba72c6",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45446036031",
+      "id": 45446036031
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-24T16:46:40Z",
+      "head_branch": "feat/FE-109-mobile-responsive-ui-ux",
+      "head_sha": "aed278c9f5404b6110be75fd5fe0d3a7e98b5fab",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45441049849",
+      "id": 45441049849
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-24T16:37:44Z",
+      "head_branch": "fix/FE-97-single-module-overview-navigation",
+      "head_sha": "6854c368946b9bb215ba089e086b58de7c24a14b",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45439345317",
+      "id": 45439345317
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-24T16:34:12Z",
+      "head_branch": "fix/FE-102-writing-minimum-words-validation",
+      "head_sha": "7b88985a881a4a5d8c803dfea63563cdeb5b9b4c",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45438653671",
+      "id": 45438653671
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-24T15:37:07Z",
+      "head_branch": "main",
+      "head_sha": "c87644f192661074a67d6feaa436acb15afd0020",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45427598344",
+      "id": 45427598344
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-24T15:20:00Z",
+      "head_branch": "staging",
+      "head_sha": "454b635dd09e6024160080a4c1493d2291750598",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45424266332",
+      "id": 45424266332
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-24T15:08:39Z",
+      "head_branch": "staging",
+      "head_sha": "454b635dd09e6024160080a4c1493d2291750598",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45422050535",
+      "id": 45422050535
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-24T15:02:27Z",
+      "head_branch": "develop",
+      "head_sha": "c4ba59754c1d18d7ea0f791d4c30649d3f0cff92",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45420844444",
+      "id": 45420844444
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-24T14:58:00Z",
+      "head_branch": "fix/FE-99-teachers-detail-signal-timing",
+      "head_sha": "6e73abebf5bdda10e1e9f4ddd166d87f5009a9eb",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45419992580",
+      "id": 45419992580
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-24T14:38:14Z",
+      "head_branch": "develop",
+      "head_sha": "51802b3102dcb6d5ad52920d323ce2a4bd7966af",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45416316001",
+      "id": 45416316001
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-24T11:59:53Z",
+      "head_branch": "fix/FE-107-validation-and-empty-states",
+      "head_sha": "f587096f3da31f0564a601bfa276f6332b33f80a",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45389285810",
+      "id": 45389285810
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-24T11:08:04Z",
+      "head_branch": "fix/FE-107-validation-and-empty-states",
+      "head_sha": "2575114c0c7e11ff5cf3ccb3254b7aa3acd94c16",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45381344960",
+      "id": 45381344960
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-24T09:40:48Z",
+      "head_branch": "fix/FE-107-validation-and-empty-states",
+      "head_sha": "369334793f5e629e881ca9c02c4b21487c5ad419",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45367478260",
+      "id": 45367478260
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-24T09:26:46Z",
+      "head_branch": "fix/FE-107-validation-and-empty-states",
+      "head_sha": "7d75a44ae3b4f973def5e0e9419f778961030290",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45365262648",
+      "id": 45365262648
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-24T09:16:49Z",
+      "head_branch": "fix/FE-107-validation-and-empty-states",
+      "head_sha": "ea071dd89e97794d62206044bb8c7a2b8af222ec",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45363679673",
+      "id": 45363679673
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-24T08:04:15Z",
+      "head_branch": "fix/FE-108-assignment-filters-and-ai-refresh",
+      "head_sha": "e5b200e71f8eec975e190ef28569fbf6cb7ea939",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45352934396",
+      "id": 45352934396
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-24T07:57:35Z",
+      "head_branch": "fix/FE-108-assignment-filters-and-ai-refresh",
+      "head_sha": "b971f137840df005a7e8b2b7ff047079ac7b8f28",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45352025892",
+      "id": 45352025892
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-24T07:46:38Z",
+      "head_branch": "fix/FE-107-validation-and-empty-states",
+      "head_sha": "f403a1c0042d2b3a074c8bf4f7050dc5648a1a62",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45350613211",
+      "id": 45350613211
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-24T07:11:06Z",
+      "head_branch": "feat/FE-92-admin-reset-password-modal",
+      "head_sha": "77ac420aa29fcd6a3cc20013b6711541015d0629",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45346028575",
+      "id": 45346028575
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-24T03:00:54Z",
+      "head_branch": "feat/FE-95-reading-highlighter-and-review-tab",
+      "head_sha": "91c67cc4c9780682d4de0011e772f0741c119504",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45316485110",
+      "id": 45316485110
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-24T02:50:42Z",
+      "head_branch": "feat/FE-94-writing-rich-text-toolbar",
+      "head_sha": "94b3662661429eb4a3772a44c9b88cadb9368348",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45315310934",
+      "id": 45315310934
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-24T02:42:23Z",
+      "head_branch": "feat/FE-94-writing-rich-text-toolbar",
+      "head_sha": "b3d65e5ad51031e31acf483774de6afc3db1c93d",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45314331934",
+      "id": 45314331934
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-24T01:05:48Z",
+      "head_branch": "feat/FE-106-admin-frontend-pages-comprehensive-polish",
+      "head_sha": "dea0ff096c419c1e098d1a40e45ee628caa2fc4c",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45302399209",
+      "id": 45302399209
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-24T00:54:50Z",
+      "head_branch": "feat/FE-106-admin-frontend-pages-comprehensive-polish",
+      "head_sha": "f5dfc8976db302d927b97b142b1c340585a1e0c2",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45300975543",
+      "id": 45300975543
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-23T14:37:54Z",
+      "head_branch": "fix/FE-83-submissions-csv-export",
+      "head_sha": "2c892700bc866c37427ceff626bfcd068a7bd7ff",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45196275289",
+      "id": 45196275289
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-23T14:33:16Z",
+      "head_branch": "feature/BE-84-allow-reduce-max-submissions",
+      "head_sha": "7e106c830c46b59e5567e24d1057f4856cd62408",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45195443069",
+      "id": 45195443069
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-23T13:13:29Z",
+      "head_branch": "feat/FE-106-admin-frontend-pages-comprehensive-polish",
+      "head_sha": "006af2c279f829c717b755286b35d261a7def6c5",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45181786654",
+      "id": 45181786654
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-23T12:46:43Z",
+      "head_branch": "feat/FE-95-reading-highlighter-and-review-tab",
+      "head_sha": "1ff370e0fbaf4763ab37f636f771133fa88c16ee",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45177515741",
+      "id": 45177515741
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-23T12:38:01Z",
+      "head_branch": "feat/FE-106-admin-frontend-pages-comprehensive-polish",
+      "head_sha": "1461901e11e76645945a8b0040201c84835998e1",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45176154456",
+      "id": 45176154456
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-22T08:45:28Z",
+      "head_branch": "feat/FE-106-admin-frontend-pages-comprehensive-polish",
+      "head_sha": "5b47c2410e6a88e4059eff1e67ccb40139ba133b",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45004289258",
+      "id": 45004289258
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-22T08:45:22Z",
+      "head_branch": "feat/FE-95-reading-highlighter-and-review-tab",
+      "head_sha": "d2f2a59b7290479b3d63fe072fe19aaf88b262da",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/45004280862",
+      "id": 45004280862
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-22T04:46:39Z",
+      "head_branch": "feat/FE-95-reading-highlighter-and-review-tab",
+      "head_sha": "d2f2a59b7290479b3d63fe072fe19aaf88b262da",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44986530995",
+      "id": 44986530995
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-22T03:04:03Z",
+      "head_branch": "feat/FE-94-writing-rich-text-toolbar",
+      "head_sha": "5b4e6a6de1ebbd3352f75e3db3d85c9749a1cd29",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44978904162",
+      "id": 44978904162
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-22T02:22:21Z",
+      "head_branch": "feat/FE-105-admin-reports-kpi-and-form-ux-polish",
+      "head_sha": "0db1b42bec6f143daba8018eaa42c571478e353c",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44975779279",
+      "id": 44975779279
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-22T02:20:43Z",
+      "head_branch": "feat/FE-105-admin-reports-kpi-and-form-ux-polish",
+      "head_sha": "07151269c5b05856e2a36fee1b206fd2e9597a0a",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44975650796",
+      "id": 44975650796
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-21T12:41:34Z",
+      "head_branch": "feat/FE-105-admin-reports-kpi-and-form-ux-polish",
+      "head_sha": "b57c2805cfa945c0c18b4db605378a60e804869d",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44905163974",
+      "id": 44905163974
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-21T04:54:57Z",
+      "head_branch": "feat/FE-99-teacher-profile-and-status-fix",
+      "head_sha": "3e6e8a9b094bd24497edd5eae9d05e1b20f44946",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44868370981",
+      "id": 44868370981
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-21T04:15:58Z",
+      "head_branch": "fix/FE-354-assignment-title-200-char-limit",
+      "head_sha": "908d784da82a0a288cc568dad6272a86029e4e5c",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44865244641",
+      "id": 44865244641
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-21T04:08:37Z",
+      "head_branch": "fix/FE-371-reading-single-module-submit-confirm",
+      "head_sha": "8c1538933e4b7f10aefac85dd4559dff71867135",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44864616240",
+      "id": 44864616240
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-21T03:56:41Z",
+      "head_branch": "feat/FE-92-admin-reset-password-modal",
+      "head_sha": "d6a05f70ab3b05adb16a8d69c82c5caad01ed458",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44863627323",
+      "id": 44863627323
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-21T03:44:28Z",
+      "head_branch": "feat/FE-99-teacher-profile-specialization-admin-rbac",
+      "head_sha": "7e9696ccd71fc41b6a1d30ec617d1e1d71566a1a",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44862654110",
+      "id": 44862654110
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-20T15:09:06Z",
+      "head_branch": "feat/FE-98-assignment-open-close-actions",
+      "head_sha": "eae32ca95a8f0b6204125e4955dd18946f7ed867",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44760378530",
+      "id": 44760378530
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-20T14:33:26Z",
+      "head_branch": "feat/BE-90-limit-media-storage-file-size-upload",
+      "head_sha": "b9ec948b996b175abb17d737d77f1b9c071a6833",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44754590377",
+      "id": 44754590377
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-20T14:33:06Z",
+      "head_branch": "feat/FE-98-assignment-open-close-actions",
+      "head_sha": "af3cb3965f1cab705b4cf21e6e112d3352743af4",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44754536285",
+      "id": 44754536285
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-20T14:23:00Z",
+      "head_branch": "feat/FE-101-empty-submission-warning-and-soft-delete",
+      "head_sha": "0e8ab0a2213ea9ca271e9845fee58a663ecb10b2",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44752911857",
+      "id": 44752911857
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-20T14:22:41Z",
+      "head_branch": "feat/BE-90-limit-media-storage-file-size-upload",
+      "head_sha": "f63a0985187f8ccd5f58356940d1abf0e826d609",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44752860008",
+      "id": 44752860008
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-20T14:13:40Z",
+      "head_branch": "feat/FE-98-assignment-open-close-actions",
+      "head_sha": "6ddce3f4cabe56b3d442ef499733ba82408db2f9",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44751413018",
+      "id": 44751413018
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-20T13:46:23Z",
+      "head_branch": "feat/FE-101-empty-submission-warning-and-soft-delete",
+      "head_sha": "4c615a9a72e33e7f8d145c68aa6a769893611e7f",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44747249522",
+      "id": 44747249522
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-20T10:21:40Z",
+      "head_branch": "feat/BE-89-admin-grading-detail-history-and-list-enrichment",
+      "head_sha": "21041be2dde79782d1406641c6ee0e92bbf15817",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44718565329",
+      "id": 44718565329
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-20T10:08:05Z",
+      "head_branch": "feat/FE-101-empty-submission-warning-and-soft-delete",
+      "head_sha": "6711681d5d1bee50ba169b748f75f1f502bb923a",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44716611695",
+      "id": 44716611695
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-20T08:55:23Z",
+      "head_branch": "feat/FE-101-empty-submission-warning-and-soft-delete",
+      "head_sha": "79375fd23aaf9916ea6d612c1eab8466859367de",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44706387424",
+      "id": 44706387424
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-20T08:21:12Z",
+      "head_branch": "staging",
+      "head_sha": "8252cd6f5f5e85c1847d21a3cc6c4e66200eb33c",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44701845370",
+      "id": 44701845370
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-20T08:08:25Z",
+      "head_branch": "develop",
+      "head_sha": "c959bdc9bfefd08823098d90227f073c2acbbd2e",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44700174879",
+      "id": 44700174879
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-20T07:52:15Z",
+      "head_branch": "feat/FE-102-writing-minimum-words-validation",
+      "head_sha": "860f7bfd86a7487236baed650b3e371378588fa7",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44698141974",
+      "id": 44698141974
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-20T07:41:45Z",
+      "head_branch": "feat/FE-102-writing-minimum-words-validation",
+      "head_sha": "fdb558a63c6d5eba91c393e43437e85ad726bda0",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44696853829",
+      "id": 44696853829
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-20T06:49:26Z",
+      "head_branch": "feat/FE-102-writing-minimum-words-validation",
+      "head_sha": "3d71e7826c9ac531a8421574d70dd997ece27a4a",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44690521904",
+      "id": 44690521904
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-20T04:07:14Z",
+      "head_branch": "fix/FE-103-reading-editor-option-loss-and-ai-realtime-update",
+      "head_sha": "e240b3a5fcb018917c1347e5161fee09c3fc613f",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44672256322",
+      "id": 44672256322
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-20T04:01:52Z",
+      "head_branch": "fix/FE-103-reading-editor-option-loss-and-ai-realtime-update",
+      "head_sha": "117fb34a34ffe45d4fa64741bfc9d49896fc41d0",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44671643451",
+      "id": 44671643451
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-20T03:21:20Z",
+      "head_branch": "fix/FE-103-reading-editor-option-loss-and-ai-realtime-update",
+      "head_sha": "8d04e21697d123fe1bda91cab759da973d44d9f0",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44667149446",
+      "id": 44667149446
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-20T03:16:17Z",
+      "head_branch": "fix/FE-103-reading-editor-option-loss-and-ai-realtime-update",
+      "head_sha": "bce126991614200a77424356bc8116124186fc71",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44666572584",
+      "id": 44666572584
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-20T02:36:47Z",
+      "head_branch": "fix/FE-103-reading-editor-option-loss-and-ai-realtime-update",
+      "head_sha": "88b299c433937ba567ff188a1feb3eaa260edc98",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44662041747",
+      "id": 44662041747
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-20T02:01:00Z",
+      "head_branch": "fix/FE-103-reading-editor-option-loss-and-ai-realtime-update",
+      "head_sha": "64523fb14a497c3c2d5f8d0616f2d89db9b9ee1b",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44657745981",
+      "id": 44657745981
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-20T01:43:06Z",
+      "head_branch": "fix/BE-88-student-analytics-rbac-and-phone-validation",
+      "head_sha": "09d2d805b9846daa36a86a46e44c30753da20aaa",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44655639343",
+      "id": 44655639343
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-11-20T01:11:01Z",
+      "head_branch": "fix/FE-97-isolate-module-submission-flow",
+      "head_sha": "248a4ce9ad538fbe04f1347571d629a8755de2f2",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44651684933",
+      "id": 44651684933
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-20T01:07:23Z",
+      "head_branch": "fix/FE-97-isolate-module-submission-flow",
+      "head_sha": "c5d89b5a3df0d84fa69389686a539e8c511a4392",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44651221798",
+      "id": 44651221798
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-11-20T01:02:20Z",
+      "head_branch": "fix/FE-97-isolate-module-submission-flow",
+      "head_sha": "79d86f16cc9e5fd186dd7cfbcf0cc0d461649f5f",
+      "html_url": "https://github.com/hotung9108/EnglishHub/actions/runs/44650565573",
+      "id": 44650565573
+    }
+  ]
+}

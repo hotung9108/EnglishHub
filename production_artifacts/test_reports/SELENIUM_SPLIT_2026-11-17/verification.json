@@ -1,0 +1,719 @@
+{
+  "catalogIds": 288,
+  "procedures": 286,
+  "scopeExclusions": 2,
+  "originalObjectives": 170,
+  "splitParents": 36,
+  "childCases": 154,
+  "offlinePassed": 35,
+  "fullRegressionCompleted": false,
+  "qaseChildrenSynchronized": false,
+  "runs": [
+    {
+      "runId": "2026-11-17T13-38-41-391Z",
+      "total": 20,
+      "counts": {
+        "PASSED": 17,
+        "FAILED": 0,
+        "BLOCKED": 3,
+        "SKIPPED": 0
+      },
+      "status": "INCOMPLETE",
+      "finishedAt": "2026-11-17T13:41:03.846Z",
+      "procedureSha256": "a7a93333a0be4dae455f758c2622746078f56dee1917ccf175024dfbee798eb3",
+      "cleanupDisposition": {
+        "deleted": 22,
+        "retained": 1,
+        "remaining": 0,
+        "allFixturesDeleted": false,
+        "status": "RETAINED_DATA_REQUIRES_FOLLOWUP",
+        "retentionPolicy": "ARCHIVED classes still exist. No automatic purge or database deletion is performed. The environment owner must approve a long-term retention/purge policy."
+      },
+      "cleanupErrors": [],
+      "directory": "srs-2026-11-17T13-38-41-391Z",
+      "results": [
+        {
+          "id": "LOGIN_020_EMAIL",
+          "parentId": "LOGIN_020",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "LOGIN_020_PASSWORD",
+          "parentId": "LOGIN_020",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "LOGIN_021_ADMIN",
+          "parentId": "LOGIN_021",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "LOGIN_021_TEACHER",
+          "parentId": "LOGIN_021",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "LOGIN_021_STUDENT",
+          "parentId": "LOGIN_021",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "USER_004_STUDENT",
+          "parentId": "USER_004",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "USER_004_TEACHER",
+          "parentId": "USER_004",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "USER_004_ADMIN",
+          "parentId": "USER_004",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "USER_007_NAME",
+          "parentId": "USER_007",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "USER_007_EMAIL",
+          "parentId": "USER_007",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "USER_007_ROLE",
+          "parentId": "USER_007",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "ASG_008_BELOW",
+          "parentId": "ASG_008",
+          "status": "BLOCKED",
+          "reason": "Blocked: UC012 yêu cầu chặn file quá dung lượng nhưng PDF Group-04 và file đã chốt không nêu ngưỡng byte tối đa cho audio. Chưa đủ dữ liệu chạy biên limit-1/limit/limit+1; không tự lấy ngưỡng từ code làm đặc tả."
+        },
+        {
+          "id": "ASG_008_AT",
+          "parentId": "ASG_008",
+          "status": "BLOCKED",
+          "reason": "Blocked: UC012 yêu cầu chặn file quá dung lượng nhưng PDF Group-04 và file đã chốt không nêu ngưỡng byte tối đa cho audio. Chưa đủ dữ liệu chạy biên limit-1/limit/limit+1; không tự lấy ngưỡng từ code làm đặc tả."
+        },
+        {
+          "id": "ASG_008_ABOVE",
+          "parentId": "ASG_008",
+          "status": "BLOCKED",
+          "reason": "Blocked: UC012 yêu cầu chặn file quá dung lượng nhưng PDF Group-04 và file đã chốt không nêu ngưỡng byte tối đa cho audio. Chưa đủ dữ liệu chạy biên limit-1/limit/limit+1; không tự lấy ngưỡng từ code làm đặc tả."
+        },
+        {
+          "id": "ASG_009",
+          "parentId": null,
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "GRD_013_SCORE_0",
+          "parentId": "GRD_013",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "GRD_013_SCORE_5",
+          "parentId": "GRD_013",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "GRD_013_SCORE_10",
+          "parentId": "GRD_013",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "NFR_008_CHROME_1366_LOGIN",
+          "parentId": "NFR_008",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "NFR_008_EDGE_1366_LOGIN",
+          "parentId": "NFR_008",
+          "status": "PASSED",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "runId": "2026-11-17T13-43-02-867Z",
+      "total": 24,
+      "counts": {
+        "PASSED": 17,
+        "FAILED": 7,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "status": "FAILED",
+      "finishedAt": "2026-11-17T13:48:10.822Z",
+      "procedureSha256": "88ab67987ea0cea90e3dcc7dec7b7361ed15fa42b29b8720cb9a3c0b6cf261d2",
+      "cleanupDisposition": {
+        "deleted": 33,
+        "retained": 1,
+        "remaining": 0,
+        "allFixturesDeleted": false,
+        "status": "RETAINED_DATA_REQUIRES_FOLLOWUP",
+        "retentionPolicy": "ARCHIVED classes still exist. No automatic purge or database deletion is performed. The environment owner must approve a long-term retention/purge policy."
+      },
+      "cleanupErrors": [],
+      "directory": "srs-2026-11-17T13-43-02-867Z",
+      "results": [
+        {
+          "id": "USER_010_CREATE",
+          "parentId": "USER_010",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "USER_010_EDIT",
+          "parentId": "USER_010",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "USER_013_PAGE",
+          "parentId": "USER_013",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "USER_013_SIZE",
+          "parentId": "USER_013",
+          "status": "FAILED",
+          "reason": "TimeoutError: Missing visible control main input.adm-search-input\nWait timed out after 10210ms"
+        },
+        {
+          "id": "TCHR_003_NAME",
+          "parentId": "TCHR_003",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "TCHR_003_EMAIL",
+          "parentId": "TCHR_003",
+          "status": "FAILED",
+          "reason": "TimeoutError: Expected visible text /Vui lòng nhập.*email|email.*bắt buộc|email.*required|email.*hợp lệ|valid.*email/i\nWait timed out after 10127ms"
+        },
+        {
+          "id": "TCHR_003_DUPLICATE",
+          "parentId": "TCHR_003",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "TCHR_004_LOCK",
+          "parentId": "TCHR_004",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "TCHR_004_UNLOCK",
+          "parentId": "TCHR_004",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "CLS_007_CLOSE",
+          "parentId": "CLS_007",
+          "status": "FAILED",
+          "reason": "TimeoutError: Missing action /^(Đóng lớp|Kết thúc lớp|Close Class|Complete Class)$/i\nWait timed out after 10106ms"
+        },
+        {
+          "id": "CLS_007_REOPEN",
+          "parentId": "CLS_007",
+          "status": "FAILED",
+          "reason": "TimeoutError: Missing action /^(Mở lại lớp|Reopen Class)$/i\nWait timed out after 10301ms"
+        },
+        {
+          "id": "MEM_003_CANCEL",
+          "parentId": "MEM_003",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "MEM_003_CONFIRM",
+          "parentId": "MEM_003",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "ASG_003_CANCEL",
+          "parentId": "ASG_003",
+          "status": "FAILED",
+          "reason": "TimeoutError: Missing action /^(Xóa bài tập|Delete Assignment)$/i\nWait timed out after 10213ms"
+        },
+        {
+          "id": "ASG_003_CONFIRM",
+          "parentId": "ASG_003",
+          "status": "FAILED",
+          "reason": "TimeoutError: Missing action /^(Xóa bài tập|Delete Assignment)$/i\nWait timed out after 10003ms"
+        },
+        {
+          "id": "DO_019_FIRST",
+          "parentId": "DO_019",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "DO_019_LAST",
+          "parentId": "DO_019",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "DO_019_EXHAUSTED",
+          "parentId": "DO_019",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "SCR_005_OUT_OF_RANGE",
+          "parentId": "SCR_005",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "SCR_005_MISSING_REASON",
+          "parentId": "SCR_005",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "NFR_001_LOGIN",
+          "parentId": "NFR_001",
+          "status": "FAILED",
+          "reason": "AssertionError: login: required indicator missing"
+        },
+        {
+          "id": "NFR_003_MENU_TEACHER_CLASSES",
+          "parentId": "NFR_003",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "NFR_003_MENU_STUDENT_COVERAGE",
+          "parentId": "NFR_003",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "NFR_008_CHROME_1366_ASSIGNMENT",
+          "parentId": "NFR_008",
+          "status": "PASSED",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "runId": "2026-11-17T13-49-04-484Z",
+      "total": 3,
+      "counts": {
+        "PASSED": 1,
+        "FAILED": 2,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "status": "FAILED",
+      "finishedAt": "2026-11-17T13:49:57.750Z",
+      "procedureSha256": "82bee5d1575e4cda8b60481e93909865c7db788b19a781ed17484b1368e58790",
+      "cleanupDisposition": {
+        "deleted": 16,
+        "retained": 0,
+        "remaining": 0,
+        "allFixturesDeleted": true,
+        "status": "ALL_DELETED",
+        "retentionPolicy": "ARCHIVED classes still exist. No automatic purge or database deletion is performed. The environment owner must approve a long-term retention/purge policy."
+      },
+      "cleanupErrors": [],
+      "directory": "srs-2026-11-17T13-49-04-484Z",
+      "results": [
+        {
+          "id": "USER_013_SIZE",
+          "parentId": "USER_013",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "TCHR_003_EMAIL",
+          "parentId": "TCHR_003",
+          "status": "FAILED",
+          "reason": "TimeoutError: Expected visible text /Vui lòng nhập.*email|email.*bắt buộc|email.*required|email.*hợp lệ|valid.*email/i\nWait timed out after 10146ms"
+        },
+        {
+          "id": "CLS_007_REOPEN",
+          "parentId": "CLS_007",
+          "status": "FAILED",
+          "reason": "TimeoutError: Missing visible control aside a[href=\"/admin/classes/archive\"]\nWait timed out after 10045ms"
+        }
+      ]
+    },
+    {
+      "runId": "2026-11-17T13-51-38-462Z",
+      "total": 1,
+      "counts": {
+        "PASSED": 1,
+        "FAILED": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "status": "PASSED",
+      "finishedAt": "2026-11-17T13:52:06.118Z",
+      "procedureSha256": "6a8cd922a28ca3a192c7c68e79666753be7620c048734f9541b6b80410a4e1fb",
+      "cleanupDisposition": {
+        "deleted": 14,
+        "retained": 0,
+        "remaining": 0,
+        "allFixturesDeleted": true,
+        "status": "ALL_DELETED",
+        "retentionPolicy": "ARCHIVED classes still exist. No automatic purge or database deletion is performed. The environment owner must approve a long-term retention/purge policy."
+      },
+      "cleanupErrors": [],
+      "directory": "srs-2026-11-17T13-51-38-462Z",
+      "results": [
+        {
+          "id": "CLS_007_REOPEN",
+          "parentId": "CLS_007",
+          "status": "PASSED",
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "latestObservedDistinctCases": 44,
+  "latestObservedCounts": {
+    "PASSED": 36,
+    "FAILED": 5,
+    "BLOCKED": 3,
+    "SKIPPED": 0
+  },
+  "latestObservedResults": [
+    {
+      "id": "LOGIN_020_EMAIL",
+      "parentId": "LOGIN_020",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-38-41-391Z"
+    },
+    {
+      "id": "LOGIN_020_PASSWORD",
+      "parentId": "LOGIN_020",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-38-41-391Z"
+    },
+    {
+      "id": "LOGIN_021_ADMIN",
+      "parentId": "LOGIN_021",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-38-41-391Z"
+    },
+    {
+      "id": "LOGIN_021_TEACHER",
+      "parentId": "LOGIN_021",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-38-41-391Z"
+    },
+    {
+      "id": "LOGIN_021_STUDENT",
+      "parentId": "LOGIN_021",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-38-41-391Z"
+    },
+    {
+      "id": "USER_004_STUDENT",
+      "parentId": "USER_004",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-38-41-391Z"
+    },
+    {
+      "id": "USER_004_TEACHER",
+      "parentId": "USER_004",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-38-41-391Z"
+    },
+    {
+      "id": "USER_004_ADMIN",
+      "parentId": "USER_004",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-38-41-391Z"
+    },
+    {
+      "id": "USER_007_NAME",
+      "parentId": "USER_007",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-38-41-391Z"
+    },
+    {
+      "id": "USER_007_EMAIL",
+      "parentId": "USER_007",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-38-41-391Z"
+    },
+    {
+      "id": "USER_007_ROLE",
+      "parentId": "USER_007",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-38-41-391Z"
+    },
+    {
+      "id": "ASG_008_BELOW",
+      "parentId": "ASG_008",
+      "status": "BLOCKED",
+      "reason": "Blocked: UC012 yêu cầu chặn file quá dung lượng nhưng PDF Group-04 và file đã chốt không nêu ngưỡng byte tối đa cho audio. Chưa đủ dữ liệu chạy biên limit-1/limit/limit+1; không tự lấy ngưỡng từ code làm đặc tả.",
+      "directory": "srs-2026-11-17T13-38-41-391Z"
+    },
+    {
+      "id": "ASG_008_AT",
+      "parentId": "ASG_008",
+      "status": "BLOCKED",
+      "reason": "Blocked: UC012 yêu cầu chặn file quá dung lượng nhưng PDF Group-04 và file đã chốt không nêu ngưỡng byte tối đa cho audio. Chưa đủ dữ liệu chạy biên limit-1/limit/limit+1; không tự lấy ngưỡng từ code làm đặc tả.",
+      "directory": "srs-2026-11-17T13-38-41-391Z"
+    },
+    {
+      "id": "ASG_008_ABOVE",
+      "parentId": "ASG_008",
+      "status": "BLOCKED",
+      "reason": "Blocked: UC012 yêu cầu chặn file quá dung lượng nhưng PDF Group-04 và file đã chốt không nêu ngưỡng byte tối đa cho audio. Chưa đủ dữ liệu chạy biên limit-1/limit/limit+1; không tự lấy ngưỡng từ code làm đặc tả.",
+      "directory": "srs-2026-11-17T13-38-41-391Z"
+    },
+    {
+      "id": "ASG_009",
+      "parentId": null,
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-38-41-391Z"
+    },
+    {
+      "id": "GRD_013_SCORE_0",
+      "parentId": "GRD_013",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-38-41-391Z"
+    },
+    {
+      "id": "GRD_013_SCORE_5",
+      "parentId": "GRD_013",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-38-41-391Z"
+    },
+    {
+      "id": "GRD_013_SCORE_10",
+      "parentId": "GRD_013",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-38-41-391Z"
+    },
+    {
+      "id": "NFR_008_CHROME_1366_LOGIN",
+      "parentId": "NFR_008",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-38-41-391Z"
+    },
+    {
+      "id": "NFR_008_EDGE_1366_LOGIN",
+      "parentId": "NFR_008",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-38-41-391Z"
+    },
+    {
+      "id": "USER_010_CREATE",
+      "parentId": "USER_010",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-43-02-867Z"
+    },
+    {
+      "id": "USER_010_EDIT",
+      "parentId": "USER_010",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-43-02-867Z"
+    },
+    {
+      "id": "USER_013_PAGE",
+      "parentId": "USER_013",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-43-02-867Z"
+    },
+    {
+      "id": "USER_013_SIZE",
+      "parentId": "USER_013",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-49-04-484Z"
+    },
+    {
+      "id": "TCHR_003_NAME",
+      "parentId": "TCHR_003",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-43-02-867Z"
+    },
+    {
+      "id": "TCHR_003_EMAIL",
+      "parentId": "TCHR_003",
+      "status": "FAILED",
+      "reason": "TimeoutError: Expected visible text /Vui lòng nhập.*email|email.*bắt buộc|email.*required|email.*hợp lệ|valid.*email/i\nWait timed out after 10146ms",
+      "directory": "srs-2026-11-17T13-49-04-484Z"
+    },
+    {
+      "id": "TCHR_003_DUPLICATE",
+      "parentId": "TCHR_003",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-43-02-867Z"
+    },
+    {
+      "id": "TCHR_004_LOCK",
+      "parentId": "TCHR_004",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-43-02-867Z"
+    },
+    {
+      "id": "TCHR_004_UNLOCK",
+      "parentId": "TCHR_004",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-43-02-867Z"
+    },
+    {
+      "id": "CLS_007_CLOSE",
+      "parentId": "CLS_007",
+      "status": "FAILED",
+      "reason": "TimeoutError: Missing action /^(Đóng lớp|Kết thúc lớp|Close Class|Complete Class)$/i\nWait timed out after 10106ms",
+      "directory": "srs-2026-11-17T13-43-02-867Z"
+    },
+    {
+      "id": "CLS_007_REOPEN",
+      "parentId": "CLS_007",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-51-38-462Z"
+    },
+    {
+      "id": "MEM_003_CANCEL",
+      "parentId": "MEM_003",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-43-02-867Z"
+    },
+    {
+      "id": "MEM_003_CONFIRM",
+      "parentId": "MEM_003",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-43-02-867Z"
+    },
+    {
+      "id": "ASG_003_CANCEL",
+      "parentId": "ASG_003",
+      "status": "FAILED",
+      "reason": "TimeoutError: Missing action /^(Xóa bài tập|Delete Assignment)$/i\nWait timed out after 10213ms",
+      "directory": "srs-2026-11-17T13-43-02-867Z"
+    },
+    {
+      "id": "ASG_003_CONFIRM",
+      "parentId": "ASG_003",
+      "status": "FAILED",
+      "reason": "TimeoutError: Missing action /^(Xóa bài tập|Delete Assignment)$/i\nWait timed out after 10003ms",
+      "directory": "srs-2026-11-17T13-43-02-867Z"
+    },
+    {
+      "id": "DO_019_FIRST",
+      "parentId": "DO_019",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-43-02-867Z"
+    },
+    {
+      "id": "DO_019_LAST",
+      "parentId": "DO_019",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-43-02-867Z"
+    },
+    {
+      "id": "DO_019_EXHAUSTED",
+      "parentId": "DO_019",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-43-02-867Z"
+    },
+    {
+      "id": "SCR_005_OUT_OF_RANGE",
+      "parentId": "SCR_005",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-43-02-867Z"
+    },
+    {
+      "id": "SCR_005_MISSING_REASON",
+      "parentId": "SCR_005",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-43-02-867Z"
+    },
+    {
+      "id": "NFR_001_LOGIN",
+      "parentId": "NFR_001",
+      "status": "FAILED",
+      "reason": "AssertionError: login: required indicator missing",
+      "directory": "srs-2026-11-17T13-43-02-867Z"
+    },
+    {
+      "id": "NFR_003_MENU_TEACHER_CLASSES",
+      "parentId": "NFR_003",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-43-02-867Z"
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_COVERAGE",
+      "parentId": "NFR_003",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-43-02-867Z"
+    },
+    {
+      "id": "NFR_008_CHROME_1366_ASSIGNMENT",
+      "parentId": "NFR_008",
+      "status": "PASSED",
+      "reason": null,
+      "directory": "srs-2026-11-17T13-43-02-867Z"
+    }
+  ],
+  "note": "Latest observed results across selected runs and code revisions, not a full-suite acceptance run."
+}

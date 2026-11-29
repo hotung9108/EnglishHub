@@ -1,0 +1,73 @@
+{
+  "id": "duplicate-member",
+  "caseIds": [
+    "MEM_002"
+  ],
+  "startedAt": "2026-11-16T13:21:39.517Z",
+  "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-followup\\duplicate-member",
+  "steps": [],
+  "status": "OBSERVED",
+  "actual": {
+    "duplicateStatus": 409,
+    "response": {
+      "error": "Học viên đã có trong lớp."
+    },
+    "roster": {
+      "data": [
+        {
+          "memberId": 483,
+          "studentId": 1384,
+          "fullName": "Selenium student fiecgcaehc",
+          "studentCode": null
+        },
+        {
+          "memberId": 485,
+          "studentId": 1388,
+          "fullName": "Selenium other fcfbaaideb",
+          "studentCode": null
+        }
+      ]
+    }
+  },
+  "events": [
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/156/members",
+      "request": {
+        "studentId": 1384
+      },
+      "status": 409,
+      "response": {
+        "error": "Học viên đã có trong lớp."
+      },
+      "durationMs": 440,
+      "at": "2026-11-16T13:21:45.628Z"
+    },
+    {
+      "role": "admin",
+      "method": "GET",
+      "path": "/classes/156/members",
+      "status": 200,
+      "response": {
+        "data": [
+          {
+            "memberId": 483,
+            "studentId": 1384,
+            "fullName": "Selenium student fiecgcaehc",
+            "studentCode": null
+          },
+          {
+            "memberId": 485,
+            "studentId": 1388,
+            "fullName": "Selenium other fcfbaaideb",
+            "studentCode": null
+          }
+        ]
+      },
+      "durationMs": 345,
+      "at": "2026-11-16T13:21:45.974Z"
+    }
+  ],
+  "finishedAt": "2026-11-16T13:21:46.061Z"
+}

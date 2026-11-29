@@ -1,0 +1,22 @@
+{
+  "updatedAt": "2026-11-20T20:57:31.589844+07:00",
+  "rules": 112,
+  "baselineRules": 47,
+  "decisionRules": 65,
+  "sources": 112,
+  "pending": 5,
+  "caseReview": 42,
+  "corpus": {
+    "issues": 126,
+    "prs": 270,
+    "trelloCards": 276,
+    "trelloComments": 827,
+    "keyPrDetails": 18,
+    "codeSnapshots": 12
+  },
+  "refs": {
+    "HEAD": "ec5f9caed7c86cdba93fd2f7e8e31c2ebace2e3a",
+    "origin/develop": "c959bdc9bfefd08823098d90227f073c2acbbd2e",
+    "origin/staging": "8252cd6f5f5e85c1847d21a3cc6c4e66200eb33c"
+  }
+}

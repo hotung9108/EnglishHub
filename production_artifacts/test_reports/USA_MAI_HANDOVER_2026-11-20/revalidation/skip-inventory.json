@@ -1,0 +1,414 @@
+[
+  {
+    "class": "com.english_hub.core.modules.module.integration.ModuleApiIntegrationTest",
+    "name": "confirmWithoutDirectUploadMarksFailedAndGuardsMatchUploadUrlStep()",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\module\\integration\\ModuleApiIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 496,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      },
+      {
+        "line": 563,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      },
+      {
+        "line": 619,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      },
+      {
+        "line": 647,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  },
+  {
+    "class": "com.english_hub.core.modules.module.integration.ModuleApiIntegrationTest",
+    "name": "audioStreamReturnsNotFoundForMissingAudioOrObject()",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\module\\integration\\ModuleApiIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 496,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      },
+      {
+        "line": 563,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      },
+      {
+        "line": 619,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      },
+      {
+        "line": 647,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  },
+  {
+    "class": "com.english_hub.core.modules.module.integration.ModuleApiIntegrationTest",
+    "name": "reuploadAndModuleDeletionCleanUpStoredAudioObjects()",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\module\\integration\\ModuleApiIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 496,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      },
+      {
+        "line": 563,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      },
+      {
+        "line": 619,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      },
+      {
+        "line": 647,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  },
+  {
+    "class": "com.english_hub.core.modules.module.integration.ModuleApiIntegrationTest",
+    "name": "listeningAudioPresignedUploadConfirmAndStreamRoundTrip()",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\module\\integration\\ModuleApiIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 496,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      },
+      {
+        "line": 563,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      },
+      {
+        "line": 619,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      },
+      {
+        "line": 647,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  },
+  {
+    "class": "com.english_hub.core.modules.submission.infrastructure.storage.MinioAudioStorageIntegrationTest",
+    "name": "[OPS-43] Speaking & Listening audio upload persists across MinIO container restart with matching SHA-256 checksums",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\submission\\infrastructure\\storage\\MinioAudioStorageIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 41,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  },
+  {
+    "class": "com.english_hub.core.modules.submission.infrastructure.storage.S3StorageServiceIntegrationTest",
+    "name": "objectExists_returnsFalse_forMissingKey()",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\submission\\infrastructure\\storage\\S3StorageServiceIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 31,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  },
+  {
+    "class": "com.english_hub.core.modules.submission.infrastructure.storage.S3StorageServiceIntegrationTest",
+    "name": "presignedPutUrl_hasExpectedShape_andAllowsDirectUpload()",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\submission\\infrastructure\\storage\\S3StorageServiceIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 31,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  },
+  {
+    "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+    "name": "submitsDocxEssayWithUiPayload()",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\submission\\integration\\SubmissionUploadUrlApiIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 73,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  },
+  {
+    "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+    "name": "submitModule_marksEssayAnswerUploadingWhenNothingUploaded()",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\submission\\integration\\SubmissionUploadUrlApiIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 73,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  },
+  {
+    "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+    "name": "submitModule_marksEssayAnswerReadyWhenTextPlainDocumentUploaded()",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\submission\\integration\\SubmissionUploadUrlApiIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 73,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  },
+  {
+    "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+    "name": "documentUploadUrl_pointsToEssayModuleAndAllowsDirectUpload()",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\submission\\integration\\SubmissionUploadUrlApiIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 73,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  },
+  {
+    "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+    "name": "submitsDocxEssayWithEmptyBody()",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\submission\\integration\\SubmissionUploadUrlApiIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 73,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  },
+  {
+    "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+    "name": "audioUploadUrl_isRejectedWhenModuleAlreadySubmitted()",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\submission\\integration\\SubmissionUploadUrlApiIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 73,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  },
+  {
+    "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+    "name": "documentUploadUrl_isRejectedForANonWritingModule()",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\submission\\integration\\SubmissionUploadUrlApiIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 73,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  },
+  {
+    "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+    "name": "submitModule_isRejectedWhenTheSubmissionIsAlreadySubmitted()",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\submission\\integration\\SubmissionUploadUrlApiIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 73,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  },
+  {
+    "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+    "name": "audioUploadUrl_pointsToSpeakingModuleAndAllowsDirectUpload()",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\submission\\integration\\SubmissionUploadUrlApiIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 73,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  },
+  {
+    "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+    "name": "submitModule_allowsRecordingAnswerWhenNoAudioUploaded()",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\submission\\integration\\SubmissionUploadUrlApiIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 73,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  },
+  {
+    "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+    "name": "documentUploadUrl_isRejectedWhenTheSubmissionIsAlreadySubmitted()",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\submission\\integration\\SubmissionUploadUrlApiIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 73,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  },
+  {
+    "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+    "name": "submittedEssayAnswerExposesDocumentMetadataInModuleDetail()",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\submission\\integration\\SubmissionUploadUrlApiIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 73,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  },
+  {
+    "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+    "name": "documentUploadUrl_isRejectedForUnsupportedMimeType()",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\submission\\integration\\SubmissionUploadUrlApiIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 73,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  },
+  {
+    "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+    "name": "uploadUrlEndpoints_areRejectedForForeignStudentTeacherAndUnknownIds()",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\submission\\integration\\SubmissionUploadUrlApiIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 73,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  },
+  {
+    "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+    "name": "audioUploadUrl_isRejectedForUnsupportedMimeType()",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\submission\\integration\\SubmissionUploadUrlApiIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 73,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  },
+  {
+    "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+    "name": "audioUploadUrl_isRejectedWhenTheSubmissionIsAlreadySubmitted()",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\submission\\integration\\SubmissionUploadUrlApiIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 73,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  },
+  {
+    "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+    "name": "submitModule_marksRecordingAnswerReadyWhenAudioUploaded()",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\submission\\integration\\SubmissionUploadUrlApiIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 73,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  },
+  {
+    "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+    "name": "audioUploadUrl_isRejectedForANonSpeakingModule()",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\submission\\integration\\SubmissionUploadUrlApiIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 73,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  },
+  {
+    "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+    "name": "submitModule_marksEssayAnswerReadyWhenDocumentUploaded()",
+    "source": "backend\\src\\test\\java\\com\\english_hub\\core\\modules\\submission\\integration\\SubmissionUploadUrlApiIntegrationTest.java",
+    "disabledAnnotations": [
+      {
+        "line": 73,
+        "annotation": "@Disabled(\"Tạm thời tắt để tiết kiệm dung lượng lưu trữ\")"
+      }
+    ],
+    "originalVerdict": "SKIPPED",
+    "reason": "Explicit @Disabled for storage/disk saving; not evidence of product PASS or out-of-scope",
+    "needsRetest": true
+  }
+]

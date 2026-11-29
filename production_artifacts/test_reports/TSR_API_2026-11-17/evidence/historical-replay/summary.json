@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-17",
+  "originalFailedCases": 19,
+  "originalLinkedIssues": 18,
+  "caseClassification": {
+    "REPRODUCED": 12,
+    "REJECTED_EXPECTATION": 1,
+    "NOT_REPRODUCED": 5,
+    "UNCONFIRMED_RULE": 1
+  },
+  "extraReproducedIssues": [
+    103,
+    115,
+    132
+  ],
+  "dockerImagesBuilt": 7,
+  "attachmentsRecovered": 26,
+  "limitations": [
+    "Candidate commits not verified original deployed image",
+    "Fresh synthetic PostgreSQL data, not original DB snapshot",
+    "Only Classes and Assignments replayed as full historical collections; other groups use minimal issue-specific repros",
+    "Historical role expectations are not automatically current SRS acceptance criteria"
+  ]
+}

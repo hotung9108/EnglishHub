@@ -1,0 +1,27 @@
+{
+  "id": 877,
+  "assignmentId": 1251,
+  "studentId": 2971,
+  "attemptNumber": 1,
+  "status": "SUBMITTED",
+  "submittedAt": "2026-11-20T15:21:18.138889Z",
+  "createdAt": "2026-11-20T15:21:13.944147Z",
+  "modules": [
+    {
+      "id": 915,
+      "moduleId": 1285,
+      "skill": "READING",
+      "taskType": "QUIZ",
+      "status": "GRADED",
+      "grading": {
+        "id": 915,
+        "method": "AUTO",
+        "status": "COMPLETED",
+        "finalScore": 10,
+        "maxScoreSnapshot": 10,
+        "aiFeedback": null,
+        "finalFeedback": null
+      }
+    }
+  ]
+}

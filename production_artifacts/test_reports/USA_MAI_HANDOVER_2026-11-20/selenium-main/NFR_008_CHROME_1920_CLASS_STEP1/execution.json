@@ -1,0 +1,88 @@
+{
+  "row": 170,
+  "id": "NFR_008_CHROME_1920_CLASS_STEP1",
+  "group": "Phi chức năng",
+  "requirement": "USA05",
+  "technique": "Kiểm thử phi chức năng",
+  "title": "Bố cục chrome 1920x1080: class-step1",
+  "precondition": "Đăng nhập Quản lý",
+  "steps": "1. Chuẩn bị dữ liệu và phiên riêng.\n2. Bố cục chrome 1920x1080: class-step1.\n3. Kiểm tra kết quả, lưu bằng chứng và cleanup.",
+  "testData": "{\"browser\":\"chrome\",\"width\":1920,\"height\":1080,\"form\":\"class-step1\"}",
+  "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step1.",
+  "priority": "Trung bình",
+  "sourceReferences": {
+    "USA05": {
+      "pdfPages": [
+        114,
+        115
+      ],
+      "section": "4.1 Usability"
+    }
+  },
+  "parentId": "NFR_008",
+  "variant": {
+    "browser": "chrome",
+    "width": 1920,
+    "height": 1080,
+    "form": "class-step1"
+  },
+  "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
+  "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
+  "qaseSyncStatus": "SEE_QASE_MAPPING",
+  "startedAt": "2026-11-20T15:27:18.665Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:27:18.666Z",
+      "status": "PASSED",
+      "durationMs": 818
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:27:19.488Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-20T15:27:19.490Z",
+      "status": "PASSED",
+      "durationMs": 2235
+    },
+    {
+      "phase": "Execution",
+      "description": "Bố cục chrome 1920x1080: class-step1, zoom 100%",
+      "at": "2026-11-20T15:27:21.861Z",
+      "status": "PASSED",
+      "durationMs": 3883
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:27:26.110Z",
+      "status": "PASSED",
+      "durationMs": 120
+    }
+  ],
+  "screenshots": [
+    "NFR_008_CHROME_1920_CLASS_STEP1/001-step.png",
+    "NFR_008_CHROME_1920_CLASS_STEP1/002-class-form.png",
+    "NFR_008_CHROME_1920_CLASS_STEP1/003-step.png",
+    "NFR_008_CHROME_1920_CLASS_STEP1/004-final.png"
+  ],
+  "evidence": [
+    "NFR_008_CHROME_1920_CLASS_STEP1/actual-viewport.json",
+    "NFR_008_CHROME_1920_CLASS_STEP1/desktop-layout.json",
+    "NFR_008_CHROME_1920_CLASS_STEP1/browser-network-and-loading.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "PASSED",
+  "durationMs": 7569,
+  "finishedAt": "2026-11-20T15:27:26.234Z"
+}

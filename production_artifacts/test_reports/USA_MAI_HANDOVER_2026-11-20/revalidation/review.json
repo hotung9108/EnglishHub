@@ -1,0 +1,1013 @@
+{
+  "reviewedAt": "2026-11-20T23:20:04+07:00",
+  "scope": "USA/MAI only; case validity review; no product changes",
+  "count": 93,
+  "classifications": {
+    "VALID_PRODUCT_FINDING_WITH_PARTIAL_ORACLE": 1,
+    "INCOMPLETE_PROCEDURE": 1,
+    "OVERSTRICT_STRING_ORACLE": 1,
+    "AUTOMATION_VIEWPORT_SETUP": 13,
+    "EXPLICIT_DISABLED_RETEST_PASSED": 26,
+    "FLAKY_TEST_INVALID_PRECONDITION": 1,
+    "STALE_REQUIREMENT_PENDING_MARKER": 1,
+    "MISSING_CONTEXT_VARIANT": 28,
+    "MOBILE_DRAWER_HELPER": 20,
+    "TRANSIENT_LOGIN_TIMEOUT": 1
+  },
+  "backendPreviouslySkipped": {
+    "original": 26,
+    "retestPassed": 26,
+    "retestFailed": 0,
+    "retestSkipped": 0,
+    "method": "Runtime DisabledCondition deactivated for selected tests; source unchanged"
+  },
+  "ciOriginalRepeat": [
+    {
+      "iteration": 1,
+      "exitCode": 0
+    },
+    {
+      "iteration": 2,
+      "exitCode": 0
+    },
+    {
+      "iteration": 3,
+      "exitCode": 0
+    },
+    {
+      "iteration": 4,
+      "exitCode": 0
+    },
+    {
+      "iteration": 5,
+      "exitCode": 0
+    },
+    {
+      "iteration": 6,
+      "exitCode": 0
+    },
+    {
+      "iteration": 7,
+      "exitCode": 1
+    },
+    {
+      "iteration": 8,
+      "exitCode": 0
+    }
+  ],
+  "ciInstrumentedRepeat": [
+    {
+      "iteration": 1,
+      "exitCode": 0
+    },
+    {
+      "iteration": 2,
+      "exitCode": 0
+    },
+    {
+      "iteration": 3,
+      "exitCode": 0
+    },
+    {
+      "iteration": 4,
+      "exitCode": 0
+    },
+    {
+      "iteration": 5,
+      "exitCode": 0
+    },
+    {
+      "iteration": 6,
+      "exitCode": 0
+    },
+    {
+      "iteration": 7,
+      "exitCode": 0
+    },
+    {
+      "iteration": 8,
+      "exitCode": 0
+    },
+    {
+      "iteration": 9,
+      "exitCode": 0
+    },
+    {
+      "iteration": 10,
+      "exitCode": 0
+    },
+    {
+      "iteration": 11,
+      "exitCode": 1
+    },
+    {
+      "iteration": 12,
+      "exitCode": 0
+    },
+    {
+      "iteration": 13,
+      "exitCode": 0
+    },
+    {
+      "iteration": 14,
+      "exitCode": 0
+    },
+    {
+      "iteration": 15,
+      "exitCode": 0
+    },
+    {
+      "iteration": 16,
+      "exitCode": 0
+    },
+    {
+      "iteration": 17,
+      "exitCode": 0
+    },
+    {
+      "iteration": 18,
+      "exitCode": 0
+    },
+    {
+      "iteration": 19,
+      "exitCode": 0
+    },
+    {
+      "iteration": 20,
+      "exitCode": 1
+    }
+  ],
+  "ciPhaseTrace": [
+    {
+      "iteration": 1,
+      "exitCode": 0
+    },
+    {
+      "iteration": 2,
+      "exitCode": 0
+    },
+    {
+      "iteration": 3,
+      "exitCode": 0
+    },
+    {
+      "iteration": 4,
+      "exitCode": 1
+    }
+  ],
+  "requirementsCorrection": {
+    "MAI-04": {
+      "before": "FAIL",
+      "after": "NOT VERIFIED",
+      "reason": "Demo-account error is not sufficient proof that startup criterion failed; fresh-member reproduction not complete."
+    }
+  },
+  "precisionDiagnostic": {
+    "passed": 1,
+    "failed": 1,
+    "note": "Comma result depends on browser locale. Original TODO reason is stale."
+  },
+  "sourceIntegrity": {
+    "productPageSHA256": "42361e52a9ef49d303b7c4082112a8dde643f19f8b667fb53ceefd1fe5bf33a4",
+    "originalTestSHA256": "4d76a30e859b9cf9c422bd515b1e75ba02c217952f7a6a94cfafd6b54f315c15"
+  },
+  "cases": [
+    {
+      "source": "selenium-main",
+      "id": "NFR_001_ASSIGNMENT",
+      "originalStatus": "FAILED",
+      "classification": "VALID_PRODUCT_FINDING_WITH_PARTIAL_ORACLE",
+      "reviewConclusion": "Giữ FAIL cho tiêu đề thiếu nhãn; không coi cả 7 trường là 7 bug",
+      "reason": "Chạy lại tái hiện. Tiêu đề chỉ có placeholder vi phạm USA-01. Các trường có chữ Thang điểm/Lớp/heading nhóm cần review riêng vì helper chỉ nhận label tag.",
+      "evidence": "selenium-targeted/index.html"
+    },
+    {
+      "source": "selenium-main",
+      "id": "NFR_005_DELETE",
+      "originalStatus": "BLOCKED",
+      "classification": "INCOMPLETE_PROCEDURE",
+      "reviewConclusion": "BLOCKED đúng với procedure; không phải thiếu quyết định nghiệp vụ",
+      "reason": "Chưa có hai mẫu cùng hành động để đối chiếu. Cần bổ sung đường đi/fixture; không yêu cầu mọi màn phải có Delete và không tự coi N/A.",
+      "evidence": "selenium-targeted/index.html"
+    },
+    {
+      "source": "selenium-main",
+      "id": "NFR_006",
+      "originalStatus": "FAILED",
+      "classification": "OVERSTRICT_STRING_ORACLE",
+      "reviewConclusion": "Chưa đủ căn cứ lỗi sản phẩm; không ép khớp nguyên chuỗi",
+      "reason": "Assertion before.includes(detail) so Bị khóa với Tạm khóa (Blocked). Cùng trạng thái LOCKED nhưng khác cách viết; SRS không quy định trùng mọi ký tự. Review thuật ngữ riêng, không tự chuyển USA-04 thành PASS.",
+      "evidence": "selenium-targeted/NFR_006/status-checklist.json"
+    },
+    {
+      "source": "selenium-main",
+      "id": "NFR_008_CHROME_1366_LOGIN",
+      "originalStatus": "FAILED",
+      "classification": "AUTOMATION_VIEWPORT_SETUP",
+      "reviewConclusion": "FAIL runner, không xác nhận defect responsive",
+      "reason": "Native window không đạt CSS viewport mục tiêu. Đã thay CSS emulation, lưu actual viewport và kiểm lại; ma trận 48 tổ hợp cuối đạt.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "selenium-main",
+      "id": "NFR_008_EDGE_1920_LOGIN",
+      "originalStatus": "FAILED",
+      "classification": "AUTOMATION_VIEWPORT_SETUP",
+      "reviewConclusion": "FAIL runner, không xác nhận defect responsive",
+      "reason": "Native window không đạt CSS viewport mục tiêu. Đã thay CSS emulation, lưu actual viewport và kiểm lại; ma trận 48 tổ hợp cuối đạt.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "selenium-main",
+      "id": "NFR_008_EDGE_1920_CLASS_STEP1",
+      "originalStatus": "FAILED",
+      "classification": "AUTOMATION_VIEWPORT_SETUP",
+      "reviewConclusion": "FAIL runner, không xác nhận defect responsive",
+      "reason": "Native window không đạt CSS viewport mục tiêu. Đã thay CSS emulation, lưu actual viewport và kiểm lại; ma trận 48 tổ hợp cuối đạt.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "selenium-main",
+      "id": "NFR_008_EDGE_1920_CLASS_STEP2",
+      "originalStatus": "FAILED",
+      "classification": "AUTOMATION_VIEWPORT_SETUP",
+      "reviewConclusion": "FAIL runner, không xác nhận defect responsive",
+      "reason": "Native window không đạt CSS viewport mục tiêu. Đã thay CSS emulation, lưu actual viewport và kiểm lại; ma trận 48 tổ hợp cuối đạt.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "selenium-main",
+      "id": "NFR_008_EDGE_1920_CLASS",
+      "originalStatus": "FAILED",
+      "classification": "AUTOMATION_VIEWPORT_SETUP",
+      "reviewConclusion": "FAIL runner, không xác nhận defect responsive",
+      "reason": "Native window không đạt CSS viewport mục tiêu. Đã thay CSS emulation, lưu actual viewport và kiểm lại; ma trận 48 tổ hợp cuối đạt.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "selenium-main",
+      "id": "NFR_008_EDGE_1920_ASSIGNMENT",
+      "originalStatus": "FAILED",
+      "classification": "AUTOMATION_VIEWPORT_SETUP",
+      "reviewConclusion": "FAIL runner, không xác nhận defect responsive",
+      "reason": "Native window không đạt CSS viewport mục tiêu. Đã thay CSS emulation, lưu actual viewport và kiểm lại; ma trận 48 tổ hợp cuối đạt.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "selenium-main",
+      "id": "NFR_008_EDGE_1920_GRADING",
+      "originalStatus": "FAILED",
+      "classification": "AUTOMATION_VIEWPORT_SETUP",
+      "reviewConclusion": "FAIL runner, không xác nhận defect responsive",
+      "reason": "Native window không đạt CSS viewport mục tiêu. Đã thay CSS emulation, lưu actual viewport và kiểm lại; ma trận 48 tổ hợp cuối đạt.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "selenium-main",
+      "id": "NFR_008_EDGE_1366_LOGIN",
+      "originalStatus": "FAILED",
+      "classification": "AUTOMATION_VIEWPORT_SETUP",
+      "reviewConclusion": "FAIL runner, không xác nhận defect responsive",
+      "reason": "Native window không đạt CSS viewport mục tiêu. Đã thay CSS emulation, lưu actual viewport và kiểm lại; ma trận 48 tổ hợp cuối đạt.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "selenium-main",
+      "id": "NFR_008_EDGE_1366_CLASS_STEP1",
+      "originalStatus": "FAILED",
+      "classification": "AUTOMATION_VIEWPORT_SETUP",
+      "reviewConclusion": "FAIL runner, không xác nhận defect responsive",
+      "reason": "Native window không đạt CSS viewport mục tiêu. Đã thay CSS emulation, lưu actual viewport và kiểm lại; ma trận 48 tổ hợp cuối đạt.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "selenium-main",
+      "id": "NFR_008_EDGE_1366_CLASS_STEP2",
+      "originalStatus": "FAILED",
+      "classification": "AUTOMATION_VIEWPORT_SETUP",
+      "reviewConclusion": "FAIL runner, không xác nhận defect responsive",
+      "reason": "Native window không đạt CSS viewport mục tiêu. Đã thay CSS emulation, lưu actual viewport và kiểm lại; ma trận 48 tổ hợp cuối đạt.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "selenium-main",
+      "id": "NFR_008_EDGE_1366_CLASS",
+      "originalStatus": "FAILED",
+      "classification": "AUTOMATION_VIEWPORT_SETUP",
+      "reviewConclusion": "FAIL runner, không xác nhận defect responsive",
+      "reason": "Native window không đạt CSS viewport mục tiêu. Đã thay CSS emulation, lưu actual viewport và kiểm lại; ma trận 48 tổ hợp cuối đạt.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "selenium-main",
+      "id": "NFR_008_EDGE_1366_ASSIGNMENT",
+      "originalStatus": "FAILED",
+      "classification": "AUTOMATION_VIEWPORT_SETUP",
+      "reviewConclusion": "FAIL runner, không xác nhận defect responsive",
+      "reason": "Native window không đạt CSS viewport mục tiêu. Đã thay CSS emulation, lưu actual viewport và kiểm lại; ma trận 48 tổ hợp cuối đạt.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "selenium-main",
+      "id": "NFR_008_EDGE_1366_GRADING",
+      "originalStatus": "FAILED",
+      "classification": "AUTOMATION_VIEWPORT_SETUP",
+      "reviewConclusion": "FAIL runner, không xác nhận defect responsive",
+      "reason": "Native window không đạt CSS viewport mục tiêu. Đã thay CSS emulation, lưu actual viewport và kiểm lại; ma trận 48 tổ hợp cuối đạt.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.module.integration.ModuleApiIntegrationTest.confirmWithoutDirectUploadMarksFailedAndGuardsMatchUploadUrlStep()",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.module.integration.ModuleApiIntegrationTest.audioStreamReturnsNotFoundForMissingAudioOrObject()",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.module.integration.ModuleApiIntegrationTest.reuploadAndModuleDeletionCleanUpStoredAudioObjects()",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.module.integration.ModuleApiIntegrationTest.listeningAudioPresignedUploadConfirmAndStreamRoundTrip()",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.submission.infrastructure.storage.MinioAudioStorageIntegrationTest.[OPS-43] Speaking & Listening audio upload persists across MinIO container restart with matching SHA-256 checksums",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.submission.infrastructure.storage.S3StorageServiceIntegrationTest.objectExists_returnsFalse_forMissingKey()",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.submission.infrastructure.storage.S3StorageServiceIntegrationTest.presignedPutUrl_hasExpectedShape_andAllowsDirectUpload()",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest.submitsDocxEssayWithUiPayload()",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest.submitModule_marksEssayAnswerUploadingWhenNothingUploaded()",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest.submitModule_marksEssayAnswerReadyWhenTextPlainDocumentUploaded()",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest.documentUploadUrl_pointsToEssayModuleAndAllowsDirectUpload()",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest.submitsDocxEssayWithEmptyBody()",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest.audioUploadUrl_isRejectedWhenModuleAlreadySubmitted()",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest.documentUploadUrl_isRejectedForANonWritingModule()",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest.submitModule_isRejectedWhenTheSubmissionIsAlreadySubmitted()",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest.audioUploadUrl_pointsToSpeakingModuleAndAllowsDirectUpload()",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest.submitModule_allowsRecordingAnswerWhenNoAudioUploaded()",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest.documentUploadUrl_isRejectedWhenTheSubmissionIsAlreadySubmitted()",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest.submittedEssayAnswerExposesDocumentMetadataInModuleDetail()",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest.documentUploadUrl_isRejectedForUnsupportedMimeType()",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest.uploadUrlEndpoints_areRejectedForForeignStudentTeacherAndUnknownIds()",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest.audioUploadUrl_isRejectedForUnsupportedMimeType()",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest.audioUploadUrl_isRejectedWhenTheSubmissionIsAlreadySubmitted()",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest.submitModule_marksRecordingAnswerReadyWhenAudioUploaded()",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest.audioUploadUrl_isRejectedForANonSpeakingModule()",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "Backend gốc",
+      "id": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest.submitModule_marksEssayAnswerReadyWhenDocumentUploaded()",
+      "originalStatus": "SKIPPED",
+      "classification": "EXPLICIT_DISABLED_RETEST_PASSED",
+      "reviewConclusion": "Lượt kiểm chứng: PASSED",
+      "reason": "@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.",
+      "evidence": "backend-html/index.html"
+    },
+    {
+      "source": "CI 09/11",
+      "id": "R3 delete old finally cannot unlock a new operation on the same answer",
+      "originalStatus": "FAILED",
+      "classification": "FLAKY_TEST_INVALID_PRECONDITION",
+      "reviewConclusion": "Không chứng minh bug old finally; CI historical failure vẫn có thật",
+      "reason": "Nguyên bản: 7/8 PASS, 1/8 FAIL. Thêm log: 18/20 PASS, 2/20 FAIL. Trace thất bại lần4: sau first có0 request, sau second có1 request. Mock oldRequest được cấp cho request hiện hành. Resolve nó xóa item đúng luồng hiện hành nên nút Xóa biến mất; test lại quy cho old finally. Cần bảo đảm hai request thực sự được tạo trước khi đánh giá guard.",
+      "evidence": "ci-phase-events.jsonl"
+    },
+    {
+      "source": "Frontend TODO",
+      "id": "defines scoring precision (0.5 IELTS bands versus arbitrary decimals) before asserting 0.1 policy",
+      "originalStatus": "TODO",
+      "classification": "STALE_REQUIREMENT_PENDING_MARKER",
+      "reviewConclusion": "Lý do chờ quyết định không còn đúng; TODO chưa là test thực thi",
+      "reason": "DEC-GRADING-PRECISION đã chốt điểm thập phân và dấu phẩy; PR287 là ancestor HEAD. Diagnostic 9.25 PASS; 9,25 fail trong jsdom cần đọc theo locale. Native Chrome/Edge vi-VN nhận9,25 thành9.25; en-US thành925. Không tạo defect phổ quát từ mô phỏng locale không ghi rõ.",
+      "evidence": "requirement-precision.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_chrome_360_login",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_chrome_360_class-step1",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_chrome_360_class-step2",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_chrome_360_class",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_chrome_360_assignment",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_chrome_360_grading",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_chrome_390_login",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_chrome_390_class-step1",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_chrome_390_class-step2",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_chrome_390_class",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_chrome_390_assignment",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_chrome_390_grading",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_edge_360_login",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_edge_360_class-step1",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_edge_360_class-step2",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_edge_360_class",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_edge_360_assignment",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_edge_360_grading",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_edge_390_login",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_edge_390_class-step1",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_edge_390_class-step2",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_edge_390_class",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_edge_390_assignment",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_edge_390_grading",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_chrome_1366_login",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_chrome_1920_login",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_edge_1366_login",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement",
+      "id": "USA05_edge_1920_login",
+      "originalStatus": "BLOCKED",
+      "classification": "MISSING_CONTEXT_VARIANT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement-v2",
+      "id": "USA05_chrome_360_class-step1",
+      "originalStatus": "FAILED",
+      "classification": "MOBILE_DRAWER_HELPER",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Helper tìm link trong drawer đang đóng. Đã bấm nút mở menu thật và v3 đạt; không coi sidebar ẩn là defect responsive.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement-v2",
+      "id": "USA05_chrome_360_class-step2",
+      "originalStatus": "FAILED",
+      "classification": "MOBILE_DRAWER_HELPER",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Helper tìm link trong drawer đang đóng. Đã bấm nút mở menu thật và v3 đạt; không coi sidebar ẩn là defect responsive.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement-v2",
+      "id": "USA05_chrome_360_class",
+      "originalStatus": "FAILED",
+      "classification": "MOBILE_DRAWER_HELPER",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Helper tìm link trong drawer đang đóng. Đã bấm nút mở menu thật và v3 đạt; không coi sidebar ẩn là defect responsive.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement-v2",
+      "id": "USA05_chrome_360_assignment",
+      "originalStatus": "FAILED",
+      "classification": "MOBILE_DRAWER_HELPER",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Helper tìm link trong drawer đang đóng. Đã bấm nút mở menu thật và v3 đạt; không coi sidebar ẩn là defect responsive.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement-v2",
+      "id": "USA05_chrome_360_grading",
+      "originalStatus": "FAILED",
+      "classification": "MOBILE_DRAWER_HELPER",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Helper tìm link trong drawer đang đóng. Đã bấm nút mở menu thật và v3 đạt; không coi sidebar ẩn là defect responsive.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement-v2",
+      "id": "USA05_chrome_390_class-step1",
+      "originalStatus": "FAILED",
+      "classification": "MOBILE_DRAWER_HELPER",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Helper tìm link trong drawer đang đóng. Đã bấm nút mở menu thật và v3 đạt; không coi sidebar ẩn là defect responsive.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement-v2",
+      "id": "USA05_chrome_390_class-step2",
+      "originalStatus": "FAILED",
+      "classification": "MOBILE_DRAWER_HELPER",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Helper tìm link trong drawer đang đóng. Đã bấm nút mở menu thật và v3 đạt; không coi sidebar ẩn là defect responsive.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement-v2",
+      "id": "USA05_chrome_390_class",
+      "originalStatus": "FAILED",
+      "classification": "MOBILE_DRAWER_HELPER",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Helper tìm link trong drawer đang đóng. Đã bấm nút mở menu thật và v3 đạt; không coi sidebar ẩn là defect responsive.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement-v2",
+      "id": "USA05_chrome_390_assignment",
+      "originalStatus": "FAILED",
+      "classification": "MOBILE_DRAWER_HELPER",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Helper tìm link trong drawer đang đóng. Đã bấm nút mở menu thật và v3 đạt; không coi sidebar ẩn là defect responsive.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement-v2",
+      "id": "USA05_chrome_390_grading",
+      "originalStatus": "FAILED",
+      "classification": "MOBILE_DRAWER_HELPER",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Helper tìm link trong drawer đang đóng. Đã bấm nút mở menu thật và v3 đạt; không coi sidebar ẩn là defect responsive.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement-v2",
+      "id": "USA05_edge_360_class-step1",
+      "originalStatus": "FAILED",
+      "classification": "MOBILE_DRAWER_HELPER",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Helper tìm link trong drawer đang đóng. Đã bấm nút mở menu thật và v3 đạt; không coi sidebar ẩn là defect responsive.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement-v2",
+      "id": "USA05_edge_360_class-step2",
+      "originalStatus": "FAILED",
+      "classification": "MOBILE_DRAWER_HELPER",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Helper tìm link trong drawer đang đóng. Đã bấm nút mở menu thật và v3 đạt; không coi sidebar ẩn là defect responsive.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement-v2",
+      "id": "USA05_edge_360_class",
+      "originalStatus": "FAILED",
+      "classification": "MOBILE_DRAWER_HELPER",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Helper tìm link trong drawer đang đóng. Đã bấm nút mở menu thật và v3 đạt; không coi sidebar ẩn là defect responsive.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement-v2",
+      "id": "USA05_edge_360_assignment",
+      "originalStatus": "FAILED",
+      "classification": "MOBILE_DRAWER_HELPER",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Helper tìm link trong drawer đang đóng. Đã bấm nút mở menu thật và v3 đạt; không coi sidebar ẩn là defect responsive.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement-v2",
+      "id": "USA05_edge_360_grading",
+      "originalStatus": "FAILED",
+      "classification": "MOBILE_DRAWER_HELPER",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Helper tìm link trong drawer đang đóng. Đã bấm nút mở menu thật và v3 đạt; không coi sidebar ẩn là defect responsive.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement-v2",
+      "id": "USA05_edge_390_class-step1",
+      "originalStatus": "FAILED",
+      "classification": "MOBILE_DRAWER_HELPER",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Helper tìm link trong drawer đang đóng. Đã bấm nút mở menu thật và v3 đạt; không coi sidebar ẩn là defect responsive.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement-v2",
+      "id": "USA05_edge_390_class-step2",
+      "originalStatus": "FAILED",
+      "classification": "MOBILE_DRAWER_HELPER",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Helper tìm link trong drawer đang đóng. Đã bấm nút mở menu thật và v3 đạt; không coi sidebar ẩn là defect responsive.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement-v2",
+      "id": "USA05_edge_390_class",
+      "originalStatus": "FAILED",
+      "classification": "MOBILE_DRAWER_HELPER",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Helper tìm link trong drawer đang đóng. Đã bấm nút mở menu thật và v3 đạt; không coi sidebar ẩn là defect responsive.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement-v2",
+      "id": "USA05_edge_390_assignment",
+      "originalStatus": "FAILED",
+      "classification": "MOBILE_DRAWER_HELPER",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Helper tìm link trong drawer đang đóng. Đã bấm nút mở menu thật và v3 đạt; không coi sidebar ẩn là defect responsive.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-supplement-v2",
+      "id": "USA05_edge_390_grading",
+      "originalStatus": "FAILED",
+      "classification": "MOBILE_DRAWER_HELPER",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Helper tìm link trong drawer đang đóng. Đã bấm nút mở menu thật và v3 đạt; không coi sidebar ẩn là defect responsive.",
+      "evidence": "../layout-matrix.json"
+    },
+    {
+      "source": "layout-desktop-recheck",
+      "id": "USA05_edge_1366_grading",
+      "originalStatus": "FAILED",
+      "classification": "TRANSIENT_LOGIN_TIMEOUT",
+      "reviewConclusion": "Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử",
+      "reason": "Timeout trước khi thấy login field, chưa tới probe grading. Chạy riêng lại ca này PASS; không xác nhận defect sản phẩm.",
+      "evidence": "../layout-matrix.json"
+    }
+  ]
+}

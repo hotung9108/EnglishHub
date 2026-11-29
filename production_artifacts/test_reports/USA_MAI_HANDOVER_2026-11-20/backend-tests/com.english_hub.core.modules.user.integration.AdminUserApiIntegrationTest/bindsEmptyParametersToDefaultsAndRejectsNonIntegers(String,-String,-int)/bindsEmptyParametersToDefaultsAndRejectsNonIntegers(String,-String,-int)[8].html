@@ -1,0 +1,1871 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - bindsEmptyParametersToDefaultsAndRejectsNonIntegers(String, String, int)[8]</title>
+<link href="../../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<div class="breadcrumbs">
+<a class="breadcrumb" href="../../index.html">all</a> &gt; 
+<a class="breadcrumb" href="../index.html">com.english_hub.core.modules.user.integration.AdminUserApiIntegrationTest</a> &gt; 
+<a class="breadcrumb" href="index.html">bindsEmptyParametersToDefaultsAndRejectsNonIntegers(String, String, int)</a> &gt; 
+<span class="breadcrumb">bindsEmptyParametersToDefaultsAndRejectsNonIntegers(String, String, int)[8]</span>
+</div>
+<div class="tab-container">
+<ul class="tabLinks">
+<li>
+<a class="successGroup" href="#">Gradle Test Run :test</a>
+</li>
+</ul>
+<div class="tab">
+<h2>Gradle Test Run :test</h2>
+<h1>[8] page = &quot;1&quot;, limit = &quot;2147483648&quot;, expectedStatus = &quot;400&quot;</h1>
+<div class="tab-container">
+<ul class="tabLinks">
+<li>
+<a class="" href="#">summary</a>
+</li>
+<li>
+<a class="" href="#">standard output</a>
+</li>
+</ul>
+<div class="tab">
+<h2>summary</h2>
+<div>
+<div class="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox">
+<div class="counter">1</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox">
+<div class="counter">0</div>
+<p>skipped</p>
+</div>
+</td>
+<td>
+<div class="infoBox duration">
+<div class="counter">0.425s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+</div>
+<div class="tab">
+<h2>standard output</h2>
+<span class="code">
+<pre id="root-0-test-stdout-bindsEmptyParametersToDefaultsAndRejectsNonIntegers(String, String, int)[8]">2026-11-20T22:31:26.503+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.507+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.auth.presentation.rest.AuthController#login(LoginRequest, HttpServletRequest)
+2026-11-20T22:31:26.507+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] m.m.a.RequestResponseBodyMethodProcessor : Read &quot;application/json;charset=UTF-8&quot; to [LoginRequest[email=be70c493970bffaa48b48a2a466ea15a61e3-caller@example.invalid, password=Test1!8e828 (truncated)...]
+2026-11-20T22:31:26.508+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    select
+        auje1_0.id,
+        auje1_0.created_at,
+        auje1_0.is_deleted,
+        auje1_0.email,
+        auje1_0.full_name,
+        auje1_0.password_hash,
+        auje1_0.role,
+        auje1_0.status,
+        auje1_0.updated_at 
+    from
+        users auje1_0 
+    where
+        auje1_0.email=? 
+        and auje1_0.is_deleted=false
+Hibernate: 
+    select
+        auje1_0.id,
+        auje1_0.created_at,
+        auje1_0.is_deleted,
+        auje1_0.email,
+        auje1_0.full_name,
+        auje1_0.password_hash,
+        auje1_0.role,
+        auje1_0.status,
+        auje1_0.updated_at 
+    from
+        users auje1_0 
+    where
+        auje1_0.email=? 
+        and auje1_0.is_deleted=false
+2026-11-20T22:31:26.577+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        refresh_tokens
+        (created_at, expires_at, ip_address, revoked_at, token_hash, user_agent, user_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        refresh_tokens
+        (created_at, expires_at, ip_address, revoked_at, token_hash, user_agent, user_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.580+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-20T22:31:26.580+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AuthResponse[message=Đăng nhập thành công., accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWI (truncated)...]
+2026-11-20T22:31:26.582+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.585+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.587+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.589+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.592+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.594+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.596+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.598+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.601+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.603+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.605+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.607+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.609+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.611+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.612+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.614+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.616+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.618+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.620+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.621+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.624+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.625+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.626+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.628+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.630+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.631+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.633+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.635+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.637+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.639+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.640+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.642+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.645+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.646+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.648+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.650+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.652+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.654+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.655+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.657+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.659+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.661+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.663+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.665+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.666+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.668+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.669+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.672+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.673+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.675+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.678+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.679+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.681+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.683+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.685+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.687+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.689+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.690+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.693+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.695+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.696+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.699+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.700+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.702+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.703+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.706+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.708+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.710+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.712+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.713+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.714+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.716+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.717+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.719+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.720+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.721+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.724+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.726+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.728+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.729+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.731+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.732+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.734+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.735+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.737+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.739+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.742+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.743+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.745+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.747+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.748+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.749+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.752+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.753+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.755+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.756+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.758+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.760+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.761+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.764+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.771+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.788+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.792+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.796+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.799+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.802+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.804+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.805+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.809+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.811+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.813+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.816+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.819+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.821+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.824+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T22:31:26.827+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.831+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T22:31:26.834+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.840+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.843+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.847+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:31:26.850+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#listUsers(String, String, int, int)
+2026-11-20T22:31:26.851+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] o.s.web.method.HandlerMethod             : Could not resolve parameter [3] in public org.springframework.http.ResponseEntity&lt;com.english_hub.core.modules.user.presentation.rest.dto.AdminUserListResponse&gt; com.english_hub.core.modules.user.presentation.rest.AdminUserController.listUsers(java.lang.String,java.lang.String,int,int): Method parameter 'limit': Failed to convert value of type 'java.lang.String' to required type 'int'; For input string: &quot;2147483648&quot;
+2026-11-20T22:31:26.851+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.english_hub.core.common.GlobalExceptionHandler#handleTypeMismatch()
+2026-11-20T22:31:26.851+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-20T22:31:26.851+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [ApiError[error=Dữ liệu không hợp lệ.]]
+2026-11-20T22:31:26.851+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'limit': Failed to convert value of type 'java.lang.String' to required type 'int'; For input string: &quot;2147483648&quot;]
+</pre>
+<button class="clipboard-copy-btn" aria-label="Copy to clipboard" data-copy-element-id="root-0-test-stdout-bindsEmptyParametersToDefaultsAndRejectsNonIntegers(String, String, int)[8]">Copy</button>
+</span>
+</div>
+</div>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="https://www.gradle.org">Gradle 9.7.1</a> at 22:32:19, 20 thg 11, 2026</p>
+</div>
+</div>
+</body>
+</html>

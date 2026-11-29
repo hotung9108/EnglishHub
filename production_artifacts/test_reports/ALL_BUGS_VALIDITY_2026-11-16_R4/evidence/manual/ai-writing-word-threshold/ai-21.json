@@ -1,0 +1,93 @@
+{
+  "wordCount": 21,
+  "submissionId": 327,
+  "submissionModuleId": 357,
+  "triggerStatus": 202,
+  "trigger": {
+    "message": "Đã gửi yêu cầu phân tích, vui lòng chờ."
+  },
+  "grading": {
+    "id": 357,
+    "method": "AUTO",
+    "status": "AI_GRADED",
+    "finalScore": null
+  },
+  "suggestion": {
+    "status": 200,
+    "data": {
+      "submissionModuleId": 357,
+      "gradingId": 357,
+      "skill": "WRITING",
+      "status": "AI_GRADED",
+      "suggestedScore": 4,
+      "maxScore": 10,
+      "aiFeedback": "### Đánh giá Tổng quan Kỹ năng Viết\n\nBài viết của bạn hiện tại quá ngắn và chưa hoàn thiện về mặt cấu trúc cũng như nội dung. Bạn cần phát triển ý tưởng sâu hơn thay vì chỉ viết một câu đơn lẻ.\n\n#### Điểm mạnh nổi bật:\n- Câu văn có ý nghĩa rõ ràng ở phần đầu.\n\n#### Điểm yếu cần khắc phục:\n- **Thiếu hoàn thiện:** Câu kết thúc đột ngột bằng từ 'every' mà không có danh từ đi kèm.\n- **Thiếu phát triển ý:** Bạn chưa mô tả được 'daily practice' (việc luyện tập hàng ngày) diễn ra như thế nào.\n- **Độ dài:** Bài viết không đáp ứng được yêu cầu tối thiểu về độ dài cho một bài luận IELTS.\n\n#### Kế hoạch hành động 3 bước nâng band điểm:\n1. **Mở rộng nội dung:** Hãy mô tả cụ thể bạn luyện tập như thế nào (ví dụ: nghe podcast, đọc báo, hay nói chuyện với người nước ngoài).\n2. **Cấu trúc bài viết:** Chia bài viết thành ít nhất 3 phần: Mở bài, Thân bài (chi tiết các hoạt động), và Kết bài.\n3. **Kiểm tra ngữ pháp:** Luôn đọc lại câu văn để đảm bảo câu đã đủ thành phần (Chủ ngữ + Động từ + Tân ngữ) và không bị ngắt quãng vô nghĩa.",
+      "criteriaScores": {
+        "array": false,
+        "bigDecimal": false,
+        "bigInteger": false,
+        "binary": false,
+        "boolean": false,
+        "containerNode": true,
+        "double": false,
+        "empty": false,
+        "float": false,
+        "floatingPointNumber": false,
+        "int": false,
+        "integralNumber": false,
+        "long": false,
+        "missingNode": false,
+        "nodeType": "OBJECT",
+        "null": false,
+        "number": false,
+        "object": true,
+        "pojo": false,
+        "short": false,
+        "textual": false,
+        "valueNode": false
+      },
+      "metrics": {
+        "array": false,
+        "bigDecimal": false,
+        "bigInteger": false,
+        "binary": false,
+        "boolean": false,
+        "containerNode": true,
+        "double": false,
+        "empty": false,
+        "float": false,
+        "floatingPointNumber": false,
+        "int": false,
+        "integralNumber": false,
+        "long": false,
+        "missingNode": false,
+        "nodeType": "OBJECT",
+        "null": false,
+        "number": false,
+        "object": true,
+        "pojo": false,
+        "short": false,
+        "textual": false,
+        "valueNode": false
+      },
+      "annotations": [
+        {
+          "id": 44,
+          "source": "AI",
+          "startOffset": 19,
+          "endOffset": 24,
+          "errorType": "GRAMMAR",
+          "comment": "Câu kết thúc bằng từ 'every' là không hoàn chỉnh về mặt ngữ pháp. Bạn cần một danh từ chỉ thời gian đi kèm, ví dụ như 'every day'.",
+          "suggestedFix": "every day",
+          "reviewStatus": "PENDING"
+        }
+      ],
+      "transcript": null,
+      "modelUsed": "gemini-3.1-flash-lite",
+      "providerUsed": "gemini",
+      "canTriggerAi": false,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đã hoàn tất gợi ý chấm điểm. Giáo viên có thể duyệt gợi ý hoặc chỉnh sửa lại điểm số và nhận xét trước khi lưu chính thức."
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "actions": [
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Thông tin cá nhân",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Bảo mật & Mật khẩu",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "",
+      "title": "Sao chép mã"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Lưu thay đổi",
+      "title": ""
+    }
+  ],
+  "errors": [],
+  "fields": [
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "text"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": true,
+      "tag": "INPUT",
+      "type": "text"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": true,
+      "tag": "INPUT",
+      "type": "email"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "0987 654 321",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "text"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": true,
+      "tag": "INPUT",
+      "type": "text"
+    }
+  ],
+  "network": [
+    {
+      "at": "2026-11-16T13:15:29.343Z",
+      "durationMs": 175,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel17948349003523fbb03-teacher-daec308159@example.invalid",
+        "fullName": "Selenium teacher daecdaibfj",
+        "id": 1170,
+        "role": "TEACHER",
+        "specialization": "Business English SEL17948349003523fbb03",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:15:29.809Z",
+      "durationMs": 161,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel17948349003523fbb03-teacher-daec308159@example.invalid",
+        "fullName": "Selenium teacher daecdaibfj",
+        "id": 1170,
+        "role": "TEACHER",
+        "specialization": "Business English SEL17948349003523fbb03",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    }
+  ],
+  "text": "EnglishHub\nGiáo viên\nTỔNG QUAN\nTổng quan\nGIẢNG DẠY\nLớp học của tôi\nQuản lý bài tập\nKẾT QUẢ & TIẾN ĐỘ\nTiến độ học tập lớp\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSD\nSelenium teacher daecdaibfj\nGiáo viên\nQuản Lý Tài Khoản Cá Nhân\n\nThông tin tài khoản cá nhân và mật khẩu.\n\nThông tin cá nhân\nBảo mật & Mật khẩu\nSD\nSelenium teacher daecdaibfj\nGiảng viên\nChọn ảnh đại diện mẫu\nHọ và tên *\nChỉ gồm chữ cái, dấu cách, gạch nối hoặc dấu nháy đơn (2 - 50 ký tự), không chứa số hay ký tự đặc biệt.\nMã định danh\nEmail liên hệ *\nSố điện thoại\nChuyên môn giảng dạy\nLưu thay đổi"
+}

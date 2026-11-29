@@ -1,0 +1,152 @@
+[
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/code-snapshots/backend/src/main/java/com/english_hub/core/modules/assignment/presentation/rest/dto/CreateAssignmentRequest.java",
+    "size": 844,
+    "sha256": "da54cae1e3d4fd201b2d17b49bed400c3ea91517ac06ceda8a26d41e29ef2aca"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/code-snapshots/backend/src/main/java/com/english_hub/core/modules/auth/application/service/AuthService.java",
+    "size": 11064,
+    "sha256": "2acbdfa87308396f92afd896652dca840fe2452574d53f0e55a8f2f267fd9217"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/code-snapshots/backend/src/main/java/com/english_hub/core/modules/grading/domain/service/AnswerComparator.java",
+    "size": 4318,
+    "sha256": "30ebf489cf593280f25bf972fde3825d6f8c4002ad0192e8228a90ca5bed2c9c"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/code-snapshots/backend/src/main/java/com/english_hub/core/modules/grading/domain/service/AnswerTextNormalizer.java",
+    "size": 794,
+    "sha256": "02064b16e6e61f27442c696e8270f6a46fd4d671017a93bdf3c6ad664041e0da"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/code-snapshots/backend/src/main/java/com/english_hub/core/modules/grading/presentation/rest/dto/UpdateFinalGradeRequest.java",
+    "size": 340,
+    "sha256": "3fcc41efd738f3c0cd47af37f1d989feaf1cb71f3941035967ae587ff515958a"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/code-snapshots/backend/src/main/java/com/english_hub/core/modules/module/presentation/rest/dto/CreateModuleRequest.java",
+    "size": 837,
+    "sha256": "7bb115497b0e29fa7fbe7714eaabd69a319fdaa2f4b9ccd5c3a2476743ed0e1e"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/code-snapshots/backend/src/main/java/com/english_hub/core/modules/question/presentation/rest/dto/CreateQuestionRequest.java",
+    "size": 1517,
+    "sha256": "e8d523f0917f8de104865fc4559fa2a62ba64b79dc3e224eee4d80b61426e53c"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/code-snapshots/backend/src/main/java/com/english_hub/core/modules/student_evaluation/application/service/StudentEvaluationService.java",
+    "size": 8685,
+    "sha256": "eca62492697096911f151911598e6b6dcc1e8dcb4ada10c96e3f34a33ba7c593"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/code-snapshots/backend/src/main/java/com/english_hub/core/modules/user/application/service/UserProfileService.java",
+    "size": 3465,
+    "sha256": "af59ff39cad8ccb9420ee9a48cc65af7f434cad72e8948f9dcfab1cd855fd4ec"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/code-snapshots/frontend/src/pages/StudentAssignmentSpeaking.tsx",
+    "size": 46133,
+    "sha256": "9ac0175a06f74b32e893904afc46eb236efe5056abbf82a92f4534f39a60a5b0"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/code-snapshots/frontend/src/pages/StudentAssignmentWriting.tsx",
+    "size": 33515,
+    "sha256": "f04f6267adb89d6368408189eba2ed14c2e02f43d02f5bf9a283de16e6d81554"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/code-snapshots/frontend/src/pages/TeacherSubmissionDetails.tsx",
+    "size": 124281,
+    "sha256": "2d897e960a847f4b8edffd76ffc291077e8e858df520c456af940228008e2fc5"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/code-snapshots.json",
+    "size": 5797,
+    "sha256": "93d874ba07f98029c39a6fceb1b5e6f1c8bbea2530fb4741ee8e7a70270af0cf"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/git-log.tsv",
+    "size": 84783,
+    "sha256": "1a839601840aadf07463d2cd3b30740dc6516604e4683bc64c554839223c81f6"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/github-issue-state-reasons.json",
+    "size": 4806,
+    "sha256": "e3c0767996b41a36610153217cae3da2a97a8311b066a81bd5d2ee481044ef22"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/github-issues.json",
+    "size": 886058,
+    "sha256": "3ad4407b6479192f4f423c9838227feb230865f354c314ad4a5d250c136d81e7"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/github-key-pr-details.json",
+    "size": 176768,
+    "sha256": "b70786aa703c7d3cd8b5cfc3aaecbcf5ad09c78785728e7115477a09c4d08626"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/github-prs.json",
+    "size": 578459,
+    "sha256": "9c82c5af38fcc9cba04a0e1104ea3c6035073c9a21d7fb386716c92411291a30"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/search-corpus.json",
+    "size": 2073230,
+    "sha256": "08d1d69e212087ea79e5bc9b407b3e3643bbe116f2352b812c86652d4877b4d4"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/trello-comments-000-039.json",
+    "size": 85307,
+    "sha256": "a2394fc773605a279719f160314e74dc26a3e25c2f81376a8934450aa4fefeca"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/trello-comments-040-079.json",
+    "size": 495522,
+    "sha256": "c4b656fc55b9ae13fa43435ae06341e6b42b598552f19ee64e4c76f6b11f9780"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/trello-comments-080-119.json",
+    "size": 384070,
+    "sha256": "4a375289123fa12b6ff1eacb6ed96baf565d14b8c14561c50cc8e708c99d38b8"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/trello-comments-120-159.json",
+    "size": 241283,
+    "sha256": "32837cc88e3ac767d8c626bf7b06a9fd2f0c2de77c23c435f867942ebe318feb"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/trello-comments-160-199.json",
+    "size": 196962,
+    "sha256": "2d973e9eefb27c5d7de232ac5846a45c1dc580fc4640d24166bf4b80377a3b92"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/trello-comments-200-239.json",
+    "size": 239673,
+    "sha256": "a90c187a9b7d8b8a69c95fbbe02bc62de1e34f45879dd82d5ae55fc9de978a45"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/trello-comments-240-275.json",
+    "size": 143492,
+    "sha256": "508d1390808c7b921b08e6ff1e5d2326346b62313f9dca077a045e98c71e1258"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/trello-comments-normalized.json",
+    "size": 2183598,
+    "sha256": "0eff3b2b16efab18107fc52edf218120b528597c3a1b20cc29abbb4002bd4f62"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/trello-key-decision-history.json",
+    "size": 86361,
+    "sha256": "e65adb47fb0c97b095cf11bf947810e10e58831fdbac580ef7d25a013dd206df"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/trello-lists-cards.json",
+    "size": 477645,
+    "sha256": "dc4ecac095af01f6247317b7d3c2a162162b3ac3e97c94c4c61e843daafb994a"
+  },
+  {
+    "path": "production_artifacts/test_reports/APPROVED_REQUIREMENTS_2026-11-20/evidence/trello-recent-activity.json",
+    "size": 1821779,
+    "sha256": "80629b783af9ad1fb49fbaa2df217770ac9362f81175fdc5ce30ad04fa11f18d"
+  }
+]

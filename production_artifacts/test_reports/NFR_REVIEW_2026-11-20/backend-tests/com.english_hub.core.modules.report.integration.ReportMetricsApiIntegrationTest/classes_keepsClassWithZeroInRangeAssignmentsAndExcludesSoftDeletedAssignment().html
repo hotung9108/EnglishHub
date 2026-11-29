@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - classes_keepsClassWithZeroInRangeAssignmentsAndExcludesSoftDeletedAssignment()</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<div class="breadcrumbs">
+<a class="breadcrumb" href="../index.html">all</a> &gt; 
+<a class="breadcrumb" href="index.html">com.english_hub.core.modules.report.integration.ReportMetricsApiIntegrationTest</a> &gt; 
+<span class="breadcrumb">classes_keepsClassWithZeroInRangeAssignmentsAndExcludesSoftDeletedAssignment()</span>
+</div>
+<div class="tab-container">
+<ul class="tabLinks">
+<li>
+<a class="successGroup" href="#">Gradle Test Run :test</a>
+</li>
+</ul>
+<div class="tab">
+<h2>Gradle Test Run :test</h2>
+<h1>classes_keepsClassWithZeroInRangeAssignmentsAndExcludesSoftDeletedAssignment()</h1>
+<div class="tab-container">
+<ul class="tabLinks">
+<li>
+<a class="" href="#">summary</a>
+</li>
+<li>
+<a class="" href="#">standard output</a>
+</li>
+</ul>
+<div class="tab">
+<h2>summary</h2>
+<div>
+<div class="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox">
+<div class="counter">1</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox">
+<div class="counter">0</div>
+<p>skipped</p>
+</div>
+</td>
+<td>
+<div class="infoBox duration">
+<div class="counter">0.092s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+</div>
+<div class="tab">
+<h2>standard output</h2>
+<span class="code">
+<pre id="root-0-test-stdout-classes_keepsClassWithZeroInRangeAssignmentsAndExcludesSoftDeletedAssignment()">2026-11-20T15:14:01.533+07:00 DEBUG 15528 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T15:14:01.537+07:00 DEBUG 15528 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-20T15:14:01.539+07:00 DEBUG 15528 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T15:14:01.540+07:00 DEBUG 15528 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T15:14:01.542+07:00 DEBUG 15528 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-20T15:14:01.544+07:00 DEBUG 15528 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        classes
+        (created_at, description, end_date, level, name, start_date, status, teacher_id, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        classes
+        (created_at, description, end_date, level, name, start_date, status, teacher_id, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T15:14:01.547+07:00 DEBUG 15528 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        class_members
+        (class_id, created_at, student_id) 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        class_members
+        (class_id, created_at, student_id) 
+    values
+        (?, ?, ?)
+2026-11-20T15:14:01.549+07:00 DEBUG 15528 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        assignments
+        (class_id, close_at, created_at, is_deleted, description, max_submissions, open_at, status, title, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        assignments
+        (class_id, close_at, created_at, is_deleted, description, max_submissions, open_at, status, title, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T15:14:01.553+07:00 DEBUG 15528 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        modules
+        (ai_instruction, assignment_id, instructions, max_score, order_index, skill, source_audio_duration_seconds, source_audio_mime_type, source_audio_storage_key, source_audio_upload_status, task_type) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        modules
+        (ai_instruction, assignment_id, instructions, max_score, order_index, skill, source_audio_duration_seconds, source_audio_mime_type, source_audio_storage_key, source_audio_upload_status, task_type) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T15:14:01.555+07:00 DEBUG 15528 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        submissions
+        (assignment_id, attempt_number, created_at, status, student_id, submitted_at, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        submissions
+        (assignment_id, attempt_number, created_at, status, student_id, submitted_at, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-11-20T15:14:01.560+07:00 DEBUG 15528 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    select
+        am1_0.id,
+        am1_0.ai_instruction,
+        am1_0.assignment_id,
+        am1_0.instructions,
+        am1_0.max_score,
+        am1_0.order_index,
+        am1_0.skill,
+        am1_0.source_audio_duration_seconds,
+        am1_0.source_audio_mime_type,
+        am1_0.source_audio_storage_key,
+        am1_0.source_audio_upload_status,
+        am1_0.task_type 
+    from
+        modules am1_0 
+    where
+        am1_0.assignment_id=? 
+    order by
+        am1_0.order_index
+Hibernate: 
+    select
+        am1_0.id,
+        am1_0.ai_instruction,
+        am1_0.assignment_id,
+        am1_0.instructions,
+        am1_0.max_score,
+        am1_0.order_index,
+        am1_0.skill,
+        am1_0.source_audio_duration_seconds,
+        am1_0.source_audio_mime_type,
+        am1_0.source_audio_storage_key,
+        am1_0.source_audio_upload_status,
+        am1_0.task_type 
+    from
+        modules am1_0 
+    where
+        am1_0.assignment_id=? 
+    order by
+        am1_0.order_index
+2026-11-20T15:14:01.563+07:00 DEBUG 15528 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        submission_modules
+        (module_id, status, submission_id) 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        submission_modules
+        (module_id, status, submission_id) 
+    values
+        (?, ?, ?)
+2026-11-20T15:14:01.565+07:00 DEBUG 15528 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        gradings
+        (ai_feedback, ai_instruction_snapshot, ai_transcript, final_feedback, final_score, graded_at, max_score_snapshot, method, reviewed_at, reviewed_by, status, submission_module_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        gradings
+        (ai_feedback, ai_instruction_snapshot, ai_transcript, final_feedback, final_score, graded_at, max_score_snapshot, method, reviewed_at, reviewed_by, status, submission_module_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T15:14:01.572+07:00 DEBUG 15528 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.report.presentation.rest.ReportController#classes(LocalDate, LocalDate, Long, int, int)
+2026-11-20T15:14:01.574+07:00 DEBUG 15528 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.is_deleted,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=? 
+        and u1_0.is_deleted=false
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.is_deleted,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=? 
+        and u1_0.is_deleted=false
+2026-11-20T15:14:01.579+07:00 DEBUG 15528 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    select
+        ce1_0.id,
+        ce1_0.name,
+        ce1_0.status 
+    from
+        classes ce1_0 
+    where
+        (
+            ? is null 
+            or ce1_0.teacher_id=?
+        ) 
+        and (
+            ce1_0.teacher_id is null 
+            or exists(select
+                u1_0.id from users u1_0 
+            where
+                u1_0.id=ce1_0.teacher_id 
+                and u1_0.is_deleted=false)
+        ) 
+    order by
+        ce1_0.id desc 
+    fetch
+        first ? rows only
+Hibernate: 
+    select
+        ce1_0.id,
+        ce1_0.name,
+        ce1_0.status 
+    from
+        classes ce1_0 
+    where
+        (
+            ? is null 
+            or ce1_0.teacher_id=?
+        ) 
+        and (
+            ce1_0.teacher_id is null 
+            or exists(select
+                u1_0.id from users u1_0 
+            where
+                u1_0.id=ce1_0.teacher_id 
+                and u1_0.is_deleted=false)
+        ) 
+    order by
+        ce1_0.id desc 
+    fetch
+        first ? rows only
+2026-11-20T15:14:01.585+07:00 DEBUG 15528 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    select
+        a1_0.class_id,
+        count(a1_0.id) 
+    from
+        assignments a1_0 
+    where
+        a1_0.class_id in (?) 
+        and a1_0.is_deleted=false 
+        and a1_0.status in (?, ?) 
+        and (
+            ?=false 
+            or a1_0.open_at&gt;=?
+        ) 
+        and (
+            ?=false 
+            or a1_0.open_at&lt;?
+        ) 
+    group by
+        a1_0.class_id
+Hibernate: 
+    select
+        a1_0.class_id,
+        count(a1_0.id) 
+    from
+        assignments a1_0 
+    where
+        a1_0.class_id in (?) 
+        and a1_0.is_deleted=false 
+        and a1_0.status in (?, ?) 
+        and (
+            ?=false 
+            or a1_0.open_at&gt;=?
+        ) 
+        and (
+            ?=false 
+            or a1_0.open_at&lt;?
+        ) 
+    group by
+        a1_0.class_id
+2026-11-20T15:14:01.589+07:00 DEBUG 15528 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    select
+        cm1_0.class_id,
+        count(distinct cm1_0.student_id) 
+    from
+        class_members cm1_0,
+        users u1_0 
+    where
+        cm1_0.class_id in (?) 
+        and u1_0.id=cm1_0.student_id 
+        and u1_0.role=? 
+        and u1_0.is_deleted=false 
+    group by
+        cm1_0.class_id
+Hibernate: 
+    select
+        cm1_0.class_id,
+        count(distinct cm1_0.student_id) 
+    from
+        class_members cm1_0,
+        users u1_0 
+    where
+        cm1_0.class_id in (?) 
+        and u1_0.id=cm1_0.student_id 
+        and u1_0.role=? 
+        and u1_0.is_deleted=false 
+    group by
+        cm1_0.class_id
+2026-11-20T15:14:01.595+07:00 DEBUG 15528 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    select
+        a1_0.class_id,
+        a1_0.id,
+        count(distinct s1_0.student_id) 
+    from
+        assignments a1_0 
+    join
+        class_members cm1_0 
+            on cm1_0.class_id=a1_0.class_id 
+    join
+        users u1_0 
+            on u1_0.id=cm1_0.student_id 
+    left join
+        submissions s1_0 
+            on s1_0.assignment_id=a1_0.id 
+            and s1_0.student_id=cm1_0.student_id 
+            and s1_0.status in (?, ?) 
+    where
+        a1_0.class_id in (?) 
+        and a1_0.is_deleted=false 
+        and a1_0.status in (?, ?) 
+        and u1_0.role=? 
+        and u1_0.is_deleted=false 
+        and (
+            ?=false 
+            or a1_0.open_at&gt;=?
+        ) 
+        and (
+            ?=false 
+            or a1_0.open_at&lt;?
+        ) 
+    group by
+        a1_0.class_id,
+        a1_0.id
+Hibernate: 
+    select
+        a1_0.class_id,
+        a1_0.id,
+        count(distinct s1_0.student_id) 
+    from
+        assignments a1_0 
+    join
+        class_members cm1_0 
+            on cm1_0.class_id=a1_0.class_id 
+    join
+        users u1_0 
+            on u1_0.id=cm1_0.student_id 
+    left join
+        submissions s1_0 
+            on s1_0.assignment_id=a1_0.id 
+            and s1_0.student_id=cm1_0.student_id 
+            and s1_0.status in (?, ?) 
+    where
+        a1_0.class_id in (?) 
+        and a1_0.is_deleted=false 
+        and a1_0.status in (?, ?) 
+        and u1_0.role=? 
+        and u1_0.is_deleted=false 
+        and (
+            ?=false 
+            or a1_0.open_at&gt;=?
+        ) 
+        and (
+            ?=false 
+            or a1_0.open_at&lt;?
+        ) 
+    group by
+        a1_0.class_id,
+        a1_0.id
+2026-11-20T15:14:01.601+07:00 DEBUG 15528 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    select
+        s1_0.id,
+        a1_0.id,
+        a1_0.class_id,
+        s1_0.student_id,
+        s1_0.submitted_at,
+        sum(case 
+            when g1_0.status=? 
+            and g1_0.final_score is not null 
+                then g1_0.final_score 
+        end),
+        sum(case 
+            when g1_0.status=? 
+            and g1_0.final_score is not null 
+                then coalesce(g1_0.max_score_snapshot, am1_0.max_score) 
+        end),
+        count(distinct sm1_0.id),
+        count(distinct case 
+            when g1_0.status=? 
+            and g1_0.final_score is not null 
+                then sm1_0.id 
+        end) 
+    from
+        submissions s1_0 
+    join
+        assignments a1_0 
+            on a1_0.id=s1_0.assignment_id 
+    join
+        classes ce1_0 
+            on ce1_0.id=a1_0.class_id 
+    join
+        users u1_0 
+            on u1_0.id=s1_0.student_id 
+    join
+        submission_modules sm1_0 
+            on sm1_0.submission_id=s1_0.id 
+    join
+        modules am1_0 
+            on am1_0.id=sm1_0.module_id 
+    left join
+        gradings g1_0 
+            on g1_0.submission_module_id=sm1_0.id 
+    where
+        a1_0.class_id in (?) 
+        and a1_0.is_deleted=false 
+        and s1_0.status in (?, ?) 
+        and u1_0.role=? 
+        and u1_0.is_deleted=false 
+        and (
+            ?=false 
+            or s1_0.submitted_at&gt;=?
+        ) 
+        and (
+            ?=false 
+            or s1_0.submitted_at&lt;?
+        ) 
+        and (
+            ce1_0.teacher_id is null 
+            or exists(select
+                u2_0.id from users u2_0 
+            where
+                u2_0.id=ce1_0.teacher_id 
+                and u2_0.is_deleted=false)
+        ) 
+    group by
+        s1_0.id,
+        a1_0.id,
+        a1_0.class_id,
+        s1_0.student_id,
+        s1_0.submitted_at
+Hibernate: 
+    select
+        s1_0.id,
+        a1_0.id,
+        a1_0.class_id,
+        s1_0.student_id,
+        s1_0.submitted_at,
+        sum(case 
+            when g1_0.status=? 
+            and g1_0.final_score is not null 
+                then g1_0.final_score 
+        end),
+        sum(case 
+            when g1_0.status=? 
+            and g1_0.final_score is not null 
+                then coalesce(g1_0.max_score_snapshot, am1_0.max_score) 
+        end),
+        count(distinct sm1_0.id),
+        count(distinct case 
+            when g1_0.status=? 
+            and g1_0.final_score is not null 
+                then sm1_0.id 
+        end) 
+    from
+        submissions s1_0 
+    join
+        assignments a1_0 
+            on a1_0.id=s1_0.assignment_id 
+    join
+        classes ce1_0 
+            on ce1_0.id=a1_0.class_id 
+    join
+        users u1_0 
+            on u1_0.id=s1_0.student_id 
+    join
+        submission_modules sm1_0 
+            on sm1_0.submission_id=s1_0.id 
+    join
+        modules am1_0 
+            on am1_0.id=sm1_0.module_id 
+    left join
+        gradings g1_0 
+            on g1_0.submission_module_id=sm1_0.id 
+    where
+        a1_0.class_id in (?) 
+        and a1_0.is_deleted=false 
+        and s1_0.status in (?, ?) 
+        and u1_0.role=? 
+        and u1_0.is_deleted=false 
+        and (
+            ?=false 
+            or s1_0.submitted_at&gt;=?
+        ) 
+        and (
+            ?=false 
+            or s1_0.submitted_at&lt;?
+        ) 
+        and (
+            ce1_0.teacher_id is null 
+            or exists(select
+                u2_0.id from users u2_0 
+            where
+                u2_0.id=ce1_0.teacher_id 
+                and u2_0.is_deleted=false)
+        ) 
+    group by
+        s1_0.id,
+        a1_0.id,
+        a1_0.class_id,
+        s1_0.student_id,
+        s1_0.submitted_at
+2026-11-20T15:14:01.609+07:00 DEBUG 15528 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-20T15:14:01.612+07:00 DEBUG 15528 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [ReportClassListResponse[data=[ClassSummary[classId=1, className=Report class-ff3889c2-b660-4f8b-ba94 (truncated)...]
+</pre>
+<button class="clipboard-copy-btn" aria-label="Copy to clipboard" data-copy-element-id="root-0-test-stdout-classes_keepsClassWithZeroInRangeAssignmentsAndExcludesSoftDeletedAssignment()">Copy</button>
+</span>
+</div>
+</div>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="https://www.gradle.org">Gradle 9.7.1</a> at 15:15:33, 20 thg 11, 2026</p>
+</div>
+</div>
+</body>
+</html>

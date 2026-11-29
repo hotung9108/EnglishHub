@@ -1,0 +1,566 @@
+{
+  "id": "speaking-ai-ipa",
+  "caseIds": [
+    "GRD_011"
+  ],
+  "startedAt": "2026-11-16T13:21:26.883Z",
+  "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\speaking-ai-ipa",
+  "steps": [],
+  "status": "OBSERVED",
+  "actual": {
+    "actual": {
+      "id": 369,
+      "submissionModuleId": 369,
+      "method": "AUTO",
+      "status": "AI_GRADED",
+      "aiFeedback": "### Đánh giá Tổng quan Kỹ năng Nói (IELTS Speaking)\n\n#### Điểm mạnh:\n- Phát âm rõ ràng, tốc độ nói tự nhiên và trôi chảy.\n- Sử dụng từ vựng phù hợp với chủ đề học tập.\n- Cấu trúc câu đơn giản nhưng chính xác về mặt ngữ pháp.\n\n#### Cần cải thiện:\n- Cần mở rộng thêm các cấu trúc câu phức tạp hơn để đạt điểm cao hơn ở tiêu chí Grammatical Range.\n- Cần chú ý nhấn trọng âm vào các từ đa âm tiết như 'interesting' để bài nói tự nhiên hơn.",
+      "aiTranscript": "{\"modelUsed\":\"gemini-3.1-flash-lite\",\"transcript\":[{\"end\":0.3,\"word\":\"Today\",\"start\":0.0,\"confidence\":0.99},{\"end\":0.4,\"word\":\"I\",\"start\":0.3,\"confidence\":0.99},{\"end\":0.6,\"word\":\"would\",\"start\":0.4,\"confidence\":0.99},{\"end\":0.8,\"word\":\"like\",\"start\":0.6,\"confidence\":0.99},{\"end\":0.9,\"word\":\"to\",\"start\":0.8,\"confidence\":0.99},{\"end\":1.2,\"word\":\"talk\",\"start\":0.9,\"confidence\":0.99},{\"end\":1.4,\"word\":\"about\",\"start\":1.2,\"confidence\":0.99},{\"end\":1.8,\"word\":\"learning\",\"start\":1.4,\"confidence\":0.99},{\"end\":2.3,\"word\":\"English.\",\"start\":1.8,\"confidence\":0.99},{\"end\":3.7,\"word\":\"Daily\",\"start\":3.3,\"confidence\":0.99},{\"end\":4.1,\"word\":\"practice\",\"start\":3.7,\"confidence\":0.99},{\"end\":4.4,\"word\":\"helps\",\"start\":4.1,\"confidence\":0.99},{\"end\":4.8,\"word\":\"students\",\"start\":4.4,\"confidence\":0.99},{\"end\":5.1,\"word\":\"build\",\"start\":4.8,\"confidence\":0.99},{\"end\":5.6,\"word\":\"confidence\",\"start\":5.1,\"confidence\":0.99},{\"end\":5.8,\"word\":\"and\",\"start\":5.6,\"confidence\":0.99},{\"end\":6.2,\"word\":\"improve\",\"start\":5.8,\"confidence\":0.99},{\"end\":7.0,\"word\":\"communication.\",\"start\":6.2,\"confidence\":0.99},{\"end\":8.3,\"word\":\"We\",\"start\":8.1,\"confidence\":0.99},{\"end\":8.5,\"word\":\"can\",\"start\":8.3,\"confidence\":0.99},{\"end\":8.8,\"word\":\"read\",\"start\":8.5,\"confidence\":0.99},{\"end\":9.3,\"word\":\"interesting\",\"start\":8.8,\"confidence\":0.99},{\"end\":9.6,\"word\":\"books\",\"start\":9.3,\"confidence\":0.99},{\"end\":9.8,\"word\":\"and\",\"start\":9.6,\"confidence\":0.99},{\"end\":10.2,\"word\":\"discuss\",\"start\":9.8,\"confidence\":0.99},{\"end\":10.4,\"word\":\"new\",\"start\":10.2,\"confidence\":0.99},{\"end\":10.8,\"word\":\"ideas\",\"start\":10.4,\"confidence\":0.99},{\"end\":11.0,\"word\":\"with\",\"start\":10.8,\"confidence\":0.99},{\"end\":11.2,\"word\":\"our\",\"start\":11.0,\"confidence\":0.99},{\"end\":11.8,\"word\":\"teachers.\",\"start\":11.2,\"confidence\":0.99}],\"providerUsed\":\"gemini\",\"criteriaScores\":{\"overallScore\":7.5,\"pronunciation\":7.5,\"lexicalResource\":7.0,\"fluencyAndCoherence\":7.5,\"grammaticalRangeAndAccuracy\":7.5},\"fluencyMetrics\":{\"pauseCount\":2,\"wordsPerMinute\":152.5,\"phonationTimeRatio\":0.82,\"totalDurationSeconds\":11.8}}",
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "suggestion": {
+      "status": 200,
+      "data": {
+        "submissionModuleId": 369,
+        "gradingId": 369,
+        "skill": "SPEAKING",
+        "status": "AI_GRADED",
+        "suggestedScore": 7.5,
+        "maxScore": 10,
+        "aiFeedback": "### Đánh giá Tổng quan Kỹ năng Nói (IELTS Speaking)\n\n#### Điểm mạnh:\n- Phát âm rõ ràng, tốc độ nói tự nhiên và trôi chảy.\n- Sử dụng từ vựng phù hợp với chủ đề học tập.\n- Cấu trúc câu đơn giản nhưng chính xác về mặt ngữ pháp.\n\n#### Cần cải thiện:\n- Cần mở rộng thêm các cấu trúc câu phức tạp hơn để đạt điểm cao hơn ở tiêu chí Grammatical Range.\n- Cần chú ý nhấn trọng âm vào các từ đa âm tiết như 'interesting' để bài nói tự nhiên hơn.",
+        "criteriaScores": {
+          "array": false,
+          "bigDecimal": false,
+          "bigInteger": false,
+          "binary": false,
+          "boolean": false,
+          "containerNode": true,
+          "double": false,
+          "empty": false,
+          "float": false,
+          "floatingPointNumber": false,
+          "int": false,
+          "integralNumber": false,
+          "long": false,
+          "missingNode": false,
+          "nodeType": "OBJECT",
+          "null": false,
+          "number": false,
+          "object": true,
+          "pojo": false,
+          "short": false,
+          "textual": false,
+          "valueNode": false
+        },
+        "metrics": {
+          "array": false,
+          "bigDecimal": false,
+          "bigInteger": false,
+          "binary": false,
+          "boolean": false,
+          "containerNode": true,
+          "double": false,
+          "empty": false,
+          "float": false,
+          "floatingPointNumber": false,
+          "int": false,
+          "integralNumber": false,
+          "long": false,
+          "missingNode": false,
+          "nodeType": "OBJECT",
+          "null": false,
+          "number": false,
+          "object": true,
+          "pojo": false,
+          "short": false,
+          "textual": false,
+          "valueNode": false
+        },
+        "annotations": [
+          {
+            "id": 51,
+            "source": "AI",
+            "startOffset": 137,
+            "endOffset": 148,
+            "errorType": "PRONUNCIATION",
+            "comment": "Từ này có 3 hoặc 4 âm tiết, cần nhấn mạnh vào âm tiết đầu tiên để nghe tự nhiên hơn.",
+            "suggestedFix": "/ˈɪn.trə.stɪŋ/ (nhấn âm 1)",
+            "reviewStatus": "PENDING"
+          },
+          {
+            "id": 52,
+            "source": "AI",
+            "startOffset": 110,
+            "endOffset": 123,
+            "errorType": "PRONUNCIATION",
+            "comment": "Trọng âm của từ này rơi vào âm tiết thứ tư, cần chú ý để phát âm chuẩn xác hơn.",
+            "suggestedFix": "/kəˌmjuː.nɪˈkeɪ.ʃən/ (nhấn âm 4)",
+            "reviewStatus": "PENDING"
+          }
+        ],
+        "transcript": {
+          "array": true,
+          "bigDecimal": false,
+          "bigInteger": false,
+          "binary": false,
+          "boolean": false,
+          "containerNode": true,
+          "double": false,
+          "empty": false,
+          "float": false,
+          "floatingPointNumber": false,
+          "int": false,
+          "integralNumber": false,
+          "long": false,
+          "missingNode": false,
+          "nodeType": "ARRAY",
+          "null": false,
+          "number": false,
+          "object": false,
+          "pojo": false,
+          "short": false,
+          "textual": false,
+          "valueNode": false
+        },
+        "modelUsed": "gemini-3.1-flash-lite",
+        "providerUsed": "gemini",
+        "canTriggerAi": false,
+        "fallbackManualGradingAvailable": true,
+        "fallbackMessage": "AI đã hoàn tất gợi ý chấm điểm. Giáo viên có thể duyệt gợi ý hoặc chỉnh sửa lại điểm số và nhận xét trước khi lưu chính thức."
+      }
+    }
+  },
+  "events": [
+    {
+      "role": "teacher",
+      "method": "POST",
+      "path": "/classes/153/assignments",
+      "request": {
+        "title": "SEL179483509561254d3c6-SPEAKING-28ef990c88",
+        "description": "Isolated SRS Selenium fixture",
+        "maxSubmissions": 2,
+        "openAt": "2026-11-15T13:21:26.885Z",
+        "closeAt": "2026-11-23T13:21:26.884Z"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo bài tập thành công.",
+        "id": 488
+      },
+      "durationMs": 345,
+      "at": "2026-11-16T13:21:27.230Z"
+    },
+    {
+      "role": "teacher",
+      "method": "POST",
+      "path": "/assignments/488/modules",
+      "request": {
+        "skill": "SPEAKING",
+        "taskType": "RECORDING",
+        "orderIndex": 1,
+        "instructions": "SRS SPEAKING: describe daily practice in English.",
+        "maxScore": 10
+      },
+      "status": 201,
+      "response": {
+        "message": "Thêm module thành công.",
+        "id": 516
+      },
+      "durationMs": 574,
+      "at": "2026-11-16T13:21:27.806Z"
+    },
+    {
+      "role": "teacher",
+      "method": "PATCH",
+      "path": "/assignments/488/status",
+      "request": {
+        "status": "PUBLISHED"
+      },
+      "status": 200,
+      "response": {
+        "message": "Đã công bố bài tập."
+      },
+      "durationMs": 319,
+      "at": "2026-11-16T13:21:28.127Z"
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "path": "/assignments/488/submissions",
+      "status": 201,
+      "response": {
+        "id": 336,
+        "assignmentId": 488,
+        "attemptNumber": 1,
+        "status": "IN_PROGRESS",
+        "createdAt": "2026-11-16T13:21:29.947288240Z",
+        "modules": [
+          {
+            "id": 369,
+            "moduleId": 516,
+            "skill": "SPEAKING",
+            "status": "IN_PROGRESS"
+          }
+        ]
+      },
+      "durationMs": 513,
+      "at": "2026-11-16T13:21:28.642Z"
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "path": "/submission-modules/369/audio-upload-url",
+      "request": {
+        "mimeType": "audio/wav"
+      },
+      "status": 200,
+      "response": {
+        "uploadUrl": "[REDACTED]",
+        "storageKey": "submissions/336/module-369/audio.wav",
+        "expiresAt": "2026-11-16T13:36:30.452855384Z"
+      },
+      "durationMs": 258,
+      "at": "2026-11-16T13:21:28.902Z"
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "path": "/submission-modules/369/submit",
+      "request": {
+        "answers": [],
+        "audioStorageKey": "submissions/336/module-369/audio.wav"
+      },
+      "status": 200,
+      "response": {
+        "message": "Đã nộp phần làm bài.",
+        "submissionModuleId": 369,
+        "status": "SUBMITTED",
+        "answers": [
+          {
+            "id": 311,
+            "questionId": null,
+            "content": null,
+            "docStorageKey": null,
+            "docMimeType": null,
+            "docUploadStatus": null,
+            "audioStorageKey": "submissions/336/module-369/audio.wav",
+            "audioMimeType": "audio/wav",
+            "audioUploadStatus": "READY"
+          }
+        ]
+      },
+      "durationMs": 720,
+      "at": "2026-11-16T13:21:30.915Z"
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "path": "/submissions/336/submit",
+      "status": 200,
+      "response": {
+        "message": "Nộp bài thành công.",
+        "status": "SUBMITTED",
+        "submittedAt": "2026-11-16T13:21:32.792181028Z"
+      },
+      "durationMs": 392,
+      "at": "2026-11-16T13:21:31.308Z"
+    },
+    {
+      "role": "teacher",
+      "method": "GET",
+      "path": "/submission-modules/369/grading",
+      "status": 200,
+      "response": {
+        "id": 369,
+        "method": "TEACHER_MANUAL",
+        "status": "PENDING",
+        "finalScore": null
+      },
+      "durationMs": 455,
+      "at": "2026-11-16T13:21:31.764Z"
+    },
+    {
+      "role": "teacher",
+      "method": "GET",
+      "path": "/gradings/369",
+      "status": 200,
+      "response": {
+        "id": 369,
+        "submissionModuleId": 369,
+        "method": "TEACHER_MANUAL",
+        "status": "PENDING",
+        "aiFeedback": null,
+        "aiTranscript": null,
+        "finalScore": null,
+        "finalFeedback": null,
+        "maxScoreSnapshot": 10,
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "gradedAt": null,
+        "aiInstructionSnapshot": null
+      },
+      "durationMs": 548,
+      "at": "2026-11-16T13:21:44.159Z"
+    },
+    {
+      "role": "teacher",
+      "method": "GET",
+      "path": "/gradings/369",
+      "status": 200,
+      "response": {
+        "id": 369,
+        "submissionModuleId": 369,
+        "method": "TEACHER_MANUAL",
+        "status": "PENDING",
+        "aiFeedback": null,
+        "aiTranscript": null,
+        "finalScore": null,
+        "finalFeedback": null,
+        "maxScoreSnapshot": 10,
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "gradedAt": null,
+        "aiInstructionSnapshot": null
+      },
+      "durationMs": 501,
+      "at": "2026-11-16T13:21:46.169Z"
+    },
+    {
+      "role": "teacher",
+      "method": "GET",
+      "path": "/gradings/369",
+      "status": 200,
+      "response": {
+        "id": 369,
+        "submissionModuleId": 369,
+        "method": "TEACHER_MANUAL",
+        "status": "PENDING",
+        "aiFeedback": null,
+        "aiTranscript": null,
+        "finalScore": null,
+        "finalFeedback": null,
+        "maxScoreSnapshot": 10,
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "gradedAt": null,
+        "aiInstructionSnapshot": null
+      },
+      "durationMs": 473,
+      "at": "2026-11-16T13:21:48.155Z"
+    },
+    {
+      "role": "teacher",
+      "method": "GET",
+      "path": "/gradings/369",
+      "status": 200,
+      "response": {
+        "id": 369,
+        "submissionModuleId": 369,
+        "method": "TEACHER_MANUAL",
+        "status": "PENDING",
+        "aiFeedback": null,
+        "aiTranscript": null,
+        "finalScore": null,
+        "finalFeedback": null,
+        "maxScoreSnapshot": 10,
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "gradedAt": null,
+        "aiInstructionSnapshot": null
+      },
+      "durationMs": 510,
+      "at": "2026-11-16T13:21:50.180Z"
+    },
+    {
+      "role": "teacher",
+      "method": "GET",
+      "path": "/gradings/369",
+      "status": 200,
+      "response": {
+        "id": 369,
+        "submissionModuleId": 369,
+        "method": "TEACHER_MANUAL",
+        "status": "PENDING",
+        "aiFeedback": null,
+        "aiTranscript": null,
+        "finalScore": null,
+        "finalFeedback": null,
+        "maxScoreSnapshot": 10,
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "gradedAt": null,
+        "aiInstructionSnapshot": null
+      },
+      "durationMs": 539,
+      "at": "2026-11-16T13:21:52.226Z"
+    },
+    {
+      "role": "teacher",
+      "method": "GET",
+      "path": "/gradings/369",
+      "status": 200,
+      "response": {
+        "id": 369,
+        "submissionModuleId": 369,
+        "method": "TEACHER_MANUAL",
+        "status": "PENDING",
+        "aiFeedback": null,
+        "aiTranscript": null,
+        "finalScore": null,
+        "finalFeedback": null,
+        "maxScoreSnapshot": 10,
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "gradedAt": null,
+        "aiInstructionSnapshot": null
+      },
+      "durationMs": 374,
+      "at": "2026-11-16T13:21:54.109Z"
+    },
+    {
+      "role": "teacher",
+      "method": "GET",
+      "path": "/gradings/369",
+      "status": 200,
+      "response": {
+        "id": 369,
+        "submissionModuleId": 369,
+        "method": "AUTO",
+        "status": "AI_GRADED",
+        "aiFeedback": "### Đánh giá Tổng quan Kỹ năng Nói (IELTS Speaking)\n\n#### Điểm mạnh:\n- Phát âm rõ ràng, tốc độ nói tự nhiên và trôi chảy.\n- Sử dụng từ vựng phù hợp với chủ đề học tập.\n- Cấu trúc câu đơn giản nhưng chính xác về mặt ngữ pháp.\n\n#### Cần cải thiện:\n- Cần mở rộng thêm các cấu trúc câu phức tạp hơn để đạt điểm cao hơn ở tiêu chí Grammatical Range.\n- Cần chú ý nhấn trọng âm vào các từ đa âm tiết như 'interesting' để bài nói tự nhiên hơn.",
+        "aiTranscript": "{\"modelUsed\":\"gemini-3.1-flash-lite\",\"transcript\":[{\"end\":0.3,\"word\":\"Today\",\"start\":0.0,\"confidence\":0.99},{\"end\":0.4,\"word\":\"I\",\"start\":0.3,\"confidence\":0.99},{\"end\":0.6,\"word\":\"would\",\"start\":0.4,\"confidence\":0.99},{\"end\":0.8,\"word\":\"like\",\"start\":0.6,\"confidence\":0.99},{\"end\":0.9,\"word\":\"to\",\"start\":0.8,\"confidence\":0.99},{\"end\":1.2,\"word\":\"talk\",\"start\":0.9,\"confidence\":0.99},{\"end\":1.4,\"word\":\"about\",\"start\":1.2,\"confidence\":0.99},{\"end\":1.8,\"word\":\"learning\",\"start\":1.4,\"confidence\":0.99},{\"end\":2.3,\"word\":\"English.\",\"start\":1.8,\"confidence\":0.99},{\"end\":3.7,\"word\":\"Daily\",\"start\":3.3,\"confidence\":0.99},{\"end\":4.1,\"word\":\"practice\",\"start\":3.7,\"confidence\":0.99},{\"end\":4.4,\"word\":\"helps\",\"start\":4.1,\"confidence\":0.99},{\"end\":4.8,\"word\":\"students\",\"start\":4.4,\"confidence\":0.99},{\"end\":5.1,\"word\":\"build\",\"start\":4.8,\"confidence\":0.99},{\"end\":5.6,\"word\":\"confidence\",\"start\":5.1,\"confidence\":0.99},{\"end\":5.8,\"word\":\"and\",\"start\":5.6,\"confidence\":0.99},{\"end\":6.2,\"word\":\"improve\",\"start\":5.8,\"confidence\":0.99},{\"end\":7.0,\"word\":\"communication.\",\"start\":6.2,\"confidence\":0.99},{\"end\":8.3,\"word\":\"We\",\"start\":8.1,\"confidence\":0.99},{\"end\":8.5,\"word\":\"can\",\"start\":8.3,\"confidence\":0.99},{\"end\":8.8,\"word\":\"read\",\"start\":8.5,\"confidence\":0.99},{\"end\":9.3,\"word\":\"interesting\",\"start\":8.8,\"confidence\":0.99},{\"end\":9.6,\"word\":\"books\",\"start\":9.3,\"confidence\":0.99},{\"end\":9.8,\"word\":\"and\",\"start\":9.6,\"confidence\":0.99},{\"end\":10.2,\"word\":\"discuss\",\"start\":9.8,\"confidence\":0.99},{\"end\":10.4,\"word\":\"new\",\"start\":10.2,\"confidence\":0.99},{\"end\":10.8,\"word\":\"ideas\",\"start\":10.4,\"confidence\":0.99},{\"end\":11.0,\"word\":\"with\",\"start\":10.8,\"confidence\":0.99},{\"end\":11.2,\"word\":\"our\",\"start\":11.0,\"confidence\":0.99},{\"end\":11.8,\"word\":\"teachers.\",\"start\":11.2,\"confidence\":0.99}],\"providerUsed\":\"gemini\",\"criteriaScores\":{\"overallScore\":7.5,\"pronunciation\":7.5,\"lexicalResource\":7.0,\"fluencyAndCoherence\":7.5,\"grammaticalRangeAndAccuracy\":7.5},\"fluencyMetrics\":{\"pauseCount\":2,\"wordsPerMinute\":152.5,\"phonationTimeRatio\":0.82,\"totalDurationSeconds\":11.8}}",
+        "finalScore": null,
+        "finalFeedback": null,
+        "maxScoreSnapshot": 10,
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "gradedAt": null,
+        "aiInstructionSnapshot": null
+      },
+      "durationMs": 406,
+      "at": "2026-11-16T13:21:56.031Z"
+    },
+    {
+      "role": "teacher",
+      "method": "GET",
+      "path": "/submission-modules/369/grading/ai-suggestion",
+      "status": 200,
+      "response": {
+        "submissionModuleId": 369,
+        "gradingId": 369,
+        "skill": "SPEAKING",
+        "status": "AI_GRADED",
+        "suggestedScore": 7.5,
+        "maxScore": 10,
+        "aiFeedback": "### Đánh giá Tổng quan Kỹ năng Nói (IELTS Speaking)\n\n#### Điểm mạnh:\n- Phát âm rõ ràng, tốc độ nói tự nhiên và trôi chảy.\n- Sử dụng từ vựng phù hợp với chủ đề học tập.\n- Cấu trúc câu đơn giản nhưng chính xác về mặt ngữ pháp.\n\n#### Cần cải thiện:\n- Cần mở rộng thêm các cấu trúc câu phức tạp hơn để đạt điểm cao hơn ở tiêu chí Grammatical Range.\n- Cần chú ý nhấn trọng âm vào các từ đa âm tiết như 'interesting' để bài nói tự nhiên hơn.",
+        "criteriaScores": {
+          "array": false,
+          "bigDecimal": false,
+          "bigInteger": false,
+          "binary": false,
+          "boolean": false,
+          "containerNode": true,
+          "double": false,
+          "empty": false,
+          "float": false,
+          "floatingPointNumber": false,
+          "int": false,
+          "integralNumber": false,
+          "long": false,
+          "missingNode": false,
+          "nodeType": "OBJECT",
+          "null": false,
+          "number": false,
+          "object": true,
+          "pojo": false,
+          "short": false,
+          "textual": false,
+          "valueNode": false
+        },
+        "metrics": {
+          "array": false,
+          "bigDecimal": false,
+          "bigInteger": false,
+          "binary": false,
+          "boolean": false,
+          "containerNode": true,
+          "double": false,
+          "empty": false,
+          "float": false,
+          "floatingPointNumber": false,
+          "int": false,
+          "integralNumber": false,
+          "long": false,
+          "missingNode": false,
+          "nodeType": "OBJECT",
+          "null": false,
+          "number": false,
+          "object": true,
+          "pojo": false,
+          "short": false,
+          "textual": false,
+          "valueNode": false
+        },
+        "annotations": [
+          {
+            "id": 51,
+            "source": "AI",
+            "startOffset": 137,
+            "endOffset": 148,
+            "errorType": "PRONUNCIATION",
+            "comment": "Từ này có 3 hoặc 4 âm tiết, cần nhấn mạnh vào âm tiết đầu tiên để nghe tự nhiên hơn.",
+            "suggestedFix": "/ˈɪn.trə.stɪŋ/ (nhấn âm 1)",
+            "reviewStatus": "PENDING"
+          },
+          {
+            "id": 52,
+            "source": "AI",
+            "startOffset": 110,
+            "endOffset": 123,
+            "errorType": "PRONUNCIATION",
+            "comment": "Trọng âm của từ này rơi vào âm tiết thứ tư, cần chú ý để phát âm chuẩn xác hơn.",
+            "suggestedFix": "/kəˌmjuː.nɪˈkeɪ.ʃən/ (nhấn âm 4)",
+            "reviewStatus": "PENDING"
+          }
+        ],
+        "transcript": {
+          "array": true,
+          "bigDecimal": false,
+          "bigInteger": false,
+          "binary": false,
+          "boolean": false,
+          "containerNode": true,
+          "double": false,
+          "empty": false,
+          "float": false,
+          "floatingPointNumber": false,
+          "int": false,
+          "integralNumber": false,
+          "long": false,
+          "missingNode": false,
+          "nodeType": "ARRAY",
+          "null": false,
+          "number": false,
+          "object": false,
+          "pojo": false,
+          "short": false,
+          "textual": false,
+          "valueNode": false
+        },
+        "modelUsed": "gemini-3.1-flash-lite",
+        "providerUsed": "gemini",
+        "canTriggerAi": false,
+        "fallbackManualGradingAvailable": true,
+        "fallbackMessage": "AI đã hoàn tất gợi ý chấm điểm. Giáo viên có thể duyệt gợi ý hoặc chỉnh sửa lại điểm số và nhận xét trước khi lưu chính thức."
+      },
+      "durationMs": 866,
+      "at": "2026-11-16T13:21:56.959Z"
+    }
+  ],
+  "finishedAt": "2026-11-16T13:21:57.034Z"
+}

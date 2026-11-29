@@ -1,0 +1,278 @@
+[
+  {
+    "scrollWidth": 360,
+    "targets": [
+      {
+        "height": 36,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Tổng quan bài thi",
+        "width": 139.203125
+      },
+      {
+        "height": 38,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Bài đọc",
+        "width": 159
+      },
+      {
+        "height": 38,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Câu hỏi (0/1)",
+        "width": 159
+      },
+      {
+        "height": 36,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "1",
+        "width": 36
+      },
+      {
+        "height": 32,
+        "label": "Đánh dấu câu hỏi",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 32
+      },
+      {
+        "height": 48,
+        "label": null,
+        "tag": "INPUT",
+        "text": "",
+        "width": 254
+      },
+      {
+        "height": 30,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Câu trước",
+        "width": 107.328125
+      },
+      {
+        "height": 30,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Câu sau",
+        "width": 94.921875
+      },
+      {
+        "height": 40,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Hoàn thành & Nộp phần Đọc",
+        "width": 320
+      }
+    ],
+    "width": 375
+  },
+  {
+    "scrollWidth": 375,
+    "targets": [
+      {
+        "height": 36,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Tổng quan bài thi",
+        "width": 139.203125
+      },
+      {
+        "height": 38,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Bài đọc",
+        "width": 166.5
+      },
+      {
+        "height": 38,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Câu hỏi (0/1)",
+        "width": 166.5
+      },
+      {
+        "height": 36,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "1",
+        "width": 36
+      },
+      {
+        "height": 32,
+        "label": "Đánh dấu câu hỏi",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 32
+      },
+      {
+        "height": 48,
+        "label": null,
+        "tag": "INPUT",
+        "text": "",
+        "width": 269
+      },
+      {
+        "height": 30,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Câu trước",
+        "width": 107.328125
+      },
+      {
+        "height": 30,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Câu sau",
+        "width": 94.921875
+      },
+      {
+        "height": 40,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Hoàn thành & Nộp phần Đọc",
+        "width": 335
+      }
+    ],
+    "width": 390
+  },
+  {
+    "scrollWidth": 397,
+    "targets": [
+      {
+        "height": 36,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Tổng quan bài thi",
+        "width": 139.203125
+      },
+      {
+        "height": 38,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Bài đọc",
+        "width": 177.5
+      },
+      {
+        "height": 38,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Câu hỏi (0/1)",
+        "width": 177.5
+      },
+      {
+        "height": 36,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "1",
+        "width": 36
+      },
+      {
+        "height": 32,
+        "label": "Đánh dấu câu hỏi",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 32
+      },
+      {
+        "height": 48,
+        "label": null,
+        "tag": "INPUT",
+        "text": "",
+        "width": 291
+      },
+      {
+        "height": 30,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Câu trước",
+        "width": 107.328125
+      },
+      {
+        "height": 30,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Câu sau",
+        "width": 94.921875
+      },
+      {
+        "height": 40,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Hoàn thành & Nộp phần Đọc",
+        "width": 357
+      }
+    ],
+    "width": 412
+  },
+  {
+    "scrollWidth": 753,
+    "targets": [
+      {
+        "height": 36,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Tổng quan bài thi",
+        "width": 139.203125
+      },
+      {
+        "height": 38,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Bài đọc",
+        "width": 355.5
+      },
+      {
+        "height": 38,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Câu hỏi (0/1)",
+        "width": 355.5
+      },
+      {
+        "height": 36,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "1",
+        "width": 36
+      },
+      {
+        "height": 32,
+        "label": "Đánh dấu câu hỏi",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 32
+      },
+      {
+        "height": 48,
+        "label": null,
+        "tag": "INPUT",
+        "text": "",
+        "width": 647
+      },
+      {
+        "height": 30,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Câu trước",
+        "width": 107.328125
+      },
+      {
+        "height": 30,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Câu sau",
+        "width": 94.921875
+      },
+      {
+        "height": 40,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Hoàn thành & Nộp phần Đọc",
+        "width": 713
+      }
+    ],
+    "width": 768
+  }
+]

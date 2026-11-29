@@ -1,0 +1,1049 @@
+{
+  "errors": [],
+  "requests": [
+    {
+      "at": "2026-11-22T11:14:56.639Z",
+      "durationMs": 101,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1795345985349697688-uiadmin-dd31cd488c@example.invalid",
+        "fullName": "Selenium UiAdmin dddbcdeiic",
+        "id": 4909,
+        "role": "ADMIN",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:14:57.162Z",
+      "durationMs": 209,
+      "method": "GET",
+      "path": "/api/v1/admin/users",
+      "query": "?page=1&limit=100&role=TEACHER",
+      "response": {
+        "data": [
+          {
+            "email": "tran.anh.thang@gmail.com",
+            "fullName": "Trần Anh Thắng",
+            "id": 2,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "teacher_test_1794664147210@englishhub.com",
+            "fullName": "Giáo viên Test Automation",
+            "id": 7,
+            "role": "TEACHER",
+            "status": "LOCKED"
+          },
+          {
+            "email": "teacher_test_1794665152339@englishhub.com",
+            "fullName": "Giáo viên Test Automation",
+            "id": 9,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "teacher_test_1794665376579@englishhub.com",
+            "fullName": "Giáo viên Test Automation",
+            "id": 11,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "teacher_test_1794665543722@englishhub.com",
+            "fullName": "Giáo viên Test Automation",
+            "id": 13,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "teacher_debug_1794665740962@englishhub.com",
+            "fullName": "Giáo viên Test QA",
+            "id": 15,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "teacher_test_1794665885863@englishhub.com",
+            "fullName": "Giáo viên Test Automation",
+            "id": 16,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "teacher_test_1794672424587@englishhub.com",
+            "fullName": "Giáo viên Test Automation",
+            "id": 18,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "teacher_test_1794673295430@englishhub.com",
+            "fullName": "Giáo viên Test Automation",
+            "id": 20,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "teacher_test_1794673887024@englishhub.com",
+            "fullName": "Giáo viên Test Automation",
+            "id": 22,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "teacher_test_1794714061620@englishhub.com",
+            "fullName": "Giáo viên Test Automation",
+            "id": 24,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "teacher_test_1794714292561@englishhub.com",
+            "fullName": "Giáo viên Test Automation",
+            "id": 26,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "teacher_test_1794714571150@englishhub.com",
+            "fullName": "Giáo viên Test Automation",
+            "id": 28,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "teacher_test_1794715671673@englishhub.com",
+            "fullName": "Giáo viên Test Automation",
+            "id": 30,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "teacher_test_1794740946511@englishhub.com",
+            "fullName": "Giáo viên Test Automation",
+            "id": 32,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "teacher_test_1794741481575@englishhub.com",
+            "fullName": "Giáo viên Test Automation",
+            "id": 34,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel179510807102828222a-teacher-ecc88fcb94@example.invalid",
+            "fullName": "Selenium teacher ecciifcbje",
+            "id": 2200,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel179510807102828222a-outsider-540571be82@example.invalid",
+            "fullName": "Selenium outsider feafhbbeic",
+            "id": 2202,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel179510807102828222a-account-82581c24ab@example.invalid",
+            "fullName": "Selenium Account icfibcceab",
+            "id": 2208,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel179534597960243079e-teacher-7fc9d9fdde@example.invalid",
+            "fullName": "Selenium teacher hfcjdjfdde",
+            "id": 4894,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel179534597960243079e-outsider-d36a932c3b@example.invalid",
+            "fullName": "Selenium outsider ddgajdccdb",
+            "id": 4896,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel1795345985349697688-teacher-877a6c0c3c@example.invalid",
+            "fullName": "Selenium teacher ihhagcacdc",
+            "id": 4901,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel1795345985349697688-outsider-ea9eb7a6dd@example.invalid",
+            "fullName": "Selenium outsider eajebhagdd",
+            "id": 4903,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 23
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:14:57.252Z",
+      "durationMs": 299,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "id": 563,
+            "name": "SEL1795345985349697688-UIClass-1795345995266",
+            "status": "ACTIVE",
+            "teacherId": 4901
+          },
+          {
+            "id": 562,
+            "name": "SEL1795345985349697688-Foreign-701af4",
+            "status": "ACTIVE",
+            "teacherId": 4903
+          },
+          {
+            "id": 561,
+            "name": "SEL1795345985349697688-Main-a74339",
+            "status": "ACTIVE",
+            "teacherId": 4901
+          },
+          {
+            "id": 560,
+            "name": "SEL179534597960243079e-Foreign-5cb792",
+            "status": "ACTIVE",
+            "teacherId": 4896
+          },
+          {
+            "id": 559,
+            "name": "SEL179534597960243079e-Main-4b58f4",
+            "status": "ACTIVE",
+            "teacherId": 4894
+          },
+          {
+            "id": 557,
+            "name": "SEL1795345756502ae8533-Main-302091",
+            "status": "COMPLETED",
+            "teacherId": 4886
+          },
+          {
+            "id": 551,
+            "name": "SEL179534472247644504b-Main-5558d7",
+            "status": "COMPLETED",
+            "teacherId": 4428
+          },
+          {
+            "id": 539,
+            "name": "SEL179534432051540d49a-Main-436663",
+            "status": "COMPLETED",
+            "teacherId": 4325
+          },
+          {
+            "id": 537,
+            "name": "SEL17953442252150af008-ScoreRounding-916b60",
+            "status": "COMPLETED",
+            "teacherId": 4307
+          },
+          {
+            "id": 535,
+            "name": "SEL17953442252150af008-Main-b9f516",
+            "status": "COMPLETED",
+            "teacherId": 4307
+          },
+          {
+            "id": 531,
+            "name": "SEL17953441261715a1bfe-Main-198e04",
+            "status": "COMPLETED",
+            "teacherId": 4283
+          },
+          {
+            "id": 530,
+            "name": "SEL179534409248721d328-Lighthouse-b48d75",
+            "status": "COMPLETED",
+            "teacherId": 4279
+          },
+          {
+            "id": 527,
+            "name": "SEL1795325688103f59086-ManualNFR-b485cd",
+            "status": "COMPLETED",
+            "teacherId": 4268
+          },
+          {
+            "id": 526,
+            "name": "SEL1795325454840577edc-ManualNFR-c1315b",
+            "status": "COMPLETED",
+            "teacherId": 4265
+          },
+          {
+            "id": 525,
+            "name": "SEL17953252710454ef6cb-ManualNFR-c26c1f",
+            "status": "COMPLETED",
+            "teacherId": 4262
+          },
+          {
+            "id": 524,
+            "name": "SEL17953252085193d40e5-ManualNFR-2c63e4",
+            "status": "COMPLETED",
+            "teacherId": 4259
+          },
+          {
+            "id": 523,
+            "name": "SEL17953250757167d8de4-ManualNFR-3436d3",
+            "status": "COMPLETED",
+            "teacherId": 4256
+          },
+          {
+            "id": 521,
+            "name": "SEL179532497734409e795-Main-7d058f",
+            "status": "COMPLETED",
+            "teacherId": 4247
+          },
+          {
+            "id": 519,
+            "name": "SEL179532492586442d313-Main-c75f2a",
+            "status": "COMPLETED",
+            "teacherId": 4239
+          },
+          {
+            "id": 518,
+            "name": "SEL179532484748251f105-ManualNFR-7a10a0",
+            "status": "COMPLETED",
+            "teacherId": 4237
+          },
+          {
+            "id": 516,
+            "name": "SEL1795324833669c05f2c-Main-6b5aa4",
+            "status": "COMPLETED",
+            "teacherId": 4228
+          },
+          {
+            "id": 514,
+            "name": "SEL1795323955989878e9e-Current-805112",
+            "status": "COMPLETED",
+            "teacherId": 4226
+          },
+          {
+            "id": 513,
+            "name": "SEL17952735054909e798e-Lighthouse-daa9b9",
+            "status": "COMPLETED",
+            "teacherId": 4222
+          },
+          {
+            "id": 512,
+            "name": "SEL17952731697218edc36-Lighthouse-a10f30",
+            "status": "COMPLETED",
+            "teacherId": 4217
+          },
+          {
+            "id": 511,
+            "name": "SEL1795272011623e9d99b-Lighthouse-69611a",
+            "status": "COMPLETED",
+            "teacherId": 4213
+          },
+          {
+            "id": 508,
+            "name": "SEL179526846042544b31e-Main-76e271",
+            "status": "COMPLETED",
+            "teacherId": 4204
+          },
+          {
+            "id": 502,
+            "name": "SEL17952674298367d597c-Main-9eb617",
+            "status": "COMPLETED",
+            "teacherId": 4130
+          },
+          {
+            "id": 498,
+            "name": "SEL179526734701281b64e-Main-4f7c4a",
+            "status": "COMPLETED",
+            "teacherId": 4084
+          },
+          {
+            "id": 489,
+            "name": "SEL1795267037611c15d0d-Main-401750",
+            "status": "COMPLETED",
+            "teacherId": 3879
+          },
+          {
+            "id": 486,
+            "name": "SEL179526695728385bb3d-ScoreRounding-1d31f2",
+            "status": "COMPLETED",
+            "teacherId": 3793
+          },
+          {
+            "id": 483,
+            "name": "SEL1795266911409c919c4-ScoreRounding-5d24f0",
+            "status": "COMPLETED",
+            "teacherId": 3784
+          },
+          {
+            "id": 481,
+            "name": "SEL1795266911409c919c4-Main-22c76e",
+            "status": "COMPLETED",
+            "teacherId": 3784
+          },
+          {
+            "id": 477,
+            "name": "SEL1795266740739906263-Main-53c34d",
+            "status": "COMPLETED",
+            "teacherId": 3776
+          },
+          {
+            "id": 471,
+            "name": "SEL1795266689111139403-Main-a31028",
+            "status": "COMPLETED",
+            "teacherId": 3767
+          },
+          {
+            "id": 469,
+            "name": "SEL1795266678554617ea2-Main-7c64eb",
+            "status": "COMPLETED",
+            "teacherId": 3757
+          },
+          {
+            "id": 451,
+            "name": "SEL1795250452084515cdc-Main-3adfaa",
+            "status": "COMPLETED",
+            "teacherId": 3203
+          },
+          {
+            "id": 450,
+            "name": "SEL17952504520956b3ba8-Main-f9ef7c",
+            "status": "COMPLETED",
+            "teacherId": 3200
+          },
+          {
+            "id": 449,
+            "name": "SEL179525045211546e575-Main-7ae828",
+            "status": "COMPLETED",
+            "teacherId": 3201
+          },
+          {
+            "id": 448,
+            "name": "SEL1795250452115d0f234-Main-d70c5d",
+            "status": "COMPLETED",
+            "teacherId": 3202
+          },
+          {
+            "id": 446,
+            "name": "SEL1795250320133e3fc07-Main-1410eb",
+            "status": "COMPLETED",
+            "teacherId": 3192
+          },
+          {
+            "id": 442,
+            "name": "SEL1795248547204bcae67-Main-c557e5",
+            "status": "COMPLETED",
+            "teacherId": 3174
+          },
+          {
+            "id": 440,
+            "name": "SEL1795248485469f60bf9-Main-a07a12",
+            "status": "COMPLETED",
+            "teacherId": 3163
+          },
+          {
+            "id": 437,
+            "name": "SEL17952481909749b2540-Main-8eea6d",
+            "status": "COMPLETED",
+            "teacherId": 3151
+          },
+          {
+            "id": 433,
+            "name": "SEL1795189950070bd79d6-Main-f1dc48",
+            "status": "COMPLETED",
+            "teacherId": 3135
+          },
+          {
+            "id": 431,
+            "name": "SEL1795189851810d1f82c-Main-f22997",
+            "status": "COMPLETED",
+            "teacherId": 3127
+          },
+          {
+            "id": 429,
+            "name": "SEL179518925229994726f-Main-059a5f",
+            "status": "COMPLETED",
+            "teacherId": 3119
+          },
+          {
+            "id": 427,
+            "name": "SEL1795189210759b70f1a-Main-0fedcc",
+            "status": "COMPLETED",
+            "teacherId": 3111
+          },
+          {
+            "id": 425,
+            "name": "SEL1795189114808c75f6d-Main-0a86ef",
+            "status": "COMPLETED",
+            "teacherId": 3103
+          },
+          {
+            "id": 423,
+            "name": "SEL1795188914784194e2e-Main-7baa4c",
+            "status": "COMPLETED",
+            "teacherId": 3095
+          },
+          {
+            "id": 421,
+            "name": "SEL17951886778592c04d7-Main-32ee22",
+            "status": "COMPLETED",
+            "teacherId": 3087
+          },
+          {
+            "id": 411,
+            "name": "SEL1795188360527f5438a-Main-824ed0",
+            "status": "COMPLETED",
+            "teacherId": 3046
+          },
+          {
+            "id": 409,
+            "name": "SEL179518830807316c526-Main-e8a6bc",
+            "status": "COMPLETED",
+            "teacherId": 3038
+          },
+          {
+            "id": 407,
+            "name": "SEL1795188287150aec4bf-Main-a2a9d8",
+            "status": "COMPLETED",
+            "teacherId": 3030
+          },
+          {
+            "id": 405,
+            "name": "SEL179518827594739f4c6-Main-e37827",
+            "status": "COMPLETED",
+            "teacherId": 3022
+          },
+          {
+            "id": 403,
+            "name": "SEL17951881915834a4f4e-Main-79d9ee",
+            "status": "COMPLETED",
+            "teacherId": 3014
+          },
+          {
+            "id": 401,
+            "name": "SEL1795188142552a4bc17-Main-2beb0b",
+            "status": "COMPLETED",
+            "teacherId": 3006
+          },
+          {
+            "id": 399,
+            "name": "SEL1795188121458206428-Main-6521c4",
+            "status": "COMPLETED",
+            "teacherId": 2998
+          },
+          {
+            "id": 397,
+            "name": "SEL179518807106984414d-Main-f24515",
+            "status": "COMPLETED",
+            "teacherId": 2988
+          },
+          {
+            "id": 395,
+            "name": "SEL17951880098520395cb-Main-fc47f6",
+            "status": "COMPLETED",
+            "teacherId": 2978
+          },
+          {
+            "id": 393,
+            "name": "SEL1795187993418d6c54e-Main-a63424",
+            "status": "COMPLETED",
+            "teacherId": 2970
+          },
+          {
+            "id": 388,
+            "name": "SEL1795187624966544c54-Main-517b80",
+            "status": "COMPLETED",
+            "teacherId": 2962
+          },
+          {
+            "id": 386,
+            "name": "SEL1795187554268b91f1a-Main-df5455",
+            "status": "COMPLETED",
+            "teacherId": 2954
+          },
+          {
+            "id": 384,
+            "name": "SEL1795187340519b459c5-Main-0229c4",
+            "status": "COMPLETED",
+            "teacherId": 2946
+          },
+          {
+            "id": 382,
+            "name": "SEL17951869733941df951-Main-1e079a",
+            "status": "COMPLETED",
+            "teacherId": 2938
+          },
+          {
+            "id": 380,
+            "name": "SEL17951867424302494b6-Main-f14202",
+            "status": "COMPLETED",
+            "teacherId": 2930
+          },
+          {
+            "id": 374,
+            "name": "SEL1795186502952873373-Main-73914e",
+            "status": "COMPLETED",
+            "teacherId": 2906
+          },
+          {
+            "id": 372,
+            "name": "SEL1795186303927ef336c-Main-22c7ef",
+            "status": "COMPLETED",
+            "teacherId": 2898
+          },
+          {
+            "id": 370,
+            "name": "SEL17951862077641ed683-Main-2dc09d",
+            "status": "COMPLETED",
+            "teacherId": 2890
+          },
+          {
+            "id": 368,
+            "name": "SEL179518611757303843d-Main-bc756c",
+            "status": "COMPLETED",
+            "teacherId": 2882
+          },
+          {
+            "id": 366,
+            "name": "SEL17951858326118987e0-Main-9996ca",
+            "status": "COMPLETED",
+            "teacherId": 2874
+          },
+          {
+            "id": 364,
+            "name": "SEL17951856565915bc46a-Main-8a6a41",
+            "status": "COMPLETED",
+            "teacherId": 2852
+          },
+          {
+            "id": 361,
+            "name": "SEL17951853537651b61f5-Main-1fdf60",
+            "status": "COMPLETED",
+            "teacherId": 2609
+          },
+          {
+            "id": 349,
+            "name": "SEL1795184494802547ea9-Main-a8b186",
+            "status": "COMPLETED",
+            "teacherId": 2307
+          },
+          {
+            "id": 345,
+            "name": "SEL17951844947513de712-Main-ec2c2a",
+            "status": "COMPLETED",
+            "teacherId": 2306
+          },
+          {
+            "id": 344,
+            "name": "SEL17951844948082beb6c-Main-758136",
+            "status": "COMPLETED",
+            "teacherId": 2305
+          },
+          {
+            "id": 343,
+            "name": "SEL1795184494790b56be8-Main-679123",
+            "status": "COMPLETED",
+            "teacherId": 2304
+          },
+          {
+            "id": 337,
+            "name": "SEL1795161832594e61a11-Main-102f17",
+            "status": "COMPLETED",
+            "teacherId": 2260
+          },
+          {
+            "id": 327,
+            "name": "SEL1795161358432f3c6af-Main-bace17",
+            "status": "COMPLETED",
+            "teacherId": 2210
+          },
+          {
+            "id": 326,
+            "name": "SEL179510807102828222a-Foreign-77afbb",
+            "status": "ACTIVE",
+            "teacherId": 2202
+          },
+          {
+            "id": 325,
+            "name": "SEL179510807102828222a-Main-5a1dd8",
+            "status": "ACTIVE",
+            "teacherId": 2200
+          },
+          {
+            "id": 315,
+            "name": "SEL1795101197565e2e5cd-Main-1921b1",
+            "status": "COMPLETED",
+            "teacherId": 2109
+          },
+          {
+            "id": 309,
+            "name": "SEL17951010742121d1b21-Main-485118",
+            "status": "COMPLETED",
+            "teacherId": 2084
+          },
+          {
+            "id": 307,
+            "name": "SEL17951010318313bb75b-Main-d5e779",
+            "status": "COMPLETED",
+            "teacherId": 2076
+          },
+          {
+            "id": 305,
+            "name": "SEL17951009295418ec537-Main-c86529",
+            "status": "COMPLETED",
+            "teacherId": 2068
+          },
+          {
+            "id": 303,
+            "name": "SEL179510088270982bb0c-Main-ddbcc1",
+            "status": "COMPLETED",
+            "teacherId": 2060
+          },
+          {
+            "id": 301,
+            "name": "SEL1795100809081834de7-Main-7d5f38",
+            "status": "COMPLETED",
+            "teacherId": 2052
+          },
+          {
+            "id": 299,
+            "name": "SEL17951007450785284ba-Main-34a33a",
+            "status": "COMPLETED",
+            "teacherId": 2044
+          },
+          {
+            "id": 297,
+            "name": "SEL179510067422508d585-Main-316a31",
+            "status": "COMPLETED",
+            "teacherId": 2036
+          },
+          {
+            "id": 295,
+            "name": "SEL17951005091060ecf1d-Main-800518",
+            "status": "COMPLETED",
+            "teacherId": 2028
+          },
+          {
+            "id": 293,
+            "name": "SEL1795100306337b1c77a-Main-5948a6",
+            "status": "COMPLETED",
+            "teacherId": 2020
+          },
+          {
+            "id": 291,
+            "name": "SEL1795100240429ba4573-Main-02b4be",
+            "status": "COMPLETED",
+            "teacherId": 2012
+          },
+          {
+            "id": 289,
+            "name": "SEL1795100156099dbdce9-Main-5a2ccf",
+            "status": "COMPLETED",
+            "teacherId": 2004
+          },
+          {
+            "id": 287,
+            "name": "SEL1795100053194dd426c-Main-7cf780",
+            "status": "COMPLETED",
+            "teacherId": 1996
+          },
+          {
+            "id": 285,
+            "name": "SEL17951000266221d1bc0-Main-b35a8a",
+            "status": "COMPLETED",
+            "teacherId": 1988
+          },
+          {
+            "id": 283,
+            "name": "SEL17950999190393afb79-Main-32d3ed",
+            "status": "COMPLETED",
+            "teacherId": 1980
+          },
+          {
+            "id": 281,
+            "name": "SEL1795099865273482ee1-Main-58e7db",
+            "status": "COMPLETED",
+            "teacherId": 1972
+          },
+          {
+            "id": 279,
+            "name": "SEL1795099811183b6c61e-Main-6dc73a",
+            "status": "COMPLETED",
+            "teacherId": 1964
+          },
+          {
+            "id": 277,
+            "name": "SEL1795099757638a175ad-Main-d2e87a",
+            "status": "COMPLETED",
+            "teacherId": 1956
+          },
+          {
+            "id": 275,
+            "name": "SEL179509972394335c013-Main-31a05b",
+            "status": "COMPLETED",
+            "teacherId": 1948
+          },
+          {
+            "id": 273,
+            "name": "SEL17950996727608f04b0-Main-264889",
+            "status": "COMPLETED",
+            "teacherId": 1940
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 176
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:14:57.354Z",
+      "durationMs": 401,
+      "method": "GET",
+      "path": "/api/v1/reports/classes",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 563,
+            "className": "SEL1795345985349697688-UIClass-1795345995266",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 562,
+            "className": "SEL1795345985349697688-Foreign-701af4",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 1,
+            "averageScorePercent": 85,
+            "classId": 561,
+            "className": "SEL1795345985349697688-Main-a74339",
+            "completionRatePercent": 50,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 560,
+            "className": "SEL179534597960243079e-Foreign-5cb792",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 9,
+            "averageScorePercent": 75,
+            "classId": 559,
+            "className": "SEL179534597960243079e-Main-4b58f4",
+            "completionRatePercent": 22.22,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 326,
+            "className": "SEL179510807102828222a-Foreign-77afbb",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 1,
+            "averageScorePercent": 100,
+            "classId": 325,
+            "className": "SEL179510807102828222a-Main-5a1dd8",
+            "completionRatePercent": 50,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 3,
+            "className": "Lớp học Claude Code",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 9,
+            "averageScorePercent": 88,
+            "classId": 2,
+            "className": "IELTS Foundation – Lớp kiểm thử 01",
+            "completionRatePercent": 88.89,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 6,
+            "averageScorePercent": 89.5,
+            "classId": 1,
+            "className": "Lớp TS276",
+            "completionRatePercent": 27.78,
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 10
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:14:57.402Z",
+      "durationMs": 449,
+      "method": "GET",
+      "path": "/api/v1/reports/overview",
+      "query": "",
+      "response": {
+        "assignedAssignmentCount": 26,
+        "averageScorePercent": 84.44,
+        "classCount": 10,
+        "completionRatePercent": 38.78,
+        "pendingByStatus": {
+          "AI_GRADED": 1,
+          "FAILED": 6,
+          "PENDING": 15
+        },
+        "pendingGradingCount": 22
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:14:58.335Z",
+      "durationMs": 397,
+      "method": "GET",
+      "path": "/api/v1/reports/classes",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 563,
+            "className": "SEL1795345985349697688-UIClass-1795345995266",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 562,
+            "className": "SEL1795345985349697688-Foreign-701af4",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 1,
+            "averageScorePercent": 85,
+            "classId": 561,
+            "className": "SEL1795345985349697688-Main-a74339",
+            "completionRatePercent": 50,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 560,
+            "className": "SEL179534597960243079e-Foreign-5cb792",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 9,
+            "averageScorePercent": 75,
+            "classId": 559,
+            "className": "SEL179534597960243079e-Main-4b58f4",
+            "completionRatePercent": 22.22,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 326,
+            "className": "SEL179510807102828222a-Foreign-77afbb",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 1,
+            "averageScorePercent": 100,
+            "classId": 325,
+            "className": "SEL179510807102828222a-Main-5a1dd8",
+            "completionRatePercent": 50,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 3,
+            "className": "Lớp học Claude Code",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 9,
+            "averageScorePercent": 88,
+            "classId": 2,
+            "className": "IELTS Foundation – Lớp kiểm thử 01",
+            "completionRatePercent": 88.89,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 6,
+            "averageScorePercent": 89.5,
+            "classId": 1,
+            "className": "Lớp TS276",
+            "completionRatePercent": 27.78,
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 10
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:14:58.430Z",
+      "durationMs": 492,
+      "method": "GET",
+      "path": "/api/v1/reports/overview",
+      "query": "?classId=561",
+      "response": {
+        "assignedAssignmentCount": 1,
+        "averageScorePercent": 85,
+        "classCount": 1,
+        "completionRatePercent": 50,
+        "pendingByStatus": {
+          "AI_GRADED": 0,
+          "FAILED": 0,
+          "PENDING": 0
+        },
+        "pendingGradingCount": 0
+      },
+      "status": 200
+    }
+  ]
+}

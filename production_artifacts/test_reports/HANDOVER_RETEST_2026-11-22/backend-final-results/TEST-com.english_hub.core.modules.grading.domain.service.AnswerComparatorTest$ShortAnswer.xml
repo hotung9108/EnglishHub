@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="short answer" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-11-22T10:51:37.881Z" hostname="TUS" time="0.005">
+  <properties/>
+  <testcase name="collapsesInternalWhitespaceRunsToASingleSpace()" classname="com.english_hub.core.modules.grading.domain.service.AnswerComparatorTest$ShortAnswer" time="0.0"/>
+  <testcase name="rejectsBlankText()" classname="com.english_hub.core.modules.grading.domain.service.AnswerComparatorTest$ShortAnswer" time="0.0"/>
+  <testcase name="acceptsAnExactMatch()" classname="com.english_hub.core.modules.grading.domain.service.AnswerComparatorTest$ShortAnswer" time="0.0"/>
+  <testcase name="readsTheLegacySnakeCaseTextKeysWrittenBySeeders()" classname="com.english_hub.core.modules.grading.domain.service.AnswerComparatorTest$ShortAnswer" time="0.0"/>
+  <testcase name="treatsPrecomposedAndDecomposedVietnameseAsEqual()" classname="com.english_hub.core.modules.grading.domain.service.AnswerComparatorTest$ShortAnswer" time="0.002"/>
+  <testcase name="keepsPunctuationSignificantBecauseTheTeacherAuthoredTheAnswer()" classname="com.english_hub.core.modules.grading.domain.service.AnswerComparatorTest$ShortAnswer" time="0.001"/>
+  <testcase name="ignoresCase()" classname="com.english_hub.core.modules.grading.domain.service.AnswerComparatorTest$ShortAnswer" time="0.0"/>
+  <testcase name="rejectsADifferentWord()" classname="com.english_hub.core.modules.grading.domain.service.AnswerComparatorTest$ShortAnswer" time="0.0"/>
+  <testcase name="ignoresSurroundingWhitespace()" classname="com.english_hub.core.modules.grading.domain.service.AnswerComparatorTest$ShortAnswer" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

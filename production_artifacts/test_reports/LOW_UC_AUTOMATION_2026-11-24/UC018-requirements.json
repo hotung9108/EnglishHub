@@ -1,0 +1,113 @@
+{
+  "updatedAt": "2026-11-21",
+  "refs": {
+    "HEAD": "ec5f9caed7c86cdba93fd2f7e8e31c2ebace2e3a",
+    "origin/develop": "c959bdc9bfefd08823098d90227f073c2acbbd2e",
+    "origin/staging": "8252cd6f5f5e85c1847d21a3cc6c4e66200eb33c"
+  },
+  "totalMatches": 3,
+  "rules": [
+    {
+      "id": "DEC-SUBMIT-MODULE-ONLY",
+      "title": "Nộp module không tự nộp toàn bài",
+      "uc": [
+        "UC016",
+        "UC017",
+        "UC018",
+        "UC019",
+        "UC021"
+      ],
+      "rule": "Nộp một module giữ parent IN_PROGRESS, trở về overview; cho review/sửa module, kể cả nghe lại/ghi lại Speaking.",
+      "examples": [
+        "Nộp Reading trong bàiReading+Writing → Writing vẫn làm được, parent chưa hoàn tất."
+      ],
+      "sources": [
+        {
+          "id": "issue:355",
+          "title": "[FE][Multi-module Submission][BUG-20] Kiểm chứng việc nộp một module làm hoàn tất cả bài khi còn phần khác",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/355",
+          "state": "CLOSED",
+          "date": "2026-11-17T14:32:59Z"
+        },
+        {
+          "id": "pr:387",
+          "title": "fix(FE-97): isolate module submission from whole assignment finalization (refs #355, #371)",
+          "url": "https://github.com/hotung9108/EnglishHub/pull/387",
+          "state": "MERGED",
+          "reviewDecision": "APPROVED",
+          "date": "2026-11-20T01:29:33Z",
+          "mergeCommit": "11a0b37c833ce6874f42f9f369be30bea5d546dc"
+        }
+      ],
+      "cases": [],
+      "status": "DECIDED",
+      "version": "Theo nguồn và phiên bản liên kết",
+      "notes": []
+    },
+    {
+      "id": "DEC-QUIZ-RENDER",
+      "title": "Trắc nghiệm hiển thị nội dung và ID thật",
+      "uc": [
+        "UC018",
+        "UC019"
+      ],
+      "rule": "Hiển thị nội dung options, không chỉA/B/C/D; SHORT_ANSWER dùng ô nhập. Payload dùng questionId/optionId thật, không ánh xạA→1 tùy ý.",
+      "examples": [
+        "Option cóID 42 vẫn gửi 42; SHORT_ANSWER không hiện options giả."
+      ],
+      "sources": [
+        {
+          "id": "issue:177",
+          "title": "[API/FE][Student Quiz] Câu trắc nghiệm chỉ hiện A/B/C/D, thiếu nội dung đáp án lựa chọn",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/177",
+          "state": "CLOSED",
+          "date": "2026-11-05T14:19:28Z"
+        },
+        {
+          "id": "issue:182",
+          "title": "[FE][Student Quiz] Câu SHORT_ANSWER hiển thị lựa chọn A/B/C/D thay vì ô nhập",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/182",
+          "state": "CLOSED",
+          "date": "2026-11-05T14:19:33Z"
+        },
+        {
+          "id": "pr:268",
+          "title": "fix(FE-60): harden rendering and submission recovery",
+          "url": "https://github.com/hotung9108/EnglishHub/pull/268",
+          "state": "MERGED",
+          "reviewDecision": "APPROVED",
+          "date": "2026-11-04T09:26:40Z",
+          "mergeCommit": "470c1eecacfe6f929b1046f721bd927766a1138a"
+        }
+      ],
+      "cases": [],
+      "status": "DECIDED",
+      "version": "Theo nguồn và phiên bản liên kết",
+      "notes": []
+    },
+    {
+      "id": "SRS-UC018",
+      "title": "Làm bài tập đọc",
+      "uc": [
+        "UC018"
+      ],
+      "rule": "Mã Use case\nUC018\nTên Use case\nLàm bài tập đọc\nTác nhân\nHọc viên.\nMục tiêu\nĐọc hiểu đoạn văn bản và chọn/nhập đáp án cho các câu hỏi kỹnăng Đọc.\nMô tảtổng quan\nHọc viên đọc văn bản ngữliệu và thao tác với các dạng bài trắc nghiệm, điền\nkhuyết.\nYêu cầu tham\nkhảo\nTiêu chuẩn bài kiểm tra kỹnăng Reading.\nTiền điều kiện\nBài tập Đọc đang mởvà học viên đang trong phiên làm bài.\nDòng sựkiện\nchính\n1. Học viên mởbài tập kỹnăng Đọc.\n2. Hệthống hiển thịvăn bản đọc cùng danh sách các câu hỏi liên quan.\n3. Học viên đọc tài liệu và thao tác chọn/nhập đáp án cho từng câu hỏi.\n4. Học viên hoàn thành tất cảcâu hỏi và nhấn Lưu câu trảlời phần Đọc.\n5. Hệthống xác nhận toàn bộcâu trảlời đã được ghi nhận.\nCác dòng sựkiện\nphụ\n- Học viên chưa trảlời hết câu hỏi: Hệthống hiển thịcảnh báo sốlượng câu\ncòn trống đểhọc viên kiểm tra lại.\nHậu điều kiện\nĐáp án bài đọc được lưu vào trạng thái bài làm của học viên.\nBảng 21: Đặc tảca sửdụng UC018: Làm bài tập đọc\nHình 37: UI làm bài tập đọc\n63",
+      "examples": [],
+      "sources": [
+        {
+          "id": "srs:final-pdf-2026-11-21",
+          "title": "01.-SRS-Đặc-tả-yêu-cầu-Group-04 (1).pdf",
+          "path": "D:\\tmp\\01.-SRS-Đặc-tả-yêu-cầu-Group-04 (1).pdf",
+          "date": "2026-11-21"
+        }
+      ],
+      "cases": [],
+      "status": "BASELINE_SRS",
+      "version": "Final PDF page 65 / printed 63",
+      "notes": [
+        "Bản PDF cuối người dùng chỉ định; các quyết định bổ sung đã chốt áp dụng phần tương ứng, không tự thêm yêu cầu đã bị PDF mới bỏ."
+      ],
+      "previousVersion": "final_2:774"
+    }
+  ]
+}

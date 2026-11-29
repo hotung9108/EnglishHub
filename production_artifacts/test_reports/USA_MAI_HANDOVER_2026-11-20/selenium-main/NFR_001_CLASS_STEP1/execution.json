@@ -1,0 +1,85 @@
+{
+  "row": 163,
+  "id": "NFR_001_CLASS_STEP1",
+  "group": "Phi chức năng",
+  "requirement": "USA01",
+  "technique": "Kiểm thử phi chức năng",
+  "title": "Nhãn form class-step1",
+  "precondition": "Đăng nhập Quản lý",
+  "steps": "1. Chuẩn bị dữ liệu và phiên riêng.\n2. Nhãn form class-step1.\n3. Kiểm tra kết quả, lưu bằng chứng và cleanup.",
+  "testData": "{\"form\":\"class-step1\"}",
+  "expected": "Trường trên form class-step1 có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc.",
+  "priority": "Cao",
+  "sourceReferences": {
+    "USA01": {
+      "pdfPages": [
+        114,
+        115
+      ],
+      "section": "4.1 Usability"
+    }
+  },
+  "parentId": "NFR_001",
+  "variant": {
+    "form": "class-step1"
+  },
+  "originalSteps": "Duyệt form đăng nhập, tạo lớp, tạo bài tập, nhập điểm",
+  "originalExpected": "Đủ label hiển thị; lỗi chỉ rõ trường/nguyên nhân",
+  "qaseSyncStatus": "SEE_QASE_MAPPING",
+  "startedAt": "2026-11-20T15:20:03.834Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:20:03.835Z",
+      "status": "PASSED",
+      "durationMs": 411
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:20:04.247Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-20T15:20:04.248Z",
+      "status": "PASSED",
+      "durationMs": 1669
+    },
+    {
+      "phase": "Execution",
+      "description": "Nhãn và dấu bắt buộc: class-step1",
+      "at": "2026-11-20T15:20:06.039Z",
+      "status": "PASSED",
+      "durationMs": 3224
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:20:09.462Z",
+      "status": "PASSED",
+      "durationMs": 43
+    }
+  ],
+  "screenshots": [
+    "NFR_001_CLASS_STEP1/001-step.png",
+    "NFR_001_CLASS_STEP1/002-class-form.png",
+    "NFR_001_CLASS_STEP1/003-step.png",
+    "NFR_001_CLASS_STEP1/004-final.png"
+  ],
+  "evidence": [
+    "NFR_001_CLASS_STEP1/labels-audit.json",
+    "NFR_001_CLASS_STEP1/labels-audit.json",
+    "NFR_001_CLASS_STEP1/browser-network-and-loading.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "PASSED",
+  "durationMs": 5672,
+  "finishedAt": "2026-11-20T15:20:09.506Z"
+}

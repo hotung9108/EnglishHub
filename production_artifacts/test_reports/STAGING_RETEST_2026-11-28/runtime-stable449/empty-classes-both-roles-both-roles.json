@@ -1,0 +1,12 @@
+[
+  {
+    "role": "STUDENT",
+    "text": "Lớp học của tôi\nTất cả lớp học\n0\nĐang diễn ra\n0\nĐã hoàn thành\n0\nChứng chỉ hoàn thành\n0\nTất cả (0)\nĐang diễn ra (0)\nĐã hoàn thành (0)\nBạn chưa tham gia lớp học nào\nBạn chưa tham gia lớp học nào. Vui lòng liên hệ Quản trị viên để được phân lớp.",
+    "contact": true
+  },
+  {
+    "role": "TEACHER",
+    "text": "Quản lý lớp học\nGiao bài tập mới\n0 Lớp\nLớp đang dạy\n0 Học viên\nTổng học viên\n0 Bài nộp\nBài chờ chấm\nBand 0.0\nĐiểm trung bình\nTất cả lớp học\n0\nĐang diễn ra\n0\nĐã kết thúc\n0\nHọc kỳ hiện tại\nHọc kỳ trước\nChưa có lớp học nào được phân công\nTài khoản của bạn hiện chưa được phân công lớp học nào. Vui lòng liên hệ Quản trị viên để được xếp lớp giảng dạy.",
+    "contact": true
+  }
+]

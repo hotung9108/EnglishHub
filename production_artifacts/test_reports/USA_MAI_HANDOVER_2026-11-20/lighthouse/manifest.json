@@ -1,0 +1,131 @@
+{
+  "scope": "USA-01..06 only; supporting Accessibility evidence",
+  "localSha": "ec5f9caed7c86cdba93fd2f7e8e31c2ebace2e3a",
+  "deployedSha": "NOT_VERIFIED",
+  "startedAt": "2026-11-20T15:23:11.717Z",
+  "results": [
+    {
+      "id": "login",
+      "role": null,
+      "route": "/login",
+      "nfr": [
+        "USA-01",
+        "USA-04",
+        "USA-05"
+      ],
+      "ready": "#login-email",
+      "width": 1366,
+      "height": 768,
+      "viewport": {
+        "width": 1366,
+        "height": 768,
+        "dpr": 1
+      },
+      "mode": "snapshot",
+      "url": "https://staging.hotung9108.me/login",
+      "score": 95,
+      "lighthouseVersion": "13.6.0",
+      "browser": "Chrome/157.0.8103.79",
+      "failures": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "nodes": [
+            {
+              "selector": "div.login-page-wrapper > main.login-card-container > div.login-brand-header > p.login-form-subtitle",
+              "text": "Đăng nhập vào tài khoản của bạn",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.46 (foreground color: #7f8d87, background color: #ffffff, font size: 10.1pt (13.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "report": "login-1366.html"
+    },
+    {
+      "id": "login",
+      "role": null,
+      "route": "/login",
+      "nfr": [
+        "USA-01",
+        "USA-04",
+        "USA-05"
+      ],
+      "ready": "#login-email",
+      "width": 360,
+      "height": 800,
+      "viewport": {
+        "width": 360,
+        "height": 800,
+        "dpr": 1
+      },
+      "mode": "snapshot",
+      "url": "https://staging.hotung9108.me/login",
+      "score": 95,
+      "lighthouseVersion": "13.6.0",
+      "browser": "Chrome/157.0.8103.79",
+      "failures": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "nodes": [
+            {
+              "selector": "div.login-page-wrapper > main.login-card-container > div.login-brand-header > p.login-form-subtitle",
+              "text": "Đăng nhập vào tài khoản của bạn",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.46 (foreground color: #7f8d87, background color: #ffffff, font size: 10.1pt (13.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "report": "login-360.html"
+    },
+    {
+      "id": "accounts",
+      "role": "admin",
+      "status": "NOT_VERIFIED",
+      "error": "Timed out after waiting 15000ms"
+    },
+    {
+      "id": "create-class",
+      "role": "admin",
+      "status": "NOT_VERIFIED",
+      "error": "Timed out after waiting 15000ms"
+    },
+    {
+      "id": "create-assignment",
+      "role": "teacher",
+      "status": "NOT_VERIFIED",
+      "error": "Timed out after waiting 15000ms"
+    },
+    {
+      "id": "grading",
+      "role": "teacher",
+      "status": "NOT_VERIFIED",
+      "error": "Timed out after waiting 15000ms"
+    },
+    {
+      "id": "student-assignments",
+      "role": "student",
+      "status": "NOT_VERIFIED",
+      "error": "Timed out after waiting 15000ms"
+    },
+    {
+      "id": "student-result",
+      "role": "student",
+      "status": "NOT_VERIFIED",
+      "error": "Timed out after waiting 15000ms"
+    }
+  ],
+  "limitations": [
+    "No transient pending/error state audited.",
+    "Staging build SHA not exposed; results are exploratory until release identity is confirmed."
+  ],
+  "cleanupErrors": [],
+  "remainingResources": [
+    {
+      "type": "class",
+      "id": 403,
+      "state": "ARCHIVED"
+    }
+  ],
+  "finishedAt": "2026-11-20T15:25:34.683Z"
+}

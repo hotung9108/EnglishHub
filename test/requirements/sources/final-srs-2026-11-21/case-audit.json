@@ -1,0 +1,3966 @@
+{
+  "cases": [
+    {
+      "id": "LOGIN_001",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_002",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_003",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_004",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_005",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_006",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_007",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_008",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_009",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_010_LEADING",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_010_TRAILING",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_010_BOTH",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_011",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_012",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_013",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_014",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_015",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_016",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_017",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_018",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_019",
+      "requirement": "UC001/USA02",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_020_EMAIL",
+      "requirement": "UC001/USA01",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_020_PASSWORD",
+      "requirement": "UC001/USA01",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_021_ADMIN",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_021_TEACHER",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_021_STUDENT",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_022",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_023",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_024",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_025",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGOUT_001",
+      "requirement": "UC002",
+      "pdfPages": [
+        22
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGOUT_002",
+      "requirement": "UC002",
+      "pdfPages": [
+        22
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGOUT_003",
+      "requirement": "UC002",
+      "pdfPages": [
+        22
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGOUT_004",
+      "requirement": "UC002",
+      "pdfPages": [
+        22
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGOUT_005",
+      "requirement": "UC002",
+      "pdfPages": [
+        22
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "PROF_001_NAME",
+      "requirement": "UC003",
+      "pdfPages": [
+        24
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "PROF_001_EMAIL",
+      "requirement": "UC003",
+      "pdfPages": [
+        24
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "PROF_001_PHONE",
+      "requirement": "UC003",
+      "pdfPages": [
+        24
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "PROF_002",
+      "requirement": "UC003",
+      "pdfPages": [
+        24
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "PROF_003",
+      "requirement": "UC003",
+      "pdfPages": [
+        24
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "PROF_004_BELOW",
+      "requirement": "UC003",
+      "pdfPages": [
+        24
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "PROF_004_AT",
+      "requirement": "UC003",
+      "pdfPages": [
+        24
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "PROF_004_ABOVE",
+      "requirement": "UC003",
+      "pdfPages": [
+        24
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "PROF_005",
+      "requirement": "UC003",
+      "pdfPages": [
+        24
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "PROF_006",
+      "requirement": "UC003",
+      "pdfPages": [
+        24
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "PROF_007",
+      "requirement": "UC003",
+      "pdfPages": [
+        24
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "PROF_008",
+      "requirement": "UC003",
+      "pdfPages": [
+        24
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "PROF_009",
+      "requirement": "UC003",
+      "pdfPages": [
+        24
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "PROF_010",
+      "requirement": "UC003",
+      "pdfPages": [
+        24
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "PROF_011",
+      "requirement": "UC003",
+      "pdfPages": [
+        24
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "PROF_012",
+      "requirement": "UC003",
+      "pdfPages": [
+        24
+      ],
+      "decisionIds": [
+        "DEC-PASSWORD-NO-REUSE"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "USER_001",
+      "requirement": "UC004",
+      "pdfPages": [
+        27
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "USER_002",
+      "requirement": "UC004",
+      "pdfPages": [
+        27
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "USER_003",
+      "requirement": "UC004",
+      "pdfPages": [
+        27
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "USER_004_STUDENT",
+      "requirement": "UC004",
+      "pdfPages": [
+        27
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "USER_004_TEACHER",
+      "requirement": "UC004",
+      "pdfPages": [
+        27
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "USER_004_ADMIN",
+      "requirement": "UC004",
+      "pdfPages": [
+        27
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "USER_005",
+      "requirement": "UC004",
+      "pdfPages": [
+        27
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "USER_006",
+      "requirement": "UC004",
+      "pdfPages": [
+        27
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "USER_007_NAME",
+      "requirement": "UC004",
+      "pdfPages": [
+        27
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "USER_007_EMAIL",
+      "requirement": "UC004",
+      "pdfPages": [
+        27
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "USER_007_ROLE",
+      "requirement": "UC004",
+      "pdfPages": [
+        27
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "USER_008",
+      "requirement": "UC004",
+      "pdfPages": [
+        27
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "USER_009",
+      "requirement": "UC004",
+      "pdfPages": [
+        27
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "USER_010_CREATE",
+      "requirement": "UC004",
+      "pdfPages": [
+        27
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "USER_010_EDIT",
+      "requirement": "UC004",
+      "pdfPages": [
+        27
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "USER_011",
+      "requirement": "UC004",
+      "pdfPages": [
+        27
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "USER_012",
+      "requirement": "UC004",
+      "pdfPages": [
+        27
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "USER_013_PAGE",
+      "requirement": "UC004",
+      "pdfPages": [
+        27
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "USER_013_SIZE",
+      "requirement": "UC004",
+      "pdfPages": [
+        27
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RBAC_001",
+      "requirement": "UC005",
+      "pdfPages": [
+        30
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RBAC_002",
+      "requirement": "UC005",
+      "pdfPages": [
+        30
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RBAC_003",
+      "requirement": "UC005",
+      "pdfPages": [
+        30
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RBAC_004",
+      "requirement": "UC005",
+      "pdfPages": [
+        30
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RBAC_005",
+      "requirement": "UC005",
+      "pdfPages": [
+        30
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RBAC_006_MISSING",
+      "requirement": "UC005",
+      "pdfPages": [
+        30
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RBAC_006_INVALID",
+      "requirement": "UC005",
+      "pdfPages": [
+        30
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "TCHR_001",
+      "requirement": "UC006",
+      "pdfPages": [
+        33
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "TCHR_002",
+      "requirement": "UC006",
+      "pdfPages": [
+        33
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "TCHR_003_NAME",
+      "requirement": "UC006",
+      "pdfPages": [
+        33
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "TCHR_003_EMAIL",
+      "requirement": "UC006",
+      "pdfPages": [
+        33
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "TCHR_003_DUPLICATE",
+      "requirement": "UC006",
+      "pdfPages": [
+        33
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "TCHR_004_LOCK",
+      "requirement": "UC006",
+      "pdfPages": [
+        33
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "TCHR_004_UNLOCK",
+      "requirement": "UC006",
+      "pdfPages": [
+        33
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "STDT_001",
+      "requirement": "UC007",
+      "pdfPages": [
+        36
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "STDT_002",
+      "requirement": "UC007",
+      "pdfPages": [
+        36
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "STDT_003",
+      "requirement": "UC007",
+      "pdfPages": [
+        36
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "STDT_004",
+      "requirement": "UC007",
+      "pdfPages": [
+        36
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "CLS_001",
+      "requirement": "UC008",
+      "pdfPages": [
+        38
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "CLS_002",
+      "requirement": "UC008",
+      "pdfPages": [
+        38
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "CLS_003",
+      "requirement": "UC008",
+      "pdfPages": [
+        38
+      ],
+      "decisionIds": [
+        "DEC-CLASS-DATE-ORDER"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "CLS_004",
+      "requirement": "UC008",
+      "pdfPages": [
+        38
+      ],
+      "decisionIds": [
+        "DEC-CLASS-DATE-ORDER"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "CLS_005",
+      "requirement": "UC008",
+      "pdfPages": [
+        38
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "CLS_006",
+      "requirement": "UC008",
+      "pdfPages": [
+        38
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "CLS_007_CLOSE",
+      "requirement": "UC008",
+      "pdfPages": [
+        38
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "CLS_007_REOPEN",
+      "requirement": "UC008",
+      "pdfPages": [
+        38
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "CLS_008",
+      "requirement": "UC008",
+      "pdfPages": [
+        38
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "MEM_001",
+      "requirement": "UC009",
+      "pdfPages": [
+        41
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "MEM_002",
+      "requirement": "UC009",
+      "pdfPages": [
+        41
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "MEM_003_CANCEL",
+      "requirement": "UC009",
+      "pdfPages": [
+        41
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "MEM_003_CONFIRM",
+      "requirement": "UC009",
+      "pdfPages": [
+        41
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "MEM_004_BELOW",
+      "requirement": "UC009",
+      "pdfPages": [
+        41
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "MEM_004_AT",
+      "requirement": "UC009",
+      "pdfPages": [
+        41
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "MEM_004_ABOVE",
+      "requirement": "UC009",
+      "pdfPages": [
+        41
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "MEM_005",
+      "requirement": "UC009",
+      "pdfPages": [
+        41
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "CLV_001",
+      "requirement": "UC010",
+      "pdfPages": [
+        44
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "CLV_002",
+      "requirement": "UC010",
+      "pdfPages": [
+        44
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "CLV_003",
+      "requirement": "UC010",
+      "pdfPages": [
+        44
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_001_WRITING",
+      "requirement": "UC011",
+      "pdfPages": [
+        47
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_001_SPEAKING",
+      "requirement": "UC011",
+      "pdfPages": [
+        47
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_001_READING",
+      "requirement": "UC011",
+      "pdfPages": [
+        47
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_001_LISTENING",
+      "requirement": "UC011",
+      "pdfPages": [
+        47
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_002",
+      "requirement": "UC011",
+      "pdfPages": [
+        47
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_003_CANCEL",
+      "requirement": "UC011",
+      "pdfPages": [
+        47
+      ],
+      "decisionIds": [
+        "DEC-ASSIGNMENT-SOFT-DELETE"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_003_CONFIRM",
+      "requirement": "UC011",
+      "pdfPages": [
+        47
+      ],
+      "decisionIds": [
+        "DEC-ASSIGNMENT-SOFT-DELETE"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_004",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_005",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_006",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_007",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_008_BELOW",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [
+        "DEC-TEACHER-LISTENING-FILE-CAP"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_008_AT",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [
+        "DEC-TEACHER-LISTENING-FILE-CAP"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_008_ABOVE",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [
+        "DEC-TEACHER-LISTENING-FILE-CAP"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_009",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_010",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_011",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_012",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_013",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_014",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_015_MAXIMUMSCORE_NEG_1",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_015_MAXIMUMSCORE_0",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_015_MAXIMUMSCORE_0_5",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_015_MAXIMUMSCORE_1000",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_015_QUESTIONSCORE_NEG_1",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_015_QUESTIONSCORE_0",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_015_QUESTIONSCORE_0_5",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_015_QUESTIONSCORE_1000",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_016",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_017",
+      "requirement": "UC013",
+      "pdfPages": [
+        53
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_018",
+      "requirement": "UC013",
+      "pdfPages": [
+        53
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_019",
+      "requirement": "UC014",
+      "pdfPages": [
+        55
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_020",
+      "requirement": "UC014",
+      "pdfPages": [
+        55
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_021",
+      "requirement": "UC013/14",
+      "pdfPages": [
+        53
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_022",
+      "requirement": "UC011",
+      "pdfPages": [
+        47
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_001",
+      "requirement": "UC015",
+      "pdfPages": [
+        57
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_002",
+      "requirement": "UC015",
+      "pdfPages": [
+        57
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_003",
+      "requirement": "UC016",
+      "pdfPages": [
+        59
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_004_MIN_BELOW",
+      "requirement": "UC016",
+      "pdfPages": [
+        59
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_004_MIN_AT",
+      "requirement": "UC016",
+      "pdfPages": [
+        59
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_004_MAX_AT",
+      "requirement": "UC016",
+      "pdfPages": [
+        59
+      ],
+      "decisionIds": [],
+      "scopeExclusion": {
+        "reason": "Không có giới hạn số từ tối đa chung đã được yêu cầu; giữ ID lịch sử, không tự đặt ngưỡng.",
+        "source": "test/requirements/blocked-case-review.json"
+      },
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_004_MAX_ABOVE",
+      "requirement": "UC016",
+      "pdfPages": [
+        59
+      ],
+      "decisionIds": [],
+      "scopeExclusion": {
+        "reason": "Không có giới hạn số từ tối đa chung đã được yêu cầu; giữ ID lịch sử, không tự đặt ngưỡng.",
+        "source": "test/requirements/blocked-case-review.json"
+      },
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_005",
+      "requirement": "UC016",
+      "pdfPages": [
+        59
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_006",
+      "requirement": "UC017",
+      "pdfPages": [
+        62
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_007",
+      "requirement": "UC017",
+      "pdfPages": [
+        62
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_008",
+      "requirement": "UC017",
+      "pdfPages": [
+        62
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_009",
+      "requirement": "UC018",
+      "pdfPages": [
+        65
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_010",
+      "requirement": "UC018/19",
+      "pdfPages": [
+        65
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_011",
+      "requirement": "UC019",
+      "pdfPages": [
+        67
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_012_FIRST",
+      "requirement": "UC019",
+      "pdfPages": [
+        67
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_012_LAST",
+      "requirement": "UC019",
+      "pdfPages": [
+        67
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_012_EXCEEDED",
+      "requirement": "UC019",
+      "pdfPages": [
+        67
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_013",
+      "requirement": "UC021",
+      "pdfPages": [
+        71
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_014",
+      "requirement": "UC021",
+      "pdfPages": [
+        71
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_015",
+      "requirement": "UC021",
+      "pdfPages": [
+        71
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_016",
+      "requirement": "UC021",
+      "pdfPages": [
+        71
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_017",
+      "requirement": "UC021",
+      "pdfPages": [
+        71
+      ],
+      "decisionIds": [],
+      "scopeExclusion": {
+        "source": "Final SRS PDF71/UC021, sha256 7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+        "date": "2026-11-21",
+        "reason": "Bản SRS cuối người dùng chỉ định đã bỏ dòng tự động thu/nộp khi hết giờ. Giữ ID lịch sử, ngoài phạm vi nghiệm thu hiện hành."
+      },
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Updated requirement/procedure"
+    },
+    {
+      "id": "DO_018",
+      "requirement": "UC021",
+      "pdfPages": [
+        71
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_019_FIRST",
+      "requirement": "UC022",
+      "pdfPages": [
+        74
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_019_LAST",
+      "requirement": "UC022",
+      "pdfPages": [
+        74
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_019_EXHAUSTED",
+      "requirement": "UC022",
+      "pdfPages": [
+        74
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_020",
+      "requirement": "UC022",
+      "pdfPages": [
+        74
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_021",
+      "requirement": "UC022",
+      "pdfPages": [
+        74
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_022",
+      "requirement": "UC020",
+      "pdfPages": [
+        69
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "DO_023",
+      "requirement": "UC023",
+      "pdfPages": [
+        77
+      ],
+      "decisionIds": [
+        "DEC-SUBMISSION-PENDING-LABEL"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_001",
+      "requirement": "UC024",
+      "pdfPages": [
+        79
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_002",
+      "requirement": "UC024",
+      "pdfPages": [
+        79
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_003",
+      "requirement": "UC024",
+      "pdfPages": [
+        79
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_004",
+      "requirement": "UC024",
+      "pdfPages": [
+        79
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_005",
+      "requirement": "UC024",
+      "pdfPages": [
+        79
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_006",
+      "requirement": "UC024",
+      "pdfPages": [
+        79
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_007",
+      "requirement": "UC024",
+      "pdfPages": [
+        79
+      ],
+      "decisionIds": [
+        "DEC-GRADING-FEEDBACK"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_008_ACCEPTED",
+      "requirement": "UC025",
+      "pdfPages": [
+        82
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_008_REJECTED",
+      "requirement": "UC025",
+      "pdfPages": [
+        82
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_009",
+      "requirement": "UC025",
+      "pdfPages": [
+        82
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_010_EMPTY",
+      "requirement": "UC025",
+      "pdfPages": [
+        82
+      ],
+      "decisionIds": [
+        "DEC-AI-WRITING20",
+        "DEC-AI-DOC-EMPTY"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_010_SHORT",
+      "requirement": "UC025",
+      "pdfPages": [
+        82
+      ],
+      "decisionIds": [
+        "DEC-AI-WRITING20",
+        "DEC-AI-DOC-EMPTY"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_010_OTHER_LANGUAGE",
+      "requirement": "UC025",
+      "pdfPages": [
+        82
+      ],
+      "decisionIds": [
+        "DEC-AI-WRITING20",
+        "DEC-AI-DOC-EMPTY"
+      ],
+      "scopeExclusion": {
+        "reason": "Không có chính sách từ chối mọi bài khác ngôn ngữ; giữ ca khảo sát, không dùng chất lượng câu trả lời AI làm expected tự đặt.",
+        "source": "test/requirements/blocked-case-review.json"
+      },
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_011",
+      "requirement": "UC026",
+      "pdfPages": [
+        85
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_012",
+      "requirement": "UC026",
+      "pdfPages": [
+        85
+      ],
+      "decisionIds": [
+        "SRS-UC026"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Updated requirement/procedure"
+    },
+    {
+      "id": "GRD_013_SCORE_0",
+      "requirement": "UC027",
+      "pdfPages": [
+        88
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_013_SCORE_5",
+      "requirement": "UC027",
+      "pdfPages": [
+        88
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_013_SCORE_10",
+      "requirement": "UC027",
+      "pdfPages": [
+        88
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_014_EXACT",
+      "requirement": "UC028",
+      "pdfPages": [
+        91
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_014_CASE",
+      "requirement": "UC028",
+      "pdfPages": [
+        91
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_014_WHITESPACE",
+      "requirement": "UC028",
+      "pdfPages": [
+        91
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_015",
+      "requirement": "UC027/28",
+      "pdfPages": [
+        88
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_016",
+      "requirement": "UC024",
+      "pdfPages": [
+        79
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "SCR_001",
+      "requirement": "UC029",
+      "pdfPages": [
+        94
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "SCR_002",
+      "requirement": "UC029",
+      "pdfPages": [
+        94
+      ],
+      "decisionIds": [
+        "DEC-GRADEBOOK-DATE-RANGE"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "SCR_003",
+      "requirement": "UC029",
+      "pdfPages": [
+        94
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "SCR_004",
+      "requirement": "UC030",
+      "pdfPages": [
+        97
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "SCR_005_OUT_OF_RANGE",
+      "requirement": "UC030",
+      "pdfPages": [
+        97
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "SCR_005_MISSING_REASON",
+      "requirement": "UC030",
+      "pdfPages": [
+        97
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RES_001",
+      "requirement": "UC031",
+      "pdfPages": [
+        100
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Updated requirement/procedure"
+    },
+    {
+      "id": "RES_002",
+      "requirement": "UC031",
+      "pdfPages": [
+        100
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RES_003",
+      "requirement": "UC032",
+      "pdfPages": [
+        103
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RES_004",
+      "requirement": "UC032",
+      "pdfPages": [
+        103
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RES_005",
+      "requirement": "UC033",
+      "pdfPages": [
+        106
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RES_006",
+      "requirement": "UC033",
+      "pdfPages": [
+        106
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RES_007",
+      "requirement": "UC034",
+      "pdfPages": [
+        109
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RES_008_CLASS_COUNT",
+      "requirement": "UC035",
+      "pdfPages": [
+        112
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RES_008_COMPLETION_RATE_PERCENT",
+      "requirement": "UC035",
+      "pdfPages": [
+        112
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RES_008_AVERAGE_SCORE_PERCENT",
+      "requirement": "UC035",
+      "pdfPages": [
+        112
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RES_008_PENDING_GRADING_COUNT",
+      "requirement": "UC035",
+      "pdfPages": [
+        112
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RES_008_USERS",
+      "requirement": "UC035",
+      "pdfPages": [
+        112
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RES_008_SUBMISSIONS",
+      "requirement": "UC035",
+      "pdfPages": [
+        112
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RES_008_DISTRIBUTION",
+      "requirement": "UC035",
+      "pdfPages": [
+        112
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RES_009",
+      "requirement": "UC035",
+      "pdfPages": [
+        112
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RES_010",
+      "requirement": "UC035",
+      "pdfPages": [
+        112
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_001_LOGIN",
+      "requirement": "USA01",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_001_CLASS_STEP1",
+      "requirement": "USA01",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_001_CLASS_STEP2",
+      "requirement": "USA01",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_001_CLASS",
+      "requirement": "USA01",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_001_ASSIGNMENT",
+      "requirement": "USA01",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_001_GRADING",
+      "requirement": "USA01",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_002_LOGIN",
+      "requirement": "USA02",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_002_CREATE",
+      "requirement": "USA02",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_002_SUBMIT",
+      "requirement": "USA02",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_002_GRADING",
+      "requirement": "USA02",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_003_BACK_CLASS",
+      "requirement": "USA03",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_003_BACK_GRADING",
+      "requirement": "USA03",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_003_BACK_RESULT",
+      "requirement": "USA03",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_DASHBOARD",
+      "requirement": "USA03",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_ACCOUNTS",
+      "requirement": "USA03",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_CLASSES",
+      "requirement": "USA03",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_TEACHERS",
+      "requirement": "USA03",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_STUDENTS",
+      "requirement": "USA03",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_REPORTS",
+      "requirement": "USA03",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_AUDIT_GRADINGS",
+      "requirement": "USA03",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_COVERAGE",
+      "requirement": "USA03",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_003_MENU_TEACHER_DASHBOARD",
+      "requirement": "USA03",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_003_MENU_TEACHER_CLASSES",
+      "requirement": "USA03",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_003_MENU_TEACHER_ASSIGNMENTS",
+      "requirement": "USA03",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_003_MENU_TEACHER_PROGRESS",
+      "requirement": "USA03",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_003_MENU_TEACHER_COVERAGE",
+      "requirement": "USA03",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_DASHBOARD",
+      "requirement": "USA03",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_CLASSES",
+      "requirement": "USA03",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_ASSIGNMENTS",
+      "requirement": "USA03",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_GRADES",
+      "requirement": "USA03",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_FEEDBACK",
+      "requirement": "USA03",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_COVERAGE",
+      "requirement": "USA03",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_003_MENU_ADMIN_SETTINGS",
+      "requirement": "USA03",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_003_MENU_STUDENT_ANALYTICS",
+      "requirement": "USA03",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_004_DRAFT",
+      "requirement": "USA04",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_004_CANCEL",
+      "requirement": "USA04",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_005_EDIT",
+      "requirement": "USA04",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_005_DELETE",
+      "requirement": "USA04",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_005_LOCK",
+      "requirement": "USA04",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_006",
+      "requirement": "USA04",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_007_ACCOUNTS_ACTIVE",
+      "requirement": "USA04",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_007_ACCOUNTS_LOCKED",
+      "requirement": "USA04",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_007_ASSIGNMENTS_DRAFT",
+      "requirement": "USA04",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_007_ASSIGNMENTS_PUBLISHED",
+      "requirement": "USA04",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_007_ASSIGNMENTS_CLOSED",
+      "requirement": "USA04",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_008_CHROME_1920_LOGIN",
+      "requirement": "USA05",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_008_CHROME_1920_CLASS_STEP1",
+      "requirement": "USA05",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_008_CHROME_1920_CLASS_STEP2",
+      "requirement": "USA05",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_008_CHROME_1920_CLASS",
+      "requirement": "USA05",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_008_CHROME_1920_ASSIGNMENT",
+      "requirement": "USA05",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_008_CHROME_1920_GRADING",
+      "requirement": "USA05",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_008_CHROME_1366_LOGIN",
+      "requirement": "USA05",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_008_CHROME_1366_CLASS_STEP1",
+      "requirement": "USA05",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_008_CHROME_1366_CLASS_STEP2",
+      "requirement": "USA05",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_008_CHROME_1366_CLASS",
+      "requirement": "USA05",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_008_CHROME_1366_ASSIGNMENT",
+      "requirement": "USA05",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_008_CHROME_1366_GRADING",
+      "requirement": "USA05",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_008_EDGE_1920_LOGIN",
+      "requirement": "USA05",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_008_EDGE_1920_CLASS_STEP1",
+      "requirement": "USA05",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_008_EDGE_1920_CLASS_STEP2",
+      "requirement": "USA05",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_008_EDGE_1920_CLASS",
+      "requirement": "USA05",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_008_EDGE_1920_ASSIGNMENT",
+      "requirement": "USA05",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_008_EDGE_1920_GRADING",
+      "requirement": "USA05",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_008_EDGE_1366_LOGIN",
+      "requirement": "USA05",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_008_EDGE_1366_CLASS_STEP1",
+      "requirement": "USA05",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_008_EDGE_1366_CLASS_STEP2",
+      "requirement": "USA05",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_008_EDGE_1366_CLASS",
+      "requirement": "USA05",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_008_EDGE_1366_ASSIGNMENT",
+      "requirement": "USA05",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_008_EDGE_1366_GRADING",
+      "requirement": "USA05",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_009_ACCOUNTS",
+      "requirement": "USA06",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_009_CLASSES",
+      "requirement": "USA06",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "NFR_009_ASSIGNMENTS",
+      "requirement": "USA06",
+      "pdfPages": [],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_026_ADMIN",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_026_TEACHER",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_026_STUDENT",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_028_LOCKED_TEACHER",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGIN_028_LOCKED_ADMIN",
+      "requirement": "UC001",
+      "pdfPages": [
+        19
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGOUT_006_TEACHER",
+      "requirement": "UC002",
+      "pdfPages": [
+        22
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGOUT_006_STUDENT",
+      "requirement": "UC002",
+      "pdfPages": [
+        22
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGOUT_007_ADMIN",
+      "requirement": "UC002",
+      "pdfPages": [
+        22
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGOUT_007_TEACHER",
+      "requirement": "UC002",
+      "pdfPages": [
+        22
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "LOGOUT_007_STUDENT",
+      "requirement": "UC002",
+      "pdfPages": [
+        22
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "PROF_013_MIN_BELOW",
+      "requirement": "UC003",
+      "pdfPages": [
+        24
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "PROF_013_MIN_AT",
+      "requirement": "UC003",
+      "pdfPages": [
+        24
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "PROF_013_MIN_ABOVE",
+      "requirement": "UC003",
+      "pdfPages": [
+        24
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "PROF_014_NO_UPPERCASE",
+      "requirement": "UC003",
+      "pdfPages": [
+        24
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "PROF_014_NO_DIGIT",
+      "requirement": "UC003",
+      "pdfPages": [
+        24
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "PROF_015_TEACHER",
+      "requirement": "UC003",
+      "pdfPages": [
+        24
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "PROF_015_STUDENT",
+      "requirement": "UC003",
+      "pdfPages": [
+        24
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "USER_014_TEACHER",
+      "requirement": "UC004",
+      "pdfPages": [
+        27
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "USER_014_ADMIN",
+      "requirement": "UC004",
+      "pdfPages": [
+        27
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "USER_015_CANCEL_LOCK",
+      "requirement": "UC004",
+      "pdfPages": [
+        27
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "USER_015_CANCEL_UNLOCK",
+      "requirement": "UC004",
+      "pdfPages": [
+        27
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RBAC_007_STUDENT_ADMIN",
+      "requirement": "UC005",
+      "pdfPages": [
+        30
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RBAC_007_TEACHER_STUDENT",
+      "requirement": "UC005",
+      "pdfPages": [
+        30
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RBAC_007_TEACHER_ADMIN",
+      "requirement": "UC005",
+      "pdfPages": [
+        30
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RBAC_007_ADMIN_TEACHER",
+      "requirement": "UC005",
+      "pdfPages": [
+        30
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RBAC_007_ADMIN_STUDENT",
+      "requirement": "UC005",
+      "pdfPages": [
+        30
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RBAC_008_TEACHER",
+      "requirement": "UC005",
+      "pdfPages": [
+        30
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "RBAC_008_STUDENT",
+      "requirement": "UC005",
+      "pdfPages": [
+        30
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "TCHR_005",
+      "requirement": "UC006",
+      "pdfPages": [
+        33
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "TCHR_006",
+      "requirement": "UC006",
+      "pdfPages": [
+        33
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "STDT_005_NAME",
+      "requirement": "UC007",
+      "pdfPages": [
+        36
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "STDT_005_EMAIL",
+      "requirement": "UC007",
+      "pdfPages": [
+        36
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "STDT_005_INVALID_EMAIL",
+      "requirement": "UC007",
+      "pdfPages": [
+        36
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "CLV_004_EMPTY_TEACHER",
+      "requirement": "UC010",
+      "pdfPages": [
+        44
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "CLV_005_STUDENT",
+      "requirement": "UC010",
+      "pdfPages": [
+        44
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "CLV_005_TEACHER",
+      "requirement": "UC010",
+      "pdfPages": [
+        44
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_023_SPEAKING",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_024_TITLE_BELOW",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_024_TITLE_AT",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_024_TITLE_ABOVE",
+      "requirement": "UC012",
+      "pdfPages": [
+        50
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_025_CANCEL_PUBLISH",
+      "requirement": "UC013",
+      "pdfPages": [
+        53
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_026_BLOCK_EXISTING_ATTEMPT",
+      "requirement": "UC014",
+      "pdfPages": [
+        55
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_017_SPEAKING",
+      "requirement": "UC024",
+      "pdfPages": [
+        79
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_018_LISTENING_ZERO",
+      "requirement": "UC028",
+      "pdfPages": [
+        91
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_018_LISTENING_HALF",
+      "requirement": "UC028",
+      "pdfPages": [
+        91
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "GRD_018_LISTENING_FULL",
+      "requirement": "UC028",
+      "pdfPages": [
+        91
+      ],
+      "decisionIds": [],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "WRT_FILE_SIZE_BELOW",
+      "requirement": "UC016",
+      "pdfPages": [
+        59
+      ],
+      "decisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "WRT_FILE_SIZE_AT",
+      "requirement": "UC016",
+      "pdfPages": [
+        59
+      ],
+      "decisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "WRT_FILE_SIZE_ABOVE",
+      "requirement": "UC016",
+      "pdfPages": [
+        59
+      ],
+      "decisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "WRT_PDF_WORDS_0",
+      "requirement": "UC016",
+      "pdfPages": [
+        59
+      ],
+      "decisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "WRT_PDF_WORDS_19",
+      "requirement": "UC016",
+      "pdfPages": [
+        59
+      ],
+      "decisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "WRT_PDF_WORDS_20",
+      "requirement": "UC016",
+      "pdfPages": [
+        59
+      ],
+      "decisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "WRT_PDF_WORDS_21",
+      "requirement": "UC016",
+      "pdfPages": [
+        59
+      ],
+      "decisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "WRT_DOCX_WORDS_0",
+      "requirement": "UC016",
+      "pdfPages": [
+        59
+      ],
+      "decisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "WRT_DOCX_WORDS_19",
+      "requirement": "UC016",
+      "pdfPages": [
+        59
+      ],
+      "decisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "WRT_DOCX_WORDS_20",
+      "requirement": "UC016",
+      "pdfPages": [
+        59
+      ],
+      "decisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "WRT_DOCX_WORDS_21",
+      "requirement": "UC016",
+      "pdfPages": [
+        59
+      ],
+      "decisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "WRT_FILE_FORMAT_TXT",
+      "requirement": "UC016",
+      "pdfPages": [
+        59
+      ],
+      "decisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "WRT_FILE_FORMAT_DOC",
+      "requirement": "UC016",
+      "pdfPages": [
+        59
+      ],
+      "decisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "WRT_FILE_FORMAT_PDF",
+      "requirement": "UC016",
+      "pdfPages": [
+        59
+      ],
+      "decisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "WRT_FILE_FORMAT_DOCX",
+      "requirement": "UC016",
+      "pdfPages": [
+        59
+      ],
+      "decisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "STDT_006_CODE_CREATE",
+      "requirement": "UC007",
+      "pdfPages": [
+        36
+      ],
+      "decisionIds": [
+        "DEC-STUDENT-CODE-AUTO"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "STDT_007_CODE_EDIT",
+      "requirement": "UC007",
+      "pdfPages": [
+        36
+      ],
+      "decisionIds": [
+        "DEC-STUDENT-CODE-AUTO"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "STDT_008_CODE_GENERATED",
+      "requirement": "UC007",
+      "pdfPages": [
+        36
+      ],
+      "decisionIds": [
+        "DEC-STUDENT-CODE-AUTO"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "CLS_013_CODE_SUGGESTION",
+      "requirement": "UC008",
+      "pdfPages": [
+        38
+      ],
+      "decisionIds": [
+        "DEC-CLASS-CODE-POLICY"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "CLS_014_CODE_CUSTOM",
+      "requirement": "UC008",
+      "pdfPages": [
+        38
+      ],
+      "decisionIds": [
+        "DEC-CLASS-CODE-POLICY"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_026_DELETE_WARNING",
+      "requirement": "UC011",
+      "pdfPages": [
+        47
+      ],
+      "decisionIds": [
+        "DEC-ASSIGNMENT-SOFT-DELETE"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_027_DELETE_HISTORY",
+      "requirement": "UC011",
+      "pdfPages": [
+        47
+      ],
+      "decisionIds": [
+        "DEC-ASSIGNMENT-SOFT-DELETE"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_028_CAP_BELOW_USED",
+      "requirement": "UC013",
+      "pdfPages": [
+        53
+      ],
+      "decisionIds": [
+        "DEC-ATTEMPT-LOWER-AFTER-SUBMIT"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_029_CAP_EQUAL_USED",
+      "requirement": "UC013",
+      "pdfPages": [
+        53
+      ],
+      "decisionIds": [
+        "DEC-ATTEMPT-LOWER-AFTER-SUBMIT"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    },
+    {
+      "id": "ASG_030_CAP_ABOVE_USED",
+      "requirement": "UC013",
+      "pdfPages": [
+        53
+      ],
+      "decisionIds": [
+        "DEC-ATTEMPT-LOWER-AFTER-SUBMIT"
+      ],
+      "scopeExclusion": null,
+      "baselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "review": "Mapped to final PDF; unchanged text on other pages or compatible approved supplement"
+    }
+  ],
+  "total": 361,
+  "changedPages": [
+    27,
+    69,
+    71,
+    100,
+    106
+  ],
+  "method": "Compared extracted text of all117 PDF pages against previous PDF.112pages identical. Reviewed five changed pages and mapped catalog IDs/UCs; manual execution coverage not inferred."
+}

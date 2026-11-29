@@ -1,0 +1,44 @@
+[
+  {
+    "id": 737,
+    "name": "SEL179588311375374ff4b-CodeAutoA-9398cf",
+    "level": "B1",
+    "description": null,
+    "startDate": "2026-11-21",
+    "endDate": "2027-11-28",
+    "status": "ACTIVE",
+    "teacher": {
+      "id": 6557,
+      "fullName": "Selenium teacher dbcbfbiccj"
+    },
+    "memberCount": 0
+  },
+  {
+    "id": 738,
+    "name": "SEL179588311375374ff4b-CodeAutoB-90d116",
+    "level": "B1",
+    "description": null,
+    "startDate": "2026-11-21",
+    "endDate": "2027-11-28",
+    "status": "ACTIVE",
+    "teacher": {
+      "id": 6557,
+      "fullName": "Selenium teacher dbcbfbiccj"
+    },
+    "memberCount": 0
+  },
+  {
+    "id": 739,
+    "name": "SEL179588311375374ff4b-CodeCustom-835158",
+    "level": "B1",
+    "description": null,
+    "startDate": "2026-11-21",
+    "endDate": "2027-11-28",
+    "status": "ACTIVE",
+    "teacher": {
+      "id": 6557,
+      "fullName": "Selenium teacher dbcbfbiccj"
+    },
+    "memberCount": 0
+  }
+]

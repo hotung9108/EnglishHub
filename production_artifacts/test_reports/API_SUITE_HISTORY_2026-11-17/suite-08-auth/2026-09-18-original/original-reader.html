@@ -1,0 +1,1105 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Report gốc suite 8 — bản đọc đã che thông tin</title><style>body{font:16px/1.65 Segoe UI,Arial;max-width:1240px;margin:32px auto;padding:0 22px;color:#172b4d}a{color:#0758a6}table{width:100%;border-collapse:collapse}td,th{padding:10px;border:1px solid #d5dfe9;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#edf3fa}.note{padding:16px;background:#fff3d6}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f6f8;padding:14px}details{margin:14px 0}nav a{margin-right:18px}input{padding:10px;width:80%;margin:18px 0}code{overflow-wrap:anywhere}</style><body><h1>Report gốc suite 8 — bản đọc đã che thông tin</h1><p>Bản trích văn bản từ report gốc. Không chạy lại và không sửa kết quả. Bố cục/JavaScript gốc không được giữ trong bản đọc; bản nhị phân nguyên gốc lưu riêng, có SHA-256.</p><pre>Completion chart Completion stats
+ Untested (0)
+ Passed (32)
+ Failed (2)
+ Blocked (0)
+ Retest (0)
+ Skipped (1)
+ Invalid (0)
+Completion rate
+100%
+Started by
+tú nguyễn
+Start time
+2026-09-18 03:39:25
+Estimated
+00:00:00
+Time spent
+06:52:59.148
+Environment
+-
+Milestone
+-
+[Staging] Kiểm thử Manual API Auth - Lần 1.
+Thực thi kiểm thử trên môi trường local localhost:8080&quot;
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 1/39
+Status
+Passed
+Time spent
+00:28:43
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:28:43.924
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 04:22:57
+Steps
+Step 1
+Action &quot;Gửi POST /api/v1/auth/login với body JSON hợp lệ:&quot;
+Input data {&quot;email&quot;:&quot;[EMAIL ĐÃ CHE]&quot;, &quot;password&quot;:&quot;[ĐÃ CHE]&quot;}
+Expected
+result &quot;HTTP 200 OK&quot;
+Status Passed
+Step 2
+Action &quot;Kiểm tra body response&quot;
+Expected
+result &quot;Response chứa access token (JWT), refresh token (chuỗi hex), thông tin user (email,role)&quot;
+Status Passed
+Step 3
+Action &quot;Dùng access token vừa nhận để gọi GET /api/v1/users/me&quot;
+Result 1
+EAM-278 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Login thành công với tài khoản hợp lệ
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 2/39
+Expected
+result &quot;HTTP 200, trả đúng thông tin giáo viên&quot;
+Status Passed
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 3/39
+Status
+Passed
+Time spent
+00:02:30
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:02:30.468
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 04:25:29
+Steps
+Step 1
+Action &quot;Gửi POST /api/v1/auth/login&quot;
+Input data {&quot;email&quot;:&quot;[EMAIL ĐÃ CHE]&quot;, &quot;password&quot;:&quot;[ĐÃ CHE]&quot;}
+Expected result &quot;&quot;
+Status Passed
+Step 2
+Action &quot;Kiểm tra HTTP status và body&quot;
+Expected result &quot;HTTP 401 Unauthorized, message &#x27;Email hoặc mật khẩu không chính xác.&#x27;&quot;
+Status Passed
+Result 1
+EAM-279 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Đăng nhập thất bại do sai mật khẩu
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 4/39
+Status
+Passed
+Time spent
+00:00:57
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:00:57.963
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 04:26:28
+Steps
+Step 1
+Action &quot;Gửi POST /api/v1/auth/login&quot;
+Input data {&quot;email&quot;:&quot;[EMAIL ĐÃ CHE]&quot;, &quot;password&quot;:&quot;[ĐÃ CHE]&quot;}
+Expected result &quot;&quot;
+Status Passed
+Step 2
+Action &quot;Kiểm tra HTTP status và body&quot;
+Expected result &quot;HTTP 404 Not Found, message &#x27;Tài khoản không tồn tại.&#x27;&quot;
+Status Passed
+Result 1
+EAM-280 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Đăng nhập với email không tồn tại
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 5/39
+Status
+Passed
+Time spent
+03:03:53
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+03:03:53.698
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 12:28:50
+Steps
+Step 1
+Action &quot;Đăng nhập với email không tồn tại&quot;
+Expected
+result &quot;404 - Tài khoản không tồn tại&quot;
+Status Passed
+Step 2
+Action &quot;Đăng nhập với email tồn tại nhưng sai password&quot;
+Expected
+result &quot;401 - password không chính xác&quot;
+Status Passed
+Step 3
+Action &quot;Đối chiếu 2 kết quả&quot;
+Result 1
+EAM-281 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+[Bảo mật] Chênh lệch 401 (sai mật khẩu) và 404 (email
+không tồn tại) có thể lộ thông tin tài khoản
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 6/39
+Expected
+result &quot;CẦN PM/Security xác nhận: Chấp nhận rủi ro User Enumeration đổi lấy UX, hay cần gộpchung thành lỗi 401 cho cả 2 trường hợp?&quot;
+Status Passed
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 7/39
+Status
+Passed
+Time spent
+00:01:41
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:01:41.081
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 12:30:33
+Steps
+Step 1
+Action &quot;Gửi POST /api/v1/auth/login với email rỗng&quot;
+Input data {&quot;email&quot;: &quot;&quot;, &quot;password&quot;: &quot;[ĐÃ CHE]&quot;}&lt;br/&gt;
+Expected result &quot;HTTP 400, message validation lỗi rỗng&quot;
+Status Passed
+Step 2
+Action &quot;Gửi POST /api/v1/auth/login với password rỗng&quot;
+Input data {&quot;email&quot;: &quot;[EMAIL ĐÃ CHE]&quot;, &quot;password&quot;: &quot;[ĐÃ CHE]&quot;}
+Expected result &quot;HTTP 400, message validation lỗi rỗng&quot;
+Status Passed
+Result 1
+EAM-282 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Đăng nhập khi bỏ trống email/password
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 8/39
+Status
+Passed
+Time spent
+00:01:05
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:01:05.069
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 12:31:39
+Steps
+Step 1
+Action &quot;Gửi POST /api/v1/auth/login&quot;
+Input data {&quot;email&quot;:&quot;[EMAIL ĐÃ CHE]&quot;, &quot;password&quot;:&quot;[ĐÃ CHE]&quot;}
+Expected result &quot;&quot;
+Status Passed
+Step 2
+Action &quot;Kiểm tra HTTP status và body&quot;
+Expected result &quot;HTTP 403 Forbidden, message &#x27;Tài khoản đã bị khoá.&#x27;&quot;
+Status Passed
+Result 1
+EAM-283 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Đăng nhập với tài khoản đang bị khóa (LOCKED)
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 9/39
+Status
+Passed
+Time spent
+00:01:05
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:01:05.030
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 12:32:45
+Steps
+Step 1
+Action &quot;Gửi POST /api/v1/auth/login với JSON thiếu dấu ngoặc&quot;
+Input data {&quot;email&quot;: &quot;[EMAIL ĐÃ CHE]&quot; &quot;password&quot;: &quot;[ĐÃ CHE]&quot;}
+Expected result &quot;HTTP 400 Bad Request&quot;
+Status Passed
+Result 1
+EAM-284 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Đăng nhập với body JSON bị lỗi cú pháp (malformed
+JSON)
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 10/39
+Status
+Failed
+Time spent
+00:26:10
+Assignee
+tú nguyễn
+Results
+Status
+Failed
+Time spent
+00:26:10
+User
+tú nguyễn
+Defects
+D-1 (Open)
+Finish time
+2026-09-18 13:01:16
+Actual result
+Bug: API trả về 500 Internal Server Error thay vì 415 Unsupported Media Type khi Content-Type rỗng hoặc sai
+chuẩn. Backend đang thiếu Exception Handler để bắt lỗi HttpMediaTypeNotSupportedException, có nguy cơ
+lộ Stack Trace và crash hệ thống.
+%E1%BA%A2nh%…
+Steps
+Step 1
+Action &quot;Gửi POST /api/v1/auth/login với header Content-Type rỗng hoặc text/plain&quot;
+Expected result &quot;HTTP 415 Unsupported Media Type&quot;
+Status Failed
+Result 1
+EAM-285 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Đăng nhập thiếu header Content-Type: application/json
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 11/39
+Status
+Passed
+Time spent
+00:09:10
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:09:10.882
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 13:14:20
+Steps
+Step 1
+Action &quot;Gửi POST /api/v1/auth/login với payload SQLi trong password/email&quot;
+Input data {&quot;email&quot;: &quot;admin&#x27; OR 1=1 --&quot;, &quot;password&quot;: &quot;[ĐÃ CHE]&#x27; OR 1=1 --&quot;}
+Expected result &quot;HTTP 401 (từ chối an toàn) hoặc 404, KHÔNG CÓ LỖI 500 DB&quot;
+Status Passed
+Result 1
+EAM-286 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Đăng nhập với input có ký tự đặc biệt / SQL injection
+payload
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 12/39
+Status
+Passed
+Time spent
+00:01:54
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:01:54.366
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 13:16:16
+Steps
+Step 1
+Action &quot;Gửi POST /api/v1/auth/login với email có khoảng trắng đầu&quot;
+Input data {&quot;email&quot;: &quot; [EMAIL ĐÃ CHE] &quot;}
+Expected result &quot;(Cần verify spec) - Trả về 200 OK nếu hệ thống tự trim(), hoặc 404 nếu strict string match&quot;
+Actual result 200
+Status Passed
+Step 2
+Action &quot;CẦN XÁC NHẬN tương tự: chữ IN HOA&quot;
+Expected result &quot;&quot;
+Actual result 200
+Status Passed
+Result 1
+EAM-287 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Đăng nhập với email có khoảng trắng đầu/cuối hoặc khác
+hoa-thường
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 13/39
+Status
+Passed
+Time spent
+00:02:52
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:02:52.257
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 13:19:10
+Steps
+Step 1
+Action &quot;Đăng nhập thành công&quot;
+Expected result &quot;&quot;
+Status Passed
+Step 2
+Action &quot;Kiểm tra body phần user&quot;
+Expected result &quot;User object KHÔNG CÓ trường password hoặc passwordHash&quot;
+Status Passed
+Result 1
+EAM-288 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Response đăng nhập không chứa dữ liệu nhạy cảm
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 14/39
+Status
+Passed
+Time spent
+00:02:06
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:02:06.751
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 13:21:19
+Steps
+Step 1
+Action &quot;Gửi POST /api/v1/auth/refresh&quot;
+Input data {&quot;refreshToken&quot;: &quot;[ĐÃ CHE]&quot;}
+Expected
+result &quot;HTTP 200 OK&quot;
+Status Passed
+Step 2
+Action &quot;Kiểm tra body response&quot;
+Expected
+result &quot;Trả về access token MỚI, hạn sử dụng mới. Refresh token không đổi (nếu không dùngrotation)&quot;
+Status Passed
+Result 1
+EAM-289 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Refresh token hợp lệ trả về access token mới
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 15/39
+Status
+Passed
+Time spent
+00:11:54
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:11:54.586
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 13:33:15
+Steps
+Step 1
+Action &quot;Gửi POST /api/v1/auth/refresh&quot;
+Input data {&quot;refreshToken&quot;: &quot;[ĐÃ CHE]&quot;}
+Expected result &quot;HTTP 401 Unauthorized, message &#x27;Phiên đăng nhập đã bị thu hồi...&#x27;&quot;
+Status Passed
+Result 1
+EAM-290 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Refresh bằng refresh token đã bị thu hồi (revoked)
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 16/39
+Status
+Passed
+Time spent
+00:50:53
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:50:53.721
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 14:24:10
+Steps
+Step 1
+Action &quot;Gửi POST /api/v1/auth/login lấy token&quot;
+Input data sleep 3s
+Expected result &quot;&quot;
+Status Passed
+Step 2
+Action &quot;Chờ &gt; 2 giây để refresh token hết hạn (cấu hình dev)&quot;
+Expected result &quot;&quot;
+Status Passed
+Step 3
+Action &quot;Gửi POST /api/v1/auth/refresh&quot;
+Result 1
+EAM-291 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Refresh bằng refresh token đã hết hạn
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 17/39
+Expected result &quot;HTTP 401, body: &#x27;Refresh token đã hết hạn...&#x27;&quot;
+Status Passed
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 18/39
+Status
+Passed
+Time spent
+00:02:31
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:02:31.217
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 14:26:43
+Steps
+Step 1
+Action &quot;Gửi POST /api/v1/auth/refresh với refreshToken=&quot;[ĐÃ CHE]&quot;&quot;
+Input data {&quot;refreshToken&quot;: &quot;[ĐÃ CHE]&quot;}&lt;br/&gt;{}
+Expected result &quot;HTTP 401&quot;
+Status Passed
+Step 2
+Action &quot;Gửi rỗng&quot;
+Expected result &quot;HTTP 400&quot;
+Status Passed
+Result 1
+EAM-292 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Refresh bằng chuỗi token không hợp lệ / rác
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 19/39
+Status
+Passed
+Time spent
+00:01:02
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:01:02.967
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 14:27:47
+Steps
+Step 1
+Action &quot;Gửi POST /api/v1/auth/refresh với body là chuỗi JWT access token&quot;
+Input data {&quot;refreshToken&quot;: &quot;[ĐÃ CHE]&quot;}
+Expected result &quot;HTTP 401 Unauthorized&quot;
+Status Passed
+Result 1
+EAM-293 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Dùng access token (nhầm loại) gọi API refresh
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 20/39
+Status
+Passed
+Time spent
+00:02:49
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:02:49.463
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 14:30:37
+Steps
+Step 1
+Action &quot;Gọi POST /api/v1/auth/refresh với token A&quot;
+Input data {&quot;refreshToken&quot;: &quot;[ĐÃ CHE]&quot;}
+Expected result &quot;HTTP 200, nhận access token mới&quot;
+Status Passed
+Step 2
+Action &quot;Gọi lại POST /api/v1/auth/refresh với token A lần 2&quot;
+Expected result &quot;HTTP 200, nhận access token mới khác (do token A vẫn hợp lệ và không bị hủy)&quot;
+Status Passed
+Result 1
+EAM-294 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+[Theo spec] Refresh token có thể tái sử dụng nhiều lần
+khi còn hạn (không có rotation)
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 21/39
+Status
+Passed
+Time spent
+00:04:05
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:04:05.586
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 14:34:44
+Steps
+Step 1
+Action &quot;Gia hạn bằng Refresh token&quot;
+Expected result &quot;&quot;
+Status Passed
+Step 2
+Action &quot;Giải mã JWT (không cần verify signature) tại jwt.io&quot;
+Expected result &quot;exp = thời điểm phát hành + TTL, sub = đúng email&quot;
+Status Passed
+Result 1
+EAM-295 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Access token mới từ refresh có claims/hạn hợp lệ
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 22/39
+Status
+Passed
+Time spent
+00:00:16
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:00:16.185
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 14:35:02
+Steps
+Step 1
+Action &quot;Gọi POST /api/v1/auth/logout kèm Authorization: Bearer &lt;access_token&gt;&quot;
+Expected result &quot;HTTP 200 OK, message &#x27;Đăng xuất thành công.&#x27;&quot;
+Status Passed
+Result 1
+EAM-296 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Đăng xuất thành công khi đã đăng nhập
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 23/39
+Status
+Passed
+Time spent
+00:00:47
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:00:47.977
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 14:35:51
+Steps
+Step 1
+Action &quot;Gọi POST /api/v1/auth/logout KHÔNG kèm header Authorization&quot;
+Expected result &quot;HTTP 401 Unauthorized&quot;
+Status Passed
+Result 1
+EAM-297 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Đăng xuất khi không có access token
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 24/39
+Status
+Failed
+Time spent
+00:19:17
+Assignee
+tú nguyễn
+Results
+Status
+Failed
+Time spent
+00:19:17
+User
+tú nguyễn
+Defects
+D-2 (Open)
+Finish time
+2026-09-18 15:04:00
+Actual result
+Thực tế API gọi POST /api/v1/auth/logout với Access Token đã hết hạn lại trả về mã 200 OK (thay vì 401
+Unauthorized theo Expected result). Hệ thống chưa kiểm tra TTL của Access Token tại endpoint này trước khi
+xử lý đăng xuất.
+%E1%BA%A2nh%…
+Steps
+Step 1
+Action &quot;Gọi POST /api/v1/auth/logout với token hết hạn&quot;
+Input data sleep &gt; TTL
+Authorization: Bearer &lt;expired_token&gt;
+Expected result &quot;HTTP 401&quot;
+Status Failed
+Result 1
+EAM-299 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Đăng xuất với access token đã hết hạn
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 25/39
+Status
+Passed
+Time spent
+00:00:45
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:00:45.344
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 15:08:35
+Steps
+Step 1
+Action &quot;Gọi POST /api/v1/auth/logout lần 1&quot;
+Input data Authorization: Bearer &lt;access_token&gt;
+Expected
+result &quot;200 OK&quot;
+Status Passed
+Step 2
+Action &quot;Gọi POST /api/v1/auth/logout lần 2&quot;
+Expected
+result &quot;CẦN XÁC NHẬN: 200 (idempotent) hoặc 401 (vì access token đã bị đánh dấu logout - nếucó implement JWT blacklist)&quot;
+Actual result 200
+Status Passed
+Result 1
+EAM-300 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Gọi logout 2 lần liên tiếp với cùng access token
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 26/39
+Status
+Passed
+Time spent
+00:07:18
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:07:18.446
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 15:16:02
+Steps
+Step 1
+Action &quot;Logout phiên A&quot;
+Input data Authorization: Bearer &lt;access_A&gt;&lt;br/&gt;{&quot;refreshToken&quot;: &quot;[ĐÃ CHE]&quot;}
+Expected result &quot;200 OK&quot;
+Status Passed
+Step 2
+Action &quot;Dùng refresh token của phiên B gọi API refresh&quot;
+Expected result &quot;HTTP 200 — phiên B vẫn hoạt động bình thường&quot;
+Status Passed
+Result 1
+EAM-301 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Đăng xuất trên 1 thiết bị không ảnh hưởng phiên đăng
+nhập trên thiết bị khác
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 27/39
+Status
+Passed
+Time spent
+00:02:14
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:02:14.756
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 15:18:24
+Steps
+Step 1
+Action &quot;Gọi GET /api/v1/users/me với token bị thay 1 ký tự ở cuối&quot;
+Input data Authorization: Bearer &lt;tampered_token&gt;
+Expected result &quot;HTTP 401 (từ entry point), KHÔNG PHẢI 403&quot;
+Actual result 401
+Status Passed
+Result 1
+EAM-302 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Access token bị chỉnh sửa (tampered) bị từ chối ở tầng
+entry point
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 28/39
+Status
+Passed
+Time spent
+00:07:38
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:07:38.163
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 15:26:19
+Steps
+Step 1
+Action &quot;Gọi GET /api/v1/users/me với token chờ quá TTL 2s&quot;
+Input data Authorization: Bearer &lt;expired_token&gt;
+Expected result &quot;HTTP 401 (từ entry point)&quot;
+Status Passed
+Result 1
+EAM-303 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Access token hết hạn bị từ chối
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 29/39
+Status
+Passed
+Time spent
+00:18:40
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:18:40.939
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 15:45:05
+Steps
+Step 1
+Action &quot;Query DB: SELECT * FROM refresh_tokens&quot;
+Expected result &quot;&quot;
+Status Passed
+Step 2
+Action &quot;So sánh cột token_hash với giá trị refresh token trả về trên client Postman&quot;
+Expected result &quot;0 dòng khớp — token thô KHÔNG BAO GIỜ có mặt trong CSDL&quot;
+Status Passed
+Result 1
+EAM-304 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+refresh_tokens.token_hash không bao giờ trùng với
+refresh token thô gửi cho client
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 30/39
+Status
+Passed
+Time spent
+00:02:22
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:02:22.917
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 15:47:45
+Steps
+Step 1
+Action &quot;Query DB, kiểm tra độ dài chuỗi token_hash&quot;
+Expected result &quot;Đúng 64 ký tự (hex-encoded SHA-256)&quot;
+Status Passed
+Result 1
+EAM-305 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Định dạng token_hash trong DB là SHA-256 hex 64 ký tự
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 31/39
+Status
+Passed
+Time spent
+00:05:10
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:05:10.892
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 15:53:09
+Steps
+Step 1
+Action &quot;Gọi GET /api/v1/users/me với token chế lại alg=none&quot;
+Input data Authorization: Bearer &lt;token_alg_none&gt;
+Expected result &quot;HTTP 401 — server PHẢI từ chối cấu trúc header này&quot;
+Result 1
+EAM-306 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Access token với alg=none hoặc thuật toán khác HS256
+bị từ chối
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 32/39
+Status
+Passed
+Time spent
+00:00:02
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:00:02.748
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 15:56:55
+Steps
+Step 1
+Action &quot;Mở trình duyệt: GET /swagger-ui/index.html&quot;
+Expected result &quot;Hiển thị giao diện Swagger bình thường&quot;
+Result 1
+EAM-307 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Truy cập Swagger UI không cần đăng nhập
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 33/39
+Status
+Passed
+Time spent
+00:03:04
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:03:04.102
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 16:00:01
+Steps
+Step 1
+Action truy cập http://localhost:8080/v3/api-docs
+Expected result &quot;Có định nghĩa security scheme bearerAuth (JWT) và áp dụng global (hoặc theo từng API)&quot;
+Result 1
+EAM-308 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+GET /v3/api-docs công khai và khai báo đúng security
+scheme
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 34/39
+Status
+Passed
+Time spent
+00:01:10
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:01:10.894
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 16:01:13
+Steps
+Step 1
+Action &quot;Từ Swagger UI, thực thi GET /api/v1/users/me bằng token đã nhập ở nút Authorize&quot;
+Expected result &quot;HTTP 200, trả đúng thông tin user, không bị 401&quot;
+Result 1
+EAM-309 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Authorize bằng access token trên Swagger UI và gọi thử
+API bảo vệ
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 35/39
+Status
+Passed
+Time spent
+00:02:55
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:02:55.528
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 16:20:57
+Steps
+Step 1
+Action &quot;Gọi POST /api/v1/auth/refresh nhiều lần&quot;
+Expected result &quot;HTTP 200, KHÔNG CÓ lỗi 500 DataIntegrityViolation 07006&quot;
+Status Passed
+Step 2
+Action &quot;Gọi POST /api/v1/auth/logout&quot;
+Expected result &quot;HTTP 200, KHÔNG CÓ lỗi 500&quot;
+Status Passed
+Result 1
+EAM-311 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+[Regression] Không còn lỗi 07006 khi ĐỌC timestamptz
+(login/refresh/logout)
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 36/39
+Status
+Passed
+Time spent
+00:02:05
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:02:05.578
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 16:23:04
+Steps
+Step 1
+Action &quot;Kiểm tra DB: các cột created_at, expires_at của refresh_tokens&quot;
+Expected result &quot;Giá trị timestamp đúng, đúng múi giờ UTC, không văng exception lúc tạo token&quot;
+Status Passed
+Result 1
+EAM-312 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+[Regression] Không còn lỗi 07006 khi GHI Instant vào cột
+timestamptz lúc tạo refresh token
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 37/39
+Status
+Skipped
+Time spent
+00:01:35
+Assignee
+tú nguyễn
+Results
+Status
+Skipped
+Time spent
+00:01:35.981
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 16:24:41
+Result 1
+EAM-313 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+[Cảnh báo KHÔNG đóng test case] Bug tương tự (07006)
+có khả năng tồn tại ở features/user
+(JdbcUserRepository.updatedAt) SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 38/39
+Status
+Passed
+Time spent
+00:02:02
+Assignee
+tú nguyễn
+Results
+Status
+Passed
+Time spent
+00:02:02.669
+User
+tú nguyễn
+Defects
+-
+Finish time
+2026-09-18 16:26:46
+Result 1
+EAM-314 / SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+Build &amp; Unit test tự động của module Auth chạy PASS
+SUITE 8: XÁC THỰC &amp; PHÂN QUYỀN (AUTH)
+23:28 18/9/26 EAM-[Staging] Kiểm thử Manual API Auth - Lần 1.
+https://app.qase.io/v1/project/EAM/run/3d481d12874eafb35542a42a6748d150d496c593/export/print 39/39</pre></body></html>

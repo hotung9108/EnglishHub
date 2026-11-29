@@ -1,0 +1,158 @@
+﻿[
+    {
+        "suite":  "com.english_hub.core.modules.module.integration.ModuleApiIntegrationTest",
+        "name":  "confirmWithoutDirectUploadMarksFailedAndGuardsMatchUploadUrlStep()",
+        "reason":  null,
+        "text":  null
+    },
+    {
+        "suite":  "com.english_hub.core.modules.module.integration.ModuleApiIntegrationTest",
+        "name":  "audioStreamReturnsNotFoundForMissingAudioOrObject()",
+        "reason":  null,
+        "text":  null
+    },
+    {
+        "suite":  "com.english_hub.core.modules.module.integration.ModuleApiIntegrationTest",
+        "name":  "reuploadAndModuleDeletionCleanUpStoredAudioObjects()",
+        "reason":  null,
+        "text":  null
+    },
+    {
+        "suite":  "com.english_hub.core.modules.module.integration.ModuleApiIntegrationTest",
+        "name":  "listeningAudioPresignedUploadConfirmAndStreamRoundTrip()",
+        "reason":  null,
+        "text":  null
+    },
+    {
+        "suite":  "com.english_hub.core.modules.submission.infrastructure.storage.MinioAudioStorageIntegrationTest",
+        "name":  "[OPS-43] Speaking \u0026 Listening audio upload persists across MinIO container restart with matching SHA-256 checksums",
+        "reason":  null,
+        "text":  null
+    },
+    {
+        "suite":  "com.english_hub.core.modules.submission.infrastructure.storage.S3StorageServiceIntegrationTest",
+        "name":  "objectExists_returnsFalse_forMissingKey()",
+        "reason":  null,
+        "text":  null
+    },
+    {
+        "suite":  "com.english_hub.core.modules.submission.infrastructure.storage.S3StorageServiceIntegrationTest",
+        "name":  "presignedPutUrl_hasExpectedShape_andAllowsDirectUpload()",
+        "reason":  null,
+        "text":  null
+    },
+    {
+        "suite":  "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+        "name":  "submitsDocxEssayWithUiPayload()",
+        "reason":  null,
+        "text":  null
+    },
+    {
+        "suite":  "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+        "name":  "submitModule_marksEssayAnswerUploadingWhenNothingUploaded()",
+        "reason":  null,
+        "text":  null
+    },
+    {
+        "suite":  "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+        "name":  "submitModule_marksEssayAnswerReadyWhenTextPlainDocumentUploaded()",
+        "reason":  null,
+        "text":  null
+    },
+    {
+        "suite":  "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+        "name":  "documentUploadUrl_pointsToEssayModuleAndAllowsDirectUpload()",
+        "reason":  null,
+        "text":  null
+    },
+    {
+        "suite":  "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+        "name":  "submitsDocxEssayWithEmptyBody()",
+        "reason":  null,
+        "text":  null
+    },
+    {
+        "suite":  "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+        "name":  "audioUploadUrl_isRejectedWhenModuleAlreadySubmitted()",
+        "reason":  null,
+        "text":  null
+    },
+    {
+        "suite":  "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+        "name":  "documentUploadUrl_isRejectedForANonWritingModule()",
+        "reason":  null,
+        "text":  null
+    },
+    {
+        "suite":  "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+        "name":  "submitModule_isRejectedWhenTheSubmissionIsAlreadySubmitted()",
+        "reason":  null,
+        "text":  null
+    },
+    {
+        "suite":  "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+        "name":  "audioUploadUrl_pointsToSpeakingModuleAndAllowsDirectUpload()",
+        "reason":  null,
+        "text":  null
+    },
+    {
+        "suite":  "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+        "name":  "submitModule_allowsRecordingAnswerWhenNoAudioUploaded()",
+        "reason":  null,
+        "text":  null
+    },
+    {
+        "suite":  "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+        "name":  "documentUploadUrl_isRejectedWhenTheSubmissionIsAlreadySubmitted()",
+        "reason":  null,
+        "text":  null
+    },
+    {
+        "suite":  "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+        "name":  "submittedEssayAnswerExposesDocumentMetadataInModuleDetail()",
+        "reason":  null,
+        "text":  null
+    },
+    {
+        "suite":  "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+        "name":  "documentUploadUrl_isRejectedForUnsupportedMimeType()",
+        "reason":  null,
+        "text":  null
+    },
+    {
+        "suite":  "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+        "name":  "uploadUrlEndpoints_areRejectedForForeignStudentTeacherAndUnknownIds()",
+        "reason":  null,
+        "text":  null
+    },
+    {
+        "suite":  "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+        "name":  "audioUploadUrl_isRejectedForUnsupportedMimeType()",
+        "reason":  null,
+        "text":  null
+    },
+    {
+        "suite":  "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+        "name":  "audioUploadUrl_isRejectedWhenTheSubmissionIsAlreadySubmitted()",
+        "reason":  null,
+        "text":  null
+    },
+    {
+        "suite":  "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+        "name":  "submitModule_marksRecordingAnswerReadyWhenAudioUploaded()",
+        "reason":  null,
+        "text":  null
+    },
+    {
+        "suite":  "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+        "name":  "audioUploadUrl_isRejectedForANonSpeakingModule()",
+        "reason":  null,
+        "text":  null
+    },
+    {
+        "suite":  "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+        "name":  "submitModule_marksEssayAnswerReadyWhenDocumentUploaded()",
+        "reason":  null,
+        "text":  null
+    }
+]

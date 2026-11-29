@@ -1,0 +1,5 @@
+﻿{
+    "healthy":  true,
+    "status":  200,
+    "body":  "{\"status\":\"ok\",\"service\":\"EnglishHub AI Service\",\"version\":\"1.0.0\",\"activeProvider\":\"openrouter\",\"openrouterConfigured\":false,\"openrouterModel\":\"google/gemini-2.5-flash\",\"geminiConfigured\":false,\"geminiModel\":\"gemini-2.5-flash\",\"mockMode\":true}"
+}

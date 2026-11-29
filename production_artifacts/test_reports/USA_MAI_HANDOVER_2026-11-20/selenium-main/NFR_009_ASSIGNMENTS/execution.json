@@ -1,0 +1,93 @@
+{
+  "row": 171,
+  "id": "NFR_009_ASSIGNMENTS",
+  "group": "Phi chức năng",
+  "requirement": "USA06",
+  "technique": "Kiểm thử phi chức năng",
+  "title": "Tìm rỗng và khôi phục: assignments",
+  "precondition": "Đăng nhập Quản lý",
+  "steps": "1. Chuẩn bị dữ liệu và phiên riêng.\n2. Tìm rỗng và khôi phục: assignments.\n3. Kiểm tra kết quả, lưu bằng chứng và cleanup.",
+  "testData": "{\"role\":\"teacher\",\"route\":\"assignments\",\"loginRole\":\"teacher\"}",
+  "expected": "Tìm chuỗi không khớp có thông báo rỗng; xóa tìm kiếm khôi phục danh sách có dữ liệu.",
+  "priority": "Cao",
+  "sourceReferences": {
+    "USA06": {
+      "pdfPages": [
+        114,
+        115
+      ],
+      "section": "4.1 Usability"
+    }
+  },
+  "originalExpected": "Danh sách rỗng có giải thích; người dùng xóa được điều kiện để khôi phục danh sách.",
+  "originalSteps": "Tìm rỗng trên tài khoản/lớp/bài; xóa từ khóa bằng bàn phím; kiểm danh sách được khôi phục.",
+  "requirementClarification": "USA06 không quy định bắt buộc nút nguyên văn Xóa bộ lọc.",
+  "reviewCorrection": {
+    "date": "2026-11-16",
+    "review": "R5",
+    "basis": "PDF Group-04 + đặc tả đã chốt.md + kiểm chứng R4; giữ nguyên ID và workbook gốc",
+    "note": "USA06 không quy định bắt buộc nút nguyên văn Xóa bộ lọc."
+  },
+  "parentId": "NFR_009",
+  "variant": {
+    "role": "teacher",
+    "route": "assignments",
+    "loginRole": "teacher"
+  },
+  "qaseSyncStatus": "SEE_QASE_MAPPING",
+  "startedAt": "2026-11-20T15:30:56.078Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:30:56.079Z",
+      "status": "PASSED",
+      "durationMs": 435
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:30:56.515Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated teacher fixture",
+      "at": "2026-11-20T15:30:56.517Z",
+      "status": "PASSED",
+      "durationMs": 1579
+    },
+    {
+      "phase": "Execution",
+      "description": "Danh sách tài khoản/lớp/bài: tìm rỗng, xóa bộ lọc và xác nhận khôi phục",
+      "at": "2026-11-20T15:30:58.161Z",
+      "status": "PASSED",
+      "durationMs": 3347
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:31:01.704Z",
+      "status": "PASSED",
+      "durationMs": 44
+    }
+  ],
+  "screenshots": [
+    "NFR_009_ASSIGNMENTS/001-step.png",
+    "NFR_009_ASSIGNMENTS/002-assignments-empty.png",
+    "NFR_009_ASSIGNMENTS/003-assignments-restored.png",
+    "NFR_009_ASSIGNMENTS/004-step.png",
+    "NFR_009_ASSIGNMENTS/005-final.png"
+  ],
+  "evidence": [
+    "NFR_009_ASSIGNMENTS/browser-network-and-loading.json"
+  ],
+  "actualData": {
+    "role": "teacher",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "PASSED",
+  "durationMs": 5671,
+  "finishedAt": "2026-11-20T15:31:01.750Z"
+}

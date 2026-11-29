@@ -1,0 +1,343 @@
+{
+  "at": "2026-11-28T16:08:42.134Z",
+  "errors": [
+    {
+      "resource": {
+        "type": "assignment",
+        "title": "SEL17958820346075d278a-SPEAKING-3239caa994",
+        "classId": 721,
+        "owner": "teacher",
+        "state": "CREATED",
+        "id": 2176
+      },
+      "error": "Expected values to be strictly equal:\n\n502 !== 200\n"
+    },
+    {
+      "resource": {
+        "type": "assignment",
+        "title": "SEL17958820346075d278a-WRITING-bcda913295",
+        "classId": 721,
+        "owner": "teacher",
+        "state": "CREATED",
+        "id": 2174
+      },
+      "error": "Expected values to be strictly equal:\n\n502 !== 200\n"
+    },
+    {
+      "resource": {
+        "type": "assignment",
+        "title": "SEL17958820346075d278a-LISTENING-7b6544fb46",
+        "classId": 721,
+        "owner": "teacher",
+        "state": "CREATED",
+        "id": 2173
+      },
+      "error": "Expected values to be strictly equal:\n\n502 !== 200\n"
+    },
+    {
+      "resource": {
+        "type": "assignment",
+        "title": "SEL17958820346075d278a-READING-c12975fbc8",
+        "classId": 721,
+        "owner": "teacher",
+        "state": "CREATED",
+        "id": 2172
+      },
+      "error": "Expected values to be strictly equal:\n\n502 !== 200\n"
+    },
+    {
+      "resource": {
+        "type": "assignment",
+        "title": "SEL17958820346075d278a-READING-1e84a88a9b",
+        "classId": 721,
+        "owner": "teacher",
+        "state": "CREATED",
+        "id": 2170
+      },
+      "error": "Expected values to be strictly equal:\n\n502 !== 200\n"
+    },
+    {
+      "resource": {
+        "type": "member",
+        "id": 3049,
+        "classId": 722,
+        "studentId": 6499,
+        "state": "CREATED"
+      },
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+    },
+    {
+      "resource": {
+        "type": "member",
+        "id": 3048,
+        "classId": 721,
+        "studentId": 6499,
+        "state": "CREATED"
+      },
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+    },
+    {
+      "resource": {
+        "type": "member",
+        "id": 3047,
+        "classId": 721,
+        "studentId": 6497,
+        "state": "CREATED"
+      },
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+    },
+    {
+      "resource": {
+        "type": "class",
+        "name": "SEL17958820346075d278a-Foreign-ea2fef",
+        "teacherId": 6498,
+        "state": "CREATED",
+        "id": 722
+      },
+      "error": "Expected values to be strictly equal:\n\n502 !== 200\n"
+    },
+    {
+      "resource": {
+        "type": "class",
+        "name": "SEL17958820346075d278a-Main-a54830",
+        "teacherId": 6496,
+        "state": "CREATED",
+        "id": 721
+      },
+      "error": "Expected values to be strictly equal:\n\n502 !== 200\n"
+    },
+    {
+      "resource": {
+        "type": "user",
+        "email": "sel17958820346075d278a-uiadmin-3158635ea0@example.invalid",
+        "fullName": "Selenium UiAdmin dbfigdfeaa",
+        "role": "ADMIN",
+        "state": "CREATED",
+        "id": 6503
+      },
+      "error": "GET /admin/users?q=sel17958820346075d278a-uiadmin-3158635ea0%40example.invalid&limit=100: HTTP 502 hotung9108.me | 502: Bad gateway"
+    },
+    {
+      "resource": {
+        "type": "user",
+        "email": "sel17958820346075d278a-empty-5ce076853a@example.invalid",
+        "fullName": "Selenium empty fceahgifda",
+        "role": "STUDENT",
+        "state": "CREATED",
+        "id": 6502
+      },
+      "error": "GET /admin/users?q=sel17958820346075d278a-empty-5ce076853a%40example.invalid&limit=100: HTTP 502 hotung9108.me | 502: Bad gateway"
+    },
+    {
+      "resource": {
+        "type": "user",
+        "email": "sel17958820346075d278a-profile-eb3f292adb@example.invalid",
+        "fullName": "Selenium profile ebdfcjcadb",
+        "role": "ADMIN",
+        "state": "CREATED",
+        "id": 6501
+      },
+      "error": "GET /admin/users?q=sel17958820346075d278a-profile-eb3f292adb%40example.invalid&limit=100: HTTP 502 hotung9108.me | 502: Bad gateway"
+    },
+    {
+      "resource": {
+        "type": "user",
+        "email": "sel17958820346075d278a-locked-d5b70401cc@example.invalid",
+        "fullName": "Selenium locked dfbhaeabcc",
+        "role": "STUDENT",
+        "state": "CREATED",
+        "id": 6500
+      },
+      "error": "GET /admin/users?q=sel17958820346075d278a-locked-d5b70401cc%40example.invalid&limit=100: HTTP 502 hotung9108.me | 502: Bad gateway"
+    },
+    {
+      "resource": {
+        "type": "user",
+        "email": "sel17958820346075d278a-other-5c9bb9af76@example.invalid",
+        "fullName": "Selenium other fcjbbjafhg",
+        "role": "STUDENT",
+        "state": "CREATED",
+        "id": 6499
+      },
+      "error": "GET /admin/users?q=sel17958820346075d278a-other-5c9bb9af76%40example.invalid&limit=100: HTTP 502 hotung9108.me | 502: Bad gateway"
+    },
+    {
+      "resource": {
+        "type": "user",
+        "email": "sel17958820346075d278a-outsider-5e5f7a543d@example.invalid",
+        "fullName": "Selenium outsider feffhafedd",
+        "role": "TEACHER",
+        "state": "CREATED",
+        "id": 6498
+      },
+      "error": "GET /admin/users?q=sel17958820346075d278a-outsider-5e5f7a543d%40example.invalid&limit=100: HTTP 502 hotung9108.me | 502: Bad gateway"
+    },
+    {
+      "resource": {
+        "type": "user",
+        "email": "sel17958820346075d278a-student-56120483ee@example.invalid",
+        "fullName": "Selenium student fgbcaeidee",
+        "role": "STUDENT",
+        "state": "CREATED",
+        "id": 6497
+      },
+      "error": "GET /admin/users?q=sel17958820346075d278a-student-56120483ee%40example.invalid&limit=100: HTTP 502 hotung9108.me | 502: Bad gateway"
+    },
+    {
+      "resource": {
+        "type": "user",
+        "email": "sel17958820346075d278a-teacher-d50b5a8467@example.invalid",
+        "fullName": "Selenium teacher dfabfaiegh",
+        "role": "TEACHER",
+        "state": "CREATED",
+        "id": 6496
+      },
+      "error": "GET /admin/users?q=sel17958820346075d278a-teacher-d50b5a8467%40example.invalid&limit=100: HTTP 502 hotung9108.me | 502: Bad gateway"
+    }
+  ],
+  "resources": [
+    {
+      "type": "user",
+      "email": "sel17958820346075d278a-teacher-d50b5a8467@example.invalid",
+      "fullName": "Selenium teacher dfabfaiegh",
+      "role": "TEACHER",
+      "state": "CREATED",
+      "id": 6496
+    },
+    {
+      "type": "user",
+      "email": "sel17958820346075d278a-student-56120483ee@example.invalid",
+      "fullName": "Selenium student fgbcaeidee",
+      "role": "STUDENT",
+      "state": "CREATED",
+      "id": 6497
+    },
+    {
+      "type": "user",
+      "email": "sel17958820346075d278a-outsider-5e5f7a543d@example.invalid",
+      "fullName": "Selenium outsider feffhafedd",
+      "role": "TEACHER",
+      "state": "CREATED",
+      "id": 6498
+    },
+    {
+      "type": "user",
+      "email": "sel17958820346075d278a-other-5c9bb9af76@example.invalid",
+      "fullName": "Selenium other fcjbbjafhg",
+      "role": "STUDENT",
+      "state": "CREATED",
+      "id": 6499
+    },
+    {
+      "type": "user",
+      "email": "sel17958820346075d278a-locked-d5b70401cc@example.invalid",
+      "fullName": "Selenium locked dfbhaeabcc",
+      "role": "STUDENT",
+      "state": "CREATED",
+      "id": 6500
+    },
+    {
+      "type": "user",
+      "email": "sel17958820346075d278a-profile-eb3f292adb@example.invalid",
+      "fullName": "Selenium profile ebdfcjcadb",
+      "role": "ADMIN",
+      "state": "CREATED",
+      "id": 6501
+    },
+    {
+      "type": "user",
+      "email": "sel17958820346075d278a-empty-5ce076853a@example.invalid",
+      "fullName": "Selenium empty fceahgifda",
+      "role": "STUDENT",
+      "state": "CREATED",
+      "id": 6502
+    },
+    {
+      "type": "class",
+      "name": "SEL17958820346075d278a-Main-a54830",
+      "teacherId": 6496,
+      "state": "CREATED",
+      "id": 721
+    },
+    {
+      "type": "class",
+      "name": "SEL17958820346075d278a-Foreign-ea2fef",
+      "teacherId": 6498,
+      "state": "CREATED",
+      "id": 722
+    },
+    {
+      "type": "member",
+      "id": 3047,
+      "classId": 721,
+      "studentId": 6497,
+      "state": "CREATED"
+    },
+    {
+      "type": "member",
+      "id": 3048,
+      "classId": 721,
+      "studentId": 6499,
+      "state": "CREATED"
+    },
+    {
+      "type": "member",
+      "id": 3049,
+      "classId": 722,
+      "studentId": 6499,
+      "state": "CREATED"
+    },
+    {
+      "type": "user",
+      "email": "sel17958820346075d278a-uiadmin-3158635ea0@example.invalid",
+      "fullName": "Selenium UiAdmin dbfigdfeaa",
+      "role": "ADMIN",
+      "state": "CREATED",
+      "id": 6503
+    },
+    {
+      "type": "assignment",
+      "title": "SEL17958820346075d278a-READING-1e84a88a9b",
+      "classId": 721,
+      "owner": "teacher",
+      "state": "CREATED",
+      "id": 2170
+    },
+    {
+      "type": "assignment",
+      "title": "SEL17958820346075d278a-READING-c12975fbc8",
+      "classId": 721,
+      "owner": "teacher",
+      "state": "CREATED",
+      "id": 2172
+    },
+    {
+      "type": "assignment",
+      "title": "SEL17958820346075d278a-LISTENING-7b6544fb46",
+      "classId": 721,
+      "owner": "teacher",
+      "state": "CREATED",
+      "id": 2173
+    },
+    {
+      "type": "assignment",
+      "title": "SEL17958820346075d278a-WRITING-bcda913295",
+      "classId": 721,
+      "owner": "teacher",
+      "state": "CREATED",
+      "id": 2174
+    },
+    {
+      "type": "assignment",
+      "title": "SEL17958820346075d278a-SPEAKING-3239caa994",
+      "classId": 721,
+      "owner": "teacher",
+      "state": "CREATED",
+      "id": 2176
+    }
+  ],
+  "deletedCount": 0,
+  "retainedCount": 0,
+  "allFixturesDeleted": false,
+  "retentionPolicy": "ARCHIVED is retained data, not deleted. No approved automatic purge policy; environment owner follow-up required."
+}

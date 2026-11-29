@@ -1,0 +1,624 @@
+﻿suite,path,method,hasTestScript,assertionCalls,statusAssertionHint,hasPrerequest,cleanupHint,skipCallsInScript,embeddedRequestCalls,hasCustomResultStatus,hasRequirementDecisionIds,reviewStatus
+common-auth,01 POST login / [Qase:278] Login thành công với tài khoản hợp lệ,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,01 POST login / [Qase:279] Đăng nhập thất bại do sai mật khẩu,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,01 POST login / [Qase:280] Đăng nhập với email không tồn tại,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,01 POST login / [Qase:282] Đăng nhập khi bỏ trống email/password,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,01 POST login / [Qase:283] Đăng nhập với tài khoản đang bị khóa (LOCKED),POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,01 POST login / [Qase:284] Đăng nhập với body JSON bị lỗi cú pháp (malformed JSON),POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,01 POST login / [Qase:285] Đăng nhập thiếu header Content-Type: application/json,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,01 POST login / [Qase:286] Đăng nhập với input có ký tự đặc biệt / SQL injection payload,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,01 POST login / [Qase:288] Response đăng nhập không chứa dữ liệu nhạy cảm,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,90 — MANUAL / POLICY / DB / [Qase:281] [Bảo mật] Chênh lệch 401 (sai mật khẩu) và 404 (email không tồn tại) có thể lộ thông tin tài khoản,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,90 — MANUAL / POLICY / DB / [Qase:287] Đăng nhập với email có khoảng trắng đầu/cuối hoặc khác hoa-thường,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,90 — MANUAL / POLICY / DB / [Qase:300] Gọi logout 2 lần liên tiếp với cùng access token,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,90 — MANUAL / POLICY / DB / [Qase:309] Authorize bằng access token trên Swagger UI và gọi thử API bảo vệ,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,90 — MANUAL / POLICY / DB / [Qase:304] refresh_tokens.token_hash không bao giờ trùng với refresh token thô gửi cho client,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,90 — MANUAL / POLICY / DB / [Qase:305] Định dạng token_hash trong DB là SHA-256 hex 64 ký tự,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,90 — MANUAL / POLICY / DB / [Qase:312] [Regression] Không còn lỗi 07006 khi GHI Instant vào cột timestamptz lúc tạo refresh token,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,90 — MANUAL / POLICY / DB / [Qase:313] [Cảnh báo KHÔNG đóng test case] Bug tương tự (07006) có khả năng tồn tại ở features/user (JdbcUserRepository.updatedAt),POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,02 POST refresh / [Qase:289] Refresh token hợp lệ trả về access token mới,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,02 POST refresh / [Qase:290] Refresh bằng refresh token đã bị thu hồi (revoked),POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,02 POST refresh / [Qase:291] Refresh bằng refresh token đã hết hạn,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,02 POST refresh / [Qase:292] Refresh bằng chuỗi token không hợp lệ / rác,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,02 POST refresh / [Qase:293] Dùng access token (nhầm loại) gọi API refresh,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,02 POST refresh / [Qase:294] [Theo spec] Refresh token có thể tái sử dụng nhiều lần khi còn hạn (không có rotation),POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,02 POST refresh / [Qase:295] Access token mới từ refresh có claims/hạn hợp lệ,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,03 POST logout / [Qase:296] Đăng xuất thành công khi đã đăng nhập,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,03 POST logout / [Qase:297] Đăng xuất khi không có access token,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,03 POST logout / [Qase:299] Đăng xuất với access token đã hết hạn,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,03 POST logout / [Qase:301] Đăng xuất trên 1 thiết bị không ảnh hưởng phiên đăng nhập trên thiết bị khác,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,04 JWT & token security / [Qase:302] Access token bị chỉnh sửa (tampered) bị từ chối ở tầng entry point,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,04 JWT & token security / [Qase:303] Access token hết hạn bị từ chối,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,04 JWT & token security / [Qase:306] Access token với alg=none hoặc thuật toán khác HS256 bị từ chối,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,05 Swagger & OpenAPI / [Qase:307] Truy cập Swagger UI không cần đăng nhập,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,05 Swagger & OpenAPI / [Qase:308] GET /v3/api-docs công khai và khai báo đúng security scheme,POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,07 Regression 07006 / [Qase:311] [Regression] Không còn lỗi 07006 khi ĐỌC timestamptz (login/refresh/logout),POST,True,71,True,True,True,3,5,True,False,NEEDS_SEMANTIC_REVIEW
+common-auth,QA19 CONTROL 8 CLEANUP,POST,True,4,True,False,True,1,2,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,QA19 CONTROL 10 SETUP,POST,True,4,True,False,True,1,2,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,"01 - READ & NEGATIVE (parallel-safe, không mutate dữ liệu) / QaseID=1024 - [TC_UC03_01] Teacher lấy profile của chính mình",GET,True,5,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,"01 - READ & NEGATIVE (parallel-safe, không mutate dữ liệu) / QaseID=1025 - [TC_UC03_02] Student lấy profile của chính mình",GET,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,"01 - READ & NEGATIVE (parallel-safe, không mutate dữ liệu) / QaseID=1026 - [TC_UC03_03] Get profile không có token",GET,True,3,True,False,True,0,2,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,"01 - READ & NEGATIVE (parallel-safe, không mutate dữ liệu) / QaseID=1027 - [TC_UC03_04] Get profile với token không hợp lệ",GET,True,3,True,False,True,0,2,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,"01 - READ & NEGATIVE (parallel-safe, không mutate dữ liệu) / QaseID=1028 - [TC_UC03_05] Profile không lộ dữ liệu nhạy cảm",GET,True,5,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,"01 - READ & NEGATIVE (parallel-safe, không mutate dữ liệu) / QaseID=1029 - [TC_UC03_06] Token teacher chỉ trả profile teacher",GET,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,"01 - READ & NEGATIVE (parallel-safe, không mutate dữ liệu) / QaseID=1030 - [TC_UC03_07] User LOCKED không lấy được profile",GET,True,2,True,False,True,0,2,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,"01 - READ & NEGATIVE (parallel-safe, không mutate dữ liệu) / QaseID=1039 - [TC_UC03_16] Reject body rỗng khi update profile",PUT,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,"01 - READ & NEGATIVE (parallel-safe, không mutate dữ liệu) / QaseID=1040 - [TC_UC03_17] Reject tất cả field null",PUT,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,"01 - READ & NEGATIVE (parallel-safe, không mutate dữ liệu) / QaseID=1041 - [TC_UC03_18] Reject fullName rỗng",PUT,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,"01 - READ & NEGATIVE (parallel-safe, không mutate dữ liệu) / QaseID=1042 - [TC_UC03_19] Reject fullName chỉ whitespace",PUT,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,"01 - READ & NEGATIVE (parallel-safe, không mutate dữ liệu) / QaseID=1043 - [TC_UC03_20] Update profile không có token",PUT,True,1,True,False,True,0,2,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,"01 - READ & NEGATIVE (parallel-safe, không mutate dữ liệu) / QaseID=1044 - [TC_UC03_21] Update profile với token sai",PUT,True,1,True,False,True,0,2,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,"01 - READ & NEGATIVE (parallel-safe, không mutate dữ liệu) / QaseID=1045 - [TC_UC03_22] Update profile với JSON malformed",PUT,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,"02 - PROFILE WRITE (parallel-safe, mỗi test 1 tài khoản riêng + tự phục hồi) / QaseID=1031 - [TC_UC03_08] Cập nhật fullName hợp lệ",PUT,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,"02 - PROFILE WRITE (parallel-safe, mỗi test 1 tài khoản riêng + tự phục hồi) / QaseID=1032 - [TC_UC03_09] Cập nhật phone hợp lệ",PUT,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,"02 - PROFILE WRITE (parallel-safe, mỗi test 1 tài khoản riêng + tự phục hồi) / QaseID=1033 - [TC_UC03_10] Cập nhật avatarUrl hợp lệ",PUT,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,"02 - PROFILE WRITE (parallel-safe, mỗi test 1 tài khoản riêng + tự phục hồi) / QaseID=1034 - [TC_UC03_11] Cập nhật nhiều field profile",PUT,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,"02 - PROFILE WRITE (parallel-safe, mỗi test 1 tài khoản riêng + tự phục hồi) / QaseID=1035 - [TC_UC03_12] Trim giá trị profile",PUT,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,"02 - PROFILE WRITE (parallel-safe, mỗi test 1 tài khoản riêng + tự phục hồi) / QaseID=1036 - [TC_UC03_13] Xóa phone bằng chuỗi rỗng",PUT,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,"02 - PROFILE WRITE (parallel-safe, mỗi test 1 tài khoản riêng + tự phục hồi) / QaseID=1037 - [TC_UC03_14] Xóa avatarUrl bằng whitespace",PUT,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,"02 - PROFILE WRITE (parallel-safe, mỗi test 1 tài khoản riêng + tự phục hồi) / QaseID=1038 - [TC_UC03_15] Không thay đổi field immutable",PUT,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,"02 - PROFILE WRITE (parallel-safe, mỗi test 1 tài khoản riêng + tự phục hồi) / QaseID=1046 - [TC_UC03_23] AvatarUrl sai định dạng",PUT,True,0,True,True,True,0,2,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,03 - PASSWORD MANAGEMENT (CHỈ CHẠY TUẦN TỰ - KHÔNG SONG SONG NỘI BỘ) / QaseID=1053 - [TC_UC03_30] Sai current password,PATCH,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,03 - PASSWORD MANAGEMENT (CHỈ CHẠY TUẦN TỰ - KHÔNG SONG SONG NỘI BỘ) / QaseID=1054 - [TC_UC03_31] Đổi password với body rỗng,PATCH,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,03 - PASSWORD MANAGEMENT (CHỈ CHẠY TUẦN TỰ - KHÔNG SONG SONG NỘI BỘ) / QaseID=1055 - [TC_UC03_32] Thiếu currentPassword,PATCH,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,03 - PASSWORD MANAGEMENT (CHỈ CHẠY TUẦN TỰ - KHÔNG SONG SONG NỘI BỘ) / QaseID=1056 - [TC_UC03_33] Thiếu newPassword,PATCH,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,03 - PASSWORD MANAGEMENT (CHỈ CHẠY TUẦN TỰ - KHÔNG SONG SONG NỘI BỘ) / QaseID=1057 - [TC_UC03_34] Current password rỗng,PATCH,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,03 - PASSWORD MANAGEMENT (CHỈ CHẠY TUẦN TỰ - KHÔNG SONG SONG NỘI BỘ) / QaseID=1058 - [TC_UC03_35] New password rỗng,PATCH,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,03 - PASSWORD MANAGEMENT (CHỈ CHẠY TUẦN TỰ - KHÔNG SONG SONG NỘI BỘ) / QaseID=1059 - [TC_UC03_36] New password dưới 8 ký tự,PATCH,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,03 - PASSWORD MANAGEMENT (CHỈ CHẠY TUẦN TỰ - KHÔNG SONG SONG NỘI BỘ) / QaseID=1060 - [TC_UC03_37] New password thiếu chữ hoa,PATCH,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,03 - PASSWORD MANAGEMENT (CHỈ CHẠY TUẦN TỰ - KHÔNG SONG SONG NỘI BỘ) / QaseID=1061 - [TC_UC03_38] New password thiếu chữ số,PATCH,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,03 - PASSWORD MANAGEMENT (CHỈ CHẠY TUẦN TỰ - KHÔNG SONG SONG NỘI BỘ) / QaseID=1049 - [TC_UC03_26] Đổi mật khẩu với current password đúng,PATCH,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,03 - PASSWORD MANAGEMENT (CHỈ CHẠY TUẦN TỰ - KHÔNG SONG SONG NỘI BỘ) / QaseID=1050 - [TC_UC03_27] Login bằng password mới,POST,True,3,True,False,True,0,2,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,03 - PASSWORD MANAGEMENT (CHỈ CHẠY TUẦN TỰ - KHÔNG SONG SONG NỘI BỘ) / QaseID=1051 - [TC_UC03_28] Password cũ bị từ chối,POST,True,2,True,False,True,0,2,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,03 - PASSWORD MANAGEMENT (CHỈ CHẠY TUẦN TỰ - KHÔNG SONG SONG NỘI BỘ) / QaseID=1052 - [TC_UC03_29] Password mới đúng giới hạn tối thiểu,PATCH,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,03 - PASSWORD MANAGEMENT (CHỈ CHẠY TUẦN TỰ - KHÔNG SONG SONG NỘI BỘ) / QaseID=1062 - [TC_UC03_39] Đổi password không có token,PATCH,True,1,True,False,True,0,2,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,03 - PASSWORD MANAGEMENT (CHỈ CHẠY TUẦN TỰ - KHÔNG SONG SONG NỘI BỘ) / QaseID=1063 - [TC_UC03_40] Đổi password với token sai,PATCH,True,1,True,False,True,0,2,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,03 - PASSWORD MANAGEMENT (CHỈ CHẠY TUẦN TỰ - KHÔNG SONG SONG NỘI BỘ) / QaseID=1064 - [TC_UC03_41] User LOCKED không đổi password,PATCH,True,2,True,False,True,0,2,False,False,NEEDS_SEMANTIC_REVIEW
+common-profile,QA19 CONTROL 10 CLEANUP,POST,True,4,True,False,True,1,2,False,False,NEEDS_SEMANTIC_REVIEW
+admin-account,01 GET users-me / [Qase:661] UAPI-01 - Admin xem hồ sơ cá nhân (GET /users/me),POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,01 GET users-me / [Qase:662] UAPI-02 - Teacher và Student chỉ xem hồ sơ của chính mình,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,01 GET users-me / [Qase:663] UAPI-03 - Từ chối khi thiếu hoặc sai token,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,01 GET users-me / [Qase:664] UAPI-04 - User LOCKED không xem được hồ sơ bằng token cũ,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,02 PUT users-me / [Qase:665] UAPI-05 - Cập nhật họ tên của chính mình,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,02 PUT users-me / [Qase:666] UAPI-06 - Cập nhật phone và avatarUrl,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,02 PUT users-me / [Qase:667] UAPI-07 - Từ chối cập nhật profile rỗng,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,02 PUT users-me / [Qase:668] UAPI-08 - Từ chối fullName rỗng hoặc toàn khoảng trắng,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,02 PUT users-me / [Qase:669] UAPI-09 - Trim dữ liệu profile trước khi lưu,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,02 PUT users-me / [Qase:670] UAPI-10 - Không cho đổi email role status id qua profile,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,02 PUT users-me / [Qase:671] UAPI-11 - Từ chối cập nhật profile khi chưa xác thực,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,03 PATCH users-me-password / [Qase:672] UAPI-12 - Đổi mật khẩu thành công,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,03 PATCH users-me-password / [Qase:673] UAPI-13 - Từ chối đổi mật khẩu khi currentPassword sai,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,03 PATCH users-me-password / [Qase:674] UAPI-14 - Từ chối đổi mật khẩu khi thiếu hoặc rỗng field,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,03 PATCH users-me-password / [Qase:675] UAPI-15 - Từ chối mật khẩu mới dưới 8 ký tự,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,03 PATCH users-me-password / [Qase:676] UAPI-16 - Từ chối mật khẩu thiếu chữ hoa hoặc chữ số,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,03 PATCH users-me-password / [Qase:677] UAPI-17 - Mật khẩu mới có hiệu lực sau khi đổi,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,03 PATCH users-me-password / [Qase:694] UAPI-34 - User LOCKED hoặc không token không đổi được password,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,04 GET admin-users / [Qase:678] UAPI-18 - Admin xem danh sách user với phân trang mặc định,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,04 GET admin-users / [Qase:679] UAPI-19 - Admin lọc user theo từ khóa và role,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,04 GET admin-users / [Qase:680] UAPI-20 - Kiểm tra biên phân trang danh sách user,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,04 GET admin-users / [Qase:681] UAPI-21 - Từ chối filter role không tồn tại,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,04 GET admin-users / [Qase:682] UAPI-22 - Non-admin không xem được danh sách user,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,05 POST admin-users / [Qase:683] UAPI-23 - Admin tạo tài khoản teacher,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,05 POST admin-users / [Qase:684] UAPI-24 - Admin tạo tài khoản student kèm profile,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,05 POST admin-users / [Qase:685] UAPI-25 - Từ chối tạo user khi body sai hoặc thiếu field,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,05 POST admin-users / [Qase:686] UAPI-26 - Từ chối email sai/trùng; tạo ADMIN hợp lệ,POST,True,58,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,05 POST admin-users / [Qase:687] UAPI-27 - Từ chối password không đạt rule khi tạo user,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,06 PUT-PATCH-DELETE admin-users-id / [Qase:688] UAPI-28 - Admin cập nhật student seed,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,06 PUT-PATCH-DELETE admin-users-id / [Qase:689] UAPI-29 - Admin khóa và mở khóa student seed,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,06 PUT-PATCH-DELETE admin-users-id / [Qase:690] UAPI-30 - Update delete status với ID không tồn tại,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,06 PUT-PATCH-DELETE admin-users-id / [Qase:691] UAPI-31 - Từ chối status không hợp lệ,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,06 PUT-PATCH-DELETE admin-users-id / [Qase:692] UAPI-32 - Admin xóa student seed,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,06 PUT-PATCH-DELETE admin-users-id / [Qase:693] UAPI-33 - Non-admin không sửa khóa xóa được user,POST,True,57,True,True,True,4,3,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,07 Bảo mật chung / [Qase:695] UAPI-35 - Không lộ dữ liệu nhạy cảm và password được hash,POST,True,63,True,True,True,3,4,True,False,NEEDS_SEMANTIC_REVIEW
+admin-account,QA19 CONTROL 9 CLEANUP,POST,True,4,True,False,True,1,2,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,QA19 CONTROL 11 SETUP,POST,True,4,True,True,True,1,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,01 - Chuẩn bị dữ liệu / Tạo classMainId,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,01 - Chuẩn bị dữ liệu / Tạo classUnassignedId,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,01 - Chuẩn bị dữ liệu / Tạo classUpdId,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,01 - Chuẩn bị dữ liệu / Tạo classBlockId,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,01 - Chuẩn bị dữ liệu / Tạo emptyClassId,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,01 - Chuẩn bị dữ liệu / Tạo classAddId,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,01 - Chuẩn bị dữ liệu / Thêm member chính,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,01 - Chuẩn bị dữ liệu / Thêm member chặn xóa,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC12 / EAM-1264 | Admin xem danh sách có phân trang,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC12 / EAM-1265 | Giáo viên chỉ thấy lớp được phân công,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC12 / EAM-1266 | Học viên thành viên thấy lớp mình tham gia,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC12 / EAM-1267 | Học viên không phải thành viên không thấy lớp,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC12 / EAM-1268 | Lọc status=ACTIVE,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC12 / EAM-1269 | Lọc status=COMPLETED,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC12 / EAM-1270 | Lọc status=CANCELLED,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC12 / EAM-1271 | Từ chối status filter sai,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC12 / EAM-1272 | Từ chối page=0,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC12 / EAM-1273 | Từ chối limit=0,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC12 / EAM-1274 | Không có token,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,"02 - UC12 / EAM-1319 | S11-ID-01 - Tạo lớp có teacherId rỗng phải trả 4xx, không được 5xx",POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,"02 - UC12 / EAM-1320 | S11-ID-02 - Cập nhật lớp có teacherId rỗng phải trả 4xx, không được 5xx",PUT,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,"02 - UC12 / EAM-1321 | S11-ID-03 - Thêm học viên có studentId rỗng phải trả 4xx, không được 5xx",POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,"02 - UC12 / EAM-1322 | S11-ID-04 - Thiếu classId trên URL phải trả 4xx, không được 5xx",GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,"02 - UC12 / EAM-1323 | S11-ID-05 - Thiếu memberId trên URL phải trả 4xx, không được 5xx",DELETE,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC13 / EAM-1275 | Chi tiết lớp có giáo viên và thành viênCount,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC13 / EAM-1276 | Chi tiết lớp chưa có giáo viên,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC13 / EAM-1277 | Lớp không tồn tại,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC13 / EAM-1278 | Học viên không phải thành viên xem chi tiết lớp,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC14 / EAM-1279 | Tạo lớp hợp lệ,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC14 / EAM-1280 | Từ chối name rỗng,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC14 / EAM-1281 | Từ chối endDate trước startDate,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC14 / EAM-1282 | Từ chối giáo viênId không tồn tại,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC14 / EAM-1283 | Từ chối giáo viênId là học viên,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC14 / EAM-1284 | Từ chối name 151 ký tự,POST,True,1,True,True,True,0,4,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC14 / EAM-1285 | Chấp nhận name đúng 150 ký tự (biên),POST,True,1,True,True,True,0,4,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC14 / EAM-1286 | Từ chối tên lớp trùng (cần xác nhận rule),POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC14 / EAM-1287 | Giáo viên không được tạo lớp,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC14 / EAM-1288 | Học viên không được tạo lớp,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,"02 - UC15 / EAM-1289 | Cập nhật level, status, giáo viên hợp lệ",PUT,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC15 / EAM-1290 | Dữ liệu update được lưu,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC15 / EAM-1291 | Từ chối body rỗng,PUT,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC15 / EAM-1292 | Từ chối status không hợp lệ,PUT,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC15 / EAM-1293 | Từ chối endDate trước startDate,PUT,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC15 / EAM-1294 | Chuyển status COMPLETED và xác nhận đã lưu,PUT,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC15 / EAM-1295 | Update lớp không tồn tại,PUT,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC15 / EAM-1296 | Update giáo viênId không tồn tại,PUT,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC15 / EAM-1297 | Giáo viên không được update lớp,PUT,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC16 / EAM-1298 | Không xóa lớp còn thành viên,DELETE,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC16 / EAM-1299 | Lớp vẫn còn nguyên sau khi bị từ chối,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC16 / EAM-1300 | Xóa lớp rỗng,DELETE,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC16 / EAM-1301 | Lớp đã xóa không còn,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC16 / EAM-1302 | Xóa lớp không tồn tại,DELETE,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC16 / EAM-1303 | Giáo viên không được xóa lớp,DELETE,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC17 / EAM-1304 | Liệt kê thành viên lớp,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC17 / EAM-1305 | Lớp không tồn tại,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC17 / EAM-1306 | Học viên không phải thành viên xem thành viên lớp,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC18 / EAM-1307 | Thêm học viên hợp lệ,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC18 / EAM-1308 | Từ chối thiếu học viênId,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC18 / EAM-1309 | Từ chối thêm trùng,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC18 / EAM-1310 | Lớp không tồn tại,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC18 / EAM-1311 | Học viên không tồn tại,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC18 / EAM-1312 | Từ chối học viênId là giáo viên,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC18 / EAM-1313 | Giáo viên thêm thành viên vào lớp học thành công,POST,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC19 / EAM-1314 | Xóa thành viên hợp lệ,DELETE,True,1,True,True,True,0,4,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC19 / EAM-1315 | Member không còn trong danh sách,GET,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC19 / EAM-1316 | Xóa thành viên thuộc lớp khác,DELETE,True,1,True,True,True,0,4,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC19 / EAM-1317 | Member lớp khác không bị ảnh hưởng,GET,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,02 - UC19 / EAM-1318 | Giáo viên xóa thành viên khỏi lớp học thành công,DELETE,True,2,True,True,True,0,4,False,False,NEEDS_SEMANTIC_REVIEW
+admin-class,QA19 CONTROL 11 CLEANUP,POST,True,4,True,True,True,1,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,QA19 CONTROL 12 SETUP,POST,True,4,True,True,True,1,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,00 - Thiết lập fixture / Tạo lớp có giáo viên phụ trách,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,00 - Thiết lập fixture / Thêm học viên vào lớp fixture,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,00 - Thiết lập fixture / Tạo lớp chưa gán giáo viên,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,00 - Thiết lập fixture / Tạo fixture ownedAssignmentId,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,00 - Thiết lập fixture / Tạo fixture deleteAssignmentId,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,00 - Thiết lập fixture / Tạo fixture draftToPublishAssignmentId,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,00 - Thiết lập fixture / Tạo fixture publishedToCloseAssignmentId,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,00 - Thiết lập fixture / Tạo fixture draftJumpAssignmentId,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,00 - Thiết lập fixture / Tạo fixture publishedBackAssignmentId,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,00 - Thiết lập fixture / Tạo fixture closedBackAssignmentId,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,00 - Thiết lập fixture / Tạo fixture statusInvalidAssignmentId,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,00 - Thiết lập fixture / Chuyển fixture publishedToCloseAssignmentId sang PUBLISHED,PATCH,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,00 - Thiết lập fixture / Chuyển fixture publishedBackAssignmentId sang PUBLISHED,PATCH,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,00 - Thiết lập fixture / Chuyển fixture closedBackAssignmentId sang PUBLISHED,PATCH,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,00 - Thiết lập fixture / Chuyển fixture closedBackAssignmentId sang CLOSED,PATCH,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,02 - Danh sách bài tập / [Qase #1497] [TC_ASSIGNMENT_01] Giáo viên phụ trách lớp — xem danh sách phân trang — trả 200,GET,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,02 - Danh sách bài tập / [Qase #1498] [TC_ASSIGNMENT_02] Giáo viên phụ trách lớp — lọc DRAFT — chỉ nhận bài tập DRAFT,GET,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,02 - Danh sách bài tập / [Qase #1499] [TC_ASSIGNMENT_03] Giáo viên phụ trách lớp — lọc PUBLISHED — chỉ nhận bài tập PUBLISHED,GET,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,02 - Danh sách bài tập / [Qase #1500] [TC_ASSIGNMENT_04] Giáo viên phụ trách lớp — lọc CLOSED — chỉ nhận bài tập CLOSED,GET,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,02 - Danh sách bài tập / [Qase #1501] [TC_ASSIGNMENT_05] Giáo viên phụ trách lớp — status filter không hợp lệ — trả 400,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,02 - Danh sách bài tập / [Qase #1502] [TC_ASSIGNMENT_06] Giáo viên phụ trách lớp — page bằng 0 — trả 400,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,02 - Danh sách bài tập / [Qase #1503] [TC_ASSIGNMENT_07] Giáo viên phụ trách lớp — page âm — trả 400,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,02 - Danh sách bài tập / [Qase #1504] [TC_ASSIGNMENT_08] Giáo viên phụ trách lớp — limit bằng 0 — trả 400,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,02 - Danh sách bài tập / [Qase #1505] [TC_ASSIGNMENT_09] Giáo viên phụ trách lớp — limit vượt 100 — trả 400,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,02 - Danh sách bài tập / [Qase #1506] [TC_ASSIGNMENT_10] Giáo viên — liệt kê lớp không tồn tại — trả 404,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,02 - Danh sách bài tập / [Qase #1507] [TC_ASSIGNMENT_11] Giáo viên không phụ trách lớp — liệt kê bài tập lớp khác — bị chặn 403,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,02 - Danh sách bài tập / [Qase #1508] [TC_ASSIGNMENT_12] Học viên là thành viên lớp — liệt kê bài tập lớp của mình — trả 200,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,02 - Danh sách bài tập / [Qase #1509] [TC_ASSIGNMENT_13] Học viên ngoài lớp — liệt kê bài tập — bị chặn 403,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,02 - Danh sách bài tập / [Qase #1510] [TC_ASSIGNMENT_14] Quản trị viên — liệt kê bài tập — bị chặn 403,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,02 - Danh sách bài tập / [Qase #1511] [TC_ASSIGNMENT_15] Không token — liệt kê bài tập — trả 401,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,02 - Danh sách bài tập / [Qase #1512] [TC_ASSIGNMENT_16] Bearer token sai — liệt kê bài tập — trả 401,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,03 - Chi tiết bài tập / [Qase #1513] [TC_ASSIGNMENT_17] Giáo viên phụ trách lớp — xem chi tiết bài tập — trả 200,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,03 - Chi tiết bài tập / [Qase #1514] [TC_ASSIGNMENT_18] Giáo viên phụ trách lớp — xem chi tiết — không lộ credential,GET,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,03 - Chi tiết bài tập / [Qase #1515] [TC_ASSIGNMENT_19] Học viên là thành viên lớp — xem chi tiết bài tập — trả 200,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,03 - Chi tiết bài tập / [Qase #1516] [TC_ASSIGNMENT_20] Học viên ngoài lớp — xem chi tiết bài tập — bị chặn 403,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,03 - Chi tiết bài tập / [Qase #1517] [TC_ASSIGNMENT_21] Giáo viên không phụ trách lớp — xem chi tiết bài tập — bị chặn 403,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,03 - Chi tiết bài tập / [Qase #1518] [TC_ASSIGNMENT_22] Quản trị viên — xem chi tiết bài tập — bị chặn 403,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,03 - Chi tiết bài tập / [Qase #1519] [TC_ASSIGNMENT_23] Giáo viên — xem bài tập không tồn tại — trả 404,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,03 - Chi tiết bài tập / [Qase #1520] [TC_ASSIGNMENT_24] Không token — xem chi tiết bài tập — trả 401,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,03 - Chi tiết bài tập / [Qase #1521] [TC_ASSIGNMENT_25] Bearer token sai — xem chi tiết bài tập — trả 401,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,04 - Tạo bài tập / [Qase #1522] [TC_ASSIGNMENT_26] Giáo viên phụ trách lớp — tạo bài tập hợp lệ — trả 201 và lưu DRAFT,POST,True,5,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,04 - Tạo bài tập / [Qase #1523] [TC_ASSIGNMENT_27] Giáo viên phụ trách lớp — tạo title có khoảng trắng đầu cuối — title được trim,POST,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,04 - Tạo bài tập / [Qase #1524] [TC_ASSIGNMENT_28] Giáo viên phụ trách lớp — title rỗng — trả 400,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,04 - Tạo bài tập / [Qase #1525] [TC_ASSIGNMENT_29] Giáo viên phụ trách lớp — thiếu title — trả 400,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,04 - Tạo bài tập / [Qase #1526] [TC_ASSIGNMENT_30] Giáo viên phụ trách lớp — title 201 ký tự — trả 400,POST,True,1,True,True,True,0,4,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,04 - Tạo bài tập / [Qase #1527] [TC_ASSIGNMENT_31] Giáo viên phụ trách lớp — thiếu openAt — trả 400,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,04 - Tạo bài tập / [Qase #1528] [TC_ASSIGNMENT_32] Giáo viên phụ trách lớp — thiếu closeAt — trả 400,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,04 - Tạo bài tập / [Qase #1529] [TC_ASSIGNMENT_33] Giáo viên phụ trách lớp — openAt bằng closeAt — trả 400,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,04 - Tạo bài tập / [Qase #1530] [TC_ASSIGNMENT_34] Giáo viên phụ trách lớp — openAt sau closeAt — trả 400,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,04 - Tạo bài tập / [Qase #1531] [TC_ASSIGNMENT_35] Giáo viên phụ trách lớp — maxSubmissions bằng 0 — trả 400,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,04 - Tạo bài tập / [Qase #1532] [TC_ASSIGNMENT_36] Giáo viên phụ trách lớp — maxSubmissions âm — trả 400,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,04 - Tạo bài tập / [Qase #1533] [TC_ASSIGNMENT_37] Giáo viên phụ trách lớp — JSON malformed — trả 400,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,04 - Tạo bài tập / [Qase #1534] [TC_ASSIGNMENT_38] Giáo viên — tạo vào lớp không tồn tại — trả 404,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,04 - Tạo bài tập / [Qase #1535] [TC_ASSIGNMENT_39] Giáo viên — tạo vào lớp chưa gán Giáo viên — trả 400,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,04 - Tạo bài tập / [Qase #1536] [TC_ASSIGNMENT_40] Giáo viên không phụ trách lớp — tạo vào lớp khác — bị chặn 403,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,04 - Tạo bài tập / [Qase #1537] [TC_ASSIGNMENT_41] Học viên — tạo bài tập — bị chặn 403,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,04 - Tạo bài tập / [Qase #1538] [TC_ASSIGNMENT_42] Quản trị viên — tạo bài tập — bị chặn 403,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,04 - Tạo bài tập / [Qase #1539] [TC_ASSIGNMENT_43] Không token — tạo bài tập — trả 401,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,04 - Tạo bài tập / [Qase #1540] [TC_ASSIGNMENT_44] Bearer token sai — tạo bài tập — trả 401,POST,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,05 - Cập nhật bài tập / [Qase #1541] [TC_ASSIGNMENT_45] Giáo viên phụ trách lớp — cập nhật hợp lệ — dữ liệu được lưu,PUT,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,05 - Cập nhật bài tập / [Qase #1542] [TC_ASSIGNMENT_46] Giáo viên phụ trách lớp — body rỗng — trả 400,PUT,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,05 - Cập nhật bài tập / [Qase #1543] [TC_ASSIGNMENT_47] Giáo viên phụ trách lớp — title chỉ khoảng trắng — trả 400,PUT,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,05 - Cập nhật bài tập / [Qase #1544] [TC_ASSIGNMENT_48] Giáo viên phụ trách lớp — title 201 ký tự — trả 400,PUT,True,1,True,True,True,0,4,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,05 - Cập nhật bài tập / [Qase #1545] [TC_ASSIGNMENT_49] Giáo viên phụ trách lớp — thời gian không hợp lệ — trả 400,PUT,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,05 - Cập nhật bài tập / [Qase #1546] [TC_ASSIGNMENT_50] Giáo viên phụ trách lớp — maxSubmissions âm — trả 400,PUT,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,05 - Cập nhật bài tập / [Qase #1547] [TC_ASSIGNMENT_51] Giáo viên không phụ trách lớp — cập nhật bài tập lớp khác — bị chặn 403,PUT,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,05 - Cập nhật bài tập / [Qase #1548] [TC_ASSIGNMENT_52] Học viên là thành viên lớp — cập nhật bài tập — bị chặn 403,PUT,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,05 - Cập nhật bài tập / [Qase #1549] [TC_ASSIGNMENT_53] Quản trị viên — cập nhật bài tập — bị chặn 403,PUT,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,05 - Cập nhật bài tập / [Qase #1550] [TC_ASSIGNMENT_54] Giáo viên — cập nhật bài tập không tồn tại — trả 404,PUT,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,05 - Cập nhật bài tập / [Qase #1551] [TC_ASSIGNMENT_55] Không token — cập nhật bài tập — trả 401,PUT,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,05 - Cập nhật bài tập / [Qase #1552] [TC_ASSIGNMENT_56] Bearer token sai — cập nhật bài tập — trả 401,PUT,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,06 - Đổi trạng thái / [Qase #1553] [TC_ASSIGNMENT_57] Giáo viên phụ trách lớp — DRAFT sang PUBLISHED — trạng thái được lưu,PATCH,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,06 - Đổi trạng thái / [Qase #1554] [TC_ASSIGNMENT_58] Giáo viên phụ trách lớp — PUBLISHED sang CLOSED — trạng thái được lưu,PATCH,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,06 - Đổi trạng thái / [Qase #1555] [TC_ASSIGNMENT_59] Giáo viên phụ trách lớp — DRAFT nhảy thẳng CLOSED — trả 400,PATCH,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,06 - Đổi trạng thái / [Qase #1556] [TC_ASSIGNMENT_60] Giáo viên phụ trách lớp — PUBLISHED quay về DRAFT — trả 400,PATCH,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,06 - Đổi trạng thái / [Qase #1557] [TC_ASSIGNMENT_61] Giáo viên phụ trách lớp — CLOSED quay về PUBLISHED — trả 400,PATCH,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,06 - Đổi trạng thái / [Qase #1558] [TC_ASSIGNMENT_62] Giáo viên phụ trách lớp — status enum sai — trả 400,PATCH,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,06 - Đổi trạng thái / [Qase #1559] [TC_ASSIGNMENT_63] Giáo viên phụ trách lớp — thiếu status — trả 400,PATCH,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,06 - Đổi trạng thái / [Qase #1560] [TC_ASSIGNMENT_64] Giáo viên không phụ trách lớp — đổi status bài tập lớp khác — bị chặn 403,PATCH,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,06 - Đổi trạng thái / [Qase #1561] [TC_ASSIGNMENT_65] Học viên — đổi status bài tập — bị chặn 403,PATCH,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,06 - Đổi trạng thái / [Qase #1562] [TC_ASSIGNMENT_66] Quản trị viên — đổi status bài tập — bị chặn 403,PATCH,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,06 - Đổi trạng thái / [Qase #1563] [TC_ASSIGNMENT_67] Giáo viên — đổi status bài tập không tồn tại — trả 404,PATCH,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,06 - Đổi trạng thái / [Qase #1564] [TC_ASSIGNMENT_68] Không token — đổi status bài tập — trả 401,PATCH,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,06 - Đổi trạng thái / [Qase #1565] [TC_ASSIGNMENT_69] Bearer token sai — đổi status bài tập — trả 401,PATCH,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,07 - Xóa bài tập / [Qase #1566] [TC_ASSIGNMENT_70] Giáo viên phụ trách lớp — xóa mềm bài tập — detail và list không còn,DELETE,True,13,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,07 - Xóa bài tập / [Qase #1567] [TC_ASSIGNMENT_71] Giáo viên không phụ trách lớp — xóa bài tập lớp khác — bị chặn 403,DELETE,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,07 - Xóa bài tập / [Qase #1568] [TC_ASSIGNMENT_72] Học viên — xóa bài tập — bị chặn 403,DELETE,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,07 - Xóa bài tập / [Qase #1569] [TC_ASSIGNMENT_73] Quản trị viên — xóa bài tập — bị chặn 403,DELETE,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,07 - Xóa bài tập / [Qase #1570] [TC_ASSIGNMENT_74] Giáo viên — xóa bài tập không tồn tại — trả 404,DELETE,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,07 - Xóa bài tập / [Qase #1571] [TC_ASSIGNMENT_75] Không token — xóa bài tập — trả 401,DELETE,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,07 - Xóa bài tập / [Qase #1572] [TC_ASSIGNMENT_76] Bearer token sai — xóa bài tập — trả 401,DELETE,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,99 - Dọn dẹp fixture / Dọn dẹp fixture BE-15,GET,True,5,True,True,True,1,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-assignment,QA19 CONTROL 12 CLEANUP,POST,True,4,True,True,True,1,3,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,QA19 CONTROL 15 SETUP,POST,True,64,True,True,True,1,6,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,00 - ĐĂNG NHẬP + CHUẨN BỊ (bắt buộc) / SUITE15 CHUẨN BỊ,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-001] Giáo viên phụ trách xem điểm theo submission module,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-004] Module chưa nộp,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-005] Không phân tích AI cho READING,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-006] Không phân tích AI cho LISTENING,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-007] Nhập điểm hợp lệ 0 với M=10,PUT,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-008] Nhập điểm hợp lệ 10 với M=10,PUT,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-009] Nhập điểm hợp lệ 7.5 với M=10,PUT,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-010] Thiếu finalScore,PUT,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-011] finalScore null,PUT,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-012] Điểm âm,PUT,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-013] Điểm vượt M,PUT,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-014] Điểm sai kiểu chuỗi chữ,PUT,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-015] Điểm sai kiểu object,PUT,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-016] Điểm sai kiểu boolean,PUT,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-017] Teacher đọc annotation,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-018] Answer chưa có annotation,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-019] Thêm annotation teacher,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-020] Offset bắt đầu bằng kết thúc,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-021] Thiếu startOffset,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-022] Thiếu endOffset,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-023] startOffset null,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-024] endOffset null,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-025] endOffset nhỏ hơn startOffset,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-026] Offset chuỗi chữ,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-027] Offset sai kiểu object,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-030] Không duyệt annotation do teacher tạo,PATCH,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-038] Xóa annotation TEACHER,DELETE,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-040] Xóa lần hai,DELETE,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-041] Teacher xem lịch sử điểm,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-042] Admin xem lịch sử điểm lớp giáo viên khác,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-043] Grading chưa có lịch sử,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-044] Không token bị từ chối,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-045] Token sai chữ ký bị từ chối,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-047] Không token bị từ chối,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-048] Token sai chữ ký bị từ chối,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-050] Không token bị từ chối,PUT,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-051] Token sai chữ ký bị từ chối,PUT,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-053] Không token bị từ chối,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-054] Token sai chữ ký bị từ chối,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-056] Không token bị từ chối,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-057] Token sai chữ ký bị từ chối,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-062] Không token bị từ chối,DELETE,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-063] Token sai chữ ký bị từ chối,DELETE,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-065] Không token bị từ chối,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-066] Token sai chữ ký bị từ chối,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-068] Role S1 không có quyền endpoint,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-069] Role S1 không có quyền endpoint,PUT,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-070] Giáo viên lớp khác truy cập tài nguyên T1,PUT,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-071] Role S1 không có quyền endpoint,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-073] Role S1 không có quyền endpoint,DELETE,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-074] Role S1 không có quyền endpoint,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-075] ID dương không tồn tại,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-076] Path ID sai định dạng,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-077] ID dương không tồn tại,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-078] Path ID sai định dạng,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-079] ID dương không tồn tại,PUT,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-080] Path ID sai định dạng,PUT,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-081] ID dương không tồn tại,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-082] Path ID sai định dạng,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-083] ID dương không tồn tại,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-084] Path ID sai định dạng,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-087] ID dương không tồn tại,DELETE,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-088] Path ID sai định dạng,DELETE,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-089] ID dương không tồn tại,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-090] Path ID sai định dạng,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-091] JSON hỏng cú pháp,PUT,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-092] Không có request body,PUT,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-093] JSON hỏng cú pháp,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-094] Không có request body,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,"01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-097] Module mới tạo luôn có grading, không 404 chưa chấm",GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-098] Điểm bằng giá trị số không tạo log mới,PUT,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,"01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-REQ-103] Đã nộp bài, giáo viên chấm ngay khi chưa hết hạn",PUT,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-OBS-001] Đọc grading qua #51,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-OBS-002] Quan sát quyền admin ở #51,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-OBS-003] Danh sách grading qua #52,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-OBS-004] Quan sát bộ lọc và quyền admin ở #52,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-OBS-005] Offset trên text so với JSON,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-OBS-006] Offset trên Unicode và emoji,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-OBS-007] Offset thập phân,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-OBS-011] Quan sát phân trang annotation,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-OBS-012] Quan sát phân trang change-log,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-OBS-014] Bài chưa nộp: quan sát response và dữ liệu,PUT,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-OBS-015] Offset vượt độ dài text hiển thị,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,01 - CASE TỰ TẠO DỮ LIỆU (84) / [BE19-OBS-016] Điểm dạng numeric string,PUT,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-002] Yêu cầu AI cho WRITING PENDING đã nộp [Có điều kiện phạm vi],POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-003] Yêu cầu AI cho SPEAKING PENDING đã nộp,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-028] Duyệt annotation AI thành ACCEPTED,PATCH,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-029] Duyệt annotation AI thành REJECTED,PATCH,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-031] Thiếu reviewStatus,PATCH,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-032] reviewStatus null,PATCH,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-033] reviewStatus rỗng,PATCH,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-034] reviewStatus chỉ khoảng trắng,PATCH,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-035] Không cho đưa về PENDING,PATCH,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-036] Enum không hợp lệ,PATCH,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-037] reviewStatus sai kiểu object,PATCH,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-039] Xóa annotation AI,DELETE,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-046] Token đã hết hạn bị từ chối,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-049] Token đã hết hạn bị từ chối,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-052] Token đã hết hạn bị từ chối,PUT,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-055] Token đã hết hạn bị từ chối,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-058] Token đã hết hạn bị từ chối,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-059] Không token bị từ chối,PATCH,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-060] Token sai chữ ký bị từ chối,PATCH,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-061] Token đã hết hạn bị từ chối,PATCH,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-064] Token đã hết hạn bị từ chối,DELETE,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-067] Token đã hết hạn bị từ chối,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-072] Role S1 không có quyền endpoint,PATCH,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-085] ID dương không tồn tại,PATCH,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-086] Path ID sai định dạng,PATCH,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-095] JSON hỏng cú pháp,PATCH,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-096] Không có request body,PATCH,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-099] AI chưa được duyệt không được ghi điểm cuối,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-100] Học viên xem điểm của mình sau giáo viên duyệt,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-101] Đổi duyệt annotation AI ACCEPTED sang REJECTED,PATCH,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-102] Đổi duyệt annotation AI REJECTED sang ACCEPTED,PATCH,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-OBS-008] Enum hoa thường và khoảng trắng,PATCH,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-OBS-009] Gọi lại AI ở FAILED,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-OBS-010] Gửi yêu cầu AI lặp,POST,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-OBS-013] AI và giáo viên chấm xen kẽ,PUT,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-104] Học viên chưa được xem điểm/kết quả grading trước giáo viên duyệt,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,02 - CASE CẦN TIỀN ĐỀ (37) - cần fixture QA riêng / [BE19-REQ-105] Học viên chưa được xem kết quả chữa bài/annotation trước giáo viên duyệt,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,99 - DỌN DỮ LIỆU (luôn chạy) / SUITE15 DỌN DỮ LIỆU,GET,True,60,True,True,True,0,5,False,False,NEEDS_SEMANTIC_REVIEW
+teacher-grading,QA19 CONTROL 15 CLEANUP,POST,True,64,True,True,True,1,6,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,QA19 CONTROL 13 SETUP,POST,True,4,True,True,True,1,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,00 - Đăng nhập & Khởi tạo (AUTH) / 00.1 - Đăng nhập Học viên (Student),POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,00 - Đăng nhập & Khởi tạo (AUTH) / 00.2 - Đăng nhập Học viên B (Student B),POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,00 - Đăng nhập & Khởi tạo (AUTH) / 00.3 - Đăng nhập Giáo viên (Teacher),POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,00 - Đăng nhập & Khởi tạo (AUTH) / 00.4 - Đăng nhập Quản trị viên (Admin / Checker),POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,00 - Đăng nhập & Khởi tạo (AUTH) / 00.5 - Tạo lớp fixture riêng và lưu JWT thật cho kiểm tra hết hạn,GET,True,1,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2791] [BE18-01] Học viên — bắt đầu attempt lần đầu cho assignment đang mở — tạo submission 201,POST,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2792] [BE18-02] Học viên — tạo attempt thứ 2 khi attempt trước IN_PROGRESS và còn lượt — 201,POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2793] [BE18-03] Học viên — tạo nhiều attempt khi maxSubmissions=null — 201,POST,True,7,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2794] [BE18-04] Học viên — kiểm tra submission và module đã lưu sau khi bắt đầu attempt — persistence,POST,True,7,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2795] [BE18-05] Không có token — không được bắt đầu attempt — 401,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2796] [BE18-06] Token không hợp lệ — không được bắt đầu attempt — 401,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2797] [BE18-07] Token hết hạn — không được bắt đầu attempt — 401,POST,True,5,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2798] [BE18-08] Giáo viên gọi API dành cho học viên — bị từ chối — 403,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2799] [BE18-09] Quản trị viên gọi API dành cho học viên — bị từ chối — 403,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2800] [BE18-10] Học viên không thuộc class — không được bắt đầu attempt — 403,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2801] [BE18-11] Assignment không tồn tại — không tạo attempt — 404,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2802] [BE18-12] Assignment đã xóa mềm — không tạo attempt — 404,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2803] [BE18-13] Assignment DRAFT — không được bắt đầu attempt — 400,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2804] [BE18-14] Chưa đến thời điểm openAt — không được bắt đầu attempt — 400,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2805] [BE18-15] Đã quá thời điểm closeAt — không được bắt đầu attempt — 400,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2806] [BE18-16] Đã đạt giới hạn maxSubmissions từ fixture — không tạo attempt — 400,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2807] [BE18-17] assignmentId không phải số — 400,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2808] [BE18-18] assignmentId là số âm — 404,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,"01 POST assignments-id-submissions / [Qase:2809] [BE18-19] Hai attempt tuần tự với maxSubmissions=1 — lượt đầu 201, lượt sau 400 — 201",POST,True,5,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2810] [BE18-20] Thiếu assignmentId trên URL — 400,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,"01 POST assignments-id-submissions / [Qase:2811] [BE18-21] maxSubmissions=1 — lần đầu tạo attempt, lần hai bị từ chối",POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2812] [BE18-22] Đang ở N-1 attempt với maxSubmissions=3 — tạo attempt cuối — 201,POST,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2813] [BE18-23] Đã đủ N=3 attempt — không tạo attempt thứ 4 — 400,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2814] [BE18-24A] Trước openAt — không được bắt đầu — 400,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2815] [BE18-24B] Sau closeAt — không được bắt đầu — 400,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2816] [BE18-25] Assignment PUBLISHED không có module — tạo attempt rỗng — 201,POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2817] [BE18-26] Token thật của tài khoản bị khóa — bị từ chối — 401,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2818] [BE18-27] Đã có attempt IN_PROGRESS và maxSubmissions=1 — 400,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2819] [BE18-28] Không thuộc class đồng thời assignment DRAFT — 403,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2820] [BE18-29] Học viên bị remove khỏi class — không được bắt đầu attempt — 403,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2821] [BE18-30] Hai học viên cùng làm một assignment — attemptNumber được tính riêng — 201,POST,True,5,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2822] [BE18-31] Hai attempt tuần tự maxSubmissions=null — attemptNumber tăng — 201,POST,True,7,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2823] [BE18-32] assignmentId=0 — 404,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2824] [BE18-33] assignmentId vượt giới hạn long — 400,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2825] [BE18-34] assignmentId là số thập phân — 400,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2826] [BE18-35A] Body JSON có field thừa — 201,POST,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2827] [BE18-35B] Endpoint không đọc body — JSON sai cú pháp bị bỏ qua — 201,POST,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,01 POST assignments-id-submissions / [Qase:2828] [BE18-36] GET vào endpoint POST — security denyAll hiện trả 403 — 403,GET,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,02 GET submissions / [Qase:2829] [BE18-39] Học viên — xem danh sách submission của mình — 200,GET,True,5,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,02 GET submissions / [Qase:2830] [BE18-40] Giáo viên — lọc theo assignmentId — 200,GET,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,02 GET submissions / [Qase:2831] [BE18-41] Không có token — xem danh sách — 401,GET,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,02 GET submissions / [Qase:2832] [BE18-42] Học viên — studentId của người khác — 403,GET,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,02 GET submissions / [Qase:2833] [BE18-43A] page=0 — 400,GET,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,02 GET submissions / [Qase:2834] [BE18-43B] limit=101 — 400,GET,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,03 GET submissions-id / [Qase:2835] [BE18-44] Học viên — xem submission của mình — 200,GET,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,03 GET submissions-id / [Qase:2836] [BE18-45] Học viên — xem submission người khác — 403,GET,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,03 GET submissions-id / [Qase:2837] [BE18-46] Submission không tồn tại — 404,GET,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,03 GET submissions-id / [Qase:2838] [BE18-47] Không có token — xem detail — 401,GET,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,03 GET submissions-id / [Qase:2839] [BE18-48] Submission IN_PROGRESS — đọc detail được phép — 200,GET,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,03 GET submissions-id / [Qase:2840] [BE18-76] Giáo viên — xem submission thuộc lớp mình — 200,GET,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,03 GET submissions-id / [Qase:2841] [BE18-77] Quản trị viên — xem submission — 200,GET,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,03 GET submissions-id / [Qase:2842] [BE18-78A] id=abc — 400,GET,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,03 GET submissions-id / [Qase:2843] [BE18-78B] id=-1 — 404,GET,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,04 GET submission-modules-id / [Qase:2851] [BE18-54] Học viên — xem module SUBMITTED — 200,GET,True,8,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,04 GET submission-modules-id / [Qase:2852] [BE18-55] Module IN_PROGRESS — 400,GET,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,04 GET submission-modules-id / [Qase:2853] [BE18-56] Học viên — xem module người khác — 403,GET,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,04 GET submission-modules-id / [Qase:2854] [BE18-57] Module không tồn tại — 404,GET,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,04 GET submission-modules-id / [Qase:2855] [BE18-58] Module GRADED — correctAnswer xuất hiện — 200,GET,True,14,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,04 GET submission-modules-id / [Qase:2856] [BE18-81] Không có token — xem module — 401,GET,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,05 POST submission-modules-id-document-upload-url / [Qase:2870] [BE18-71] Học viên — lấy presigned document URL — 200,POST,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,05 POST submission-modules-id-document-upload-url / [Qase:2871] [BE18-72] MIME document không hỗ trợ — 400,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,05 POST submission-modules-id-document-upload-url / [Qase:2872] [BE18-73] Module không phải Writing — 400,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,05 POST submission-modules-id-document-upload-url / [Qase:2873] [BE18-74] Không có token — upload document — 401,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,05 POST submission-modules-id-document-upload-url / [Qase:2874] [BE18-75] Giáo viên — upload document — 403,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,06 POST submission-modules-id-audio-upload-url / [Qase:2865] [BE18-66] Học viên — lấy presigned audio URL — 200,POST,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,06 POST submission-modules-id-audio-upload-url / [Qase:2866] [BE18-67] MIME audio không hỗ trợ — 400,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,06 POST submission-modules-id-audio-upload-url / [Qase:2867] [BE18-68] Module không phải Speaking — 400,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,06 POST submission-modules-id-audio-upload-url / [Qase:2868] [BE18-69] Không có token — upload audio — 401,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,06 POST submission-modules-id-audio-upload-url / [Qase:2869] [BE18-70] Giáo viên — upload audio — 403,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,07 POST submission-modules-id-submit / [Qase:2857] [BE18-59] Học viên — nộp đáp án Quiz — 200,POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,07 POST submission-modules-id-submit / [Qase:2858] [BE18-60] Học viên — nộp Short Answer — 200,POST,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,07 POST submission-modules-id-submit / [Qase:2859] [BE18-61] Nộp module lần hai — 400,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,07 POST submission-modules-id-submit / [Qase:2860] [BE18-62] Answers rỗng — 400,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,07 POST submission-modules-id-submit / [Qase:2861] [BE18-63] Question không thuộc module — 404,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,07 POST submission-modules-id-submit / [Qase:2862] [BE18-64] Giáo viên — submit module — 403,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,07 POST submission-modules-id-submit / [Qase:2863] [BE18-65] Quiz content sai shape — 400,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,07 POST submission-modules-id-submit / [Qase:2864] [BE18-82] Không có token — submit module — 401,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,08 POST submissions-id-submit / [Qase:2844] [BE18-49] Học viên — nộp attempt của mình — 200,POST,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,08 POST submissions-id-submit / [Qase:2845] [BE18-50] Nộp lại submission đã SUBMITTED — 400,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,08 POST submissions-id-submit / [Qase:2846] [BE18-51] Submission không tồn tại — 404,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,08 POST submissions-id-submit / [Qase:2847] [BE18-52] Học viên — nộp submission người khác — 403,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,08 POST submissions-id-submit / [Qase:2848] [BE18-53] Giáo viên — nộp submission — 403,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,08 POST submissions-id-submit / [Qase:2849] [BE18-79] Không có token — nộp submission — 401,POST,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,08 POST submissions-id-submit / [Qase:2850] [BE18-80] Persistence — submit chuyển SUBMITTED — 200,POST,True,7,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,99 - Dọn dẹp dữ liệu (Cleanup) / 99.1 - Soft-delete assignments tạo bởi suite và xóa user tạm,GET,True,2,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-submission,QA19 CONTROL 13 CLEANUP,POST,True,4,True,True,True,1,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,QA19 CONTROL 14 SETUP,POST,True,4,True,False,True,1,2,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / 00 AUTO Login — teacherToken",POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / 00 AUTO Login — otherTeacherToken",POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / 00 AUTO Login — studentToken",POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / 00 AUTO Login — adminToken",POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / 00 Preflight — verify independent fixture IDs",GET,True,17,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / 00 Setup — author/own evaluation",POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / 00 Setup — second evaluation A",POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / 00 Setup — third evaluation A",POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / 00 Setup — evaluation in another class",POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / 00 Setup — verify fixture diversity",GET,True,18,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-01] Giáo viên phụ trách lớp — list evaluation học viên — 200",GET,True,18,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-02] Giáo viên — list dùng page/limit mặc định — 200",GET,True,17,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-03] Giáo viên — filter theo classId — 200",GET,True,20,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-04] Giáo viên — list sort createdAt giảm dần — 200",GET,True,20,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-05] Step 1 — page 1",GET,True,17,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-05] Giáo viên — trang 2 không lặp record — 200",GET,True,19,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-06] Học viên — list evaluation của mình — 200",GET,True,19,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-07] Học viên — list evaluation học viên khác — 403",GET,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-08] Quản trị viên — list evaluation — 200",GET,True,18,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-09] Không gửi token — list evaluation — 401",GET,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-10] Giáo viên — studentId không tồn tại — 404",GET,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-11] Giáo viên — page=0 — 400",GET,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-12] Giáo viên — limit=101 — 400",GET,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-13] Giáo viên — classId âm (query param) — 400",GET,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-14] Giáo viên — studentId abc (path param) — 400",GET,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-15] Giáo viên — studentId=-1 (path param) — 400",GET,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-16] Giáo viên — classId abc (query param) — 400",GET,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-17] Giáo viên — page abc (query param) — 400",GET,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-18] Giáo viên — limit=100 (boundary max hợp lệ) — 200",GET,True,17,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-19] Giáo viên — trang vượt tổng số record — 200",GET,True,17,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-20] Giáo viên — học viên chưa có evaluation nào — 200",GET,True,17,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-64] Giáo viên — filter classId không tồn tại trong DB — 404",GET,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-65] Giáo viên — limit=1 (boundary min hợp lệ) — 200",GET,True,17,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-69] Token sai định dạng — list evaluation — 401",GET,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-73] Giáo viên KHÔNG phụ trách lớp — list evaluation học viên — 200",GET,True,8,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-76] Token đã hết hạn — list evaluation — 401",GET,True,9,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-21] Giáo viên phụ trách — tạo evaluation — 201",POST,True,5,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-22] Giáo viên — tạo lặp cùng student/class — 201",POST,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-23] Học viên — tạo evaluation — 403",POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-24] Quản trị viên — tạo evaluation — 403",POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-25] Giáo viên không phụ trách lớp — tạo evaluation — 403",POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-26] Giáo viên — create student không phải thành viên lớp — 400",POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-27] Giáo viên — create content chỉ toàn khoảng trắng — 400",POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-28] Giáo viên — create thiếu classId — 400",POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-29] Giáo viên — create thiếu content — 400",POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-30] Giáo viên — create student không tồn tại — 404",POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-31] Giáo viên — create class không tồn tại — 404",POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-32] Giáo viên — create JSON sai cú pháp — 400",POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-33] Không gửi token — create evaluation — 401",POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-66] Giáo viên — create classId=0 trong body — 404",POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-70] Giáo viên — create content=null — 400",POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-71] Giáo viên — create body có field thừa — 201",POST,True,5,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-67] Giáo viên — xác minh content và field sau khi tạo — 200",GET,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-35] Giáo viên (tác giả) — xem detail evaluation — 200",GET,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-36] Học viên — xem detail evaluation của mình — 200",GET,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-37] Học viên — xem detail evaluation của người khác — 403",GET,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-38] Quản trị viên — xem detail evaluation — 200",GET,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-39] Không gửi token — xem detail — 401",GET,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-40] Giáo viên — detail evaluation không tồn tại — 404",GET,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-41] Giáo viên — evaluationId abc (path param) — 400",GET,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-42] Giáo viên — evaluationId=-1 (path param) — 404",GET,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-61] Giáo viên khác (không phải tác giả) — xem detail — 403",GET,True,4,True,True,True,0,4,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-43] Tác giả — update evaluation và xác minh persist — 200",PUT,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-43] Verify persisted update",GET,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-44] Giáo viên không phải tác giả — update — 403",PUT,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-44] Verify rejected PUT has no side effect",GET,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-45] Học viên — update evaluation của mình — 403",PUT,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-45] Verify rejected PUT has no side effect",GET,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-46] Quản trị viên — update evaluation — 403",PUT,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-46] Verify rejected PUT has no side effect",GET,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-47] Giáo viên — update body rỗng {} — 400",PUT,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-47] Verify rejected PUT has no side effect",GET,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-48] Giáo viên — update content chỉ toàn khoảng trắng — 400",PUT,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-48] Verify rejected PUT has no side effect",GET,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-49] Giáo viên — update JSON sai cú pháp — 400",PUT,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-49] Verify rejected PUT has no side effect",GET,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-50] Không gửi token — update evaluation — 401",PUT,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-50] Verify rejected PUT has no side effect",GET,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-51] Giáo viên — update evaluation không tồn tại — 404",PUT,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-52] Giáo viên — update evaluationId abc (path param) — 400",PUT,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-62] Giáo viên — update evaluationId=-1 (path param) — 404",PUT,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-72] Giáo viên — PUT body có classId thừa — 200",PUT,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-72] Verify classId unchanged",GET,True,18,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-53] Setup — create disposable record",POST,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-53] Tác giả — delete evaluation — 200",DELETE,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-54] Giáo viên — delete lần hai — 404",DELETE,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-68] Giáo viên — GET evaluation sau khi đã xóa — 404",GET,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-55] Giáo viên không phải tác giả — delete — 403",DELETE,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-55] Verify rejected DELETE preserved record",GET,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-56] Học viên — delete evaluation của mình — 403",DELETE,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-56] Verify rejected DELETE preserved record",GET,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-57] Quản trị viên — delete evaluation — 403",DELETE,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-57] Verify rejected DELETE preserved record",GET,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-58] Không gửi token — delete evaluation — 401",DELETE,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-58] Verify rejected DELETE preserved record",GET,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-59] Giáo viên — delete evaluation không tồn tại — 404",DELETE,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-60] Giáo viên — delete evaluationId abc (path param) — 400",DELETE,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [BE20-63] Giáo viên — delete evaluationId=-1 (path param) — 404",DELETE,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [ADD] page=-1",GET,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [ADD] limit=0",GET,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [ADD] limit=-1",GET,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [ADD] limit=abc",GET,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [ADD] classId=0 query",GET,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [ADD] studentId long overflow",GET,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [ADD] page int overflow",GET,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [ADD] POST empty content",POST,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [ADD] POST null classId",POST,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [ADD] POST blank tab newline",POST,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [ADD] PUT null content",PUT,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [ADD] PUT empty content",PUT,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [ADD] GET evaluationId long overflow",GET,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [ADD] PUT evaluationId long overflow",PUT,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [ADD] DELETE evaluationId long overflow",DELETE,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [ADD] POST malformedToken",POST,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [ADD] POST expiredToken",POST,True,8,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [ADD] GET malformedToken",GET,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [ADD] GET expiredToken",GET,True,8,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [ADD] PUT malformedToken",PUT,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [ADD] PUT expiredToken",PUT,True,8,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [ADD] DELETE malformedToken",DELETE,True,3,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [ADD] DELETE expiredToken",DELETE,True,8,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / [ADD] Verify all rejected writes preserved author record",GET,True,6,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / 99 Cleanup — delete only records created in this run",DELETE,True,4,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / 99 Verify cleanup restored baseline",GET,True,17,True,True,True,0,3,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / 99 AUTO Logout — teacherToken",POST,True,2,True,True,True,0,2,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / 99 AUTO Logout — otherTeacherToken",POST,True,2,True,True,True,0,2,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / 99 AUTO Logout — studentToken",POST,True,2,True,True,True,0,2,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,"Run — setup, 73 Qase cases, additional coverage, cleanup / 99 AUTO Logout — adminToken",POST,True,2,True,True,True,0,2,False,False,NEEDS_SEMANTIC_REVIEW
+student-evaluation,QA19 CONTROL 14 CLEANUP,POST,True,4,True,False,True,1,2,False,False,NEEDS_SEMANTIC_REVIEW

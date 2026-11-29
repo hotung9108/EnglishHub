@@ -1,0 +1,42 @@
+{
+  "reportReceipt": {
+    "run_id": 34,
+    "run_status": "complete",
+    "results_recorded": 3
+  },
+  "verification": "PENDING: create/report and explicit result/complete calls acknowledged; GET run still returns 3 Untested and in_progress. Do not claim Qase synchronization verified. Local screenshots and execution results are complete.",
+  "readback": {
+    "status": true,
+    "result": {
+      "id": 34,
+      "title": "Tái hiện 3 ca FAIL — 24/11/2026 — ảnh mới và đối chiếu lịch sử",
+      "status": 0,
+      "status_text": "in_progress",
+      "start_time": "2026-11-24T15:57:59+00:00",
+      "public": false,
+      "stats": {
+        "total": 3,
+        "statuses": {
+          "untested": 3
+        },
+        "untested": 3,
+        "passed": 0,
+        "failed": 0,
+        "blocked": 0,
+        "skipped": 0,
+        "retest": 0,
+        "in_progress": 0,
+        "invalid": 0
+      },
+      "time_spent": 0,
+      "elapsed_time": 0,
+      "user_id": 1,
+      "environment": {
+        "title": "Staging Cloud Stack",
+        "description": "Môi trường tiền sản phẩm trên Cloud Server (staging.hotung9108.me), phục vụ kiểm thử tích hợp, demo và nghiệm thu.",
+        "slug": "staging-cloud",
+        "host": "https://staging.hotung9108.me"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.classroom.presentation.rest.ClassControllerTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-11-22T10:45:18.603Z" hostname="TUS" time="0.121">
+  <properties/>
+  <testcase name="forwardsAnUpdateRequestAndReturnsTheSuccessMessage()" classname="com.english_hub.core.modules.classroom.presentation.rest.ClassControllerTest" time="0.096"/>
+  <testcase name="forwardsAnAddMemberRequestAndReturnsCreated()" classname="com.english_hub.core.modules.classroom.presentation.rest.ClassControllerTest" time="0.004"/>
+  <testcase name="mapsTheClassListAndPagination()" classname="com.english_hub.core.modules.classroom.presentation.rest.ClassControllerTest" time="0.006"/>
+  <testcase name="forwardsAScopedListRequestToTheService()" classname="com.english_hub.core.modules.classroom.presentation.rest.ClassControllerTest" time="0.002"/>
+  <testcase name="mapsATeacherIntoAClassDetail()" classname="com.english_hub.core.modules.classroom.presentation.rest.ClassControllerTest" time="0.004"/>
+  <testcase name="mapsRemoveMemberToTheSuccessMessage()" classname="com.english_hub.core.modules.classroom.presentation.rest.ClassControllerTest" time="0.001"/>
+  <testcase name="mapsDeleteToTheSuccessMessage()" classname="com.english_hub.core.modules.classroom.presentation.rest.ClassControllerTest" time="0.001"/>
+  <testcase name="mapsTheClassRosterWithoutPagination()" classname="com.english_hub.core.modules.classroom.presentation.rest.ClassControllerTest" time="0.003"/>
+  <testcase name="mapsNullTeacherInAClassDetail()" classname="com.english_hub.core.modules.classroom.presentation.rest.ClassControllerTest" time="0.0"/>
+  <testcase name="forwardsACreateRequestAndReturnsCreated()" classname="com.english_hub.core.modules.classroom.presentation.rest.ClassControllerTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

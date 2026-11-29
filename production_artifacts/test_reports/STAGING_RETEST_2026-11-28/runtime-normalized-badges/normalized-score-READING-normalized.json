@@ -1,0 +1,20 @@
+{
+  "skill": "READING",
+  "grade": {
+    "id": 1683,
+    "submissionModuleId": 1683,
+    "method": "TEACHER_MANUAL",
+    "status": "COMPLETED",
+    "aiFeedback": null,
+    "aiTranscript": null,
+    "finalScore": 10,
+    "finalFeedback": "QA normalized 10 of 20 = 5 of 10",
+    "maxScoreSnapshot": 20,
+    "reviewedBy": 6583,
+    "reviewedAt": "2026-11-28T16:28:12.103708Z",
+    "gradedAt": "2026-11-28T16:28:12.103708Z",
+    "aiInstructionSnapshot": null
+  },
+  "text": "Quay lại danh sách bài tập\n/\nSEL1795883263132899151-READING-7b4a063134\n/\nKết quả & Bài chữa chi tiết\nĐÃ CHẤM ĐIỂM\nLẦN NỘP 1\nSEL1795883263132899151-READING-7b4a063134\nNộp ngày: 28/11/2026\n•\nKỹ năng: READING\n5.0\n/ 10.0\n(Điểm thô: 10/20)\nLàm lại bài\nKỹ năng:\nReading\nBài làm & Chữa chi tiết\nDanh sách câu hỏi & Đối chiếu đáp án (1 câu)\nTất cả (1)\nCâu đúng (1)\nCâu sai (0)\nCâu 1: SRS question 1: type apple\nĐÚNG\nĐáp án của bạn: apple\nĐáp án chính xác: apple\nNhận xét của giáo viên\nQA normalized 10 of 20 = 5 of 10",
+  "teacherText": "Quay lại danh sách bài nộp\nTrước\n1 / 1\nTiếp\nSEL1795883263132899151-READING-7b4a063134\nSelenium student bccjbjfcdi\nĐã nộp bài (On-time)\nHV-6584\nThời gian nộp bài:\n23:28:10 28/11/2026\nĐúng thời hạn\nĐiểm giáo viên đã chấm\n10\n/ 20\nBài đọc & Kết quả làm bài\n1 câu hỏi\nBÀI ĐỌC (READING PASSAGE)\nSRS READING: describe daily practice in English.\nChi tiết câu hỏi & đáp án (1 câu)\nTất cả (1)\nĐúng (1)\nSai (0)\nCâu 1: SRS question 1: type apple\nĐÚNG\nHọc viên chọn: apple\nĐáp án đúng: apple\nĐiểm chấm chính thức\n/ 20\nGợi ý sửa lỗi theo đoạn\n0\nThêm chú thích\nChưa có gợi ý sửa lỗi từ AI\nAI chưa phát hiện lỗi cần chú thích hoặc bài làm chưa được phân tích bằng AI.\nFeedback / Nhận xét của Giáo viên\nHướng dẫn nhận xét\nChèn mẫu\nSoạn thảo\nXem trước (MD)\nQA normalized 10 of 20 = 5 of 10\nQuay lại\nLưu bản nháp nhận xét\nLưu & Gửi điểm cho học sinh"
+}

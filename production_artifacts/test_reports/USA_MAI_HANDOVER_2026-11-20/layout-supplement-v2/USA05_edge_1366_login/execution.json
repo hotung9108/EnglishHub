@@ -1,0 +1,61 @@
+{
+  "id": "USA05_edge_1366_login",
+  "parentId": "NFR_008",
+  "title": "Login desktop viewport recheck",
+  "requirement": "USA05",
+  "variant": {
+    "browser": "edge",
+    "width": 1366,
+    "height": 768,
+    "form": "login",
+    "skipInitialLogin": true
+  },
+  "startedAt": "2026-11-20T15:36:44.114Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:36:44.114Z",
+      "status": "PASSED",
+      "durationMs": 649
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:36:44.765Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Bố cục edge 1366x768: login, zoom 100%",
+      "at": "2026-11-20T15:36:44.765Z",
+      "status": "PASSED",
+      "durationMs": 952
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:36:45.956Z",
+      "status": "PASSED",
+      "durationMs": 76
+    }
+  ],
+  "screenshots": [
+    "USA05_edge_1366_login/001-login-form.png",
+    "USA05_edge_1366_login/002-step.png",
+    "USA05_edge_1366_login/003-final.png"
+  ],
+  "evidence": [
+    "USA05_edge_1366_login/actual-viewport.json",
+    "USA05_edge_1366_login/desktop-layout.json",
+    "USA05_edge_1366_login/browser-network-and-loading.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "PASSED",
+  "durationMs": 1920,
+  "finishedAt": "2026-11-20T15:36:46.034Z"
+}

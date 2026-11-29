@@ -1,0 +1,591 @@
+{
+  "skill": "SPEAKING",
+  "trigger": 202,
+  "backend": {
+    "id": 1662,
+    "submissionModuleId": 1662,
+    "method": "AUTO",
+    "status": "AI_GRADED",
+    "aiFeedback": "### Đánh giá Tổng quan Kỹ năng Nói (IELTS Speaking)\n\n#### Điểm mạnh:\n- Phát âm rõ ràng, tốc độ nói tự nhiên và trôi chảy.\n- Sử dụng từ vựng phù hợp với chủ đề học tập.\n- Cấu trúc câu đơn giản nhưng chính xác về ngữ pháp.\n\n#### Cần cải thiện:\n- Mặc dù bài nói rất tốt, bạn có thể nâng cao điểm số bằng cách sử dụng các từ nối (discourse markers) phức tạp hơn để tăng tính liên kết.\n- Cần chú ý nhấn trọng âm vào các từ đa âm tiết như 'interesting' để bài nói tự nhiên hơn.",
+    "aiTranscript": "{\"modelUsed\":\"gemini-3.1-flash-lite\",\"transcript\":[{\"end\":0.3,\"word\":\"Today\",\"start\":0.0,\"confidence\":0.99},{\"end\":0.4,\"word\":\"I\",\"start\":0.3,\"confidence\":0.99},{\"end\":0.6,\"word\":\"would\",\"start\":0.4,\"confidence\":0.99},{\"end\":0.8,\"word\":\"like\",\"start\":0.6,\"confidence\":0.99},{\"end\":0.9,\"word\":\"to\",\"start\":0.8,\"confidence\":0.99},{\"end\":1.2,\"word\":\"talk\",\"start\":0.9,\"confidence\":0.99},{\"end\":1.4,\"word\":\"about\",\"start\":1.2,\"confidence\":0.99},{\"end\":1.8,\"word\":\"learning\",\"start\":1.4,\"confidence\":0.99},{\"end\":2.2,\"word\":\"English.\",\"start\":1.8,\"confidence\":0.99},{\"end\":3.7,\"word\":\"Daily\",\"start\":3.3,\"confidence\":0.99},{\"end\":4.1,\"word\":\"practice\",\"start\":3.7,\"confidence\":0.99},{\"end\":4.4,\"word\":\"helps\",\"start\":4.1,\"confidence\":0.99},{\"end\":4.8,\"word\":\"students\",\"start\":4.4,\"confidence\":0.99},{\"end\":5.1,\"word\":\"build\",\"start\":4.8,\"confidence\":0.99},{\"end\":5.6,\"word\":\"confidence\",\"start\":5.1,\"confidence\":0.99},{\"end\":5.8,\"word\":\"and\",\"start\":5.6,\"confidence\":0.99},{\"end\":6.2,\"word\":\"improve\",\"start\":5.8,\"confidence\":0.99},{\"end\":7.0,\"word\":\"communication.\",\"start\":6.2,\"confidence\":0.99},{\"end\":8.3,\"word\":\"We\",\"start\":8.1,\"confidence\":0.99},{\"end\":8.5,\"word\":\"can\",\"start\":8.3,\"confidence\":0.99},{\"end\":8.8,\"word\":\"read\",\"start\":8.5,\"confidence\":0.99},{\"end\":9.2,\"word\":\"interesting\",\"start\":8.8,\"confidence\":0.99},{\"end\":9.6,\"word\":\"books\",\"start\":9.2,\"confidence\":0.99},{\"end\":9.8,\"word\":\"and\",\"start\":9.6,\"confidence\":0.99},{\"end\":10.2,\"word\":\"discuss\",\"start\":9.8,\"confidence\":0.99},{\"end\":10.4,\"word\":\"new\",\"start\":10.2,\"confidence\":0.99},{\"end\":10.8,\"word\":\"ideas\",\"start\":10.4,\"confidence\":0.99},{\"end\":11.0,\"word\":\"with\",\"start\":10.8,\"confidence\":0.99},{\"end\":11.2,\"word\":\"our\",\"start\":11.0,\"confidence\":0.99},{\"end\":11.7,\"word\":\"teachers.\",\"start\":11.2,\"confidence\":0.99}],\"providerUsed\":\"gemini\",\"criteriaScores\":{\"overallScore\":7.9,\"pronunciation\":8.0,\"lexicalResource\":7.5,\"fluencyAndCoherence\":8.0,\"grammaticalRangeAndAccuracy\":8.0},\"fluencyMetrics\":{\"pauseCount\":2,\"wordsPerMinute\":153.8,\"phonationTimeRatio\":0.81,\"totalDurationSeconds\":11.7}}",
+    "finalScore": null,
+    "finalFeedback": null,
+    "maxScoreSnapshot": 10,
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "gradedAt": null,
+    "aiInstructionSnapshot": null
+  },
+  "browserModule": {
+    "answers": [
+      {
+        "audioDownloadUrl": "[REDACTED]",
+        "audioMimeType": "audio/wav",
+        "audioStorageKey": "submissions/1588/module-1662/audio.wav",
+        "audioUploadStatus": "READY",
+        "content": null,
+        "docDownloadUrl": "[REDACTED]",
+        "docMimeType": null,
+        "docStorageKey": null,
+        "docUploadStatus": null,
+        "id": 1521,
+        "questionId": null
+      }
+    ],
+    "grading": {
+      "aiFeedback": "### Đánh giá Tổng quan Kỹ năng Nói (IELTS Speaking)\n\n#### Điểm mạnh:\n- Phát âm rõ ràng, tốc độ nói tự nhiên và trôi chảy.\n- Sử dụng từ vựng phù hợp với chủ đề học tập.\n- Cấu trúc câu đơn giản nhưng chính xác về ngữ pháp.\n\n#### Cần cải thiện:\n- Mặc dù bài nói rất tốt, bạn có thể nâng cao điểm số bằng cách sử dụng các từ nối (discourse markers) phức tạp hơn để tăng tính liên kết.\n- Cần chú ý nhấn trọng âm vào các từ đa âm tiết như 'interesting' để bài nói tự nhiên hơn.",
+      "finalFeedback": null,
+      "finalScore": null,
+      "id": 1662,
+      "maxScoreSnapshot": 10,
+      "method": "AUTO",
+      "status": "AI_GRADED"
+    },
+    "id": 1662,
+    "moduleId": 2251,
+    "questions": [],
+    "skill": "SPEAKING",
+    "status": "SUBMITTED",
+    "taskType": "RECORDING"
+  },
+  "before": "Quay lại danh sách bài tập\n/\nSEL1795882186154480c12-SPEAKING-bc5fd63ea5\n/\nKết quả & Bài chữa chi tiết\nĐang chờ chấm điểm (SUBMITTED)\nBài nộp của bạn đã được tiếp nhận thành công vào lúc 23:10:19 28/11/2026. Điểm số và bài chữa chi tiết từ AI và Giảng viên sẽ xuất hiện tại đây ngay khi hoàn tất.\nĐANG CHẤM\nLẦN NỘP 1\nSEL1795882186154480c12-SPEAKING-bc5fd63ea5\nNộp ngày: 28/11/2026\n•\nKỹ năng: SPEAKING\nLàm lại bài\nKỹ năng:\nSpeaking\nBài làm & Chữa chi tiết\nBài nói của bạn\nTải bản ghi âm\nTrình duyệt của bạn không hỗ trợ phát âm thanh.\nChưa có điểm sửa lỗi nào được ghi nhận từ AI hoặc giáo viên.\nNhận xét của giáo viên\nChưa có nhận xét từ giáo viên cho bài nộp này.",
+  "after": "Quay lại danh sách bài tập\n/\nSEL1795882186154480c12-SPEAKING-bc5fd63ea5\n/\nKết quả & Bài chữa chi tiết\nĐÃ CHẤM ĐIỂM\nLẦN NỘP 1\nSEL1795882186154480c12-SPEAKING-bc5fd63ea5\nNộp ngày: 28/11/2026\n•\nKỹ năng: SPEAKING\nLàm lại bài\nKỹ năng:\nSpeaking\nBài làm & Chữa chi tiết\nBài nói của bạn\nTải bản ghi âm\nTrình duyệt của bạn không hỗ trợ phát âm thanh.\nBản ghi lời nói (AI Transcript):\nToday I would like to talk about learning English. Daily practice helps students build confidence and improve communication. We can read interesting books and discuss new ideas with our teachers.\nChưa có điểm sửa lỗi nào được ghi nhận từ AI hoặc giáo viên.\nNhận xét của giáo viên\nChưa có nhận xét từ giáo viên cho bài nộp này.",
+  "urlUnchanged": true,
+  "network": [
+    {
+      "at": "2026-11-28T16:10:21.518Z",
+      "durationMs": 71,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1795882186154480c12-student-8e2d65649c@example.invalid",
+        "fullName": "Selenium student iecdgfgejc",
+        "id": 6524,
+        "role": "STUDENT",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-28T16:10:21.990Z",
+      "durationMs": 168,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "id": 727,
+            "name": "SEL1795882186154480c12-Main-a2da39",
+            "status": "ACTIVE",
+            "teacherId": 6523
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-28T16:10:22.212Z",
+      "durationMs": 222,
+      "method": "GET",
+      "path": "/api/v1/classes/727/assignments",
+      "query": "?page=1&limit=50&status=PUBLISHED",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-12-05T16:10:15.558Z",
+            "id": 2181,
+            "skills": [
+              "SPEAKING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL1795882186154480c12-SPEAKING-bc5fd63ea5"
+          },
+          {
+            "closeAt": "2026-12-05T16:09:55.299Z",
+            "id": 2180,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL1795882186154480c12-WRITING-9eeb07dfb7"
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 2
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-28T16:10:22.215Z",
+      "durationMs": 393,
+      "method": "GET",
+      "path": "/api/v1/submissions/1588",
+      "query": "",
+      "response": {
+        "assignmentId": 2181,
+        "attemptNumber": 1,
+        "createdAt": "2026-11-28T16:10:17.028245Z",
+        "id": 1588,
+        "modules": [
+          {
+            "grading": {
+              "aiFeedback": null,
+              "finalFeedback": null,
+              "finalScore": null,
+              "id": 1662,
+              "maxScoreSnapshot": 10,
+              "method": "TEACHER_MANUAL",
+              "status": "PENDING"
+            },
+            "id": 1662,
+            "moduleId": 2251,
+            "skill": "SPEAKING",
+            "status": "SUBMITTED",
+            "taskType": "RECORDING"
+          }
+        ],
+        "status": "SUBMITTED",
+        "studentId": 6524,
+        "submittedAt": "2026-11-28T16:10:19.568783Z"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-28T16:10:22.319Z",
+      "durationMs": 329,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?studentId=6524&page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "assignmentId": 2181,
+            "attemptNumber": 1,
+            "id": 1588,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": null,
+                  "maxScoreSnapshot": 10,
+                  "status": "PENDING"
+                },
+                "id": 1662,
+                "moduleId": 2251,
+                "skill": "SPEAKING",
+                "status": "SUBMITTED",
+                "taskType": "RECORDING"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 6524,
+            "submittedAt": "2026-11-28T16:10:19.568783Z"
+          },
+          {
+            "assignmentId": 2180,
+            "attemptNumber": 1,
+            "id": 1587,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": null,
+                  "maxScoreSnapshot": 10,
+                  "status": "AI_GRADED"
+                },
+                "id": 1661,
+                "moduleId": 2250,
+                "skill": "WRITING",
+                "status": "SUBMITTED",
+                "taskType": "ESSAY"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 6524,
+            "submittedAt": "2026-11-28T16:09:58.938508Z"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 2
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-28T16:10:22.503Z",
+      "durationMs": 289,
+      "method": "GET",
+      "path": "/api/v1/assignments/2181",
+      "query": "",
+      "response": {
+        "id": 2181,
+        "maxSubmissions": 2,
+        "modules": [
+          {
+            "id": 2251,
+            "skill": "SPEAKING"
+          }
+        ],
+        "status": "PUBLISHED",
+        "title": "SEL1795882186154480c12-SPEAKING-bc5fd63ea5"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-28T16:10:22.604Z",
+      "durationMs": 389,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?assignmentId=2181&studentId=6524&page=1&limit=10",
+      "response": {
+        "data": [
+          {
+            "assignmentId": 2181,
+            "attemptNumber": 1,
+            "id": 1588,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": null,
+                  "maxScoreSnapshot": 10,
+                  "status": "PENDING"
+                },
+                "id": 1662,
+                "moduleId": 2251,
+                "skill": "SPEAKING",
+                "status": "SUBMITTED",
+                "taskType": "RECORDING"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 6524,
+            "submittedAt": "2026-11-28T16:10:19.568783Z"
+          }
+        ],
+        "pagination": {
+          "limit": 10,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-28T16:10:23.079Z",
+      "durationMs": 475,
+      "method": "GET",
+      "path": "/api/v1/submission-modules/1662",
+      "query": "",
+      "response": {
+        "answers": [
+          {
+            "audioDownloadUrl": "[REDACTED]",
+            "audioMimeType": "audio/wav",
+            "audioStorageKey": "submissions/1588/module-1662/audio.wav",
+            "audioUploadStatus": "READY",
+            "content": null,
+            "docDownloadUrl": "[REDACTED]",
+            "docMimeType": null,
+            "docStorageKey": null,
+            "docUploadStatus": null,
+            "id": 1521,
+            "questionId": null
+          }
+        ],
+        "grading": {
+          "aiFeedback": null,
+          "finalFeedback": null,
+          "finalScore": null,
+          "id": 1662,
+          "maxScoreSnapshot": 10,
+          "method": "TEACHER_MANUAL",
+          "status": "PENDING"
+        },
+        "id": 1662,
+        "moduleId": 2251,
+        "questions": [],
+        "skill": "SPEAKING",
+        "status": "SUBMITTED",
+        "taskType": "RECORDING"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-28T16:10:23.087Z",
+      "durationMs": 483,
+      "method": "GET",
+      "path": "/api/v1/submission-modules/1662/grading",
+      "query": "",
+      "response": {
+        "finalScore": null,
+        "id": 1662,
+        "method": "TEACHER_MANUAL",
+        "status": "PENDING"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-28T16:10:23.513Z",
+      "durationMs": 427,
+      "method": "GET",
+      "path": "/api/v1/modules/2251/questions",
+      "query": "",
+      "response": {
+        "data": []
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-28T16:10:24.007Z",
+      "durationMs": 486,
+      "method": "GET",
+      "path": "/api/v1/gradings/1662",
+      "query": "",
+      "response": {
+        "aiFeedback": null,
+        "aiInstructionSnapshot": null,
+        "aiTranscript": null,
+        "finalFeedback": null,
+        "finalScore": null,
+        "gradedAt": null,
+        "id": 1662,
+        "maxScoreSnapshot": 10,
+        "method": "TEACHER_MANUAL",
+        "reviewedAt": null,
+        "reviewedBy": null,
+        "status": "PENDING",
+        "submissionModuleId": 1662
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-28T16:10:24.097Z",
+      "durationMs": 576,
+      "method": "GET",
+      "path": "/api/v1/answers/1521/annotations",
+      "query": "",
+      "response": {
+        "data": []
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-28T16:10:26.484Z",
+      "durationMs": 375,
+      "method": "GET",
+      "path": "/api/v1/submissions/1588",
+      "query": "",
+      "response": {
+        "assignmentId": 2181,
+        "attemptNumber": 1,
+        "createdAt": "2026-11-28T16:10:17.028245Z",
+        "id": 1588,
+        "modules": [
+          {
+            "grading": {
+              "aiFeedback": null,
+              "finalFeedback": null,
+              "finalScore": null,
+              "id": 1662,
+              "maxScoreSnapshot": 10,
+              "method": "TEACHER_MANUAL",
+              "status": "PENDING"
+            },
+            "id": 1662,
+            "moduleId": 2251,
+            "skill": "SPEAKING",
+            "status": "SUBMITTED",
+            "taskType": "RECORDING"
+          }
+        ],
+        "status": "SUBMITTED",
+        "studentId": 6524,
+        "submittedAt": "2026-11-28T16:10:19.568783Z"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-28T16:10:30.311Z",
+      "durationMs": 320,
+      "method": "GET",
+      "path": "/api/v1/submissions/1588",
+      "query": "",
+      "response": {
+        "assignmentId": 2181,
+        "attemptNumber": 1,
+        "createdAt": "2026-11-28T16:10:17.028245Z",
+        "id": 1588,
+        "modules": [
+          {
+            "grading": {
+              "aiFeedback": null,
+              "finalFeedback": null,
+              "finalScore": null,
+              "id": 1662,
+              "maxScoreSnapshot": 10,
+              "method": "TEACHER_MANUAL",
+              "status": "PENDING"
+            },
+            "id": 1662,
+            "moduleId": 2251,
+            "skill": "SPEAKING",
+            "status": "SUBMITTED",
+            "taskType": "RECORDING"
+          }
+        ],
+        "status": "SUBMITTED",
+        "studentId": 6524,
+        "submittedAt": "2026-11-28T16:10:19.568783Z"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-28T16:10:34.414Z",
+      "durationMs": 601,
+      "method": "GET",
+      "path": "/api/v1/submissions/1588",
+      "query": "",
+      "response": {
+        "assignmentId": 2181,
+        "attemptNumber": 1,
+        "createdAt": "2026-11-28T16:10:17.028245Z",
+        "id": 1588,
+        "modules": [
+          {
+            "grading": {
+              "aiFeedback": "### Đánh giá Tổng quan Kỹ năng Nói (IELTS Speaking)\n\n#### Điểm mạnh:\n- Phát âm rõ ràng, tốc độ nói tự nhiên và trôi chảy.\n- Sử dụng từ vựng phù hợp với chủ đề học tập.\n- Cấu trúc câu đơn giản nhưng chính xác về ngữ pháp.\n\n#### Cần cải thiện:\n- Mặc dù bài nói rất tốt, bạn có thể nâng cao điểm số bằng cách sử dụng các từ nối (discourse markers) phức tạp hơn để tăng tính liên kết.\n- Cần chú ý nhấn trọng âm vào các từ đa âm tiết như 'interesting' để bài nói tự nhiên hơn.",
+              "finalFeedback": null,
+              "finalScore": null,
+              "id": 1662,
+              "maxScoreSnapshot": 10,
+              "method": "AUTO",
+              "status": "AI_GRADED"
+            },
+            "id": 1662,
+            "moduleId": 2251,
+            "skill": "SPEAKING",
+            "status": "SUBMITTED",
+            "taskType": "RECORDING"
+          }
+        ],
+        "status": "SUBMITTED",
+        "studentId": 6524,
+        "submittedAt": "2026-11-28T16:10:19.568783Z"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-28T16:10:34.875Z",
+      "durationMs": 460,
+      "method": "GET",
+      "path": "/api/v1/submission-modules/1662/grading",
+      "query": "",
+      "response": {
+        "finalScore": null,
+        "id": 1662,
+        "method": "AUTO",
+        "status": "AI_GRADED"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-28T16:10:34.970Z",
+      "durationMs": 556,
+      "method": "GET",
+      "path": "/api/v1/submission-modules/1662",
+      "query": "",
+      "response": {
+        "answers": [
+          {
+            "audioDownloadUrl": "[REDACTED]",
+            "audioMimeType": "audio/wav",
+            "audioStorageKey": "submissions/1588/module-1662/audio.wav",
+            "audioUploadStatus": "READY",
+            "content": null,
+            "docDownloadUrl": "[REDACTED]",
+            "docMimeType": null,
+            "docStorageKey": null,
+            "docUploadStatus": null,
+            "id": 1521,
+            "questionId": null
+          }
+        ],
+        "grading": {
+          "aiFeedback": "### Đánh giá Tổng quan Kỹ năng Nói (IELTS Speaking)\n\n#### Điểm mạnh:\n- Phát âm rõ ràng, tốc độ nói tự nhiên và trôi chảy.\n- Sử dụng từ vựng phù hợp với chủ đề học tập.\n- Cấu trúc câu đơn giản nhưng chính xác về ngữ pháp.\n\n#### Cần cải thiện:\n- Mặc dù bài nói rất tốt, bạn có thể nâng cao điểm số bằng cách sử dụng các từ nối (discourse markers) phức tạp hơn để tăng tính liên kết.\n- Cần chú ý nhấn trọng âm vào các từ đa âm tiết như 'interesting' để bài nói tự nhiên hơn.",
+          "finalFeedback": null,
+          "finalScore": null,
+          "id": 1662,
+          "maxScoreSnapshot": 10,
+          "method": "AUTO",
+          "status": "AI_GRADED"
+        },
+        "id": 1662,
+        "moduleId": 2251,
+        "questions": [],
+        "skill": "SPEAKING",
+        "status": "SUBMITTED",
+        "taskType": "RECORDING"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-28T16:10:35.336Z",
+      "durationMs": 366,
+      "method": "GET",
+      "path": "/api/v1/modules/2251/questions",
+      "query": "",
+      "response": {
+        "data": []
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-28T16:10:35.794Z",
+      "durationMs": 455,
+      "method": "GET",
+      "path": "/api/v1/gradings/1662",
+      "query": "",
+      "response": {
+        "aiFeedback": "### Đánh giá Tổng quan Kỹ năng Nói (IELTS Speaking)\n\n#### Điểm mạnh:\n- Phát âm rõ ràng, tốc độ nói tự nhiên và trôi chảy.\n- Sử dụng từ vựng phù hợp với chủ đề học tập.\n- Cấu trúc câu đơn giản nhưng chính xác về ngữ pháp.\n\n#### Cần cải thiện:\n- Mặc dù bài nói rất tốt, bạn có thể nâng cao điểm số bằng cách sử dụng các từ nối (discourse markers) phức tạp hơn để tăng tính liên kết.\n- Cần chú ý nhấn trọng âm vào các từ đa âm tiết như 'interesting' để bài nói tự nhiên hơn.",
+        "aiInstructionSnapshot": null,
+        "aiTranscript": "{\"modelUsed\":\"gemini-3.1-flash-lite\",\"transcript\":[{\"end\":0.3,\"word\":\"Today\",\"start\":0.0,\"confidence\":0.99},{\"end\":0.4,\"word\":\"I\",\"start\":0.3,\"confidence\":0.99},{\"end\":0.6,\"word\":\"would\",\"start\":0.4,\"confidence\":0.99},{\"end\":0.8,\"word\":\"like\",\"start\":0.6,\"confidence\":0.99},{\"end\":0.9,\"word\":\"to\",\"start\":0.8,\"confidence\":0.99},{\"end\":1.2,\"word\":\"talk\",\"start\":0.9,\"confidence\":0.99},{\"end\":1.4,\"word\":\"about\",\"start\":1.2,\"confidence\":0.99},{\"end\":1.8,\"word\":\"learning\",\"start\":1.4,\"confidence\":0.99},{\"end\":2.2,\"word\":\"English.\",\"start\":1.8,\"confidence\":0.99},{\"end\":3.7,\"word\":\"Daily\",\"start\":3.3,\"confidence\":0.99},{\"end\":4.1,\"word\":\"practice\",\"start\":3.7,\"confidence\":0.99},{\"end\":4.4,\"word\":\"helps\",\"start\":4.1,\"confidence\":0.99},{\"end\":4.8,\"word\":\"students\",\"start\":4.4,\"confidence\":0.99},{\"end\":5.1,\"word\":\"build\",\"start\":4.8,\"confidence\":0.99},{\"end\":5.6,\"word\":\"confidence\",\"start\":5.1,\"confidence\":0.99},{\"end\":5.8,\"word\":\"and\",\"start\":5.6,\"confidence\":0.99},{\"end\":6.2,\"word\":\"improve\",\"start\":5.8,\"confidence\":0.99},{\"end\":7.0,\"word\":\"communication.\",\"start\":6.2,\"confidence\":0.99},{\"end\":8.3,\"word\":\"We\",\"start\":8.1,\"confidence\":0.99},{\"end\":8.5,\"word\":\"can\",\"start\":8.3,\"confidence\":0.99},{\"end\":8.8,\"word\":\"read\",\"start\":8.5,\"confidence\":0.99},{\"end\":9.2,\"word\":\"interesting\",\"start\":8.8,\"confidence\":0.99},{\"end\":9.6,\"word\":\"books\",\"start\":9.2,\"confidence\":0.99},{\"end\":9.8,\"word\":\"and\",\"start\":9.6,\"confidence\":0.99},{\"end\":10.2,\"word\":\"discuss\",\"start\":9.8,\"confidence\":0.99},{\"end\":10.4,\"word\":\"new\",\"start\":10.2,\"confidence\":0.99},{\"end\":10.8,\"word\":\"ideas\",\"start\":10.4,\"confidence\":0.99},{\"end\":11.0,\"word\":\"with\",\"start\":10.8,\"confidence\":0.99},{\"end\":11.2,\"word\":\"our\",\"start\":11.0,\"confidence\":0.99},{\"end\":11.7,\"word\":\"teachers.\",\"start\":11.2,\"confidence\":0.99}],\"providerUsed\":\"gemini\",\"criteriaScores\":{\"overallScore\":7.9,\"pronunciation\":8.0,\"lexicalResource\":7.5,\"fluencyAndCoherence\":8.0,\"grammaticalRangeAndAccuracy\":8.0},\"fluencyMetrics\":{\"pauseCount\":2,\"wordsPerMinute\":153.8,\"phonationTimeRatio\":0.81,\"totalDurationSeconds\":11.7}}",
+        "finalFeedback": null,
+        "finalScore": null,
+        "gradedAt": null,
+        "id": 1662,
+        "maxScoreSnapshot": 10,
+        "method": "AUTO",
+        "reviewedAt": null,
+        "reviewedBy": null,
+        "status": "AI_GRADED",
+        "submissionModuleId": 1662
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-28T16:10:35.989Z",
+      "durationMs": 650,
+      "method": "GET",
+      "path": "/api/v1/answers/1521/annotations",
+      "query": "",
+      "response": {
+        "data": []
+      },
+      "status": 200
+    }
+  ],
+  "toasts": [
+    "Đang tải nhận xét...",
+    "Đã có kết quả chấm điểm từ AI!"
+  ]
+}

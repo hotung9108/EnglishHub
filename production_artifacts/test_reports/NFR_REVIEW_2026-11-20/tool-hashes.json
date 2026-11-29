@@ -1,0 +1,12 @@
+﻿[
+    {
+        "Path":  "D:\\ki7\\prj1-archive\\nfr-tools-20261120\\bin\\ffmpeg.exe",
+        "Algorithm":  "SHA256",
+        "Hash":  "3256173F3F8BFFD7DF12227C68ADF68025EDB1832273A9530688A7BB1ED8EDEC"
+    },
+    {
+        "Path":  "D:\\ki7\\prj1-archive\\nfr-tools-20261120\\bin\\ffprobe.exe",
+        "Algorithm":  "SHA256",
+        "Hash":  "F28C4751E7367205267025AAF0FCFC921E34D9B7EDAA46BD9C8ABAF367FC9051"
+    }
+]

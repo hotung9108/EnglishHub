@@ -1,0 +1,45 @@
+{
+  "labels": [
+    {
+      "for": "assignment-title",
+      "tag": "INPUT",
+      "text": "Tiêu đề bài tập *"
+    },
+    {
+      "for": "assignment-class-select",
+      "tag": "SELECT",
+      "text": "Lớp học *"
+    },
+    {
+      "for": "active-module-title",
+      "tag": "INPUT",
+      "text": "PHẦN 1"
+    },
+    {
+      "for": "",
+      "tag": null,
+      "text": "CHỦ ĐỀ BÀI VIẾT *"
+    },
+    {
+      "for": "",
+      "tag": null,
+      "text": "Thời gian mở đề"
+    },
+    {
+      "for": "",
+      "tag": null,
+      "text": "Hạn chót nộp bài *"
+    },
+    {
+      "for": "",
+      "tag": null,
+      "text": "Số lần nộp tối đa"
+    }
+  ],
+  "title": {
+    "id": "assignment-title",
+    "labels": [
+      "Tiêu đề bài tập *"
+    ]
+  }
+}

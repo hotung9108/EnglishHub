@@ -1,0 +1,173 @@
+{
+  "controls": [
+    {
+      "disabled": null,
+      "href": "/admin/dashboard",
+      "label": null,
+      "text": "Admin",
+      "title": ""
+    },
+    {
+      "disabled": null,
+      "href": "/admin/classes",
+      "label": null,
+      "text": "Quản lý lớp học",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Danh sách học viên\n2",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Bài tập & Điểm số\n0",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Cài đặt lớp học",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Lưu thay đổi lớp học",
+      "title": ""
+    }
+  ],
+  "fields": [
+    {
+      "disabled": false,
+      "placeholder": "",
+      "readOnly": false,
+      "required": true,
+      "tag": "INPUT",
+      "type": "text",
+      "valid": true,
+      "validationMessage": "",
+      "value": "SEL179483527565247a9fa-Main-05adbb"
+    },
+    {
+      "disabled": false,
+      "placeholder": "",
+      "readOnly": false,
+      "required": false,
+      "tag": "INPUT",
+      "type": "text",
+      "valid": true,
+      "validationMessage": "",
+      "value": "B1"
+    },
+    {
+      "disabled": false,
+      "placeholder": "",
+      "readOnly": false,
+      "required": false,
+      "tag": "INPUT",
+      "type": "number",
+      "valid": true,
+      "validationMessage": "",
+      "value": "25"
+    },
+    {
+      "disabled": false,
+      "placeholder": "",
+      "readOnly": false,
+      "required": false,
+      "tag": "INPUT",
+      "type": "text",
+      "valid": true,
+      "validationMessage": "",
+      "value": ""
+    }
+  ],
+  "network": [
+    {
+      "at": "2026-11-16T13:21:35.028Z",
+      "durationMs": 112,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel179483527565247a9fa-uiadmin-ff5919ed95@example.invalid",
+        "fullName": "Selenium UiAdmin fffjbjedjf",
+        "id": 1398,
+        "role": "ADMIN",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:21:35.680Z",
+      "durationMs": 347,
+      "method": "GET",
+      "path": "/api/v1/classes/156/assignments",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:21:35.718Z",
+      "durationMs": 385,
+      "method": "GET",
+      "path": "/api/v1/classes/156/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student fiecgcaehc",
+            "memberId": 483,
+            "studentCode": null,
+            "studentId": 1384
+          },
+          {
+            "fullName": "Selenium other fcfbaaideb",
+            "memberId": 485,
+            "studentCode": null,
+            "studentId": 1388
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:21:35.730Z",
+      "durationMs": 397,
+      "method": "GET",
+      "path": "/api/v1/classes/156",
+      "query": "",
+      "response": {
+        "description": null,
+        "endDate": "2027-11-16",
+        "id": 156,
+        "level": "B1",
+        "memberCount": 2,
+        "name": "SEL179483527565247a9fa-Main-05adbb",
+        "startDate": "2026-11-09",
+        "status": "ACTIVE",
+        "teacher": {
+          "fullName": "Selenium teacher agfabbbhfj",
+          "id": 1382
+        }
+      },
+      "status": 200
+    }
+  ],
+  "text": "EnglishHub\nQuản trị viên\nTỔNG QUAN\nTổng quan\nQUẢN TRỊ HỆ THỐNG\nQuản lý tài khoản\nQuản lý Lớp học\nGiáo viên\nHọc viên\nKẾT QUẢ & TIẾN ĐỘ\nBáo cáo & Thống kê\nLịch Sử Chấm Điểm\nCài đặt hệ thống\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSF\nSelenium UiAdmin fffjbjedjf\nQuản trị viên\nAdmin\nQuản lý lớp học\nSEL179483527565247a9fa-Main-05adbb\nENG-156\nACTIVE\nSEL179483527565247a9fa-Main-05adbb\nGIÁO VIÊN PHỤ TRÁCH\nSelenium teacher agfabbbhfj\nLịch học tiêu chuẩn\nSĨ SỐ HIỆN TẠI\n2/25\n8% lấp đầy\n(23 chỗ trống)\nBÀI TẬP ĐÃ GIAO\n0\n0 đang mở\nDanh sách học viên\n2\nBài tập & Điểm số\n0\nCài đặt lớp học\nCài đặt lớp học\nTên lớp học\nTrình độ / Level\nSĩ số tối đa (Học viên)\nMô tả / Lịch học\nLưu thay đổi lớp học",
+  "url": "https://staging.hotung9108.me/admin/classes/156"
+}

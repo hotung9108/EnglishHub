@@ -1,0 +1,14 @@
+{
+  "actual": [
+    "/teacher/dashboard",
+    "/teacher/classes",
+    "/teacher/assignments",
+    "/teacher/progress"
+  ],
+  "planned": [
+    "/teacher/dashboard",
+    "/teacher/classes",
+    "/teacher/assignments",
+    "/teacher/progress"
+  ]
+}

@@ -1,0 +1,4854 @@
+{
+  "originalSuites": [
+    {
+      "suite": 8,
+      "group": "Auth",
+      "date": "2026-09-18",
+      "kind": "RECOVERED_ORIGINAL",
+      "report": "suite-08-auth/2026-09-18-original/report.html",
+      "originalAttachment": "https://trello.com/1/cards/6aaaa1b79c7314410ae4d6a6/attachments/6aad6e060d1cc9350e0552aa/download/EAM-%5BStaging%5D_Ki%E1%BB%83m_th%E1%BB%AD_Manual_API_Auth_-_L%E1%BA%A7n_1_.pdf",
+      "trelloCard": "https://trello.com/c/nNsE2m54",
+      "trelloCardId": "6aaaa1b79c7314410ae4d6a6",
+      "trelloCurrentName": "[QA-07] API Auth test case",
+      "originalSha256": "b8865ec7cf56fbd9bd73825555d91dc2550025bc71ba2c6bdf9ae426bd2828c4",
+      "matchesOldTsrManifest": true,
+      "matchedSourceName": "EAM-[Staging] Kiểm thử Manual API Auth - Lần 1_.pdf",
+      "localOriginal": "D:\\ki7\\prj1-archive\\suite-history-recovery-20261117\\originals\\6aad6e060d1cc9350e0552aa.pdf",
+      "displayTimeInReport": "Xem thời điểm trong bản PDF/Qase; không suy từ ngày sửa tệp.",
+      "assessmentCaseCountsFromTsr": {
+        "Passed": 31,
+        "Failed": 2,
+        "Skipped": 1
+      },
+      "supportCaseCountsFromTsr": {
+        "Passed": 1
+      },
+      "newmanSummaryFromOriginal": null,
+      "candidateLocalCommit": "36e05b47587dd5bd7e5b0e32dda7b0f539617dab",
+      "verifiedApplicationBuild": null,
+      "commitConfidence": "UNVERIFIED_LOCAL_HEAD_CANDIDATE",
+      "notes": "PDF ghi tên run Staging nhưng mô tả rõ chạy local localhost:8080. Tổng PDF 32 PASS gồm 1 bước Support; Assessment là 31 PASS, 2 FAIL, 1 SKIPPED.",
+      "trelloComments": [
+        {
+          "at": "2026-09-19T14:20:07.987Z",
+          "text": "Đã xong nhiệm vụ được giao",
+          "url": "https://trello.com/c/nNsE2m54#comment-6aae9a17ce56e84edc70feff"
+        },
+        {
+          "at": "2026-09-18T17:00:06.279Z",
+          "text": "[EAM-[Staging] Kiểm thử Manual API Auth - Lần 1_.pdf](https://trello.com/1/cards/6aaaa1b79c7314410ae4d6a6/attachments/6aad6e060d1cc9350e0552aa/download/EAM-%5BStaging%5D_Ki%E1%BB%83m_th%E1%BB%AD_Manual_API_Auth_-_L%E1%BA%A7n_1_.pdf \"‌\") báo cáo kiểm thử sau khi test",
+          "url": "https://trello.com/c/nNsE2m54#comment-6aad6e167ecc669ce9737e96"
+        },
+        {
+          "at": "2026-09-18T16:48:57.335Z",
+          "text": "[AUTH Testcase.pdf](https://trello.com/1/cards/6aaaa1b79c7314410ae4d6a6/attachments/6aad6b025174151792a48009/download/AUTH_Testcase.pdf \"‌\")",
+          "url": "https://trello.com/c/nNsE2m54#comment-6aad6b7991b85b33c2540f02"
+        }
+      ],
+      "issueLinks": [
+        {
+          "number": 20,
+          "url": "https://github.com/hotung9108/EnglishHub/issues/20",
+          "title": "[API Auth] Trả về mã lỗi 500 thay vì 415 khi gửi thiếu/sai header Content-Type",
+          "stateNowInSnapshot": "CLOSED",
+          "createdAt": "2026-09-18T13:11:38Z",
+          "closedAt": "2026-10-14T13:39:03Z",
+          "comments": [
+            {
+              "url": "https://github.com/hotung9108/EnglishHub/issues/20#issuecomment-6169697164",
+              "text": "Retest issue #20 trên staging ngày 12/10/2026: **PASS**.\n\n- Đăng nhập khi thiếu header Content-Type → HTTP 415.\n- Đăng nhập với Content-Type: text/plain → HTTP 415.\n- Không còn trả HTTP 500 ở hai trường hợp trên.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438084/BANG-CHUNG.html)"
+            }
+          ]
+        },
+        {
+          "number": 21,
+          "url": "https://github.com/hotung9108/EnglishHub/issues/21",
+          "title": "[API Auth] Endpoint /api/v1/auth/logout chấp nhận Access Token đã hết hạn (Trả về 200 OK thay vì 401)",
+          "stateNowInSnapshot": "CLOSED",
+          "createdAt": "2026-09-18T15:07:24Z",
+          "closedAt": "2026-10-11T14:09:16Z",
+          "comments": []
+        }
+      ],
+      "exportSource": "TSR_case_results.csv (recovered 08/10); not independently claiming same execution as HTML"
+    },
+    {
+      "suite": 9,
+      "group": "User",
+      "date": "2026-09-21",
+      "kind": "RECOVERED_ORIGINAL",
+      "report": "suite-09-users/2026-09-21-original/report.html",
+      "originalAttachment": "https://trello.com/1/cards/6aafffe4338592de97224f25/attachments/6ab160f3ff5a29d31d327c72/download/EAM-%5BStaging%5D_Ki%E1%BB%83m_th%E1%BB%AD_Manual_API_User_-_L%E1%BA%A7n_1_.pdf",
+      "trelloCard": "https://trello.com/c/dkxgn6sX",
+      "trelloCardId": "6aafffe4338592de97224f25",
+      "trelloCurrentName": "[QA-09] Báo cáo test case cho API User",
+      "originalSha256": "d43422c3eb24e0fb1a8e0b41421205d0ad4a183eeeb4937ed19d14f727d13eab",
+      "matchesOldTsrManifest": true,
+      "matchedSourceName": "EAM-[Staging] Kiểm thử Manual API User - Lần 1_.pdf",
+      "localOriginal": "D:\\ki7\\prj1-archive\\suite-history-recovery-20261117\\originals\\6ab160f3ff5a29d31d327c72.pdf",
+      "displayTimeInReport": "Xem thời điểm trong bản PDF/Qase; không suy từ ngày sửa tệp.",
+      "assessmentCaseCountsFromTsr": {
+        "Passed": 28,
+        "Failed": 3,
+        "Blocked": 4
+      },
+      "supportCaseCountsFromTsr": {},
+      "newmanSummaryFromOriginal": null,
+      "candidateLocalCommit": "cfc8d3f0d27bbb8c863b20d854cbfb2143a1a501",
+      "verifiedApplicationBuild": null,
+      "commitConfidence": "UNVERIFIED_LOCAL_HEAD_CANDIDATE",
+      "notes": "PDF tổng hợp User: 28 PASS, 3 FAIL, 4 BLOCKED. Có link Qase run 5 trong bình luận Trello.",
+      "trelloComments": [
+        {
+          "at": "2026-09-22T00:11:42.388Z",
+          "text": "Đã hoàn thành nhiệm vụ",
+          "url": "https://trello.com/c/dkxgn6sX#comment-6ab1c7be4ec4dcd1b6d0fe5b"
+        },
+        {
+          "at": "2026-09-21T16:54:13.404Z",
+          "text": "đã [Kiểm thử Manual API User - Lần 1.](https://app.qase.io/run/EAM/dashboard/5 \"‌\")",
+          "url": "https://trello.com/c/dkxgn6sX#comment-6ab16135ab09a5d7e9c0538d"
+        }
+      ],
+      "issueLinks": [
+        {
+          "number": 34,
+          "url": "https://github.com/hotung9108/EnglishHub/issues/34",
+          "title": "[API USER] Lỗi 500 Internal Server Error khi cập nhật họ tên (UAPI-05)",
+          "stateNowInSnapshot": "CLOSED",
+          "createdAt": "2026-09-21T15:10:53Z",
+          "closedAt": "2026-10-14T13:39:42Z",
+          "comments": [
+            {
+              "url": "https://github.com/hotung9108/EnglishHub/issues/34#issuecomment-6169711500",
+              "text": "Retest issue #34 trên staging ngày 10/10/2026: **PASS**.\n\n- Case UAPI-05 / EAM-665: cập nhật họ tên của chính mình → HTTP 200, case PASS.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438101/BANG-CHUNG.html)\n"
+            }
+          ]
+        },
+        {
+          "number": 37,
+          "url": "https://github.com/hotung9108/EnglishHub/issues/37",
+          "title": "[API USER] Lỗi 500 Internal Server Error khi đổi mật khẩu (UAPI-12)",
+          "stateNowInSnapshot": "CLOSED",
+          "createdAt": "2026-09-21T15:31:30Z",
+          "closedAt": "2026-10-14T13:40:16Z",
+          "comments": [
+            {
+              "url": "https://github.com/hotung9108/EnglishHub/issues/37#issuecomment-6169724012",
+              "text": "Retest issue #37 trên staging ngày 10/10/2026: **PASS**.\n\n- Case UAPI-12 / EAM-672: đổi mật khẩu hợp lệ → HTTP 200, case PASS.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438140/BANG-CHUNG.html)"
+            }
+          ]
+        },
+        {
+          "number": 38,
+          "url": "https://github.com/hotung9108/EnglishHub/issues/38",
+          "title": "[API USER] Lỗi 500 Internal Server Error khi gọi `PUT /api/v1/admin/users/{id}` (EAM-688)",
+          "stateNowInSnapshot": "CLOSED",
+          "createdAt": "2026-09-21T16:31:05Z",
+          "closedAt": "2026-10-14T13:40:48Z",
+          "comments": [
+            {
+              "url": "https://github.com/hotung9108/EnglishHub/issues/38#issuecomment-6169735564",
+              "text": "Retest issue #38 trên staging ngày 10/10/2026: **PASS**.\n\n- Case UAPI-28 / EAM-688: Admin cập nhật thông tin học viên → HTTP 200, case PASS.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438177/BANG-CHUNG.html)"
+            }
+          ]
+        }
+      ],
+      "exportSource": "TSR_case_results.csv (recovered 08/10); not independently claiming same execution as HTML"
+    },
+    {
+      "suite": 10,
+      "group": "User Profile",
+      "date": "2026-09-24",
+      "kind": "RECOVERED_ORIGINAL",
+      "report": "suite-10-profiles/2026-09-24-original/report.html",
+      "originalAttachment": "https://trello.com/1/cards/6ab3fe713fcde4134d0d1a7e/attachments/6ab53bb2a0cd40e016ede5de/download/newman_htmlextra-2026-09-24-14-36-11-084-0.html",
+      "trelloCard": "https://trello.com/c/zVR5uuHY",
+      "trelloCardId": "6ab3fe713fcde4134d0d1a7e",
+      "trelloCurrentName": "[QA-12] API User Profile chạy test case",
+      "originalSha256": "fee129b5fdde9da3ef8766281823150ba423a7eb161b7e04811e179d14195e52",
+      "matchesOldTsrManifest": true,
+      "matchedSourceName": "API User Profile chạy test case.html",
+      "localOriginal": "D:\\ki7\\prj1-archive\\suite-history-recovery-20261117\\originals\\6ab53bb2a0cd40e016ede5de.html",
+      "displayTimeInReport": "Thursday, 24 September 2026 21:36:11",
+      "assessmentCaseCountsFromTsr": {
+        "Passed": 41
+      },
+      "supportCaseCountsFromTsr": {},
+      "newmanSummaryFromOriginal": {
+        "Requests": {
+          "total": 96,
+          "failed": 0
+        },
+        "Prerequest Scripts": {
+          "total": 31,
+          "failed": 0
+        },
+        "Test Scripts": {
+          "total": 41,
+          "failed": 0
+        },
+        "Assertions": {
+          "total": 87,
+          "failed": 0
+        },
+        "Skipped Tests": {
+          "total": 2,
+          "failed": null
+        }
+      },
+      "candidateLocalCommit": "c66ebe2f82e4a09d2d50bdede0b12186f07efb0a",
+      "verifiedApplicationBuild": null,
+      "commitConfidence": "UNVERIFIED_LOCAL_HEAD_CANDIDATE",
+      "notes": "HTML Newman ghi 0 assertion FAIL và 2 assertion SKIPPED; bản export Qase/TSR ghi 41 ca PASS. Chưa chứng minh cùng lần thử, không sửa số để ép khớp.",
+      "trelloComments": [
+        {
+          "at": "2026-09-25T16:50:31.377Z",
+          "text": "Đã hoàn thành nhiệm vụ",
+          "url": "https://trello.com/c/zVR5uuHY#comment-6ab6a657851b2fca1ce66bf4"
+        },
+        {
+          "at": "2026-09-24T15:03:41.437Z",
+          "text": "[newman_htmlextra-2026-09-24-14-36-11-084-0.html](https://trello.com/1/cards/6ab3fe713fcde4134d0d1a7e/attachments/6ab53bb2a0cd40e016ede5de/download/newman_htmlextra-2026-09-24-14-36-11-084-0.html \"‌\") báo cáo test run User Profile",
+          "url": "https://trello.com/c/zVR5uuHY#comment-6ab53bcd28db14b9cfeb684f"
+        }
+      ],
+      "issueLinks": [],
+      "exportSource": "TSR_case_results.csv (recovered 08/10); not independently claiming same execution as HTML"
+    },
+    {
+      "suite": 11,
+      "group": "Classes",
+      "date": "2026-09-26",
+      "kind": "RECOVERED_ORIGINAL",
+      "report": "suite-11-classes/2026-09-26-original/report.html",
+      "originalAttachment": "https://trello.com/1/cards/6aaaa21332a2beb17423cd7c/attachments/6ab7f587e5d5621100443968/download/Bao_Cao_Classes_API.html",
+      "trelloCard": "https://trello.com/c/KPTFiWfx",
+      "trelloCardId": "6aaaa21332a2beb17423cd7c",
+      "trelloCurrentName": "[QA-11] API Classes test case",
+      "originalSha256": "572e5b1468af0d3d0ed070f28f7e7d251d73e859bf401d7a4ee1c8877c01db19",
+      "matchesOldTsrManifest": true,
+      "matchedSourceName": "Bao_Cao_Classes_API.html",
+      "localOriginal": "D:\\ki7\\prj1-archive\\suite-history-recovery-20261117\\originals\\6ab7f587e5d5621100443968.html",
+      "displayTimeInReport": "Saturday, 26 September 2026 21:40:41",
+      "assessmentCaseCountsFromTsr": {
+        "Failed": 11,
+        "Passed": 49
+      },
+      "supportCaseCountsFromTsr": {
+        "Passed": 8
+      },
+      "newmanSummaryFromOriginal": {
+        "Requests": {
+          "total": 135,
+          "failed": 0
+        },
+        "Prerequest Scripts": {
+          "total": 68,
+          "failed": 0
+        },
+        "Test Scripts": {
+          "total": 68,
+          "failed": 0
+        },
+        "Assertions": {
+          "total": 68,
+          "failed": 11
+        },
+        "Skipped Tests": {
+          "total": 0,
+          "failed": null
+        }
+      },
+      "candidateLocalCommit": "c66ebe2f82e4a09d2d50bdede0b12186f07efb0a",
+      "verifiedApplicationBuild": null,
+      "commitConfidence": "UNVERIFIED_LOCAL_HEAD_CANDIDATE",
+      "notes": "HTML gốc có 11 assertion FAIL; export có 11 ca FAIL. Gồm quy tắc tên trùng cần xác nhận (#71), chưa mặc nhiên là 11 bug hợp lệ.",
+      "trelloComments": [
+        {
+          "at": "2026-09-26T16:40:49.750Z",
+          "text": "[Bao\\_Cao\\_Classes_API.html](https://trello.com/1/cards/6aaaa21332a2beb17423cd7c/attachments/6ab7f587e5d5621100443968/download/Bao_Cao_Classes_API.html \"‌\") báo cáo test run SIUTE 11: Classes API",
+          "url": "https://trello.com/c/KPTFiWfx#comment-6ab7f591a442a31faa5f8186"
+        },
+        {
+          "at": "2026-09-26T16:39:41.717Z",
+          "text": "[Suite11\\_Classes API\\_v2.pdf](https://trello.com/1/cards/6aaaa21332a2beb17423cd7c/attachments/6ab7f53b60e4b66c1910eaf2/download/Suite11_Classes_API_v2.pdf \"‌\") cập nhập 1 số tets case SIUTE 11: Classes API",
+          "url": "https://trello.com/c/KPTFiWfx#comment-6ab7f54dd2cd40ca79a49270"
+        },
+        {
+          "at": "2026-09-25T02:39:53.166Z",
+          "text": "Đã hoàn thành nhiệm vụ",
+          "url": "https://trello.com/c/KPTFiWfx#comment-6ab5def9c712f71e355748d1"
+        },
+        {
+          "at": "2026-09-24T15:20:46.516Z",
+          "text": "[Suite11_Classes API.pdf](https://trello.com/1/cards/6aaaa21332a2beb17423cd7c/attachments/6ab53fbd8ac8036f54551c08/download/Suite11_Classes_API.pdf \"‌\") test case Classes API",
+          "url": "https://trello.com/c/KPTFiWfx#comment-6ab53fce9bb437664c506fa0"
+        }
+      ],
+      "issueLinks": [
+        {
+          "number": 62,
+          "url": "https://github.com/hotung9108/EnglishHub/issues/62",
+          "title": "[API CLASSE]: EAM-1303 - Sai HTTP Status Code khi giáo viên xóa lớp (Expect 403, Get 409)",
+          "stateNowInSnapshot": "CLOSED",
+          "createdAt": "2026-09-26T14:51:41Z",
+          "closedAt": "2026-10-14T13:41:14Z",
+          "comments": [
+            {
+              "url": "https://github.com/hotung9108/EnglishHub/issues/62#issuecomment-6169744570",
+              "text": "Retest issue #62 trên staging ngày 13/10/2026: **PASS**.\n\n- Giáo viên xóa lớp đang có thành viên → HTTP 403, đúng kỳ vọng.\n- Kiểm tra lại: lớp vẫn tồn tại.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438198/BANG-CHUNG.html)"
+            }
+          ]
+        },
+        {
+          "number": 63,
+          "url": "https://github.com/hotung9108/EnglishHub/issues/63",
+          "title": "[Bug API] EAM-1306: Sai phân quyền, học viên ngoài lớp vẫn xem được danh sách thành viên (Expect 403, Got 200)",
+          "stateNowInSnapshot": "CLOSED",
+          "createdAt": "2026-09-26T14:53:46Z",
+          "closedAt": "2026-10-14T13:41:52Z",
+          "comments": [
+            {
+              "url": "https://github.com/hotung9108/EnglishHub/issues/63#issuecomment-6169757742",
+              "text": "Retest issue #63 trên staging ngày 13/10/2026: **PASS**.\n\n- Học viên không thuộc lớp đọc danh sách thành viên → HTTP 403, đúng kỳ vọng.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438223/BANG-CHUNG.html)\n"
+            }
+          ]
+        },
+        {
+          "number": 64,
+          "url": "https://github.com/hotung9108/EnglishHub/issues/64",
+          "title": "[Bug API] EAM-1313: Sai phân quyền, giáo viên thêm được thành viên vào lớp (Expect 403, Got 201)",
+          "stateNowInSnapshot": "CLOSED",
+          "createdAt": "2026-09-26T14:58:46Z",
+          "closedAt": "2026-10-14T13:42:22Z",
+          "comments": [
+            {
+              "url": "https://github.com/hotung9108/EnglishHub/issues/64#issuecomment-6169767944",
+              "text": "Retest issue #64 trên staging ngày 13/10/2026: **PASS**.\n\n- Giáo viên thêm học viên vào lớp → HTTP 403, đúng kỳ vọng.\n- Kiểm tra lại: thành viên không được thêm vào lớp.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438248/BANG-CHUNG.html)"
+            }
+          ]
+        },
+        {
+          "number": 65,
+          "url": "https://github.com/hotung9108/EnglishHub/issues/65",
+          "title": "[Bug API] EAM-1316: Xóa thành viên không thuộc lớp trả về 200 thay vì 404 (Expect 404, Got 200)",
+          "stateNowInSnapshot": "CLOSED",
+          "createdAt": "2026-09-26T15:01:01Z",
+          "closedAt": "2026-10-14T13:42:49Z",
+          "comments": [
+            {
+              "url": "https://github.com/hotung9108/EnglishHub/issues/65#issuecomment-6169776704",
+              "text": "Retest issue #65 trên staging ngày 13/10/2026: **PASS**.\n\n- Admin xóa thành viên bằng đường dẫn của một lớp khác → HTTP 404, đúng kỳ vọng.\n- Kiểm tra lại: thành viên ở lớp gốc vẫn còn.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438265/BANG-CHUNG.html)"
+            }
+          ]
+        },
+        {
+          "number": 66,
+          "url": "https://github.com/hotung9108/EnglishHub/issues/66",
+          "title": "[Bug API] EAM-1318: Sai phân quyền, giáo viên xóa được thành viên khỏi lớp (Expect 403, Got 200)",
+          "stateNowInSnapshot": "CLOSED",
+          "createdAt": "2026-09-26T15:03:00Z",
+          "closedAt": "2026-10-14T13:43:14Z",
+          "comments": [
+            {
+              "url": "https://github.com/hotung9108/EnglishHub/issues/66#issuecomment-6169785001",
+              "text": "Retest issue #66 trên staging ngày 13/10/2026: **PASS**.\n\n- Giáo viên xóa thành viên khỏi lớp → HTTP 403, đúng kỳ vọng.\n- Kiểm tra lại: thành viên vẫn còn trong lớp.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438292/BANG-CHUNG.html)"
+            }
+          ]
+        },
+        {
+          "number": 67,
+          "url": "https://github.com/hotung9108/EnglishHub/issues/67",
+          "title": "[Bug API] EAM-1278: Sai phân quyền, học viên ngoài lớp xem được chi tiết lớp (Expect 403/404, Got 200)",
+          "stateNowInSnapshot": "CLOSED",
+          "createdAt": "2026-09-26T15:06:22Z",
+          "closedAt": "2026-10-14T13:43:53Z",
+          "comments": [
+            {
+              "url": "https://github.com/hotung9108/EnglishHub/issues/67#issuecomment-6169798486",
+              "text": "Retest issue #67 trên staging ngày 13/10/2026: **PASS**.\n\n- Học viên không thuộc lớp đọc chi tiết lớp → HTTP 403, đáp ứng kỳ vọng 403/404.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438321/BANG-CHUNG.html)"
+            }
+          ]
+        },
+        {
+          "number": 68,
+          "url": "https://github.com/hotung9108/EnglishHub/issues/68",
+          "title": "[Bug API] EAM-1284: Thiếu validate độ dài tên lớp, cho phép tạo lớp 151 ký tự (Expect 400, Got 201)",
+          "stateNowInSnapshot": "CLOSED",
+          "createdAt": "2026-09-26T15:14:21Z",
+          "closedAt": "2026-10-14T13:44:24Z",
+          "comments": [
+            {
+              "url": "https://github.com/hotung9108/EnglishHub/issues/68#issuecomment-6169808300",
+              "text": "Retest issue #68 trên staging ngày 13/10/2026: **PASS**.\n\n- Admin tạo lớp với tên dài 151 ký tự → HTTP 400, đúng kỳ vọng.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438337/BANG-CHUNG.html)"
+            }
+          ]
+        },
+        {
+          "number": 69,
+          "url": "https://github.com/hotung9108/EnglishHub/issues/69",
+          "title": "[Bug API] EAM-1287: Sai phân quyền, giáo viên tạo được lớp học (Expect 403, Got 201)",
+          "stateNowInSnapshot": "CLOSED",
+          "createdAt": "2026-09-26T15:16:08Z",
+          "closedAt": "2026-10-14T13:44:53Z",
+          "comments": [
+            {
+              "url": "https://github.com/hotung9108/EnglishHub/issues/69#issuecomment-6169817882",
+              "text": "Retest issue #69 trên staging ngày 13/10/2026: **PASS**.\n\n- Giáo viên tạo lớp với payload hợp lệ → HTTP 403, đúng kỳ vọng.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438363/BANG-CHUNG.html)"
+            }
+          ]
+        },
+        {
+          "number": 70,
+          "url": "https://github.com/hotung9108/EnglishHub/issues/70",
+          "title": "[Bug API] EAM-1288: Sai phân quyền, học viên tạo được lớp học (Expect 403, Got 201)",
+          "stateNowInSnapshot": "CLOSED",
+          "createdAt": "2026-09-26T15:17:19Z",
+          "closedAt": "2026-10-14T13:45:20Z",
+          "comments": [
+            {
+              "url": "https://github.com/hotung9108/EnglishHub/issues/70#issuecomment-6169826578",
+              "text": "Retest issue #70 trên staging ngày 13/10/2026: **PASS**.\n\n- Học viên tạo lớp với payload hợp lệ → HTTP 403, đúng kỳ vọng.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438389/BANG-CHUNG.html)"
+            }
+          ]
+        },
+        {
+          "number": 71,
+          "url": "https://github.com/hotung9108/EnglishHub/issues/71",
+          "title": "[Bug API] EAM-1286: Thiếu validate tên lớp trùng lặp, cho phép tạo lớp mới (Expect 400, Got 201)",
+          "stateNowInSnapshot": "CLOSED",
+          "createdAt": "2026-09-26T15:18:44Z",
+          "closedAt": "2026-10-14T13:45:56Z",
+          "comments": [
+            {
+              "url": "https://github.com/hotung9108/EnglishHub/issues/71#issuecomment-6169838688",
+              "text": "Retest issue #71 trên staging ngày 13/10/2026: **PASS**.\n\n- Admin tạo lớp trùng tên với lớp QA đã tồn tại → HTTP 400, đúng kỳ vọng.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438421/BANG-CHUNG.html)"
+            }
+          ]
+        },
+        {
+          "number": 72,
+          "url": "https://github.com/hotung9108/EnglishHub/issues/72",
+          "title": "[Bug API] EAM-1297: Sai phân quyền, giáo viên cập nhật được thông tin lớp học (Expect 403, Got 200)",
+          "stateNowInSnapshot": "CLOSED",
+          "createdAt": "2026-09-26T15:20:22Z",
+          "closedAt": "2026-10-14T13:46:22Z",
+          "comments": [
+            {
+              "url": "https://github.com/hotung9108/EnglishHub/issues/72#issuecomment-6169847373",
+              "text": "Retest issue #72 trên staging ngày 13/10/2026: **PASS**.\n\n- Giáo viên sửa thông tin lớp → HTTP 403, đúng kỳ vọng.\n- Kiểm tra lại: description của lớp không thay đổi.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438436/BANG-CHUNG.html)"
+            }
+          ]
+        }
+      ],
+      "exportSource": "TSR_case_results.csv (recovered 08/10); not independently claiming same execution as HTML"
+    },
+    {
+      "suite": 12,
+      "group": "Assignments",
+      "date": "2026-09-27",
+      "kind": "RECOVERED_ORIGINAL",
+      "report": "suite-12-assignments/2026-09-27-original/report.html",
+      "originalAttachment": "https://trello.com/1/cards/6ab6a9cea22e650799f147d0/attachments/6ab93e2d2379fa20ef47100f/download/BE15-Assignments-Report.html",
+      "trelloCard": "https://trello.com/c/DagILfwY",
+      "trelloCardId": "6ab6a9cea22e650799f147d0",
+      "trelloCurrentName": "[QA-14] API Assignments chạy test case",
+      "originalSha256": "0e63c93c39d35f669c80408c4acb1878c5c6d46c3afdd05cb634c40e44468bc1",
+      "matchesOldTsrManifest": true,
+      "matchedSourceName": "BE15-Assignments-Report API Assignments chạy test case.html",
+      "localOriginal": "D:\\ki7\\prj1-archive\\suite-history-recovery-20261117\\originals\\6ab93e2d2379fa20ef47100f.html",
+      "displayTimeInReport": "Sunday, 27 September 2026 23:01:57",
+      "assessmentCaseCountsFromTsr": {
+        "Passed": 75,
+        "Failed": 1
+      },
+      "supportCaseCountsFromTsr": {
+        "Passed": 16
+      },
+      "newmanSummaryFromOriginal": {
+        "Requests": {
+          "total": 190,
+          "failed": 0
+        },
+        "Prerequest Scripts": {
+          "total": 92,
+          "failed": 0
+        },
+        "Test Scripts": {
+          "total": 92,
+          "failed": 0
+        },
+        "Assertions": {
+          "total": 105,
+          "failed": 1
+        },
+        "Skipped Tests": {
+          "total": 0,
+          "failed": null
+        }
+      },
+      "candidateLocalCommit": "230a50b9be71165794c5020455e037761311cd16",
+      "verifiedApplicationBuild": null,
+      "commitConfidence": "UNVERIFIED_LOCAL_HEAD_CANDIDATE",
+      "notes": "HTML gốc 1 assertion FAIL ở Qase #1541. Phản hồi thiếu maxSubmissions; không đủ cơ sở gọi là DB không lưu. Có 16 bước Support ngoài 76 ca Assessment.",
+      "trelloComments": [
+        {
+          "at": "2026-09-27T16:54:58.080Z",
+          "text": "Đã hoàn thành nhiệm vụ",
+          "url": "https://trello.com/c/DagILfwY#comment-6ab94a620c951d1351e66beb"
+        },
+        {
+          "at": "2026-09-27T16:03:06.405Z",
+          "text": "[BE15-Assignments-Report.html](https://trello.com/1/cards/6ab6a9cea22e650799f147d0/attachments/6ab93e2d2379fa20ef47100f/download/BE15-Assignments-Report.html \"‌\") báo cáo test run api Assignments",
+          "url": "https://trello.com/c/DagILfwY#comment-6ab93e3abf72824cd8e56325"
+        }
+      ],
+      "issueLinks": [
+        {
+          "number": 76,
+          "url": "https://github.com/hotung9108/EnglishHub/issues/76",
+          "title": "Endpoint GET /assignments/{id} (và có thể PUT /assignments/{id} — response của chính request update) không trả field maxSubmissions trong JSON, dù cột max_submissions trong DB có giá trị đúng.",
+          "stateNowInSnapshot": "CLOSED",
+          "createdAt": "2026-09-27T15:29:15Z",
+          "closedAt": "2026-10-14T13:46:56Z",
+          "comments": [
+            {
+              "url": "https://github.com/hotung9108/EnglishHub/issues/76#issuecomment-6169859307",
+              "text": "Retest issue #76 trên staging ngày 13/10/2026: **PASS**.\n\n- GET chi tiết bài tập trả field maxSubmissions = 2.\n- PUT maxSubmissions lần lượt thành 3 và 5: response trả đúng giá trị; GET lại khớp giá trị đã cập nhật.\n- PUT chỉ description: response và GET lại vẫn giữ maxSubmissions = 5.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438461/BANG-CHUNG.html)"
+            }
+          ]
+        }
+      ],
+      "exportSource": "TSR_case_results.csv (recovered 08/10); not independently claiming same execution as HTML"
+    },
+    {
+      "suite": 13,
+      "group": "Submissions",
+      "date": "2026-10-03",
+      "kind": "RECOVERED_ORIGINAL",
+      "report": "suite-13-submissions/2026-10-03-original/report.html",
+      "originalAttachment": "https://trello.com/1/cards/6ab7936cf94c710d4c4c2b32/attachments/6ac13400fe48a92e2d61c136/download/BE-18_-_API_L%C6%B0%E1%BB%A3t_n%E1%BB%99p_b%C3%A0i_t%E1%BA%ADp_(Assignments_Submission)_-_COMPLETE-2026-10-03-16-51-56-714-0.html",
+      "trelloCard": "https://trello.com/c/XKRGsbC4",
+      "trelloCardId": "6ab7936cf94c710d4c4c2b32",
+      "trelloCurrentName": "[QA-18] API Assignments submission chạy test case",
+      "originalSha256": "0c6034b09e07d452fc65cdb58c1ccf70015be28324063910e1e13be67ca4b01b",
+      "matchesOldTsrManifest": true,
+      "matchedSourceName": "BE-18 - API Lượt nộp bài tập (Assignments Submission) - COMPLETE-2026-10-03-16-51-56-714-0 API Assignments submission chạy test case.html",
+      "localOriginal": "D:\\ki7\\prj1-archive\\suite-history-recovery-20261117\\originals\\6ac13400fe48a92e2d61c136.html",
+      "displayTimeInReport": "Saturday, 03 October 2026 23:51:56",
+      "assessmentCaseCountsFromTsr": {
+        "Passed": 84
+      },
+      "supportCaseCountsFromTsr": {
+        "Passed": 6
+      },
+      "newmanSummaryFromOriginal": {
+        "Requests": {
+          "total": 723,
+          "failed": 0
+        },
+        "Prerequest Scripts": {
+          "total": 90,
+          "failed": 0
+        },
+        "Test Scripts": {
+          "total": 90,
+          "failed": 0
+        },
+        "Assertions": {
+          "total": 814,
+          "failed": 0
+        },
+        "Skipped Tests": {
+          "total": 0,
+          "failed": null
+        }
+      },
+      "candidateLocalCommit": "f3e8758e45ec93e265e15e387ef312e68508cadc",
+      "verifiedApplicationBuild": null,
+      "commitConfidence": "UNVERIFIED_LOCAL_HEAD_CANDIDATE",
+      "notes": "HTML 0 assertion FAIL, export 84 ca Assessment PASS, thêm 6 bước Support PASS. Collection nói rõ có kiểm tuần tự, không khẳng định kiểm đồng thời.",
+      "trelloComments": [
+        {
+          "at": "2026-10-03T17:11:36.745Z",
+          "text": "Đã hoàn thành nhiệm vụ",
+          "url": "https://trello.com/c/XKRGsbC4#comment-6ac137480aac036ad839cfb9"
+        },
+        {
+          "at": "2026-10-03T16:57:47.408Z",
+          "text": "[BE-18 - API Lượt nộp bài tập (Assignments Submission) - COMPLETE-2026-10-03-16-51-56-714-0.html](https://trello.com/1/cards/6ab7936cf94c710d4c4c2b32/attachments/6ac13400fe48a92e2d61c136/download/BE-18_-_API_L%C6%B0%E1%BB%A3t_n%E1%BB%99p_b%C3%A0i_t%E1%BA%ADp_(Assignments_Submission)_-_COMPLETE-2026-10-03-16-51-56-714-0.html \"‌\") báo cáo  test run",
+          "url": "https://trello.com/c/XKRGsbC4#comment-6ac1340bbca5e0a5a2d55c20"
+        },
+        {
+          "at": "2026-10-03T07:34:33.697Z",
+          "text": "Chấp nhận thêm thời gian",
+          "url": "https://trello.com/c/XKRGsbC4#comment-6ac0b009238797b707cc7b44"
+        },
+        {
+          "at": "2026-10-02T16:30:10.282Z",
+          "text": "xin thêm thời gian vì quá nhiều test case cần duyệt",
+          "url": "https://trello.com/c/XKRGsbC4#comment-6abfdc128b56fa05181e49f4"
+        }
+      ],
+      "issueLinks": [],
+      "exportSource": "TSR_case_results.csv (recovered 08/10); not independently claiming same execution as HTML"
+    },
+    {
+      "suite": 14,
+      "group": "Student Evaluation",
+      "date": "2026-10-05",
+      "kind": "RECOVERED_ORIGINAL",
+      "report": "suite-14-evaluations/2026-10-05-original/report.html",
+      "originalAttachment": "https://trello.com/1/cards/6ab79372d345cf1a4b232cff/attachments/6ac3c7e66e84f48e0b362ebf/download/bao_c%C3%A1o_suite_14_20261005_225154.html",
+      "trelloCard": "https://trello.com/c/rkRb0qDG",
+      "trelloCardId": "6ab79372d345cf1a4b232cff",
+      "trelloCurrentName": "[QA-19] API Student Evaluation chạy test case",
+      "originalSha256": "3600d1d3f4a589d11d99c707ba3a17a08dca9ced0e5f5a2a53d492cfba6ba0da",
+      "matchesOldTsrManifest": true,
+      "matchedSourceName": "bao cáo suite 14_20261005_225154  API Student Evaluation chạy test case.html",
+      "localOriginal": "D:\\ki7\\prj1-archive\\suite-history-recovery-20261117\\originals\\6ac3c7e66e84f48e0b362ebf.html",
+      "displayTimeInReport": "Monday, 05 October 2026 22:52:08",
+      "assessmentCaseCountsFromTsr": {
+        "Passed": 71,
+        "Failed": 2
+      },
+      "supportCaseCountsFromTsr": {},
+      "newmanSummaryFromOriginal": {
+        "Requests": {
+          "total": 135,
+          "failed": 0
+        },
+        "Prerequest Scripts": {
+          "total": 131,
+          "failed": 0
+        },
+        "Test Scripts": {
+          "total": 135,
+          "failed": 0
+        },
+        "Assertions": {
+          "total": 737,
+          "failed": 10
+        },
+        "Skipped Tests": {
+          "total": 0,
+          "failed": null
+        }
+      },
+      "candidateLocalCommit": "0b08836fe89261e11a5b931588c24c6184f4bd88",
+      "verifiedApplicationBuild": null,
+      "commitConfidence": "UNVERIFIED_LOCAL_HEAD_CANDIDATE",
+      "notes": "HTML có 10 assertion FAIL; export có 2 ca FAIL gắn #102. Nhiều assertion lỗi trên cùng ca và kiểm tra bổ sung; không quy đổi 10 assertion thành 10 ca hoặc 10 bug.",
+      "trelloComments": [
+        {
+          "at": "2026-10-06T10:54:08.262Z",
+          "text": "Đã hoàn thành nhiệm vụ",
+          "url": "https://trello.com/c/rkRb0qDG#comment-6ac4d350265f5bff114b6ad6"
+        },
+        {
+          "at": "2026-10-05T16:01:51.154Z",
+          "text": "[https://app.qase.io/run/EAM/dashboard/16](https://app.qase.io/run/EAM/dashboard/16 \"‌\") link test run trên Qase",
+          "url": "https://trello.com/c/rkRb0qDG#comment-6ac3c9ef522af9a2e677572f"
+        },
+        {
+          "at": "2026-10-05T15:53:20.347Z",
+          "text": "[bao cáo suite 14\\_20261005\\_225154.html](https://trello.com/1/cards/6ab79372d345cf1a4b232cff/attachments/6ac3c7e66e84f48e0b362ebf/download/bao_c%C3%A1o_suite_14_20261005_225154.html \"‌\") báo cáo test run API Student Evaluation chạy test case",
+          "url": "https://trello.com/c/rkRb0qDG#comment-6ac3c7f05b93891cf3a8abec"
+        },
+        {
+          "at": "2026-10-03T16:11:15.158Z",
+          "text": "xin thêm thời gian vì task trước bị chậm, mới hoàn thành task tạo test case",
+          "url": "https://trello.com/c/rkRb0qDG#comment-6ac12923dfde7ba3188099dd"
+        }
+      ],
+      "issueLinks": [
+        {
+          "number": 102,
+          "url": "https://github.com/hotung9108/EnglishHub/issues/102",
+          "title": "[BE20] Giáo viên không phụ trách lớp vẫn đọc được danh sách và chi tiết đánh giá học viên",
+          "stateNowInSnapshot": "CLOSED",
+          "createdAt": "2026-10-05T15:23:19Z",
+          "closedAt": "2026-10-14T13:47:24Z",
+          "comments": [
+            {
+              "url": "https://github.com/hotung9108/EnglishHub/issues/102#issuecomment-6117026187",
+              "text": "Xác nhận lỗi.\n\nNguyên nhân lỗi: Chưa thực hiện kiểm tra giáo viên phụ trách khi thực hiện Request.\n\nGiải pháp: Thêm kiểm tra giáo viên phụ trách lớp trước khi thực hiện Request.\n\nSửa đổi bố sung: \n\n- `ADMIN` được quyền xem mọi `student evaluation` nhưng ko được thêm, sửa xóa.\n\n- `TEACHER` khi ko còn phụ trách lớp ko được phép xem, thêm, sửa, xóa `student evaluation` mà bản thân từng thực hiện, chỉ `TEACHER` đang phụ trách lớp mới có quyền.\n\nĐã sửa trong [Pull request #139](https://github.com/hotung9108/EnglishHub/pull/139)\n\nYêu cầu xác nhận lại bởi @Zawn-Tsu "
+            },
+            {
+              "url": "https://github.com/hotung9108/EnglishHub/issues/102#issuecomment-6169868841",
+              "text": "Retest issue #102 trên staging ngày 14/10/2026: **PASS**.\n\n- Giáo viên ngoài lớp đọc đánh giá với classId được chỉ rõ hoặc đọc detail → HTTP 403.\n- List không truyền classId → HTTP 200 và chỉ trả dữ liệu theo quyền của giáo viên, theo contract đã thống nhất.\n- Giáo viên phụ trách và học viên tự xem vẫn truy cập đúng quyền; 25/25 case và 73/73 assertions PASS.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438478/BANG-CHUNG.html)"
+            }
+          ]
+        }
+      ],
+      "exportSource": "TSR_case_results.csv (recovered 08/10); not independently claiming same execution as HTML"
+    },
+    {
+      "suite": 15,
+      "group": "Grading",
+      "date": "2026-10-07",
+      "kind": "RECOVERED_ORIGINAL",
+      "report": "suite-15-grading/2026-10-07-original/report.html",
+      "originalAttachment": "https://trello.com/1/cards/6ab79377d750fbfb82630312/attachments/6ac666b4f5cb404fcf828dbd/download/report_suite_15_20261007_220354.html",
+      "trelloCard": "https://trello.com/c/6ZQkkifD",
+      "trelloCardId": "6ab79377d750fbfb82630312",
+      "trelloCurrentName": "[QA-21] API Grading chạy test case",
+      "originalSha256": "180298152687ad812244c7450738c7d73eabd548319afe1270537a8bc74194cf",
+      "matchesOldTsrManifest": true,
+      "matchedSourceName": "report suite 15_20261007_220354 API Grading chạy test case.html",
+      "localOriginal": "D:\\ki7\\prj1-archive\\suite-history-recovery-20261117\\originals\\6ac666b4f5cb404fcf828dbd.html",
+      "displayTimeInReport": "Wednesday, 07 October 2026 22:18:18",
+      "assessmentCaseCountsFromTsr": {
+        "Passed": 74,
+        "Blocked": 38,
+        "Skipped": 9
+      },
+      "supportCaseCountsFromTsr": {},
+      "newmanSummaryFromOriginal": {
+        "Requests": {
+          "total": 1807,
+          "failed": 0
+        },
+        "Prerequest Scripts": {
+          "total": 123,
+          "failed": 0
+        },
+        "Test Scripts": {
+          "total": 168,
+          "failed": 0
+        },
+        "Assertions": {
+          "total": 428,
+          "failed": 16
+        },
+        "Skipped Tests": {
+          "total": 0,
+          "failed": null
+        }
+      },
+      "candidateLocalCommit": null,
+      "verifiedApplicationBuild": null,
+      "commitConfidence": "UNKNOWN_DEPLOYED_BUILD",
+      "notes": "HTML có 16 lỗi assertion/fixture; export 74 PASS, 38 BLOCKED, 9 SKIPPED. #115 khiến fixture chấm điểm bị chặn; không thay 38 BLOCKED bằng 16 FAIL. Build staging gốc chưa xác minh.",
+      "trelloComments": [
+        {
+          "at": "2026-10-07T23:48:59.976Z",
+          "text": "Đã hoàn thành nhiệm vụ",
+          "url": "https://trello.com/c/6ZQkkifD#comment-6ac6da6b869a905e8f26515e"
+        },
+        {
+          "at": "2026-10-07T15:35:59.480Z",
+          "text": "[https://app.qase.io/run/EAM/dashboard/18](https://app.qase.io/run/EAM/dashboard/18 \"‌\") link test run Qase",
+          "url": "https://trello.com/c/6ZQkkifD#comment-6ac666df72dac177491cafb6"
+        },
+        {
+          "at": "2026-10-07T15:35:47.866Z",
+          "text": "[report suite 15\\_20261007\\_220354.html](https://trello.com/1/cards/6ab79377d750fbfb82630312/attachments/6ac666b4f5cb404fcf828dbd/download/report_suite_15_20261007_220354.html \"‌\") báo cáo test run Suite 15",
+          "url": "https://trello.com/c/6ZQkkifD#comment-6ac666d34bebef07fc128371"
+        }
+      ],
+      "issueLinks": [
+        {
+          "number": 115,
+          "url": "https://github.com/hotung9108/EnglishHub/issues/115",
+          "title": "# [BE19][Staging] Grading thiếu maxScoreSnapshot khiến giáo viên không lưu được điểm hợp lệ",
+          "stateNowInSnapshot": "CLOSED",
+          "createdAt": "2026-10-07T14:45:48Z",
+          "closedAt": "2026-10-14T13:38:28Z",
+          "comments": [
+            {
+              "url": "https://github.com/hotung9108/EnglishHub/issues/115#issuecomment-6169683510",
+              "text": "Retest issue #115 trên staging ngày 12/10/2026: **PASS**.\n\n- maxScoreSnapshot được lưu bằng 10 ngay khi khởi tạo lượt làm bài cho cả Reading, Listening, Writing và Speaking.\n- Sau khi nộp bài, giáo viên lưu điểm hợp lệ lần đầu (6/10) → HTTP 200.\n- GET lại bản ghi chấm điểm: finalScore = 6, maxScoreSnapshot = 10.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438056/BANG-CHUNG.html)"
+            }
+          ]
+        }
+      ],
+      "exportSource": "TSR_case_results.csv (recovered 08/10); not independently claiming same execution as HTML"
+    }
+  ],
+  "regressionSuites": [
+    {
+      "suite": 8,
+      "date": "2026-10-10",
+      "kind": "RECOVERED_REGRESSION_ORIGINAL",
+      "caseCountsAsReported": {
+        "total": 34,
+        "Passed": 13,
+        "Failed": 4,
+        "Blocked": 17,
+        "Skipped": 0
+      },
+      "httpRequests": 82,
+      "runner": "COMPLETED_WITH_FAILURES",
+      "verifiedApplicationBuild": null,
+      "trello": "https://trello.com/c/vAkapymL",
+      "sourceAttachment": "https://trello.com/1/cards/6ab4bdd95a8ade9c1c0695ae/attachments/6aca615200aab17132dfb07c/download/report-audited.html",
+      "sourceSha256": "a6f4aabc076e20d6eac3bc8ff656344421b48d9e922fa3853b3997e719168f41",
+      "cases": [
+        {
+          "suite": "8",
+          "qaseId": "EAM-278",
+          "title": "Login thành công với tài khoản hợp lệ",
+          "status": "BLOCKED",
+          "evidence": "Qase expects hex refresh token; backend UUID contract needs review; [Qase:278] CONTRACT REVIEW: Qase hex, backend UUID"
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-279",
+          "title": "Đăng nhập thất bại do sai mật khẩu",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-280",
+          "title": "Đăng nhập với email không tồn tại",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-281",
+          "title": "[Bảo mật] Chênh lệch 401 (sai mật khẩu) và 404 (email không tồn tại) có thể lộ thông tin tài khoản",
+          "status": "BLOCKED",
+          "evidence": "PM/Security enumeration policy pending; [Qase:281] BLOCKED: PM/Security enumeration policy pending"
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-282",
+          "title": "Đăng nhập khi bỏ trống email/password",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-283",
+          "title": "Đăng nhập với tài khoản đang bị khóa (LOCKED)",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-284",
+          "title": "Đăng nhập với body JSON bị lỗi cú pháp (malformed JSON)",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-285",
+          "title": "Đăng nhập thiếu header Content-Type: application/json",
+          "status": "FAILED",
+          "evidence": "expected 500 to be one of [ 415 ]; HTTP 415"
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-286",
+          "title": "Đăng nhập với input có ký tự đặc biệt / SQL injection payload",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-287",
+          "title": "Đăng nhập với email có khoảng trắng đầu/cuối hoặc khác hoa-thường",
+          "status": "BLOCKED",
+          "evidence": "Email trim/case policy pending; [Qase:287] BLOCKED: Email trim/case policy pending"
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-288",
+          "title": "Response đăng nhập không chứa dữ liệu nhạy cảm",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-289",
+          "title": "Refresh token hợp lệ trả về access token mới",
+          "status": "FAILED",
+          "evidence": "expected 500 to be one of [ 200 ]; Refresh succeeds"
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-290",
+          "title": "Refresh bằng refresh token đã bị thu hồi (revoked)",
+          "status": "BLOCKED",
+          "evidence": "KNOWN BUG: BUG-AUTH-STAGING-SEED-LOGOUT-500; logout excluded from QA-19 regression scope; BLOCKED: BUG-AUTH-STAGING-SEED-LOGOUT-500 — logout outside regression scope"
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-291",
+          "title": "Refresh bằng refresh token đã hết hạn",
+          "status": "BLOCKED",
+          "evidence": "Provide genuine staging-issued expiredRefreshToken already expired; never edit JWT exp/signature; [Qase:291] BLOCKED: Provide genuine staging-issued expiredRefreshToken already expired; never edit JWT exp/signature"
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-292",
+          "title": "Refresh bằng chuỗi token không hợp lệ / rác",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-293",
+          "title": "Dùng access token (nhầm loại) gọi API refresh",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-294",
+          "title": "[Theo spec] Refresh token có thể tái sử dụng nhiều lần khi còn hạn (không có rotation)",
+          "status": "FAILED",
+          "evidence": "expected 500 to be one of [ 200 ]; Refresh succeeds"
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-295",
+          "title": "Access token mới từ refresh có claims/hạn hợp lệ",
+          "status": "FAILED",
+          "evidence": "expected 500 to be one of [ 200 ]; Exact JWT TTL configuration pending; Refresh succeeds"
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-296",
+          "title": "Đăng xuất thành công khi đã đăng nhập",
+          "status": "BLOCKED",
+          "evidence": "KNOWN BUG: BUG-AUTH-STAGING-SEED-LOGOUT-500; logout excluded from QA-19 regression scope; BLOCKED: BUG-AUTH-STAGING-SEED-LOGOUT-500 — logout outside regression scope"
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-297",
+          "title": "Đăng xuất khi không có access token",
+          "status": "BLOCKED",
+          "evidence": "KNOWN BUG: BUG-AUTH-STAGING-SEED-LOGOUT-500; logout excluded from QA-19 regression scope; BLOCKED: BUG-AUTH-STAGING-SEED-LOGOUT-500 — logout outside regression scope"
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-299",
+          "title": "Đăng xuất với access token đã hết hạn",
+          "status": "BLOCKED",
+          "evidence": "KNOWN BUG: BUG-AUTH-STAGING-SEED-LOGOUT-500; logout excluded from QA-19 regression scope; BLOCKED: BUG-AUTH-STAGING-SEED-LOGOUT-500 — logout outside regression scope"
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-300",
+          "title": "Gọi logout 2 lần liên tiếp với cùng access token",
+          "status": "BLOCKED",
+          "evidence": "KNOWN BUG: BUG-AUTH-STAGING-SEED-LOGOUT-500; logout excluded from QA-19 regression scope; BLOCKED: BUG-AUTH-STAGING-SEED-LOGOUT-500 — logout outside regression scope"
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-301",
+          "title": "Đăng xuất trên 1 thiết bị không ảnh hưởng phiên đăng nhập trên thiết bị khác",
+          "status": "BLOCKED",
+          "evidence": "KNOWN BUG: BUG-AUTH-STAGING-SEED-LOGOUT-500; logout excluded from QA-19 regression scope; BLOCKED: BUG-AUTH-STAGING-SEED-LOGOUT-500 — logout outside regression scope"
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-302",
+          "title": "Access token bị chỉnh sửa (tampered) bị từ chối ở tầng entry point",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-303",
+          "title": "Access token hết hạn bị từ chối",
+          "status": "BLOCKED",
+          "evidence": "Provide genuine staging-issued expiredAccessToken already expired; never edit JWT exp/signature; [Qase:303] BLOCKED: Provide genuine staging-issued expiredAccessToken already expired; never edit JWT exp/signature"
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-306",
+          "title": "Access token với alg=none hoặc thuật toán khác HS256 bị từ chối",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-307",
+          "title": "Truy cập Swagger UI không cần đăng nhập",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-308",
+          "title": "GET /v3/api-docs công khai và khai báo đúng security scheme",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-309",
+          "title": "Authorize bằng access token trên Swagger UI và gọi thử API bảo vệ",
+          "status": "BLOCKED",
+          "evidence": "Swagger UI Authorize interaction required; [Qase:309] BLOCKED: Swagger UI Authorize interaction required"
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-304",
+          "title": "refresh_tokens.token_hash không bao giờ trùng với refresh token thô gửi cho client",
+          "status": "BLOCKED",
+          "evidence": "Staging DB token_hash comparison required; [Qase:304] BLOCKED: Staging DB token_hash comparison required"
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-305",
+          "title": "Định dạng token_hash trong DB là SHA-256 hex 64 ký tự",
+          "status": "BLOCKED",
+          "evidence": "Staging DB SHA256 hash evidence required; [Qase:305] BLOCKED: Staging DB SHA256 hash evidence required"
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-311",
+          "title": "[Regression] Không còn lỗi 07006 khi ĐỌC timestamptz (login/refresh/logout)",
+          "status": "BLOCKED",
+          "evidence": "KNOWN BUG: BUG-AUTH-STAGING-SEED-LOGOUT-500; logout excluded from QA-19 regression scope; BLOCKED: BUG-AUTH-STAGING-SEED-LOGOUT-500 — logout outside regression scope"
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-312",
+          "title": "[Regression] Không còn lỗi 07006 khi GHI Instant vào cột timestamptz lúc tạo refresh token",
+          "status": "BLOCKED",
+          "evidence": "Staging DB timestamp UTC evidence required; [Qase:312] BLOCKED: Staging DB timestamp UTC evidence required"
+        },
+        {
+          "suite": "8",
+          "qaseId": "EAM-313",
+          "title": "[Cảnh báo KHÔNG đóng test case] Bug tương tự (07006) có khả năng tồn tại ở features/user (JdbcUserRepository.updatedAt)",
+          "status": "BLOCKED",
+          "evidence": "Warning without verdict: manual review; [Qase:313] BLOCKED: Warning without verdict: manual review"
+        }
+      ]
+    },
+    {
+      "suite": 9,
+      "date": "2026-10-10",
+      "kind": "RECOVERED_REGRESSION_ORIGINAL",
+      "caseCountsAsReported": {
+        "total": 35,
+        "Passed": 33,
+        "Failed": 1,
+        "Blocked": 1,
+        "Skipped": 0
+      },
+      "httpRequests": 248,
+      "runner": "COMPLETED_WITH_FAILURES",
+      "verifiedApplicationBuild": null,
+      "trello": "https://trello.com/c/vAkapymL",
+      "sourceAttachment": "https://trello.com/1/cards/6ab4bdd95a8ade9c1c0695ae/attachments/6aca615200aab17132dfb07c/download/report-audited.html",
+      "sourceSha256": "a6f4aabc076e20d6eac3bc8ff656344421b48d9e922fa3853b3997e719168f41",
+      "cases": [
+        {
+          "suite": "9",
+          "qaseId": "EAM-661",
+          "title": "UAPI-01 - Admin xem hồ sơ cá nhân (GET /users/me)",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-662",
+          "title": "UAPI-02 - Teacher và Student chỉ xem hồ sơ của chính mình",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-663",
+          "title": "UAPI-03 - Từ chối khi thiếu hoặc sai token",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-664",
+          "title": "UAPI-04 - User LOCKED không xem được hồ sơ bằng token cũ",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-665",
+          "title": "UAPI-05 - Cập nhật họ tên của chính mình",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-666",
+          "title": "UAPI-06 - Cập nhật phone và avatarUrl",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-667",
+          "title": "UAPI-07 - Từ chối cập nhật profile rỗng",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-668",
+          "title": "UAPI-08 - Từ chối fullName rỗng hoặc toàn khoảng trắng",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-669",
+          "title": "UAPI-09 - Trim dữ liệu profile trước khi lưu",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-670",
+          "title": "UAPI-10 - Không cho đổi email role status id qua profile",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-671",
+          "title": "UAPI-11 - Từ chối cập nhật profile khi chưa xác thực",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-672",
+          "title": "UAPI-12 - Đổi mật khẩu thành công",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-673",
+          "title": "UAPI-13 - Từ chối đổi mật khẩu khi currentPassword sai",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-674",
+          "title": "UAPI-14 - Từ chối đổi mật khẩu khi thiếu hoặc rỗng field",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-675",
+          "title": "UAPI-15 - Từ chối mật khẩu mới dưới 8 ký tự",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-676",
+          "title": "UAPI-16 - Từ chối mật khẩu thiếu chữ hoa hoặc chữ số",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-677",
+          "title": "UAPI-17 - Mật khẩu mới có hiệu lực sau khi đổi",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-694",
+          "title": "UAPI-34 - User LOCKED hoặc không token không đổi được password",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-678",
+          "title": "UAPI-18 - Admin xem danh sách user với phân trang mặc định",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-679",
+          "title": "UAPI-19 - Admin lọc user theo từ khóa và role",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-680",
+          "title": "UAPI-20 - Kiểm tra biên phân trang danh sách user",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-681",
+          "title": "UAPI-21 - Từ chối filter role không tồn tại",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-682",
+          "title": "UAPI-22 - Non-admin không xem được danh sách user",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-683",
+          "title": "UAPI-23 - Admin tạo tài khoản teacher",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-684",
+          "title": "UAPI-24 - Admin tạo tài khoản student kèm profile",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-685",
+          "title": "UAPI-25 - Từ chối tạo user khi body sai hoặc thiếu field",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-686",
+          "title": "UAPI-26 - Từ chối email sai, email trùng và role ADMIN",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-687",
+          "title": "UAPI-27 - Từ chối password không đạt rule khi tạo user",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-688",
+          "title": "UAPI-28 - Admin cập nhật student seed",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-689",
+          "title": "UAPI-29 - Admin khóa và mở khóa student seed",
+          "status": "FAILED",
+          "evidence": "expected 500 to be one of [ 401 ]; HTTP 401"
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-690",
+          "title": "UAPI-30 - Update delete status với ID không tồn tại",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-691",
+          "title": "UAPI-31 - Từ chối status không hợp lệ",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-692",
+          "title": "UAPI-32 - Admin xóa student seed",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-693",
+          "title": "UAPI-33 - Non-admin không sửa khóa xóa được user",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "9",
+          "qaseId": "EAM-695",
+          "title": "UAPI-35 - Không lộ dữ liệu nhạy cảm và password được hash",
+          "status": "BLOCKED",
+          "evidence": "API verified; DB evidence pending; [Qase:695] MANUAL: DB password_hash evidence"
+        }
+      ]
+    },
+    {
+      "suite": 10,
+      "date": "2026-10-10",
+      "kind": "RECOVERED_REGRESSION_ORIGINAL",
+      "caseCountsAsReported": {
+        "total": 41,
+        "Passed": 38,
+        "Failed": 0,
+        "Blocked": 3,
+        "Skipped": 0
+      },
+      "httpRequests": 114,
+      "runner": "COMPLETED",
+      "verifiedApplicationBuild": null,
+      "trello": "https://trello.com/c/vAkapymL",
+      "sourceAttachment": "https://trello.com/1/cards/6ab4bdd95a8ade9c1c0695ae/attachments/6aca615200aab17132dfb07c/download/report-audited.html",
+      "sourceSha256": "a6f4aabc076e20d6eac3bc8ff656344421b48d9e922fa3853b3997e719168f41",
+      "cases": [
+        {
+          "suite": "10",
+          "qaseId": "EAM-1024",
+          "title": "[TC_UC03_01] Teacher lấy profile của chính mình",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1025",
+          "title": "[TC_UC03_02] Student lấy profile của chính mình",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1026",
+          "title": "[TC_UC03_03] Get profile không có token",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1027",
+          "title": "[TC_UC03_04] Get profile với token không hợp lệ",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1028",
+          "title": "[TC_UC03_05] Profile không lộ dữ liệu nhạy cảm",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1029",
+          "title": "[TC_UC03_06] Token teacher chỉ trả profile teacher",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1030",
+          "title": "[TC_UC03_07] User LOCKED không lấy được profile",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1031",
+          "title": "[TC_UC03_08] Cập nhật fullName hợp lệ",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1032",
+          "title": "[TC_UC03_09] Cập nhật phone hợp lệ",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1033",
+          "title": "[TC_UC03_10] Cập nhật avatarUrl hợp lệ",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1034",
+          "title": "[TC_UC03_11] Cập nhật nhiều field profile",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1035",
+          "title": "[TC_UC03_12] Trim giá trị profile",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1036",
+          "title": "[TC_UC03_13] Xóa phone bằng chuỗi rỗng",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1037",
+          "title": "[TC_UC03_14] Xóa avatarUrl bằng whitespace",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1038",
+          "title": "[TC_UC03_15] Không thay đổi field immutable",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1039",
+          "title": "[TC_UC03_16] Reject body rỗng khi update profile",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1040",
+          "title": "[TC_UC03_17] Reject tất cả field null",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1041",
+          "title": "[TC_UC03_18] Reject fullName rỗng",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1042",
+          "title": "[TC_UC03_19] Reject fullName chỉ whitespace",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1043",
+          "title": "[TC_UC03_20] Update profile không có token",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1044",
+          "title": "[TC_UC03_21] Update profile với token sai",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1045",
+          "title": "[TC_UC03_22] Update profile với JSON malformed",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1046",
+          "title": "[TC_UC03_23] AvatarUrl sai định dạng",
+          "status": "BLOCKED",
+          "evidence": "BLOCKED: Avatar policy/upload fixture pending; Có phần kiểm thử bị Skip; không tính Passed toàn case."
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1049",
+          "title": "[TC_UC03_26] Đổi mật khẩu với current password đúng",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1050",
+          "title": "[TC_UC03_27] Login bằng password mới",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1051",
+          "title": "[TC_UC03_28] Password cũ bị từ chối",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1052",
+          "title": "[TC_UC03_29] Password mới đúng giới hạn tối thiểu",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1053",
+          "title": "[TC_UC03_30] Sai current password",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1054",
+          "title": "[TC_UC03_31] Đổi password với body rỗng",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1055",
+          "title": "[TC_UC03_32] Thiếu currentPassword",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1056",
+          "title": "[TC_UC03_33] Thiếu newPassword",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1057",
+          "title": "[TC_UC03_34] Current password rỗng",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1058",
+          "title": "[TC_UC03_35] New password rỗng",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1059",
+          "title": "[TC_UC03_36] New password dưới 8 ký tự",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1060",
+          "title": "[TC_UC03_37] New password thiếu chữ hoa",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1061",
+          "title": "[TC_UC03_38] New password thiếu chữ số",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1062",
+          "title": "[TC_UC03_39] Đổi password không có token",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1063",
+          "title": "[TC_UC03_40] Đổi password với token sai",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1064",
+          "title": "[TC_UC03_41] User LOCKED không đổi password",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1047",
+          "title": "[TC_UC03_24] Upload avatar file đúng định dạng",
+          "status": "BLOCKED",
+          "evidence": "BLOCKED: Avatar policy/upload fixture pending; Có phần kiểm thử bị Skip; không tính Passed toàn case."
+        },
+        {
+          "suite": "10",
+          "qaseId": "EAM-1048",
+          "title": "[TC_UC03_25] Upload avatar file sai định dạng",
+          "status": "BLOCKED",
+          "evidence": "BLOCKED: Avatar policy/upload fixture pending; Có phần kiểm thử bị Skip; không tính Passed toàn case."
+        }
+      ]
+    },
+    {
+      "suite": 11,
+      "date": "2026-10-10",
+      "kind": "RECOVERED_REGRESSION_ORIGINAL",
+      "caseCountsAsReported": {
+        "total": 60,
+        "Passed": 59,
+        "Failed": 1,
+        "Blocked": 0,
+        "Skipped": 0
+      },
+      "httpRequests": 153,
+      "runner": "COMPLETED_WITH_FAILURES",
+      "verifiedApplicationBuild": null,
+      "trello": "https://trello.com/c/vAkapymL",
+      "sourceAttachment": "https://trello.com/1/cards/6ab4bdd95a8ade9c1c0695ae/attachments/6aca615200aab17132dfb07c/download/report-audited.html",
+      "sourceSha256": "a6f4aabc076e20d6eac3bc8ff656344421b48d9e922fa3853b3997e719168f41",
+      "cases": [
+        {
+          "suite": "11",
+          "qaseId": "EAM-1264",
+          "title": "Admin xem danh sách có phân trang",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1265",
+          "title": "Giáo viên chỉ thấy lớp được phân công",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1266",
+          "title": "Học viên thành viên thấy lớp mình tham gia",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1267",
+          "title": "Học viên không phải thành viên không thấy lớp",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1268",
+          "title": "Lọc status=ACTIVE",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1269",
+          "title": "Lọc status=COMPLETED",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1270",
+          "title": "Lọc status=CANCELLED",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1271",
+          "title": "Từ chối status filter sai",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1272",
+          "title": "Từ chối page=0",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1273",
+          "title": "Từ chối limit=0",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1274",
+          "title": "Không có token",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1275",
+          "title": "Chi tiết lớp có giáo viên và thành viênCount",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1276",
+          "title": "Chi tiết lớp chưa có giáo viên",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1277",
+          "title": "Lớp không tồn tại",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1278",
+          "title": "Học viên không phải thành viên xem chi tiết lớp",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1322",
+          "title": "S11-ID-04 - Thiếu classId trên URL phải trả 4xx, không được 5xx",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1279",
+          "title": "Tạo lớp hợp lệ",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1280",
+          "title": "Từ chối name rỗng",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1281",
+          "title": "Từ chối endDate trước startDate",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1282",
+          "title": "Từ chối giáo viênId không tồn tại",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1283",
+          "title": "Từ chối giáo viênId là học viên",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1284",
+          "title": "Từ chối name 151 ký tự",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1285",
+          "title": "Chấp nhận name đúng 150 ký tự (biên)",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1286",
+          "title": "Từ chối tên lớp trùng (cần xác nhận rule)",
+          "status": "FAILED",
+          "evidence": "expected response to have status code 400 but got 201"
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1287",
+          "title": "Giáo viên không được tạo lớp",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1288",
+          "title": "Học viên không được tạo lớp",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1319",
+          "title": "S11-ID-01 - Tạo lớp có teacherId rỗng phải trả 4xx, không được 5xx",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1289",
+          "title": "Cập nhật level, status, giáo viên hợp lệ",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1290",
+          "title": "Dữ liệu update được lưu",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1291",
+          "title": "Từ chối body rỗng",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1292",
+          "title": "Từ chối status không hợp lệ",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1293",
+          "title": "Từ chối endDate trước startDate",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1294",
+          "title": "Chuyển status COMPLETED và xác nhận đã lưu",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1295",
+          "title": "Update lớp không tồn tại",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1296",
+          "title": "Update giáo viênId không tồn tại",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1297",
+          "title": "Giáo viên không được update lớp",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1320",
+          "title": "S11-ID-02 - Cập nhật lớp có teacherId rỗng phải trả 4xx, không được 5xx",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1304",
+          "title": "Liệt kê thành viên lớp",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1305",
+          "title": "Lớp không tồn tại",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1306",
+          "title": "Học viên không phải thành viên xem thành viên lớp",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1307",
+          "title": "Thêm học viên hợp lệ",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1308",
+          "title": "Từ chối thiếu học viênId",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1309",
+          "title": "Từ chối thêm trùng",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1310",
+          "title": "Lớp không tồn tại",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1311",
+          "title": "Học viên không tồn tại",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1312",
+          "title": "Từ chối học viênId là giáo viên",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1313",
+          "title": "Giáo viên không được thêm thành viên",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1321",
+          "title": "S11-ID-03 - Thêm học viên có studentId rỗng phải trả 4xx, không được 5xx",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1314",
+          "title": "Xóa thành viên hợp lệ",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1315",
+          "title": "Member không còn trong danh sách",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1316",
+          "title": "Xóa thành viên thuộc lớp khác",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1317",
+          "title": "Member lớp khác không bị ảnh hưởng",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1318",
+          "title": "Giáo viên không được xóa thành viên",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1323",
+          "title": "S11-ID-05 - Thiếu memberId trên URL phải trả 4xx, không được 5xx",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1298",
+          "title": "Không xóa lớp còn thành viên",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1299",
+          "title": "Lớp vẫn còn nguyên sau khi bị từ chối",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1300",
+          "title": "Xóa lớp rỗng",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1301",
+          "title": "Lớp đã xóa không còn",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1302",
+          "title": "Xóa lớp không tồn tại",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "11",
+          "qaseId": "EAM-1303",
+          "title": "Giáo viên không được xóa lớp",
+          "status": "PASSED",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "suite": 12,
+      "date": "2026-10-10",
+      "kind": "RECOVERED_REGRESSION_ORIGINAL",
+      "caseCountsAsReported": {
+        "total": 91,
+        "Passed": 90,
+        "Failed": 1,
+        "Blocked": 0,
+        "Skipped": 0
+      },
+      "httpRequests": 202,
+      "runner": "COMPLETED_WITH_FAILURES",
+      "verifiedApplicationBuild": null,
+      "trello": "https://trello.com/c/vAkapymL",
+      "sourceAttachment": "https://trello.com/1/cards/6ab4bdd95a8ade9c1c0695ae/attachments/6aca615200aab17132dfb07c/download/report-audited.html",
+      "sourceSha256": "a6f4aabc076e20d6eac3bc8ff656344421b48d9e922fa3853b3997e719168f41",
+      "cases": [
+        {
+          "suite": "12",
+          "qaseId": "EAM-1755",
+          "title": "Tạo lớp có giáo viên phụ trách",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1756",
+          "title": "Thêm học viên vào lớp fixture",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1757",
+          "title": "Tạo lớp chưa gán giáo viên",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1758",
+          "title": "Tạo fixture ownedAssignmentId",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1759",
+          "title": "Tạo fixture deleteAssignmentId",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1760",
+          "title": "Tạo fixture draftToPublishAssignmentId",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1761",
+          "title": "Tạo fixture publishedToCloseAssignmentId",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1762",
+          "title": "Tạo fixture draftJumpAssignmentId",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1763",
+          "title": "Tạo fixture publishedBackAssignmentId",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1764",
+          "title": "Tạo fixture closedBackAssignmentId",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1765",
+          "title": "Tạo fixture statusInvalidAssignmentId",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1766",
+          "title": "Chuyển fixture publishedToCloseAssignmentId sang PUBLISHED",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1767",
+          "title": "Chuyển fixture publishedBackAssignmentId sang PUBLISHED",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1768",
+          "title": "Chuyển fixture closedBackAssignmentId sang PUBLISHED",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1769",
+          "title": "Chuyển fixture closedBackAssignmentId sang CLOSED",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1770",
+          "title": "[Qase #1497] [TC_ASSIGNMENT_01] Giáo viên phụ trách lớp — xem danh sách phân trang — trả 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1771",
+          "title": "[Qase #1498] [TC_ASSIGNMENT_02] Giáo viên phụ trách lớp — lọc DRAFT — chỉ nhận bài tập DRAFT",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1772",
+          "title": "[Qase #1499] [TC_ASSIGNMENT_03] Giáo viên phụ trách lớp — lọc PUBLISHED — chỉ nhận bài tập PUBLISHED",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1773",
+          "title": "[Qase #1500] [TC_ASSIGNMENT_04] Giáo viên phụ trách lớp — lọc CLOSED — chỉ nhận bài tập CLOSED",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1774",
+          "title": "[Qase #1501] [TC_ASSIGNMENT_05] Giáo viên phụ trách lớp — status filter không hợp lệ — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1775",
+          "title": "[Qase #1502] [TC_ASSIGNMENT_06] Giáo viên phụ trách lớp — page bằng 0 — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1776",
+          "title": "[Qase #1503] [TC_ASSIGNMENT_07] Giáo viên phụ trách lớp — page âm — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1777",
+          "title": "[Qase #1504] [TC_ASSIGNMENT_08] Giáo viên phụ trách lớp — limit bằng 0 — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1779",
+          "title": "[Qase #1505] [TC_ASSIGNMENT_09] Giáo viên phụ trách lớp — limit vượt 100 — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1780",
+          "title": "[Qase #1506] [TC_ASSIGNMENT_10] Giáo viên — liệt kê lớp không tồn tại — trả 404",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1782",
+          "title": "[Qase #1507] [TC_ASSIGNMENT_11] Giáo viên không phụ trách lớp — liệt kê bài tập lớp khác — bị chặn 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1784",
+          "title": "[Qase #1508] [TC_ASSIGNMENT_12] Học viên là thành viên lớp — liệt kê bài tập lớp của mình — trả 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1786",
+          "title": "[Qase #1509] [TC_ASSIGNMENT_13] Học viên ngoài lớp — liệt kê bài tập — bị chặn 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1788",
+          "title": "[Qase #1510] [TC_ASSIGNMENT_14] Quản trị viên — liệt kê bài tập — bị chặn 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1790",
+          "title": "[Qase #1511] [TC_ASSIGNMENT_15] Không token — liệt kê bài tập — trả 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1792",
+          "title": "[Qase #1512] [TC_ASSIGNMENT_16] Bearer token sai — liệt kê bài tập — trả 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1795",
+          "title": "[Qase #1513] [TC_ASSIGNMENT_17] Giáo viên phụ trách lớp — xem chi tiết bài tập — trả 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1796",
+          "title": "[Qase #1514] [TC_ASSIGNMENT_18] Giáo viên phụ trách lớp — xem chi tiết — không lộ credential",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1797",
+          "title": "[Qase #1515] [TC_ASSIGNMENT_19] Học viên là thành viên lớp — xem chi tiết bài tập — trả 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1799",
+          "title": "[Qase #1516] [TC_ASSIGNMENT_20] Học viên ngoài lớp — xem chi tiết bài tập — bị chặn 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1801",
+          "title": "[Qase #1517] [TC_ASSIGNMENT_21] Giáo viên không phụ trách lớp — xem chi tiết bài tập — bị chặn 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1803",
+          "title": "[Qase #1518] [TC_ASSIGNMENT_22] Quản trị viên — xem chi tiết bài tập — bị chặn 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1805",
+          "title": "[Qase #1519] [TC_ASSIGNMENT_23] Giáo viên — xem bài tập không tồn tại — trả 404",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1807",
+          "title": "[Qase #1520] [TC_ASSIGNMENT_24] Không token — xem chi tiết bài tập — trả 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1809",
+          "title": "[Qase #1521] [TC_ASSIGNMENT_25] Bearer token sai — xem chi tiết bài tập — trả 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1778",
+          "title": "[Qase #1532] [TC_ASSIGNMENT_36] Giáo viên phụ trách lớp — maxSubmissions âm — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1781",
+          "title": "[Qase #1533] [TC_ASSIGNMENT_37] Giáo viên phụ trách lớp — JSON malformed — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1783",
+          "title": "[Qase #1534] [TC_ASSIGNMENT_38] Giáo viên — tạo vào lớp không tồn tại — trả 404",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1785",
+          "title": "[Qase #1535] [TC_ASSIGNMENT_39] Giáo viên — tạo vào lớp chưa gán Giáo viên — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1787",
+          "title": "[Qase #1536] [TC_ASSIGNMENT_40] Giáo viên không phụ trách lớp — tạo vào lớp khác — bị chặn 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1789",
+          "title": "[Qase #1537] [TC_ASSIGNMENT_41] Học viên — tạo bài tập — bị chặn 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1791",
+          "title": "[Qase #1538] [TC_ASSIGNMENT_42] Quản trị viên — tạo bài tập — bị chặn 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1793",
+          "title": "[Qase #1539] [TC_ASSIGNMENT_43] Không token — tạo bài tập — trả 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1794",
+          "title": "[Qase #1540] [TC_ASSIGNMENT_44] Bearer token sai — tạo bài tập — trả 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1811",
+          "title": "[Qase #1522] [TC_ASSIGNMENT_26] Giáo viên phụ trách lớp — tạo bài tập hợp lệ — trả 201 và lưu DRAFT",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1813",
+          "title": "[Qase #1523] [TC_ASSIGNMENT_27] Giáo viên phụ trách lớp — tạo title có khoảng trắng đầu cuối — title được trim",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1815",
+          "title": "[Qase #1524] [TC_ASSIGNMENT_28] Giáo viên phụ trách lớp — title rỗng — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1817",
+          "title": "[Qase #1525] [TC_ASSIGNMENT_29] Giáo viên phụ trách lớp — thiếu title — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1819",
+          "title": "[Qase #1526] [TC_ASSIGNMENT_30] Giáo viên phụ trách lớp — title 201 ký tự — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1820",
+          "title": "[Qase #1527] [TC_ASSIGNMENT_31] Giáo viên phụ trách lớp — thiếu openAt — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1822",
+          "title": "[Qase #1528] [TC_ASSIGNMENT_32] Giáo viên phụ trách lớp — thiếu closeAt — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1824",
+          "title": "[Qase #1529] [TC_ASSIGNMENT_33] Giáo viên phụ trách lớp — openAt bằng closeAt — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1826",
+          "title": "[Qase #1530] [TC_ASSIGNMENT_34] Giáo viên phụ trách lớp — openAt sau closeAt — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1828",
+          "title": "[Qase #1531] [TC_ASSIGNMENT_35] Giáo viên phụ trách lớp — maxSubmissions bằng 0 — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1798",
+          "title": "[Qase #1542] [TC_ASSIGNMENT_46] Giáo viên phụ trách lớp — body rỗng — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1800",
+          "title": "[Qase #1543] [TC_ASSIGNMENT_47] Giáo viên phụ trách lớp — title chỉ khoảng trắng — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1802",
+          "title": "[Qase #1544] [TC_ASSIGNMENT_48] Giáo viên phụ trách lớp — title 201 ký tự — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1804",
+          "title": "[Qase #1545] [TC_ASSIGNMENT_49] Giáo viên phụ trách lớp — thời gian không hợp lệ — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1806",
+          "title": "[Qase #1546] [TC_ASSIGNMENT_50] Giáo viên phụ trách lớp — maxSubmissions âm — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1808",
+          "title": "[Qase #1547] [TC_ASSIGNMENT_51] Giáo viên không phụ trách lớp — cập nhật bài tập lớp khác — bị chặn 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1810",
+          "title": "[Qase #1548] [TC_ASSIGNMENT_52] Học viên là thành viên lớp — cập nhật bài tập — bị chặn 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1812",
+          "title": "[Qase #1549] [TC_ASSIGNMENT_53] Quản trị viên — cập nhật bài tập — bị chặn 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1814",
+          "title": "[Qase #1550] [TC_ASSIGNMENT_54] Giáo viên — cập nhật bài tập không tồn tại — trả 404",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1816",
+          "title": "[Qase #1551] [TC_ASSIGNMENT_55] Không token — cập nhật bài tập — trả 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1818",
+          "title": "[Qase #1552] [TC_ASSIGNMENT_56] Bearer token sai — cập nhật bài tập — trả 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1821",
+          "title": "[Qase #1553] [TC_ASSIGNMENT_57] Giáo viên phụ trách lớp — DRAFT sang PUBLISHED — trạng thái được lưu",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1823",
+          "title": "[Qase #1554] [TC_ASSIGNMENT_58] Giáo viên phụ trách lớp — PUBLISHED sang CLOSED — trạng thái được lưu",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1825",
+          "title": "[Qase #1555] [TC_ASSIGNMENT_59] Giáo viên phụ trách lớp — DRAFT nhảy thẳng CLOSED — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1827",
+          "title": "[Qase #1556] [TC_ASSIGNMENT_60] Giáo viên phụ trách lớp — PUBLISHED quay về DRAFT — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1829",
+          "title": "[Qase #1557] [TC_ASSIGNMENT_61] Giáo viên phụ trách lớp — CLOSED quay về PUBLISHED — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1830",
+          "title": "[Qase #1558] [TC_ASSIGNMENT_62] Giáo viên phụ trách lớp — status enum sai — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1831",
+          "title": "[Qase #1559] [TC_ASSIGNMENT_63] Giáo viên phụ trách lớp — thiếu status — trả 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1832",
+          "title": "[Qase #1560] [TC_ASSIGNMENT_64] Giáo viên không phụ trách lớp — đổi status bài tập lớp khác — bị chặn 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1833",
+          "title": "[Qase #1561] [TC_ASSIGNMENT_65] Học viên — đổi status bài tập — bị chặn 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1834",
+          "title": "[Qase #1562] [TC_ASSIGNMENT_66] Quản trị viên — đổi status bài tập — bị chặn 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1835",
+          "title": "[Qase #1563] [TC_ASSIGNMENT_67] Giáo viên — đổi status bài tập không tồn tại — trả 404",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1836",
+          "title": "[Qase #1564] [TC_ASSIGNMENT_68] Không token — đổi status bài tập — trả 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1837",
+          "title": "[Qase #1565] [TC_ASSIGNMENT_69] Bearer token sai — đổi status bài tập — trả 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1838",
+          "title": "[Qase #1566] [TC_ASSIGNMENT_70] Giáo viên phụ trách lớp — xóa mềm bài tập — detail và list không còn",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1839",
+          "title": "[Qase #1567] [TC_ASSIGNMENT_71] Giáo viên không phụ trách lớp — xóa bài tập lớp khác — bị chặn 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1840",
+          "title": "[Qase #1568] [TC_ASSIGNMENT_72] Học viên — xóa bài tập — bị chặn 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1841",
+          "title": "[Qase #1569] [TC_ASSIGNMENT_73] Quản trị viên — xóa bài tập — bị chặn 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1842",
+          "title": "[Qase #1570] [TC_ASSIGNMENT_74] Giáo viên — xóa bài tập không tồn tại — trả 404",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1843",
+          "title": "[Qase #1571] [TC_ASSIGNMENT_75] Không token — xóa bài tập — trả 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "EAM-1844",
+          "title": "[Qase #1572] [TC_ASSIGNMENT_76] Bearer token sai — xóa bài tập — trả 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "12",
+          "qaseId": "UNMAPPED · chỉ report local",
+          "title": "[Qase #1541] [TC_ASSIGNMENT_45] Giáo viên phụ trách lớp — cập nhật hợp lệ — dữ liệu được lưu",
+          "status": "FAILED",
+          "evidence": "expected NaN to deeply equal 3; Không có case tương ứng trong export; không gửi Qase và không tạo case mới."
+        }
+      ]
+    },
+    {
+      "suite": 13,
+      "date": "2026-10-10",
+      "kind": "RECOVERED_REGRESSION_ORIGINAL",
+      "caseCountsAsReported": {
+        "total": 104,
+        "Passed": 78,
+        "Failed": 0,
+        "Blocked": 26,
+        "Skipped": 0
+      },
+      "httpRequests": 728,
+      "runner": "COMPLETED",
+      "verifiedApplicationBuild": null,
+      "trello": "https://trello.com/c/vAkapymL",
+      "sourceAttachment": "https://trello.com/1/cards/6ab4bdd95a8ade9c1c0695ae/attachments/6aca615200aab17132dfb07c/download/report-audited.html",
+      "sourceSha256": "a6f4aabc076e20d6eac3bc8ff656344421b48d9e922fa3853b3997e719168f41",
+      "cases": [
+        {
+          "suite": "13",
+          "qaseId": "EAM-2791",
+          "title": "[BE18-01] Học viên — bắt đầu attempt lần đầu cho assignment đang mở — tạo submission 201",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2792",
+          "title": "[BE18-02] Học viên — tạo attempt thứ 2 khi attempt trước IN_PROGRESS và còn lượt — 201",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2793",
+          "title": "[BE18-03] Học viên — tạo nhiều attempt khi maxSubmissions=null — 201",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2794",
+          "title": "[BE18-04] Học viên — kiểm tra submission và module đã lưu sau khi bắt đầu attempt — persistence",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2795",
+          "title": "[BE18-05] Không có token — không được bắt đầu attempt — 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2796",
+          "title": "[BE18-06] Token không hợp lệ — không được bắt đầu attempt — 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2797",
+          "title": "[BE18-07] Token hết hạn — không được bắt đầu attempt — 401",
+          "status": "BLOCKED",
+          "evidence": "BLOCKED genuine expired JWT required; Có phần kiểm thử bị Skip; không tính Passed toàn case."
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2798",
+          "title": "[BE18-08] Giáo viên gọi API dành cho học viên — bị từ chối — 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2799",
+          "title": "[BE18-09] Quản trị viên gọi API dành cho học viên — bị từ chối — 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2800",
+          "title": "[BE18-10] Học viên không thuộc class — không được bắt đầu attempt — 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2801",
+          "title": "[BE18-11] Assignment không tồn tại — không tạo attempt — 404",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2802",
+          "title": "[BE18-12] Assignment đã xóa mềm — không tạo attempt — 404",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2803",
+          "title": "[BE18-13] Assignment DRAFT — không được bắt đầu attempt — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2804",
+          "title": "[BE18-14] Chưa đến thời điểm openAt — không được bắt đầu attempt — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2805",
+          "title": "[BE18-15] Đã quá thời điểm closeAt — không được bắt đầu attempt — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2806",
+          "title": "[BE18-16] Đã đạt giới hạn maxSubmissions từ fixture — không tạo attempt — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2807",
+          "title": "[BE18-17] assignmentId không phải số — xác nhận lỗi validation và không trả 5xx",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2808",
+          "title": "[BE18-18] assignmentId là số âm — 404 hiện tại; cần chốt validation",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2809",
+          "title": "[BE18-19] Hai request đồng thời ở lượt cuối — không vượt giới hạn và không trùng attemptNumber",
+          "status": "BLOCKED",
+          "evidence": "Chỉ kiểm tra tuần tự/ngoài khoảng thời gian; chưa kiểm tra concurrency hoặc now bằng openAt/closeAt theo case Qase."
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2810",
+          "title": "[BE18-20] Thiếu assignmentId trên URL — xác nhận lỗi transport và không trả 5xx",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2811",
+          "title": "[BE18-21] maxSubmissions=1 — lần đầu tạo attempt, lần hai bị từ chối",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2812",
+          "title": "[BE18-22] Đang ở N-1 attempt với maxSubmissions=3 — tạo attempt cuối — 201",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2813",
+          "title": "[BE18-23] Đã đủ N=3 attempt — không tạo attempt thứ 4 — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2814",
+          "title": "[BE18-24A] now bằng openAt — xác nhận có được bắt đầu attempt hay không",
+          "status": "BLOCKED",
+          "evidence": "Chỉ kiểm tra tuần tự/ngoài khoảng thời gian; chưa kiểm tra concurrency hoặc now bằng openAt/closeAt theo case Qase."
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2815",
+          "title": "[BE18-24B] now bằng closeAt — xác nhận có được bắt đầu attempt hay không",
+          "status": "BLOCKED",
+          "evidence": "Chỉ kiểm tra tuần tự/ngoài khoảng thời gian; chưa kiểm tra concurrency hoặc now bằng openAt/closeAt theo case Qase."
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2816",
+          "title": "[BE18-25] Assignment không có module — xác nhận có được tạo attempt hay không",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2817",
+          "title": "[BE18-26] Tài khoản bị khóa sau khi đăng nhập — xác nhận quyền bắt đầu attempt",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2818",
+          "title": "[BE18-27] Đã có attempt IN_PROGRESS và maxSubmissions=1 — xác nhận xử lý attempt trùng",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2819",
+          "title": "[BE18-28] Không thuộc class đồng thời assignment DRAFT — xác nhận thứ tự ưu tiên lỗi",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2820",
+          "title": "[BE18-29] Học viên bị remove khỏi class — không được bắt đầu attempt — 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2821",
+          "title": "[BE18-30] Hai học viên cùng làm một assignment — attemptNumber được tính riêng — 201",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2822",
+          "title": "[BE18-31] Concurrency với maxSubmissions=null — không trùng attemptNumber và không 5xx",
+          "status": "BLOCKED",
+          "evidence": "Chỉ kiểm tra tuần tự/ngoài khoảng thời gian; chưa kiểm tra concurrency hoặc now bằng openAt/closeAt theo case Qase."
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2823",
+          "title": "[BE18-32] assignmentId=0 — 404 hiện tại; cần chốt validation",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2824",
+          "title": "[BE18-33] assignmentId vượt giới hạn long — xác nhận lỗi validation và không trả 5xx",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2825",
+          "title": "[BE18-34] assignmentId là số thập phân — xác nhận lỗi validation và không trả 5xx",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2826",
+          "title": "[BE18-35A] Body JSON có field thừa — xác nhận xử lý và không trả 5xx",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2827",
+          "title": "[BE18-35B] Body JSON sai cú pháp — xác nhận lỗi và không trả 5xx",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2828",
+          "title": "[BE18-36] Dùng GET thay vì POST — xác nhận lỗi method và không tạo attempt",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2829",
+          "title": "[BE18-39] Học viên — xem danh sách submission của mình — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2830",
+          "title": "[BE18-40] Giáo viên — lọc theo assignmentId — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2831",
+          "title": "[BE18-41] Không có token — xem danh sách — 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2832",
+          "title": "[BE18-42] Học viên — studentId của người khác — 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2833",
+          "title": "[BE18-43A] page=0 — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2834",
+          "title": "[BE18-43B] limit=101 — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2835",
+          "title": "[BE18-44] Học viên — xem submission của mình — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2836",
+          "title": "[BE18-45] Học viên — xem submission người khác — 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2837",
+          "title": "[BE18-46] Submission không tồn tại — 404",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2838",
+          "title": "[BE18-47] Không có token — xem detail — 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2839",
+          "title": "[BE18-48] Học viên — xem submission IN_PROGRESS của mình — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2840",
+          "title": "[BE18-76] Giáo viên — xem submission thuộc lớp mình — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2841",
+          "title": "[BE18-77] Quản trị viên — xem submission — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2842",
+          "title": "[BE18-78A] id=abc — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2843",
+          "title": "[BE18-78B] id=-1 — 404 hiện tại; cần chốt validation",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2851",
+          "title": "[BE18-54] Học viên — xem module SUBMITTED — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2852",
+          "title": "[BE18-55] Module IN_PROGRESS — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2853",
+          "title": "[BE18-56] Học viên — xem module người khác — 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2854",
+          "title": "[BE18-57] Module không tồn tại — 404",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2855",
+          "title": "[BE18-58] Module GRADED — correctAnswer xuất hiện — 200",
+          "status": "BLOCKED",
+          "evidence": "BLOCKED: Owned GRADED module fixture required; Có phần kiểm thử bị Skip; không tính Passed toàn case."
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2856",
+          "title": "[BE18-81] Không có token — xem module — 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2870",
+          "title": "[BE18-71] Học viên — lấy presigned document URL — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2871",
+          "title": "[BE18-72] MIME document không hỗ trợ — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2872",
+          "title": "[BE18-73] Module không phải Writing — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2873",
+          "title": "[BE18-74] Không có token — upload document — 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2874",
+          "title": "[BE18-75] Giáo viên — upload document — 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2865",
+          "title": "[BE18-66] Học viên — lấy presigned audio URL — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2866",
+          "title": "[BE18-67] MIME audio không hỗ trợ — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2867",
+          "title": "[BE18-68] Module không phải Speaking — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2868",
+          "title": "[BE18-69] Không có token — upload audio — 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2869",
+          "title": "[BE18-70] Giáo viên — upload audio — 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2857",
+          "title": "[BE18-59] Học viên — nộp đáp án Quiz — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2858",
+          "title": "[BE18-60] Học viên — nộp Short Answer — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2859",
+          "title": "[BE18-61] Nộp module lần hai — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2860",
+          "title": "[BE18-62] Answers rỗng — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2861",
+          "title": "[BE18-63] Question không thuộc module — 404",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2862",
+          "title": "[BE18-64] Giáo viên — submit module — 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2863",
+          "title": "[BE18-65] Quiz content sai shape — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2864",
+          "title": "[BE18-82] Không có token — submit module — 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2844",
+          "title": "[BE18-49] Học viên — nộp attempt của mình — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2845",
+          "title": "[BE18-50] Nộp lại submission đã SUBMITTED — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2846",
+          "title": "[BE18-51] Submission không tồn tại — 404",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2847",
+          "title": "[BE18-52] Học viên — nộp submission người khác — 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2848",
+          "title": "[BE18-53] Giáo viên — nộp submission — 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2849",
+          "title": "[BE18-79] Không có token — nộp submission — 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2850",
+          "title": "[BE18-80] Persistence — submit chuyển SUBMITTED — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2375",
+          "title": "[BE18-EXT-01] Giáo viên khác lớp — xem submission — 403",
+          "status": "BLOCKED",
+          "evidence": "Case có trong export nhưng không có request trong bộ regression này; chưa thực thi."
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2376",
+          "title": "[BE18-EXT-02] Giáo viên khác lớp — lọc danh sách assignment — 403",
+          "status": "BLOCKED",
+          "evidence": "Case có trong export nhưng không có request trong bộ regression này; chưa thực thi."
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2377",
+          "title": "[BE18-EXT-03] Học viên B — xin document upload URL cho module của A — 403",
+          "status": "BLOCKED",
+          "evidence": "Case có trong export nhưng không có request trong bộ regression này; chưa thực thi."
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2378",
+          "title": "[BE18-EXT-04] Học viên B — xin audio upload URL cho module của A — 403",
+          "status": "BLOCKED",
+          "evidence": "Case có trong export nhưng không có request trong bộ regression này; chưa thực thi."
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2379",
+          "title": "[BE18-EXT-05] Học viên B — nộp Quiz module của A — 403",
+          "status": "BLOCKED",
+          "evidence": "Case có trong export nhưng không có request trong bộ regression này; chưa thực thi."
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2380",
+          "title": "[BE18-EXT-06] Học viên A — lọc assignment chỉ có bài của B — mảng rỗng",
+          "status": "BLOCKED",
+          "evidence": "Case có trong export nhưng không có request trong bộ regression này; chưa thực thi."
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2381",
+          "title": "[BE18-EXT-07] Học viên A — lọc assignment có bài A/B — chỉ thấy bài A",
+          "status": "BLOCKED",
+          "evidence": "Case có trong export nhưng không có request trong bộ regression này; chưa thực thi."
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2382",
+          "title": "[BE18-EXT-08] Chấm AUTO MULTIPLE_CHOICE — trả lời đúng được 5 điểm",
+          "status": "BLOCKED",
+          "evidence": "Case có trong export nhưng không có request trong bộ regression này; chưa thực thi."
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2383",
+          "title": "[BE18-EXT-09] Chấm AUTO MULTIPLE_CHOICE — trả lời sai được 0 điểm",
+          "status": "BLOCKED",
+          "evidence": "Case có trong export nhưng không có request trong bộ regression này; chưa thực thi."
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2384",
+          "title": "[BE18-EXT-10] Chấm AUTO SHORT_ANSWER — trả lời đúng được 5 điểm",
+          "status": "BLOCKED",
+          "evidence": "Case có trong export nhưng không có request trong bộ regression này; chưa thực thi."
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2385",
+          "title": "[BE18-EXT-11] Chấm AUTO SHORT_ANSWER — trả lời sai được 0 điểm",
+          "status": "BLOCKED",
+          "evidence": "Case có trong export nhưng không có request trong bộ regression này; chưa thực thi."
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2386",
+          "title": "[BE18-EXT-12] Assignment PUBLISHED chuyển CLOSED — không bắt đầu attempt",
+          "status": "BLOCKED",
+          "evidence": "Case có trong export nhưng không có request trong bộ regression này; chưa thực thi."
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2387",
+          "title": "[BE18-EXT-13] Attempt SUBMITTED vẫn tính vào maxSubmissions=1",
+          "status": "BLOCKED",
+          "evidence": "Case có trong export nhưng không có request trong bộ regression này; chưa thực thi."
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2388",
+          "title": "[BE18-EXT-14] Nộp module sau closeAt — cần chốt hạn nộp",
+          "status": "BLOCKED",
+          "evidence": "Case có trong export nhưng không có request trong bộ regression này; chưa thực thi."
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2389",
+          "title": "[BE18-EXT-15] Nộp module sau assignment chuyển CLOSED — cần chốt nghiệp vụ",
+          "status": "BLOCKED",
+          "evidence": "Case có trong export nhưng không có request trong bộ regression này; chưa thực thi."
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2390",
+          "title": "[BE18-EXT-16] JWT hợp lệ ngay trước exp — vẫn được xác thực",
+          "status": "BLOCKED",
+          "evidence": "Case có trong export nhưng không có request trong bộ regression này; chưa thực thi."
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2391",
+          "title": "[BE18-EXT-17] JWT tại đúng exp — bị từ chối",
+          "status": "BLOCKED",
+          "evidence": "Case có trong export nhưng không có request trong bộ regression này; chưa thực thi."
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2392",
+          "title": "[BE18-EXT-18] JWT ngay sau exp — bị từ chối",
+          "status": "BLOCKED",
+          "evidence": "Case có trong export nhưng không có request trong bộ regression này; chưa thực thi."
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2393",
+          "title": "[BE18-EXT-19] JSON sai cú pháp khi nộp module — 400",
+          "status": "BLOCKED",
+          "evidence": "Case có trong export nhưng không có request trong bộ regression này; chưa thực thi."
+        },
+        {
+          "suite": "13",
+          "qaseId": "EAM-2394",
+          "title": "[BE18-EXT-20] Quiz gửi trùng questionId — 400",
+          "status": "BLOCKED",
+          "evidence": "Case có trong export nhưng không có request trong bộ regression này; chưa thực thi."
+        }
+      ]
+    },
+    {
+      "suite": 14,
+      "date": "2026-10-10",
+      "kind": "RECOVERED_REGRESSION_ORIGINAL",
+      "caseCountsAsReported": {
+        "total": 74,
+        "Passed": 72,
+        "Failed": 0,
+        "Blocked": 2,
+        "Skipped": 0
+      },
+      "httpRequests": 161,
+      "runner": "COMPLETED",
+      "verifiedApplicationBuild": null,
+      "trello": "https://trello.com/c/vAkapymL",
+      "sourceAttachment": "https://trello.com/1/cards/6ab4bdd95a8ade9c1c0695ae/attachments/6aca615200aab17132dfb07c/download/report-audited.html",
+      "sourceSha256": "a6f4aabc076e20d6eac3bc8ff656344421b48d9e922fa3853b3997e719168f41",
+      "cases": [
+        {
+          "suite": "14",
+          "qaseId": "EAM-2999",
+          "title": "[BE20-01] Giáo viên phụ trách lớp — list evaluation học viên — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3000",
+          "title": "[BE20-02] Giáo viên — list dùng page/limit mặc định — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3001",
+          "title": "[BE20-03] Giáo viên — filter theo classId — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3002",
+          "title": "[BE20-04] Giáo viên — list sort createdAt giảm dần — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3003",
+          "title": "[BE20-05] Giáo viên — trang 2 không lặp record — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3004",
+          "title": "[BE20-06] Học viên — list evaluation của mình — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3005",
+          "title": "[BE20-07] Học viên — list evaluation học viên khác — 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3006",
+          "title": "[BE20-08] Quản trị viên — list evaluation — 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3007",
+          "title": "[BE20-09] Không gửi token — list evaluation — 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3008",
+          "title": "[BE20-10] Giáo viên — studentId không tồn tại — 404",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3009",
+          "title": "[BE20-11] Giáo viên — page=0 — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3010",
+          "title": "[BE20-12] Giáo viên — limit=101 — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3011",
+          "title": "[BE20-13] Giáo viên — classId âm (query param) — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3012",
+          "title": "[BE20-14] Giáo viên — studentId abc (path param) — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3013",
+          "title": "[BE20-15] Giáo viên — studentId=-1 (path param) — 404",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3014",
+          "title": "[BE20-16] Giáo viên — classId abc (query param) — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3015",
+          "title": "[BE20-17] Giáo viên — page abc (query param) — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3016",
+          "title": "[BE20-18] Giáo viên — limit=100 (boundary max hợp lệ) — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3017",
+          "title": "[BE20-19] Giáo viên — trang vượt tổng số record — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3018",
+          "title": "[BE20-20] Giáo viên — học viên chưa có evaluation nào — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3019",
+          "title": "[BE20-64] Giáo viên — filter classId không tồn tại trong DB — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3020",
+          "title": "[BE20-65] Giáo viên — limit=1 (boundary min hợp lệ) — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3021",
+          "title": "[BE20-69] Token sai định dạng — list evaluation — 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3022",
+          "title": "[BE20-73] Giáo viên KHÔNG phụ trách lớp — list evaluation học viên — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3023",
+          "title": "[BE20-76] Token đã hết hạn — list evaluation — 401",
+          "status": "BLOCKED",
+          "evidence": "BLOCKED genuine staging expiredAccessToken required; Có phần kiểm thử bị Skip; không tính Passed toàn case."
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3024",
+          "title": "[BE20-21] Giáo viên phụ trách — tạo evaluation — 201",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3025",
+          "title": "[BE20-22] Giáo viên — tạo lặp cùng student/class — 201",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3027",
+          "title": "[BE20-23] Học viên — tạo evaluation — 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3028",
+          "title": "[BE20-24] Quản trị viên — tạo evaluation — 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3029",
+          "title": "[BE20-25] Giáo viên không phụ trách lớp — tạo evaluation — 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3030",
+          "title": "[BE20-26] Giáo viên — create student không phải thành viên lớp — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3031",
+          "title": "[BE20-27] Giáo viên — create content chỉ toàn khoảng trắng — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3032",
+          "title": "[BE20-28] Giáo viên — create thiếu classId — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3033",
+          "title": "[BE20-29] Giáo viên — create thiếu content — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3034",
+          "title": "[BE20-30] Giáo viên — create student không tồn tại — 404",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3035",
+          "title": "[BE20-31] Giáo viên — create class không tồn tại — 404",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3036",
+          "title": "[BE20-32] Giáo viên — create JSON sai cú pháp — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3037",
+          "title": "[BE20-33] Không gửi token — create evaluation — 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3038",
+          "title": "[BE20-34] Giáo viên — create content vượt giới hạn — chờ BE xác nhận",
+          "status": "BLOCKED",
+          "evidence": "Case có trong export nhưng không có request trong bộ regression này; chưa thực thi."
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3039",
+          "title": "[BE20-66] Giáo viên — create classId=0 trong body — 404",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3040",
+          "title": "[BE20-70] Giáo viên — create content=null — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3041",
+          "title": "[BE20-71] Giáo viên — create body có field thừa — 201",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3026",
+          "title": "[BE20-67] Giáo viên — xác minh content và field sau khi tạo — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3042",
+          "title": "[BE20-35] Giáo viên (tác giả) — xem detail evaluation — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3043",
+          "title": "[BE20-36] Học viên — xem detail evaluation của mình — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3044",
+          "title": "[BE20-37] Học viên — xem detail evaluation của người khác — 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3045",
+          "title": "[BE20-38] Quản trị viên — xem detail evaluation — 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3046",
+          "title": "[BE20-39] Không gửi token — xem detail — 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3047",
+          "title": "[BE20-40] Giáo viên — detail evaluation không tồn tại — 404",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3048",
+          "title": "[BE20-41] Giáo viên — evaluationId abc (path param) — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3049",
+          "title": "[BE20-42] Giáo viên — evaluationId=-1 (path param) — 404",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3050",
+          "title": "[BE20-61] Giáo viên khác (không phải tác giả) — xem detail — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3064",
+          "title": "[BE20-68] Giáo viên — GET evaluation sau khi đã xóa — 404",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3051",
+          "title": "[BE20-43] Tác giả — update evaluation và xác minh persist — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3052",
+          "title": "[BE20-44] Giáo viên không phải tác giả — update — 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3053",
+          "title": "[BE20-45] Học viên — update evaluation của mình — 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3054",
+          "title": "[BE20-46] Quản trị viên — update evaluation — 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3055",
+          "title": "[BE20-47] Giáo viên — update body rỗng {} — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3056",
+          "title": "[BE20-48] Giáo viên — update content chỉ toàn khoảng trắng — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3057",
+          "title": "[BE20-49] Giáo viên — update JSON sai cú pháp — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3058",
+          "title": "[BE20-50] Không gửi token — update evaluation — 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3059",
+          "title": "[BE20-51] Giáo viên — update evaluation không tồn tại — 404",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3060",
+          "title": "[BE20-52] Giáo viên — update evaluationId abc (path param) — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3061",
+          "title": "[BE20-62] Giáo viên — update evaluationId=-1 (path param) — 404",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3062",
+          "title": "[BE20-72] Giáo viên — PUT body có classId thừa — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3063",
+          "title": "[BE20-53] Tác giả — delete evaluation — 200",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3065",
+          "title": "[BE20-54] Giáo viên — delete lần hai — 404",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3066",
+          "title": "[BE20-55] Giáo viên không phải tác giả — delete — 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3067",
+          "title": "[BE20-56] Học viên — delete evaluation của mình — 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3068",
+          "title": "[BE20-57] Quản trị viên — delete evaluation — 403",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3069",
+          "title": "[BE20-58] Không gửi token — delete evaluation — 401",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3070",
+          "title": "[BE20-59] Giáo viên — delete evaluation không tồn tại — 404",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3071",
+          "title": "[BE20-60] Giáo viên — delete evaluationId abc (path param) — 400",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "14",
+          "qaseId": "EAM-3072",
+          "title": "[BE20-63] Giáo viên — delete evaluationId=-1 (path param) — 404",
+          "status": "PASSED",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "suite": 15,
+      "date": "2026-10-10",
+      "kind": "RECOVERED_REGRESSION_ORIGINAL",
+      "caseCountsAsReported": {
+        "total": 121,
+        "Passed": 70,
+        "Failed": 0,
+        "Blocked": 39,
+        "Skipped": 12
+      },
+      "httpRequests": 2063,
+      "runner": "COMPLETED",
+      "verifiedApplicationBuild": null,
+      "trello": "https://trello.com/c/vAkapymL",
+      "sourceAttachment": "https://trello.com/1/cards/6ab4bdd95a8ade9c1c0695ae/attachments/6aca615200aab17132dfb07c/download/report-audited.html",
+      "sourceSha256": "a6f4aabc076e20d6eac3bc8ff656344421b48d9e922fa3853b3997e719168f41",
+      "cases": [
+        {
+          "suite": "15",
+          "qaseId": "EAM-3258",
+          "title": "[BE19-REQ-001] Giáo viên phụ trách xem điểm theo submission module",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3354",
+          "title": "[BE19-REQ-097] Module mới tạo luôn có grading, không 404 chưa chấm",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3356",
+          "title": "[BE19-REQ-099] AI chưa được duyệt không được ghi điểm cuối",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-099: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3357",
+          "title": "[BE19-REQ-100] Học viên xem điểm của mình sau giáo viên duyệt",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-100: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3377",
+          "title": "[BE19-REQ-104] Học viên chưa được xem điểm/kết quả grading trước giáo viên duyệt",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-104: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3259",
+          "title": "[BE19-REQ-002] Yêu cầu AI cho WRITING PENDING đã nộp [Có điều kiện phạm vi]",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-002: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3260",
+          "title": "[BE19-REQ-003] Yêu cầu AI cho SPEAKING PENDING đã nộp",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-003: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3261",
+          "title": "[BE19-REQ-004] Module chưa nộp",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3262",
+          "title": "[BE19-REQ-005] Không phân tích AI cho READING",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-005: BLOCKED Submitted READING/LISTENING with grading PENDING required; normal submit auto-completes. Requires controlled QA fixture."
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3263",
+          "title": "[BE19-REQ-006] Không phân tích AI cho LISTENING",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-006: BLOCKED Submitted READING/LISTENING with grading PENDING required; normal submit auto-completes. Requires controlled QA fixture."
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3264",
+          "title": "[BE19-REQ-007] Nhập điểm hợp lệ 0 với M=10",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3265",
+          "title": "[BE19-REQ-008] Nhập điểm hợp lệ 10 với M=10",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3266",
+          "title": "[BE19-REQ-009] Nhập điểm hợp lệ 7.5 với M=10",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3267",
+          "title": "[BE19-REQ-010] Thiếu finalScore",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3268",
+          "title": "[BE19-REQ-011] finalScore null",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3269",
+          "title": "[BE19-REQ-012] Điểm âm",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3270",
+          "title": "[BE19-REQ-013] Điểm vượt M",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3271",
+          "title": "[BE19-REQ-014] Điểm sai kiểu chuỗi chữ",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3272",
+          "title": "[BE19-REQ-015] Điểm sai kiểu object",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3273",
+          "title": "[BE19-REQ-016] Điểm sai kiểu boolean",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3355",
+          "title": "[BE19-REQ-098] Điểm bằng giá trị số không tạo log mới",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3360",
+          "title": "[BE19-REQ-103] Đã nộp bài, giáo viên chấm ngay khi chưa hết hạn",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3298",
+          "title": "[BE19-REQ-041] Teacher xem lịch sử điểm",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3299",
+          "title": "[BE19-REQ-042] Admin xem lịch sử điểm lớp giáo viên khác",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3300",
+          "title": "[BE19-REQ-043] Grading chưa có lịch sử",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3274",
+          "title": "[BE19-REQ-017] Teacher đọc annotation",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3275",
+          "title": "[BE19-REQ-018] Answer chưa có annotation",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3378",
+          "title": "[BE19-REQ-105] Học viên chưa được xem kết quả chữa bài/annotation trước giáo viên duyệt",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-105: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3276",
+          "title": "[BE19-REQ-019] Thêm annotation teacher",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3277",
+          "title": "[BE19-REQ-020] Offset bắt đầu bằng kết thúc",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3278",
+          "title": "[BE19-REQ-021] Thiếu startOffset",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3279",
+          "title": "[BE19-REQ-022] Thiếu endOffset",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3280",
+          "title": "[BE19-REQ-023] startOffset null",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3281",
+          "title": "[BE19-REQ-024] endOffset null",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3282",
+          "title": "[BE19-REQ-025] endOffset nhỏ hơn startOffset",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3283",
+          "title": "[BE19-REQ-026] Offset chuỗi chữ",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3284",
+          "title": "[BE19-REQ-027] Offset sai kiểu object",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3285",
+          "title": "[BE19-REQ-028] Duyệt annotation AI thành ACCEPTED",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-028: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3286",
+          "title": "[BE19-REQ-029] Duyệt annotation AI thành REJECTED",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-029: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3287",
+          "title": "[BE19-REQ-030] Không duyệt annotation do teacher tạo",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3288",
+          "title": "[BE19-REQ-031] Thiếu reviewStatus",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-031: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3289",
+          "title": "[BE19-REQ-032] reviewStatus null",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-032: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3290",
+          "title": "[BE19-REQ-033] reviewStatus rỗng",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-033: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3291",
+          "title": "[BE19-REQ-034] reviewStatus chỉ khoảng trắng",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-034: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3292",
+          "title": "[BE19-REQ-035] Không cho đưa về PENDING",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-035: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3293",
+          "title": "[BE19-REQ-036] Enum không hợp lệ",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-036: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3294",
+          "title": "[BE19-REQ-037] reviewStatus sai kiểu object",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-037: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3358",
+          "title": "[BE19-REQ-101] Đổi duyệt annotation AI ACCEPTED sang REJECTED",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-101: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3359",
+          "title": "[BE19-REQ-102] Đổi duyệt annotation AI REJECTED sang ACCEPTED",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-102: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3295",
+          "title": "[BE19-REQ-038] Xóa annotation TEACHER",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3296",
+          "title": "[BE19-REQ-039] Xóa annotation AI",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-039: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3297",
+          "title": "[BE19-REQ-040] Xóa lần hai",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3301",
+          "title": "[BE19-REQ-044] Không token bị từ chối",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3302",
+          "title": "[BE19-REQ-045] Token sai chữ ký bị từ chối",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3303",
+          "title": "[BE19-REQ-046] Token đã hết hạn bị từ chối",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-046: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3304",
+          "title": "[BE19-REQ-047] Không token bị từ chối",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3305",
+          "title": "[BE19-REQ-048] Token sai chữ ký bị từ chối",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3306",
+          "title": "[BE19-REQ-049] Token đã hết hạn bị từ chối",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-049: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3307",
+          "title": "[BE19-REQ-050] Không token bị từ chối",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3308",
+          "title": "[BE19-REQ-051] Token sai chữ ký bị từ chối",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3309",
+          "title": "[BE19-REQ-052] Token đã hết hạn bị từ chối",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-052: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3310",
+          "title": "[BE19-REQ-053] Không token bị từ chối",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3311",
+          "title": "[BE19-REQ-054] Token sai chữ ký bị từ chối",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3312",
+          "title": "[BE19-REQ-055] Token đã hết hạn bị từ chối",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-055: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3313",
+          "title": "[BE19-REQ-056] Không token bị từ chối",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3314",
+          "title": "[BE19-REQ-057] Token sai chữ ký bị từ chối",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3315",
+          "title": "[BE19-REQ-058] Token đã hết hạn bị từ chối",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-058: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3316",
+          "title": "[BE19-REQ-059] Không token bị từ chối",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-059: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3317",
+          "title": "[BE19-REQ-060] Token sai chữ ký bị từ chối",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-060: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3318",
+          "title": "[BE19-REQ-061] Token đã hết hạn bị từ chối",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-061: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3319",
+          "title": "[BE19-REQ-062] Không token bị từ chối",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3320",
+          "title": "[BE19-REQ-063] Token sai chữ ký bị từ chối",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3321",
+          "title": "[BE19-REQ-064] Token đã hết hạn bị từ chối",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-064: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3322",
+          "title": "[BE19-REQ-065] Không token bị từ chối",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3323",
+          "title": "[BE19-REQ-066] Token sai chữ ký bị từ chối",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3324",
+          "title": "[BE19-REQ-067] Token đã hết hạn bị từ chối",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-067: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3325",
+          "title": "[BE19-REQ-068] Role S1 không có quyền endpoint",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3326",
+          "title": "[BE19-REQ-069] Role S1 không có quyền endpoint",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3327",
+          "title": "[BE19-REQ-070] Giáo viên lớp khác truy cập tài nguyên T1",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3328",
+          "title": "[BE19-REQ-071] Role S1 không có quyền endpoint",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3329",
+          "title": "[BE19-REQ-072] Role S1 không có quyền endpoint",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-072: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3330",
+          "title": "[BE19-REQ-073] Role S1 không có quyền endpoint",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3331",
+          "title": "[BE19-REQ-074] Role S1 không có quyền endpoint",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3332",
+          "title": "[BE19-REQ-075] ID dương không tồn tại",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3333",
+          "title": "[BE19-REQ-076] Path ID sai định dạng",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3334",
+          "title": "[BE19-REQ-077] ID dương không tồn tại",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3335",
+          "title": "[BE19-REQ-078] Path ID sai định dạng",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3336",
+          "title": "[BE19-REQ-079] ID dương không tồn tại",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3337",
+          "title": "[BE19-REQ-080] Path ID sai định dạng",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3338",
+          "title": "[BE19-REQ-081] ID dương không tồn tại",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3339",
+          "title": "[BE19-REQ-082] Path ID sai định dạng",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3340",
+          "title": "[BE19-REQ-083] ID dương không tồn tại",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3341",
+          "title": "[BE19-REQ-084] Path ID sai định dạng",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3342",
+          "title": "[BE19-REQ-085] ID dương không tồn tại",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-085: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3343",
+          "title": "[BE19-REQ-086] Path ID sai định dạng",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-086: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3344",
+          "title": "[BE19-REQ-087] ID dương không tồn tại",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3345",
+          "title": "[BE19-REQ-088] Path ID sai định dạng",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3346",
+          "title": "[BE19-REQ-089] ID dương không tồn tại",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3347",
+          "title": "[BE19-REQ-090] Path ID sai định dạng",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3348",
+          "title": "[BE19-REQ-091] JSON hỏng cú pháp",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3349",
+          "title": "[BE19-REQ-092] Không có request body",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3350",
+          "title": "[BE19-REQ-093] JSON hỏng cú pháp",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3351",
+          "title": "[BE19-REQ-094] Không có request body",
+          "status": "PASSED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3352",
+          "title": "[BE19-REQ-095] JSON hỏng cú pháp",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-095: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3353",
+          "title": "[BE19-REQ-096] Không có request body",
+          "status": "BLOCKED",
+          "evidence": "BE19-REQ-096: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3361",
+          "title": "[BE19-OBS-001] Đọc grading qua #51",
+          "status": "SKIPPED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3362",
+          "title": "[BE19-OBS-002] Quan sát quyền admin ở #51",
+          "status": "SKIPPED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3363",
+          "title": "[BE19-OBS-003] Danh sách grading qua #52",
+          "status": "SKIPPED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3364",
+          "title": "[BE19-OBS-004] Quan sát bộ lọc và quyền admin ở #52",
+          "status": "SKIPPED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3365",
+          "title": "[BE19-OBS-005] Offset trên text so với JSON",
+          "status": "SKIPPED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3366",
+          "title": "[BE19-OBS-006] Offset trên Unicode và emoji",
+          "status": "SKIPPED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3367",
+          "title": "[BE19-OBS-007] Offset thập phân",
+          "status": "SKIPPED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3368",
+          "title": "[BE19-OBS-008] Enum hoa thường và khoảng trắng",
+          "status": "BLOCKED",
+          "evidence": "BE19-OBS-008: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3369",
+          "title": "[BE19-OBS-009] Gọi lại AI ở FAILED",
+          "status": "BLOCKED",
+          "evidence": "BE19-OBS-009: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3370",
+          "title": "[BE19-OBS-010] Gửi yêu cầu AI lặp",
+          "status": "BLOCKED",
+          "evidence": "BE19-OBS-010: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3371",
+          "title": "[BE19-OBS-011] Quan sát phân trang annotation",
+          "status": "SKIPPED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3372",
+          "title": "[BE19-OBS-012] Quan sát phân trang change-log",
+          "status": "SKIPPED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3373",
+          "title": "[BE19-OBS-013] AI và giáo viên chấm xen kẽ",
+          "status": "BLOCKED",
+          "evidence": "BE19-OBS-013: BLOCKED external AI/audio/approval fixture"
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3374",
+          "title": "[BE19-OBS-014] Bài chưa nộp: quan sát response và dữ liệu",
+          "status": "SKIPPED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3375",
+          "title": "[BE19-OBS-015] Offset vượt độ dài text hiển thị",
+          "status": "SKIPPED",
+          "evidence": ""
+        },
+        {
+          "suite": "15",
+          "qaseId": "EAM-3376",
+          "title": "[BE19-OBS-016] Điểm dạng numeric string",
+          "status": "SKIPPED",
+          "evidence": ""
+        }
+      ]
+    }
+  ],
+  "savedApiArtifactCount": 83,
+  "policy": "Original reports recovered. Individual issue probes from 17 Nov are supplemental and excluded from original suite counts."
+}

@@ -1,0 +1,552 @@
+{
+  "name": "classes-original",
+  "collection": "test/api/collections/classes/primary-qase.source.postman_collection.json",
+  "collectionSha256": "eeac23e6ff56b33367a1819fa6a97c5aa77b4ee0d70b62f3371cba88b41d2795",
+  "exitCode": 1,
+  "stats": {
+    "iterations": {
+      "total": 1,
+      "pending": 0,
+      "failed": 0
+    },
+    "items": {
+      "total": 68,
+      "pending": 0,
+      "failed": 0
+    },
+    "scripts": {
+      "total": 136,
+      "pending": 0,
+      "failed": 0
+    },
+    "prerequests": {
+      "total": 68,
+      "pending": 0,
+      "failed": 0
+    },
+    "requests": {
+      "total": 135,
+      "pending": 0,
+      "failed": 0
+    },
+    "tests": {
+      "total": 68,
+      "pending": 0,
+      "failed": 0
+    },
+    "assertions": {
+      "total": 68,
+      "pending": 0,
+      "failed": 10
+    },
+    "testScripts": {
+      "total": 68,
+      "pending": 0,
+      "failed": 0
+    },
+    "prerequestScripts": {
+      "total": 68,
+      "pending": 0,
+      "failed": 0
+    }
+  },
+  "executions": [
+    {
+      "name": "Tạo classMainId",
+      "cursorPosition": 0,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "Tạo classUnassignedId",
+      "cursorPosition": 1,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "Tạo classUpdId",
+      "cursorPosition": 2,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "Tạo classBlockId",
+      "cursorPosition": 3,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "Tạo emptyClassId",
+      "cursorPosition": 4,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "Tạo classAddId",
+      "cursorPosition": 5,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "Thêm member chính",
+      "cursorPosition": 6,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "Thêm member chặn xóa",
+      "cursorPosition": 7,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1264 | Admin xem danh sách có phân trang",
+      "cursorPosition": 8,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1265 | Giáo viên chỉ thấy lớp được phân công",
+      "cursorPosition": 9,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1266 | Học viên thành viên thấy lớp mình tham gia",
+      "cursorPosition": 10,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1267 | Học viên không phải thành viên không thấy lớp",
+      "cursorPosition": 11,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1268 | Lọc status=ACTIVE",
+      "cursorPosition": 12,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1269 | Lọc status=COMPLETED",
+      "cursorPosition": 13,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1270 | Lọc status=CANCELLED",
+      "cursorPosition": 14,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1271 | Từ chối status filter sai",
+      "cursorPosition": 15,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1272 | Từ chối page=0",
+      "cursorPosition": 16,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1273 | Từ chối limit=0",
+      "cursorPosition": 17,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1274 | Không có token",
+      "cursorPosition": 18,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1319 | S11-ID-01 - Tạo lớp có teacherId rỗng phải trả 4xx, không được 5xx",
+      "cursorPosition": 19,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1320 | S11-ID-02 - Cập nhật lớp có teacherId rỗng phải trả 4xx, không được 5xx",
+      "cursorPosition": 20,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1321 | S11-ID-03 - Thêm học viên có studentId rỗng phải trả 4xx, không được 5xx",
+      "cursorPosition": 21,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1322 | S11-ID-04 - Thiếu classId trên URL phải trả 4xx, không được 5xx",
+      "cursorPosition": 22,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1323 | S11-ID-05 - Thiếu memberId trên URL phải trả 4xx, không được 5xx",
+      "cursorPosition": 23,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1275 | Chi tiết lớp có giáo viên và thành viênCount",
+      "cursorPosition": 24,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1276 | Chi tiết lớp chưa có giáo viên",
+      "cursorPosition": 25,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1277 | Lớp không tồn tại",
+      "cursorPosition": 26,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1278 | Học viên không phải thành viên xem chi tiết lớp",
+      "cursorPosition": 27,
+      "assertions": 1,
+      "status": "FAILED",
+      "errors": [
+        "expected response to have status code 403 but got 200"
+      ]
+    },
+    {
+      "name": "EAM-1279 | Tạo lớp hợp lệ",
+      "cursorPosition": 28,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1280 | Từ chối name rỗng",
+      "cursorPosition": 29,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1281 | Từ chối endDate trước startDate",
+      "cursorPosition": 30,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1282 | Từ chối giáo viênId không tồn tại",
+      "cursorPosition": 31,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1283 | Từ chối giáo viênId là học viên",
+      "cursorPosition": 32,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1284 | Từ chối name 151 ký tự",
+      "cursorPosition": 33,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1285 | Chấp nhận name đúng 150 ký tự (biên)",
+      "cursorPosition": 34,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1286 | Từ chối tên lớp trùng (cần xác nhận rule)",
+      "cursorPosition": 35,
+      "assertions": 1,
+      "status": "FAILED",
+      "errors": [
+        "expected response to have status code 400 but got 201"
+      ]
+    },
+    {
+      "name": "EAM-1287 | Giáo viên không được tạo lớp",
+      "cursorPosition": 36,
+      "assertions": 1,
+      "status": "FAILED",
+      "errors": [
+        "expected response to have status code 403 but got 201"
+      ]
+    },
+    {
+      "name": "EAM-1288 | Học viên không được tạo lớp",
+      "cursorPosition": 37,
+      "assertions": 1,
+      "status": "FAILED",
+      "errors": [
+        "expected response to have status code 403 but got 201"
+      ]
+    },
+    {
+      "name": "EAM-1289 | Cập nhật level, status, giáo viên hợp lệ",
+      "cursorPosition": 38,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1290 | Dữ liệu update được lưu",
+      "cursorPosition": 39,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1291 | Từ chối body rỗng",
+      "cursorPosition": 40,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1292 | Từ chối status không hợp lệ",
+      "cursorPosition": 41,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1293 | Từ chối endDate trước startDate",
+      "cursorPosition": 42,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1294 | Chuyển status COMPLETED và xác nhận đã lưu",
+      "cursorPosition": 43,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1295 | Update lớp không tồn tại",
+      "cursorPosition": 44,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1296 | Update giáo viênId không tồn tại",
+      "cursorPosition": 45,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1297 | Giáo viên không được update lớp",
+      "cursorPosition": 46,
+      "assertions": 1,
+      "status": "FAILED",
+      "errors": [
+        "expected response to have status code 403 but got 200"
+      ]
+    },
+    {
+      "name": "EAM-1298 | Không xóa lớp còn thành viên",
+      "cursorPosition": 47,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1299 | Lớp vẫn còn nguyên sau khi bị từ chối",
+      "cursorPosition": 48,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1300 | Xóa lớp rỗng",
+      "cursorPosition": 49,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1301 | Lớp đã xóa không còn",
+      "cursorPosition": 50,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1302 | Xóa lớp không tồn tại",
+      "cursorPosition": 51,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1303 | Giáo viên không được xóa lớp",
+      "cursorPosition": 52,
+      "assertions": 1,
+      "status": "FAILED",
+      "errors": [
+        "expected response to have status code 403 but got 409"
+      ]
+    },
+    {
+      "name": "EAM-1304 | Liệt kê thành viên lớp",
+      "cursorPosition": 53,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1305 | Lớp không tồn tại",
+      "cursorPosition": 54,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1306 | Học viên không phải thành viên xem thành viên lớp",
+      "cursorPosition": 55,
+      "assertions": 1,
+      "status": "FAILED",
+      "errors": [
+        "expected response to have status code 403 but got 200"
+      ]
+    },
+    {
+      "name": "EAM-1307 | Thêm học viên hợp lệ",
+      "cursorPosition": 56,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1308 | Từ chối thiếu học viênId",
+      "cursorPosition": 57,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1309 | Từ chối thêm trùng",
+      "cursorPosition": 58,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1310 | Lớp không tồn tại",
+      "cursorPosition": 59,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1311 | Học viên không tồn tại",
+      "cursorPosition": 60,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1312 | Từ chối học viênId là giáo viên",
+      "cursorPosition": 61,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1313 | Giáo viên không được thêm thành viên",
+      "cursorPosition": 62,
+      "assertions": 1,
+      "status": "FAILED",
+      "errors": [
+        "expected response to have status code 403 but got 201"
+      ]
+    },
+    {
+      "name": "EAM-1314 | Xóa thành viên hợp lệ",
+      "cursorPosition": 63,
+      "assertions": 1,
+      "status": "FAILED",
+      "errors": [
+        "expected response to have status code 200 but got 404"
+      ]
+    },
+    {
+      "name": "EAM-1315 | Member không còn trong danh sách",
+      "cursorPosition": 64,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1316 | Xóa thành viên thuộc lớp khác",
+      "cursorPosition": 65,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1317 | Member lớp khác không bị ảnh hưởng",
+      "cursorPosition": 66,
+      "assertions": 1,
+      "status": "PASSED",
+      "errors": []
+    },
+    {
+      "name": "EAM-1318 | Giáo viên không được xóa thành viên",
+      "cursorPosition": 67,
+      "assertions": 1,
+      "status": "FAILED",
+      "errors": [
+        "expected response to have status code 403 but got 404"
+      ]
+    }
+  ],
+  "rawPrivatePath": "D:\\ki7\\prj1-archive\\historical-bug-replay-20261117\\c66ebe2\\classes-original.raw.json"
+}

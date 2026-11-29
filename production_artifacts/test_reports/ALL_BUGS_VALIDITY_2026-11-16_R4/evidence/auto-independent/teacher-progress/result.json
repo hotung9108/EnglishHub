@@ -1,0 +1,180 @@
+{
+  "id": "teacher-progress",
+  "caseIds": [
+    "SCR_002",
+    "RES_006",
+    "RES_007"
+  ],
+  "startedAt": "2026-11-16T13:20:34.912Z",
+  "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\teacher-progress",
+  "steps": [],
+  "status": "OBSERVED",
+  "actual": {
+    "report": {
+      "classId": 153,
+      "completionRatePercent": 27.78,
+      "belowAverageRatePercent": 0,
+      "totalStudentCount": 3,
+      "scoredStudentCount": 1,
+      "belowAverageCount": 0,
+      "assignmentScores": [
+        {
+          "assignmentId": 480,
+          "title": "SEL179483509561254d3c6-WRITING-8ccc0d6cac",
+          "averageScorePercent": 0
+        },
+        {
+          "assignmentId": 482,
+          "title": "SEL179483509561254d3c6-READING-880741a5c6",
+          "averageScorePercent": 25
+        },
+        {
+          "assignmentId": 483,
+          "title": "SEL179483509561254d3c6-LISTENING-22cfa370ba",
+          "averageScorePercent": 100
+        },
+        {
+          "assignmentId": 484,
+          "title": "SEL179483509561254d3c6-READING-bc3d9bcb0b",
+          "averageScorePercent": 100
+        },
+        {
+          "assignmentId": 485,
+          "title": "SEL179483509561254d3c6-WRITING-eef3041a12",
+          "averageScorePercent": 50
+        },
+        {
+          "assignmentId": 486,
+          "title": "SEL179483509561254d3c6-READING-12f55941df",
+          "averageScorePercent": 100
+        }
+      ],
+      "laggingStudents": [],
+      "unscoredStudents": [
+        {
+          "studentId": 1332,
+          "fullName": "Selenium EmptyReport dfeebjbcea",
+          "completedAssignments": 0,
+          "totalAssignments": 6,
+          "completionRatePercent": 0,
+          "averageScorePercent": null
+        },
+        {
+          "studentId": 1258,
+          "fullName": "Selenium other bcdeeecaeh",
+          "completedAssignments": 0,
+          "totalAssignments": 6,
+          "completionRatePercent": 0,
+          "averageScorePercent": null
+        }
+      ]
+    }
+  },
+  "events": [
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium EmptyReport dfeebjbcea",
+        "email": "sel179483509561254d3c6-emptyreport-354419b24a@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1332,
+          "email": "sel179483509561254d3c6-emptyreport-354419b24a@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 553,
+      "at": "2026-11-16T13:20:35.467Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/153/members",
+      "request": {
+        "studentId": 1332
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 426
+      },
+      "durationMs": 410,
+      "at": "2026-11-16T13:20:35.878Z"
+    },
+    {
+      "role": "teacher",
+      "method": "GET",
+      "path": "/reports/classes/153/progress",
+      "status": 200,
+      "response": {
+        "classId": 153,
+        "completionRatePercent": 27.78,
+        "belowAverageRatePercent": 0,
+        "totalStudentCount": 3,
+        "scoredStudentCount": 1,
+        "belowAverageCount": 0,
+        "assignmentScores": [
+          {
+            "assignmentId": 480,
+            "title": "SEL179483509561254d3c6-WRITING-8ccc0d6cac",
+            "averageScorePercent": 0
+          },
+          {
+            "assignmentId": 482,
+            "title": "SEL179483509561254d3c6-READING-880741a5c6",
+            "averageScorePercent": 25
+          },
+          {
+            "assignmentId": 483,
+            "title": "SEL179483509561254d3c6-LISTENING-22cfa370ba",
+            "averageScorePercent": 100
+          },
+          {
+            "assignmentId": 484,
+            "title": "SEL179483509561254d3c6-READING-bc3d9bcb0b",
+            "averageScorePercent": 100
+          },
+          {
+            "assignmentId": 485,
+            "title": "SEL179483509561254d3c6-WRITING-eef3041a12",
+            "averageScorePercent": 50
+          },
+          {
+            "assignmentId": 486,
+            "title": "SEL179483509561254d3c6-READING-12f55941df",
+            "averageScorePercent": 100
+          }
+        ],
+        "laggingStudents": [],
+        "unscoredStudents": [
+          {
+            "studentId": 1332,
+            "fullName": "Selenium EmptyReport dfeebjbcea",
+            "completedAssignments": 0,
+            "totalAssignments": 6,
+            "completionRatePercent": 0,
+            "averageScorePercent": null
+          },
+          {
+            "studentId": 1258,
+            "fullName": "Selenium other bcdeeecaeh",
+            "completedAssignments": 0,
+            "totalAssignments": 6,
+            "completionRatePercent": 0,
+            "averageScorePercent": null
+          }
+        ]
+      },
+      "durationMs": 905,
+      "at": "2026-11-16T13:20:43.539Z"
+    }
+  ],
+  "finishedAt": "2026-11-16T13:20:43.598Z"
+}

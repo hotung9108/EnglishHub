@@ -1,0 +1,205 @@
+diff --git a/test/README.md b/test/README.md
+index 9e99aa0..1ac4ff1 100644
+--- a/test/README.md
++++ b/test/README.md
+@@ -1,24 +1,68 @@
+-﻿# EnglishHub - Comprehensive Test Suite (dev & staging)
+-
+-## Overview
+-Centralized test suite covering black-box, white-box, API, E2E, Selenium UI, and performance. Supports TEST_ENV=dev|staging.
+-
+-## Quick start
+-
+-Selenium UI framework dùng chung: [selenium/README.md](selenium/README.md). Cài dependency trong `test/selenium/`, điền `.env`, rồi chạy `npm.cmd run test:login` tại đó hoặc mở `scripts/run-selenium-login.bat`. Test theo luồng ở `selenium/tests/`, Page Object ở `selenium/pages/`.
+-- npm run test:env:check
+-- TEST_ENV=dev npm run selenium:dev (or scripts/run-selenium-dev.bat)
+-- TEST_ENV=staging npm run selenium:staging
+-
+-## Structure
+-- config/: env configs
+-- common/: shared utils/constants
+-- black-box/: functional & API black-box
+-- white-box/: structure-based specs
+-- selenium/: POM-based UI automation
+-- api/: REST API tests
+-- e2e/: cross-service
+-- performance/: load scenarios
+-- fixtures/: test data
+-- docs/: test plan/matrix/guide
+-- scripts/: runners
++# Kiểm thử EnglishHub — bắt đầu ở đây
++
++Bộ chính ở **test/**. Selenium chia nhóm chức năng → UC → case, giữ 170 mã và mapping Qase. Test Reborn đã chuyển thành archive, không chạy như bộ chính thứ hai.
++
++## Bạn muốn làm gì?
++
++Thành viên mới bắt đầu ở [hướng dẫn cài và chạy](docs/TEAM_SETUP.md).
++
++| Việc cần làm | Mở ở đâu |
++|---|---|
++| Tìm case theo UC/chức năng | [Mục lục Selenium](selenium/cases/README.md) |
++| Tìm mã case và Qase ID | [Chỉ mục 170 ca](selenium/catalog/case-index.csv) |
++| Chạy Selenium và cấu hình staging | [Hướng dẫn chạy](selenium/README.md) |
++| Tận dụng tình huống từ bộ cũ | [Danh sách chờ rà](docs/review/README.md) |
++| Tìm collection API | [Catalog API](api/README.md) |
++| Kiểm thử thủ công và khám phá UI/UX | [Manual](manual/README.md) |
++| Viết báo cáo lỗi | [Mẫu bug](docs/templates/BUG_REPORT_TEMPLATE.md) |
++| Kết quả từng lượt chạy | selenium/reports/<run-id>/ |
++| Tìm, lọc và trình bày báo cáo | [Trang báo cáo](selenium/reports/index.html) |
++| Tra mọi báo cáo API/manual/Qase/lịch sử | [Kho báo cáo chung](reports/index.html) |
++| Báo cáo bàn giao | [production_artifacts/test_reports](../production_artifacts/test_reports/) |
++| Source và minh chứng lịch sử | [Archive](archive/README.md) |
++
++## Lệnh tìm kiếm và kiểm tra offline
++
++Mở terminal tại test/:
++
++~~~powershell
++npm run find -- ASG_009
++npm run find -- UC012
++npm run find -- --role=teacher
++npm run find -- --scope=api
++npm run find -- --scope=legacy "mật khẩu"
++npm run find -- --scope=bugs ADM-048
++npm run find -- --scope=edges UC12
++npm run selenium:check
++npm run api:check
++npm run reports:build
++~~~
++
++Các lệnh trên chỉ đọc/kiểm tra local. API nhập từ bộ cũ là NEEDS_REVIEW; api:check không gửi request và không chứng nhận nghiệp vụ.
++
++## Chạy trên staging
++
++Tại test/selenium, **npm test -- ASG_009** chạy một case; **npm test** chạy toàn bộ. Chạy thật tạo fixture trên staging và cần tài khoản riêng; xem README Selenium trước khi chạy. Đợt hợp nhất này không chạy staging hoặc ghi Qase.
++
++## Bản đồ thư mục
++
++~~~text
++test/
++├── selenium/       cases theo UC, catalog, common, config, fixtures, integrations
++├── api/            catalog và collection chờ rà
++├── manual/         kịch bản thủ công và khám phá UI
++├── reports/        mục lục report, lịch sử và TSR
++├── performance/    hướng dẫn công cụ tải, chưa có suite tự động
++├── tools/          công cụ NFR cài local
++├── config/         cấu hình và kiểm tra môi trường cũ còn dùng
++├── docs/           hướng dẫn, review, mẫu bug
++├── fixtures/       dữ liệu mẫu dùng chung
++├── scripts/        launcher và tìm kiếm
++└── archive/        source lịch sử, không phải bộ chạy chính
++~~~
++
++Các scaffold `black-box/`, `white-box/`, `e2e/` và helper chỉ phục vụ chúng đã chuyển ra backup ngoài repository. Bộ chính là `selenium/`, API ở `api/`, manual ở `manual/`; dữ liệu bug lịch sử ở `bugs/imports/`. Xem [phạm vi kiểm thử](docs/testing-scope.md).
++
++[Biên bản dọn và cách khôi phục](../production_artifacts/test_reports/TEST_CLEANUP_2026-11-17/README.md). Report lịch sử, fixture và mapping Qase được giữ nguyên.
++
++[Biên bản hợp nhất](../production_artifacts/test_reports/TEST_REBORN_CONSOLIDATION_2026-11-17/README.md).
+diff --git a/test/api/README.md b/test/api/README.md
+index a425c81..9016359 100644
+--- a/test/api/README.md
++++ b/test/api/README.md
+@@ -1,3 +1,15 @@
+-﻿# API Testing
++# Catalog API EnglishHub
+ 
+-API contract validation, integration testing for REST endpoints.
++Đã nhận 8 collection từ Test Reborn vào review/<suite-id>/collection.json, tổng 623 request (đếm đệ quy). Đây không phải 623 test case được duyệt.
++
++Tất cả đang **NEEDS_REVIEW**. Chưa bật chạy collection hoặc ghi Qase. Environment cũ và runner có credential mặc định không được nhập vào bộ hiện hành; nguyên gốc vẫn trong archive riêng.
++
++Ví dụ mật khẩu seed trong bản review dùng `{{qaFixturePassword}}`; script tạo fixture mới có mật khẩu giả riêng, không dùng mật khẩu tài khoản local. Cần review dữ liệu seed, biến môi trường và luồng đổi/khôi phục mật khẩu trước khi chạy collection, không coi `api:check` là xác nhận các tình huống đó đã được thực thi.
++
++Từ test/: **npm run api:list**, **npm run api:check**, **npm run find -- --scope=api**. Lọc suite: **node api/catalog.js --check --suite=teacher-assignment**. Không nạp .env hay gửi request.
++
++Trước khi duyệt: kiểm UC theo Group-04, request/expected/assertion, dữ liệu và cleanup riêng, so với API test có sẵn, cập nhật mapping Qase thật. Không tái dùng suite ID cũ mặc định.
++
++Test mẫu `dev/auth-api.test.js`, `staging/auth-api.test.js` và `../black-box/api/` đã đưa ra backup: chúng chấp nhận cả lỗi kết nối (`status = 0`), không đủ làm bằng chứng API đạt. Collection và report thật trong `collections/`, `staging/`, `suites/` vẫn giữ nguyên.
++
++[Report lịch sử theo suite](../../production_artifacts/test_reports/API_SUITE_HISTORY_2026-11-17/index.html) · [TSR API](../../production_artifacts/test_reports/TSR_API_2026-11-17/TSR_API.html).
+diff --git a/test/manual/package.json b/test/manual/package.json
+new file mode 100644
+index 0000000..aa31554
+--- /dev/null
++++ b/test/manual/package.json
+@@ -0,0 +1,18 @@
++{
++  "name": "englishhub-test-manual",
++  "version": "1.0.0",
++  "description": "Manual & Exploratory UI/UX Testing Suite with Selenium WebDriver for EnglishHub",
++  "main": "run_ux_audit.js",
++  "type": "commonjs",
++  "scripts": {
++    "audit": "node run_ux_audit.js",
++    "audit:watch": "node run_ux_audit.js --watch",
++    "audit:auth": "node run_ux_audit.js --role=auth",
++    "audit:student": "node run_ux_audit.js --role=student",
++    "audit:teacher": "node run_ux_audit.js --role=teacher",
++    "audit:admin": "node run_ux_audit.js --role=admin"
++  },
++  "dependencies": {
++    "selenium-webdriver": "4.35.0"
++  }
++}
+diff --git a/test/package.json b/test/package.json
+index dbd83fe..906a4e1 100644
+--- a/test/package.json
++++ b/test/package.json
+@@ -4,10 +4,16 @@
+   "description": "Comprehensive test suite for EnglishHub (dev & staging)",
+   "type": "module",
+   "scripts": {
++    "reports:build": "npm --prefix selenium run reports:build",
++    "find": "node scripts/find-tests.mjs",
++    "selenium:check": "npm --prefix selenium run check",
++    "selenium:list": "npm --prefix selenium run list",
++    "api:list": "node api/catalog.js --list",
++    "api:check": "node api/catalog.js --check",
+     "test:env:check": "node scripts/check-env.js",
+     "selenium:dev": "cross-env TEST_ENV=dev npm --prefix selenium test",
+     "selenium:staging": "npm --prefix selenium test",
+-    "selenium:login": "npm --prefix selenium run test:login"
++    "selenium:login": "npm --prefix selenium test -- LOGIN_001 LOGIN_002 LOGIN_003"
+   },
+   "dependencies": {
+     "axios": "^1.6.5",
+diff --git a/test/selenium/package.json b/test/selenium/package.json
+index a49d1c0..312b8d2 100644
+--- a/test/selenium/package.json
++++ b/test/selenium/package.json
+@@ -7,25 +7,17 @@
+     "node": ">=22.0.0"
+   },
+   "scripts": {
++    "reports:build": "node tools/build-report-index.js",
++    "reports:export": "node tools/export-report.js",
+     "test": "node run.js",
+-    "test:login": "node run.js --role=teacher",
+-    "test:roles": "node run.js --roles",
+-    "test:self": "node run.js --self-test",
+-    "check": "node --test tests/framework/*.test.js",
+-    "test:admin": "node run-admin.js",
+-    "test:admin:watch": "node tools/watch-admin.mjs",
+-    "check:admin": "node --test tests/framework/admin.test.js",
+-    "test:teacher": "node run-teacher.js",
+-    "test:teacher:watch": "node run-teacher.js --watch",
+-    "prepare:teacher": "node support/teacher/prepare-fixtures.js",
+-    "cleanup:teacher": "node support/teacher/cleanup-fixtures.js",
+-    "docs:teacher": "node tools/document-teacher-cases.mjs",
+-    "postman:teacher-access": "node tools/build-039-postman.mjs",
+-    "test:student": "node run-student.js",
+-    "test:student:watch": "node run-student.js --watch",
+-    "prepare:student": "node run-student.js --prepare-only",
+-    "test:student:audio": "node run-student.js --case=QA30-015 && node run-student.js --case=QA30-016",
+-    "docs:student": "node tools/document-student-cases.mjs"
++    "test:all": "node common/runner/run-batches.js",
++    "test:admin": "node run.js --role=admin",
++    "test:teacher": "node run.js --role=teacher",
++    "test:student": "node run.js --role=student",
++    "list": "node run.js --list",
++    "find": "node tools/find-cases.js",
++    "check": "node --test tests/*.test.js",
++    "check:remake": "node --test tests/core.test.js tests/mapping-review.test.js tests/csv-evidence.test.js"
+   },
+   "dependencies": {
+     "selenium-webdriver": "4.35.0"

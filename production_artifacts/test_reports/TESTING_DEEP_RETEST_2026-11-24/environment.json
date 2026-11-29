@@ -1,0 +1,11 @@
+{
+  "stagingSha": "454b635dd09e6024160080a4c1493d2291750598",
+  "htmlSha256": "79f7db29da8875ba8f0985bbdf3a6085073700965a182777f19624d50e2bd270",
+  "bundles": [
+    {
+      "url": "https://staging.hotung9108.me/assets/index-15lCkU33.js",
+      "sha256": "5141aa1a995840a2e9a10adedeaf612dd702899257cadd893b1ab27d2a8adba7",
+      "bytes": 167692
+    }
+  ]
+}

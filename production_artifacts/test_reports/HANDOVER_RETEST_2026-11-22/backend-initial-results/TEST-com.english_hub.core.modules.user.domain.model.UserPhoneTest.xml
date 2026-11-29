@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.user.domain.model.UserPhoneTest" tests="18" skipped="0" failures="0" errors="0" timestamp="2026-11-22T10:41:36.238Z" hostname="TUS" time="0.015">
+  <properties/>
+  <testcase name="[1] input = &quot;111111111111111111111&quot;" classname="com.english_hub.core.modules.user.domain.model.UserPhoneTest" time="0.001"/>
+  <testcase name="[2] input = &quot;1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111…&quot;" classname="com.english_hub.core.modules.user.domain.model.UserPhoneTest" time="0.0"/>
+  <testcase name="[3] input = &quot; 111111111111111111111 &quot;" classname="com.english_hub.core.modules.user.domain.model.UserPhoneTest" time="0.0"/>
+  <testcase name="[4] input = &quot;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&quot;" classname="com.english_hub.core.modules.user.domain.model.UserPhoneTest" time="0.001"/>
+  <testcase name="[5] input = &quot;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&quot;" classname="com.english_hub.core.modules.user.domain.model.UserPhoneTest" time="0.0"/>
+  <testcase name="[1] input = null, expected = null" classname="com.english_hub.core.modules.user.domain.model.UserPhoneTest" time="0.0"/>
+  <testcase name="[2] input = &quot;&quot;, expected = null" classname="com.english_hub.core.modules.user.domain.model.UserPhoneTest" time="0.0"/>
+  <testcase name="[3] input = &quot; \t\r\n &quot;, expected = null" classname="com.english_hub.core.modules.user.domain.model.UserPhoneTest" time="0.0"/>
+  <testcase name="[4] input = &quot;1&quot;, expected = &quot;1&quot;" classname="com.english_hub.core.modules.user.domain.model.UserPhoneTest" time="0.0"/>
+  <testcase name="[5] input = &quot;1111111111111111111&quot;, expected = &quot;1111111111111111111&quot;" classname="com.english_hub.core.modules.user.domain.model.UserPhoneTest" time="0.0"/>
+  <testcase name="[6] input = &quot;11111111111111111111&quot;, expected = &quot;11111111111111111111&quot;" classname="com.english_hub.core.modules.user.domain.model.UserPhoneTest" time="0.0"/>
+  <testcase name="[7] input = &quot; 11111111111111111111&quot;, expected = &quot;11111111111111111111&quot;" classname="com.english_hub.core.modules.user.domain.model.UserPhoneTest" time="0.001"/>
+  <testcase name="[8] input = &quot;11111111111111111111 &quot;, expected = &quot;11111111111111111111&quot;" classname="com.english_hub.core.modules.user.domain.model.UserPhoneTest" time="0.0"/>
+  <testcase name="[9] input = &quot; 11111111111111111111 &quot;, expected = &quot;11111111111111111111&quot;" classname="com.english_hub.core.modules.user.domain.model.UserPhoneTest" time="0.0"/>
+  <testcase name="[10] input = &quot;+84 90-12&quot;, expected = &quot;+84 90-12&quot;" classname="com.english_hub.core.modules.user.domain.model.UserPhoneTest" time="0.0"/>
+  <testcase name="[11] input = &quot;ĐĐĐĐĐĐĐĐĐĐĐĐĐĐĐĐĐĐĐĐ&quot;, expected = &quot;ĐĐĐĐĐĐĐĐĐĐĐĐĐĐĐĐĐĐĐĐ&quot;" classname="com.english_hub.core.modules.user.domain.model.UserPhoneTest" time="0.0"/>
+  <testcase name="[12] input = &quot;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&quot;, expected = &quot;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&#x1f600;&quot;" classname="com.english_hub.core.modules.user.domain.model.UserPhoneTest" time="0.0"/>
+  <testcase name="[13] input = &quot;éééééééééé&quot;, expected = &quot;éééééééééé&quot;" classname="com.english_hub.core.modules.user.domain.model.UserPhoneTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

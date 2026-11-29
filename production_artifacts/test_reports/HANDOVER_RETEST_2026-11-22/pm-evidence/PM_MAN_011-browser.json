@@ -1,0 +1,236 @@
+{
+  "errors": [],
+  "requests": [
+    {
+      "at": "2026-11-22T11:15:08.632Z",
+      "durationMs": 107,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1795345985349697688-teacher-877a6c0c3c@example.invalid",
+        "fullName": "Selenium teacher ihhagcacdc",
+        "id": 4901,
+        "role": "TEACHER",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:15:09.132Z",
+      "durationMs": 194,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "id": 563,
+            "name": "SEL1795345985349697688-UIClass-1795345995266",
+            "status": "ACTIVE",
+            "teacherId": 4901
+          },
+          {
+            "id": 561,
+            "name": "SEL1795345985349697688-Main-a74339",
+            "status": "ACTIVE",
+            "teacherId": 4901
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 2
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:15:09.148Z",
+      "durationMs": 211,
+      "method": "GET",
+      "path": "/api/v1/assignments/1633",
+      "query": "",
+      "response": {
+        "id": 1633,
+        "maxSubmissions": 2,
+        "modules": [
+          {
+            "id": 1691,
+            "skill": "READING"
+          }
+        ],
+        "status": "PUBLISHED",
+        "title": "SEL1795345985349697688-READING-48336a84e8"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:15:09.288Z",
+      "durationMs": 350,
+      "method": "GET",
+      "path": "/api/v1/assignments/1633/modules",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "id": 1691,
+            "maxScore": 20,
+            "orderIndex": 1,
+            "skill": "READING"
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:15:09.424Z",
+      "durationMs": 486,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?assignmentId=1633&page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "assignmentId": 1633,
+            "attemptNumber": 1,
+            "id": 1168,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 17,
+                  "maxScoreSnapshot": 20,
+                  "status": "COMPLETED"
+                },
+                "id": 1228,
+                "moduleId": 1691,
+                "skill": "READING",
+                "status": "GRADED",
+                "taskType": "QUIZ"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 4902,
+            "submittedAt": "2026-11-22T11:14:47.042149Z"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:15:09.679Z",
+      "durationMs": 256,
+      "method": "GET",
+      "path": "/api/v1/classes/563/assignments",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:15:09.712Z",
+      "durationMs": 289,
+      "method": "GET",
+      "path": "/api/v1/classes/561/assignments",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-11-29T11:14:43.67Z",
+            "id": 1633,
+            "skills": [
+              "READING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL1795345985349697688-READING-48336a84e8"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:15:09.726Z",
+      "durationMs": 303,
+      "method": "GET",
+      "path": "/api/v1/modules/1691",
+      "query": "",
+      "response": {
+        "aiInstruction": null,
+        "id": 1691,
+        "instructions": "SRS READING: describe daily practice in English.",
+        "maxScore": 20,
+        "orderIndex": 1,
+        "skill": "READING",
+        "sourceAudioDownloadUrl": "[REDACTED]",
+        "sourceAudioDurationSeconds": null,
+        "sourceAudioMimeType": null,
+        "sourceAudioStorageKey": null,
+        "sourceAudioUploadStatus": null,
+        "taskType": "QUIZ"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:15:09.769Z",
+      "durationMs": 345,
+      "method": "GET",
+      "path": "/api/v1/modules/1691/questions",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "content": "SRS question 1: type apple",
+            "correctAnswer": {
+              "correctAnswer": "apple"
+            },
+            "id": 732,
+            "orderIndex": 1,
+            "questionType": "SHORT_ANSWER",
+            "score": 10
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:15:10.057Z",
+      "durationMs": 289,
+      "method": "GET",
+      "path": "/api/v1/classes/561/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student ddahgchagc",
+            "memberId": 2373,
+            "studentCode": null,
+            "studentId": 4902
+          },
+          {
+            "fullName": "Selenium other jdccdehhah",
+            "memberId": 2374,
+            "studentCode": null,
+            "studentId": 4905
+          }
+        ]
+      },
+      "status": 200
+    }
+  ]
+}

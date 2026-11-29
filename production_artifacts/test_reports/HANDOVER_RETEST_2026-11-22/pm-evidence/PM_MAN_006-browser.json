@@ -1,0 +1,303 @@
+{
+  "errors": [],
+  "requests": [
+    {
+      "at": "2026-11-22T11:13:23.206Z",
+      "durationMs": 354,
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "query": "",
+      "response": {
+        "accessToken": "[REDACTED]",
+        "message": "Đăng nhập thành công.",
+        "refreshToken": "[REDACTED]",
+        "user": {
+          "email": "sel1795345985349697688-teacher-877a6c0c3c@example.invalid",
+          "fullName": "Selenium teacher ihhagcacdc",
+          "id": 4901,
+          "role": "TEACHER"
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:13:23.415Z",
+      "durationMs": 209,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1795345985349697688-teacher-877a6c0c3c@example.invalid",
+        "fullName": "Selenium teacher ihhagcacdc",
+        "id": 4901,
+        "role": "TEACHER",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:13:23.695Z",
+      "durationMs": 226,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "id": 563,
+            "name": "SEL1795345985349697688-UIClass-1795345995266",
+            "status": "ACTIVE",
+            "teacherId": 4901
+          },
+          {
+            "id": 561,
+            "name": "SEL1795345985349697688-Main-a74339",
+            "status": "ACTIVE",
+            "teacherId": 4901
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 2
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:13:23.795Z",
+      "durationMs": 179,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "id": 563,
+            "name": "SEL1795345985349697688-UIClass-1795345995266",
+            "status": "ACTIVE",
+            "teacherId": 4901
+          },
+          {
+            "id": 561,
+            "name": "SEL1795345985349697688-Main-a74339",
+            "status": "ACTIVE",
+            "teacherId": 4901
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 2
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:13:23.908Z",
+      "durationMs": 214,
+      "method": "GET",
+      "path": "/api/v1/classes/563/assignments",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:13:23.948Z",
+      "durationMs": 253,
+      "method": "GET",
+      "path": "/api/v1/classes/561/assignments",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:13:23.983Z",
+      "durationMs": 290,
+      "method": "GET",
+      "path": "/api/v1/classes/563/members",
+      "query": "",
+      "response": {
+        "data": []
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:13:23.991Z",
+      "durationMs": 296,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?classId=561&page=1&limit=100",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:13:23.994Z",
+      "durationMs": 300,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?classId=563&page=1&limit=100",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:13:24.035Z",
+      "durationMs": 341,
+      "method": "GET",
+      "path": "/api/v1/classes/561/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student ddahgchagc",
+            "memberId": 2373,
+            "studentCode": null,
+            "studentId": 4902
+          },
+          {
+            "fullName": "Selenium other jdccdehhah",
+            "memberId": 2374,
+            "studentCode": null,
+            "studentId": 4905
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:13:24.753Z",
+      "durationMs": 197,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "id": 563,
+            "name": "SEL1795345985349697688-UIClass-1795345995266",
+            "status": "ACTIVE",
+            "teacherId": 4901
+          },
+          {
+            "id": 561,
+            "name": "SEL1795345985349697688-Main-a74339",
+            "status": "ACTIVE",
+            "teacherId": 4901
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 2
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:13:24.993Z",
+      "durationMs": 240,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?classId=561&page=1&limit=100",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:13:25.009Z",
+      "durationMs": 257,
+      "method": "GET",
+      "path": "/api/v1/classes/561/assignments",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:13:25.042Z",
+      "durationMs": 289,
+      "method": "GET",
+      "path": "/api/v1/classes/561/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student ddahgchagc",
+            "memberId": 2373,
+            "studentCode": null,
+            "studentId": 4902
+          },
+          {
+            "fullName": "Selenium other jdccdehhah",
+            "memberId": 2374,
+            "studentCode": null,
+            "studentId": 4905
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T11:13:25.103Z",
+      "durationMs": 351,
+      "method": "GET",
+      "path": "/api/v1/classes/561",
+      "query": "",
+      "response": {
+        "description": null,
+        "endDate": "2027-11-22",
+        "id": 561,
+        "level": "B1",
+        "memberCount": 2,
+        "name": "SEL1795345985349697688-Main-a74339",
+        "startDate": "2026-11-15",
+        "status": "ACTIVE",
+        "teacher": {
+          "fullName": "Selenium teacher ihhagcacdc",
+          "id": 4901
+        }
+      },
+      "status": 200
+    }
+  ]
+}

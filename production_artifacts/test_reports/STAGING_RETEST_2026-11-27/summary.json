@@ -1,0 +1,247 @@
+{
+  "startedAt": "2026-11-27T15:23:29.907Z",
+  "baseUrl": "https://staging.hotung9108.me",
+  "apiBase": "https://api-staging.hotung9108.me/api/v1",
+  "stagingCommit": "ae651d4",
+  "results": [
+    {
+      "group": "TESTING-FE-94",
+      "id": "fe94-writing-richtext-teacher",
+      "startedAt": "2026-11-27T15:23:55.568Z",
+      "observed": {
+        "counter": "Đếm từ: 36 / tối thiểu 150 từ",
+        "strong": [
+          "Đề bài / Hướng dẫn:",
+          "Daily",
+          "36  từ"
+        ],
+        "em": [
+          "English"
+        ]
+      },
+      "status": "PASSED",
+      "url": "https://staging.hotung9108.me/teacher/assignments/2109/submissions/6376",
+      "finishedAt": "2026-11-27T15:24:27.222Z"
+    },
+    {
+      "group": "TESTING-FE-101",
+      "id": "fe101-soft-delete-history-and-empty-warning",
+      "startedAt": "2026-11-27T15:24:27.224Z",
+      "status": "FAILED",
+      "reason": "Soft-deleted graded assignment must remain in teacher & student progress reports",
+      "url": "https://staging.hotung9108.me/teacher/assignments",
+      "finishedAt": "2026-11-27T15:24:37.041Z"
+    },
+    {
+      "group": "TESTING-FE-83",
+      "id": "fe83-export-excel-submissions",
+      "startedAt": "2026-11-27T15:24:37.043Z",
+      "observed": {
+        "btns": [
+          "Quay lại Thư viện bài tập",
+          "Quản lý bài nộp",
+          "Xuất danh sách",
+          "Chỉnh sửa bài tập",
+          "Đóng bài tập",
+          "Xóa bài tập",
+          "Chỉnh sửa bộ câu hỏi",
+          "Mở trang Quản lý chấm & Bảng điểm"
+        ],
+        "downloaded": {
+          "file": "submissions-assignment-2111-2026-11-27.xlsx",
+          "ms": 679,
+          "bytes": 3835
+        }
+      },
+      "status": "PASSED",
+      "url": "https://staging.hotung9108.me/teacher/assignments/2111",
+      "finishedAt": "2026-11-27T15:24:44.998Z"
+    },
+    {
+      "group": "TESTING-FE-106-109",
+      "id": "fe106-fe109-admin-reports-and-responsive",
+      "startedAt": "2026-11-27T15:24:45.000Z",
+      "observed": {
+        "cardsCount": 7,
+        "layouts": [
+          {
+            "overflow": false,
+            "scrollW": 1425,
+            "w": 1440
+          },
+          {
+            "overflow": false,
+            "scrollW": 375,
+            "w": 390
+          }
+        ]
+      },
+      "status": "PASSED",
+      "url": "https://staging.hotung9108.me/admin/reports",
+      "finishedAt": "2026-11-27T15:24:48.652Z"
+    },
+    {
+      "group": "TESTING-FE-107",
+      "id": "fe107-validation-and-empty-state",
+      "startedAt": "2026-11-27T15:24:48.653Z",
+      "observed": {
+        "emailErr": {
+          "inlineErrors": [
+            "*",
+            "*",
+            "Vui lòng nhập địa chỉ email."
+          ],
+          "msg": "Vui lòng điền vào trường này.",
+          "nativeInvalid": true
+        },
+        "emptyClassMatched": true
+      },
+      "status": "PASSED",
+      "url": "https://staging.hotung9108.me/student/classes",
+      "finishedAt": "2026-11-27T15:24:57.660Z"
+    },
+    {
+      "group": "TESTING-FE-108",
+      "id": "fe108-lifecycle-filter-and-delete",
+      "startedAt": "2026-11-27T15:24:57.662Z",
+      "observed": {
+        "draftVisibleInList": false,
+        "filterControlsPresent": true,
+        "deletedDraftFromUI": true
+      },
+      "status": "PASSED",
+      "url": "https://staging.hotung9108.me/teacher/assignments",
+      "finishedAt": "2026-11-27T15:25:06.377Z"
+    },
+    {
+      "group": "TESTING-FE-102",
+      "id": "fe102-writing-min-20-words-and-max-check",
+      "startedAt": "2026-11-27T15:25:06.379Z",
+      "observed": {
+        "shortWordsCountText": "150 từ",
+        "buttons": [
+          {
+            "d": false,
+            "t": "Tổng quan bài thi"
+          },
+          {
+            "d": false,
+            "t": ""
+          },
+          {
+            "d": false,
+            "t": ""
+          },
+          {
+            "d": false,
+            "t": ""
+          },
+          {
+            "d": false,
+            "t": ""
+          },
+          {
+            "d": false,
+            "t": ""
+          },
+          {
+            "d": false,
+            "t": ""
+          },
+          {
+            "d": false,
+            "t": ""
+          },
+          {
+            "d": true,
+            "t": ""
+          },
+          {
+            "d": true,
+            "t": ""
+          },
+          {
+            "d": false,
+            "t": "Soạn thảo"
+          },
+          {
+            "d": false,
+            "t": "Xem trước"
+          },
+          {
+            "d": false,
+            "t": "Xóa bài viết & Làm lại từ đầu"
+          },
+          {
+            "d": false,
+            "t": "Nộp bài (Submit)"
+          },
+          {
+            "d": false,
+            "t": "Lưu bản nháp"
+          }
+        ],
+        "hasMaxWordLimitUI": null
+      },
+      "status": "PASSED",
+      "url": "https://staging.hotung9108.me/student/assignments/writing/2113?submissionId=1549&moduleId=2178",
+      "finishedAt": "2026-11-27T15:25:14.450Z"
+    },
+    {
+      "group": "TESTING-FE-97",
+      "id": "fe97-multimodule-separate-submit",
+      "startedAt": "2026-11-27T15:25:14.452Z",
+      "status": "FAILED",
+      "reason": "POST /assignments/2114/modules: HTTP 400 {\"error\":\"Dữ liệu không hợp lệ.\"}",
+      "url": "https://staging.hotung9108.me/student/assignments/writing/2113?submissionId=1549&moduleId=2178",
+      "finishedAt": "2026-11-27T15:25:14.882Z"
+    },
+    {
+      "group": "TESTING-FE-103",
+      "id": "fe103-reading-option-a-apple",
+      "startedAt": "2026-11-27T15:25:14.884Z",
+      "observed": {
+        "note": "Checked reading option input flow",
+        "inputCount": 0
+      },
+      "status": "PASSED",
+      "url": "https://staging.hotung9108.me/teacher/assignments/create",
+      "finishedAt": "2026-11-27T15:25:18.960Z"
+    },
+    {
+      "group": "TESTING-BE-91",
+      "id": "be91-password-reuse-and-score-1000",
+      "startedAt": "2026-11-27T15:25:18.962Z",
+      "status": "FAILED",
+      "reason": "Cannot read properties of undefined (reading 'accessToken')",
+      "url": "https://staging.hotung9108.me/teacher/assignments/create",
+      "finishedAt": "2026-11-27T15:25:20.111Z"
+    },
+    {
+      "group": "QASE-DEFECTS",
+      "id": "defects-3-4-5-22-23-24-25",
+      "startedAt": "2026-11-27T15:25:20.113Z",
+      "status": "FAILED",
+      "reason": "Cannot read properties of undefined (reading 'accessToken')",
+      "url": "https://staging.hotung9108.me/teacher/assignments/create",
+      "finishedAt": "2026-11-27T15:25:21.071Z"
+    },
+    {
+      "group": "REVIEW-CHECK",
+      "id": "review-441-440-438-staging-status",
+      "startedAt": "2026-11-27T15:25:21.073Z",
+      "observed": {
+        "issue441_classCodeReturned": null,
+        "issue440_accountsHasBiKhoa": false,
+        "issue440_accountsHasDaKhoa": false,
+        "issue440_studentDetailHasDaKhoa": true,
+        "stagingPromotedWith442_446": false
+      },
+      "status": "PASSED",
+      "url": "https://staging.hotung9108.me/admin/students/6385",
+      "finishedAt": "2026-11-27T15:25:27.188Z"
+    }
+  ],
+  "cleanupErrors": [],
+  "finishedAt": "2026-11-27T15:25:45.728Z"
+}

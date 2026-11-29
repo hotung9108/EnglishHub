@@ -1,0 +1,8 @@
+{
+  "requests": 623,
+  "suites": 8,
+  "withTestScripts": 623,
+  "withAssertionCalls": 622,
+  "withStatusAssertionHints": 623,
+  "limitation": "Static heuristics only. Assertions, fixture isolation, oracle and cleanup require semantic review. No collection approved or executed."
+}

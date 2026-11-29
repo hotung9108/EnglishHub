@@ -1,0 +1,75 @@
+{
+  "reviewedUCs": 35,
+  "catalogCases": 334,
+  "procedures": 332,
+  "newCases": 46,
+  "qaseDefinitionsVerified": 334,
+  "offlineChecksPassed": 41,
+  "functionalQueue": 262,
+  "nfrNotInQueue": 70,
+  "scopeExclusions": 2,
+  "historicalPartialRuns": [
+    {
+      "uc": "UC001",
+      "counts": {
+        "PASSED": 13,
+        "FAILED": 0,
+        "BLOCKED": 22,
+        "SKIPPED": 0
+      },
+      "procedureSha256": "a677880f67f76f41650aec945f1bf6d6126736b0b27e210bcd1bb60d9009a129",
+      "finishedAt": "2026-11-18T00:09:33.319Z",
+      "cleanup": {
+        "deleted": 0,
+        "retained": 0,
+        "remaining": 0,
+        "allFixturesDeleted": true,
+        "status": "ALL_DELETED",
+        "retentionPolicy": "ARCHIVED classes still exist. No automatic purge or database deletion is performed. The environment owner must approve a long-term retention/purge policy."
+      }
+    },
+    {
+      "uc": "UC002",
+      "counts": {
+        "PASSED": 0,
+        "FAILED": 0,
+        "BLOCKED": 10,
+        "SKIPPED": 0
+      },
+      "procedureSha256": "561bc4ee54318586b80d3fb3af2d1c4ec52286209af3eafb804c03dea4982c7c",
+      "finishedAt": "2026-11-18T00:13:20.509Z",
+      "cleanup": {
+        "deleted": 0,
+        "retained": 0,
+        "remaining": 0,
+        "allFixturesDeleted": true,
+        "status": "ALL_DELETED",
+        "retentionPolicy": "ARCHIVED classes still exist. No automatic purge or database deletion is performed. The environment owner must approve a long-term retention/purge policy."
+      }
+    },
+    {
+      "uc": "UC003",
+      "counts": {
+        "PASSED": 0,
+        "FAILED": 0,
+        "BLOCKED": 23,
+        "SKIPPED": 0
+      },
+      "procedureSha256": "9e3e10647546b42d2550f4fcbbb7d857c837f81ac7eaf07081ebf839d555747a",
+      "finishedAt": "2026-11-18T00:16:50.357Z",
+      "cleanup": {
+        "deleted": 0,
+        "retained": 0,
+        "remaining": 0,
+        "allFixturesDeleted": true,
+        "status": "ALL_DELETED",
+        "retentionPolicy": "ARCHIVED classes still exist. No automatic purge or database deletion is performed. The environment owner must approve a long-term retention/purge policy."
+      }
+    }
+  ],
+  "fullCurrentBaselineStagingRunCompleted": false,
+  "htmlRenderVerified": true,
+  "unicodeVerified": true,
+  "productBugsAutomaticallyClaimed": 0,
+  "gitCommitOrPushPerformed": false
+}

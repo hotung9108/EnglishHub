@@ -1,0 +1,474 @@
+{
+  "actions": [
+    {
+      "href": "/student/dashboard",
+      "text": "Tổng quan",
+      "title": ""
+    },
+    {
+      "href": "/student/classes",
+      "text": "Lớp học của tôi",
+      "title": ""
+    },
+    {
+      "href": "/student/assignments",
+      "text": "Danh sách bài tập",
+      "title": ""
+    },
+    {
+      "href": "/student/grades",
+      "text": "Trạng thái & Bảng điểm",
+      "title": ""
+    },
+    {
+      "href": "/student/analytics",
+      "text": "Phân tích học tập",
+      "title": ""
+    },
+    {
+      "href": "/student/feedback",
+      "text": "Xem bài chữa & Feedback",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "VI",
+      "title": "Tiếng Việt"
+    },
+    {
+      "href": null,
+      "text": "EN",
+      "title": "English"
+    },
+    {
+      "href": null,
+      "text": "Sáng",
+      "title": "Giao diện Sáng (Alabaster)"
+    },
+    {
+      "href": null,
+      "text": "Tối",
+      "title": "Giao diện Tối (Obsidian)"
+    },
+    {
+      "href": null,
+      "text": "SD\nSelenium student djfebfbfcd\nHọc viên",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Quay lại danh sách bài tập",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Làm lại bài",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Reading",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Bài làm & Chữa chi tiết",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Tất cả (1)",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Câu đúng (1)",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Câu sai (0)",
+      "title": ""
+    }
+  ],
+  "network": [
+    {
+      "at": "2026-11-22T05:22:23.387Z",
+      "durationMs": 93,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel179532492586442d313-student-39f41515c3@example.invalid",
+        "fullName": "Selenium student djfebfbfcd",
+        "id": 4240,
+        "role": "STUDENT",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T05:22:23.890Z",
+      "durationMs": 196,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "id": 519,
+            "name": "SEL179532492586442d313-Main-c75f2a",
+            "status": "ACTIVE",
+            "teacherId": 4239
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T05:22:23.890Z",
+      "durationMs": 196,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=20",
+      "response": {
+        "data": [
+          {
+            "id": 519,
+            "name": "SEL179532492586442d313-Main-c75f2a",
+            "status": "ACTIVE",
+            "teacherId": 4239
+          }
+        ],
+        "pagination": {
+          "limit": 20,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T05:22:24.091Z",
+      "durationMs": 398,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?studentId=4240&page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "assignmentId": 1520,
+            "attemptNumber": 1,
+            "id": 1098,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 7.5,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                },
+                "id": 1152,
+                "moduleId": 1571,
+                "skill": "READING",
+                "status": "GRADED",
+                "taskType": "QUIZ"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 4240,
+            "submittedAt": "2026-11-22T05:22:17.025169Z"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T05:22:24.131Z",
+      "durationMs": 437,
+      "method": "GET",
+      "path": "/api/v1/reports/students/4240/progress",
+      "query": "",
+      "response": {
+        "classId": null,
+        "scoreTimeline": [
+          {
+            "assignmentId": 1520,
+            "scorePercent": 75,
+            "submittedAt": "2026-11-22T05:22:17.025169Z",
+            "title": "SEL179532492586442d313-READING-68dbf4323c"
+          }
+        ],
+        "skillAverages": [
+          {
+            "averageScorePercent": 75,
+            "skill": "READING"
+          }
+        ],
+        "studentId": 4240,
+        "studentName": "Selenium student djfebfbfcd"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T05:22:24.325Z",
+      "durationMs": 435,
+      "method": "GET",
+      "path": "/api/v1/classes/519/assignments",
+      "query": "?page=1&limit=50&status=PUBLISHED",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-11-29T05:22:14.223Z",
+            "id": 1520,
+            "skills": [
+              "READING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL179532492586442d313-READING-68dbf4323c"
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T05:22:24.548Z",
+      "durationMs": 417,
+      "method": "GET",
+      "path": "/api/v1/classes/519/assignments",
+      "query": "?page=1&limit=20",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-11-29T05:22:14.223Z",
+            "id": 1520,
+            "skills": [
+              "READING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL179532492586442d313-READING-68dbf4323c"
+          }
+        ],
+        "pagination": {
+          "limit": 20,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T05:22:25.741Z",
+      "durationMs": 408,
+      "method": "GET",
+      "path": "/api/v1/submissions/1098",
+      "query": "",
+      "response": {
+        "assignmentId": 1520,
+        "attemptNumber": 1,
+        "createdAt": "2026-11-22T05:22:15.880872Z",
+        "id": 1098,
+        "modules": [
+          {
+            "grading": {
+              "aiFeedback": null,
+              "finalFeedback": "Manual Run27 verified fixture feedback",
+              "finalScore": 7.5,
+              "id": 1152,
+              "maxScoreSnapshot": 10,
+              "method": "TEACHER_MANUAL",
+              "status": "COMPLETED"
+            },
+            "id": 1152,
+            "moduleId": 1571,
+            "skill": "READING",
+            "status": "GRADED",
+            "taskType": "QUIZ"
+          }
+        ],
+        "status": "SUBMITTED",
+        "studentId": 4240,
+        "submittedAt": "2026-11-22T05:22:17.025169Z"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T05:22:26.022Z",
+      "durationMs": 282,
+      "method": "GET",
+      "path": "/api/v1/assignments/1520",
+      "query": "",
+      "response": {
+        "id": 1520,
+        "maxSubmissions": 2,
+        "modules": [
+          {
+            "id": 1571,
+            "skill": "READING"
+          }
+        ],
+        "status": "PUBLISHED",
+        "title": "SEL179532492586442d313-READING-68dbf4323c"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T05:22:26.187Z",
+      "durationMs": 447,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?assignmentId=1520&studentId=4240&page=1&limit=10",
+      "response": {
+        "data": [
+          {
+            "assignmentId": 1520,
+            "attemptNumber": 1,
+            "id": 1098,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 7.5,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                },
+                "id": 1152,
+                "moduleId": 1571,
+                "skill": "READING",
+                "status": "GRADED",
+                "taskType": "QUIZ"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 4240,
+            "submittedAt": "2026-11-22T05:22:17.025169Z"
+          }
+        ],
+        "pagination": {
+          "limit": 10,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T05:22:26.636Z",
+      "durationMs": 448,
+      "method": "GET",
+      "path": "/api/v1/submission-modules/1152/grading",
+      "query": "",
+      "response": {
+        "finalScore": 7.5,
+        "id": 1152,
+        "method": "TEACHER_MANUAL",
+        "status": "COMPLETED"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T05:22:26.818Z",
+      "durationMs": 631,
+      "method": "GET",
+      "path": "/api/v1/submission-modules/1152",
+      "query": "",
+      "response": {
+        "answers": [
+          {
+            "audioDownloadUrl": "[REDACTED]",
+            "audioMimeType": null,
+            "audioStorageKey": null,
+            "audioUploadStatus": null,
+            "content": {
+              "isCorrect": true,
+              "score": 10,
+              "text": "apple"
+            },
+            "docDownloadUrl": "[REDACTED]",
+            "docMimeType": null,
+            "docStorageKey": null,
+            "docUploadStatus": null,
+            "id": 1033,
+            "questionId": 674
+          }
+        ],
+        "grading": {
+          "aiFeedback": null,
+          "finalFeedback": "Manual Run27 verified fixture feedback",
+          "finalScore": 7.5,
+          "id": 1152,
+          "maxScoreSnapshot": 10,
+          "method": "TEACHER_MANUAL",
+          "status": "COMPLETED"
+        },
+        "id": 1152,
+        "moduleId": 1571,
+        "questions": [
+          {
+            "content": "SRS question 1: type apple",
+            "correctAnswer": {
+              "correctAnswer": "apple"
+            },
+            "id": 674,
+            "orderIndex": 1,
+            "questionType": "SHORT_ANSWER",
+            "score": 10
+          }
+        ],
+        "skill": "READING",
+        "status": "GRADED",
+        "taskType": "QUIZ"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T05:22:27.097Z",
+      "durationMs": 462,
+      "method": "GET",
+      "path": "/api/v1/gradings/1152",
+      "query": "",
+      "response": {
+        "aiFeedback": null,
+        "aiInstructionSnapshot": null,
+        "aiTranscript": null,
+        "finalFeedback": "Manual Run27 verified fixture feedback",
+        "finalScore": 7.5,
+        "gradedAt": "2026-11-22T05:22:18.059926Z",
+        "id": 1152,
+        "maxScoreSnapshot": 10,
+        "method": "TEACHER_MANUAL",
+        "reviewedAt": "2026-11-22T05:22:18.059926Z",
+        "reviewedBy": 4239,
+        "status": "COMPLETED",
+        "submissionModuleId": 1152
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T05:22:27.713Z",
+      "durationMs": 612,
+      "method": "GET",
+      "path": "/api/v1/answers/1033/annotations",
+      "query": "",
+      "response": {
+        "data": []
+      },
+      "status": 200
+    }
+  ],
+  "text": "EnglishHub\nHọc viên\nTỔNG QUAN\nTổng quan\nHỌC TẬP\nLớp học của tôi\nDanh sách bài tập\nKẾT QUẢ & TIẾN ĐỘ\nTrạng thái & Bảng điểm\nPhân tích học tập\nXem bài chữa & Feedback\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSD\nSelenium student djfebfbfcd\nHọc viên\nQuay lại danh sách bài tập\n/\nSEL179532492586442d313-READING-68dbf4323c\n/\nKết quả & Bài chữa chi tiết\nĐÃ CHẤM ĐIỂM\nLẦN NỘP 1\nSEL179532492586442d313-READING-68dbf4323c\nNộp ngày: 22/11/2026\n•\nKỹ năng: READING\n7.5/10\nLàm lại bài\nKỹ năng:\nReading\nBài làm & Chữa chi tiết\nDanh sách câu hỏi & Đối chiếu đáp án (1 câu)\nTất cả (1)\nCâu đúng (1)\nCâu sai (0)\nCâu 1: SRS question 1: type apple\nĐÚNG\nĐáp án của bạn: apple\nĐáp án chính xác: apple\nNhận xét của giáo viên\n\nManual Run27 verified fixture feedback",
+  "url": "https://staging.hotung9108.me/student/submissions/1098"
+}

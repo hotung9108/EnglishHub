@@ -1,0 +1,18 @@
+[
+  {
+    "issue": 115,
+    "caseId": "GRADING-VALID-SCORE",
+    "label": "Teacher saves valid 6/10; historical expected200 actual400",
+    "eventIndex": 16,
+    "expectedSatisfied": false,
+    "replayStatus": "HISTORICAL_FAILURE_REPRODUCED",
+    "actualHttpStatus": 400,
+    "gradingBeforeUpdate": {
+      "id": 1,
+      "method": "AUTO",
+      "status": "PENDING",
+      "finalScore": null
+    },
+    "moduleMaxScore": 10
+  }
+]

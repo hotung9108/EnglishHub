@@ -1,0 +1,538 @@
+{
+  "suite": 14,
+  "date": "2026-10-10",
+  "kind": "RECOVERED_REGRESSION_ORIGINAL",
+  "caseCountsAsReported": {
+    "total": 74,
+    "Passed": 72,
+    "Failed": 0,
+    "Blocked": 2,
+    "Skipped": 0
+  },
+  "httpRequests": 161,
+  "runner": "COMPLETED",
+  "verifiedApplicationBuild": null,
+  "trello": "https://trello.com/c/vAkapymL",
+  "sourceAttachment": "https://trello.com/1/cards/6ab4bdd95a8ade9c1c0695ae/attachments/6aca615200aab17132dfb07c/download/report-audited.html",
+  "sourceSha256": "a6f4aabc076e20d6eac3bc8ff656344421b48d9e922fa3853b3997e719168f41",
+  "cases": [
+    {
+      "suite": "14",
+      "qaseId": "EAM-2999",
+      "title": "[BE20-01] Giáo viên phụ trách lớp — list evaluation học viên — 200",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3000",
+      "title": "[BE20-02] Giáo viên — list dùng page/limit mặc định — 200",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3001",
+      "title": "[BE20-03] Giáo viên — filter theo classId — 200",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3002",
+      "title": "[BE20-04] Giáo viên — list sort createdAt giảm dần — 200",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3003",
+      "title": "[BE20-05] Giáo viên — trang 2 không lặp record — 200",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3004",
+      "title": "[BE20-06] Học viên — list evaluation của mình — 200",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3005",
+      "title": "[BE20-07] Học viên — list evaluation học viên khác — 403",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3006",
+      "title": "[BE20-08] Quản trị viên — list evaluation — 403",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3007",
+      "title": "[BE20-09] Không gửi token — list evaluation — 401",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3008",
+      "title": "[BE20-10] Giáo viên — studentId không tồn tại — 404",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3009",
+      "title": "[BE20-11] Giáo viên — page=0 — 400",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3010",
+      "title": "[BE20-12] Giáo viên — limit=101 — 400",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3011",
+      "title": "[BE20-13] Giáo viên — classId âm (query param) — 400",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3012",
+      "title": "[BE20-14] Giáo viên — studentId abc (path param) — 400",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3013",
+      "title": "[BE20-15] Giáo viên — studentId=-1 (path param) — 404",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3014",
+      "title": "[BE20-16] Giáo viên — classId abc (query param) — 400",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3015",
+      "title": "[BE20-17] Giáo viên — page abc (query param) — 400",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3016",
+      "title": "[BE20-18] Giáo viên — limit=100 (boundary max hợp lệ) — 200",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3017",
+      "title": "[BE20-19] Giáo viên — trang vượt tổng số record — 200",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3018",
+      "title": "[BE20-20] Giáo viên — học viên chưa có evaluation nào — 200",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3019",
+      "title": "[BE20-64] Giáo viên — filter classId không tồn tại trong DB — 200",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3020",
+      "title": "[BE20-65] Giáo viên — limit=1 (boundary min hợp lệ) — 200",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3021",
+      "title": "[BE20-69] Token sai định dạng — list evaluation — 401",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3022",
+      "title": "[BE20-73] Giáo viên KHÔNG phụ trách lớp — list evaluation học viên — 200",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3023",
+      "title": "[BE20-76] Token đã hết hạn — list evaluation — 401",
+      "status": "BLOCKED",
+      "evidence": "BLOCKED genuine staging expiredAccessToken required; Có phần kiểm thử bị Skip; không tính Passed toàn case."
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3024",
+      "title": "[BE20-21] Giáo viên phụ trách — tạo evaluation — 201",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3025",
+      "title": "[BE20-22] Giáo viên — tạo lặp cùng student/class — 201",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3027",
+      "title": "[BE20-23] Học viên — tạo evaluation — 403",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3028",
+      "title": "[BE20-24] Quản trị viên — tạo evaluation — 403",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3029",
+      "title": "[BE20-25] Giáo viên không phụ trách lớp — tạo evaluation — 403",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3030",
+      "title": "[BE20-26] Giáo viên — create student không phải thành viên lớp — 400",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3031",
+      "title": "[BE20-27] Giáo viên — create content chỉ toàn khoảng trắng — 400",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3032",
+      "title": "[BE20-28] Giáo viên — create thiếu classId — 400",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3033",
+      "title": "[BE20-29] Giáo viên — create thiếu content — 400",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3034",
+      "title": "[BE20-30] Giáo viên — create student không tồn tại — 404",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3035",
+      "title": "[BE20-31] Giáo viên — create class không tồn tại — 404",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3036",
+      "title": "[BE20-32] Giáo viên — create JSON sai cú pháp — 400",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3037",
+      "title": "[BE20-33] Không gửi token — create evaluation — 401",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3038",
+      "title": "[BE20-34] Giáo viên — create content vượt giới hạn — chờ BE xác nhận",
+      "status": "BLOCKED",
+      "evidence": "Case có trong export nhưng không có request trong bộ regression này; chưa thực thi."
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3039",
+      "title": "[BE20-66] Giáo viên — create classId=0 trong body — 404",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3040",
+      "title": "[BE20-70] Giáo viên — create content=null — 400",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3041",
+      "title": "[BE20-71] Giáo viên — create body có field thừa — 201",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3026",
+      "title": "[BE20-67] Giáo viên — xác minh content và field sau khi tạo — 200",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3042",
+      "title": "[BE20-35] Giáo viên (tác giả) — xem detail evaluation — 200",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3043",
+      "title": "[BE20-36] Học viên — xem detail evaluation của mình — 200",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3044",
+      "title": "[BE20-37] Học viên — xem detail evaluation của người khác — 403",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3045",
+      "title": "[BE20-38] Quản trị viên — xem detail evaluation — 403",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3046",
+      "title": "[BE20-39] Không gửi token — xem detail — 401",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3047",
+      "title": "[BE20-40] Giáo viên — detail evaluation không tồn tại — 404",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3048",
+      "title": "[BE20-41] Giáo viên — evaluationId abc (path param) — 400",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3049",
+      "title": "[BE20-42] Giáo viên — evaluationId=-1 (path param) — 404",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3050",
+      "title": "[BE20-61] Giáo viên khác (không phải tác giả) — xem detail — 200",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3064",
+      "title": "[BE20-68] Giáo viên — GET evaluation sau khi đã xóa — 404",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3051",
+      "title": "[BE20-43] Tác giả — update evaluation và xác minh persist — 200",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3052",
+      "title": "[BE20-44] Giáo viên không phải tác giả — update — 403",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3053",
+      "title": "[BE20-45] Học viên — update evaluation của mình — 403",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3054",
+      "title": "[BE20-46] Quản trị viên — update evaluation — 403",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3055",
+      "title": "[BE20-47] Giáo viên — update body rỗng {} — 400",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3056",
+      "title": "[BE20-48] Giáo viên — update content chỉ toàn khoảng trắng — 400",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3057",
+      "title": "[BE20-49] Giáo viên — update JSON sai cú pháp — 400",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3058",
+      "title": "[BE20-50] Không gửi token — update evaluation — 401",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3059",
+      "title": "[BE20-51] Giáo viên — update evaluation không tồn tại — 404",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3060",
+      "title": "[BE20-52] Giáo viên — update evaluationId abc (path param) — 400",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3061",
+      "title": "[BE20-62] Giáo viên — update evaluationId=-1 (path param) — 404",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3062",
+      "title": "[BE20-72] Giáo viên — PUT body có classId thừa — 200",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3063",
+      "title": "[BE20-53] Tác giả — delete evaluation — 200",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3065",
+      "title": "[BE20-54] Giáo viên — delete lần hai — 404",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3066",
+      "title": "[BE20-55] Giáo viên không phải tác giả — delete — 403",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3067",
+      "title": "[BE20-56] Học viên — delete evaluation của mình — 403",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3068",
+      "title": "[BE20-57] Quản trị viên — delete evaluation — 403",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3069",
+      "title": "[BE20-58] Không gửi token — delete evaluation — 401",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3070",
+      "title": "[BE20-59] Giáo viên — delete evaluation không tồn tại — 404",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3071",
+      "title": "[BE20-60] Giáo viên — delete evaluationId abc (path param) — 400",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "14",
+      "qaseId": "EAM-3072",
+      "title": "[BE20-63] Giáo viên — delete evaluationId=-1 (path param) — 404",
+      "status": "PASSED",
+      "evidence": ""
+    }
+  ]
+}

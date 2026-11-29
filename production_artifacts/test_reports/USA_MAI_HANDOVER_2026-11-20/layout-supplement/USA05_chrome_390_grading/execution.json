@@ -1,0 +1,54 @@
+{
+  "id": "USA05_chrome_390_grading",
+  "parentId": "NFR_008",
+  "title": "Layout grading",
+  "requirement": "USA05",
+  "requirementDecisionIds": [
+    "SRS-USA-05"
+  ],
+  "variant": {
+    "browser": "chrome",
+    "width": 390,
+    "height": 844,
+    "form": "grading",
+    "skipInitialLogin": false
+  },
+  "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+  "startedAt": "2026-11-20T15:30:32.795Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:30:32.795Z",
+      "status": "PASSED",
+      "durationMs": 691
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:30:33.495Z",
+      "status": "BLOCKED",
+      "error": "TypeError: Cannot read properties of undefined (reading 'form')",
+      "stack": "TypeError: Cannot read properties of undefined (reading 'form')\n    at file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/08-nfr/nfr.cases.js:91:25\n    at Object.prepare (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/ui/ui.js:105:23)\n    at file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:100:102\n    at step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:76:31)\n    at executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:100:27)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/tools/usa-layout-supplement.mjs:32:43",
+      "durationMs": 0
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:30:33.628Z",
+      "status": "PASSED",
+      "durationMs": 125
+    }
+  ],
+  "screenshots": [
+    "USA05_chrome_390_grading/001-final.png"
+  ],
+  "evidence": [
+    "USA05_chrome_390_grading/browser-network-and-loading.json"
+  ],
+  "status": "BLOCKED",
+  "reason": "TypeError: Cannot read properties of undefined (reading 'form')",
+  "failureType": "PREREQUISITE_OR_ORACLE",
+  "durationMs": 960,
+  "finishedAt": "2026-11-20T15:30:33.755Z"
+}

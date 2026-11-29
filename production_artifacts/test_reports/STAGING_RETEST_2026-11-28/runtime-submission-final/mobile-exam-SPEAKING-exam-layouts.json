@@ -1,0 +1,222 @@
+[
+  {
+    "scrollWidth": 360,
+    "targets": [
+      {
+        "height": 36,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Tổng quan bài thi",
+        "width": 139.203125
+      },
+      {
+        "height": 23,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Microphone",
+        "width": 114.1875
+      },
+      {
+        "height": 53,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Tải tệp âm thanh",
+        "width": 76.53125
+      },
+      {
+        "height": 42,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "",
+        "width": 42
+      },
+      {
+        "height": 60,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "",
+        "width": 60
+      },
+      {
+        "height": 42,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "",
+        "width": 42
+      },
+      {
+        "height": 42,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Nộp bài",
+        "width": 288
+      }
+    ],
+    "width": 375
+  },
+  {
+    "scrollWidth": 375,
+    "targets": [
+      {
+        "height": 36,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Tổng quan bài thi",
+        "width": 139.203125
+      },
+      {
+        "height": 23,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Microphone",
+        "width": 114.1875
+      },
+      {
+        "height": 53,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Tải tệp âm thanh",
+        "width": 76.53125
+      },
+      {
+        "height": 42,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "",
+        "width": 42
+      },
+      {
+        "height": 60,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "",
+        "width": 60
+      },
+      {
+        "height": 42,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "",
+        "width": 42
+      },
+      {
+        "height": 42,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Nộp bài",
+        "width": 288
+      }
+    ],
+    "width": 390
+  },
+  {
+    "scrollWidth": 397,
+    "targets": [
+      {
+        "height": 36,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Tổng quan bài thi",
+        "width": 139.203125
+      },
+      {
+        "height": 23,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Microphone",
+        "width": 114.1875
+      },
+      {
+        "height": 53,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Tải tệp âm thanh",
+        "width": 76.53125
+      },
+      {
+        "height": 42,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "",
+        "width": 42
+      },
+      {
+        "height": 60,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "",
+        "width": 60
+      },
+      {
+        "height": 42,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "",
+        "width": 42
+      },
+      {
+        "height": 42,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Nộp bài",
+        "width": 288
+      }
+    ],
+    "width": 412
+  },
+  {
+    "scrollWidth": 753,
+    "targets": [
+      {
+        "height": 36,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Tổng quan bài thi",
+        "width": 139.203125
+      },
+      {
+        "height": 23,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Microphone",
+        "width": 114.1875
+      },
+      {
+        "height": 23,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Tải tệp âm thanh",
+        "width": 136.78125
+      },
+      {
+        "height": 42,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "",
+        "width": 42
+      },
+      {
+        "height": 60,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "",
+        "width": 60
+      },
+      {
+        "height": 42,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "",
+        "width": 42
+      },
+      {
+        "height": 42,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Nộp bài",
+        "width": 643
+      }
+    ],
+    "width": 768
+  }
+]

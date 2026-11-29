@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" tests="40" skipped="0" failures="0" errors="0" timestamp="2026-11-22T10:48:20.893Z" hostname="TUS" time="0.023">
+  <properties/>
+  <testcase name="trimsAndCollapsesConsecutiveSpaces()" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.001"/>
+  <testcase name="[1] nameWithSpecialChars = &quot;Nguyen &lt;script&gt;&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[2] nameWithSpecialChars = &quot;Tran &amp; Lan&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[3] nameWithSpecialChars = &quot;User@EnglishHub&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[4] nameWithSpecialChars = &quot;Nguyen $ Son&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[5] nameWithSpecialChars = &quot;Mai #Tag&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.001"/>
+  <testcase name="[6] nameWithSpecialChars = &quot;John (Admin)&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[7] nameWithSpecialChars = &quot;Nguyen_Van_A&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[8] nameWithSpecialChars = &quot;Tran.Van.B&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[9] nameWithSpecialChars = &quot;Pham+Hung&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[10] nameWithSpecialChars = &quot;Hoang*Minh&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[11] nameWithSpecialChars = &quot;Doan%Thanh&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[12] nameWithSpecialChars = &quot;Vo!Thao&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[1] nameWithDigits = &quot;Nguyen Van 123&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[2] nameWithDigits = &quot;Student 01&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[3] nameWithDigits = &quot;Lan 2&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.001"/>
+  <testcase name="[4] nameWithDigits = &quot;99 Nguyen&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="rejectsNameThatIsTooShort()" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.001"/>
+  <testcase name="[1] malformedName = &quot;-Nguyen Van A&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.001"/>
+  <testcase name="[2] malformedName = &quot;Nguyen Van A-&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[3] malformedName = &quot;'Nguyen Van A&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[4] malformedName = &quot;Nguyen Van A'&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.001"/>
+  <testcase name="[5] malformedName = &quot;Nguyen--Van A&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[6] malformedName = &quot;Nguyen''Van A&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.001"/>
+  <testcase name="[1] validName = &quot;Nguyễn Văn A&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[2] validName = &quot;Trần Thị Mai Lan&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.001"/>
+  <testcase name="[3] validName = &quot;Đoàn Thái Sơn&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[4] validName = &quot;Võ Ê Vo&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[5] validName = &quot;Lê Thị Mỹ Duyên&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.001"/>
+  <testcase name="[6] validName = &quot;Ngô Bảo Châu&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[7] validName = &quot;Phan Đình Phùng&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.001"/>
+  <testcase name="[8] validName = &quot;John Doe&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[9] validName = &quot;Jean-Luc Picard&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[10] validName = &quot;Shaquille O'Neal&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[11] validName = &quot;d'Artagnan&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[12] validName = &quot;René Descartes&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[13] validName = &quot;Marie-Curie&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="[14] validName = &quot;Mary Jane Watson&quot;" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="rejectsNullOrEmptyName()" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <testcase name="rejectsNameThatIsTooLong()" classname="com.english_hub.core.modules.user.domain.model.FullNameValidatorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

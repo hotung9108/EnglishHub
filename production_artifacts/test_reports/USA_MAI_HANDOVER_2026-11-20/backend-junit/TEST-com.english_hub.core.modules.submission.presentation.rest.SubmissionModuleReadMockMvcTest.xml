@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.submission.presentation.rest.SubmissionModuleReadMockMvcTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-20T15:30:46.577Z" hostname="TUS" time="0.219">
+  <properties/>
+  <testcase name="STUDENT, GRADED, QUIZ" classname="com.english_hub.core.modules.submission.presentation.rest.SubmissionModuleReadMockMvcTest" time="0.116"/>
+  <testcase name="TEACHER, GRADED, QUIZ" classname="com.english_hub.core.modules.submission.presentation.rest.SubmissionModuleReadMockMvcTest" time="0.028"/>
+  <testcase name="ADMIN, GRADED, QUIZ" classname="com.english_hub.core.modules.submission.presentation.rest.SubmissionModuleReadMockMvcTest" time="0.027"/>
+  <testcase name="STUDENT, SUBMITTED, QUIZ" classname="com.english_hub.core.modules.submission.presentation.rest.SubmissionModuleReadMockMvcTest" time="0.02"/>
+  <testcase name="STUDENT, SUBMITTED, ESSAY" classname="com.english_hub.core.modules.submission.presentation.rest.SubmissionModuleReadMockMvcTest" time="0.022"/>
+  <system-out><![CDATA[2026-11-20T22:30:46.603+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : 10 mappings in org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping
+2026-11-20T22:30:46.604+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-11-20T22:30:46.604+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-11-20T22:30:46.605+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] o.s.mock.web.MockServletContext          : Initializing Spring TestDispatcherServlet ''
+2026-11-20T22:30:46.605+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-20T22:30:46.605+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-11-20T22:30:46.610+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.submission.presentation.rest.SubmissionController#getSubmissionModuleDetail(long)
+2026-11-20T22:30:46.620+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-20T22:30:46.620+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [SubmissionModuleDetailResponse[id=150, moduleId=9, skill=READING, taskType=QUIZ, status=GRADED, grad (truncated)...]
+2026-11-20T22:30:46.710+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : 10 mappings in org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping
+2026-11-20T22:30:46.710+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-11-20T22:30:46.711+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-11-20T22:30:46.712+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] o.s.mock.web.MockServletContext          : Initializing Spring TestDispatcherServlet ''
+2026-11-20T22:30:46.712+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-20T22:30:46.712+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-11-20T22:30:46.713+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.submission.presentation.rest.SubmissionController#getSubmissionModuleDetail(long)
+2026-11-20T22:30:46.718+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-20T22:30:46.718+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [SubmissionModuleDetailResponse[id=150, moduleId=9, skill=READING, taskType=QUIZ, status=GRADED, grad (truncated)...]
+2026-11-20T22:30:46.735+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : 10 mappings in org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping
+2026-11-20T22:30:46.735+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-11-20T22:30:46.736+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-11-20T22:30:46.737+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] o.s.mock.web.MockServletContext          : Initializing Spring TestDispatcherServlet ''
+2026-11-20T22:30:46.737+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-20T22:30:46.737+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-11-20T22:30:46.737+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.submission.presentation.rest.SubmissionController#getSubmissionModuleDetail(long)
+2026-11-20T22:30:46.744+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-20T22:30:46.744+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [SubmissionModuleDetailResponse[id=150, moduleId=9, skill=READING, taskType=QUIZ, status=GRADED, grad (truncated)...]
+2026-11-20T22:30:46.753+07:00  WARN 30016 --- [english_hub_backend_core] [onnection-adder] com.zaxxer.hikari.pool.PoolBase          : HikariPool-12 - Pool is empty, failed to create/setup connection (dc58bece-0db4-4eac-8d20-8533e6d23cbc)
+
+org.postgresql.util.PSQLException: Connection to localhost:64068 refused. Check that the hostname and port are correct and that the postmaster is accepting TCP/IP connections.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:427) ~[postgresql-42.7.13.jar:42.7.13]
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:52) ~[postgresql-42.7.13.jar:42.7.13]
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:295) ~[postgresql-42.7.13.jar:42.7.13]
+	at org.postgresql.Driver.makeConnection(Driver.java:437) ~[postgresql-42.7.13.jar:42.7.13]
+	at org.postgresql.Driver.connect(Driver.java:305) ~[postgresql-42.7.13.jar:42.7.13]
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144) ~[HikariCP-7.0.2.jar:na]
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:373) ~[HikariCP-7.0.2.jar:na]
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:210) ~[HikariCP-7.0.2.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488) ~[HikariCP-7.0.2.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752) ~[HikariCP-7.0.2.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731) ~[HikariCP-7.0.2.jar:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592) ~[na:na]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327) ~[na:na]
+	at java.base/java.net.Socket.connect(Socket.java:751) ~[na:na]
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:270) ~[postgresql-42.7.13.jar:42.7.13]
+	at org.postgresql.core.PGStream.<init>(PGStream.java:131) ~[postgresql-42.7.13.jar:42.7.13]
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:221) ~[postgresql-42.7.13.jar:42.7.13]
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:367) ~[postgresql-42.7.13.jar:42.7.13]
+	... 14 common frames omitted
+
+2026-11-20T22:30:46.761+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : 10 mappings in org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping
+2026-11-20T22:30:46.763+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-11-20T22:30:46.763+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-11-20T22:30:46.763+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] o.s.mock.web.MockServletContext          : Initializing Spring TestDispatcherServlet ''
+2026-11-20T22:30:46.763+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-20T22:30:46.763+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-11-20T22:30:46.765+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.submission.presentation.rest.SubmissionController#getSubmissionModuleDetail(long)
+2026-11-20T22:30:46.767+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-20T22:30:46.768+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [SubmissionModuleDetailResponse[id=150, moduleId=9, skill=READING, taskType=QUIZ, status=SUBMITTED, g (truncated)...]
+2026-11-20T22:30:46.783+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : 10 mappings in org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping
+2026-11-20T22:30:46.784+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-11-20T22:30:46.784+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-11-20T22:30:46.784+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] o.s.mock.web.MockServletContext          : Initializing Spring TestDispatcherServlet ''
+2026-11-20T22:30:46.784+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-20T22:30:46.785+07:00  INFO 30016 --- [english_hub_backend_core] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-11-20T22:30:46.786+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.submission.presentation.rest.SubmissionController#getSubmissionModuleDetail(long)
+2026-11-20T22:30:46.789+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-20T22:30:46.789+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [SubmissionModuleDetailResponse[id=150, moduleId=9, skill=WRITING, taskType=ESSAY, status=SUBMITTED,  (truncated)...]
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

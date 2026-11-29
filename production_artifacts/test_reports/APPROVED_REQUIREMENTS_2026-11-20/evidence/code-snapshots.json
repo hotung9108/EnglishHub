@@ -1,0 +1,81 @@
+{
+  "refs": {
+    "HEAD": "ec5f9caed7c86cdba93fd2f7e8e31c2ebace2e3a",
+    "origin/develop": "c959bdc9bfefd08823098d90227f073c2acbbd2e",
+    "origin/staging": "8252cd6f5f5e85c1847d21a3cc6c4e66200eb33c"
+  },
+  "files": [
+    {
+      "path": "backend/src/main/java/com/english_hub/core/modules/auth/application/service/AuthService.java",
+      "commit": "c959bdc9bfefd08823098d90227f073c2acbbd2e",
+      "sha256": "2acbdfa87308396f92afd896652dca840fe2452574d53f0e55a8f2f267fd9217",
+      "url": "https://github.com/hotung9108/EnglishHub/blob/c959bdc9bfefd08823098d90227f073c2acbbd2e/backend/src/main/java/com/english_hub/core/modules/auth/application/service/AuthService.java"
+    },
+    {
+      "path": "backend/src/main/java/com/english_hub/core/modules/grading/domain/service/AnswerTextNormalizer.java",
+      "commit": "c959bdc9bfefd08823098d90227f073c2acbbd2e",
+      "sha256": "02064b16e6e61f27442c696e8270f6a46fd4d671017a93bdf3c6ad664041e0da",
+      "url": "https://github.com/hotung9108/EnglishHub/blob/c959bdc9bfefd08823098d90227f073c2acbbd2e/backend/src/main/java/com/english_hub/core/modules/grading/domain/service/AnswerTextNormalizer.java"
+    },
+    {
+      "path": "backend/src/main/java/com/english_hub/core/modules/grading/domain/service/AnswerComparator.java",
+      "commit": "c959bdc9bfefd08823098d90227f073c2acbbd2e",
+      "sha256": "30ebf489cf593280f25bf972fde3825d6f8c4002ad0192e8228a90ca5bed2c9c",
+      "url": "https://github.com/hotung9108/EnglishHub/blob/c959bdc9bfefd08823098d90227f073c2acbbd2e/backend/src/main/java/com/english_hub/core/modules/grading/domain/service/AnswerComparator.java"
+    },
+    {
+      "path": "backend/src/main/java/com/english_hub/core/modules/grading/presentation/rest/dto/UpdateFinalGradeRequest.java",
+      "commit": "c959bdc9bfefd08823098d90227f073c2acbbd2e",
+      "sha256": "3fcc41efd738f3c0cd47af37f1d989feaf1cb71f3941035967ae587ff515958a",
+      "url": "https://github.com/hotung9108/EnglishHub/blob/c959bdc9bfefd08823098d90227f073c2acbbd2e/backend/src/main/java/com/english_hub/core/modules/grading/presentation/rest/dto/UpdateFinalGradeRequest.java"
+    },
+    {
+      "path": "backend/src/main/java/com/english_hub/core/modules/module/presentation/rest/dto/CreateModuleRequest.java",
+      "commit": "c959bdc9bfefd08823098d90227f073c2acbbd2e",
+      "sha256": "7bb115497b0e29fa7fbe7714eaabd69a319fdaa2f4b9ccd5c3a2476743ed0e1e",
+      "url": "https://github.com/hotung9108/EnglishHub/blob/c959bdc9bfefd08823098d90227f073c2acbbd2e/backend/src/main/java/com/english_hub/core/modules/module/presentation/rest/dto/CreateModuleRequest.java"
+    },
+    {
+      "path": "backend/src/main/java/com/english_hub/core/modules/question/presentation/rest/dto/CreateQuestionRequest.java",
+      "commit": "c959bdc9bfefd08823098d90227f073c2acbbd2e",
+      "sha256": "e8d523f0917f8de104865fc4559fa2a62ba64b79dc3e224eee4d80b61426e53c",
+      "url": "https://github.com/hotung9108/EnglishHub/blob/c959bdc9bfefd08823098d90227f073c2acbbd2e/backend/src/main/java/com/english_hub/core/modules/question/presentation/rest/dto/CreateQuestionRequest.java"
+    },
+    {
+      "path": "backend/src/main/java/com/english_hub/core/modules/assignment/presentation/rest/dto/CreateAssignmentRequest.java",
+      "commit": "c959bdc9bfefd08823098d90227f073c2acbbd2e",
+      "sha256": "da54cae1e3d4fd201b2d17b49bed400c3ea91517ac06ceda8a26d41e29ef2aca",
+      "url": "https://github.com/hotung9108/EnglishHub/blob/c959bdc9bfefd08823098d90227f073c2acbbd2e/backend/src/main/java/com/english_hub/core/modules/assignment/presentation/rest/dto/CreateAssignmentRequest.java"
+    },
+    {
+      "path": "backend/src/main/java/com/english_hub/core/modules/user/application/service/UserProfileService.java",
+      "commit": "c959bdc9bfefd08823098d90227f073c2acbbd2e",
+      "sha256": "af59ff39cad8ccb9420ee9a48cc65af7f434cad72e8948f9dcfab1cd855fd4ec",
+      "url": "https://github.com/hotung9108/EnglishHub/blob/c959bdc9bfefd08823098d90227f073c2acbbd2e/backend/src/main/java/com/english_hub/core/modules/user/application/service/UserProfileService.java"
+    },
+    {
+      "path": "frontend/src/pages/StudentAssignmentWriting.tsx",
+      "commit": "c959bdc9bfefd08823098d90227f073c2acbbd2e",
+      "sha256": "f04f6267adb89d6368408189eba2ed14c2e02f43d02f5bf9a283de16e6d81554",
+      "url": "https://github.com/hotung9108/EnglishHub/blob/c959bdc9bfefd08823098d90227f073c2acbbd2e/frontend/src/pages/StudentAssignmentWriting.tsx"
+    },
+    {
+      "path": "frontend/src/pages/StudentAssignmentSpeaking.tsx",
+      "commit": "c959bdc9bfefd08823098d90227f073c2acbbd2e",
+      "sha256": "9ac0175a06f74b32e893904afc46eb236efe5056abbf82a92f4534f39a60a5b0",
+      "url": "https://github.com/hotung9108/EnglishHub/blob/c959bdc9bfefd08823098d90227f073c2acbbd2e/frontend/src/pages/StudentAssignmentSpeaking.tsx"
+    },
+    {
+      "path": "frontend/src/pages/TeacherSubmissionDetails.tsx",
+      "commit": "c959bdc9bfefd08823098d90227f073c2acbbd2e",
+      "sha256": "2d897e960a847f4b8edffd76ffc291077e8e858df520c456af940228008e2fc5",
+      "url": "https://github.com/hotung9108/EnglishHub/blob/c959bdc9bfefd08823098d90227f073c2acbbd2e/frontend/src/pages/TeacherSubmissionDetails.tsx"
+    },
+    {
+      "path": "backend/src/main/java/com/english_hub/core/modules/student_evaluation/application/service/StudentEvaluationService.java",
+      "commit": "c959bdc9bfefd08823098d90227f073c2acbbd2e",
+      "sha256": "eca62492697096911f151911598e6b6dcc1e8dcb4ada10c96e3f34a33ba7c593",
+      "url": "https://github.com/hotung9108/EnglishHub/blob/c959bdc9bfefd08823098d90227f073c2acbbd2e/backend/src/main/java/com/english_hub/core/modules/student_evaluation/application/service/StudentEvaluationService.java"
+    }
+  ]
+}

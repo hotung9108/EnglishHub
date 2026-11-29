@@ -1,0 +1,32 @@
+[
+  {
+    "role": "STUDENT",
+    "route": "/admin/accounts",
+    "text": "Quản lý tài khoản\nThêm tài khoản mới\nTất cả\n71\nStudent\n6\nTeacher\n3\nAdmin\n1\nTrạng thái\nHoạt động\nKhóa\nID / AVATAR EMAIL & SĐT VAI TRÒ TRẠNG THÁI THAO TÁC\nTN\nHoàng Thanh Ngân\nAD-0001\nhoang.thanh.ngan@hotung9108.me\nADMIN\nHoạt động\nAT\nTrần Anh Thắng\nGV-0002\ntran.anh.thang@gmail.com\nTEACHER\nHoạt động\nDM\nNguyễn Diệu Mai\nHV-0003\nnguyen.dieu.mai@gmail.com\nSTUDENT\nHoạt động\nVT\nNguyen Van Test\nHV-0004\nabc@abc.abc\nSTUDENT\nHoạt động\nVT\nNguyễn Văn Tú\nHV-0005\nvantu@gmail.com\nSTUDENT\nHoạt động\nVT\nHo Viet Tung\nHV-0006\nnisit44280@nbasweeps.com\nSTUDENT\nHoạt động\nTA\nGiáo viên Test Automation\nGV-0007\nteacher_test_1794664147210@englishhub.com\nTEACHER\nBị khóa\nTA\nHọc viên Test Automation\nHV-0008\nstudent_test_1794664155476@englishhub.com\nSTUDENT\nHoạt động\nTA\nGiáo viên Test Automation\nGV-0009\nteacher_test_1794665152339@englishhub.com\nTEACHER\nHoạt động\nTA\nHọc viên Test Automation\nHV-0010\nstudent_test_1794665160657@englishhub.com\nSTUDENT\nHoạt động\nHiển thị 1 - 10 trên tổng số 71 tài khoản\nSố dòng:\n10\n20\n50\n100\n1\n2\n3\n4\n5\n...\n8"
+  },
+  {
+    "role": "STUDENT",
+    "route": "/admin/students/6587",
+    "text": "Quay lại danh sách\nLC\nSelenium locked cejfgafecd\nHV-6587\nBị khóa\nSửa\nMở khóa\nsel1795883263132899151-locked-c49f6afe23@example.invalid\nBài đã hoàn thành:\n0 bài\nĐiểm TB: 0%\n0 kỹ năng\nThông tin cá nhân & Hồ sơ\nTiến độ học tập\nNhận xét định kỳ\n0\nBảo mật & Tài khoản\nHồ Sơ CSDL (Student Profile)\nMã định danh hệ thống (ID)\nHV-6587\nEmail\nsel1795883263132899151-locked-c49f6afe23@example.invalid\nSố điện thoại\n—\nNgày sinh\n—\nTrạng thái học vụ\nBị khóa"
+  },
+  {
+    "role": "STUDENT",
+    "route": "/admin/students",
+    "text": "Quản Lý Học Viên\nThêm học viên\nTỔNG SỐ HỌC VIÊN\n1\n0 tài khoản đang hoạt động\nTRẠNG THÁI HỆ THỐNG\n0%\nTỷ lệ kích hoạt\nTÀI KHOẢN TẠM KHÓA\n1\nCần hỗ trợ học vụ\nTất cả trạng thái\nHoạt động\nBị khóa\nMÃ HV HỌ VÀ TÊN EMAIL TRẠNG THÁI THAO TÁC\nHV-6587\nSelenium locked cejfgafecd\nsel1795883263132899151-locked-c49f6afe23@example.invalid\nBị khóa\nMở\nChi tiết\nHiển thị 1 - 1 trên tổng số 1 học viên\nSố dòng:\n10\n20\n50\n100\n1"
+  },
+  {
+    "role": "TEACHER",
+    "route": "/admin/accounts",
+    "text": "Quản lý tài khoản\nThêm tài khoản mới\nTất cả\n70\nStudent\n6\nTeacher\n3\nAdmin\n1\nTrạng thái\nHoạt động\nKhóa\nID / AVATAR EMAIL & SĐT VAI TRÒ TRẠNG THÁI THAO TÁC\nTN\nHoàng Thanh Ngân\nAD-0001\nhoang.thanh.ngan@hotung9108.me\nADMIN\nHoạt động\nAT\nTrần Anh Thắng\nGV-0002\ntran.anh.thang@gmail.com\nTEACHER\nHoạt động\nDM\nNguyễn Diệu Mai\nHV-0003\nnguyen.dieu.mai@gmail.com\nSTUDENT\nHoạt động\nVT\nNguyen Van Test\nHV-0004\nabc@abc.abc\nSTUDENT\nHoạt động\nVT\nNguyễn Văn Tú\nHV-0005\nvantu@gmail.com\nSTUDENT\nHoạt động\nVT\nHo Viet Tung\nHV-0006\nnisit44280@nbasweeps.com\nSTUDENT\nHoạt động\nTA\nGiáo viên Test Automation\nGV-0007\nteacher_test_1794664147210@englishhub.com\nTEACHER\nBị khóa\nTA\nHọc viên Test Automation\nHV-0008\nstudent_test_1794664155476@englishhub.com\nSTUDENT\nHoạt động\nTA\nGiáo viên Test Automation\nGV-0009\nteacher_test_1794665152339@englishhub.com\nTEACHER\nHoạt động\nTA\nHọc viên Test Automation\nHV-0010\nstudent_test_1794665160657@englishhub.com\nSTUDENT\nHoạt động\nHiển thị 1 - 10 trên tổng số 70 tài khoản\nSố dòng:\n10\n20\n50\n100\n1\n2\n3\n4\n5\n6\n7"
+  },
+  {
+    "role": "TEACHER",
+    "route": "/admin/teachers/6591",
+    "text": "Quay lại danh sách\nLE\nSelenium LockedBadgeTeacher eacaffdcbb\nGV-6591\nBị khóa\nsel1795883263132899151-lockedbadgeteacher-ea2aff3c1b@example.invalid\nChưa cập nhật\nSửa\nMở khóa tài khoản\nTổng quan chuyên môn\nLớp đang phụ trách\n0\nBảo mật & Tài khoản\nKhối Lượng Giảng Dạy\nSố lớp phụ trách\n0 lớp\nTổng số học viên\n0 học viên\nChuyên môn\nChưa cập nhật\nSố điện thoại\n—"
+  },
+  {
+    "role": "TEACHER",
+    "route": "/admin/teachers",
+    "text": "Quản Lý Giáo Viên\nThêm giáo viên\nTỔNG ĐỘI NGŨ GIẢNG VIÊN\n25\n23 đang hoạt động\nLỚP ĐANG GIẢNG DẠY\n100\n4.0 lớp/GV\nQUY CHUẨN ĐÀO TẠO\n100%\nĐạt chuẩn đào tạo\nLE\nSelenium LockedBadgeTeacher eacaffdcbb\nGV-6591\nBị khóa\nsel1795883263132899151-lockedbadgeteacher-ea2aff3c1b@example.invalid\nChuyên môn\nChưa cập nhật\nLớp phụ trách: 0 lớp\nXem chi tiết\nHiển thị 1 - 1 trên tổng số 1 giảng viên\nSố dòng:\n9\n18\n27\n45\n1"
+  }
+]

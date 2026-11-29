@@ -1,0 +1,92 @@
+{
+  "row": 166,
+  "id": "NFR_004_CANCEL",
+  "group": "Phi chức năng",
+  "requirement": "USA04",
+  "technique": "Kiểm thử phi chức năng",
+  "title": "Nhãn cùng hành động cancel",
+  "precondition": "Đăng nhập Quản lý",
+  "steps": "1. Chuẩn bị dữ liệu và phiên riêng.\n2. Nhãn cùng hành động cancel.\n3. Kiểm tra kết quả, lưu bằng chứng và cleanup.",
+  "testData": "{\"intent\":\"cancel\"}",
+  "expected": "Hai màn hình cùng hành động cancel có nhãn tương đương sau chuẩn hóa từ chỉ đối tượng.",
+  "priority": "Trung bình",
+  "sourceReferences": {
+    "USA04": {
+      "pdfPages": [
+        114,
+        115
+      ],
+      "section": "4.1 Usability"
+    }
+  },
+  "originalExpected": "Cùng hành động dùng tên gọi nhất quán; không buộc tạo tài khoản, lưu nháp, phát hành và gửi điểm có tên giống nhau.",
+  "originalSteps": "Thu nhãn bốn màn; tách theo tác dụng và so các cặp thực sự cùng hành động.",
+  "requirementClarification": "USA04 so sánh cùng tác dụng; kiểm nhóm Lưu bản nháp giữa bài/nhận xét và nhóm Hủy giữa các form tương ứng.",
+  "reviewCorrection": {
+    "date": "2026-11-16",
+    "review": "R5",
+    "basis": "PDF Group-04 + đặc tả đã chốt.md + kiểm chứng R4; giữ nguyên ID và workbook gốc",
+    "note": "USA04 so sánh cùng tác dụng; kiểm nhóm Lưu bản nháp giữa bài/nhận xét và nhóm Hủy giữa các form tương ứng."
+  },
+  "parentId": "NFR_004",
+  "variant": {
+    "intent": "cancel"
+  },
+  "qaseSyncStatus": "SEE_QASE_MAPPING",
+  "startedAt": "2026-11-20T15:25:27.311Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:25:27.312Z",
+      "status": "PASSED",
+      "durationMs": 786
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:25:28.099Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-20T15:25:28.101Z",
+      "status": "PASSED",
+      "durationMs": 2132
+    },
+    {
+      "phase": "Execution",
+      "description": "Ghi nhãn Lưu/Hủy/Sửa/Xóa trên bốn màn; đối chiếu cùng hành động",
+      "at": "2026-11-20T15:25:30.411Z",
+      "status": "PASSED",
+      "durationMs": 7112
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:25:37.789Z",
+      "status": "PASSED",
+      "durationMs": 126
+    }
+  ],
+  "screenshots": [
+    "NFR_004_CANCEL/001-step.png",
+    "NFR_004_CANCEL/002-assignment-form.png",
+    "NFR_004_CANCEL/003-step.png",
+    "NFR_004_CANCEL/004-final.png"
+  ],
+  "evidence": [
+    "NFR_004_CANCEL/action-label-checklist.json",
+    "NFR_004_CANCEL/same-intent-action-groups.json",
+    "NFR_004_CANCEL/browser-network-and-loading.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "PASSED",
+  "durationMs": 10606,
+  "finishedAt": "2026-11-20T15:25:37.917Z"
+}

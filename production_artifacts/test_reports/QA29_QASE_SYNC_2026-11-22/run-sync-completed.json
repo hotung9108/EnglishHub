@@ -1,0 +1,132 @@
+{
+  "qa30": {
+    "before": {
+      "id": 29,
+      "title": "QA-30 UI coverage revalidation — 2026-11-16",
+      "description": "QA-30 https://trello.com/c/SOAP7i4O. New isolated staging run. Source audit + current Selenium remake DO_001–DO_023 (DO_017 excluded per documented scope) + tools/qa30-ui-acceptance.mjs. Legacy Batch 3 is not acceptance-safe: screenshot-only cases, hardcoded shared IDs, and incorrect Qase ID mapping. Existing Qase definitions are reconciled by title/steps; partial coverage is not PASSED. Raw DO results remain separate from Qase case acceptance statuses. Local component tests: 348 passed. Final report will be attached to QA-30.",
+      "status": 0,
+      "status_text": "in_progress",
+      "start_time": "2026-11-16T12:43:05+00:00",
+      "public": false,
+      "stats": {
+        "total": 28,
+        "statuses": {
+          "untested": 4,
+          "passed": 8,
+          "failed": 4,
+          "blocked": 11,
+          "skipped": 1
+        },
+        "untested": 4,
+        "passed": 8,
+        "failed": 4,
+        "blocked": 11,
+        "skipped": 1,
+        "retest": 0,
+        "in_progress": 0,
+        "invalid": 0
+      },
+      "time_spent": 0,
+      "elapsed_time": 0,
+      "user_id": 1,
+      "environment": {
+        "title": "Staging Cloud Stack",
+        "description": "Môi trường tiền sản phẩm trên Cloud Server (staging.hotung9108.me), phục vụ kiểm thử tích hợp, demo và nghiệm thu.",
+        "slug": "staging-cloud",
+        "host": "https://staging.hotung9108.me"
+      },
+      "milestone": {
+        "title": "Milestone 2: Quản lý Bài tập 4 Kỹ năng & Trợ lý AI (UC11 - UC29)",
+        "description": "Hoàn thiện khởi tạo bài tập đa kỹ năng (Đọc, Nghe, Nói, Viết), nộp bài thi, không gian làm bài và Studio chấm bài tích hợp trợ lý AI."
+      }
+    },
+    "after": {
+      "id": 29,
+      "title": "QA-30 UI coverage revalidation — 2026-11-16",
+      "description": "QA-30 https://trello.com/c/SOAP7i4O. New isolated staging run. Source audit + current Selenium remake DO_001–DO_023 (DO_017 excluded per documented scope) + tools/qa30-ui-acceptance.mjs. Legacy Batch 3 is not acceptance-safe: screenshot-only cases, hardcoded shared IDs, and incorrect Qase ID mapping. Existing Qase definitions are reconciled by title/steps; partial coverage is not PASSED. Raw DO results remain separate from Qase case acceptance statuses. Local component tests: 348 passed. Final report will be attached to QA-30.",
+      "status": 3,
+      "status_text": "failed",
+      "start_time": "2026-11-16T12:43:05+00:00",
+      "end_time": "2026-11-22T05:10:41+00:00",
+      "public": false,
+      "stats": {
+        "total": 28,
+        "statuses": {
+          "untested": 4,
+          "passed": 8,
+          "failed": 4,
+          "blocked": 11,
+          "skipped": 1
+        },
+        "untested": 4,
+        "passed": 8,
+        "failed": 4,
+        "blocked": 11,
+        "skipped": 1,
+        "retest": 0,
+        "in_progress": 0,
+        "invalid": 0
+      },
+      "time_spent": 0,
+      "elapsed_time": 0,
+      "user_id": 1,
+      "environment": {
+        "title": "Staging Cloud Stack",
+        "description": "Môi trường tiền sản phẩm trên Cloud Server (staging.hotung9108.me), phục vụ kiểm thử tích hợp, demo và nghiệm thu.",
+        "slug": "staging-cloud",
+        "host": "https://staging.hotung9108.me"
+      },
+      "milestone": {
+        "title": "Milestone 2: Quản lý Bài tập 4 Kỹ năng & Trợ lý AI (UC11 - UC29)",
+        "description": "Hoàn thiện khởi tạo bài tập đa kỹ năng (Đọc, Nghe, Nói, Viết), nộp bài thi, không gian làm bài và Studio chấm bài tích hợp trợ lý AI."
+      }
+    }
+  },
+  "qa29": {
+    "run": {
+      "id": 30,
+      "title": "[QA-29] Selenium 361 case — lịch sử chạy 21/11/2026",
+      "description": "Nhập kết quả lịch sử ngày 21/11/2026; không phải chạy mới ngày 22/11. 301 PASS / 53 FAILED / 3 BLOCKED / 4 SKIPPED. Từng comment ghi thời điểm gốc, procedure SHA256 và issue liên quan. SCR_002 có retest riêng. Commit deploy chưa xác minh. 16 manual PM chưa chạy nằm ngoài tổng. Bằng chứng đính kèm kết quả; ảnh/network gốc lưu workspace. QA-29: https://trello.com/c/Zbv6a6Pw",
+      "status": 3,
+      "status_text": "failed",
+      "start_time": "2026-11-22T05:10:53+00:00",
+      "end_time": "2026-11-22T05:15:52+00:00",
+      "public": false,
+      "stats": {
+        "total": 361,
+        "statuses": {
+          "passed": 301,
+          "failed": 53,
+          "blocked": 3,
+          "skipped": 4
+        },
+        "untested": 0,
+        "passed": 301,
+        "failed": 53,
+        "blocked": 3,
+        "skipped": 4,
+        "retest": 0,
+        "in_progress": 0,
+        "invalid": 0
+      },
+      "time_spent": 7908173,
+      "elapsed_time": 346483,
+      "user_id": 1,
+      "environment": {
+        "title": "Staging Cloud Stack",
+        "description": "Môi trường tiền sản phẩm trên Cloud Server (staging.hotung9108.me), phục vụ kiểm thử tích hợp, demo và nghiệm thu.",
+        "slug": "staging-cloud",
+        "host": "https://staging.hotung9108.me"
+      }
+    },
+    "url": "https://app.qase.io/run/EAM/dashboard/30",
+    "verifiedUniqueCases": 361,
+    "persistedEventCount": 724,
+    "readbackErrors": [],
+    "duplicateImportEvents": 363,
+    "duplicateCleanup": "Awaiting user permission required by qase_result_delete; backup and exact hash plan saved.",
+    "historicalExecutionDate": "2026-11-21",
+    "syncDate": "2026-11-22",
+    "newLiveExecution": false
+  }
+}

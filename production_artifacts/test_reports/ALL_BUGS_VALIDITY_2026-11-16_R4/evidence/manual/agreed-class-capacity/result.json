@@ -1,0 +1,6608 @@
+{
+  "id": "agreed-class-capacity",
+  "bugs": [
+    "BUG-13"
+  ],
+  "startedAt": "2026-11-16T13:19:36.599Z",
+  "steps": [
+    "Tạo lớp fixture riêng, thêm lần lượt học viên fixture duy nhất.",
+    "Đối chiếu thêm học viên thứ149,150,151 với giới hạn150 đã chốt; đọc lại danh sách.",
+    "Chỉ cleanup tài khoản và lớp do lượt này tạo."
+  ],
+  "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-manual\\agreed-class-capacity",
+  "status": "REPRODUCED",
+  "actual": {
+    "classId": 155,
+    "accepted": 151,
+    "boundary": [
+      {
+        "ordinal": 149,
+        "status": 201,
+        "response": {
+          "message": "Đã thêm học viên vào lớp.",
+          "memberId": 509
+        }
+      },
+      {
+        "ordinal": 150,
+        "status": 201,
+        "response": {
+          "message": "Đã thêm học viên vào lớp.",
+          "memberId": 510
+        }
+      },
+      {
+        "ordinal": 151,
+        "status": 201,
+        "response": {
+          "message": "Đã thêm học viên vào lớp.",
+          "memberId": 511
+        }
+      }
+    ],
+    "readbackClass": {
+      "id": 155,
+      "name": "SEL17948349003523fbb03-Capacity150-c6f8b9",
+      "level": "B1",
+      "description": null,
+      "startDate": "2026-11-09",
+      "endDate": "2027-11-16",
+      "status": "ACTIVE",
+      "teacher": {
+        "id": 1170,
+        "fullName": "Selenium teacher daecdaibfj"
+      },
+      "memberCount": 151
+    }
+  },
+  "conclusion": "Đã kiểm biên sức chứa bằng API trên lớp riêng: chấp nhận 151 học viên; không suy thành kết quả UI chuyển lớp.",
+  "url": "https://staging.hotung9108.me/admin/profile?tab=security",
+  "apiEvents": [
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes",
+      "request": {
+        "name": "SEL17948349003523fbb03-Capacity150-c6f8b9",
+        "level": "B1",
+        "teacherId": 1170,
+        "startDate": "2026-11-09",
+        "endDate": "2027-11-16"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo lớp thành công.",
+        "id": 155
+      },
+      "durationMs": 353,
+      "at": "2026-11-16T13:19:36.953Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity ijafgfcihd",
+        "email": "sel17948349003523fbb03-capacity1-89056fc87d@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1263,
+          "email": "sel17948349003523fbb03-capacity1-89056fc87d@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 435,
+      "at": "2026-11-16T13:19:37.392Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1263
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 357
+      },
+      "durationMs": 410,
+      "at": "2026-11-16T13:19:37.807Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity fbjcacfcea",
+        "email": "sel17948349003523fbb03-capacity2-5b9cacf24a@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1264,
+          "email": "sel17948349003523fbb03-capacity2-5b9cacf24a@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 565,
+      "at": "2026-11-16T13:19:38.375Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1264
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 358
+      },
+      "durationMs": 390,
+      "at": "2026-11-16T13:19:38.768Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity dghaifecff",
+        "email": "sel17948349003523fbb03-capacity3-d67085ec55@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1265,
+          "email": "sel17948349003523fbb03-capacity3-d67085ec55@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 444,
+      "at": "2026-11-16T13:19:39.217Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1265
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 359
+      },
+      "durationMs": 294,
+      "at": "2026-11-16T13:19:39.514Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity fbdfffejje",
+        "email": "sel17948349003523fbb03-capacity4-5b3f55e99e@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1266,
+          "email": "sel17948349003523fbb03-capacity4-5b3f55e99e@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 518,
+      "at": "2026-11-16T13:19:40.035Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1266
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 360
+      },
+      "durationMs": 367,
+      "at": "2026-11-16T13:19:40.406Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity cefagcdbca",
+        "email": "sel17948349003523fbb03-capacity5-c4fa6c3120@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1267,
+          "email": "sel17948349003523fbb03-capacity5-c4fa6c3120@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 436,
+      "at": "2026-11-16T13:19:40.846Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1267
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 361
+      },
+      "durationMs": 354,
+      "at": "2026-11-16T13:19:41.203Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity fegafbadjg",
+        "email": "sel17948349003523fbb03-capacity6-fe6051a396@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1268,
+          "email": "sel17948349003523fbb03-capacity6-fe6051a396@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 466,
+      "at": "2026-11-16T13:19:41.672Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1268
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 362
+      },
+      "durationMs": 391,
+      "at": "2026-11-16T13:19:42.067Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity aadddccffh",
+        "email": "sel17948349003523fbb03-capacity7-0a33dccf57@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1269,
+          "email": "sel17948349003523fbb03-capacity7-0a33dccf57@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 397,
+      "at": "2026-11-16T13:19:42.468Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1269
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 363
+      },
+      "durationMs": 292,
+      "at": "2026-11-16T13:19:42.764Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity bgihfaieae",
+        "email": "sel17948349003523fbb03-capacity8-b68750840e@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1270,
+          "email": "sel17948349003523fbb03-capacity8-b68750840e@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 470,
+      "at": "2026-11-16T13:19:43.238Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1270
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 364
+      },
+      "durationMs": 393,
+      "at": "2026-11-16T13:19:43.635Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity chfgaegbad",
+        "email": "sel17948349003523fbb03-capacity9-27f604610d@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1271,
+          "email": "sel17948349003523fbb03-capacity9-27f604610d@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 510,
+      "at": "2026-11-16T13:19:44.149Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1271
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 365
+      },
+      "durationMs": 459,
+      "at": "2026-11-16T13:19:44.612Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity edigadicbj",
+        "email": "sel17948349003523fbb03-capacity10-ed86a38cb9@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1272,
+          "email": "sel17948349003523fbb03-capacity10-ed86a38cb9@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 440,
+      "at": "2026-11-16T13:19:45.056Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1272
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 366
+      },
+      "durationMs": 338,
+      "at": "2026-11-16T13:19:45.399Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity gijjefdfee",
+        "email": "sel17948349003523fbb03-capacity11-6899ef3f4e@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1273,
+          "email": "sel17948349003523fbb03-capacity11-6899ef3f4e@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 504,
+      "at": "2026-11-16T13:19:45.907Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1273
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 367
+      },
+      "durationMs": 335,
+      "at": "2026-11-16T13:19:46.245Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity ddgffeaefj",
+        "email": "sel17948349003523fbb03-capacity12-d365f40e59@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1274,
+          "email": "sel17948349003523fbb03-capacity12-d365f40e59@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 461,
+      "at": "2026-11-16T13:19:46.710Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1274
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 368
+      },
+      "durationMs": 467,
+      "at": "2026-11-16T13:19:47.180Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity fgceidbbeg",
+        "email": "sel17948349003523fbb03-capacity13-f62483bbe6@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1275,
+          "email": "sel17948349003523fbb03-capacity13-f62483bbe6@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 413,
+      "at": "2026-11-16T13:19:47.597Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1275
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 369
+      },
+      "durationMs": 335,
+      "at": "2026-11-16T13:19:47.935Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity afgijfeffe",
+        "email": "sel17948349003523fbb03-capacity14-a5689f4f54@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1276,
+          "email": "sel17948349003523fbb03-capacity14-a5689f4f54@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 438,
+      "at": "2026-11-16T13:19:48.378Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1276
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 370
+      },
+      "durationMs": 350,
+      "at": "2026-11-16T13:19:48.732Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity bdicfbceac",
+        "email": "sel17948349003523fbb03-capacity15-13825124ac@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1277,
+          "email": "sel17948349003523fbb03-capacity15-13825124ac@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 459,
+      "at": "2026-11-16T13:19:49.195Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1277
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 371
+      },
+      "durationMs": 350,
+      "at": "2026-11-16T13:19:49.549Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity cfcjgbbdie",
+        "email": "sel17948349003523fbb03-capacity16-2fc96bbd84@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1278,
+          "email": "sel17948349003523fbb03-capacity16-2fc96bbd84@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 510,
+      "at": "2026-11-16T13:19:50.063Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1278
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 372
+      },
+      "durationMs": 353,
+      "at": "2026-11-16T13:19:50.420Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity dfehjfdcfj",
+        "email": "sel17948349003523fbb03-capacity17-35e79fd2f9@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1279,
+          "email": "sel17948349003523fbb03-capacity17-35e79fd2f9@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 479,
+      "at": "2026-11-16T13:19:50.904Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1279
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 373
+      },
+      "durationMs": 347,
+      "at": "2026-11-16T13:19:51.255Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity debbeeecdf",
+        "email": "sel17948349003523fbb03-capacity18-d4114e4cdf@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1280,
+          "email": "sel17948349003523fbb03-capacity18-d4114e4cdf@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 487,
+      "at": "2026-11-16T13:19:51.746Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1280
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 374
+      },
+      "durationMs": 338,
+      "at": "2026-11-16T13:19:52.088Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity eagaefgbad",
+        "email": "sel17948349003523fbb03-capacity19-ea60ef610d@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1281,
+          "email": "sel17948349003523fbb03-capacity19-ea60ef610d@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 448,
+      "at": "2026-11-16T13:19:52.540Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1281
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 375
+      },
+      "durationMs": 398,
+      "at": "2026-11-16T13:19:52.941Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity abfgfaihjf",
+        "email": "sel17948349003523fbb03-capacity20-0bf6f08795@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1282,
+          "email": "sel17948349003523fbb03-capacity20-0bf6f08795@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 538,
+      "at": "2026-11-16T13:19:53.484Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1282
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 376
+      },
+      "durationMs": 407,
+      "at": "2026-11-16T13:19:53.894Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity cbhcfgciac",
+        "email": "sel17948349003523fbb03-capacity21-cb7c5628ac@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1283,
+          "email": "sel17948349003523fbb03-capacity21-cb7c5628ac@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 443,
+      "at": "2026-11-16T13:19:54.341Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1283
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 377
+      },
+      "durationMs": 530,
+      "at": "2026-11-16T13:19:54.875Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity adcbaiefdb",
+        "email": "sel17948349003523fbb03-capacity22-0d21a8e53b@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1284,
+          "email": "sel17948349003523fbb03-capacity22-0d21a8e53b@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 502,
+      "at": "2026-11-16T13:19:55.381Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1284
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 378
+      },
+      "durationMs": 437,
+      "at": "2026-11-16T13:19:55.821Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity gbcbcjfbde",
+        "email": "sel17948349003523fbb03-capacity23-6bcbc95b3e@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1285,
+          "email": "sel17948349003523fbb03-capacity23-6bcbc95b3e@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 729,
+      "at": "2026-11-16T13:19:56.555Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1285
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 379
+      },
+      "durationMs": 341,
+      "at": "2026-11-16T13:19:56.899Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity ajhaehafad",
+        "email": "sel17948349003523fbb03-capacity24-097047afad@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1286,
+          "email": "sel17948349003523fbb03-capacity24-097047afad@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 412,
+      "at": "2026-11-16T13:19:57.315Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1286
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 380
+      },
+      "durationMs": 303,
+      "at": "2026-11-16T13:19:57.622Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity eefdbefbbc",
+        "email": "sel17948349003523fbb03-capacity25-445d14f112@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1287,
+          "email": "sel17948349003523fbb03-capacity25-445d14f112@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 435,
+      "at": "2026-11-16T13:19:58.062Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1287
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 381
+      },
+      "durationMs": 351,
+      "at": "2026-11-16T13:19:58.416Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity cechbajeaa",
+        "email": "sel17948349003523fbb03-capacity26-2ec71a9e00@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1288,
+          "email": "sel17948349003523fbb03-capacity26-2ec71a9e00@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 503,
+      "at": "2026-11-16T13:19:58.923Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1288
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 382
+      },
+      "durationMs": 355,
+      "at": "2026-11-16T13:19:59.281Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity aehcbjeada",
+        "email": "sel17948349003523fbb03-capacity27-0e72194ada@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1289,
+          "email": "sel17948349003523fbb03-capacity27-0e72194ada@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 586,
+      "at": "2026-11-16T13:19:59.871Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1289
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 383
+      },
+      "durationMs": 427,
+      "at": "2026-11-16T13:20:00.301Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity edegfddaid",
+        "email": "sel17948349003523fbb03-capacity28-ede653d08d@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1290,
+          "email": "sel17948349003523fbb03-capacity28-ede653d08d@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 425,
+      "at": "2026-11-16T13:20:00.731Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1290
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 384
+      },
+      "durationMs": 397,
+      "at": "2026-11-16T13:20:01.132Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity ahhbcabcea",
+        "email": "sel17948349003523fbb03-capacity29-0771ca1ce0@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1291,
+          "email": "sel17948349003523fbb03-capacity29-0771ca1ce0@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 512,
+      "at": "2026-11-16T13:20:01.647Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1291
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 385
+      },
+      "durationMs": 306,
+      "at": "2026-11-16T13:20:01.957Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity eecdeehaea",
+        "email": "sel17948349003523fbb03-capacity30-eec3e47040@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1292,
+          "email": "sel17948349003523fbb03-capacity30-eec3e47040@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 459,
+      "at": "2026-11-16T13:20:02.420Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1292
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 386
+      },
+      "durationMs": 347,
+      "at": "2026-11-16T13:20:02.770Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity bfbcdahdie",
+        "email": "sel17948349003523fbb03-capacity31-151cda738e@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1293,
+          "email": "sel17948349003523fbb03-capacity31-151cda738e@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 453,
+      "at": "2026-11-16T13:20:03.228Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1293
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 387
+      },
+      "durationMs": 390,
+      "at": "2026-11-16T13:20:03.622Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity fhfgcdfddd",
+        "email": "sel17948349003523fbb03-capacity32-57f6c3f3d3@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1294,
+          "email": "sel17948349003523fbb03-capacity32-57f6c3f3d3@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 443,
+      "at": "2026-11-16T13:20:04.069Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1294
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 388
+      },
+      "durationMs": 318,
+      "at": "2026-11-16T13:20:04.390Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity bfedfjbjac",
+        "email": "sel17948349003523fbb03-capacity33-bfed591902@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1295,
+          "email": "sel17948349003523fbb03-capacity33-bfed591902@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 409,
+      "at": "2026-11-16T13:20:04.804Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1295
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 389
+      },
+      "durationMs": 304,
+      "at": "2026-11-16T13:20:05.112Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity dhicaffhjj",
+        "email": "sel17948349003523fbb03-capacity34-d782055799@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1296,
+          "email": "sel17948349003523fbb03-capacity34-d782055799@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 451,
+      "at": "2026-11-16T13:20:05.568Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1296
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 390
+      },
+      "durationMs": 343,
+      "at": "2026-11-16T13:20:05.914Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity jjhjceffee",
+        "email": "sel17948349003523fbb03-capacity35-9979c4ff44@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1297,
+          "email": "sel17948349003523fbb03-capacity35-9979c4ff44@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 466,
+      "at": "2026-11-16T13:20:06.385Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1297
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 391
+      },
+      "durationMs": 406,
+      "at": "2026-11-16T13:20:06.795Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity digechhebb",
+        "email": "sel17948349003523fbb03-capacity36-d864c77ebb@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1298,
+          "email": "sel17948349003523fbb03-capacity36-d864c77ebb@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 488,
+      "at": "2026-11-16T13:20:07.288Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1298
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 392
+      },
+      "durationMs": 311,
+      "at": "2026-11-16T13:20:07.603Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity bdacaagcgd",
+        "email": "sel17948349003523fbb03-capacity37-13a2a06c63@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1299,
+          "email": "sel17948349003523fbb03-capacity37-13a2a06c63@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 489,
+      "at": "2026-11-16T13:20:08.096Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1299
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 393
+      },
+      "durationMs": 357,
+      "at": "2026-11-16T13:20:08.457Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity dadibajjab",
+        "email": "sel17948349003523fbb03-capacity38-da3810990b@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1300,
+          "email": "sel17948349003523fbb03-capacity38-da3810990b@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 421,
+      "at": "2026-11-16T13:20:08.882Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1300
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 394
+      },
+      "durationMs": 335,
+      "at": "2026-11-16T13:20:09.220Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity bcbaddacad",
+        "email": "sel17948349003523fbb03-capacity39-12bad3a2ad@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1301,
+          "email": "sel17948349003523fbb03-capacity39-12bad3a2ad@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 489,
+      "at": "2026-11-16T13:20:09.713Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1301
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 395
+      },
+      "durationMs": 334,
+      "at": "2026-11-16T13:20:10.051Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity adccagbabi",
+        "email": "sel17948349003523fbb03-capacity40-a32c0610b8@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1302,
+          "email": "sel17948349003523fbb03-capacity40-a32c0610b8@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 455,
+      "at": "2026-11-16T13:20:10.510Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1302
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 396
+      },
+      "durationMs": 375,
+      "at": "2026-11-16T13:20:10.889Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity jabhbcbead",
+        "email": "sel17948349003523fbb03-capacity41-9017b214a3@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1303,
+          "email": "sel17948349003523fbb03-capacity41-9017b214a3@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 433,
+      "at": "2026-11-16T13:20:11.326Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1303
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 397
+      },
+      "durationMs": 391,
+      "at": "2026-11-16T13:20:11.721Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity jeeefdbjic",
+        "email": "sel17948349003523fbb03-capacity42-9e445d1982@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1304,
+          "email": "sel17948349003523fbb03-capacity42-9e445d1982@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 461,
+      "at": "2026-11-16T13:20:12.186Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1304
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 398
+      },
+      "durationMs": 388,
+      "at": "2026-11-16T13:20:12.577Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity ffbaafcfge",
+        "email": "sel17948349003523fbb03-capacity43-ffb00fc564@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1305,
+          "email": "sel17948349003523fbb03-capacity43-ffb00fc564@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 467,
+      "at": "2026-11-16T13:20:13.050Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1305
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 399
+      },
+      "durationMs": 372,
+      "at": "2026-11-16T13:20:13.425Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity acbdbijafc",
+        "email": "sel17948349003523fbb03-capacity44-a21d1890fc@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1306,
+          "email": "sel17948349003523fbb03-capacity44-a21d1890fc@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 475,
+      "at": "2026-11-16T13:20:13.904Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1306
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 400
+      },
+      "durationMs": 300,
+      "at": "2026-11-16T13:20:14.208Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity ibhacbgfed",
+        "email": "sel17948349003523fbb03-capacity45-8b7a216fe3@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1307,
+          "email": "sel17948349003523fbb03-capacity45-8b7a216fe3@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 570,
+      "at": "2026-11-16T13:20:14.782Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1307
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 401
+      },
+      "durationMs": 406,
+      "at": "2026-11-16T13:20:15.193Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity hbfihgehdb",
+        "email": "sel17948349003523fbb03-capacity46-715876e7db@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1308,
+          "email": "sel17948349003523fbb03-capacity46-715876e7db@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 479,
+      "at": "2026-11-16T13:20:15.677Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1308
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 402
+      },
+      "durationMs": 290,
+      "at": "2026-11-16T13:20:15.971Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity fdedbegjfh",
+        "email": "sel17948349003523fbb03-capacity47-f343b46957@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1309,
+          "email": "sel17948349003523fbb03-capacity47-f343b46957@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 431,
+      "at": "2026-11-16T13:20:16.406Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1309
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 403
+      },
+      "durationMs": 349,
+      "at": "2026-11-16T13:20:16.759Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity hceghcfcec",
+        "email": "sel17948349003523fbb03-capacity48-7c467c524c@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1310,
+          "email": "sel17948349003523fbb03-capacity48-7c467c524c@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 478,
+      "at": "2026-11-16T13:20:17.240Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1310
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 404
+      },
+      "durationMs": 404,
+      "at": "2026-11-16T13:20:17.649Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity dbfdaijajb",
+        "email": "sel17948349003523fbb03-capacity49-3153a89a9b@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1311,
+          "email": "sel17948349003523fbb03-capacity49-3153a89a9b@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 502,
+      "at": "2026-11-16T13:20:18.156Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1311
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 405
+      },
+      "durationMs": 342,
+      "at": "2026-11-16T13:20:18.501Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity fidaddfbjc",
+        "email": "sel17948349003523fbb03-capacity50-f8dadd5192@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1312,
+          "email": "sel17948349003523fbb03-capacity50-f8dadd5192@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 576,
+      "at": "2026-11-16T13:20:19.081Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1312
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 406
+      },
+      "durationMs": 350,
+      "at": "2026-11-16T13:20:19.435Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity eaaeicfijj",
+        "email": "sel17948349003523fbb03-capacity51-400482f899@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1313,
+          "email": "sel17948349003523fbb03-capacity51-400482f899@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 492,
+      "at": "2026-11-16T13:20:19.932Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1313
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 407
+      },
+      "durationMs": 371,
+      "at": "2026-11-16T13:20:20.308Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity ifffbecgeb",
+        "email": "sel17948349003523fbb03-capacity52-8f5514c6eb@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1314,
+          "email": "sel17948349003523fbb03-capacity52-8f5514c6eb@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 446,
+      "at": "2026-11-16T13:20:20.758Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1314
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 408
+      },
+      "durationMs": 364,
+      "at": "2026-11-16T13:20:21.126Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity jcbeahggfi",
+        "email": "sel17948349003523fbb03-capacity53-9c14a766f8@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1315,
+          "email": "sel17948349003523fbb03-capacity53-9c14a766f8@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 539,
+      "at": "2026-11-16T13:20:21.668Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1315
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 409
+      },
+      "durationMs": 336,
+      "at": "2026-11-16T13:20:22.008Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity fbdcfecdcj",
+        "email": "sel17948349003523fbb03-capacity54-fbdc5e2dc9@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1316,
+          "email": "sel17948349003523fbb03-capacity54-fbdc5e2dc9@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 431,
+      "at": "2026-11-16T13:20:22.443Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1316
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 410
+      },
+      "durationMs": 373,
+      "at": "2026-11-16T13:20:22.820Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity bfbdhbbbgd",
+        "email": "sel17948349003523fbb03-capacity55-15bd71b16d@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1317,
+          "email": "sel17948349003523fbb03-capacity55-15bd71b16d@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 498,
+      "at": "2026-11-16T13:20:23.324Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1317
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 411
+      },
+      "durationMs": 366,
+      "at": "2026-11-16T13:20:23.694Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity figchffica",
+        "email": "sel17948349003523fbb03-capacity56-f862755820@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1318,
+          "email": "sel17948349003523fbb03-capacity56-f862755820@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 491,
+      "at": "2026-11-16T13:20:24.190Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1318
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 412
+      },
+      "durationMs": 417,
+      "at": "2026-11-16T13:20:24.611Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity igbcecabci",
+        "email": "sel17948349003523fbb03-capacity57-86bc4c0bc8@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1319,
+          "email": "sel17948349003523fbb03-capacity57-86bc4c0bc8@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 580,
+      "at": "2026-11-16T13:20:25.195Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1319
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 413
+      },
+      "durationMs": 353,
+      "at": "2026-11-16T13:20:25.552Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity eabeddfcbi",
+        "email": "sel17948349003523fbb03-capacity58-e0b4d352b8@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1320,
+          "email": "sel17948349003523fbb03-capacity58-e0b4d352b8@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 574,
+      "at": "2026-11-16T13:20:26.131Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1320
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 414
+      },
+      "durationMs": 391,
+      "at": "2026-11-16T13:20:26.525Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity aedgaaidej",
+        "email": "sel17948349003523fbb03-capacity59-0436008349@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1321,
+          "email": "sel17948349003523fbb03-capacity59-0436008349@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 491,
+      "at": "2026-11-16T13:20:27.019Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1321
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 415
+      },
+      "durationMs": 371,
+      "at": "2026-11-16T13:20:27.395Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity abfbdgdabd",
+        "email": "sel17948349003523fbb03-capacity60-015b36da13@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1322,
+          "email": "sel17948349003523fbb03-capacity60-015b36da13@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 511,
+      "at": "2026-11-16T13:20:27.910Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1322
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 416
+      },
+      "durationMs": 330,
+      "at": "2026-11-16T13:20:28.245Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity djecjdccaa",
+        "email": "sel17948349003523fbb03-capacity61-39ec932200@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1323,
+          "email": "sel17948349003523fbb03-capacity61-39ec932200@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 457,
+      "at": "2026-11-16T13:20:28.707Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1323
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 417
+      },
+      "durationMs": 315,
+      "at": "2026-11-16T13:20:29.025Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity daffffhgdb",
+        "email": "sel17948349003523fbb03-capacity62-d0ff5f7631@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1324,
+          "email": "sel17948349003523fbb03-capacity62-d0ff5f7631@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 462,
+      "at": "2026-11-16T13:20:29.491Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1324
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 418
+      },
+      "durationMs": 305,
+      "at": "2026-11-16T13:20:29.800Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity cbcaceahea",
+        "email": "sel17948349003523fbb03-capacity63-21c0ce07e0@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1325,
+          "email": "sel17948349003523fbb03-capacity63-21c0ce07e0@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 410,
+      "at": "2026-11-16T13:20:30.215Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1325
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 419
+      },
+      "durationMs": 333,
+      "at": "2026-11-16T13:20:30.552Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity dfebibcbfj",
+        "email": "sel17948349003523fbb03-capacity64-dfeb81c159@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1326,
+          "email": "sel17948349003523fbb03-capacity64-dfeb81c159@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 534,
+      "at": "2026-11-16T13:20:31.091Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1326
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 420
+      },
+      "durationMs": 411,
+      "at": "2026-11-16T13:20:31.506Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity cbbchcdbbj",
+        "email": "sel17948349003523fbb03-capacity65-cbb2723119@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1327,
+          "email": "sel17948349003523fbb03-capacity65-cbb2723119@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 449,
+      "at": "2026-11-16T13:20:31.960Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1327
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 421
+      },
+      "durationMs": 303,
+      "at": "2026-11-16T13:20:32.267Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity ehcfafjejd",
+        "email": "sel17948349003523fbb03-capacity66-472505949d@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1328,
+          "email": "sel17948349003523fbb03-capacity66-472505949d@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 512,
+      "at": "2026-11-16T13:20:32.784Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1328
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 422
+      },
+      "durationMs": 406,
+      "at": "2026-11-16T13:20:33.193Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity bcjeddebba",
+        "email": "sel17948349003523fbb03-capacity67-b29e334bb0@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1329,
+          "email": "sel17948349003523fbb03-capacity67-b29e334bb0@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 435,
+      "at": "2026-11-16T13:20:33.633Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1329
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 423
+      },
+      "durationMs": 306,
+      "at": "2026-11-16T13:20:33.943Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity bfjifffaje",
+        "email": "sel17948349003523fbb03-capacity68-b598f5fa9e@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1330,
+          "email": "sel17948349003523fbb03-capacity68-b598f5fa9e@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 429,
+      "at": "2026-11-16T13:20:34.377Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1330
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 424
+      },
+      "durationMs": 344,
+      "at": "2026-11-16T13:20:34.725Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity bfeagbjcbb",
+        "email": "sel17948349003523fbb03-capacity69-154a61921b@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1331,
+          "email": "sel17948349003523fbb03-capacity69-154a61921b@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 466,
+      "at": "2026-11-16T13:20:35.196Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1331
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 425
+      },
+      "durationMs": 416,
+      "at": "2026-11-16T13:20:35.616Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity jfdhdffjce",
+        "email": "sel17948349003523fbb03-capacity70-9fd7df592e@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1333,
+          "email": "sel17948349003523fbb03-capacity70-9fd7df592e@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 500,
+      "at": "2026-11-16T13:20:36.120Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1333
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 427
+      },
+      "durationMs": 388,
+      "at": "2026-11-16T13:20:36.512Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity fbacffaiag",
+        "email": "sel17948349003523fbb03-capacity71-510c55a806@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1334,
+          "email": "sel17948349003523fbb03-capacity71-510c55a806@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 448,
+      "at": "2026-11-16T13:20:36.964Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1334
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 428
+      },
+      "durationMs": 355,
+      "at": "2026-11-16T13:20:37.322Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity bfdjdhehac",
+        "email": "sel17948349003523fbb03-capacity72-1fd9d7470c@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1335,
+          "email": "sel17948349003523fbb03-capacity72-1fd9d7470c@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 441,
+      "at": "2026-11-16T13:20:37.768Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1335
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 429
+      },
+      "durationMs": 337,
+      "at": "2026-11-16T13:20:38.109Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity bfgacedbia",
+        "email": "sel17948349003523fbb03-capacity73-b56aced180@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1336,
+          "email": "sel17948349003523fbb03-capacity73-b56aced180@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 490,
+      "at": "2026-11-16T13:20:38.603Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1336
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 430
+      },
+      "durationMs": 343,
+      "at": "2026-11-16T13:20:38.949Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity iggcbeceeb",
+        "email": "sel17948349003523fbb03-capacity74-8662b4c44b@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1337,
+          "email": "sel17948349003523fbb03-capacity74-8662b4c44b@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 406,
+      "at": "2026-11-16T13:20:39.360Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1337
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 431
+      },
+      "durationMs": 365,
+      "at": "2026-11-16T13:20:39.728Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity ehaeagcegj",
+        "email": "sel17948349003523fbb03-capacity75-e7ae06ce69@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1338,
+          "email": "sel17948349003523fbb03-capacity75-e7ae06ce69@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 430,
+      "at": "2026-11-16T13:20:40.163Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1338
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 432
+      },
+      "durationMs": 401,
+      "at": "2026-11-16T13:20:40.568Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity aebejeifai",
+        "email": "sel17948349003523fbb03-capacity76-04be948508@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1339,
+          "email": "sel17948349003523fbb03-capacity76-04be948508@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 537,
+      "at": "2026-11-16T13:20:41.109Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1339
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 433
+      },
+      "durationMs": 351,
+      "at": "2026-11-16T13:20:41.464Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity ibdjdedfge",
+        "email": "sel17948349003523fbb03-capacity77-81d9343564@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1340,
+          "email": "sel17948349003523fbb03-capacity77-81d9343564@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 426,
+      "at": "2026-11-16T13:20:41.895Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1340
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 434
+      },
+      "durationMs": 388,
+      "at": "2026-11-16T13:20:42.286Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity jecaabhaag",
+        "email": "sel17948349003523fbb03-capacity78-9420ab7a06@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1341,
+          "email": "sel17948349003523fbb03-capacity78-9420ab7a06@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 549,
+      "at": "2026-11-16T13:20:42.840Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1341
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 435
+      },
+      "durationMs": 413,
+      "at": "2026-11-16T13:20:43.256Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity djiejebiah",
+        "email": "sel17948349003523fbb03-capacity79-39849e18a7@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1342,
+          "email": "sel17948349003523fbb03-capacity79-39849e18a7@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 470,
+      "at": "2026-11-16T13:20:43.730Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1342
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 436
+      },
+      "durationMs": 361,
+      "at": "2026-11-16T13:20:44.096Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity bjjaeghhid",
+        "email": "sel17948349003523fbb03-capacity80-b990e67783@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1343,
+          "email": "sel17948349003523fbb03-capacity80-b990e67783@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 417,
+      "at": "2026-11-16T13:20:44.518Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1343
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 437
+      },
+      "durationMs": 390,
+      "at": "2026-11-16T13:20:44.912Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity ffjdjhbcga",
+        "email": "sel17948349003523fbb03-capacity81-5f9d971c60@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1344,
+          "email": "sel17948349003523fbb03-capacity81-5f9d971c60@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 429,
+      "at": "2026-11-16T13:20:45.347Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1344
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 438
+      },
+      "durationMs": 304,
+      "at": "2026-11-16T13:20:45.655Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity ibbbbbadgh",
+        "email": "sel17948349003523fbb03-capacity82-81bbb1a367@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1345,
+          "email": "sel17948349003523fbb03-capacity82-81bbb1a367@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 396,
+      "at": "2026-11-16T13:20:46.055Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1345
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 439
+      },
+      "durationMs": 395,
+      "at": "2026-11-16T13:20:46.454Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity fcdadefbda",
+        "email": "sel17948349003523fbb03-capacity83-5c3a3e51d0@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1346,
+          "email": "sel17948349003523fbb03-capacity83-5c3a3e51d0@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 478,
+      "at": "2026-11-16T13:20:46.936Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1346
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 440
+      },
+      "durationMs": 407,
+      "at": "2026-11-16T13:20:47.346Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity dajbhhaabj",
+        "email": "sel17948349003523fbb03-capacity84-da91770019@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1347,
+          "email": "sel17948349003523fbb03-capacity84-da91770019@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 434,
+      "at": "2026-11-16T13:20:47.784Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1347
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 441
+      },
+      "durationMs": 359,
+      "at": "2026-11-16T13:20:48.147Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity aefjfdddfe",
+        "email": "sel17948349003523fbb03-capacity85-a4f9533dfe@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1348,
+          "email": "sel17948349003523fbb03-capacity85-a4f9533dfe@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 471,
+      "at": "2026-11-16T13:20:48.623Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1348
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 442
+      },
+      "durationMs": 354,
+      "at": "2026-11-16T13:20:48.981Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity djibeahaae",
+        "email": "sel17948349003523fbb03-capacity86-d9814a7a0e@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1349,
+          "email": "sel17948349003523fbb03-capacity86-d9814a7a0e@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 490,
+      "at": "2026-11-16T13:20:49.476Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1349
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 443
+      },
+      "durationMs": 528,
+      "at": "2026-11-16T13:20:50.008Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity ccdbfjhaaa",
+        "email": "sel17948349003523fbb03-capacity87-2c3b597aaa@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1350,
+          "email": "sel17948349003523fbb03-capacity87-2c3b597aaa@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 444,
+      "at": "2026-11-16T13:20:50.457Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1350
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 444
+      },
+      "durationMs": 386,
+      "at": "2026-11-16T13:20:50.847Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity cbgacadegh",
+        "email": "sel17948349003523fbb03-capacity88-c16a20d467@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1351,
+          "email": "sel17948349003523fbb03-capacity88-c16a20d467@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 459,
+      "at": "2026-11-16T13:20:51.309Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1351
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 445
+      },
+      "durationMs": 393,
+      "at": "2026-11-16T13:20:51.706Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity gaejbgedab",
+        "email": "sel17948349003523fbb03-capacity89-60e9b6e301@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1352,
+          "email": "sel17948349003523fbb03-capacity89-60e9b6e301@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 552,
+      "at": "2026-11-16T13:20:52.262Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1352
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 446
+      },
+      "durationMs": 404,
+      "at": "2026-11-16T13:20:52.670Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity jfhediaage",
+        "email": "sel17948349003523fbb03-capacity90-9f7438a064@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1353,
+          "email": "sel17948349003523fbb03-capacity90-9f7438a064@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 464,
+      "at": "2026-11-16T13:20:53.141Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1353
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 447
+      },
+      "durationMs": 291,
+      "at": "2026-11-16T13:20:53.436Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity cadebfdfda",
+        "email": "sel17948349003523fbb03-capacity91-c0d415d5da@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1354,
+          "email": "sel17948349003523fbb03-capacity91-c0d415d5da@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 468,
+      "at": "2026-11-16T13:20:53.908Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1354
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 448
+      },
+      "durationMs": 334,
+      "at": "2026-11-16T13:20:54.246Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity fiffcafhff",
+        "email": "sel17948349003523fbb03-capacity92-58ff2057ff@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1355,
+          "email": "sel17948349003523fbb03-capacity92-58ff2057ff@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 435,
+      "at": "2026-11-16T13:20:54.686Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1355
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 449
+      },
+      "durationMs": 345,
+      "at": "2026-11-16T13:20:55.035Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity bhgdgfgcba",
+        "email": "sel17948349003523fbb03-capacity93-17636f6cba@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1356,
+          "email": "sel17948349003523fbb03-capacity93-17636f6cba@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 443,
+      "at": "2026-11-16T13:20:55.482Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1356
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 450
+      },
+      "durationMs": 296,
+      "at": "2026-11-16T13:20:55.783Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity bbiffhachc",
+        "email": "sel17948349003523fbb03-capacity94-bb85f7a27c@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1357,
+          "email": "sel17948349003523fbb03-capacity94-bb85f7a27c@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 465,
+      "at": "2026-11-16T13:20:56.252Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1357
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 451
+      },
+      "durationMs": 391,
+      "at": "2026-11-16T13:20:56.647Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity fajdfbecaa",
+        "email": "sel17948349003523fbb03-capacity95-f093f14ca0@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1358,
+          "email": "sel17948349003523fbb03-capacity95-f093f14ca0@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 523,
+      "at": "2026-11-16T13:20:57.174Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1358
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 452
+      },
+      "durationMs": 376,
+      "at": "2026-11-16T13:20:57.555Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity jbgehgdacd",
+        "email": "sel17948349003523fbb03-capacity96-9164763a23@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1359,
+          "email": "sel17948349003523fbb03-capacity96-9164763a23@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 509,
+      "at": "2026-11-16T13:20:58.070Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1359
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 453
+      },
+      "durationMs": 341,
+      "at": "2026-11-16T13:20:58.416Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity adidgeabbc",
+        "email": "sel17948349003523fbb03-capacity97-0d8d6ea112@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1360,
+          "email": "sel17948349003523fbb03-capacity97-0d8d6ea112@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 396,
+      "at": "2026-11-16T13:20:58.818Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1360
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 454
+      },
+      "durationMs": 306,
+      "at": "2026-11-16T13:20:59.128Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity gfbfeadagj",
+        "email": "sel17948349003523fbb03-capacity98-6f1f40da69@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1361,
+          "email": "sel17948349003523fbb03-capacity98-6f1f40da69@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 464,
+      "at": "2026-11-16T13:20:59.596Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1361
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 455
+      },
+      "durationMs": 422,
+      "at": "2026-11-16T13:21:00.022Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity fjdhacgibd",
+        "email": "sel17948349003523fbb03-capacity99-f937026813@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1362,
+          "email": "sel17948349003523fbb03-capacity99-f937026813@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 452,
+      "at": "2026-11-16T13:21:00.479Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1362
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 456
+      },
+      "durationMs": 361,
+      "at": "2026-11-16T13:21:00.844Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity dfdhcijgfe",
+        "email": "sel17948349003523fbb03-capacity100-3537c896fe@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1363,
+          "email": "sel17948349003523fbb03-capacity100-3537c896fe@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 525,
+      "at": "2026-11-16T13:21:01.374Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1363
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 457
+      },
+      "durationMs": 356,
+      "at": "2026-11-16T13:21:01.734Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity hebafbhcbd",
+        "email": "sel17948349003523fbb03-capacity101-7e1afb7cbd@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1364,
+          "email": "sel17948349003523fbb03-capacity101-7e1afb7cbd@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 453,
+      "at": "2026-11-16T13:21:02.191Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1364
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 458
+      },
+      "durationMs": 291,
+      "at": "2026-11-16T13:21:02.486Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity bbejiadecc",
+        "email": "sel17948349003523fbb03-capacity102-b1e98a342c@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1365,
+          "email": "sel17948349003523fbb03-capacity102-b1e98a342c@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 604,
+      "at": "2026-11-16T13:21:03.094Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1365
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 459
+      },
+      "durationMs": 417,
+      "at": "2026-11-16T13:21:03.515Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity ffaddfcbjc",
+        "email": "sel17948349003523fbb03-capacity103-ffa33fc192@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1366,
+          "email": "sel17948349003523fbb03-capacity103-ffa33fc192@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 416,
+      "at": "2026-11-16T13:21:03.935Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1366
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 460
+      },
+      "durationMs": 304,
+      "at": "2026-11-16T13:21:04.243Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity adcefcibcc",
+        "email": "sel17948349003523fbb03-capacity104-03ce528122@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1367,
+          "email": "sel17948349003523fbb03-capacity104-03ce528122@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 506,
+      "at": "2026-11-16T13:21:04.755Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1367
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 461
+      },
+      "durationMs": 402,
+      "at": "2026-11-16T13:21:05.162Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity bfgidfdgdf",
+        "email": "sel17948349003523fbb03-capacity105-15683fd635@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1368,
+          "email": "sel17948349003523fbb03-capacity105-15683fd635@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 488,
+      "at": "2026-11-16T13:21:05.655Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1368
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 462
+      },
+      "durationMs": 415,
+      "at": "2026-11-16T13:21:06.074Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity aahcjehadb",
+        "email": "sel17948349003523fbb03-capacity106-aa729e7a31@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1369,
+          "email": "sel17948349003523fbb03-capacity106-aa729e7a31@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 407,
+      "at": "2026-11-16T13:21:06.489Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1369
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 463
+      },
+      "durationMs": 337,
+      "at": "2026-11-16T13:21:06.831Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity cgfdchegbc",
+        "email": "sel17948349003523fbb03-capacity107-2653c7e6bc@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1370,
+          "email": "sel17948349003523fbb03-capacity107-2653c7e6bc@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 464,
+      "at": "2026-11-16T13:21:07.301Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1370
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 464
+      },
+      "durationMs": 391,
+      "at": "2026-11-16T13:21:07.697Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity afaadidegc",
+        "email": "sel17948349003523fbb03-capacity108-afa038d46c@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1371,
+          "email": "sel17948349003523fbb03-capacity108-afa038d46c@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 467,
+      "at": "2026-11-16T13:21:08.169Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1371
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 465
+      },
+      "durationMs": 422,
+      "at": "2026-11-16T13:21:08.595Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity gebjgajgfg",
+        "email": "sel17948349003523fbb03-capacity109-6e196096f6@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1372,
+          "email": "sel17948349003523fbb03-capacity109-6e196096f6@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 421,
+      "at": "2026-11-16T13:21:09.021Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1372
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 466
+      },
+      "durationMs": 305,
+      "at": "2026-11-16T13:21:09.329Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity ccdfedbfid",
+        "email": "sel17948349003523fbb03-capacity110-2c3fe31f8d@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1373,
+          "email": "sel17948349003523fbb03-capacity110-2c3fe31f8d@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 476,
+      "at": "2026-11-16T13:21:09.810Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1373
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 467
+      },
+      "durationMs": 362,
+      "at": "2026-11-16T13:21:10.176Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity ibbcfaddbc",
+        "email": "sel17948349003523fbb03-capacity111-8b1c5a3312@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1374,
+          "email": "sel17948349003523fbb03-capacity111-8b1c5a3312@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 510,
+      "at": "2026-11-16T13:21:10.691Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1374
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 468
+      },
+      "durationMs": 352,
+      "at": "2026-11-16T13:21:11.048Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity ddfcheecfb",
+        "email": "sel17948349003523fbb03-capacity112-3d52744cf1@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1375,
+          "email": "sel17948349003523fbb03-capacity112-3d52744cf1@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 513,
+      "at": "2026-11-16T13:21:11.566Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1375
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 469
+      },
+      "durationMs": 432,
+      "at": "2026-11-16T13:21:12.002Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity adbahaeidf",
+        "email": "sel17948349003523fbb03-capacity113-adb07ae8df@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1376,
+          "email": "sel17948349003523fbb03-capacity113-adb07ae8df@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 435,
+      "at": "2026-11-16T13:21:12.442Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1376
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 470
+      },
+      "durationMs": 293,
+      "at": "2026-11-16T13:21:12.739Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity hebbbjjaeh",
+        "email": "sel17948349003523fbb03-capacity114-741bb99a47@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1377,
+          "email": "sel17948349003523fbb03-capacity114-741bb99a47@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 455,
+      "at": "2026-11-16T13:21:13.199Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1377
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 471
+      },
+      "durationMs": 440,
+      "at": "2026-11-16T13:21:13.643Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity jheecbibdi",
+        "email": "sel17948349003523fbb03-capacity115-974ec18b38@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1378,
+          "email": "sel17948349003523fbb03-capacity115-974ec18b38@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 526,
+      "at": "2026-11-16T13:21:14.174Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1378
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 472
+      },
+      "durationMs": 354,
+      "at": "2026-11-16T13:21:14.532Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity hbaebahidd",
+        "email": "sel17948349003523fbb03-capacity116-71a4ba7833@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1379,
+          "email": "sel17948349003523fbb03-capacity116-71a4ba7833@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 394,
+      "at": "2026-11-16T13:21:14.931Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1379
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 473
+      },
+      "durationMs": 356,
+      "at": "2026-11-16T13:21:15.292Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity dedfhacicc",
+        "email": "sel17948349003523fbb03-capacity117-3edf7028cc@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1380,
+          "email": "sel17948349003523fbb03-capacity117-3edf7028cc@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 463,
+      "at": "2026-11-16T13:21:15.762Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1380
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 474
+      },
+      "durationMs": 351,
+      "at": "2026-11-16T13:21:16.117Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity edediaiagf",
+        "email": "sel17948349003523fbb03-capacity118-ede380806f@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1381,
+          "email": "sel17948349003523fbb03-capacity118-ede380806f@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 485,
+      "at": "2026-11-16T13:21:16.608Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1381
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 475
+      },
+      "durationMs": 342,
+      "at": "2026-11-16T13:21:16.954Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity afccfbeeec",
+        "email": "sel17948349003523fbb03-capacity119-af2251e4e2@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1383,
+          "email": "sel17948349003523fbb03-capacity119-af2251e4e2@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 431,
+      "at": "2026-11-16T13:21:17.390Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1383
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 476
+      },
+      "durationMs": 332,
+      "at": "2026-11-16T13:21:17.726Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity bjajfagadd",
+        "email": "sel17948349003523fbb03-capacity120-b909fa6a3d@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1385,
+          "email": "sel17948349003523fbb03-capacity120-b909fa6a3d@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 425,
+      "at": "2026-11-16T13:21:18.157Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1385
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 477
+      },
+      "durationMs": 295,
+      "at": "2026-11-16T13:21:18.457Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity cgceebcdeb",
+        "email": "sel17948349003523fbb03-capacity121-26244b2deb@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1387,
+          "email": "sel17948349003523fbb03-capacity121-26244b2deb@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 490,
+      "at": "2026-11-16T13:21:18.953Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1387
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 478
+      },
+      "durationMs": 352,
+      "at": "2026-11-16T13:21:19.309Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity acfcffiajd",
+        "email": "sel17948349003523fbb03-capacity122-0c52f5809d@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1389,
+          "email": "sel17948349003523fbb03-capacity122-0c52f5809d@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 452,
+      "at": "2026-11-16T13:21:19.766Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1389
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 479
+      },
+      "durationMs": 334,
+      "at": "2026-11-16T13:21:20.104Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity faaeacfbjd",
+        "email": "sel17948349003523fbb03-capacity123-5a0e0cf19d@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1391,
+          "email": "sel17948349003523fbb03-capacity123-5a0e0cf19d@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 490,
+      "at": "2026-11-16T13:21:20.599Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1391
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 480
+      },
+      "durationMs": 354,
+      "at": "2026-11-16T13:21:20.957Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity cfcaiggccb",
+        "email": "sel17948349003523fbb03-capacity124-2fc0866c21@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1393,
+          "email": "sel17948349003523fbb03-capacity124-2fc0866c21@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 555,
+      "at": "2026-11-16T13:21:21.517Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1393
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 481
+      },
+      "durationMs": 289,
+      "at": "2026-11-16T13:21:21.810Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity fdebieacaf",
+        "email": "sel17948349003523fbb03-capacity125-5de184acaf@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1395,
+          "email": "sel17948349003523fbb03-capacity125-5de184acaf@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 570,
+      "at": "2026-11-16T13:21:22.385Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1395
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 482
+      },
+      "durationMs": 391,
+      "at": "2026-11-16T13:21:22.780Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity gecijahajf",
+        "email": "sel17948349003523fbb03-capacity126-64c89a7095@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1396,
+          "email": "sel17948349003523fbb03-capacity126-64c89a7095@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 438,
+      "at": "2026-11-16T13:21:23.223Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1396
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 484
+      },
+      "durationMs": 348,
+      "at": "2026-11-16T13:21:23.576Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity dagcfhbdab",
+        "email": "sel17948349003523fbb03-capacity127-3a6cf71dab@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1397,
+          "email": "sel17948349003523fbb03-capacity127-3a6cf71dab@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 394,
+      "at": "2026-11-16T13:21:23.975Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1397
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 487
+      },
+      "durationMs": 318,
+      "at": "2026-11-16T13:21:24.297Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity haeahiijdi",
+        "email": "sel17948349003523fbb03-capacity128-7040788938@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1399,
+          "email": "sel17948349003523fbb03-capacity128-7040788938@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 524,
+      "at": "2026-11-16T13:21:24.825Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1399
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 488
+      },
+      "durationMs": 420,
+      "at": "2026-11-16T13:21:25.250Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity fjajidiebd",
+        "email": "sel17948349003523fbb03-capacity129-59098d8e1d@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1400,
+          "email": "sel17948349003523fbb03-capacity129-59098d8e1d@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 538,
+      "at": "2026-11-16T13:21:25.795Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1400
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 489
+      },
+      "durationMs": 393,
+      "at": "2026-11-16T13:21:26.193Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity ffhbccdbec",
+        "email": "sel17948349003523fbb03-capacity130-5571c2314c@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1401,
+          "email": "sel17948349003523fbb03-capacity130-5571c2314c@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 493,
+      "at": "2026-11-16T13:21:26.691Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1401
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 490
+      },
+      "durationMs": 371,
+      "at": "2026-11-16T13:21:27.066Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity ddbcidiaga",
+        "email": "sel17948349003523fbb03-capacity131-3db28d8060@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1402,
+          "email": "sel17948349003523fbb03-capacity131-3db28d8060@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 608,
+      "at": "2026-11-16T13:21:27.679Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1402
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 491
+      },
+      "durationMs": 290,
+      "at": "2026-11-16T13:21:27.973Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity hefbcceibe",
+        "email": "sel17948349003523fbb03-capacity132-74f12c48b4@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1403,
+          "email": "sel17948349003523fbb03-capacity132-74f12c48b4@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 439,
+      "at": "2026-11-16T13:21:28.417Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1403
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 492
+      },
+      "durationMs": 292,
+      "at": "2026-11-16T13:21:28.712Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity aaffdaffcg",
+        "email": "sel17948349003523fbb03-capacity133-a0ffd0f5c6@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1404,
+          "email": "sel17948349003523fbb03-capacity133-a0ffd0f5c6@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 468,
+      "at": "2026-11-16T13:21:29.186Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1404
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 493
+      },
+      "durationMs": 410,
+      "at": "2026-11-16T13:21:29.600Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity ceeefefahb",
+        "email": "sel17948349003523fbb03-capacity134-2e4e545071@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1405,
+          "email": "sel17948349003523fbb03-capacity134-2e4e545071@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 469,
+      "at": "2026-11-16T13:21:30.074Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1405
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 494
+      },
+      "durationMs": 412,
+      "at": "2026-11-16T13:21:30.490Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity ieaghacfdj",
+        "email": "sel17948349003523fbb03-capacity135-8ea67025d9@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1406,
+          "email": "sel17948349003523fbb03-capacity135-8ea67025d9@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 439,
+      "at": "2026-11-16T13:21:30.935Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1406
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 495
+      },
+      "durationMs": 333,
+      "at": "2026-11-16T13:21:31.272Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity ighichdhbj",
+        "email": "sel17948349003523fbb03-capacity136-8678273719@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1407,
+          "email": "sel17948349003523fbb03-capacity136-8678273719@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 473,
+      "at": "2026-11-16T13:21:31.750Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1407
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 496
+      },
+      "durationMs": 291,
+      "at": "2026-11-16T13:21:32.047Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity fibagfihca",
+        "email": "sel17948349003523fbb03-capacity137-f8106587ca@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1408,
+          "email": "sel17948349003523fbb03-capacity137-f8106587ca@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 553,
+      "at": "2026-11-16T13:21:32.605Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1408
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 497
+      },
+      "durationMs": 363,
+      "at": "2026-11-16T13:21:32.973Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity hjgaagjfdd",
+        "email": "sel17948349003523fbb03-capacity138-7960a69fd3@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1409,
+          "email": "sel17948349003523fbb03-capacity138-7960a69fd3@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 518,
+      "at": "2026-11-16T13:21:33.498Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1409
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 498
+      },
+      "durationMs": 352,
+      "at": "2026-11-16T13:21:33.854Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity dbdhfbabcd",
+        "email": "sel17948349003523fbb03-capacity139-db37510b2d@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1410,
+          "email": "sel17948349003523fbb03-capacity139-db37510b2d@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 426,
+      "at": "2026-11-16T13:21:34.287Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1410
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 499
+      },
+      "durationMs": 335,
+      "at": "2026-11-16T13:21:34.626Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity eejaijgdbi",
+        "email": "sel17948349003523fbb03-capacity140-4e9a896318@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1411,
+          "email": "sel17948349003523fbb03-capacity140-4e9a896318@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 399,
+      "at": "2026-11-16T13:21:35.031Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1411
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 500
+      },
+      "durationMs": 317,
+      "at": "2026-11-16T13:21:35.353Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity bjcdcajeff",
+        "email": "sel17948349003523fbb03-capacity141-19c3c094ff@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1412,
+          "email": "sel17948349003523fbb03-capacity141-19c3c094ff@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 471,
+      "at": "2026-11-16T13:21:35.830Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1412
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 501
+      },
+      "durationMs": 330,
+      "at": "2026-11-16T13:21:36.165Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity hfiddgihaa",
+        "email": "sel17948349003523fbb03-capacity142-758d368700@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1413,
+          "email": "sel17948349003523fbb03-capacity142-758d368700@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 449,
+      "at": "2026-11-16T13:21:36.619Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1413
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 502
+      },
+      "durationMs": 364,
+      "at": "2026-11-16T13:21:36.987Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity cibbbccaad",
+        "email": "sel17948349003523fbb03-capacity143-281bbc2a0d@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1414,
+          "email": "sel17948349003523fbb03-capacity143-281bbc2a0d@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 470,
+      "at": "2026-11-16T13:21:37.463Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1414
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 503
+      },
+      "durationMs": 570,
+      "at": "2026-11-16T13:21:38.038Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity edaedieehb",
+        "email": "sel17948349003523fbb03-capacity144-e30ed8447b@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1415,
+          "email": "sel17948349003523fbb03-capacity144-e30ed8447b@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 478,
+      "at": "2026-11-16T13:21:38.521Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1415
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 504
+      },
+      "durationMs": 351,
+      "at": "2026-11-16T13:21:38.876Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity cfadadbbeh",
+        "email": "sel17948349003523fbb03-capacity145-c50d0dbbe7@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1416,
+          "email": "sel17948349003523fbb03-capacity145-c50d0dbbe7@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 492,
+      "at": "2026-11-16T13:21:39.475Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1416
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 505
+      },
+      "durationMs": 341,
+      "at": "2026-11-16T13:21:39.820Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity dbfdhfgaff",
+        "email": "sel17948349003523fbb03-capacity146-db5d7560ff@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1417,
+          "email": "sel17948349003523fbb03-capacity146-db5d7560ff@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 521,
+      "at": "2026-11-16T13:21:40.348Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1417
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 506
+      },
+      "durationMs": 295,
+      "at": "2026-11-16T13:21:40.646Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity eeffhfjjbf",
+        "email": "sel17948349003523fbb03-capacity147-4eff7f99b5@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1418,
+          "email": "sel17948349003523fbb03-capacity147-4eff7f99b5@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 464,
+      "at": "2026-11-16T13:21:41.115Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1418
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 507
+      },
+      "durationMs": 303,
+      "at": "2026-11-16T13:21:41.422Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity fbcadccfga",
+        "email": "sel17948349003523fbb03-capacity148-fb2032256a@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1419,
+          "email": "sel17948349003523fbb03-capacity148-fb2032256a@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 379,
+      "at": "2026-11-16T13:21:41.806Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1419
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 508
+      },
+      "durationMs": 332,
+      "at": "2026-11-16T13:21:42.142Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity igicigfcic",
+        "email": "sel17948349003523fbb03-capacity149-868c865282@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1420,
+          "email": "sel17948349003523fbb03-capacity149-868c865282@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 475,
+      "at": "2026-11-16T13:21:42.623Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1420
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 509
+      },
+      "durationMs": 437,
+      "at": "2026-11-16T13:21:43.065Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity afdabdfehd",
+        "email": "sel17948349003523fbb03-capacity150-05dabdfe7d@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1421,
+          "email": "sel17948349003523fbb03-capacity150-05dabdfe7d@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 447,
+      "at": "2026-11-16T13:21:43.518Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1421
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 510
+      },
+      "durationMs": 383,
+      "at": "2026-11-16T13:21:43.905Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium Capacity fgeficafde",
+        "email": "sel17948349003523fbb03-capacity151-f6e58c05de@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1422,
+          "email": "sel17948349003523fbb03-capacity151-f6e58c05de@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 576,
+      "at": "2026-11-16T13:21:44.486Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes/155/members",
+      "request": {
+        "studentId": 1422
+      },
+      "status": 201,
+      "response": {
+        "message": "Đã thêm học viên vào lớp.",
+        "memberId": 511
+      },
+      "durationMs": 404,
+      "at": "2026-11-16T13:21:44.896Z"
+    },
+    {
+      "role": "admin",
+      "method": "GET",
+      "path": "/classes/155/members?page=1&limit=100",
+      "status": 200,
+      "response": {
+        "data": [
+          {
+            "memberId": 357,
+            "studentId": 1263,
+            "fullName": "Selenium Capacity ijafgfcihd",
+            "studentCode": null
+          },
+          {
+            "memberId": 358,
+            "studentId": 1264,
+            "fullName": "Selenium Capacity fbjcacfcea",
+            "studentCode": null
+          },
+          {
+            "memberId": 359,
+            "studentId": 1265,
+            "fullName": "Selenium Capacity dghaifecff",
+            "studentCode": null
+          },
+          {
+            "memberId": 360,
+            "studentId": 1266,
+            "fullName": "Selenium Capacity fbdfffejje",
+            "studentCode": null
+          },
+          {
+            "memberId": 361,
+            "studentId": 1267,
+            "fullName": "Selenium Capacity cefagcdbca",
+            "studentCode": null
+          },
+          {
+            "memberId": 362,
+            "studentId": 1268,
+            "fullName": "Selenium Capacity fegafbadjg",
+            "studentCode": null
+          },
+          {
+            "memberId": 363,
+            "studentId": 1269,
+            "fullName": "Selenium Capacity aadddccffh",
+            "studentCode": null
+          },
+          {
+            "memberId": 364,
+            "studentId": 1270,
+            "fullName": "Selenium Capacity bgihfaieae",
+            "studentCode": null
+          },
+          {
+            "memberId": 365,
+            "studentId": 1271,
+            "fullName": "Selenium Capacity chfgaegbad",
+            "studentCode": null
+          },
+          {
+            "memberId": 366,
+            "studentId": 1272,
+            "fullName": "Selenium Capacity edigadicbj",
+            "studentCode": null
+          },
+          {
+            "memberId": 367,
+            "studentId": 1273,
+            "fullName": "Selenium Capacity gijjefdfee",
+            "studentCode": null
+          },
+          {
+            "memberId": 368,
+            "studentId": 1274,
+            "fullName": "Selenium Capacity ddgffeaefj",
+            "studentCode": null
+          },
+          {
+            "memberId": 369,
+            "studentId": 1275,
+            "fullName": "Selenium Capacity fgceidbbeg",
+            "studentCode": null
+          },
+          {
+            "memberId": 370,
+            "studentId": 1276,
+            "fullName": "Selenium Capacity afgijfeffe",
+            "studentCode": null
+          },
+          {
+            "memberId": 371,
+            "studentId": 1277,
+            "fullName": "Selenium Capacity bdicfbceac",
+            "studentCode": null
+          },
+          {
+            "memberId": 372,
+            "studentId": 1278,
+            "fullName": "Selenium Capacity cfcjgbbdie",
+            "studentCode": null
+          },
+          {
+            "memberId": 373,
+            "studentId": 1279,
+            "fullName": "Selenium Capacity dfehjfdcfj",
+            "studentCode": null
+          },
+          {
+            "memberId": 374,
+            "studentId": 1280,
+            "fullName": "Selenium Capacity debbeeecdf",
+            "studentCode": null
+          },
+          {
+            "memberId": 375,
+            "studentId": 1281,
+            "fullName": "Selenium Capacity eagaefgbad",
+            "studentCode": null
+          },
+          {
+            "memberId": 376,
+            "studentId": 1282,
+            "fullName": "Selenium Capacity abfgfaihjf",
+            "studentCode": null
+          },
+          {
+            "memberId": 377,
+            "studentId": 1283,
+            "fullName": "Selenium Capacity cbhcfgciac",
+            "studentCode": null
+          },
+          {
+            "memberId": 378,
+            "studentId": 1284,
+            "fullName": "Selenium Capacity adcbaiefdb",
+            "studentCode": null
+          },
+          {
+            "memberId": 379,
+            "studentId": 1285,
+            "fullName": "Selenium Capacity gbcbcjfbde",
+            "studentCode": null
+          },
+          {
+            "memberId": 380,
+            "studentId": 1286,
+            "fullName": "Selenium Capacity ajhaehafad",
+            "studentCode": null
+          },
+          {
+            "memberId": 381,
+            "studentId": 1287,
+            "fullName": "Selenium Capacity eefdbefbbc",
+            "studentCode": null
+          },
+          {
+            "memberId": 382,
+            "studentId": 1288,
+            "fullName": "Selenium Capacity cechbajeaa",
+            "studentCode": null
+          },
+          {
+            "memberId": 383,
+            "studentId": 1289,
+            "fullName": "Selenium Capacity aehcbjeada",
+            "studentCode": null
+          },
+          {
+            "memberId": 384,
+            "studentId": 1290,
+            "fullName": "Selenium Capacity edegfddaid",
+            "studentCode": null
+          },
+          {
+            "memberId": 385,
+            "studentId": 1291,
+            "fullName": "Selenium Capacity ahhbcabcea",
+            "studentCode": null
+          },
+          {
+            "memberId": 386,
+            "studentId": 1292,
+            "fullName": "Selenium Capacity eecdeehaea",
+            "studentCode": null
+          },
+          {
+            "memberId": 387,
+            "studentId": 1293,
+            "fullName": "Selenium Capacity bfbcdahdie",
+            "studentCode": null
+          },
+          {
+            "memberId": 388,
+            "studentId": 1294,
+            "fullName": "Selenium Capacity fhfgcdfddd",
+            "studentCode": null
+          },
+          {
+            "memberId": 389,
+            "studentId": 1295,
+            "fullName": "Selenium Capacity bfedfjbjac",
+            "studentCode": null
+          },
+          {
+            "memberId": 390,
+            "studentId": 1296,
+            "fullName": "Selenium Capacity dhicaffhjj",
+            "studentCode": null
+          },
+          {
+            "memberId": 391,
+            "studentId": 1297,
+            "fullName": "Selenium Capacity jjhjceffee",
+            "studentCode": null
+          },
+          {
+            "memberId": 392,
+            "studentId": 1298,
+            "fullName": "Selenium Capacity digechhebb",
+            "studentCode": null
+          },
+          {
+            "memberId": 393,
+            "studentId": 1299,
+            "fullName": "Selenium Capacity bdacaagcgd",
+            "studentCode": null
+          },
+          {
+            "memberId": 394,
+            "studentId": 1300,
+            "fullName": "Selenium Capacity dadibajjab",
+            "studentCode": null
+          },
+          {
+            "memberId": 395,
+            "studentId": 1301,
+            "fullName": "Selenium Capacity bcbaddacad",
+            "studentCode": null
+          },
+          {
+            "memberId": 396,
+            "studentId": 1302,
+            "fullName": "Selenium Capacity adccagbabi",
+            "studentCode": null
+          },
+          {
+            "memberId": 397,
+            "studentId": 1303,
+            "fullName": "Selenium Capacity jabhbcbead",
+            "studentCode": null
+          },
+          {
+            "memberId": 398,
+            "studentId": 1304,
+            "fullName": "Selenium Capacity jeeefdbjic",
+            "studentCode": null
+          },
+          {
+            "memberId": 399,
+            "studentId": 1305,
+            "fullName": "Selenium Capacity ffbaafcfge",
+            "studentCode": null
+          },
+          {
+            "memberId": 400,
+            "studentId": 1306,
+            "fullName": "Selenium Capacity acbdbijafc",
+            "studentCode": null
+          },
+          {
+            "memberId": 401,
+            "studentId": 1307,
+            "fullName": "Selenium Capacity ibhacbgfed",
+            "studentCode": null
+          },
+          {
+            "memberId": 402,
+            "studentId": 1308,
+            "fullName": "Selenium Capacity hbfihgehdb",
+            "studentCode": null
+          },
+          {
+            "memberId": 403,
+            "studentId": 1309,
+            "fullName": "Selenium Capacity fdedbegjfh",
+            "studentCode": null
+          },
+          {
+            "memberId": 404,
+            "studentId": 1310,
+            "fullName": "Selenium Capacity hceghcfcec",
+            "studentCode": null
+          },
+          {
+            "memberId": 405,
+            "studentId": 1311,
+            "fullName": "Selenium Capacity dbfdaijajb",
+            "studentCode": null
+          },
+          {
+            "memberId": 406,
+            "studentId": 1312,
+            "fullName": "Selenium Capacity fidaddfbjc",
+            "studentCode": null
+          },
+          {
+            "memberId": 407,
+            "studentId": 1313,
+            "fullName": "Selenium Capacity eaaeicfijj",
+            "studentCode": null
+          },
+          {
+            "memberId": 408,
+            "studentId": 1314,
+            "fullName": "Selenium Capacity ifffbecgeb",
+            "studentCode": null
+          },
+          {
+            "memberId": 409,
+            "studentId": 1315,
+            "fullName": "Selenium Capacity jcbeahggfi",
+            "studentCode": null
+          },
+          {
+            "memberId": 410,
+            "studentId": 1316,
+            "fullName": "Selenium Capacity fbdcfecdcj",
+            "studentCode": null
+          },
+          {
+            "memberId": 411,
+            "studentId": 1317,
+            "fullName": "Selenium Capacity bfbdhbbbgd",
+            "studentCode": null
+          },
+          {
+            "memberId": 412,
+            "studentId": 1318,
+            "fullName": "Selenium Capacity figchffica",
+            "studentCode": null
+          },
+          {
+            "memberId": 413,
+            "studentId": 1319,
+            "fullName": "Selenium Capacity igbcecabci",
+            "studentCode": null
+          },
+          {
+            "memberId": 414,
+            "studentId": 1320,
+            "fullName": "Selenium Capacity eabeddfcbi",
+            "studentCode": null
+          },
+          {
+            "memberId": 415,
+            "studentId": 1321,
+            "fullName": "Selenium Capacity aedgaaidej",
+            "studentCode": null
+          },
+          {
+            "memberId": 416,
+            "studentId": 1322,
+            "fullName": "Selenium Capacity abfbdgdabd",
+            "studentCode": null
+          },
+          {
+            "memberId": 417,
+            "studentId": 1323,
+            "fullName": "Selenium Capacity djecjdccaa",
+            "studentCode": null
+          },
+          {
+            "memberId": 418,
+            "studentId": 1324,
+            "fullName": "Selenium Capacity daffffhgdb",
+            "studentCode": null
+          },
+          {
+            "memberId": 419,
+            "studentId": 1325,
+            "fullName": "Selenium Capacity cbcaceahea",
+            "studentCode": null
+          },
+          {
+            "memberId": 420,
+            "studentId": 1326,
+            "fullName": "Selenium Capacity dfebibcbfj",
+            "studentCode": null
+          },
+          {
+            "memberId": 421,
+            "studentId": 1327,
+            "fullName": "Selenium Capacity cbbchcdbbj",
+            "studentCode": null
+          },
+          {
+            "memberId": 422,
+            "studentId": 1328,
+            "fullName": "Selenium Capacity ehcfafjejd",
+            "studentCode": null
+          },
+          {
+            "memberId": 423,
+            "studentId": 1329,
+            "fullName": "Selenium Capacity bcjeddebba",
+            "studentCode": null
+          },
+          {
+            "memberId": 424,
+            "studentId": 1330,
+            "fullName": "Selenium Capacity bfjifffaje",
+            "studentCode": null
+          },
+          {
+            "memberId": 425,
+            "studentId": 1331,
+            "fullName": "Selenium Capacity bfeagbjcbb",
+            "studentCode": null
+          },
+          {
+            "memberId": 427,
+            "studentId": 1333,
+            "fullName": "Selenium Capacity jfdhdffjce",
+            "studentCode": null
+          },
+          {
+            "memberId": 428,
+            "studentId": 1334,
+            "fullName": "Selenium Capacity fbacffaiag",
+            "studentCode": null
+          },
+          {
+            "memberId": 429,
+            "studentId": 1335,
+            "fullName": "Selenium Capacity bfdjdhehac",
+            "studentCode": null
+          },
+          {
+            "memberId": 430,
+            "studentId": 1336,
+            "fullName": "Selenium Capacity bfgacedbia",
+            "studentCode": null
+          },
+          {
+            "memberId": 431,
+            "studentId": 1337,
+            "fullName": "Selenium Capacity iggcbeceeb",
+            "studentCode": null
+          },
+          {
+            "memberId": 432,
+            "studentId": 1338,
+            "fullName": "Selenium Capacity ehaeagcegj",
+            "studentCode": null
+          },
+          {
+            "memberId": 433,
+            "studentId": 1339,
+            "fullName": "Selenium Capacity aebejeifai",
+            "studentCode": null
+          },
+          {
+            "memberId": 434,
+            "studentId": 1340,
+            "fullName": "Selenium Capacity ibdjdedfge",
+            "studentCode": null
+          },
+          {
+            "memberId": 435,
+            "studentId": 1341,
+            "fullName": "Selenium Capacity jecaabhaag",
+            "studentCode": null
+          },
+          {
+            "memberId": 436,
+            "studentId": 1342,
+            "fullName": "Selenium Capacity djiejebiah",
+            "studentCode": null
+          },
+          {
+            "memberId": 437,
+            "studentId": 1343,
+            "fullName": "Selenium Capacity bjjaeghhid",
+            "studentCode": null
+          },
+          {
+            "memberId": 438,
+            "studentId": 1344,
+            "fullName": "Selenium Capacity ffjdjhbcga",
+            "studentCode": null
+          },
+          {
+            "memberId": 439,
+            "studentId": 1345,
+            "fullName": "Selenium Capacity ibbbbbadgh",
+            "studentCode": null
+          },
+          {
+            "memberId": 440,
+            "studentId": 1346,
+            "fullName": "Selenium Capacity fcdadefbda",
+            "studentCode": null
+          },
+          {
+            "memberId": 441,
+            "studentId": 1347,
+            "fullName": "Selenium Capacity dajbhhaabj",
+            "studentCode": null
+          },
+          {
+            "memberId": 442,
+            "studentId": 1348,
+            "fullName": "Selenium Capacity aefjfdddfe",
+            "studentCode": null
+          },
+          {
+            "memberId": 443,
+            "studentId": 1349,
+            "fullName": "Selenium Capacity djibeahaae",
+            "studentCode": null
+          },
+          {
+            "memberId": 444,
+            "studentId": 1350,
+            "fullName": "Selenium Capacity ccdbfjhaaa",
+            "studentCode": null
+          },
+          {
+            "memberId": 445,
+            "studentId": 1351,
+            "fullName": "Selenium Capacity cbgacadegh",
+            "studentCode": null
+          },
+          {
+            "memberId": 446,
+            "studentId": 1352,
+            "fullName": "Selenium Capacity gaejbgedab",
+            "studentCode": null
+          },
+          {
+            "memberId": 447,
+            "studentId": 1353,
+            "fullName": "Selenium Capacity jfhediaage",
+            "studentCode": null
+          },
+          {
+            "memberId": 448,
+            "studentId": 1354,
+            "fullName": "Selenium Capacity cadebfdfda",
+            "studentCode": null
+          },
+          {
+            "memberId": 449,
+            "studentId": 1355,
+            "fullName": "Selenium Capacity fiffcafhff",
+            "studentCode": null
+          },
+          {
+            "memberId": 450,
+            "studentId": 1356,
+            "fullName": "Selenium Capacity bhgdgfgcba",
+            "studentCode": null
+          },
+          {
+            "memberId": 451,
+            "studentId": 1357,
+            "fullName": "Selenium Capacity bbiffhachc",
+            "studentCode": null
+          },
+          {
+            "memberId": 452,
+            "studentId": 1358,
+            "fullName": "Selenium Capacity fajdfbecaa",
+            "studentCode": null
+          },
+          {
+            "memberId": 453,
+            "studentId": 1359,
+            "fullName": "Selenium Capacity jbgehgdacd",
+            "studentCode": null
+          },
+          {
+            "memberId": 454,
+            "studentId": 1360,
+            "fullName": "Selenium Capacity adidgeabbc",
+            "studentCode": null
+          },
+          {
+            "memberId": 455,
+            "studentId": 1361,
+            "fullName": "Selenium Capacity gfbfeadagj",
+            "studentCode": null
+          },
+          {
+            "memberId": 456,
+            "studentId": 1362,
+            "fullName": "Selenium Capacity fjdhacgibd",
+            "studentCode": null
+          },
+          {
+            "memberId": 457,
+            "studentId": 1363,
+            "fullName": "Selenium Capacity dfdhcijgfe",
+            "studentCode": null
+          },
+          {
+            "memberId": 458,
+            "studentId": 1364,
+            "fullName": "Selenium Capacity hebafbhcbd",
+            "studentCode": null
+          },
+          {
+            "memberId": 459,
+            "studentId": 1365,
+            "fullName": "Selenium Capacity bbejiadecc",
+            "studentCode": null
+          },
+          {
+            "memberId": 460,
+            "studentId": 1366,
+            "fullName": "Selenium Capacity ffaddfcbjc",
+            "studentCode": null
+          },
+          {
+            "memberId": 461,
+            "studentId": 1367,
+            "fullName": "Selenium Capacity adcefcibcc",
+            "studentCode": null
+          },
+          {
+            "memberId": 462,
+            "studentId": 1368,
+            "fullName": "Selenium Capacity bfgidfdgdf",
+            "studentCode": null
+          },
+          {
+            "memberId": 463,
+            "studentId": 1369,
+            "fullName": "Selenium Capacity aahcjehadb",
+            "studentCode": null
+          },
+          {
+            "memberId": 464,
+            "studentId": 1370,
+            "fullName": "Selenium Capacity cgfdchegbc",
+            "studentCode": null
+          },
+          {
+            "memberId": 465,
+            "studentId": 1371,
+            "fullName": "Selenium Capacity afaadidegc",
+            "studentCode": null
+          },
+          {
+            "memberId": 466,
+            "studentId": 1372,
+            "fullName": "Selenium Capacity gebjgajgfg",
+            "studentCode": null
+          },
+          {
+            "memberId": 467,
+            "studentId": 1373,
+            "fullName": "Selenium Capacity ccdfedbfid",
+            "studentCode": null
+          },
+          {
+            "memberId": 468,
+            "studentId": 1374,
+            "fullName": "Selenium Capacity ibbcfaddbc",
+            "studentCode": null
+          },
+          {
+            "memberId": 469,
+            "studentId": 1375,
+            "fullName": "Selenium Capacity ddfcheecfb",
+            "studentCode": null
+          },
+          {
+            "memberId": 470,
+            "studentId": 1376,
+            "fullName": "Selenium Capacity adbahaeidf",
+            "studentCode": null
+          },
+          {
+            "memberId": 471,
+            "studentId": 1377,
+            "fullName": "Selenium Capacity hebbbjjaeh",
+            "studentCode": null
+          },
+          {
+            "memberId": 472,
+            "studentId": 1378,
+            "fullName": "Selenium Capacity jheecbibdi",
+            "studentCode": null
+          },
+          {
+            "memberId": 473,
+            "studentId": 1379,
+            "fullName": "Selenium Capacity hbaebahidd",
+            "studentCode": null
+          },
+          {
+            "memberId": 474,
+            "studentId": 1380,
+            "fullName": "Selenium Capacity dedfhacicc",
+            "studentCode": null
+          },
+          {
+            "memberId": 475,
+            "studentId": 1381,
+            "fullName": "Selenium Capacity edediaiagf",
+            "studentCode": null
+          },
+          {
+            "memberId": 476,
+            "studentId": 1383,
+            "fullName": "Selenium Capacity afccfbeeec",
+            "studentCode": null
+          },
+          {
+            "memberId": 477,
+            "studentId": 1385,
+            "fullName": "Selenium Capacity bjajfagadd",
+            "studentCode": null
+          },
+          {
+            "memberId": 478,
+            "studentId": 1387,
+            "fullName": "Selenium Capacity cgceebcdeb",
+            "studentCode": null
+          },
+          {
+            "memberId": 479,
+            "studentId": 1389,
+            "fullName": "Selenium Capacity acfcffiajd",
+            "studentCode": null
+          },
+          {
+            "memberId": 480,
+            "studentId": 1391,
+            "fullName": "Selenium Capacity faaeacfbjd",
+            "studentCode": null
+          },
+          {
+            "memberId": 481,
+            "studentId": 1393,
+            "fullName": "Selenium Capacity cfcaiggccb",
+            "studentCode": null
+          },
+          {
+            "memberId": 482,
+            "studentId": 1395,
+            "fullName": "Selenium Capacity fdebieacaf",
+            "studentCode": null
+          },
+          {
+            "memberId": 484,
+            "studentId": 1396,
+            "fullName": "Selenium Capacity gecijahajf",
+            "studentCode": null
+          },
+          {
+            "memberId": 487,
+            "studentId": 1397,
+            "fullName": "Selenium Capacity dagcfhbdab",
+            "studentCode": null
+          },
+          {
+            "memberId": 488,
+            "studentId": 1399,
+            "fullName": "Selenium Capacity haeahiijdi",
+            "studentCode": null
+          },
+          {
+            "memberId": 489,
+            "studentId": 1400,
+            "fullName": "Selenium Capacity fjajidiebd",
+            "studentCode": null
+          },
+          {
+            "memberId": 490,
+            "studentId": 1401,
+            "fullName": "Selenium Capacity ffhbccdbec",
+            "studentCode": null
+          },
+          {
+            "memberId": 491,
+            "studentId": 1402,
+            "fullName": "Selenium Capacity ddbcidiaga",
+            "studentCode": null
+          },
+          {
+            "memberId": 492,
+            "studentId": 1403,
+            "fullName": "Selenium Capacity hefbcceibe",
+            "studentCode": null
+          },
+          {
+            "memberId": 493,
+            "studentId": 1404,
+            "fullName": "Selenium Capacity aaffdaffcg",
+            "studentCode": null
+          },
+          {
+            "memberId": 494,
+            "studentId": 1405,
+            "fullName": "Selenium Capacity ceeefefahb",
+            "studentCode": null
+          },
+          {
+            "memberId": 495,
+            "studentId": 1406,
+            "fullName": "Selenium Capacity ieaghacfdj",
+            "studentCode": null
+          },
+          {
+            "memberId": 496,
+            "studentId": 1407,
+            "fullName": "Selenium Capacity ighichdhbj",
+            "studentCode": null
+          },
+          {
+            "memberId": 497,
+            "studentId": 1408,
+            "fullName": "Selenium Capacity fibagfihca",
+            "studentCode": null
+          },
+          {
+            "memberId": 498,
+            "studentId": 1409,
+            "fullName": "Selenium Capacity hjgaagjfdd",
+            "studentCode": null
+          },
+          {
+            "memberId": 499,
+            "studentId": 1410,
+            "fullName": "Selenium Capacity dbdhfbabcd",
+            "studentCode": null
+          },
+          {
+            "memberId": 500,
+            "studentId": 1411,
+            "fullName": "Selenium Capacity eejaijgdbi",
+            "studentCode": null
+          },
+          {
+            "memberId": 501,
+            "studentId": 1412,
+            "fullName": "Selenium Capacity bjcdcajeff",
+            "studentCode": null
+          },
+          {
+            "memberId": 502,
+            "studentId": 1413,
+            "fullName": "Selenium Capacity hfiddgihaa",
+            "studentCode": null
+          },
+          {
+            "memberId": 503,
+            "studentId": 1414,
+            "fullName": "Selenium Capacity cibbbccaad",
+            "studentCode": null
+          },
+          {
+            "memberId": 504,
+            "studentId": 1415,
+            "fullName": "Selenium Capacity edaedieehb",
+            "studentCode": null
+          },
+          {
+            "memberId": 505,
+            "studentId": 1416,
+            "fullName": "Selenium Capacity cfadadbbeh",
+            "studentCode": null
+          },
+          {
+            "memberId": 506,
+            "studentId": 1417,
+            "fullName": "Selenium Capacity dbfdhfgaff",
+            "studentCode": null
+          },
+          {
+            "memberId": 507,
+            "studentId": 1418,
+            "fullName": "Selenium Capacity eeffhfjjbf",
+            "studentCode": null
+          },
+          {
+            "memberId": 508,
+            "studentId": 1419,
+            "fullName": "Selenium Capacity fbcadccfga",
+            "studentCode": null
+          },
+          {
+            "memberId": 509,
+            "studentId": 1420,
+            "fullName": "Selenium Capacity igicigfcic",
+            "studentCode": null
+          },
+          {
+            "memberId": 510,
+            "studentId": 1421,
+            "fullName": "Selenium Capacity afdabdfehd",
+            "studentCode": null
+          },
+          {
+            "memberId": 511,
+            "studentId": 1422,
+            "fullName": "Selenium Capacity fgeficafde",
+            "studentCode": null
+          }
+        ]
+      },
+      "durationMs": 320,
+      "at": "2026-11-16T13:21:45.220Z"
+    },
+    {
+      "role": "admin",
+      "method": "GET",
+      "path": "/classes/155",
+      "status": 200,
+      "response": {
+        "id": 155,
+        "name": "SEL17948349003523fbb03-Capacity150-c6f8b9",
+        "level": "B1",
+        "description": null,
+        "startDate": "2026-11-09",
+        "endDate": "2027-11-16",
+        "status": "ACTIVE",
+        "teacher": {
+          "id": 1170,
+          "fullName": "Selenium teacher daecdaibfj"
+        },
+        "memberCount": 151
+      },
+      "durationMs": 278,
+      "at": "2026-11-16T13:21:45.505Z"
+    }
+  ]
+}

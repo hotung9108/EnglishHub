@@ -1,0 +1,87 @@
+{
+  "row": 167,
+  "id": "NFR_005_LOCK",
+  "group": "Phi chức năng",
+  "requirement": "USA04",
+  "technique": "Kiểm thử phi chức năng",
+  "title": "Biểu tượng hành động lock",
+  "precondition": "Đăng nhập Quản lý",
+  "steps": "1. Chuẩn bị dữ liệu và phiên riêng.\n2. Biểu tượng hành động lock.\n3. Kiểm tra kết quả, lưu bằng chứng và cleanup.",
+  "testData": "{\"action\":\"lock\"}",
+  "expected": "Cùng hành động ở các lần xuất hiện có cùng biểu tượng. Màn không cung cấp hành động được ghi không áp dụng; cần ít nhất2 mẫu so sánh.",
+  "priority": "Thấp",
+  "sourceReferences": {
+    "USA04": {
+      "pdfPages": [
+        114,
+        115
+      ],
+      "section": "4.1 Usability"
+    }
+  },
+  "parentId": "NFR_005",
+  "variant": {
+    "action": "lock"
+  },
+  "originalSteps": "1. Mở danh sách tài khoản, danh sách lớp, danh sách bài tập\n2. Chụp biểu tượng của hành động Sửa, Xóa, Khóa/Mở khóa, Tìm kiếm trên từng danh sách\n3. So sánh các biểu tượng cùng hành động",
+  "originalExpected": "Mỗi hành động dùng cùng một biểu tượng ở cả 3 danh sách; không có 2 hành động khác nhau dùng chung 1 biểu tượng",
+  "qaseSyncStatus": "SEE_QASE_MAPPING",
+  "startedAt": "2026-11-20T15:26:01.473Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:26:01.473Z",
+      "status": "PASSED",
+      "durationMs": 769
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:26:02.243Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-20T15:26:02.245Z",
+      "status": "PASSED",
+      "durationMs": 1658
+    },
+    {
+      "phase": "Execution",
+      "description": "Thu biểu tượng cùng hành động từ tài khoản, lớp, bài; so sánh SVG",
+      "at": "2026-11-20T15:26:04.121Z",
+      "status": "PASSED",
+      "durationMs": 18502
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:26:22.777Z",
+      "status": "PASSED",
+      "durationMs": 1090
+    }
+  ],
+  "screenshots": [
+    "NFR_005_LOCK/001-step.png",
+    "NFR_005_LOCK/002-accounts-icons.png",
+    "NFR_005_LOCK/003-classes-icons.png",
+    "NFR_005_LOCK/004-assignments-icons.png",
+    "NFR_005_LOCK/005-step.png",
+    "NFR_005_LOCK/006-final.png"
+  ],
+  "evidence": [
+    "NFR_005_LOCK/icons-checklist.json",
+    "NFR_005_LOCK/same-action-icon-comparison.json",
+    "NFR_005_LOCK/browser-network-and-loading.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "PASSED",
+  "durationMs": 22437,
+  "finishedAt": "2026-11-20T15:26:23.910Z"
+}

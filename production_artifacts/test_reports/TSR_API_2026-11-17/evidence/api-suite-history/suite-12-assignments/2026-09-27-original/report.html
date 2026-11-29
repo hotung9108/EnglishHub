@@ -1,0 +1,43 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Suite 12 — Assignments — 2026-09-27</title><style>body{font:16px/1.65 Segoe UI,Arial;max-width:1240px;margin:32px auto;padding:0 22px;color:#172b4d}a{color:#0758a6}table{width:100%;border-collapse:collapse}td,th{padding:10px;border:1px solid #d5dfe9;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#edf3fa}.note{padding:16px;background:#fff3d6}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f6f8;padding:14px}details{margin:14px 0}nav a{margin-right:18px}input{padding:10px;width:80%;margin:18px 0}code{overflow-wrap:anywhere}</style><body><h1>Suite 12 — Assignments — 2026-09-27</h1><p><a href="../../index.html">← Tất cả suite</a> · <a href="original-reader.html">Đọc report gốc đã che thông tin</a> · <a href="cases.csv">Các ca từ export lịch sử</a> · <a href="summary.json">Metadata/nguồn</a></p><p class="note">HTML gốc 1 assertion FAIL ở Qase #1541. Phản hồi thiếu maxSubmissions; không đủ cơ sở gọi là DB không lưu. Có 16 bước Support ngoài 76 ca Assessment.</p><p><a href="https://trello.com/1/cards/6ab6a9cea22e650799f147d0/attachments/6ab93e2d2379fa20ef47100f/download/BE15-Assignments-Report.html">Tệp đính kèm gốc Trello</a> · <a href="https://trello.com/c/DagILfwY">[QA-14] API Assignments chạy test case</a></p><p>SHA-256: <code>0e63c93c39d35f669c80408c4acb1878c5c6d46c3afdd05cb634c40e44468bc1</code>. Khớp hoàn toàn hash nguồn đã ghi trong TSR 08/10. Đây là report cũ thu hồi ngày 17/11, không phải chạy mới.</p><h2>Kết quả theo đúng đơn vị</h2><pre>{
+  &quot;Assessment cases from export&quot;: {
+    &quot;Passed&quot;: 75,
+    &quot;Failed&quot;: 1
+  },
+  &quot;Support from export&quot;: {
+    &quot;Passed&quot;: 16
+  },
+  &quot;Newman requests/assertions&quot;: {
+    &quot;Requests&quot;: {
+      &quot;total&quot;: 190,
+      &quot;failed&quot;: 0
+    },
+    &quot;Prerequest Scripts&quot;: {
+      &quot;total&quot;: 92,
+      &quot;failed&quot;: 0
+    },
+    &quot;Test Scripts&quot;: {
+      &quot;total&quot;: 92,
+      &quot;failed&quot;: 0
+    },
+    &quot;Assertions&quot;: {
+      &quot;total&quot;: 105,
+      &quot;failed&quot;: 1
+    },
+    &quot;Skipped Tests&quot;: {
+      &quot;total&quot;: 0,
+      &quot;failed&quot;: null
+    }
+  }
+}</pre><h2>Phiên bản được kiểm thử</h2><p>Build ứng dụng: <b>chưa xác minh</b>. HEAD local ứng viên: <code>230a50b9be71165794c5020455e037761311cd16</code>. Không dùng commit sửa lỗi hoặc ngày commit làm bằng chứng build của lần test.</p><h2>Assertion FAIL trong report gốc</h2><pre>Go To Top
+Expand All Failed Tests
+Showing 1 Failure
+Iteration 1 - AssertionError - 05 - Cập nhật bài tập - [Qase #1541] [TC_ASSIGNMENT_45] Giáo viên phụ trách lớp — cập nhật hợp lệ — dữ liệu được lưu
+Failed Test:
+maxSubmissions được lưu đúng sau update
+Assertion Error Message
+expected NaN to deeply equal 3</pre><h2>Issue và lịch sử retest</h2><details><summary>#76: Endpoint GET /assignments/{id} (và có thể PUT /assignments/{id} — response của chính request update) không trả field maxSubmissions trong JSON, dù cột max_submissions trong DB có giá trị đúng.</summary><p><a href="https://github.com/hotung9108/EnglishHub/issues/76">Issue gốc</a> · trạng thái snapshot hiện tại CLOSED; không dùng thay trạng thái tại lần test.</p><pre>[
+  {
+    &quot;url&quot;: &quot;https://github.com/hotung9108/EnglishHub/issues/76#issuecomment-6169859307&quot;,
+    &quot;text&quot;: &quot;Retest issue #76 trên staging ngày 13/10/2026: **PASS**.\n\n- GET chi tiết bài tập trả field maxSubmissions = 2.\n- PUT maxSubmissions lần lượt thành 3 và 5: response trả đúng giá trị; GET lại khớp giá trị đã cập nhật.\n- PUT chỉ description: response và GET lại vẫn giữ maxSubmissions = 5.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438461/BANG-CHUNG.html)&quot;
+  }
+]</pre></details><h2>Nếu cần chạy lại suite này</h2><p>Ưu tiên dùng report gốc vừa thu hồi làm minh chứng. Chỉ chạy lại như một đợt mới khi xác định đúng application build, collection, cấu hình và fixture. Khi thiếu build gốc, đánh dấu chưa đủ điều kiện chạy đúng phiên bản; không lấy kết quả probe riêng thay cho toàn suite.</p></body></html>

@@ -1,0 +1,38 @@
+{
+  "actions": [
+    {
+      "href": null,
+      "text": "Tiếng Việt",
+      "title": "Switch to English"
+    },
+    {
+      "href": null,
+      "text": "Quay về trang chủ",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Quay lại trang trước",
+      "title": ""
+    }
+  ],
+  "network": [
+    {
+      "at": "2026-11-22T05:21:12.099Z",
+      "durationMs": 61,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1795324833669c05f2c-student-8176a62f99@example.invalid",
+        "fullName": "Selenium student ibhgagcfjj",
+        "id": 4229,
+        "role": "STUDENT",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    }
+  ],
+  "text": "EnglishHub\nTiếng Việt\n403\nBạn không có quyền truy cập vào trang này\n\nBạn không thể truy cập vào trang này. Vui lòng quay về trang chủ để tiếp tục.\n\nQuay về trang chủ\nQuay lại trang trước\nMã lỗi HTTP: 403 • Không có quyền truy cập",
+  "url": "https://staging.hotung9108.me/403"
+}

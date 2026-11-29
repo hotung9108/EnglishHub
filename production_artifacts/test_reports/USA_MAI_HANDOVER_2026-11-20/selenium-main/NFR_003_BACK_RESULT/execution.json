@@ -1,0 +1,87 @@
+{
+  "row": 165,
+  "id": "NFR_003_BACK_RESULT",
+  "group": "Phi chức năng",
+  "requirement": "USA03",
+  "technique": "Kiểm thử phi chức năng",
+  "title": "Nút quay lại result",
+  "precondition": "Đăng nhập Quản lý",
+  "steps": "1. Chuẩn bị dữ liệu và phiên riêng.\n2. Nút quay lại result.\n3. Kiểm tra kết quả, lưu bằng chứng và cleanup.",
+  "testData": "{\"screen\":\"result\",\"kind\":\"back\"}",
+  "expected": "Nút quay lại result; kết quả đúng yêu cầu của ca gốc và nguồn đặc tả được giữ kèm.",
+  "priority": "Trung bình",
+  "sourceReferences": {
+    "USA03": {
+      "pdfPages": [
+        114,
+        115
+      ],
+      "section": "4.1 Usability"
+    }
+  },
+  "parentId": "NFR_003",
+  "variant": {
+    "screen": "result",
+    "kind": "back"
+  },
+  "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
+  "originalExpected": "Không cần nhập URL; quay lại đúng trang",
+  "qaseSyncStatus": "SEE_QASE_MAPPING",
+  "startedAt": "2026-11-20T15:21:55.753Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:21:55.754Z",
+      "status": "PASSED",
+      "durationMs": 557
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:21:56.313Z",
+      "status": "PASSED",
+      "durationMs": 4009
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-20T15:22:00.323Z",
+      "status": "PASSED",
+      "durationMs": 1564
+    },
+    {
+      "phase": "Execution",
+      "description": "Trang chi tiết: nút quay lại",
+      "at": "2026-11-20T15:22:02.063Z",
+      "status": "PASSED",
+      "durationMs": 4129
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:22:06.407Z",
+      "status": "PASSED",
+      "durationMs": 56
+    }
+  ],
+  "screenshots": [
+    "NFR_003_BACK_RESULT/001-step.png",
+    "NFR_003_BACK_RESULT/002-step.png",
+    "NFR_003_BACK_RESULT/003-final.png"
+  ],
+  "evidence": [
+    "NFR_003_BACK_RESULT/browser-network-and-loading.json",
+    "NFR_003_BACK_RESULT/api-responses.json"
+  ],
+  "actualData": {
+    "assignmentId": 1255,
+    "title": "SEL1795187993418d6c54e-READING-4955b1d50f",
+    "submissionId": 882,
+    "skill": "READING",
+    "maxScore": 10
+  },
+  "status": "PASSED",
+  "durationMs": 10712,
+  "finishedAt": "2026-11-20T15:22:06.465Z"
+}

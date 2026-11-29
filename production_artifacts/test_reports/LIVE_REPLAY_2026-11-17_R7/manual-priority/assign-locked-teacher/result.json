@@ -1,0 +1,192 @@
+{
+  "id": "assign-locked-teacher",
+  "bugs": [
+    "BUG-07"
+  ],
+  "startedAt": "2026-11-17T07:31:35.917Z",
+  "steps": [
+    "Admin khóa giáo viên fixture.",
+    "Gửi POST tạo lớp với teacherId giáo viên LOCKED; đọc lại lớp nếu được tạo.",
+    "Gửi PUT đổi teacherId của lớp fixture sang giáo viên LOCKED; đọc lại rồi khôi phục."
+  ],
+  "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\LIVE_REPLAY_2026-11-17_R7\\manual-priority\\assign-locked-teacher",
+  "status": "REPRODUCED",
+  "actual": {
+    "teacherId": 1580,
+    "lockedUser": {
+      "email": "sel17949006742526a58d4-outsider-d46dc69ae0@example.invalid",
+      "fullName": "Selenium outsider degdcgjaea",
+      "id": 1580,
+      "role": "TEACHER",
+      "status": "LOCKED"
+    },
+    "createStatus": 201,
+    "created": {
+      "id": 192,
+      "name": "SEL17949006742526a58d4-LockedClass",
+      "level": "B1",
+      "description": null,
+      "startDate": "2026-11-16",
+      "endDate": "2027-11-16",
+      "status": "ACTIVE",
+      "teacher": {
+        "id": 1580,
+        "fullName": "Selenium outsider degdcgjaea"
+      },
+      "memberCount": 0
+    },
+    "updateStatus": 200,
+    "after": {
+      "id": 190,
+      "name": "SEL17949006742526a58d4-Main-8e4f2a",
+      "level": "B1",
+      "description": null,
+      "startDate": "2026-11-10",
+      "endDate": "2027-11-17",
+      "status": "ACTIVE",
+      "teacher": {
+        "id": 1580,
+        "fullName": "Selenium outsider degdcgjaea"
+      },
+      "memberCount": 2
+    }
+  },
+  "conclusion": "Giáo viên LOCKED: tạo lớp HTTP 201, đổi phụ trách HTTP 200; có dữ liệu đọc lại.",
+  "url": "https://staging.hotung9108.me/admin/teachers/1587",
+  "apiEvents": [
+    {
+      "role": "admin",
+      "method": "PATCH",
+      "path": "/admin/users/1580/status",
+      "request": {
+        "status": "LOCKED"
+      },
+      "status": 200,
+      "response": {
+        "message": "Đã khoá tài khoản."
+      },
+      "durationMs": 289,
+      "at": "2026-11-17T07:31:36.207Z"
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/classes",
+      "request": {
+        "name": "SEL17949006742526a58d4-LockedClass",
+        "level": "B1",
+        "teacherId": 1580,
+        "startDate": "2026-11-16",
+        "endDate": "2027-11-16"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo lớp thành công.",
+        "id": 192
+      },
+      "durationMs": 260,
+      "at": "2026-11-17T07:31:36.468Z"
+    },
+    {
+      "role": "admin",
+      "method": "GET",
+      "path": "/classes/192",
+      "status": 200,
+      "response": {
+        "id": 192,
+        "name": "SEL17949006742526a58d4-LockedClass",
+        "level": "B1",
+        "description": null,
+        "startDate": "2026-11-16",
+        "endDate": "2027-11-16",
+        "status": "ACTIVE",
+        "teacher": {
+          "id": 1580,
+          "fullName": "Selenium outsider degdcgjaea"
+        },
+        "memberCount": 0
+      },
+      "durationMs": 321,
+      "at": "2026-11-17T07:31:36.790Z"
+    },
+    {
+      "role": "admin",
+      "method": "PUT",
+      "path": "/classes/190",
+      "request": {
+        "teacherId": 1580
+      },
+      "status": 200,
+      "response": {
+        "message": "Cập nhật lớp học thành công."
+      },
+      "durationMs": 302,
+      "at": "2026-11-17T07:31:37.093Z"
+    },
+    {
+      "role": "admin",
+      "method": "GET",
+      "path": "/classes/190",
+      "status": 200,
+      "response": {
+        "id": 190,
+        "name": "SEL17949006742526a58d4-Main-8e4f2a",
+        "level": "B1",
+        "description": null,
+        "startDate": "2026-11-10",
+        "endDate": "2027-11-17",
+        "status": "ACTIVE",
+        "teacher": {
+          "id": 1580,
+          "fullName": "Selenium outsider degdcgjaea"
+        },
+        "memberCount": 2
+      },
+      "durationMs": 309,
+      "at": "2026-11-17T07:31:37.403Z"
+    },
+    {
+      "role": "admin",
+      "method": "GET",
+      "path": "/admin/users/1580",
+      "status": 200,
+      "response": {
+        "email": "sel17949006742526a58d4-outsider-d46dc69ae0@example.invalid",
+        "fullName": "Selenium outsider degdcgjaea",
+        "id": 1580,
+        "role": "TEACHER",
+        "status": "LOCKED"
+      },
+      "durationMs": 268,
+      "at": "2026-11-17T07:31:37.673Z"
+    },
+    {
+      "role": "admin",
+      "method": "PATCH",
+      "path": "/admin/users/1580/status",
+      "request": {
+        "status": "ACTIVE"
+      },
+      "status": 200,
+      "response": {
+        "message": "Đã mở khoá tài khoản."
+      },
+      "durationMs": 253,
+      "at": "2026-11-17T07:31:37.928Z"
+    },
+    {
+      "role": "admin",
+      "method": "PUT",
+      "path": "/classes/190",
+      "request": {
+        "teacherId": 1578
+      },
+      "status": 200,
+      "response": {
+        "message": "Cập nhật lớp học thành công."
+      },
+      "durationMs": 295,
+      "at": "2026-11-17T07:31:38.225Z"
+    }
+  ]
+}

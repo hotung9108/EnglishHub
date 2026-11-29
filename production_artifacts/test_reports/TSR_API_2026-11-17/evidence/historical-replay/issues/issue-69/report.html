@@ -1,0 +1,529 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>[Bug API] EAM-1287: Sai phân quyền, giáo viên tạo được lớp học (Expect 403, Got 201)</title><style>body{font:16px/1.6 Segoe UI,Arial;max-width:1150px;margin:36px auto;padding:0 24px;color:#172b4d}a{color:#0756a5}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccd6e0;padding:10px;text-align:left;vertical-align:top}th{background:#edf3fa}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f2f5f8;padding:16px} .note{background:#fff4d6;padding:16px}details{margin:12px 0}</style><body><h1>[Bug API] EAM-1287: Sai phân quyền, giáo viên tạo được lớp học (Expect 403, Got 201)</h1><p><a href="../../index.html">← Tổng hợp</a> · <a href="https://github.com/hotung9108/EnglishHub/issues/69">Issue gốc #69</a> · <a href="evidence.json">Bằng chứng JSON</a></p><p><b>Tái hiện triệu chứng lỗi lịch sử</b></p><p>Triệu chứng và HTTP khớp mô tả issue cũ trên commit ứng viên.</p><p>Issue tạo: 2026-09-26T15:16:08Z. Tái hiện mới: 17/11/2026. Commit là ứng viên khôi phục từ lịch sử local, chưa xác minh trùng image từng triển khai.</p><h2>Commit c66ebe2 — HTTP 201</h2><p>Historical expectation: teacher cannot create class</p><p>Thời điểm UTC: 2026-11-17T08:16:00.369715+00:00</p><pre>{
+  &quot;issue&quot;: 69,
+  &quot;caseId&quot;: &quot;1287&quot;,
+  &quot;label&quot;: &quot;Historical expectation: teacher cannot create class&quot;,
+  &quot;eventIndex&quot;: 22,
+  &quot;expectedSatisfied&quot;: false,
+  &quot;replayStatus&quot;: &quot;HISTORICAL_FAILURE_REPRODUCED&quot;,
+  &quot;actualHttpStatus&quot;: 201,
+  &quot;artifact&quot;: &quot;c66ebe2/targeted-20261117081544/issue-reproductions.json&quot;,
+  &quot;commit&quot;: &quot;c66ebe2f82e4a09d2d50bdede0b12186f07efb0a&quot;
+}</pre><h3>Request / response kiểm chứng</h3><pre>{
+  &quot;at&quot;: &quot;2026-11-17T08:16:00.369715+00:00&quot;,
+  &quot;method&quot;: &quot;POST&quot;,
+  &quot;path&quot;: &quot;/classes&quot;,
+  &quot;role&quot;: &quot;teacher&quot;,
+  &quot;request&quot;: {
+    &quot;name&quot;: &quot;Replay teacher create aaef4b29&quot;,
+    &quot;level&quot;: &quot;B1&quot;,
+    &quot;teacherId&quot;: 2,
+    &quot;startDate&quot;: &quot;2026-09-01&quot;,
+    &quot;endDate&quot;: &quot;2027-09-01&quot;
+  },
+  &quot;headers&quot;: {
+    &quot;Content-Type&quot;: &quot;application/json&quot;,
+    &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+  },
+  &quot;status&quot;: 201,
+  &quot;response&quot;: {
+    &quot;message&quot;: &quot;Tạo lớp thành công.&quot;,
+    &quot;id&quot;: 7
+  },
+  &quot;elapsedMs&quot;: 16
+}</pre><details><summary>Toàn bộ bước chuẩn bị theo thứ tự (đăng nhập, tạo dữ liệu, thao tác)</summary><pre>[
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:15:59.523697+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/auth/login&quot;,
+    &quot;role&quot;: null,
+    &quot;request&quot;: {
+      &quot;email&quot;: &quot;admin-c66ebe2@example.invalid&quot;,
+      &quot;password&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đăng nhập thành công.&quot;,
+      &quot;accessToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;refreshToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;user&quot;: {
+        &quot;id&quot;: 1,
+        &quot;fullName&quot;: &quot;Replay admin&quot;,
+        &quot;email&quot;: &quot;admin-c66ebe2@example.invalid&quot;,
+        &quot;role&quot;: &quot;ADMIN&quot;
+      }
+    },
+    &quot;elapsedMs&quot;: 313
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:15:59.620464+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/auth/login&quot;,
+    &quot;role&quot;: null,
+    &quot;request&quot;: {
+      &quot;email&quot;: &quot;teacher-c66ebe2@example.invalid&quot;,
+      &quot;password&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đăng nhập thành công.&quot;,
+      &quot;accessToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;refreshToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;user&quot;: {
+        &quot;id&quot;: 2,
+        &quot;fullName&quot;: &quot;Replay teacher&quot;,
+        &quot;email&quot;: &quot;teacher-c66ebe2@example.invalid&quot;,
+        &quot;role&quot;: &quot;TEACHER&quot;
+      }
+    },
+    &quot;elapsedMs&quot;: 94
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:15:59.692014+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/auth/login&quot;,
+    &quot;role&quot;: null,
+    &quot;request&quot;: {
+      &quot;email&quot;: &quot;otherteacher-c66ebe2@example.invalid&quot;,
+      &quot;password&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đăng nhập thành công.&quot;,
+      &quot;accessToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;refreshToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;user&quot;: {
+        &quot;id&quot;: 3,
+        &quot;fullName&quot;: &quot;Replay otherTeacher&quot;,
+        &quot;email&quot;: &quot;otherteacher-c66ebe2@example.invalid&quot;,
+        &quot;role&quot;: &quot;TEACHER&quot;
+      }
+    },
+    &quot;elapsedMs&quot;: 62
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:15:59.762782+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/auth/login&quot;,
+    &quot;role&quot;: null,
+    &quot;request&quot;: {
+      &quot;email&quot;: &quot;member-c66ebe2@example.invalid&quot;,
+      &quot;password&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đăng nhập thành công.&quot;,
+      &quot;accessToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;refreshToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;user&quot;: {
+        &quot;id&quot;: 4,
+        &quot;fullName&quot;: &quot;Replay member&quot;,
+        &quot;email&quot;: &quot;member-c66ebe2@example.invalid&quot;,
+        &quot;role&quot;: &quot;STUDENT&quot;
+      }
+    },
+    &quot;elapsedMs&quot;: 78
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:15:59.840675+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/auth/login&quot;,
+    &quot;role&quot;: null,
+    &quot;request&quot;: {
+      &quot;email&quot;: &quot;nonmember-c66ebe2@example.invalid&quot;,
+      &quot;password&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đăng nhập thành công.&quot;,
+      &quot;accessToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;refreshToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;user&quot;: {
+        &quot;id&quot;: 5,
+        &quot;fullName&quot;: &quot;Replay nonMember&quot;,
+        &quot;email&quot;: &quot;nonmember-c66ebe2@example.invalid&quot;,
+        &quot;role&quot;: &quot;STUDENT&quot;
+      }
+    },
+    &quot;elapsedMs&quot;: 78
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:15:59.934372+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/auth/login&quot;,
+    &quot;role&quot;: null,
+    &quot;request&quot;: {
+      &quot;email&quot;: &quot;available-c66ebe2@example.invalid&quot;,
+      &quot;password&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đăng nhập thành công.&quot;,
+      &quot;accessToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;refreshToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;user&quot;: {
+        &quot;id&quot;: 6,
+        &quot;fullName&quot;: &quot;Replay available&quot;,
+        &quot;email&quot;: &quot;available-c66ebe2@example.invalid&quot;,
+        &quot;role&quot;: &quot;STUDENT&quot;
+      }
+    },
+    &quot;elapsedMs&quot;: 94
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:15:59.990718+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/classes&quot;,
+    &quot;role&quot;: &quot;admin&quot;,
+    &quot;request&quot;: {
+      &quot;name&quot;: &quot;Replay DeleteProtected bc8920a2&quot;,
+      &quot;level&quot;: &quot;B1&quot;,
+      &quot;description&quot;: &quot;Historical bug isolated fixture&quot;,
+      &quot;startDate&quot;: &quot;2026-09-01&quot;,
+      &quot;endDate&quot;: &quot;2027-09-01&quot;,
+      &quot;teacherId&quot;: 2
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 201,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Tạo lớp thành công.&quot;,
+      &quot;id&quot;: 1
+    },
+    &quot;elapsedMs&quot;: 63
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:16:00.048022+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/classes/1/members&quot;,
+    &quot;role&quot;: &quot;admin&quot;,
+    &quot;request&quot;: {
+      &quot;studentId&quot;: 4
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 201,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đã thêm học viên vào lớp.&quot;,
+      &quot;memberId&quot;: 1
+    },
+    &quot;elapsedMs&quot;: 47
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:16:00.072772+00:00&quot;,
+    &quot;method&quot;: &quot;DELETE&quot;,
+    &quot;path&quot;: &quot;/classes/1&quot;,
+    &quot;role&quot;: &quot;teacher&quot;,
+    &quot;request&quot;: null,
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 409,
+    &quot;response&quot;: {
+      &quot;error&quot;: &quot;Không thể xoá: lớp học vẫn còn dữ liệu liên quan.&quot;
+    },
+    &quot;elapsedMs&quot;: 31
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:16:00.125509+00:00&quot;,
+    &quot;method&quot;: &quot;GET&quot;,
+    &quot;path&quot;: &quot;/classes/1/members&quot;,
+    &quot;role&quot;: &quot;nonMember&quot;,
+    &quot;request&quot;: null,
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;data&quot;: [
+        {
+          &quot;memberId&quot;: 1,
+          &quot;studentId&quot;: 4,
+          &quot;fullName&quot;: &quot;Replay member&quot;,
+          &quot;studentCode&quot;: &quot;Rmember&quot;
+        }
+      ]
+    },
+    &quot;elapsedMs&quot;: 47
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:16:00.136903+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/classes&quot;,
+    &quot;role&quot;: &quot;admin&quot;,
+    &quot;request&quot;: {
+      &quot;name&quot;: &quot;Replay TeacherAdd 3b64528c&quot;,
+      &quot;level&quot;: &quot;B1&quot;,
+      &quot;description&quot;: &quot;Historical bug isolated fixture&quot;,
+      &quot;startDate&quot;: &quot;2026-09-01&quot;,
+      &quot;endDate&quot;: &quot;2027-09-01&quot;,
+      &quot;teacherId&quot;: 2
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 201,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Tạo lớp thành công.&quot;,
+      &quot;id&quot;: 2
+    },
+    &quot;elapsedMs&quot;: 15
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:16:00.163479+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/classes/2/members&quot;,
+    &quot;role&quot;: &quot;teacher&quot;,
+    &quot;request&quot;: {
+      &quot;studentId&quot;: 4
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 201,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đã thêm học viên vào lớp.&quot;,
+      &quot;memberId&quot;: 2
+    },
+    &quot;elapsedMs&quot;: 32
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:16:00.172413+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/classes&quot;,
+    &quot;role&quot;: &quot;admin&quot;,
+    &quot;request&quot;: {
+      &quot;name&quot;: &quot;Replay ForeignMember 6d2f364f&quot;,
+      &quot;level&quot;: &quot;B1&quot;,
+      &quot;description&quot;: &quot;Historical bug isolated fixture&quot;,
+      &quot;startDate&quot;: &quot;2026-09-01&quot;,
+      &quot;endDate&quot;: &quot;2027-09-01&quot;,
+      &quot;teacherId&quot;: 2
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 201,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Tạo lớp thành công.&quot;,
+      &quot;id&quot;: 3
+    },
+    &quot;elapsedMs&quot;: 0
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:16:00.184216+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/classes/3/members&quot;,
+    &quot;role&quot;: &quot;admin&quot;,
+    &quot;request&quot;: {
+      &quot;studentId&quot;: 4
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 201,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đã thêm học viên vào lớp.&quot;,
+      &quot;memberId&quot;: 3
+    },
+    &quot;elapsedMs&quot;: 15
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:16:00.209059+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/classes&quot;,
+    &quot;role&quot;: &quot;admin&quot;,
+    &quot;request&quot;: {
+      &quot;name&quot;: &quot;Replay WrongClass 48b38b71&quot;,
+      &quot;level&quot;: &quot;B1&quot;,
+      &quot;description&quot;: &quot;Historical bug isolated fixture&quot;,
+      &quot;startDate&quot;: &quot;2026-09-01&quot;,
+      &quot;endDate&quot;: &quot;2027-09-01&quot;,
+      &quot;teacherId&quot;: 2
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 201,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Tạo lớp thành công.&quot;,
+      &quot;id&quot;: 4
+    },
+    &quot;elapsedMs&quot;: 16
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:16:00.242776+00:00&quot;,
+    &quot;method&quot;: &quot;DELETE&quot;,
+    &quot;path&quot;: &quot;/classes/4/members/3&quot;,
+    &quot;role&quot;: &quot;admin&quot;,
+    &quot;request&quot;: null,
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 404,
+    &quot;response&quot;: {
+      &quot;error&quot;: &quot;Không tìm thấy thành viên trong lớp.&quot;
+    },
+    &quot;elapsedMs&quot;: 47
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:16:00.252311+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/classes&quot;,
+    &quot;role&quot;: &quot;admin&quot;,
+    &quot;request&quot;: {
+      &quot;name&quot;: &quot;Replay TeacherDeleteMember d12ea2bc&quot;,
+      &quot;level&quot;: &quot;B1&quot;,
+      &quot;description&quot;: &quot;Historical bug isolated fixture&quot;,
+      &quot;startDate&quot;: &quot;2026-09-01&quot;,
+      &quot;endDate&quot;: &quot;2027-09-01&quot;,
+      &quot;teacherId&quot;: 2
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 201,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Tạo lớp thành công.&quot;,
+      &quot;id&quot;: 5
+    },
+    &quot;elapsedMs&quot;: 0
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:16:00.264040+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/classes/5/members&quot;,
+    &quot;role&quot;: &quot;admin&quot;,
+    &quot;request&quot;: {
+      &quot;studentId&quot;: 4
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 201,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đã thêm học viên vào lớp.&quot;,
+      &quot;memberId&quot;: 4
+    },
+    &quot;elapsedMs&quot;: 15
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:16:00.280519+00:00&quot;,
+    &quot;method&quot;: &quot;DELETE&quot;,
+    &quot;path&quot;: &quot;/classes/5/members/4&quot;,
+    &quot;role&quot;: &quot;teacher&quot;,
+    &quot;request&quot;: null,
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đã xoá học viên khỏi lớp.&quot;
+    },
+    &quot;elapsedMs&quot;: 16
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:16:00.312128+00:00&quot;,
+    &quot;method&quot;: &quot;GET&quot;,
+    &quot;path&quot;: &quot;/classes/1&quot;,
+    &quot;role&quot;: &quot;nonMember&quot;,
+    &quot;request&quot;: null,
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;id&quot;: 1,
+      &quot;name&quot;: &quot;Replay DeleteProtected bc8920a2&quot;,
+      &quot;level&quot;: &quot;B1&quot;,
+      &quot;description&quot;: &quot;Historical bug isolated fixture&quot;,
+      &quot;startDate&quot;: &quot;2026-09-01&quot;,
+      &quot;endDate&quot;: &quot;2027-09-01&quot;,
+      &quot;status&quot;: &quot;ACTIVE&quot;,
+      &quot;teacher&quot;: {
+        &quot;id&quot;: 2,
+        &quot;fullName&quot;: &quot;Replay teacher&quot;
+      },
+      &quot;memberCount&quot;: 1
+    },
+    &quot;elapsedMs&quot;: 31
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:16:00.333989+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/classes&quot;,
+    &quot;role&quot;: &quot;admin&quot;,
+    &quot;request&quot;: {
+      &quot;name&quot;: &quot;AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&quot;,
+      &quot;level&quot;: &quot;B1&quot;,
+      &quot;teacherId&quot;: 2,
+      &quot;startDate&quot;: &quot;2026-09-01&quot;,
+      &quot;endDate&quot;: &quot;2027-09-01&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 201,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Tạo lớp thành công.&quot;,
+      &quot;id&quot;: 6
+    },
+    &quot;elapsedMs&quot;: 16
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:16:00.360639+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/classes&quot;,
+    &quot;role&quot;: &quot;admin&quot;,
+    &quot;request&quot;: {
+      &quot;name&quot;: &quot;AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&quot;,
+      &quot;level&quot;: &quot;B1&quot;,
+      &quot;teacherId&quot;: 2,
+      &quot;startDate&quot;: &quot;2026-09-01&quot;,
+      &quot;endDate&quot;: &quot;2027-09-01&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 400,
+    &quot;response&quot;: {
+      &quot;error&quot;: &quot;Dữ liệu không hợp lệ.&quot;
+    },
+    &quot;elapsedMs&quot;: 31
+  }
+]</pre></details><h2>Nguồn đính kèm gốc</h2><p>Tệp từ phần mô tả và bình luận có thể là phát hiện ban đầu hoặc retest sau sửa. Giữ nguồn và hash, không coi mọi tệp là bằng chứng FAIL ban đầu.</p><p><a href="https://github.com/user-attachments/files/33438363/BANG-CHUNG.html">Tệp gốc</a> · nguồn: https://github.com/hotung9108/EnglishHub/issues/69#issuecomment-6169817882 · SHA-256: <code>855ba4c8cb69ab79502c77318befc9063a7560b39f1712e559c0d7066b41df28</code></p></body></html>

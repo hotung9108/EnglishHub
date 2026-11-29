@@ -1,0 +1,285 @@
+{
+  "controls": [
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Thử lại",
+      "title": ""
+    }
+  ],
+  "fields": [],
+  "network": [
+    {
+      "at": "2026-11-16T13:20:31.027Z",
+      "durationMs": 67,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel179483509561254d3c6-student-423a8889d3@example.invalid",
+        "fullName": "Selenium student ecdaiiijdd",
+        "id": 1256,
+        "role": "STUDENT",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:20:31.472Z",
+      "durationMs": 138,
+      "method": "GET",
+      "path": "/api/v1/reports/students/1256/progress",
+      "query": "",
+      "response": {
+        "error": "Bạn không có quyền thực hiện thao tác này."
+      },
+      "status": 403
+    },
+    {
+      "at": "2026-11-16T13:20:31.513Z",
+      "durationMs": 179,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "id": 153,
+            "name": "SEL179483509561254d3c6-Main-527a20",
+            "status": "ACTIVE",
+            "teacherId": 1255
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:20:31.856Z",
+      "durationMs": 344,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?studentId=1256&page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "assignmentId": 486,
+            "attemptNumber": 1,
+            "id": 334,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 10,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                },
+                "id": 367,
+                "moduleId": 514,
+                "skill": "READING",
+                "status": "GRADED",
+                "taskType": "QUIZ"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 1256,
+            "submittedAt": "2026-11-16T13:20:30.789395Z"
+          },
+          {
+            "assignmentId": 485,
+            "attemptNumber": 1,
+            "id": 333,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 5,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                },
+                "id": 366,
+                "moduleId": 513,
+                "skill": "WRITING",
+                "status": "SUBMITTED",
+                "taskType": "ESSAY"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 1256,
+            "submittedAt": "2026-11-16T13:20:01.504975Z"
+          },
+          {
+            "assignmentId": 484,
+            "attemptNumber": 2,
+            "id": 332,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 10,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                },
+                "id": 365,
+                "moduleId": 512,
+                "skill": "READING",
+                "status": "GRADED",
+                "taskType": "QUIZ"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 1256,
+            "submittedAt": "2026-11-16T13:19:51.034267Z"
+          },
+          {
+            "assignmentId": 484,
+            "attemptNumber": 1,
+            "id": 331,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 10,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                },
+                "id": 364,
+                "moduleId": 512,
+                "skill": "READING",
+                "status": "GRADED",
+                "taskType": "QUIZ"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 1256,
+            "submittedAt": "2026-11-16T13:19:49.656433Z"
+          },
+          {
+            "assignmentId": 483,
+            "attemptNumber": 1,
+            "id": 330,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 10,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                },
+                "id": 363,
+                "moduleId": 511,
+                "skill": "LISTENING",
+                "status": "GRADED",
+                "taskType": "QUIZ"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 1256,
+            "submittedAt": "2026-11-16T13:19:46.153639Z"
+          },
+          {
+            "assignmentId": 482,
+            "attemptNumber": 1,
+            "id": 329,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 2.5,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                },
+                "id": 362,
+                "moduleId": 510,
+                "skill": "READING",
+                "status": "GRADED",
+                "taskType": "QUIZ"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 1256,
+            "submittedAt": "2026-11-16T13:19:33.973866Z"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 6
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:20:31.888Z",
+      "durationMs": 376,
+      "method": "GET",
+      "path": "/api/v1/classes/153/assignments",
+      "query": "?page=1&limit=50&status=PUBLISHED",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-11-23T13:20:26.123Z",
+            "id": 486,
+            "skills": [
+              "READING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL179483509561254d3c6-READING-12f55941df"
+          },
+          {
+            "closeAt": "2026-11-23T13:19:56.793Z",
+            "id": 485,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL179483509561254d3c6-WRITING-eef3041a12"
+          },
+          {
+            "closeAt": "2026-11-23T13:19:45.082Z",
+            "id": 484,
+            "skills": [
+              "READING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL179483509561254d3c6-READING-bc3d9bcb0b"
+          },
+          {
+            "closeAt": "2026-11-23T13:19:32.325Z",
+            "id": 483,
+            "skills": [
+              "LISTENING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL179483509561254d3c6-LISTENING-22cfa370ba"
+          },
+          {
+            "closeAt": "2026-11-23T13:19:20.417Z",
+            "id": 482,
+            "skills": [
+              "READING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL179483509561254d3c6-READING-880741a5c6"
+          },
+          {
+            "closeAt": "2026-11-23T13:19:10.753Z",
+            "id": 480,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL179483509561254d3c6-WRITING-8ccc0d6cac"
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 6
+        }
+      },
+      "status": 200
+    }
+  ],
+  "text": "EnglishHub\nHọc viên\nTỔNG QUAN\nTổng quan\nHỌC TẬP\nLớp học của tôi\nDanh sách bài tập\n1\nKẾT QUẢ & TIẾN ĐỘ\nTrạng thái & Bảng điểm\nXem bài chữa & Feedback\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSE\nSelenium student ecdaiiijdd\nHọc viên\nPhân tích tiến độ học tập\nBạn không có quyền thực hiện thao tác này.\nThử lại\nĐiểm trung bình tích lũy\n—\nSố bài tập đã chấm\n0\nĐiểm trung bình theo kỹ năng\nListening (Nghe)\nĐiểm trung bình\nChưa có điểm\nReading (Đọc)\nĐiểm trung bình\nChưa có điểm\nWriting (Viết)\nĐiểm trung bình\nChưa có điểm\nSpeaking (Nói)\nĐiểm trung bình\nChưa có điểm\nLịch sử điểm số theo bài tập\nChưa có bài tập nào được chấm điểm.",
+  "url": "https://staging.hotung9108.me/student/analytics"
+}

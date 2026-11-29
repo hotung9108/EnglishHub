@@ -1,0 +1,187 @@
+{
+  "id": "profile-name-boundaries",
+  "bugs": [
+    "BUG-03"
+  ],
+  "startedAt": "2026-11-16T13:16:20.812Z",
+  "steps": [
+    "Admin tạo học viên fixture riêng.",
+    "PUT họ tên lần lượt dài1,2,50,51 ký tự và GET đọc lại.",
+    "Đối chiếu quy tắc2–50 ký tự đã chốt; không suy từ API thành validationUI."
+  ],
+  "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-manual\\profile-name-boundaries",
+  "status": "NOT_REPRODUCED",
+  "actual": {
+    "userId": 1184,
+    "rows": [
+      {
+        "inputLength": 1,
+        "status": 400,
+        "savedLength": 32,
+        "error": {
+          "error": "Họ và tên phải có ít nhất 2 ký tự."
+        }
+      },
+      {
+        "inputLength": 2,
+        "status": 200,
+        "savedLength": 2
+      },
+      {
+        "inputLength": 50,
+        "status": 200,
+        "savedLength": 50
+      },
+      {
+        "inputLength": 51,
+        "status": 400,
+        "savedLength": 50,
+        "error": {
+          "error": "Họ và tên không được vượt quá 50 ký tự."
+        }
+      }
+    ]
+  },
+  "conclusion": "Đã kiểm biên tên trực tiếp vớiAPI theo giới hạn2–50; ghi kết quả riêng với việc thiếu nút sửaUI.",
+  "url": "https://staging.hotung9108.me/admin/classes/150",
+  "apiEvents": [
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium NameBoundary ccjfihdbef",
+        "email": "sel17948349003523fbb03-nameboundary-c29587d14f@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1184,
+          "email": "sel17948349003523fbb03-nameboundary-c29587d14f@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 496,
+      "at": "2026-11-16T13:16:21.311Z"
+    },
+    {
+      "role": "admin",
+      "method": "PUT",
+      "path": "/admin/users/1184",
+      "request": {
+        "fullName": "A"
+      },
+      "status": 400,
+      "response": {
+        "error": "Họ và tên phải có ít nhất 2 ký tự."
+      },
+      "durationMs": 218,
+      "at": "2026-11-16T13:16:21.531Z"
+    },
+    {
+      "role": "admin",
+      "method": "GET",
+      "path": "/admin/users/1184",
+      "status": 200,
+      "response": {
+        "email": "sel17948349003523fbb03-nameboundary-c29587d14f@example.invalid",
+        "fullName": "Selenium NameBoundary ccjfihdbef",
+        "id": 1184,
+        "role": "STUDENT",
+        "status": "ACTIVE"
+      },
+      "durationMs": 287,
+      "at": "2026-11-16T13:16:21.819Z"
+    },
+    {
+      "role": "admin",
+      "method": "PUT",
+      "path": "/admin/users/1184",
+      "request": {
+        "fullName": "An"
+      },
+      "status": 200,
+      "response": {
+        "message": "Cập nhật người dùng thành công."
+      },
+      "durationMs": 341,
+      "at": "2026-11-16T13:16:22.162Z"
+    },
+    {
+      "role": "admin",
+      "method": "GET",
+      "path": "/admin/users/1184",
+      "status": 200,
+      "response": {
+        "email": "sel17948349003523fbb03-nameboundary-c29587d14f@example.invalid",
+        "fullName": "An",
+        "id": 1184,
+        "role": "STUDENT",
+        "status": "ACTIVE"
+      },
+      "durationMs": 259,
+      "at": "2026-11-16T13:16:22.422Z"
+    },
+    {
+      "role": "admin",
+      "method": "PUT",
+      "path": "/admin/users/1184",
+      "request": {
+        "fullName": "Annnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn"
+      },
+      "status": 200,
+      "response": {
+        "message": "Cập nhật người dùng thành công."
+      },
+      "durationMs": 268,
+      "at": "2026-11-16T13:16:22.692Z"
+    },
+    {
+      "role": "admin",
+      "method": "GET",
+      "path": "/admin/users/1184",
+      "status": 200,
+      "response": {
+        "email": "sel17948349003523fbb03-nameboundary-c29587d14f@example.invalid",
+        "fullName": "Annnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+        "id": 1184,
+        "role": "STUDENT",
+        "status": "ACTIVE"
+      },
+      "durationMs": 227,
+      "at": "2026-11-16T13:16:22.920Z"
+    },
+    {
+      "role": "admin",
+      "method": "PUT",
+      "path": "/admin/users/1184",
+      "request": {
+        "fullName": "Annnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn"
+      },
+      "status": 400,
+      "response": {
+        "error": "Họ và tên không được vượt quá 50 ký tự."
+      },
+      "durationMs": 311,
+      "at": "2026-11-16T13:16:23.233Z"
+    },
+    {
+      "role": "admin",
+      "method": "GET",
+      "path": "/admin/users/1184",
+      "status": 200,
+      "response": {
+        "email": "sel17948349003523fbb03-nameboundary-c29587d14f@example.invalid",
+        "fullName": "Annnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+        "id": 1184,
+        "role": "STUDENT",
+        "status": "ACTIVE"
+      },
+      "durationMs": 329,
+      "at": "2026-11-16T13:16:23.563Z"
+    }
+  ]
+}

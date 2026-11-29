@@ -1,0 +1,68 @@
+{
+  "id": "teacher-specialization",
+  "bugs": [
+    "BUG-02"
+  ],
+  "startedAt": "2026-11-16T13:15:22.055Z",
+  "steps": [
+    "Admin đặt specialization khác TESOL/IELTS cho giáo viên fixture qua API.",
+    "Mở danh sách Giáo viên, tìm đúng email fixture, đối chiếu chuyên môn hiển thị với API.",
+    "Mở hồ sơ cá nhân của Giáo viên, xem trường chuyên môn có sửa được không."
+  ],
+  "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-manual\\teacher-specialization",
+  "status": "REPRODUCED",
+  "url": "https://staging.hotung9108.me/teacher/profile",
+  "actual": {
+    "teacherId": 1170,
+    "api": {
+      "email": "sel17948349003523fbb03-teacher-daec308159@example.invalid",
+      "fullName": "Selenium teacher daecdaibfj",
+      "id": 1170,
+      "role": "TEACHER",
+      "specialization": "Business English SEL17948349003523fbb03",
+      "status": "ACTIVE"
+    },
+    "uiContainsActualSpecialization": false,
+    "uiContainsTesol": true,
+    "uiContainsIelts": false,
+    "profileFields": [
+      {
+        "disabled": false,
+        "readOnly": true
+      }
+    ]
+  },
+  "conclusion": "Danh sách không hiển thị chuyên môn fixture; kiểm ảnh/badge TESOL/IELTS. Quyền GV tự sửa là yêu cầu riêng.",
+  "apiEvents": [
+    {
+      "role": "admin",
+      "method": "PUT",
+      "path": "/admin/users/1170",
+      "request": {
+        "specialization": "Business English SEL17948349003523fbb03"
+      },
+      "status": 200,
+      "response": {
+        "message": "Cập nhật người dùng thành công."
+      },
+      "durationMs": 329,
+      "at": "2026-11-16T13:15:22.385Z"
+    },
+    {
+      "role": "admin",
+      "method": "GET",
+      "path": "/admin/users/1170",
+      "status": 200,
+      "response": {
+        "email": "sel17948349003523fbb03-teacher-daec308159@example.invalid",
+        "fullName": "Selenium teacher daecdaibfj",
+        "id": 1170,
+        "role": "TEACHER",
+        "specialization": "Business English SEL17948349003523fbb03",
+        "status": "ACTIVE"
+      },
+      "durationMs": 277,
+      "at": "2026-11-16T13:15:22.663Z"
+    }
+  ]
+}

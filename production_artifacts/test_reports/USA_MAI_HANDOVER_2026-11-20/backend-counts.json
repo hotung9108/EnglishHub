@@ -1,0 +1,114 @@
+{
+  "suites": 98,
+  "tests": 1882,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 26,
+  "skippedCases": [
+    {
+      "class": "com.english_hub.core.modules.module.integration.ModuleApiIntegrationTest",
+      "name": "confirmWithoutDirectUploadMarksFailedAndGuardsMatchUploadUrlStep()"
+    },
+    {
+      "class": "com.english_hub.core.modules.module.integration.ModuleApiIntegrationTest",
+      "name": "audioStreamReturnsNotFoundForMissingAudioOrObject()"
+    },
+    {
+      "class": "com.english_hub.core.modules.module.integration.ModuleApiIntegrationTest",
+      "name": "reuploadAndModuleDeletionCleanUpStoredAudioObjects()"
+    },
+    {
+      "class": "com.english_hub.core.modules.module.integration.ModuleApiIntegrationTest",
+      "name": "listeningAudioPresignedUploadConfirmAndStreamRoundTrip()"
+    },
+    {
+      "class": "com.english_hub.core.modules.submission.infrastructure.storage.MinioAudioStorageIntegrationTest",
+      "name": "[OPS-43] Speaking & Listening audio upload persists across MinIO container restart with matching SHA-256 checksums"
+    },
+    {
+      "class": "com.english_hub.core.modules.submission.infrastructure.storage.S3StorageServiceIntegrationTest",
+      "name": "objectExists_returnsFalse_forMissingKey()"
+    },
+    {
+      "class": "com.english_hub.core.modules.submission.infrastructure.storage.S3StorageServiceIntegrationTest",
+      "name": "presignedPutUrl_hasExpectedShape_andAllowsDirectUpload()"
+    },
+    {
+      "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+      "name": "submitsDocxEssayWithUiPayload()"
+    },
+    {
+      "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+      "name": "submitModule_marksEssayAnswerUploadingWhenNothingUploaded()"
+    },
+    {
+      "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+      "name": "submitModule_marksEssayAnswerReadyWhenTextPlainDocumentUploaded()"
+    },
+    {
+      "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+      "name": "documentUploadUrl_pointsToEssayModuleAndAllowsDirectUpload()"
+    },
+    {
+      "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+      "name": "submitsDocxEssayWithEmptyBody()"
+    },
+    {
+      "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+      "name": "audioUploadUrl_isRejectedWhenModuleAlreadySubmitted()"
+    },
+    {
+      "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+      "name": "documentUploadUrl_isRejectedForANonWritingModule()"
+    },
+    {
+      "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+      "name": "submitModule_isRejectedWhenTheSubmissionIsAlreadySubmitted()"
+    },
+    {
+      "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+      "name": "audioUploadUrl_pointsToSpeakingModuleAndAllowsDirectUpload()"
+    },
+    {
+      "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+      "name": "submitModule_allowsRecordingAnswerWhenNoAudioUploaded()"
+    },
+    {
+      "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+      "name": "documentUploadUrl_isRejectedWhenTheSubmissionIsAlreadySubmitted()"
+    },
+    {
+      "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+      "name": "submittedEssayAnswerExposesDocumentMetadataInModuleDetail()"
+    },
+    {
+      "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+      "name": "documentUploadUrl_isRejectedForUnsupportedMimeType()"
+    },
+    {
+      "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+      "name": "uploadUrlEndpoints_areRejectedForForeignStudentTeacherAndUnknownIds()"
+    },
+    {
+      "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+      "name": "audioUploadUrl_isRejectedForUnsupportedMimeType()"
+    },
+    {
+      "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+      "name": "audioUploadUrl_isRejectedWhenTheSubmissionIsAlreadySubmitted()"
+    },
+    {
+      "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+      "name": "submitModule_marksRecordingAnswerReadyWhenAudioUploaded()"
+    },
+    {
+      "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+      "name": "audioUploadUrl_isRejectedForANonSpeakingModule()"
+    },
+    {
+      "class": "com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest",
+      "name": "submitModule_marksEssayAnswerReadyWhenDocumentUploaded()"
+    }
+  ],
+  "passed": 1856
+}

@@ -1,0 +1,1405 @@
+{
+  "generatedAt": "2026-11-19T17:09:48.215Z",
+  "schemaVersion": 1,
+  "plannedOn": "2026-11-18",
+  "timezone": "Asia/Saigon",
+  "campaignStatus": "AWAITING_TRIAGE",
+  "backgroundWorkerConfigured": false,
+  "currentUC": "UC006",
+  "baselineTotalCases": 288,
+  "baselineLastFullRun": "2026-11-17",
+  "qaseActiveRunLimitUnresolved": true,
+  "items": [
+    {
+      "uc": "UC001",
+      "title": "Đăng nhập",
+      "navigation": "cases/01-auth-profile/uc001/README.md",
+      "baselineCaseCount": 30,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC001.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "currentCaseCount": 35,
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC001.md"
+      ],
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "addedCaseIds": [
+        "LOGIN_026_ADMIN",
+        "LOGIN_026_TEACHER",
+        "LOGIN_026_STUDENT",
+        "LOGIN_028_LOCKED_TEACHER",
+        "LOGIN_028_LOCKED_ADMIN"
+      ],
+      "pendingExecution": false,
+      "latestRun": "reports/uc-review/2026-11-18/UC001/2026-11-19T16-57-23-078Z",
+      "latestCounts": {
+        "PASSED": 29,
+        "FAILED": 3,
+        "BLOCKED": 3,
+        "SKIPPED": 0
+      },
+      "latestRunProcedureSha256": "a677880f67f76f41650aec945f1bf6d6126736b0b27e210bcd1bb60d9009a129",
+      "latestRunRequiresCurrentBaselineRevalidation": true,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "caseIds": [
+        "LOGIN_001",
+        "LOGIN_002",
+        "LOGIN_003",
+        "LOGIN_004",
+        "LOGIN_005",
+        "LOGIN_006",
+        "LOGIN_007",
+        "LOGIN_008",
+        "LOGIN_009",
+        "LOGIN_010_LEADING",
+        "LOGIN_010_TRAILING",
+        "LOGIN_010_BOTH",
+        "LOGIN_011",
+        "LOGIN_012",
+        "LOGIN_013",
+        "LOGIN_014",
+        "LOGIN_015",
+        "LOGIN_016",
+        "LOGIN_017",
+        "LOGIN_018",
+        "LOGIN_019",
+        "LOGIN_020_EMAIL",
+        "LOGIN_020_PASSWORD",
+        "LOGIN_021_ADMIN",
+        "LOGIN_021_TEACHER",
+        "LOGIN_021_STUDENT",
+        "LOGIN_022",
+        "LOGIN_023",
+        "LOGIN_024",
+        "LOGIN_025",
+        "LOGIN_026_ADMIN",
+        "LOGIN_026_TEACHER",
+        "LOGIN_026_STUDENT",
+        "LOGIN_028_LOCKED_TEACHER",
+        "LOGIN_028_LOCKED_ADMIN"
+      ]
+    },
+    {
+      "uc": "UC002",
+      "title": "Đăng xuất",
+      "navigation": "cases/01-auth-profile/uc002/README.md",
+      "baselineCaseCount": 5,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC002.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "currentCaseCount": 10,
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC002.md"
+      ],
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "addedCaseIds": [
+        "LOGOUT_006_TEACHER",
+        "LOGOUT_006_STUDENT",
+        "LOGOUT_007_ADMIN",
+        "LOGOUT_007_TEACHER",
+        "LOGOUT_007_STUDENT"
+      ],
+      "pendingExecution": false,
+      "latestRun": "reports/uc-review/2026-11-18/UC002/2026-11-19T16-57-23-078Z",
+      "latestCounts": {
+        "PASSED": 6,
+        "FAILED": 3,
+        "BLOCKED": 1,
+        "SKIPPED": 0
+      },
+      "latestRunProcedureSha256": "561bc4ee54318586b80d3fb3af2d1c4ec52286209af3eafb804c03dea4982c7c",
+      "latestRunRequiresCurrentBaselineRevalidation": true,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "caseIds": [
+        "LOGOUT_001",
+        "LOGOUT_002",
+        "LOGOUT_003",
+        "LOGOUT_004",
+        "LOGOUT_005",
+        "LOGOUT_006_TEACHER",
+        "LOGOUT_006_STUDENT",
+        "LOGOUT_007_ADMIN",
+        "LOGOUT_007_TEACHER",
+        "LOGOUT_007_STUDENT"
+      ]
+    },
+    {
+      "uc": "UC003",
+      "title": "Quản lý tài khoản cá nhân",
+      "navigation": "cases/01-auth-profile/uc003/README.md",
+      "baselineCaseCount": 16,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC003.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 23,
+      "addedCaseIds": [
+        "PROF_013_MIN_BELOW",
+        "PROF_013_MIN_AT",
+        "PROF_013_MIN_ABOVE",
+        "PROF_014_NO_UPPERCASE",
+        "PROF_014_NO_DIGIT",
+        "PROF_015_TEACHER",
+        "PROF_015_STUDENT"
+      ],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC003.md"
+      ],
+      "pendingExecution": false,
+      "latestRun": "reports/uc-review/2026-11-18/UC003/2026-11-19T16-57-23-078Z",
+      "latestCounts": {
+        "PASSED": 21,
+        "FAILED": 1,
+        "BLOCKED": 1,
+        "SKIPPED": 0
+      },
+      "latestRunProcedureSha256": "9e3e10647546b42d2550f4fcbbb7d857c837f81ac7eaf07081ebf839d555747a",
+      "latestRunRequiresCurrentBaselineRevalidation": true,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "caseIds": [
+        "PROF_001_NAME",
+        "PROF_001_EMAIL",
+        "PROF_001_PHONE",
+        "PROF_002",
+        "PROF_003",
+        "PROF_004_BELOW",
+        "PROF_004_AT",
+        "PROF_004_ABOVE",
+        "PROF_005",
+        "PROF_006",
+        "PROF_007",
+        "PROF_008",
+        "PROF_009",
+        "PROF_010",
+        "PROF_011",
+        "PROF_012",
+        "PROF_013_MIN_BELOW",
+        "PROF_013_MIN_AT",
+        "PROF_013_MIN_ABOVE",
+        "PROF_014_NO_UPPERCASE",
+        "PROF_014_NO_DIGIT",
+        "PROF_015_TEACHER",
+        "PROF_015_STUDENT"
+      ]
+    },
+    {
+      "uc": "UC004",
+      "title": "Quản lý tài khoản người dùng",
+      "navigation": "cases/02-users-permissions/uc004/README.md",
+      "baselineCaseCount": 19,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC004.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 23,
+      "addedCaseIds": [
+        "USER_014_TEACHER",
+        "USER_014_ADMIN",
+        "USER_015_CANCEL_LOCK",
+        "USER_015_CANCEL_UNLOCK"
+      ],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC004.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC004/2026-11-19T16-57-23-078Z",
+      "latestCounts": {
+        "PASSED": 23,
+        "FAILED": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "USER_001",
+        "USER_002",
+        "USER_003",
+        "USER_004_STUDENT",
+        "USER_004_TEACHER",
+        "USER_004_ADMIN",
+        "USER_005",
+        "USER_006",
+        "USER_007_NAME",
+        "USER_007_EMAIL",
+        "USER_007_ROLE",
+        "USER_008",
+        "USER_009",
+        "USER_010_CREATE",
+        "USER_010_EDIT",
+        "USER_011",
+        "USER_012",
+        "USER_013_PAGE",
+        "USER_013_SIZE",
+        "USER_014_TEACHER",
+        "USER_014_ADMIN",
+        "USER_015_CANCEL_LOCK",
+        "USER_015_CANCEL_UNLOCK"
+      ]
+    },
+    {
+      "uc": "UC005",
+      "title": "Phân quyền người dùng",
+      "navigation": "cases/02-users-permissions/uc005/README.md",
+      "baselineCaseCount": 7,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC005.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 14,
+      "addedCaseIds": [
+        "RBAC_007_STUDENT_ADMIN",
+        "RBAC_007_TEACHER_STUDENT",
+        "RBAC_007_TEACHER_ADMIN",
+        "RBAC_007_ADMIN_TEACHER",
+        "RBAC_007_ADMIN_STUDENT",
+        "RBAC_008_TEACHER",
+        "RBAC_008_STUDENT"
+      ],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC005.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC005/2026-11-19T16-57-23-078Z",
+      "latestCounts": {
+        "PASSED": 7,
+        "FAILED": 3,
+        "BLOCKED": 4,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "RBAC_001",
+        "RBAC_002",
+        "RBAC_003",
+        "RBAC_004",
+        "RBAC_005",
+        "RBAC_006_MISSING",
+        "RBAC_006_INVALID",
+        "RBAC_007_STUDENT_ADMIN",
+        "RBAC_007_TEACHER_STUDENT",
+        "RBAC_007_TEACHER_ADMIN",
+        "RBAC_007_ADMIN_TEACHER",
+        "RBAC_007_ADMIN_STUDENT",
+        "RBAC_008_TEACHER",
+        "RBAC_008_STUDENT"
+      ]
+    },
+    {
+      "uc": "UC006",
+      "title": "Quản lý giáo viên",
+      "navigation": "cases/02-users-permissions/uc006/README.md",
+      "baselineCaseCount": 7,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC006.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 9,
+      "addedCaseIds": [
+        "TCHR_005",
+        "TCHR_006"
+      ],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC006.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "POST /auth/login: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare",
+      "latestRun": "reports/uc-review/2026-11-18/UC006/2026-11-19T16-57-23-078Z",
+      "latestCounts": {
+        "PASSED": 0,
+        "FAILED": 0,
+        "BLOCKED": 9,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "TCHR_001",
+        "TCHR_002",
+        "TCHR_003_NAME",
+        "TCHR_003_EMAIL",
+        "TCHR_003_DUPLICATE",
+        "TCHR_004_LOCK",
+        "TCHR_004_UNLOCK",
+        "TCHR_005",
+        "TCHR_006"
+      ]
+    },
+    {
+      "uc": "UC007",
+      "title": "Quản lý học viên",
+      "navigation": "cases/02-users-permissions/uc007/README.md",
+      "baselineCaseCount": 4,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC007.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 7,
+      "addedCaseIds": [
+        "STDT_005_NAME",
+        "STDT_005_EMAIL",
+        "STDT_005_INVALID_EMAIL"
+      ],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC007.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC007/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 5,
+        "FAILED": 2,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "STDT_001",
+        "STDT_002",
+        "STDT_003",
+        "STDT_004",
+        "STDT_005_NAME",
+        "STDT_005_EMAIL",
+        "STDT_005_INVALID_EMAIL"
+      ]
+    },
+    {
+      "uc": "UC008",
+      "title": "Quản lý lớp học",
+      "navigation": "cases/03-classes-members/uc008/README.md",
+      "baselineCaseCount": 9,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC008.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 9,
+      "addedCaseIds": [],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC008.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC008/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 6,
+        "FAILED": 2,
+        "BLOCKED": 1,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "CLS_001",
+        "CLS_002",
+        "CLS_003",
+        "CLS_004",
+        "CLS_005",
+        "CLS_006",
+        "CLS_007_CLOSE",
+        "CLS_007_REOPEN",
+        "CLS_008"
+      ]
+    },
+    {
+      "uc": "UC009",
+      "title": "Quản lý thành viên lớp học",
+      "navigation": "cases/03-classes-members/uc009/README.md",
+      "baselineCaseCount": 8,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC009.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 8,
+      "addedCaseIds": [],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC009.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC009/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 5,
+        "FAILED": 0,
+        "BLOCKED": 3,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "MEM_001",
+        "MEM_002",
+        "MEM_003_CANCEL",
+        "MEM_003_CONFIRM",
+        "MEM_004_BELOW",
+        "MEM_004_AT",
+        "MEM_004_ABOVE",
+        "MEM_005"
+      ]
+    },
+    {
+      "uc": "UC010",
+      "title": "Xem danh sách lớp học",
+      "navigation": "cases/03-classes-members/uc010/README.md",
+      "baselineCaseCount": 3,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC010.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 6,
+      "addedCaseIds": [
+        "CLV_004_EMPTY_TEACHER",
+        "CLV_005_STUDENT",
+        "CLV_005_TEACHER"
+      ],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC010.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC010/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 5,
+        "FAILED": 1,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "CLV_001",
+        "CLV_002",
+        "CLV_003",
+        "CLV_004_EMPTY_TEACHER",
+        "CLV_005_STUDENT",
+        "CLV_005_TEACHER"
+      ]
+    },
+    {
+      "uc": "UC011",
+      "title": "Quản lý bài tập",
+      "navigation": "cases/04-assignments/uc011/README.md",
+      "baselineCaseCount": 8,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC011.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 8,
+      "addedCaseIds": [],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC011.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC011/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 5,
+        "FAILED": 3,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "ASG_001_WRITING",
+        "ASG_001_SPEAKING",
+        "ASG_001_READING",
+        "ASG_001_LISTENING",
+        "ASG_002",
+        "ASG_003_CANCEL",
+        "ASG_003_CONFIRM",
+        "ASG_022"
+      ]
+    },
+    {
+      "uc": "UC012",
+      "title": "Tạo bài tập",
+      "navigation": "cases/04-assignments/uc012/README.md",
+      "baselineCaseCount": 22,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC012.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 26,
+      "addedCaseIds": [
+        "ASG_023_SPEAKING",
+        "ASG_024_TITLE_BELOW",
+        "ASG_024_TITLE_AT",
+        "ASG_024_TITLE_ABOVE"
+      ],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC012.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC012/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 9,
+        "FAILED": 3,
+        "BLOCKED": 14,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "ASG_004",
+        "ASG_005",
+        "ASG_006",
+        "ASG_007",
+        "ASG_008_BELOW",
+        "ASG_008_AT",
+        "ASG_008_ABOVE",
+        "ASG_009",
+        "ASG_010",
+        "ASG_011",
+        "ASG_012",
+        "ASG_013",
+        "ASG_014",
+        "ASG_015_MAXIMUMSCORE_NEG_1",
+        "ASG_015_MAXIMUMSCORE_0",
+        "ASG_015_MAXIMUMSCORE_0_5",
+        "ASG_015_MAXIMUMSCORE_1000",
+        "ASG_015_QUESTIONSCORE_NEG_1",
+        "ASG_015_QUESTIONSCORE_0",
+        "ASG_015_QUESTIONSCORE_0_5",
+        "ASG_015_QUESTIONSCORE_1000",
+        "ASG_016",
+        "ASG_023_SPEAKING",
+        "ASG_024_TITLE_BELOW",
+        "ASG_024_TITLE_AT",
+        "ASG_024_TITLE_ABOVE"
+      ]
+    },
+    {
+      "uc": "UC013",
+      "title": "Mở bài tập",
+      "navigation": "cases/04-assignments/uc013/README.md",
+      "baselineCaseCount": 3,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC013.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 4,
+      "addedCaseIds": [
+        "ASG_025_CANCEL_PUBLISH"
+      ],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC013.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC013/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 0,
+        "FAILED": 4,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "ASG_017",
+        "ASG_018",
+        "ASG_021",
+        "ASG_025_CANCEL_PUBLISH"
+      ]
+    },
+    {
+      "uc": "UC014",
+      "title": "Khóa bài tập",
+      "navigation": "cases/04-assignments/uc014/README.md",
+      "baselineCaseCount": 2,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC014.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 3,
+      "addedCaseIds": [
+        "ASG_026_BLOCK_EXISTING_ATTEMPT"
+      ],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC014.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC014/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 3,
+        "FAILED": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "ASG_019",
+        "ASG_020",
+        "ASG_026_BLOCK_EXISTING_ATTEMPT"
+      ]
+    },
+    {
+      "uc": "UC015",
+      "title": "Xem bài tập",
+      "navigation": "cases/05-attempts-submissions/uc015/README.md",
+      "baselineCaseCount": 2,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC015.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 2,
+      "addedCaseIds": [],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC015.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC015/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 2,
+        "FAILED": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "DO_001",
+        "DO_002"
+      ]
+    },
+    {
+      "uc": "UC016",
+      "title": "Làm bài tập viết",
+      "navigation": "cases/05-attempts-submissions/uc016/README.md",
+      "baselineCaseCount": 6,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC016.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 6,
+      "addedCaseIds": [],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC016.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC016/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 2,
+        "FAILED": 0,
+        "BLOCKED": 4,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "DO_003",
+        "DO_004_MIN_BELOW",
+        "DO_004_MIN_AT",
+        "DO_004_MAX_AT",
+        "DO_004_MAX_ABOVE",
+        "DO_005"
+      ]
+    },
+    {
+      "uc": "UC017",
+      "title": "Làm bài tập nói",
+      "navigation": "cases/05-attempts-submissions/uc017/README.md",
+      "baselineCaseCount": 3,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC017.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 3,
+      "addedCaseIds": [],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC017.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC017/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 3,
+        "FAILED": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "DO_006",
+        "DO_007",
+        "DO_008"
+      ]
+    },
+    {
+      "uc": "UC018",
+      "title": "Làm bài tập đọc",
+      "navigation": "cases/05-attempts-submissions/uc018/README.md",
+      "baselineCaseCount": 2,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC018.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 2,
+      "addedCaseIds": [],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC018.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC018/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 1,
+        "FAILED": 1,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "DO_009",
+        "DO_010"
+      ]
+    },
+    {
+      "uc": "UC019",
+      "title": "Làm bài tập nghe",
+      "navigation": "cases/05-attempts-submissions/uc019/README.md",
+      "baselineCaseCount": 4,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC019.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 4,
+      "addedCaseIds": [],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC019.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC019/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 4,
+        "FAILED": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "DO_011",
+        "DO_012_FIRST",
+        "DO_012_LAST",
+        "DO_012_EXCEEDED"
+      ]
+    },
+    {
+      "uc": "UC020",
+      "title": "Xem lại bài làm",
+      "navigation": "cases/05-attempts-submissions/uc020/README.md",
+      "baselineCaseCount": 1,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC020.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 1,
+      "addedCaseIds": [],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC020.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC020/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 0,
+        "FAILED": 0,
+        "BLOCKED": 1,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "DO_022"
+      ]
+    },
+    {
+      "uc": "UC021",
+      "title": "Nộp bài tập",
+      "navigation": "cases/05-attempts-submissions/uc021/README.md",
+      "baselineCaseCount": 5,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC021.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 5,
+      "addedCaseIds": [],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC021.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC021/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 3,
+        "FAILED": 2,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "DO_013",
+        "DO_014",
+        "DO_015",
+        "DO_016",
+        "DO_018"
+      ]
+    },
+    {
+      "uc": "UC022",
+      "title": "Quản lý lần làm và làm lại bài",
+      "navigation": "cases/05-attempts-submissions/uc022/README.md",
+      "baselineCaseCount": 5,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC022.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 5,
+      "addedCaseIds": [],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC022.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC022/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 5,
+        "FAILED": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "DO_019_FIRST",
+        "DO_019_LAST",
+        "DO_019_EXHAUSTED",
+        "DO_020",
+        "DO_021"
+      ]
+    },
+    {
+      "uc": "UC023",
+      "title": "Xem trạng thái bài làm",
+      "navigation": "cases/05-attempts-submissions/uc023/README.md",
+      "baselineCaseCount": 1,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC023.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 1,
+      "addedCaseIds": [],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC023.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC023/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 0,
+        "FAILED": 0,
+        "BLOCKED": 1,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "DO_023"
+      ]
+    },
+    {
+      "uc": "UC024",
+      "title": "Chấm bài thủ công",
+      "navigation": "cases/06-grading-scores/uc024/README.md",
+      "baselineCaseCount": 8,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC024.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 9,
+      "addedCaseIds": [
+        "GRD_017_SPEAKING"
+      ],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC024.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC024/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 8,
+        "FAILED": 0,
+        "BLOCKED": 1,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "GRD_001",
+        "GRD_002",
+        "GRD_003",
+        "GRD_004",
+        "GRD_005",
+        "GRD_006",
+        "GRD_007",
+        "GRD_016",
+        "GRD_017_SPEAKING"
+      ]
+    },
+    {
+      "uc": "UC025",
+      "title": "Hỗ trợ chấm chữa bài viết bằng AI",
+      "navigation": "cases/06-grading-scores/uc025/README.md",
+      "baselineCaseCount": 6,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC025.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 6,
+      "addedCaseIds": [],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC025.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC025/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 1,
+        "FAILED": 2,
+        "BLOCKED": 3,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "GRD_008_ACCEPTED",
+        "GRD_008_REJECTED",
+        "GRD_009",
+        "GRD_010_EMPTY",
+        "GRD_010_SHORT",
+        "GRD_010_OTHER_LANGUAGE"
+      ]
+    },
+    {
+      "uc": "UC026",
+      "title": "Hỗ trợ chấm chữa bài nói bằng AI",
+      "navigation": "cases/06-grading-scores/uc026/README.md",
+      "baselineCaseCount": 1,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC026.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 1,
+      "addedCaseIds": [],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC026.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC026/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 0,
+        "FAILED": 1,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "GRD_011"
+      ]
+    },
+    {
+      "uc": "UC027",
+      "title": "Chấm bài đọc",
+      "navigation": "cases/06-grading-scores/uc027/README.md",
+      "baselineCaseCount": 4,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC027.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 4,
+      "addedCaseIds": [],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC027.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC027/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 3,
+        "FAILED": 0,
+        "BLOCKED": 1,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "GRD_013_SCORE_0",
+        "GRD_013_SCORE_5",
+        "GRD_013_SCORE_10",
+        "GRD_015"
+      ]
+    },
+    {
+      "uc": "UC028",
+      "title": "Chấm bài nghe",
+      "navigation": "cases/06-grading-scores/uc028/README.md",
+      "baselineCaseCount": 3,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC028.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 6,
+      "addedCaseIds": [
+        "GRD_018_LISTENING_ZERO",
+        "GRD_018_LISTENING_HALF",
+        "GRD_018_LISTENING_FULL"
+      ],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC028.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC028/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 3,
+        "FAILED": 0,
+        "BLOCKED": 3,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "GRD_014_EXACT",
+        "GRD_014_CASE",
+        "GRD_014_WHITESPACE",
+        "GRD_018_LISTENING_ZERO",
+        "GRD_018_LISTENING_HALF",
+        "GRD_018_LISTENING_FULL"
+      ]
+    },
+    {
+      "uc": "UC029",
+      "title": "Xem điểm số",
+      "navigation": "cases/06-grading-scores/uc029/README.md",
+      "baselineCaseCount": 3,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC029.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 3,
+      "addedCaseIds": [],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC029.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC029/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 2,
+        "FAILED": 1,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "SCR_001",
+        "SCR_002",
+        "SCR_003"
+      ]
+    },
+    {
+      "uc": "UC030",
+      "title": "Quản lý điểm số",
+      "navigation": "cases/06-grading-scores/uc030/README.md",
+      "baselineCaseCount": 3,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC030.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 3,
+      "addedCaseIds": [],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC030.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC030/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 3,
+        "FAILED": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "SCR_004",
+        "SCR_005_OUT_OF_RANGE",
+        "SCR_005_MISSING_REASON"
+      ]
+    },
+    {
+      "uc": "UC031",
+      "title": "Xem kết quả học tập",
+      "navigation": "cases/07-results-reports/uc031/README.md",
+      "baselineCaseCount": 2,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC031.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 2,
+      "addedCaseIds": [],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC031.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC031/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 0,
+        "FAILED": 2,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "RES_001",
+        "RES_002"
+      ]
+    },
+    {
+      "uc": "UC032",
+      "title": "Xem bài chữa",
+      "navigation": "cases/07-results-reports/uc032/README.md",
+      "baselineCaseCount": 2,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC032.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 2,
+      "addedCaseIds": [],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC032.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC032/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 2,
+        "FAILED": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "RES_003",
+        "RES_004"
+      ]
+    },
+    {
+      "uc": "UC033",
+      "title": "Xem và đánh giá kết quả học viên",
+      "navigation": "cases/07-results-reports/uc033/README.md",
+      "baselineCaseCount": 2,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC033.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 2,
+      "addedCaseIds": [],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC033.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC033/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 1,
+        "FAILED": 1,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "RES_005",
+        "RES_006"
+      ]
+    },
+    {
+      "uc": "UC034",
+      "title": "Theo dõi tiến độ học tập",
+      "navigation": "cases/07-results-reports/uc034/README.md",
+      "baselineCaseCount": 1,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC034.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 1,
+      "addedCaseIds": [],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC034.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC034/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 0,
+        "FAILED": 1,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "RES_007"
+      ]
+    },
+    {
+      "uc": "UC035",
+      "title": "Xem báo cáo và thống kê học tập",
+      "navigation": "cases/07-results-reports/uc035/README.md",
+      "baselineCaseCount": 9,
+      "designStatus": "CHECKED",
+      "executionStatus": "COMPLETE_WITH_GAPS",
+      "reviewFile": "catalog/reviews/UC035.md",
+      "nextAction": "Run reviewed procedures on restored staging; triage evidence and resolve documented coverage gaps",
+      "reviewStatus": "REVIEWED",
+      "implementationStatus": "PARTIAL_GAPS_DOCUMENTED",
+      "coverageStatus": "GAPS_REMAIN",
+      "currentCaseCount": 9,
+      "addedCaseIds": [],
+      "gaps": [
+        "Authenticated staging checks pending: API HTTP530 / Cloudflare Tunnel1033",
+        "Specific unimplemented coverage and requirement gaps are listed in catalog/reviews/UC035.md"
+      ],
+      "pendingExecution": false,
+      "executionBlocker": "API preflight unavailable; no new Selenium result was manufactured",
+      "latestRun": "reports/uc-review/2026-11-18/UC035/2026-11-19T14-24-35-438Z",
+      "latestCounts": {
+        "PASSED": 5,
+        "FAILED": 4,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "caseIds": [
+        "RES_008_CLASS_COUNT",
+        "RES_008_COMPLETION_RATE_PERCENT",
+        "RES_008_AVERAGE_SCORE_PERCENT",
+        "RES_008_PENDING_GRADING_COUNT",
+        "RES_008_USERS",
+        "RES_008_SUBMISSIONS",
+        "RES_008_DISTRIBUTION",
+        "RES_009",
+        "RES_010"
+      ]
+    }
+  ],
+  "currentTotalCases": 334,
+  "currentPhase": "WAITING_FOR_STAGING_EXECUTION",
+  "reviewedUCCount": 35,
+  "addedCaseCount": 46,
+  "functionalCasesQueued": 262,
+  "nfrCasesOutsideUCQueue": 70,
+  "approvedScopeExclusions": 2,
+  "backgroundSeleniumWatcherConfigured": true,
+  "lastPreflight": {
+    "checkedAt": "2026-11-18T09:09:23.060Z",
+    "url": "https://api-staging.hotung9108.me/api/v1/users/me",
+    "status": 530
+  },
+  "stopReason": "Shared fixture setup failed; remaining UCs not attempted to avoid repeated authentication/data writes"
+}

@@ -1,0 +1,53 @@
+{
+  "data": [
+    {
+      "id": 1133,
+      "content": "Which fruit is mentioned?",
+      "questionType": "MULTIPLE_CHOICE",
+      "score": 10,
+      "orderIndex": 1,
+      "options": [
+        {
+          "id": 1,
+          "content": "apple"
+        },
+        {
+          "id": 2,
+          "content": "banana"
+        },
+        {
+          "id": 3,
+          "content": "orange"
+        },
+        {
+          "id": 4,
+          "content": "pear"
+        }
+      ],
+      "correctAnswer": {
+        "options": [
+          {
+            "id": 1,
+            "content": "apple",
+            "isCorrect": true
+          },
+          {
+            "id": 2,
+            "content": "banana",
+            "isCorrect": false
+          },
+          {
+            "id": 3,
+            "content": "orange",
+            "isCorrect": false
+          },
+          {
+            "id": 4,
+            "content": "pear",
+            "isCorrect": false
+          }
+        ]
+      }
+    }
+  ]
+}

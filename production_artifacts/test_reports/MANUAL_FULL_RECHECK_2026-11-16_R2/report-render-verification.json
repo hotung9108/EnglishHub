@@ -1,0 +1,7 @@
+{
+  "cases": 27,
+  "replacement": false,
+  "text": "Kiểm tra lại manual và toàn bộ Selenium\n\nLượt 2 · 2026-11-16T10:13:47.403Z\n\n170 ca auto: {\"PASSED\": 115, \"FAILED\": 38, \"BLOCKED\": 15, \"SKIPPED\": 2}. 26 tình huống manual + 2 kiểm tra biên bổ sung.\n\nFAILED là kết quả thô của bộ test. Kết luận phải theo PDF Group-04 và file đặc tả đã chốt; không dùng mọi kỳ vọng cũ để giao sửa.\n\nBUG-28 / #363 giữ đóng. Không sửa sản phẩm.\n\nSo với lượt auto trước\n\nTrước: {\"PASSED\": 115, \"FAILED\": 39, \"BLOCKED\": 16, \"SKIPPED\": 0}\n\n[{\"id\": \"PROF_009\", \"previous\": \"FAILED\", \"current\": \"BLOCKED\"}, {\"id\": \"DO_017\", \"previous\": \"BLOCKED\", \"current\": \"SKIPPED\"}, {\"id\": ",
+  "viewport": 1422,
+  "width": 1407
+}

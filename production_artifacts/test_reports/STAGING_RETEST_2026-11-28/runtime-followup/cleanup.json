@@ -1,0 +1,233 @@
+{
+  "at": "2026-11-28T16:06:10.319Z",
+  "errors": [
+    {
+      "resource": {
+        "type": "assignment",
+        "title": "SEL1795880868722cf1f7c-READING-b3549261bf",
+        "classId": 713,
+        "owner": "admin",
+        "state": "CREATED",
+        "id": 2155
+      },
+      "error": "Expected values to be strictly equal:\n\n403 !== 200\n"
+    },
+    {
+      "resource": {
+        "type": "assignment",
+        "title": "SEL1795880868722cf1f7c-UI-1795880903458",
+        "classId": 713,
+        "owner": "admin",
+        "state": "CREATED",
+        "id": 2154
+      },
+      "error": "Expected values to be strictly equal:\n\n403 !== 200\n"
+    },
+    {
+      "resource": {
+        "type": "assignment",
+        "title": "SEL1795880868722cf1f7c-READING-e7c3370563",
+        "classId": 713,
+        "owner": "admin",
+        "state": "CREATED",
+        "id": 2153
+      },
+      "error": "Expected values to be strictly equal:\n\n403 !== 200\n"
+    },
+    {
+      "resource": {
+        "type": "assignment",
+        "title": "SEL1795880868722cf1f7c-READING-c782c4a96f",
+        "classId": 713,
+        "owner": "admin",
+        "state": "CREATED",
+        "id": 2152
+      },
+      "error": "Expected values to be strictly equal:\n\n403 !== 200\n"
+    },
+    {
+      "resource": {
+        "type": "assignment",
+        "title": "SEL1795880868722cf1f7c-READING-288188f608",
+        "classId": 713,
+        "owner": "admin",
+        "state": "CREATED",
+        "id": 2151
+      },
+      "error": "Expected values to be strictly equal:\n\n403 !== 200\n"
+    },
+    {
+      "resource": {
+        "type": "assignment",
+        "title": "SEL1795880868722cf1f7c-READING-c9fb59a8fd",
+        "classId": 713,
+        "owner": "admin",
+        "state": "CREATED",
+        "id": 2149
+      },
+      "error": "Expected values to be strictly equal:\n\n403 !== 200\n"
+    }
+  ],
+  "resources": [
+    {
+      "type": "user",
+      "email": "sel1795880868722cf1f7c-teacher-5e40783a1f@example.invalid",
+      "fullName": "Selenium teacher feeahidabf",
+      "role": "TEACHER",
+      "state": "DELETED",
+      "id": 6462
+    },
+    {
+      "type": "user",
+      "email": "sel1795880868722cf1f7c-student-1ffd0ee88a@example.invalid",
+      "fullName": "Selenium student bffdaeeiia",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 6463
+    },
+    {
+      "type": "user",
+      "email": "sel1795880868722cf1f7c-outsider-fad74a97e1@example.invalid",
+      "fullName": "Selenium outsider fadheajheb",
+      "role": "TEACHER",
+      "state": "DELETED",
+      "id": 6464
+    },
+    {
+      "type": "user",
+      "email": "sel1795880868722cf1f7c-other-70b8d405e6@example.invalid",
+      "fullName": "Selenium other habideafeg",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 6465
+    },
+    {
+      "type": "user",
+      "email": "sel1795880868722cf1f7c-locked-6c7ab152a0@example.invalid",
+      "fullName": "Selenium locked gchabbfcaa",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 6466
+    },
+    {
+      "type": "user",
+      "email": "sel1795880868722cf1f7c-profile-c9eb98d550@example.invalid",
+      "fullName": "Selenium profile cjebjidffa",
+      "role": "ADMIN",
+      "state": "DELETED",
+      "id": 6467
+    },
+    {
+      "type": "user",
+      "email": "sel1795880868722cf1f7c-empty-218d19ad4e@example.invalid",
+      "fullName": "Selenium empty cbidbjadee",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 6468
+    },
+    {
+      "type": "class",
+      "name": "SEL1795880868722cf1f7c-Main-f0f867",
+      "teacherId": 6462,
+      "state": "ARCHIVED",
+      "id": 713,
+      "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+    },
+    {
+      "type": "class",
+      "name": "SEL1795880868722cf1f7c-Foreign-65d9c5",
+      "teacherId": 6464,
+      "state": "DELETED",
+      "id": 714
+    },
+    {
+      "type": "member",
+      "id": 3035,
+      "classId": 713,
+      "studentId": 6463,
+      "state": "DELETED"
+    },
+    {
+      "type": "member",
+      "id": 3036,
+      "classId": 713,
+      "studentId": 6465,
+      "state": "DELETED"
+    },
+    {
+      "type": "member",
+      "id": 3037,
+      "classId": 714,
+      "studentId": 6465,
+      "state": "DELETED"
+    },
+    {
+      "type": "user",
+      "email": "sel1795880868722cf1f7c-uiadmin-7c39333c00@example.invalid",
+      "fullName": "Selenium UiAdmin hcdjdddcaa",
+      "role": "ADMIN",
+      "state": "DELETED",
+      "id": 6470
+    },
+    {
+      "type": "assignment",
+      "title": "SEL1795880868722cf1f7c-READING-c9fb59a8fd",
+      "classId": 713,
+      "owner": "admin",
+      "state": "CREATED",
+      "id": 2149
+    },
+    {
+      "type": "user",
+      "email": "sel1795880868722cf1f7c-emptyteacher-3e5b470a70@example.invalid",
+      "fullName": "Selenium EmptyTeacher defbehaaha",
+      "role": "TEACHER",
+      "state": "DELETED",
+      "id": 6477
+    },
+    {
+      "type": "assignment",
+      "title": "SEL1795880868722cf1f7c-READING-288188f608",
+      "classId": 713,
+      "owner": "admin",
+      "state": "CREATED",
+      "id": 2151
+    },
+    {
+      "type": "assignment",
+      "title": "SEL1795880868722cf1f7c-READING-c782c4a96f",
+      "classId": 713,
+      "owner": "admin",
+      "state": "CREATED",
+      "id": 2152
+    },
+    {
+      "type": "assignment",
+      "title": "SEL1795880868722cf1f7c-READING-e7c3370563",
+      "classId": 713,
+      "owner": "admin",
+      "state": "CREATED",
+      "id": 2153
+    },
+    {
+      "type": "assignment",
+      "title": "SEL1795880868722cf1f7c-UI-1795880903458",
+      "classId": 713,
+      "owner": "admin",
+      "state": "CREATED",
+      "id": 2154
+    },
+    {
+      "type": "assignment",
+      "title": "SEL1795880868722cf1f7c-READING-b3549261bf",
+      "classId": 713,
+      "owner": "admin",
+      "state": "CREATED",
+      "id": 2155
+    }
+  ],
+  "deletedCount": 13,
+  "retainedCount": 1,
+  "allFixturesDeleted": false,
+  "retentionPolicy": "ARCHIVED is retained data, not deleted. No approved automatic purge policy; environment owner follow-up required."
+}

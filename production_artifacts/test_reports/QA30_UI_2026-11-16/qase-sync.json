@@ -1,0 +1,137 @@
+{
+  "code": "EAM",
+  "runId": 29,
+  "url": "https://app.qase.io/run/EAM/dashboard/29",
+  "state": "synced",
+  "recordResponse": { "success": true, "count": 24 },
+  "counts": { "passed": 8, "failed": 4, "blocked": 11, "skipped": 1, "untested": 4 },
+  "reportAttachmentHash": "5d99bfb8a31159efd52b42fd3f3416e2d996581e",
+  "results": [
+    {
+      "case_id": 4751,
+      "status": "blocked",
+      "comment": "QA-30 revalidation 2026-11-16. Overview and start verified in DO_001 and four-skill run. Full Qase oracle additionally requires durationMinutes and exact API/UI equality; duration contract is unresolved. Partial evidence is not a full-case PASS.\nEvidence/report: Trello https://trello.com/c/SOAP7i4O ; production_artifacts/test_reports/QA30_UI_2026-11-16/QA30-REPORT.md. Raw main run srs-2026-11-16T12-39-05-110Z; supplementary runs listed in report."
+    },
+    {
+      "case_id": 4752,
+      "status": "blocked",
+      "comment": "QA-30 revalidation 2026-11-16. DO_021 verified two rows, timestamps and distinct API attempts; graded score display for both history rows was not asserted. Full case remains blocked for that fixture/assertion.\nEvidence/report: Trello https://trello.com/c/SOAP7i4O ; production_artifacts/test_reports/QA30_UI_2026-11-16/QA30-REPORT.md. Raw main run srs-2026-11-16T12-39-05-110Z; supplementary runs listed in report."
+    },
+    {
+      "case_id": 4753,
+      "status": "passed",
+      "comment": "QA-30 revalidation 2026-11-16. QA30-WORD50 entered exactly 50 words and verified the visible word counter.\nEvidence/report: Trello https://trello.com/c/SOAP7i4O ; production_artifacts/test_reports/QA30_UI_2026-11-16/QA30-REPORT.md. Raw main run srs-2026-11-16T12-39-05-110Z; supplementary runs listed in report."
+    },
+    {
+      "case_id": 4754,
+      "status": "blocked",
+      "comment": "QA-30 revalidation 2026-11-16. DO_003 passed LocalStorage save and reload with one IN_PROGRESS attempt. Qase additionally expects server studentAnswer/draftText on GET submission-module; current agreed draft architecture does not establish that oracle. Local success is not a full-case PASS.\nEvidence/report: Trello https://trello.com/c/SOAP7i4O ; production_artifacts/test_reports/QA30_UI_2026-11-16/QA30-REPORT.md. Raw main run srs-2026-11-16T12-39-05-110Z; supplementary runs listed in report."
+    },
+    {
+      "case_id": 4755,
+      "status": "blocked",
+      "comment": "QA-30 revalidation 2026-11-16. Word-counter UI is verified, but this case expects a 30/150 warning. Approved clarification sets 20 words for AI grading, not universal submission; warning/min/max contract needs reconciliation.\nEvidence/report: Trello https://trello.com/c/SOAP7i4O ; production_artifacts/test_reports/QA30_UI_2026-11-16/QA30-REPORT.md. Raw main run srs-2026-11-16T12-39-05-110Z; supplementary runs listed in report."
+    },
+    {
+      "case_id": 4756,
+      "status": "passed",
+      "comment": "QA-30 revalidation 2026-11-16. QA30-PDF attached test-essay.pdf, verified visible filename, submitted via UI and read back docStorageKey with docUploadStatus READY. Tests the PDF alternative, not a separate DOCX execution.\nEvidence/report: Trello https://trello.com/c/SOAP7i4O ; production_artifacts/test_reports/QA30_UI_2026-11-16/QA30-REPORT.md. Raw main run srs-2026-11-16T12-39-05-110Z; supplementary runs listed in report."
+    },
+    {
+      "case_id": 4757,
+      "status": "blocked",
+      "comment": "QA-30 revalidation 2026-11-16. Speaking topic/recording exists, but Qase requires a 1-minute preparation countdown; handoff and current duration contract do not establish this prerequisite.\nEvidence/report: Trello https://trello.com/c/SOAP7i4O ; production_artifacts/test_reports/QA30_UI_2026-11-16/QA30-REPORT.md. Raw main run srs-2026-11-16T12-39-05-110Z; supplementary runs listed in report."
+    },
+    {
+      "case_id": 4758,
+      "status": "blocked",
+      "comment": "QA-30 revalidation 2026-11-16. DO_006 passed real MediaRecorder with browser fake input, playback and persisted audio READY. The Qase case additionally requires a separate Save draft action/toast, which was not exercised/supported; no full-case PASS.\nEvidence/report: Trello https://trello.com/c/SOAP7i4O ; production_artifacts/test_reports/QA30_UI_2026-11-16/QA30-REPORT.md. Raw main run srs-2026-11-16T12-39-05-110Z; supplementary runs listed in report."
+    },
+    {
+      "case_id": 4759,
+      "status": "blocked",
+      "comment": "QA-30 revalidation 2026-11-16. Current Speaking page records through MediaRecorder; no imported MP3/WAV file picker was found in source. Required UI action is unavailable. No file-import execution claimed.\nEvidence/report: Trello https://trello.com/c/SOAP7i4O ; production_artifacts/test_reports/QA30_UI_2026-11-16/QA30-REPORT.md. Raw main run srs-2026-11-16T12-39-05-110Z; supplementary runs listed in report."
+    },
+    {
+      "case_id": 4760,
+      "status": "blocked",
+      "comment": "QA-30 revalidation 2026-11-16. Invalid imported-audio test depends on the missing imported-audio file picker. Recorder checks do not cover this case.\nEvidence/report: Trello https://trello.com/c/SOAP7i4O ; production_artifacts/test_reports/QA30_UI_2026-11-16/QA30-REPORT.md. Raw main run srs-2026-11-16T12-39-05-110Z; supplementary runs listed in report."
+    },
+    {
+      "case_id": 4761,
+      "status": "passed",
+      "comment": "QA-30 revalidation 2026-11-16. QA30-READING-MCQ: visible passage and four options; changed option 2 to 1, navigated across two questions, submitted through UI. API stored selectedOptionIds [1] for both exact question IDs.\nEvidence/report: Trello https://trello.com/c/SOAP7i4O ; production_artifacts/test_reports/QA30_UI_2026-11-16/QA30-REPORT.md. Raw main run srs-2026-11-16T12-39-05-110Z; supplementary runs listed in report."
+    },
+    {
+      "case_id": 4762,
+      "status": "failed",
+      "comment": "QA-30 revalidation 2026-11-16. DO_009 cannot find a Reading Save answers/Save draft action. Visible controls include final Submit Reading only. Save/reload procedure cannot continue; this does not imply final submission is broken.\nEvidence/report: Trello https://trello.com/c/SOAP7i4O ; production_artifacts/test_reports/QA30_UI_2026-11-16/QA30-REPORT.md. Raw main run srs-2026-11-16T12-39-05-110Z; supplementary runs listed in report."
+    },
+    {
+      "case_id": 4763,
+      "status": "passed",
+      "comment": "QA-30 revalidation 2026-11-16. QA30-READING-MCQ: selected option 2 then changed to 1, navigated away/back, selected state remained; API readback persisted only option 1.\nEvidence/report: Trello https://trello.com/c/SOAP7i4O ; production_artifacts/test_reports/QA30_UI_2026-11-16/QA30-REPORT.md. Raw main run srs-2026-11-16T12-39-05-110Z; supplementary runs listed in report."
+    },
+    {
+      "case_id": 4764,
+      "status": "passed",
+      "comment": "QA-30 revalidation 2026-11-16. QA30-LISTENING-MCQ: user-triggered audio currentTime advanced without media error; selected MCQ options, navigated, submitted and verified exact persisted question IDs/options.\nEvidence/report: Trello https://trello.com/c/SOAP7i4O ; production_artifacts/test_reports/QA30_UI_2026-11-16/QA30-REPORT.md. Raw main run srs-2026-11-16T12-39-05-110Z; supplementary runs listed in report."
+    },
+    {
+      "case_id": 4765,
+      "status": "failed",
+      "comment": "QA-30 revalidation 2026-11-16. DO_011 played real audio successfully but could not find the Listening Save answers/Save draft action; requested draft-persistence flow cannot continue. Final submission passes in four-skill and MCQ tests.\nEvidence/report: Trello https://trello.com/c/SOAP7i4O ; production_artifacts/test_reports/QA30_UI_2026-11-16/QA30-REPORT.md. Raw main run srs-2026-11-16T12-39-05-110Z; supplementary runs listed in report."
+    },
+    {
+      "case_id": 4766,
+      "status": "blocked",
+      "comment": "QA-30 revalidation 2026-11-16. Four-skill submission passed. Dedicated pre-submit review matrix/confirmation in this Qase definition was not established; current review header routes to Overview. Requires contract/UI reconciliation.\nEvidence/report: Trello https://trello.com/c/SOAP7i4O ; production_artifacts/test_reports/QA30_UI_2026-11-16/QA30-REPORT.md. Raw main run srs-2026-11-16T12-39-05-110Z; supplementary runs listed in report."
+    },
+    {
+      "case_id": 4767,
+      "status": "blocked",
+      "comment": "QA-30 revalidation 2026-11-16. Related DO_010 reproduced direct submission with 3 unanswered questions and no confirmation (module/final POST 200). Exact Qase procedure starts at Review with 2 unanswered and clicks Continue; that prerequisite is unavailable. Keep related confirmed failure distinct from full-case acceptance.\nEvidence/report: Trello https://trello.com/c/SOAP7i4O ; production_artifacts/test_reports/QA30_UI_2026-11-16/QA30-REPORT.md. Raw main run srs-2026-11-16T12-39-05-110Z; supplementary runs listed in report."
+    },
+    {
+      "case_id": 4769,
+      "status": "failed",
+      "comment": "QA-30 revalidation 2026-11-16. DO_013 and DO_014 show direct submit navigates to result without the required confirmation dialog. Persisted submission success alone does not pass the specified confirm/reload flow.\nEvidence/report: Trello https://trello.com/c/SOAP7i4O ; production_artifacts/test_reports/QA30_UI_2026-11-16/QA30-REPORT.md. Raw main run srs-2026-11-16T12-39-05-110Z; supplementary runs listed in report."
+    },
+    {
+      "case_id": 4770,
+      "status": "skipped",
+      "comment": "QA-30 revalidation 2026-11-16. Current catalog DO_017 records 2026-11-16 approved scope exclusion: no auto-submit-on-timeout feature. Preserve old Qase definition for reconciliation; do not claim PASSED.\nEvidence/report: Trello https://trello.com/c/SOAP7i4O ; production_artifacts/test_reports/QA30_UI_2026-11-16/QA30-REPORT.md. Raw main run srs-2026-11-16T12-39-05-110Z; supplementary runs listed in report."
+    },
+    {
+      "case_id": 4772,
+      "status": "passed",
+      "comment": "QA-30 revalidation 2026-11-16. QA30-FOUR-SKILL read back the exact submission ID after completing Reading, Writing, Speaking, Listening: parent status SUBMITTED with submittedAt, studentId matches dedicated fixture, all four modules present, document/audio READY.\nEvidence/report: Trello https://trello.com/c/SOAP7i4O ; production_artifacts/test_reports/QA30_UI_2026-11-16/QA30-REPORT.md. Raw main run srs-2026-11-16T12-39-05-110Z; supplementary runs listed in report."
+    },
+    {
+      "case_id": 4773,
+      "status": "passed",
+      "comment": "QA-30 revalidation 2026-11-16. DO_019 completed first attempt then started and submitted attemptNumber=2 through UI; API readback confirms distinct IDs 305 and 306. Later attempt-limit CTA assertion failed independently.\nEvidence/report: Trello https://trello.com/c/SOAP7i4O ; production_artifacts/test_reports/QA30_UI_2026-11-16/QA30-REPORT.md. Raw main run srs-2026-11-16T12-39-05-110Z; supplementary runs listed in report."
+    },
+    {
+      "case_id": 4774,
+      "status": "failed",
+      "comment": "QA-30 revalidation 2026-11-16. DO_019: maxSubmissions=2, two completed submissions, but Overview CTA is still enabled (expected disabled). No third attempt was created; no backend bypass claim.\nEvidence/report: Trello https://trello.com/c/SOAP7i4O ; production_artifacts/test_reports/QA30_UI_2026-11-16/QA30-REPORT.md. Raw main run srs-2026-11-16T12-39-05-110Z; supplementary runs listed in report."
+    },
+    {
+      "case_id": 4775,
+      "status": "passed",
+      "comment": "QA-30 revalidation 2026-11-16. DO_021 rendered two history rows with timestamps; API attempts 309/310 have distinct IDs and attemptNumber 1/2. Original histories retained in run evidence.\nEvidence/report: Trello https://trello.com/c/SOAP7i4O ; production_artifacts/test_reports/QA30_UI_2026-11-16/QA30-REPORT.md. Raw main run srs-2026-11-16T12-39-05-110Z; supplementary runs listed in report."
+    },
+    {
+      "case_id": 4776,
+      "status": "blocked",
+      "comment": "QA-30 revalidation 2026-11-16. DO_023 completed real teacher grading and API COMPLETED. Intermediate SUBMITTED/GRADING label trigger/mapping remains undefined; UI shows pending-grading wording. Not a full lifecycle PASS.\nEvidence/report: Trello https://trello.com/c/SOAP7i4O ; production_artifacts/test_reports/QA30_UI_2026-11-16/QA30-REPORT.md. Raw main run srs-2026-11-16T12-39-05-110Z; supplementary runs listed in report."
+    }
+  ],
+  "untested": [
+    4768,
+    4771,
+    4777,
+    4778
+  ]
+}

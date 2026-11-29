@@ -1,0 +1,6 @@
+A	frontend/src/__tests__/components/TransferStudentModal.test.tsx
+M	frontend/src/api/services/user.service.ts
+A	frontend/src/components/classes/TransferStudentModal.tsx
+M	frontend/src/pages/TeacherClassProgress.tsx
+M	frontend/src/pages/TeacherClasses.tsx
+A	production_artifacts/fe_to_tester/FE_SPRINT_9_ALL_FEATURES_HANDOFF.md

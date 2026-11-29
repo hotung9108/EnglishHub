@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.auth.application.event.UserSoftDeletedListenerTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-22T10:51:10.399Z" hostname="TUS" time="0.069">
+  <properties/>
+  <testcase name="propagatesRevocationFailureToTheCaller()" classname="com.english_hub.core.modules.auth.application.event.UserSoftDeletedListenerTest" time="0.065"/>
+  <testcase name="rejectsAnEventWithoutATargetUserBeforeRevocation()" classname="com.english_hub.core.modules.auth.application.event.UserSoftDeletedListenerTest" time="0.001"/>
+  <testcase name="delegatesRevocationToAuthPortForExactlyTheTargetUser()" classname="com.english_hub.core.modules.auth.application.event.UserSoftDeletedListenerTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

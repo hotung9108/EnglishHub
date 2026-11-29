@@ -1,0 +1,752 @@
+diff --git a/frontend/src/__tests__/components/ClassDetails.test.tsx b/frontend/src/__tests__/components/ClassDetails.test.tsx
+index 0d9cfc5f..d91988d0 100644
+--- a/frontend/src/__tests__/components/ClassDetails.test.tsx
++++ b/frontend/src/__tests__/components/ClassDetails.test.tsx
+@@ -233,6 +233,59 @@ it('does not log errors or warnings when an initial request settles after unmoun
+   expect(warningSpy).not.toHaveBeenCalled();
+ });
+ 
++it('allows closing an active class through confirmation modal and updates status to COMPLETED', async () => {
++  vi.mocked(classService.update).mockResolvedValue({ message: 'Cập nhật lớp học thành công.' });
++  renderClass();
++
++  const closeBtn = await screen.findByRole('button', { name: /^Đóng lớp$/ });
++  expect(closeBtn).toBeVisible();
++
++  await userEvent.click(closeBtn);
++  const modal = await screen.findByRole('dialog');
++  expect(within(modal).getByText(/Bạn có chắc chắn muốn đóng lớp học/)).toBeVisible();
++
++  const confirmBtn = within(modal).getByRole('button', { name: /^Xác nhận$/ });
++  await userEvent.click(confirmBtn);
++
++  expect(classService.update).toHaveBeenCalledWith(1, { status: 'COMPLETED' });
++  expect(await screen.findByRole('button', { name: /^Mở lại lớp$/ })).toBeVisible();
++});
++
++it('cancels closing an active class without calling update API', async () => {
++  renderClass();
++
++  const closeBtn = await screen.findByRole('button', { name: /^Đóng lớp$/ });
++  await userEvent.click(closeBtn);
++
++  const modal = await screen.findByRole('dialog');
++  const cancelBtn = within(modal).getByRole('button', { name: /^Hủy bỏ$/ });
++  await userEvent.click(cancelBtn);
++
++  expect(classService.update).not.toHaveBeenCalled();
++  expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
++});
++
++it('allows reopening a completed class through confirmation modal and updates status to ACTIVE', async () => {
++  vi.mocked(classService.getDetail).mockResolvedValue({
++    ...classDetail,
++    status: 'COMPLETED',
++  });
++  vi.mocked(classService.update).mockResolvedValue({ message: 'Cập nhật lớp học thành công.' });
++  renderClass();
++
++  const reopenBtn = await screen.findByRole('button', { name: /^Mở lại lớp$/ });
++  expect(reopenBtn).toBeVisible();
++
++  await userEvent.click(reopenBtn);
++  const modal = await screen.findByRole('dialog');
++  expect(within(modal).getByText(/Bạn có chắc chắn muốn mở lại lớp học/)).toBeVisible();
++
++  const confirmBtn = within(modal).getByRole('button', { name: /^Xác nhận$/ });
++  await userEvent.click(confirmBtn);
++
++  expect(classService.update).toHaveBeenCalledWith(1, { status: 'ACTIVE' });
++  expect(await screen.findByRole('button', { name: /^Đóng lớp$/ })).toBeVisible();
++});
+ it('opens change teacher modal from KPI card and updates teacher successfully (UC008 / Issue #344)', async () => {
+   renderClass();
+   await screen.findByRole('heading', { name: classDetail.name });
+diff --git a/frontend/src/__tests__/components/Login.test.tsx b/frontend/src/__tests__/components/Login.test.tsx
+index 6ac7ced6..5d90b6c5 100644
+--- a/frontend/src/__tests__/components/Login.test.tsx
++++ b/frontend/src/__tests__/components/Login.test.tsx
+@@ -12,7 +12,7 @@ import { userService } from '../../api/services/user.service';
+ import type { UserProfile } from '../../api/services/user.service';
+ import type { Role } from '../../types/auth';
+ import { httpClient } from '../../api/core/client';
+-import { NotFoundError, UnauthorizedError } from '../../api/core/errors';
++import { ForbiddenError, NotFoundError, UnauthorizedError } from '../../api/core/errors';
+ import { environment } from '../../config/environment';
+ 
+ // Identity comes from local-dev/db-snapshot/users.csv; transport stays mocked.
+@@ -82,6 +82,24 @@ it.each([
+   expect(localStorage.getItem(environment.auth.userKey)).toBeNull();
+   expect(profile).not.toHaveBeenCalled();
+ });
++it.each([
++  { language: 'vi', expected: 'Tài khoản của bạn đã bị khóa. Vui lòng liên hệ quản trị viên.' },
++  { language: 'en', expected: 'Your account has been locked. Please contact the administrator.' },
++])('reports locked account error on HTTP 403 in $language', async ({ language, expected }) => {
++  login.mockRejectedValue(new ForbiddenError('Tài khoản đã bị khoá.'));
++  const { user, email, password } = setup(undefined, language);
++  await user.type(email, identity.email);
++  await user.type(password, 'secret');
++  const button = language === 'vi' ? 'Đăng nhập' : 'Sign in';
++  await user.click(screen.getByRole('button', { name: button }));
++  expect(await screen.findByText(expected)).toBeVisible();
++  expect(screen.getByRole('button', { name: button })).toBeEnabled();
++  expect(screen.getByTestId('location').textContent).toBe('/login');
++  expect(localStorage.getItem(environment.auth.accessTokenKey)).toBeNull();
++  expect(localStorage.getItem(environment.auth.refreshTokenKey)).toBeNull();
++  expect(localStorage.getItem(environment.auth.userKey)).toBeNull();
++  expect(profile).not.toHaveBeenCalled();
++});
+ it('prevents duplicate requests while login is pending on current develop', async () => {
+   const pending = deferred<AuthResponse>(); login.mockReturnValue(pending.promise);
+   const { user, email, password } = setup();
+diff --git a/frontend/src/pages/ClassDetails.tsx b/frontend/src/pages/ClassDetails.tsx
+index cb48eca6..3d526a9b 100644
+--- a/frontend/src/pages/ClassDetails.tsx
++++ b/frontend/src/pages/ClassDetails.tsx
+@@ -38,6 +38,8 @@ export const ClassDetails: React.FC = () => {
+   const [memberToRemove, setMemberToRemove] = useState<{ id: number; name: string } | null>(null);
+   const [studentToTransfer, setStudentToTransfer] = useState<{ studentId: number; fullName: string; studentCode?: string; currentMemberId: number } | null>(null);
+   const [isRemoving, setIsRemoving] = useState(false);
++  const [statusModalAction, setStatusModalAction] = useState<'close' | 'reopen' | null>(null);
++  const [isUpdatingStatus, setIsUpdatingStatus] = useState(false);
+ 
+   // Pagination for students roster
+   const [rosterPage, setRosterPage] = useState<number>(1);
+@@ -258,6 +260,30 @@ export const ClassDetails: React.FC = () => {
+     }
+   };
+ 
++  const handleUpdateStatus = async () => {
++    if (classNumericId === null || !statusModalAction) return;
++    setIsUpdatingStatus(true);
++    const targetStatus = statusModalAction === 'close' ? 'COMPLETED' : 'ACTIVE';
++    try {
++      await classService.update(classNumericId, { status: targetStatus });
++      setClassDetail(prev => prev ? { ...prev, status: targetStatus } : null);
++      toastSuccess(
++        statusModalAction === 'close'
++          ? (isVi ? 'Đóng lớp học thành công.' : 'Class closed successfully.')
++          : (isVi ? 'Mở lại lớp học thành công.' : 'Class reopened successfully.')
++      );
++      setStatusModalAction(null);
++    } catch (err: unknown) {
++      toastError(
++        err instanceof Error
++          ? err.message
++          : (isVi ? 'Không thể cập nhật trạng thái lớp.' : 'Failed to update class status.')
++      );
++    } finally {
++      setIsUpdatingStatus(false);
++    }
++  };
++
+   const teacherName = classDetail?.teacher?.fullName || (isVi ? 'Chưa phân công' : 'Unassigned');
+   const classCode = `ENG-${classNumericId}`;
+   const maxCapacity = settingsForm.maxCapacity || 25;
+@@ -305,6 +331,24 @@ export const ClassDetails: React.FC = () => {
+             {classDetail?.name || (isVi ? 'Chi tiết lớp học' : 'Class Details')}
+           </h1>
+         </div>
++        <div className="adm-actions flex items-center gap-3">
++          {classDetail?.status === 'ACTIVE' && (
++            <Button
++              variant="secondary"
++              onClick={() => setStatusModalAction('close')}
++            >
++              {isVi ? 'Đóng lớp' : 'Close Class'}
++            </Button>
++          )}
++          {(classDetail?.status === 'COMPLETED' || classDetail?.status === 'INACTIVE') && (
++            <Button
++              variant="primary"
++              onClick={() => setStatusModalAction('reopen')}
++            >
++              {isVi ? 'Mở lại lớp' : 'Reopen Class'}
++            </Button>
++          )}
++        </div>
+       </div>
+ 
+       {error && (
+@@ -679,86 +723,121 @@ export const ClassDetails: React.FC = () => {
+ 
+           {/* Tab 3: Settings */}
+           {activeTab === 'settings' && (
+-            <div className="card adm-settings-section-card max-w-2xl">
+-              <h3 className="headline-md mb-4">{t('classDetails.tabSettings')}</h3>
+-              
+-              {settingsSaved && (
+-                <div className="adm-alert-success mb-4">
+-                  <CheckCircle2 size={16} />
+-                  <span>{isVi ? 'Cập nhật cài đặt lớp học thành công!' : 'Class settings updated successfully!'}</span>
+-                </div>
+-              )}
++            <div className="flex flex-col gap-6 max-w-2xl">
++              <div className="card adm-settings-section-card">
++                <h3 className="headline-md mb-4">{t('classDetails.tabSettings')}</h3>
++                
++                {settingsSaved && (
++                  <div className="adm-alert-success mb-4">
++                    <CheckCircle2 size={16} />
++                    <span>{isVi ? 'Cập nhật cài đặt lớp học thành công!' : 'Class settings updated successfully!'}</span>
++                  </div>
++                )}
+ 
+-              {settingsError && (
+-                <div className="adm-alert-error mb-4">
+-                  <AlertCircle size={16} />
+-                  <span>{settingsError}</span>
+-                </div>
+-              )}
++                {settingsError && (
++                  <div className="adm-alert-error mb-4">
++                    <AlertCircle size={16} />
++                    <span>{settingsError}</span>
++                  </div>
++                )}
+ 
+-              <form onSubmit={handleSaveSettings} className="flex flex-col gap-4">
+-                <div className="adm-form-group">
+-                  <label className="adm-form-label">{isVi ? 'Tên lớp học' : 'Class Title'}</label>
+-                  <input 
+-                    type="text" 
+-                    className="input" 
+-                    value={settingsForm.name} 
+-                    onChange={(e) => setSettingsForm({ ...settingsForm, name: e.target.value })}
+-                    required
+-                  />
+-                </div>
+-                <div className="adm-form-group">
+-                  <label className="adm-form-label">{isVi ? 'Trình độ / Level' : 'Level'}</label>
+-                  <input 
+-                    type="text" 
+-                    className="input" 
+-                    value={settingsForm.level} 
+-                    onChange={(e) => setSettingsForm({ ...settingsForm, level: e.target.value })}
+-                  />
+-                </div>
+-                <div className="adm-form-group">
+-                  <label className="adm-form-label">{isVi ? 'Giáo viên phụ trách' : 'Instructor'}</label>
+-                  <TeacherPicker
+-                    selectedTeacherId={settingsForm.teacherId}
+-                    isVi={isVi}
+-                    onSelectTeacher={(tc) => {
+-                      setSettingsForm(prev => ({
+-                        ...prev,
+-                        teacherId: tc ? String(tc.id) : ''
+-                      }));
+-                      setSelectedSettingsTeacher(tc);
+-                    }}
+-                  />
+-                </div>
+-                <div className="adm-form-group">
+-                  <label className="adm-form-label">{isVi ? 'Sĩ số tối đa (Học viên)' : 'Maximum Capacity (Students)'}</label>
+-                  <input 
+-                    type="number" 
+-                    min={1}
+-                    max={150}
+-                    className="input" 
+-                    value={settingsForm.maxCapacity} 
+-                    onChange={(e) => setSettingsForm({ ...settingsForm, maxCapacity: Math.max(1, parseInt(e.target.value) || 25) })}
+-                  />
+-                </div>
+-                <div className="adm-form-group">
+-                  <label className="adm-form-label">{isVi ? 'Mô tả / Lịch học' : 'Description / Schedule'}</label>
+-                  <input 
+-                    type="text" 
+-                    className="input" 
+-                    value={settingsForm.description} 
+-                    onChange={(e) => setSettingsForm({ ...settingsForm, description: e.target.value })}
+-                  />
+-                </div>
+-                <Button 
+-                  type="submit" 
+-                  variant="primary" 
+-                  loading={savingSettings}
+-                  className="self-start mt-2"
+-                >
+-                  {isVi ? 'Lưu thay đổi lớp học' : 'Save Changes'}
+-                </Button>
+-              </form>
++                    <form onSubmit={handleSaveSettings} className="flex flex-col gap-4">                                                                                                    
++                      <div className="adm-form-group">
++                        <label className="adm-form-label">{isVi ? 'Tên lớp học' : 'Class Title'}</label>                                                                                    
++                        <input 
++                          type="text"                                                                                                                                                       
++                          className="input" 
++                          value={settingsForm.name} 
++                          onChange={(e) => setSettingsForm({ ...settingsForm, name: e.target.value })}
++                          required
++                        />
++                      </div>                                                                                                                                                                
++                      <div className="adm-form-group">                                                                                                                                      
++                        <label className="adm-form-label">{isVi ? 'Trình độ / Level' : 'Level'}</label>                                                                                     
++                        <input                                                                                                                                                              
++                          type="text"                                                                                                                                                       
++                          className="input"                                                                                                                                                 
++                          value={settingsForm.level} 
++                          onChange={(e) => setSettingsForm({ ...settingsForm, level: e.target.value })}
++                        />
++                      </div>
++                      <div className="adm-form-group">
++                        <label className="adm-form-label">{isVi ? 'Giáo viên phụ trách' : 'Instructor'}</label>                                                                             
++                        <TeacherPicker
++                          selectedTeacherId={settingsForm.teacherId}
++                          isVi={isVi}
++                          onSelectTeacher={(tc) => {
++                            setSettingsForm(prev => ({                                                                                                                                      
++                              ...prev,
++                              teacherId: tc ? String(tc.id) : ''
++                            }));
++                            setSelectedSettingsTeacher(tc);
++                          }}
++                        />
++                      </div>                                                                                                                                                                
++                      <div className="adm-form-group">
++                        <label className="adm-form-label">{isVi ? 'Sĩ số tối đa (Học viên)' : 'Maximum Capacity (Students)'}</label>
++                        <input 
++                          type="number"                                                                                                                                                     
++                          min={1}
++                          max={150}
++                          className="input" 
++                          value={settingsForm.maxCapacity}                                                                                                                                  
++                          onChange={(e) => setSettingsForm({ ...settingsForm, maxCapacity: Math.max(1, parseInt(e.target.value) || 25) })}
++                        />
++                      </div>
++                      <div className="adm-form-group">                                                                                                                                      
++                        <label className="adm-form-label">{isVi ? 'Mô tả / Lịch học' : 'Description / Schedule'}</label>
++                        <input 
++                          type="text"                                                                                                                                                       
++                          className="input"                                                                                                                                                 
++                          value={settingsForm.description}                                                                                                                                  
++                          onChange={(e) => setSettingsForm({ ...settingsForm, description: e.target.value })}                                                                               
++                        />                                                                                                                                                                  
++                      </div>
++                      <Button 
++                        type="submit" 
++                        variant="primary"                                                                                                                                                   
++                        loading={savingSettings}                                                                                                                                            
++                        className="self-start mt-2"                                                                                                                                         
++                      >
++                        {isVi ? 'Lưu thay đổi lớp học' : 'Save Changes'}
++                      </Button>
++                    </form>
++                  </div>
++  
++                  {/* Status / Lifecycle card in Settings tab */}
++                  <div className="card adm-lifecycle-card">
++                    <h4 className="font-semibold text-base mb-2">
++                      {isVi ? 'Trạng thái hoạt động của lớp học' : 'Class Lifecycle & Status'}
++                    </h4>                                                                                                                                                                   
++                    <p className="text-sm text-on-surface-variant mb-4">
++                      {classDetail?.status === 'ACTIVE'
++                        ? (isVi 
++                            ? 'Lớp học hiện đang hoạt động. Khi kết thúc khóa học, bạn có thể đóng lớp.' 
++                            : 'This class is currently active. When the course concludes, you can close the class.')
++                        : (isVi 
++                            ? 'Lớp học hiện đang kết thúc. Bạn có thể mở lại lớp khi cần tiếp tục giảng dạy.'                                                                               
++                            : 'This class is currently completed. You can reopen it if classes resume.')}                                                                                   
++                    </p>                                                                                                                                                                    
++                    {classDetail?.status === 'ACTIVE' ? (
++                      <Button                                                                                                                                                               
++                        type="button"
++                        variant="secondary"
++                        onClick={() => setStatusModalAction('close')}
++                      >
++                        {isVi ? 'Đóng lớp' : 'Close Class'}
++                      </Button>
++                    ) : (                                                                                                                                                                   
++                      <Button
++                        type="button"
++                        variant="primary"
++                        onClick={() => setStatusModalAction('reopen')}                                                                                                                      
++                      >
++                        {isVi ? 'Mở lại lớp' : 'Reopen Class'}
++                      </Button>
++                    )}
++                  </div>
+             </div>
+           )}
+         </>
+@@ -823,58 +902,83 @@ export const ClassDetails: React.FC = () => {
+         />
+       )}
+ 
+-      {/* Modal đổi giáo viên phụ trách (UC008 / Issue #344) */}
+-      {showChangeTeacherModal && (
+-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4" role="dialog" aria-modal="true">
+-          <div className="bg-surface rounded-2xl max-w-md w-full p-6 shadow-2xl border border-outline-variant animate-in fade-in zoom-in-95">
+-            <div className="flex items-center justify-between mb-4">
+-              <h3 className="font-bold text-lg text-on-surface">
+-                {isVi ? 'Thay đổi giáo viên phụ trách' : 'Change Instructor'}
+-              </h3>
+-              <button
+-                type="button"
+-                onClick={() => setShowChangeTeacherModal(false)}
+-                className="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-hover hover:text-on-surface transition-colors"
+-                aria-label={isVi ? 'Đóng' : 'Close'}
+-              >
+-                <X size={18} />
+-              </button>
+-            </div>
+-            <p className="text-sm text-on-surface-variant mb-4">
+-              {isVi
+-                ? `Chọn giảng viên mới để phụ trách lớp "${classDetail?.name || classCode}".`
+-                : `Select a new instructor to manage class "${classDetail?.name || classCode}".`}
+-            </p>
+-            <div className="mb-6">
+-              <TeacherPicker
+-                selectedTeacherId={quickTeacherId}
+-                isVi={isVi}
+-                onSelectTeacher={(tc) => {
+-                  setQuickTeacher(tc);
+-                  setQuickTeacherId(tc ? String(tc.id) : '');
+-                }}
+-              />
+-            </div>
+-            <div className="flex items-center justify-end gap-3">
+-              <Button
+-                variant="secondary"
+-                onClick={() => setShowChangeTeacherModal(false)}
+-                disabled={savingQuickTeacher}
+-              >
+-                {isVi ? 'Hủy bỏ' : 'Cancel'}
+-              </Button>
+-              <Button
+-                variant="primary"
+-                onClick={handleExecuteQuickChangeTeacher}
+-                loading={savingQuickTeacher}
+-                disabled={!quickTeacherId || (Boolean(classDetail?.teacher?.id) && String(quickTeacherId) === String(classDetail?.teacher?.id))}
+-              >
+-                {isVi ? 'Xác nhận đổi' : 'Confirm Change'}
+-              </Button>
++          {/* Modal xác nhận Đóng / Mở lại lớp học (UC008 / Issue #367) */}
++          <ConfirmModal
++            isOpen={statusModalAction !== null}
++            title={                                                                                                                                                                         
++              statusModalAction === 'close'                                                                                                                                                 
++                ? (isVi ? 'Đóng lớp học' : 'Close Class')                                                                                                                                   
++                : (isVi ? 'Mở lại lớp học' : 'Reopen Class')                                                                                                                                
++            }                                                                                                                                                                               
++            message={                                                                                                                                                                       
++              statusModalAction === 'close'                                                                                                                                                 
++                ? (isVi                                                                                                                                                                     
++                    ? `Bạn có chắc chắn muốn đóng lớp học "${classDetail?.name || ''}" không? Học viên sẽ không thể nộp bài tập mới.`                                                       
++                    : `Are you sure you want to close class "${classDetail?.name || ''}"? Students will not be able to submit new assignments.`)                                            
++                : (isVi                                                                                                                                                                     
++                    ? `Bạn có chắc chắn muốn mở lại lớp học "${classDetail?.name || ''}" không?`                                                                                            
++                    : `Are you sure you want to reopen class "${classDetail?.name || ''}"?`)                                                                                                
++            }                                                                                                                                                                               
++            confirmText={isVi ? 'Xác nhận' : 'Confirm'}                                                                                                                                     
++            cancelText={isVi ? 'Hủy bỏ' : 'Cancel'}                                                                                                                                         
++            variant={statusModalAction === 'close' ? 'warning' : 'primary'}                                                                                                                 
++            isLoading={isUpdatingStatus}                                                                                                                                                    
++            onConfirm={handleUpdateStatus}                                                                                                                                                  
++            onCancel={() => setStatusModalAction(null)}                                                                                                                                     
++          />                                                                                                                                                                                
++                                                                                                                                                                                            
++          {/* Modal đổi giáo viên phụ trách (UC008 / Issue #344) */}                                                                                                                        
++          {showChangeTeacherModal && (                                                                                                                                                      
++            <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4" role="dialog" aria-modal="true">                                                           
++              <div className="bg-surface rounded-2xl max-w-md w-full p-6 shadow-2xl border border-outline-variant animate-in fade-in zoom-in-95">                                           
++                <div className="flex items-center justify-between mb-4">                                                                                                                    
++                  <h3 className="font-bold text-lg text-on-surface">
++                    {isVi ? 'Thay đổi giáo viên phụ trách' : 'Change Instructor'}
++                  </h3>
++                  <button
++                    type="button"
++                    onClick={() => setShowChangeTeacherModal(false)}
++                    className="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-hover hover:text-on-surface transition-colors"
++                    aria-label={isVi ? 'Đóng' : 'Close'}
++                  >
++                    <X size={18} />
++                  </button>
++                </div>
++                <p className="text-sm text-on-surface-variant mb-4">
++                  {isVi
++                    ? `Chọn giảng viên mới để phụ trách lớp "${classDetail?.name || classCode}".`
++                    : `Select a new instructor to manage class "${classDetail?.name || classCode}".`}
++                </p>
++                <div className="mb-6">
++                  <TeacherPicker
++                    selectedTeacherId={quickTeacherId}
++                    isVi={isVi}
++                    onSelectTeacher={(tc) => {
++                      setQuickTeacher(tc);
++                      setQuickTeacherId(tc ? String(tc.id) : '');
++                    }}
++                  />
++                </div>
++                <div className="flex items-center justify-end gap-3">
++                  <Button
++                    variant="secondary"
++                    onClick={() => setShowChangeTeacherModal(false)}
++                    disabled={savingQuickTeacher}
++                  >
++                    {isVi ? 'Hủy bỏ' : 'Cancel'}
++                  </Button>
++                  <Button
++                    variant="primary"
++                    onClick={handleExecuteQuickChangeTeacher}
++                    loading={savingQuickTeacher}
++                    disabled={!quickTeacherId || (Boolean(classDetail?.teacher?.id) && String(quickTeacherId) === String(classDetail?.teacher?.id))}
++                  >
++                    {isVi ? 'Xác nhận đổi' : 'Confirm Change'}
++                  </Button>
++                </div>
++              </div>
+             </div>
+-          </div>
+-        </div>
+-      )}
++          )}
+     </div>
+   );
+ };
+diff --git a/frontend/src/pages/Classes.tsx b/frontend/src/pages/Classes.tsx
+index cd63a224..f36d5ba9 100644
+--- a/frontend/src/pages/Classes.tsx
++++ b/frontend/src/pages/Classes.tsx
+@@ -4,7 +4,7 @@ import { useNavigate } from 'react-router-dom';
+ import { useLanguage } from '../contexts/LanguageContext';
+ import { classService } from '../api/services/class.service';
+ import type { ClassSummary } from '../api/services/class.service';
+-import { Button, EmptyState, Pagination } from '../components/common';
++import { Button, EmptyState, Pagination, ConfirmModal, useToast } from '../components/common';
+ 
+ export const Classes: React.FC = () => {
+   const { t, language } = useLanguage();
+@@ -28,6 +28,9 @@ export const Classes: React.FC = () => {
+   }>>([]);
+   const [loading, setLoading] = useState(true);
+   const [error, setError] = useState<string | null>(null);
++  const { success: toastSuccess, error: toastError } = useToast();
++  const [classToChangeStatus, setClassToChangeStatus] = useState<{ id: number; name: string; action: 'close' | 'reopen' } | null>(null);
++  const [isUpdatingStatus, setIsUpdatingStatus] = useState(false);
+ 
+   useEffect(() => {
+     let isMounted = true;
+@@ -84,6 +87,38 @@ export const Classes: React.FC = () => {
+     setCurrentPage(1);
+   };
+ 
++  const handleUpdateClassStatus = async () => {
++    if (!classToChangeStatus) return;
++    setIsUpdatingStatus(true);
++    const targetStatus = classToChangeStatus.action === 'close' ? 'COMPLETED' : 'ACTIVE';
++    try {
++      await classService.update(classToChangeStatus.id, { status: targetStatus });
++      setClassesData(prev => prev.map(c => {
++        if (c.id === classToChangeStatus.id) {
++          return {
++            ...c,
++            status: targetStatus === 'COMPLETED' ? 'completed' : 'active'
++          };
++        }
++        return c;
++      }));
++      toastSuccess(
++        classToChangeStatus.action === 'close'
++          ? (isVi ? 'Đóng lớp học thành công.' : 'Class closed successfully.')
++          : (isVi ? 'Mở lại lớp học thành công.' : 'Class reopened successfully.')
++      );
++      setClassToChangeStatus(null);
++    } catch (err: unknown) {
++      toastError(
++        err instanceof Error
++          ? err.message
++          : (isVi ? 'Không thể cập nhật trạng thái lớp.' : 'Failed to update class status.')
++      );
++    } finally {
++      setIsUpdatingStatus(false);
++    }
++  };
++
+   const filtered = useMemo(() => {
+     return classesData.filter(cls => {
+       if (statusFilter !== 'all' && cls.status !== statusFilter) return false;
+@@ -225,16 +260,41 @@ export const Classes: React.FC = () => {
+                       : (isVi ? 'Đã hủy' : 'Cancelled')}
+                   </td>
+                   <td className="text-right">
+-                    <Button 
+-                      variant="secondary"
+-                      size="sm"
+-                      onClick={(e) => {
+-                        e.stopPropagation();
+-                        navigate(`/admin/classes/${cls.id}`);
+-                      }}
+-                    >
+-                      {t('adminClasses.viewDetails')}
+-                    </Button>
++                    <div style={{ display: 'inline-flex', gap: '8px', alignItems: 'center', justifyContent: 'flex-end' }}>
++                      <Button 
++                        variant="secondary"
++                        size="sm"
++                        onClick={(e) => {
++                          e.stopPropagation();
++                          navigate(`/admin/classes/${cls.id}`);
++                        }}
++                      >
++                        {t('adminClasses.viewDetails')}
++                      </Button>
++                      {cls.status === 'active' ? (
++                        <Button 
++                          variant="secondary"
++                          size="sm"
++                          onClick={(e) => {
++                            e.stopPropagation();
++                            setClassToChangeStatus({ id: cls.id, name: cls.name, action: 'close' });
++                          }}
++                        >
++                          {isVi ? 'Đóng lớp' : 'Close Class'}
++                        </Button>
++                      ) : cls.status === 'completed' ? (
++                        <Button 
++                          variant="secondary"
++                          size="sm"
++                          onClick={(e) => {
++                            e.stopPropagation();
++                            setClassToChangeStatus({ id: cls.id, name: cls.name, action: 'reopen' });
++                          }}
++                        >
++                          {isVi ? 'Mở lại lớp' : 'Reopen Class'}
++                        </Button>
++                      ) : null}
++                    </div>
+                   </td>
+                 </tr>
+               ))}
+@@ -258,6 +318,33 @@ export const Classes: React.FC = () => {
+           />
+         </div>
+       )}
++
++      {/* Modal xác nhận Đóng / Mở lại lớp học (UC008 / Issue #367) */}
++      <ConfirmModal
++        isOpen={Boolean(classToChangeStatus)}
++        title={
++          classToChangeStatus?.action === 'close'
++            ? (isVi ? 'Đóng lớp học' : 'Close Class')
++            : (isVi ? 'Mở lại lớp học' : 'Reopen Class')
++        }
++        message={
++          classToChangeStatus
++            ? classToChangeStatus.action === 'close'
++              ? (isVi
++                  ? `Bạn có chắc chắn muốn đóng lớp học "${classToChangeStatus.name}" không?`
++                  : `Are you sure you want to close class "${classToChangeStatus.name}"?`)
++              : (isVi
++                  ? `Bạn có chắc chắn muốn mở lại lớp học "${classToChangeStatus.name}" không?`
++                  : `Are you sure you want to reopen class "${classToChangeStatus.name}"?`)
++            : ''
++        }
++        confirmText={isVi ? 'Xác nhận' : 'Confirm'}
++        cancelText={isVi ? 'Hủy bỏ' : 'Cancel'}
++        variant={classToChangeStatus?.action === 'close' ? 'warning' : 'primary'}
++        isLoading={isUpdatingStatus}
++        onConfirm={handleUpdateClassStatus}
++        onCancel={() => setClassToChangeStatus(null)}
++      />
+     </div>
+   );
+ };
+diff --git a/frontend/src/pages/Login.tsx b/frontend/src/pages/Login.tsx
+index 56572ab9..c86a4cc5 100644
+--- a/frontend/src/pages/Login.tsx
++++ b/frontend/src/pages/Login.tsx
+@@ -2,7 +2,7 @@ import React, { useState } from 'react';
+ import { useNavigate, useLocation, Link } from 'react-router-dom';
+ import { useLanguage } from '../contexts/LanguageContext';
+ import { useAuth } from '../hooks/useAuth';
+-import { authService } from '@/api';
++import { authService, ApiClientError } from '@/api';
+ import { 
+   Mail, Lock, Eye, EyeOff, ArrowRight, 
+   Globe, AlertCircle 
+@@ -43,8 +43,21 @@ const LoginForm: React.FC = () => {
+       } else {
+         navigate(from, { replace: true });
+       }
+-    } catch {
+-      setError(isVi ? 'Tài khoản hoặc mật khẩu không chính xác.' : 'Invalid email or password credentials.');
++    } catch (err: unknown) {
++      const isForbidden =
++        (err instanceof ApiClientError && err.statusCode === 403) ||
++        (err as { statusCode?: number })?.statusCode === 403 ||
++        (err as { response?: { status?: number } })?.response?.status === 403;
++
++      if (isForbidden) {
++        setError(
++          isVi
++            ? 'Tài khoản của bạn đã bị khóa. Vui lòng liên hệ quản trị viên.'
++            : 'Your account has been locked. Please contact the administrator.'
++        );
++      } else {
++        setError(isVi ? 'Tài khoản hoặc mật khẩu không chính xác.' : 'Invalid email or password credentials.');
++      }
+     } finally {
+       setIsSubmitting(false);
+     }
+diff --git a/frontend/vite.config.ts b/frontend/vite.config.ts
+index 0ea67605..c7b230bd 100644
+--- a/frontend/vite.config.ts
++++ b/frontend/vite.config.ts
+@@ -1,5 +1,5 @@
+ import react from '@vitejs/plugin-react'
+-import { defineConfig } from 'vite'
++import { defineConfig, loadEnv } from 'vite'
+ import path from 'node:path'
+ import fs from 'node:fs'
+ import { fileURLToPath } from 'node:url'
+@@ -8,6 +8,10 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url))
+ const isDocker = fs.existsSync('/.dockerenv')
+ const defaultStorageTarget = isDocker ? 'http://minio:9000' : 'http://127.0.0.1:9000'
+ 
++const env = loadEnv(process.env.NODE_ENV || 'development', __dirname, '')
++const backendTarget = env.VITE_BACKEND_PROXY_TARGET || process.env.VITE_BACKEND_PROXY_TARGET || 'https://api-staging.hotung9108.me'
++const isStaging = backendTarget.includes('hotung9108.me')
++
+ // https://vite.dev/config/
+ export default defineConfig({
+   plugins: [react()],
+@@ -41,22 +45,26 @@ export default defineConfig({
+     },
+     proxy: {
+       '/api': {
+-        target: process.env.VITE_BACKEND_PROXY_TARGET || 'https://api-staging.hotung9108.me',
++        target: backendTarget,
+         changeOrigin: true,
+         secure: false,
+-        headers: {
+-          Origin: 'https://staging.hotung9108.me',
+-          Referer: 'https://staging.hotung9108.me/',
+-        },
+-        configure: (proxy) => {
+-          proxy.on('proxyReq', (proxyReq) => {
+-            proxyReq.setHeader('Origin', 'https://staging.hotung9108.me');
+-            proxyReq.setHeader('Referer', 'https://staging.hotung9108.me/');
+-          });
+-        },
++        ...(isStaging
++          ? {
++              headers: {
++                Origin: 'https://staging.hotung9108.me',
++                Referer: 'https://staging.hotung9108.me/',
++              },
++              configure: (proxy) => {
++                proxy.on('proxyReq', (proxyReq) => {
++                  proxyReq.setHeader('Origin', 'https://staging.hotung9108.me');
++                  proxyReq.setHeader('Referer', 'https://staging.hotung9108.me/');
++                });
++              },
++            }
++          : {}),
+       },
+       '/s3-upload': {
+-        target: process.env.VITE_STORAGE_PROXY_TARGET || defaultStorageTarget,
++        target: env.VITE_STORAGE_PROXY_TARGET || process.env.VITE_STORAGE_PROXY_TARGET || defaultStorageTarget,
+         changeOrigin: true,
+         headers: {
+           Host: 'minio:9000',

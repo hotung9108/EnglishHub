@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.infrastructure.security.CorsSecurityConfigTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-11-22T10:44:38.350Z" hostname="TUS" time="0.047">
+  <properties/>
+  <testcase name="sanitizeOriginsCleansAndDeduplicates()" classname="com.english_hub.core.infrastructure.security.CorsSecurityConfigTest" time="0.005"/>
+  <testcase name="fallsBackToWildcardWhenOriginsEmpty()" classname="com.english_hub.core.infrastructure.security.CorsSecurityConfigTest" time="0.006"/>
+  <testcase name="staysInExactModeWithoutPatternSemantics()" classname="com.english_hub.core.infrastructure.security.CorsSecurityConfigTest" time="0.002"/>
+  <testcase name="rejectsOriginThatOnlyContainsWhitelistedDomainAsSuffix()" classname="com.english_hub.core.infrastructure.security.CorsSecurityConfigTest" time="0.002"/>
+  <testcase name="wildcardFallbackStillAllowsCredentials()" classname="com.english_hub.core.infrastructure.security.CorsSecurityConfigTest" time="0.003"/>
+  <testcase name="supportsSubdomainWildcardPatterns()" classname="com.english_hub.core.infrastructure.security.CorsSecurityConfigTest" time="0.005"/>
+  <testcase name="fallsBackToWildcardWhenExplicitStar()" classname="com.english_hub.core.infrastructure.security.CorsSecurityConfigTest" time="0.002"/>
+  <testcase name="methodsHeadersAndMaxAgeUnchanged()" classname="com.english_hub.core.infrastructure.security.CorsSecurityConfigTest" time="0.002"/>
+  <testcase name="preflightSucceedsForWhitelistedOriginAndFailsForEvilOrigin()" classname="com.english_hub.core.infrastructure.security.CorsSecurityConfigTest" time="0.003"/>
+  <testcase name="rejectsNonWhitelistedOriginWithCredentials()" classname="com.english_hub.core.infrastructure.security.CorsSecurityConfigTest" time="0.001"/>
+  <testcase name="allowsOnlyWhitelistedOrigins()" classname="com.english_hub.core.infrastructure.security.CorsSecurityConfigTest" time="0.002"/>
+  <testcase name="sanitizeOriginsHandlesNullArrayAndNullEntries()" classname="com.english_hub.core.infrastructure.security.CorsSecurityConfigTest" time="0.001"/>
+  <testcase name="trimsWhitespaceAndStripsTrailingSlash()" classname="com.english_hub.core.infrastructure.security.CorsSecurityConfigTest" time="0.003"/>
+  <system-out><![CDATA[2026-11-22T17:44:38.356+07:00  WARN 32652 --- [english_hub_backend_core] [    Test worker] c.e.c.i.security.SecurityConfig          : CORS allowed-origins is empty or wildcard (*) - every origin is accepted WITH credentials. Set CORS_ALLOWED_ORIGINS to the real frontend domains for production.
+2026-11-22T17:44:38.362+07:00  WARN 32652 --- [english_hub_backend_core] [    Test worker] c.e.c.i.security.SecurityConfig          : CORS allowed-origins is empty or wildcard (*) - every origin is accepted WITH credentials. Set CORS_ALLOWED_ORIGINS to the real frontend domains for production.
+2026-11-22T17:44:38.363+07:00  INFO 32652 --- [english_hub_backend_core] [    Test worker] c.e.c.i.security.SecurityConfig          : CORS allowed origins (exact mode): [https://app.hotung9108.me]
+2026-11-22T17:44:38.367+07:00  INFO 32652 --- [english_hub_backend_core] [    Test worker] c.e.c.i.security.SecurityConfig          : CORS allowed origins (exact mode): [https://app.hotung9108.me]
+2026-11-22T17:44:38.370+07:00  WARN 32652 --- [english_hub_backend_core] [    Test worker] c.e.c.i.security.SecurityConfig          : CORS allowed-origins is empty or wildcard (*) - every origin is accepted WITH credentials. Set CORS_ALLOWED_ORIGINS to the real frontend domains for production.
+2026-11-22T17:44:38.376+07:00  INFO 32652 --- [english_hub_backend_core] [    Test worker] c.e.c.i.security.SecurityConfig          : CORS allowed origins (pattern mode): [https://*.hotung9108.me]
+2026-11-22T17:44:38.380+07:00  WARN 32652 --- [english_hub_backend_core] [    Test worker] c.e.c.i.security.SecurityConfig          : CORS allowed-origins is empty or wildcard (*) - every origin is accepted WITH credentials. Set CORS_ALLOWED_ORIGINS to the real frontend domains for production.
+2026-11-22T17:44:38.383+07:00  INFO 32652 --- [english_hub_backend_core] [    Test worker] c.e.c.i.security.SecurityConfig          : CORS allowed origins (exact mode): [https://app.hotung9108.me]
+2026-11-22T17:44:38.386+07:00  INFO 32652 --- [english_hub_backend_core] [    Test worker] c.e.c.i.security.SecurityConfig          : CORS allowed origins (exact mode): [https://app.hotung9108.me]
+2026-11-22T17:44:38.389+07:00  INFO 32652 --- [english_hub_backend_core] [    Test worker] c.e.c.i.security.SecurityConfig          : CORS allowed origins (exact mode): [https://hotung9108.me, https://app.hotung9108.me]
+2026-11-22T17:44:38.390+07:00  INFO 32652 --- [english_hub_backend_core] [    Test worker] c.e.c.i.security.SecurityConfig          : CORS allowed origins (exact mode): [https://hotung9108.me, https://app.hotung9108.me, https://staging.hotung9108.me]
+2026-11-22T17:44:38.396+07:00  INFO 32652 --- [english_hub_backend_core] [    Test worker] c.e.c.i.security.SecurityConfig          : CORS allowed origins (exact mode): [https://app.hotung9108.me, https://hotung9108.me]
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,464 @@
+{
+  "runs": [
+    {
+      "path": "test\\selenium\\reports\\testing-new-20261124\\summary.json",
+      "sha256": "25f1a52ef443262c8412581c6195d4e8894757a57baae671ff811437bd8a8353",
+      "finishedAt": "2026-11-24T15:29:05.043Z",
+      "cleanupErrors": [],
+      "results": [
+        {
+          "id": "PROF_012",
+          "task": null,
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "ASG_002",
+          "task": null,
+          "status": "FAILED",
+          "reason": "TimeoutError: Expected visible text /Không tìm thấy|No assignments|No results/i\nWait timed out after 10184ms"
+        },
+        {
+          "id": "ASG_008_BELOW",
+          "task": null,
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "ASG_008_AT",
+          "task": null,
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "ASG_008_ABOVE",
+          "task": null,
+          "status": "FAILED",
+          "reason": "AssertionError: Oversized audio must not be saved as an assignment"
+        },
+        {
+          "id": "ASG_017",
+          "task": null,
+          "status": "FAILED",
+          "reason": "TimeoutError: Missing visible control [role=dialog],.adm-modal,.confirm-dialog,.modal-overlay,.tad-modal-overlay\nWait timed out after 10099ms"
+        },
+        {
+          "id": "ASG_018",
+          "task": null,
+          "status": "FAILED",
+          "reason": "TimeoutError: Missing validation error /hạn|deadline|past|quá hạn/i\nWait timed out after 10038ms"
+        },
+        {
+          "id": "ASG_019",
+          "task": null,
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "ASG_020",
+          "task": null,
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "ASG_021",
+          "task": null,
+          "status": "FAILED",
+          "reason": "TimeoutError: Missing action /^(Mở lại bài tập|Mở bài tập|Reopen Assignment|Open Assignment)$/i\nWait timed out after 10069ms"
+        },
+        {
+          "id": "DO_010",
+          "task": null,
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "DO_022",
+          "task": null,
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "ASG_025_CANCEL_PUBLISH",
+          "task": null,
+          "status": "FAILED",
+          "reason": "TimeoutError: Missing visible control [role=dialog],.adm-modal,.confirm-dialog,.modal-overlay,.tad-modal-overlay\nWait timed out after 10059ms"
+        },
+        {
+          "id": "ASG_026_DELETE_WARNING",
+          "task": null,
+          "status": "FAILED",
+          "reason": "AssertionError: The input did not match the regular expression /bảo lưu|giữ.*(điểm|kết quả|lịch sử)|preserv|retain/i. Input:\n\n'Xóa bài tập\\n' +\n  'Bạn có chắc chắn muốn xóa bài tập \"SEL1795533705597cc5a47-READING-67dcc8daff\" không? Bài tập này có thể đã có bài nộp của học viên. Xóa bài tập sẽ xóa mềm và ẩn toàn bộ dữ liệu bài tập và bài nộp liên quan.\\n' +\n  'Hủy\\n' +\n  'Xác nhận'\n"
+        },
+        {
+          "id": "ASG_027_DELETE_HISTORY",
+          "task": null,
+          "status": "FAILED",
+          "reason": "AssertionError: Expected values to be strictly equal:\n\n404 !== 200\n"
+        },
+        {
+          "id": "ASG_028_CAP_BELOW_USED",
+          "task": null,
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "ASG_029_CAP_EQUAL_USED",
+          "task": null,
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "ASG_030_CAP_ABOVE_USED",
+          "task": null,
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "UC020_NEW_COMPLETION_STATES",
+          "task": null,
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "UC020_NEW_UNANSWERED_WARNING",
+          "task": null,
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "UC020_NEW_FLAGGED_STATE",
+          "task": null,
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "UC020_NEW_JUMP_TO_QUESTION",
+          "task": null,
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "UC020_NEW_EDIT_AND_RETURN",
+          "task": null,
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "UC032_AUTO_WRONG_ANSWER_COMPARISON",
+          "task": null,
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "UC032_AUTO_ATTEMPT_SPECIFIC_FEEDBACK",
+          "task": null,
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "UC032_AUTO_WRITING_UNICODE_FEEDBACK",
+          "task": null,
+          "status": "PASSED",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "path": "test\\selenium\\reports\\testing-new-extra-20261124\\summary.json",
+      "sha256": "c231171fc77c82702a0e914baa30523af6766f43dd61ec22bfe0238867d45a5a",
+      "finishedAt": "2026-11-24T15:31:54.334Z",
+      "cleanupErrors": [],
+      "results": [
+        {
+          "id": "list-lifecycle-open-close-reopen",
+          "task": "FE-98",
+          "status": "UNRESOLVED",
+          "reason": "Missing action /^Hủy$|^Cancel$/i\nWait timed out after 10118ms"
+        },
+        {
+          "id": "lower-cap-retains-progress-grade-and-reopen",
+          "task": "BE-84",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "create-module-failure-blocks-publish",
+          "task": "FE-108",
+          "status": "UNRESOLVED",
+          "reason": "Expected visible text /phát hành đã bị chặn|publishing.*blocked|module failure/i\nWait timed out after 10097ms"
+        },
+        {
+          "id": "writing-teacher-render-and-wordcount",
+          "task": "FE-94",
+          "status": "FAILED",
+          "reason": "Teacher must render bold text, not raw markdown"
+        },
+        {
+          "id": "real-ai-student-auto-refresh",
+          "task": "FE-108",
+          "status": "FAILED",
+          "reason": "Actual AI backend FAILED; auto-refresh successful result not verifiable"
+        }
+      ]
+    },
+    {
+      "path": "test\\selenium\\reports\\testing-new-extra-final-20261124\\summary.json",
+      "sha256": "77b3bcf812e8f209b6f1010706eaa09fa9849be00977cf39756c8852d1a25c89",
+      "finishedAt": "2026-11-24T15:33:09.953Z",
+      "cleanupErrors": [],
+      "results": [
+        {
+          "id": "oversized-storage-actual-object-rejected",
+          "task": "BE-90",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "reset-network-error-no-fake-success",
+          "task": "FE-92",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "list-lifecycle-open-close-reopen",
+          "task": "FE-98",
+          "status": "UNRESOLVED",
+          "reason": "Missing action /^Mở bài tập$/i\nWait timed out after 10087ms"
+        },
+        {
+          "id": "create-module-failure-blocks-publish",
+          "task": "FE-108",
+          "status": "PASSED",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "path": "test\\selenium\\reports\\testing-new-final-controls-20261124\\summary.json",
+      "sha256": "d565815109c68a6512967f364598991f468d89fbd8c76a6f9b236eec07c7d892",
+      "finishedAt": "2026-11-24T15:31:02.492Z",
+      "cleanupErrors": [],
+      "results": [
+        {
+          "id": "reading-highlight-colors-persistence-remove",
+          "task": "FE-95",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "admin-grading-detail-history-soft-deleted",
+          "task": "BE-89",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "audit-ui-search-drawer-csv",
+          "task": "BE-89",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "account-empty-email-red-error",
+          "task": "FE-107",
+          "status": "UNRESOLVED",
+          "reason": "Missing visible control .adm-form-field-error,.adm-field-error,.field-error,.input-error-text,.text-red-500,.text-red-600\nWait timed out after 10126ms"
+        }
+      ]
+    },
+    {
+      "path": "test\\selenium\\reports\\testing-new-focused-20261124\\summary.json",
+      "sha256": "a8262baff8e3d87f06fcfd7b9d1e67cc95eb3f22d81e0f115c73640135cd337d",
+      "finishedAt": "2026-11-24T15:27:02.930Z",
+      "cleanupErrors": [],
+      "results": [
+        {
+          "id": "deployed-bundle",
+          "task": "ENV",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "reset-real-api",
+          "task": "FE-92",
+          "status": "UNRESOLVED",
+          "reason": "Missing action /^(Xác nhận|Xác nhận nộp bài|Confirm|Đóng bài tập|Close Assignment|Khóa tài khoản|Mở khóa tài khoản|Mở khóa|Xóa khỏi lớp|Xóa|Remove|Delete|Confirm.*)$/i\nWait timed out after 10119ms"
+        },
+        {
+          "id": "reading-highlight-colors-persistence-remove",
+          "task": "FE-95",
+          "status": "FAILED",
+          "reason": "<unknown>: Failed to execute 'setStart' on 'Range': The offset 12 is larger than the node's length (8).\n  (Session info: chrome=158.0.8127.38)"
+        },
+        {
+          "id": "writing-format-preview-submit-teacher",
+          "task": "FE-94",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "upload-size-boundaries",
+          "task": "BE-90",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "admin-grading-detail-history-soft-deleted",
+          "task": "BE-89",
+          "status": "FAILED",
+          "reason": "Cannot read properties of undefined (reading '0')"
+        },
+        {
+          "id": "audit-ui-search-drawer-csv",
+          "task": "BE-89",
+          "status": "FAILED",
+          "reason": "Requires created grading"
+        },
+        {
+          "id": "teacher-export-download",
+          "task": "FE-83",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "specialization-admin-edit-teacher-readonly",
+          "task": "FE-99",
+          "status": "UNRESOLVED",
+          "reason": "Missing action /Chỉnh sửa|Edit/\nWait timed out after 10191ms"
+        },
+        {
+          "id": "required-login-labels",
+          "task": "FE-107",
+          "status": "FAILED",
+          "reason": "The expression evaluated to a falsy value:\n\n  assert.ok(labels.some(l=>/Email/.test(l.text)&&l.text.includes('*')))\n"
+        },
+        {
+          "id": "account-empty-email-red-error",
+          "task": "FE-107",
+          "status": "UNRESOLVED",
+          "reason": "Missing action /^Thêm tài khoản$|^Add Account$/i\nWait timed out after 10697ms"
+        },
+        {
+          "id": "student-teacher-empty-class-guidance",
+          "task": "FE-107",
+          "status": "FAILED",
+          "reason": "The input did not match the regular expression /liên hệ|contact/i. Input:\n\n'Quản lý lớp học\\n' +\n  'Giao bài tập mới\\n' +\n  '0 Lớp\\n' +\n  'Lớp đang dạy\\n' +\n  '0 Học viên\\n' +\n  'Tổng học viên\\n' +\n  '0 Bài nộp\\n' +\n  'Bài chờ chấm\\n' +\n  'Band 0.0\\n' +\n  'Điểm trung bình\\n' +\n  'Tất cả lớp học\\n' +\n  '0\\n' +\n  'Đang diễn ra\\n' +\n  '0\\n' +\n  'Đã kết thúc\\n' +\n  '0\\n' +\n  'Học kỳ hiện tại\\n' +\n  'Học kỳ trước\\n' +\n  'Không tìm thấy lớp học nào\\n' +\n  'Vui lòng thay đổi từ khóa tìm kiếm hoặc chọn bộ lọc khác.'\n"
+        },
+        {
+          "id": "assignment-status-filters",
+          "task": "FE-108",
+          "status": "FAILED",
+          "reason": "The expression evaluated to a falsy value:\n\n  assert.ok(text.includes(items.find(i=>i.status===status).title))\n"
+        },
+        {
+          "id": "admin-pages-smoke-responsive-and-reports-csv",
+          "task": "FE-106",
+          "status": "PASSED",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "path": "test\\selenium\\reports\\testing-new-focused-corrected-20261124\\summary.json",
+      "sha256": "709eba5f44d9ff0b25370c60a8e03c6e04cec0c35c8c4a76beb2564099f712ed",
+      "finishedAt": "2026-11-24T15:29:37.999Z",
+      "cleanupErrors": [],
+      "results": [
+        {
+          "id": "reset-real-api",
+          "task": "FE-92",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "reading-highlight-colors-persistence-remove",
+          "task": "FE-95",
+          "status": "UNRESOLVED",
+          "reason": "Missing visible control [role=dialog],.adm-modal,.confirm-dialog,.modal-overlay,.tad-modal-overlay\nWait timed out after 10078ms"
+        },
+        {
+          "id": "admin-grading-detail-history-soft-deleted",
+          "task": "BE-89",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "audit-ui-search-drawer-csv",
+          "task": "BE-89",
+          "status": "FAILED",
+          "reason": "Ambiguous action /Đóng|Close/: 2"
+        },
+        {
+          "id": "specialization-admin-edit-teacher-readonly",
+          "task": "FE-99",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "required-login-labels",
+          "task": "FE-107",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "account-empty-email-red-error",
+          "task": "FE-107",
+          "status": "UNRESOLVED",
+          "reason": "Missing action /Tạo tài khoản|Thêm tài khoản|Create Account/\nWait timed out after 10072ms"
+        },
+        {
+          "id": "assignment-status-filters",
+          "task": "FE-108",
+          "status": "PASSED",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "path": "test\\selenium\\reports\\testing-new-lifecycle-final-20261124\\summary.json",
+      "sha256": "9b000d4be231d6568da50c60c35d864dc81770ab723c8d9673b6cc19c9e02794",
+      "finishedAt": "2026-11-24T15:34:03.811Z",
+      "cleanupErrors": [],
+      "results": [
+        {
+          "id": "list-lifecycle-open-close-reopen",
+          "task": "FE-98",
+          "status": "PASSED",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "path": "test\\selenium\\reports\\testing-new-review-final-20261124\\summary.json",
+      "sha256": "cb69d0418bdd419432ff6861d57577d6a4e24e3f0fd10791716149319bc118e3",
+      "finishedAt": "2026-11-24T15:34:36.409Z",
+      "cleanupErrors": [],
+      "results": [
+        {
+          "id": "reading-review-mode-exact-attempt",
+          "task": "FE-95",
+          "status": "FAILED",
+          "reason": "The input did not match the regular expression /banana/. Input:\n\n'Tổng quan bài thi\\n' +\n  'Trang chủ\\n' +\n  'Danh sách bài tập\\n' +\n  'SEL17955344450567cfe7f-READING-a2a5dcf207\\n' +\n  'KỸ NĂNG ĐỌC\\n' +\n  'READING PASSAGE\\n' +\n  'Highlight\\n' +\n  'SEL17955344450567cfe7f-READING-a2a5dcf207\\n' +\n  'Đọc đoạn văn sau và trả lời các câu hỏi từ 1 đến 1.\\n' +\n  'PARAGRAPH 1\\n' +\n  'SRS READING: describe daily practice in English.\\n' +\n  'Chế độ xem lại bài làm & Đối chiếu đáp án (UC020, UC032)\\n' +\n  'Đối chiếu trực quan câu trả lời của bạn với đáp án chuẩn, giải thích chi tiết và dẫn chứng bài đọc.\\n' +\n  '✓ Đúng: 0 / 1\\n' +\n  '✗ Sai: 0\\n' +\n  'Điểm: 0%\\n' +\n  'Tất cả (1)\\n' +\n  'Đúng (0)\\n' +\n  'Sai (0)\\n' +\n  'Chưa làm (1)\\n' +\n  'Danh sách câu hỏi (1 - 1)\\n' +\n  'Xem lại câu trả lời và đối chiếu với đáp án chuẩn bên dưới\\n' +\n  '1\\n' +\n  '1\\n' +\n  'TRẢ LỜI NGẮN\\n' +\n  'Chưa làm\\n' +\n  'SRS question 1: type apple\\n' +\n  'Điền đáp án cho ô trống [1]:\\n' +\n  'Đáp án chuẩn: --\\n' +\n  'Giải thích chi tiết & Dẫn chứng\\n' +\n  'Đối chiếu với dẫn chứng trong bài đọc và đáp án chuẩn của bài thi.\\n' +\n  'Câu trước\\n' +\n  'Câu sau\\n' +\n  'Quay lại tổng quan bài thi'\n"
+        }
+      ]
+    },
+    {
+      "path": "test\\selenium\\reports\\testing-new-review-graded-final-20261124\\summary.json",
+      "sha256": "b19aa68e080829bd45b2023f1a6680ba140da306495e628895338f107c2d2485",
+      "finishedAt": "2026-11-24T15:35:40.492Z",
+      "cleanupErrors": [],
+      "results": [
+        {
+          "id": "reading-review-mode-exact-attempt",
+          "task": "FE-95",
+          "status": "PASSED",
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "allRunsFinished": true,
+  "allCleanupWithoutErrors": true,
+  "missingReportLinks": [],
+  "note": "PASS theo luong da kiem; phan loai cuoi va ket qua thay the xem README.md. Khong cong cac luot lap thanh so case duy nhat."
+}

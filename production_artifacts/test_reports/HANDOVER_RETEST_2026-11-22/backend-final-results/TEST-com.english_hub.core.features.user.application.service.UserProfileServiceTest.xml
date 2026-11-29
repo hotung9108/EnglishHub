@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.features.user.application.service.UserProfileServiceTest" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-11-22T10:50:54.837Z" hostname="TUS" time="0.118">
+  <properties/>
+  <testcase name="[1] phone = &quot;11111111111111111111&quot;, expected = &quot;11111111111111111111&quot;" classname="com.english_hub.core.features.user.application.service.UserProfileServiceTest" time="0.008"/>
+  <testcase name="[2] phone = &quot; 11111111111111111111 &quot;, expected = &quot;11111111111111111111&quot;" classname="com.english_hub.core.features.user.application.service.UserProfileServiceTest" time="0.003"/>
+  <testcase name="[3] phone = &quot;&quot;, expected = null" classname="com.english_hub.core.features.user.application.service.UserProfileServiceTest" time="0.004"/>
+  <testcase name="[4] phone = &quot;   &quot;, expected = null" classname="com.english_hub.core.features.user.application.service.UserProfileServiceTest" time="0.004"/>
+  <testcase name="updatesProfileWithValidNormalizedFullName()" classname="com.english_hub.core.features.user.application.service.UserProfileServiceTest" time="0.006"/>
+  <testcase name="[1] phone = &quot;123456789012345678901&quot;" classname="com.english_hub.core.features.user.application.service.UserProfileServiceTest" time="0.012"/>
+  <testcase name="[2] phone = &quot; 123456789012345678901 &quot;" classname="com.english_hub.core.features.user.application.service.UserProfileServiceTest" time="0.006"/>
+  <testcase name="changesPasswordAfterVerifyingTheCurrentPassword()" classname="com.english_hub.core.features.user.application.service.UserProfileServiceTest" time="0.013"/>
+  <testcase name="rejectsANewPasswordThatDoesNotMeetThePolicy()" classname="com.english_hub.core.features.user.application.service.UserProfileServiceTest" time="0.009"/>
+  <testcase name="rejectsProfileUpdateWithInvalidFullName()" classname="com.english_hub.core.features.user.application.service.UserProfileServiceTest" time="0.006"/>
+  <testcase name="returnsTheAuthenticatedUserProfile()" classname="com.english_hub.core.features.user.application.service.UserProfileServiceTest" time="0.004"/>
+  <testcase name="nullPhoneKeepsAnExistingPhoneWhileUpdatingAnotherField()" classname="com.english_hub.core.features.user.application.service.UserProfileServiceTest" time="0.003"/>
+  <testcase name="rejectsAProfileRequestWithoutAField()" classname="com.english_hub.core.features.user.application.service.UserProfileServiceTest" time="0.004"/>
+  <testcase name="rejectsANullOwnProfileRequest()" classname="com.english_hub.core.features.user.application.service.UserProfileServiceTest" time="0.004"/>
+  <testcase name="updatesOnlyTheProvidedOwnProfileFields()" classname="com.english_hub.core.features.user.application.service.UserProfileServiceTest" time="0.003"/>
+  <testcase name="rejectsAnIncorrectCurrentPassword()" classname="com.english_hub.core.features.user.application.service.UserProfileServiceTest" time="0.007"/>
+  <testcase name="rejectsMissingPasswordFields()" classname="com.english_hub.core.features.user.application.service.UserProfileServiceTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

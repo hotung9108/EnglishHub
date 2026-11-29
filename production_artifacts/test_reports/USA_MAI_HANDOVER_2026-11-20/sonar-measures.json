@@ -1,0 +1,37 @@
+﻿{
+    "component":  {
+                      "key":  "englishhub-usa-mai-20261120",
+                      "name":  "EnglishHub USA MAI QA",
+                      "qualifier":  "TRK",
+                      "measures":  [
+                                       {
+                                           "metric":  "complexity",
+                                           "value":  "13321"
+                                       },
+                                       {
+                                           "metric":  "code_smells",
+                                           "value":  "1111",
+                                           "bestValue":  false
+                                       },
+                                       {
+                                           "metric":  "duplicated_lines_density",
+                                           "value":  "8.4",
+                                           "bestValue":  false
+                                       },
+                                       {
+                                           "metric":  "cognitive_complexity",
+                                           "value":  "12523",
+                                           "bestValue":  false
+                                       },
+                                       {
+                                           "metric":  "ncloc",
+                                           "value":  "82393"
+                                       },
+                                       {
+                                           "metric":  "sqale_index",
+                                           "value":  "10762",
+                                           "bestValue":  false
+                                       }
+                                   ]
+                  }
+}

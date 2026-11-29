@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.submission.infrastructure.storage.MinioAudioStorageIntegrationTest" tests="1" skipped="1" failures="0" errors="0" timestamp="2026-11-22T10:41:35.621Z" hostname="TUS" time="0.0">
+  <properties/>
+  <testcase name="[OPS-43] Speaking &amp; Listening audio upload persists across MinIO container restart with matching SHA-256 checksums" classname="com.english_hub.core.modules.submission.infrastructure.storage.MinioAudioStorageIntegrationTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

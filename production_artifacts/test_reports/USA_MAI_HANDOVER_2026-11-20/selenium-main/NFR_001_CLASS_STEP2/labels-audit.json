@@ -1,0 +1,20 @@
+{
+  "class-step2": [
+    {
+      "label": "Thời khóa biểu *",
+      "nativeRequiredFeedback": false,
+      "placeholder": "",
+      "required": false,
+      "type": "time",
+      "visible": true
+    },
+    {
+      "label": "Thời khóa biểu *",
+      "nativeRequiredFeedback": false,
+      "placeholder": "",
+      "required": false,
+      "type": "time",
+      "visible": true
+    }
+  ]
+}

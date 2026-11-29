@@ -4,10 +4,22 @@
   "description": "Comprehensive test suite for EnglishHub (dev & staging)",
   "type": "module",
   "scripts": {
+    "reports:build": "npm --prefix selenium run reports:build",
+    "find": "node scripts/find-tests.mjs",
+    "selenium:check": "npm --prefix selenium run check",
+    "selenium:list": "npm --prefix selenium run list",
+    "api:list": "node api/catalog.js --list",
+    "api:check": "node api/catalog.js --check",
     "test:env:check": "node scripts/check-env.js",
     "selenium:dev": "cross-env TEST_ENV=dev npm --prefix selenium test",
     "selenium:staging": "npm --prefix selenium test",
-    "selenium:login": "npm --prefix selenium run test:login"
+    "selenium:login": "npm --prefix selenium test -- LOGIN_001 LOGIN_002 LOGIN_003",
+    "lighthouse:install": "npm --prefix lighthouse ci",
+    "lighthouse:list": "node lighthouse/run.mjs --list",
+    "lighthouse:check": "node --test lighthouse/tests/*.test.mjs",
+    "lighthouse:staging": "node lighthouse/run.mjs",
+    "lighthouse:public": "node lighthouse/run.mjs --public",
+    "lighthouse:usa02-flow": "node lighthouse/timespan-usa02.mjs"
   },
   "dependencies": {
     "axios": "^1.6.5",

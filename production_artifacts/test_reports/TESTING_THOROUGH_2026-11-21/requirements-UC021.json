@@ -1,0 +1,195 @@
+﻿{
+  "updatedAt": "2026-11-21",
+  "refs": {
+    "HEAD": "ec5f9caed7c86cdba93fd2f7e8e31c2ebace2e3a",
+    "origin/develop": "c959bdc9bfefd08823098d90227f073c2acbbd2e",
+    "origin/staging": "8252cd6f5f5e85c1847d21a3cc6c4e66200eb33c"
+  },
+  "totalMatches": 5,
+  "rules": [
+    {
+      "id": "DEC-REVIEW-PRESUBMIT",
+      "title": "Review trước nộp đã được duyệt và triển khai",
+      "uc": [
+        "UC020",
+        "UC021"
+      ],
+      "rule": "Có tổng hợp tiến độ module/câu đã làm chưa làm; quay lại sửa và xác nhận nộp toàn bộ. Không dùng lịch sử sau nộp thay ca review trước nộp.",
+      "examples": [
+        "Hai module: xem lại khi parent IN_PROGRESS; quay lại sửa; chưa tự hoàn tất bài."
+      ],
+      "sources": [
+        {
+          "id": "issue:359",
+          "title": "[Spec/FE][Review Submission][BUG-24] Làm rõ xem lại trước/sau nộp giữa PDF UC020 và wireframe",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/359",
+          "state": "CLOSED",
+          "date": "2026-11-16T14:57:56Z"
+        },
+        {
+          "id": "pr:332",
+          "title": "feat(FE-96): implement pre-submit review dashboard and teacher grade adjustment audit modal",
+          "url": "https://github.com/hotung9108/EnglishHub/pull/332",
+          "state": "MERGED",
+          "reviewDecision": "APPROVED",
+          "date": "2026-11-15T10:45:38Z",
+          "mergeCommit": "a5be34a45be1985078471715c1817d41945f0c5a"
+        },
+        {
+          "id": "pr:387",
+          "title": "fix(FE-97): isolate module submission from whole assignment finalization (refs #355, #371)",
+          "url": "https://github.com/hotung9108/EnglishHub/pull/387",
+          "state": "MERGED",
+          "reviewDecision": "APPROVED",
+          "date": "2026-11-20T01:29:33Z",
+          "mergeCommit": "11a0b37c833ce6874f42f9f369be30bea5d546dc"
+        },
+        {
+          "id": "card:tber9Vpp",
+          "title": "[FE-96] Xây dựng Màn hình Review Tổng Thể Tiến Trình & Module trước khi Nộp Bài Tập (UC020, UC021, AD20, AD21)",
+          "url": "https://trello.com/c/tber9Vpp",
+          "state": "Done (Sprint 9)",
+          "date": "2026-11-16T14:55:22.359Z"
+        }
+      ],
+      "cases": [
+        "DO_022"
+      ],
+      "status": "DECIDED",
+      "version": "Theo nguồn và phiên bản liên kết",
+      "notes": []
+    },
+    {
+      "id": "DEC-SUBMIT-MODULE-ONLY",
+      "title": "Nộp module không tự nộp toàn bài",
+      "uc": [
+        "UC016",
+        "UC017",
+        "UC018",
+        "UC019",
+        "UC021"
+      ],
+      "rule": "Nộp một module giữ parent IN_PROGRESS, trở về overview; cho review/sửa module, kể cả nghe lại/ghi lại Speaking.",
+      "examples": [
+        "Nộp Reading trong bàiReading+Writing → Writing vẫn làm được, parent chưa hoàn tất."
+      ],
+      "sources": [
+        {
+          "id": "issue:355",
+          "title": "[FE][Multi-module Submission][BUG-20] Kiểm chứng việc nộp một module làm hoàn tất cả bài khi còn phần khác",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/355",
+          "state": "CLOSED",
+          "date": "2026-11-17T14:32:59Z"
+        },
+        {
+          "id": "pr:387",
+          "title": "fix(FE-97): isolate module submission from whole assignment finalization (refs #355, #371)",
+          "url": "https://github.com/hotung9108/EnglishHub/pull/387",
+          "state": "MERGED",
+          "reviewDecision": "APPROVED",
+          "date": "2026-11-20T01:29:33Z",
+          "mergeCommit": "11a0b37c833ce6874f42f9f369be30bea5d546dc"
+        }
+      ],
+      "cases": [],
+      "status": "DECIDED",
+      "version": "Theo nguồn và phiên bản liên kết",
+      "notes": []
+    },
+    {
+      "id": "DEC-FINAL-SUBMIT-CONFIRM",
+      "title": "Nộp toàn bộ có xác nhận/Hủy",
+      "uc": [
+        "UC021"
+      ],
+      "rule": "Tại overview, nộp cuối có hộp thoại xác nhận; Hủy giữ lượt đang làm, xác nhận mới chốt bài.",
+      "examples": [
+        "Một module hay nhiều module đều không bỏ qua bước xác nhận nộp toàn bộ."
+      ],
+      "sources": [
+        {
+          "id": "issue:371",
+          "title": "[FE][Student Submission] Bài Reading một module tự nộp toàn bộ mà không có xác nhận/Hủy",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/371",
+          "state": "OPEN",
+          "date": "2026-11-17T15:32:37Z"
+        },
+        {
+          "id": "pr:387",
+          "title": "fix(FE-97): isolate module submission from whole assignment finalization (refs #355, #371)",
+          "url": "https://github.com/hotung9108/EnglishHub/pull/387",
+          "state": "MERGED",
+          "reviewDecision": "APPROVED",
+          "date": "2026-11-20T01:29:33Z",
+          "mergeCommit": "11a0b37c833ce6874f42f9f369be30bea5d546dc"
+        }
+      ],
+      "cases": [],
+      "status": "DECIDED",
+      "version": "Theo nguồn và phiên bản liên kết",
+      "notes": []
+    },
+    {
+      "id": "DEC-SUBMIT-ERROR",
+      "title": "Không báo thành công khi submit lỗi",
+      "uc": [
+        "UC021"
+      ],
+      "rule": "Submit module hoặc final submit lỗi thì không báo hoàn thành, không xóa nháp hoặc tạo kết quả giả.",
+      "examples": [
+        "API 400/500 ở module/final → báo lỗi và giữ nội dung để sửa/thử lại."
+      ],
+      "sources": [
+        {
+          "id": "issue:184",
+          "title": "[FE][Student Writing] Vẫn hoàn tất bài nộp sau khi submit-module trả HTTP 400",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/184",
+          "state": "CLOSED",
+          "date": "2026-11-05T14:18:28Z"
+        },
+        {
+          "id": "issue:207",
+          "title": "[FE][Student Writing] Báo nộp thành công và xóa nháp khi hoàn tất submission thất bại",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/207",
+          "state": "CLOSED",
+          "date": "2026-11-05T14:18:33Z"
+        },
+        {
+          "id": "issue:208",
+          "title": "[FE][Student Writing] Báo nộp thành công khi không tải được lượt nộp",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/208",
+          "state": "CLOSED",
+          "date": "2026-11-05T14:18:38Z"
+        }
+      ],
+      "cases": [],
+      "status": "DECIDED",
+      "version": "Theo nguồn và phiên bản liên kết",
+      "notes": []
+    },
+    {
+      "id": "SRS-UC021",
+      "title": "Nộp bài tập",
+      "uc": [
+        "UC021"
+      ],
+      "rule": "Mã Use case\nUC021\nTên Use case\nNộp bài tập\nTác nhân\nHọc viên.\nMục tiêu\nGửi toàn bộnội dung bài làm hoàn chỉnh lên hệthống đểchờchấm điểm.\nMô tảtổng quan\nHọc viên thực hiện thao tác xác nhận nộp bài cuối cùng, hệthống chốt bài\nlàm, ghi nhận thời gian nộp và bắt đầu quy trình đánh giá.\nYêu cầu tham\nkhảo\nQuy chếnộp bài kiểm tra.\nTiền điều kiện\nHọc viên đang có bài làm và chưa vượt quá sốlần nộp.\nDòng sựkiện\nchính\n1. Học viên nhấn nút Nộp bài tập trên màn hình làm bài.\n2. Hệthống hiển thịhộp thoại xác nhận nộp bài (thông báo không thểsửa đổi\nsau khi nộp).\n3. Học viên chọn Xác nhận nộp bài.\n4. Hệthống tiến hành đóng gói toàn bộcâu trảlời, lưu trạng thái bài làm\nthành ”Đã nộp”, ghi nhận thời điểm nộp.\n5. Hệthống kích hoạt quy trình tựđộng chấm điểm sơ bộ(với các kỹnăng\ntrắc nghiệm) và đưa bài làm vào hàng đợi chấm.\n6. Hệthống hiển thịthông báo nộp bài thành công và chuyển học viên về\ntrang kết quảnộp bài.\nCác dòng sựkiện\nphụ\n- Mất kết nối mạng khi đang gửi dữliệu: Hệthống thông báo lỗi đường\ntruyền và cho phép học viên thửgửi lại bài mà không mất nội dung đã làm.\nHậu điều kiện\nBài làm chuyển sang trạng thái Đã nộp; sốlần làm bài của học viên tăng thêm\n1.\nBảng 24: Đặc tảca sửdụng UC021: Nộp bài tập\n69",
+      "examples": [],
+      "sources": [
+        {
+          "id": "srs:final-pdf-2026-11-21",
+          "title": "01.-SRS-Đặc-tả-yêu-cầu-Group-04 (1).pdf",
+          "path": "D:\\tmp\\01.-SRS-Đặc-tả-yêu-cầu-Group-04 (1).pdf",
+          "date": "2026-11-21"
+        }
+      ],
+      "cases": [],
+      "status": "BASELINE_SRS",
+      "version": "Final PDF page 71 / printed 69",
+      "notes": [
+        "Bản PDF cuối người dùng chỉ định; các quyết định bổ sung đã chốt áp dụng phần tương ứng, không tự thêm yêu cầu đã bị PDF mới bỏ."
+      ],
+      "previousVersion": "final_2:893"
+    }
+  ]
+}

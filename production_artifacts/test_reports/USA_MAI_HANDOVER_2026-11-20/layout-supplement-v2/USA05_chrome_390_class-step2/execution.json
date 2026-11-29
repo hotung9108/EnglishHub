@@ -1,0 +1,75 @@
+{
+  "id": "USA05_chrome_390_class-step2",
+  "parentId": "NFR_008",
+  "title": "Layout class-step2",
+  "requirement": "USA05",
+  "requirementDecisionIds": [
+    "SRS-USA-05"
+  ],
+  "variant": {
+    "browser": "chrome",
+    "width": 390,
+    "height": 844,
+    "form": "class-step2",
+    "skipInitialLogin": false
+  },
+  "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+  "startedAt": "2026-11-20T15:33:07.379Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:33:07.379Z",
+      "status": "PASSED",
+      "durationMs": 416
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:33:07.797Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-20T15:33:07.798Z",
+      "status": "PASSED",
+      "durationMs": 1774
+    },
+    {
+      "phase": "Execution",
+      "description": "Bố cục chrome 390x844: class-step2, zoom 100%",
+      "at": "2026-11-20T15:33:09.698Z",
+      "status": "FAILED",
+      "error": "TimeoutError: Missing visible control aside a[href=\"/admin/classes\"]\nWait timed out after 10195ms",
+      "stack": "TimeoutError: Missing visible control aside a[href=\"/admin/classes\"]\nWait timed out after 10195ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)",
+      "durationMs": 11099
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:33:20.937Z",
+      "status": "PASSED",
+      "durationMs": 197
+    }
+  ],
+  "screenshots": [
+    "USA05_chrome_390_class-step2/001-step.png",
+    "USA05_chrome_390_class-step2/002-failure.png",
+    "USA05_chrome_390_class-step2/003-final.png"
+  ],
+  "evidence": [
+    "USA05_chrome_390_class-step2/actual-viewport.json",
+    "USA05_chrome_390_class-step2/browser-network-and-loading.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "FAILED",
+  "reason": "TimeoutError: Missing visible control aside a[href=\"/admin/classes\"]\nWait timed out after 10195ms",
+  "failureType": "UI_WAIT_MISMATCH",
+  "durationMs": 13757,
+  "finishedAt": "2026-11-20T15:33:21.136Z"
+}

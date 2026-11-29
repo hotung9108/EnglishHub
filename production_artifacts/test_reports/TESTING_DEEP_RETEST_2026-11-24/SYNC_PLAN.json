@@ -1,0 +1,412 @@
+{
+  "date": "2026-11-24",
+  "sourceSHA": "454b635dd09e6024160080a4c1493d2291750598",
+  "plan": [
+    {
+      "task": "FE-95",
+      "cardId": "6af7e3e49c4469154c717f43",
+      "url": "https://trello.com/c/XpC4pr1t",
+      "pr": 411,
+      "status": "passed",
+      "suite_id": 306,
+      "mention": "@tinsntrn",
+      "actual": "Đã kiểm lại highlight 3 màu, tải lại vẫn giữ, xóa từng vùng và xóa tất cả. Tab xem bài chữa khôi phục đúng đáp án của lượt đã chọn; đối chiếu đáp án sai và nhận xét từng lượt đều đạt.",
+      "conclusion": "PASS các luồng chức năng đã kiểm. Chuyển Done (Sprint 10).",
+      "probes": [
+        {
+          "dir": "testing-deep-main-20261124",
+          "id": "reading-highlight-colors-persistence-remove"
+        },
+        {
+          "dir": "testing-deep-extra-20261124",
+          "id": "reading-review-mode-exact-attempt"
+        }
+      ],
+      "images": [
+        "test/selenium/reports/testing-deep-main-20261124/reading-highlight-colors-persistence-remove-three-colors.png",
+        "test/selenium/reports/testing-deep-extra-20261124/reading-review-mode-exact-attempt.png"
+      ],
+      "zip": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/FE-95-retest-20261124.zip",
+      "evidence": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/FE-95-evidence.json",
+      "sha256": "81368ed4e07e374b708e653df1f003d4ffcd76d1be69fafa7c3bfbe97301f22a",
+      "bytes": 267084
+    },
+    {
+      "task": "BE-84",
+      "cardId": "6afb0ec3e0dd76acbfa57d25",
+      "url": "https://trello.com/c/fkBfHScD",
+      "pr": 417,
+      "status": "passed",
+      "suite_id": 296,
+      "mention": "@thaisndoan",
+      "actual": "Đã có 2 lượt, lượt đầu chấm 7/10 và lượt sau đang làm. Giảm giới hạn xuống 1 trả 200, không tạo thêm lượt được (400), lượt đang làm vẫn nộp được và điểm 7 được giữ. Đóng rồi mở lại với hạn tương lai về PUBLISHED.",
+      "conclusion": "PASS theo chốt PM #352/#358 ngày 21/11: cho giảm cap và bảo lưu bài cũ. Không dùng AC cũ bắt trả 400 khi giảm dưới số lượt. Chuyển Done (Sprint 10). Riêng #352 chưa kiểm đủ thao tác sửa cap qua UI; #358 chưa kiểm thay cấu trúc module sau nộp, giữ các phần đó mở.",
+      "probes": [
+        {
+          "dir": "testing-deep-extra-20261124",
+          "id": "lower-cap-retains-progress-grade-and-reopen"
+        },
+        {
+          "dir": "testing-deep-extra-20261124",
+          "id": "list-lifecycle-open-close-reopen"
+        }
+      ],
+      "images": [
+        "test/selenium/reports/testing-deep-extra-20261124/lower-cap-retains-progress-grade-and-reopen.png"
+      ],
+      "zip": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/BE-84-retest-20261124.zip",
+      "evidence": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/BE-84-evidence.json",
+      "sha256": "2bee0d96b174e4f69b0767dd4bdc96eaf69c5df2ddb9e33403514ca5a7abf8af",
+      "bytes": 121609
+    },
+    {
+      "task": "FE-94",
+      "cardId": "6af7e31f23c8d470f5afffdd",
+      "url": "https://trello.com/c/CC5Hu08D",
+      "pr": 409,
+      "status": "failed",
+      "suite_id": 290,
+      "mention": "@tinsntrn",
+      "actual": "Toolbar và preview phía Học viên hoạt động, nội dung tệp vẫn giữ Markdown/HTML. Nhưng mở đúng trang chấm của Giáo viên vẫn thấy nguyên `**Daily** *English* <u>practice</u>`, chưa hiển thị đậm/nghiêng/gạch chân.",
+      "conclusion": "Chưa đạt phần hiển thị định dạng phía Giáo viên. Nhờ kiểm tra lại phần render bài Writing ở trang chấm rồi bàn giao retest. Chuyển về Ongoing.",
+      "probes": [
+        {
+          "dir": "testing-deep-extra-20261124",
+          "id": "writing-teacher-render-and-wordcount"
+        }
+      ],
+      "images": [
+        "test/selenium/reports/testing-deep-extra-20261124/writing-teacher-render-and-wordcount-teacher.png"
+      ],
+      "zip": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/FE-94-retest-20261124.zip",
+      "evidence": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/FE-94-evidence.json",
+      "sha256": "4669658b069bb93f548cf2a997ee27568b825847b538d13ec511fb8fdb762a86",
+      "bytes": 128934
+    },
+    {
+      "task": "FE-92",
+      "cardId": "6af7e2bbf612d958aad79573",
+      "url": "https://trello.com/c/pKohMgMB",
+      "pr": 401,
+      "status": "passed",
+      "suite_id": 278,
+      "mention": "@tinsntrn",
+      "actual": "Reset gọi API thật; mật khẩu mới đăng nhập 200, mật khẩu cũ 401. Hủy không đổi mật khẩu, sao chép hoạt động. Khi chặn request có thông báo lỗi và không báo thành công giả. Mô phỏng mạng trễ 1,8 giây: nút disabled, có spinner, chỉ gửi 1 POST.",
+      "conclusion": "PASS các luồng đã kiểm. Chuyển Done (Sprint 10).",
+      "probes": [
+        {
+          "dir": "testing-deep-main-20261124",
+          "id": "reset-real-api"
+        },
+        {
+          "dir": "testing-deep-extra-20261124",
+          "id": "reset-network-error-no-fake-success"
+        },
+        {
+          "dir": "testing-deep-loading-rbac-20261124",
+          "id": "reset-loading-and-single-request"
+        }
+      ],
+      "images": [
+        "test/selenium/reports/testing-deep-main-20261124/reset-real-api-redacted.png",
+        "test/selenium/reports/testing-deep-loading-rbac-20261124/reset-loading-and-single-request.png"
+      ],
+      "zip": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/FE-92-retest-20261124.zip",
+      "evidence": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/FE-92-evidence.json",
+      "sha256": "c8178e5ed59fbd0a2a876fcdaae5b720a7de2109f7ab0f8cbc8f8022215b88a0",
+      "bytes": 258352
+    },
+    {
+      "task": "FE-98",
+      "cardId": "6afb0ed2458b4d103dff1d09",
+      "url": "https://trello.com/c/kHwBxdCK",
+      "pr": 398,
+      "status": "passed",
+      "suite_id": 287,
+      "mention": "@thaisndoan",
+      "actual": "Đã kiểm đúng thao tác trên danh sách: hủy mở giữ DRAFT, mở thành PUBLISHED; hủy khóa giữ PUBLISHED, khóa thành CLOSED; mở lại với hạn tương lai thành PUBLISHED. Có đọc API sau từng thao tác.",
+      "conclusion": "PASS luồng mở/khóa/mở lại từ danh sách. Chuyển Done (Sprint 10).",
+      "probes": [
+        {
+          "dir": "testing-deep-extra-20261124",
+          "id": "list-lifecycle-open-close-reopen"
+        }
+      ],
+      "images": [
+        "test/selenium/reports/testing-deep-extra-20261124/list-lifecycle-open-close-reopen.png"
+      ],
+      "zip": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/FE-98-retest-20261124.zip",
+      "evidence": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/FE-98-evidence.json",
+      "sha256": "f2649873b14ade7fa28ff9f592ea840a8e909e4e14b0e68a34adac33c2a7ef07",
+      "bytes": 131616
+    },
+    {
+      "task": "FE-99",
+      "cardId": "6afb0ed403a86d9d8681a598",
+      "url": "https://trello.com/c/8ayt4tUB",
+      "pr": 404,
+      "status": "passed",
+      "suite_id": 280,
+      "mention": "@thaisndoan",
+      "actual": "Admin sửa chuyên môn và API đọc lại đúng. Giáo viên chỉ xem, trường readOnly; gọi PUT hồ sơ kèm specialization khác cũng không thay được chuyên môn Admin đặt. Giáo viên LOCKED hiển thị đúng chuyên môn thật và nhãn Đã khóa.",
+      "conclusion": "PASS các luồng dữ liệu/quyền đã kiểm theo chốt PM. PR422 chỉ sửa test, PR404 là phần triển khai chính. Chuyển Done (Sprint 10). #338 còn phạm vi sửa hồ sơ Học viên/chỉnh sửa khác chưa kiểm đủ, không đóng theo kết quả chuyên môn này.",
+      "probes": [
+        {
+          "dir": "testing-deep-main-20261124",
+          "id": "specialization-admin-edit-teacher-readonly"
+        },
+        {
+          "dir": "testing-deep-independent-20261124",
+          "id": "locked-teacher-real-specialization-list-detail"
+        },
+        {
+          "dir": "testing-deep-loading-rbac-20261124",
+          "id": "teacher-api-cannot-change-specialization"
+        }
+      ],
+      "images": [
+        "test/selenium/reports/testing-deep-main-20261124/specialization-admin-edit-teacher-readonly.png",
+        "test/selenium/reports/testing-deep-independent-20261124/locked-teacher-real-specialization-list-detail.png"
+      ],
+      "zip": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/FE-99-retest-20261124.zip",
+      "evidence": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/FE-99-evidence.json",
+      "sha256": "4ed16baf85b584877c87208555ec9b23f18ff022cf6230183e079f1bb3b23bb4",
+      "bytes": 166165
+    },
+    {
+      "task": "FE-101",
+      "cardId": "6afb0ed9a71b92a5f51b4c9a",
+      "url": "https://trello.com/c/IM6nUskC",
+      "pr": 388,
+      "status": "failed",
+      "suite_id": 285,
+      "mention": "@tinsntrn @hvittung",
+      "actual": "Cảnh báo câu chưa làm và hủy/xác nhận xóa hoạt động. Tuy nhiên modal chưa nói rõ bảo lưu điểm. Đối chứng trước/sau: trước xóa có điểm 7/10, timeline 70%; sau xóa timeline và skillAverages rỗng. Admin vẫn đọc điểm 7, còn Giáo viên/Học viên đọc bản chấm trả 404.",
+      "conclusion": "Chưa đạt yêu cầu bảo lưu lịch sử trên báo cáo/sổ điểm theo chốt PM #351. Không kết luận DB đã xóa điểm. Nhờ phối hợp Backend kiểm quyền truy cập và báo cáo sau xóa; modal có thể sửa cùng FE-106 theo PM. Giữ #351 mở, chuyển thẻ về Ongoing; #356 đã đóng và phần cảnh báo bài trống vẫn đạt.",
+      "probes": [
+        {
+          "dir": "testing-deep-independent-20261124",
+          "id": "delete-warning-and-history-rbac"
+        },
+        {
+          "dir": "testing-deep-teacher-ai-and-history-20261124",
+          "id": "report-before-after-soft-delete-control"
+        }
+      ],
+      "images": [
+        "test/selenium/reports/testing-deep-independent-20261124/delete-warning-and-history-rbac-warning.png",
+        "test/selenium/reports/testing-deep-teacher-ai-and-history-20261124/report-before-after-soft-delete-control.png"
+      ],
+      "zip": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/FE-101-retest-20261124.zip",
+      "evidence": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/FE-101-evidence.json",
+      "sha256": "08986c1f516aaf3c7722f704e8b7bd22b5097d6b24c4d9027ce2c761388f85d2",
+      "bytes": 253209
+    },
+    {
+      "task": "BE-89",
+      "cardId": "6b00163d0ef6544524688684",
+      "url": "https://trello.com/c/MFIbL4Z1",
+      "pr": 397,
+      "status": "passed",
+      "suite_id": 309,
+      "mention": "@tunnguyn601",
+      "actual": "Admin đọc được chi tiết và lịch sử sửa điểm sau khi bài đã xóa mềm. Danh sách có tên bài/lớp/giáo viên/học viên; tìm bài, mở Drawer có nhận xét đã sửa và xuất CSV có các cột liên quan. Đối chứng độc lập Admin vẫn đọc được điểm 7 sau xóa.",
+      "conclusion": "PASS chức năng Admin đã kiểm. Chuyển Done (Sprint 10). Chưa có phép đo SQL runtime để chứng nhận không N+1; không lấy lỗi quyền Giáo viên của FE-101 để đánh trượt chức năng Admin này.",
+      "probes": [
+        {
+          "dir": "testing-deep-main-20261124",
+          "id": "admin-grading-detail-history-soft-deleted"
+        },
+        {
+          "dir": "testing-deep-main-20261124",
+          "id": "audit-ui-search-drawer-csv"
+        },
+        {
+          "dir": "testing-deep-independent-20261124",
+          "id": "delete-warning-and-history-rbac"
+        }
+      ],
+      "images": [
+        "test/selenium/reports/testing-deep-main-20261124/audit-ui-search-drawer-csv-drawer.png"
+      ],
+      "zip": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/BE-89-retest-20261124.zip",
+      "evidence": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/BE-89-evidence.json",
+      "sha256": "bda0746447f25c284a7960297cf5efe570656f9a9ddf542fa10a6b7d71db14d8",
+      "bytes": 193235
+    },
+    {
+      "task": "BE-90",
+      "cardId": "6b0047a687830bfa6b4d6a5b",
+      "url": "https://trello.com/c/dFQtgh3Y",
+      "pr": 399,
+      "status": "blocked",
+      "suite_id": 291,
+      "mention": "@tunnguyn601 @hvittung",
+      "actual": "Writing/Speaking đã kiểm biên 0, 10MiB−1, đúng 10MiB, 10MiB+1. Bỏ khai báo size rồi PUT object thật quá giới hạn vẫn bị Backend chặn 400 khi submit. Ký 100 bytes nhưng PUT 101 bytes bị storage chặn 403.",
+      "conclusion": "Giới hạn presigned đã đạt trong các ca đã kiểm. Nhưng AC còn yêu cầu multipart/MaxUploadSizeExceededException, triển khai hiện tại dùng presigned và chưa thấy chốt PM thay tiêu chí. Nhờ đối chiếu lại phạm vi thẻ: sửa AC theo kiến trúc đã chấp nhận hoặc bổ sung phần còn thiếu. Chưa nghiệm thu toàn thẻ, chuyển Ongoing; không ghi là lỗi chặn dung lượng thực tế.",
+      "probes": [
+        {
+          "dir": "testing-deep-main-20261124",
+          "id": "upload-size-boundaries"
+        },
+        {
+          "dir": "testing-deep-extra-20261124",
+          "id": "oversized-storage-actual-object-rejected"
+        },
+        {
+          "dir": "testing-deep-independent-20261124",
+          "id": "signed-length-cannot-upload-larger-than-declared"
+        }
+      ],
+      "images": [
+        "test/selenium/reports/testing-deep-extra-20261124/oversized-storage-actual-object-rejected.png"
+      ],
+      "zip": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/BE-90-retest-20261124.zip",
+      "evidence": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/BE-90-evidence.json",
+      "sha256": "4b636b72b416721c8e6a879bf781a17949ae1ae13063ceba7f2140feccb9c6d2",
+      "bytes": 155179
+    },
+    {
+      "task": "FE-106",
+      "cardId": "6b0056fac346a47f2abadcb0",
+      "url": "https://trello.com/c/DRDZd30S",
+      "pr": 412,
+      "status": "failed",
+      "suite_id": 309,
+      "mention": "@tinsntrn @hvittung",
+      "actual": "5 KPI chính khớp response overview, đủ 7 thẻ chỉ số; CSV và các route Admin đã kiểm hoạt động. Nhưng ở đúng CSS viewport 390/414/768px, scrollWidth đều 804px: trang báo cáo tràn ngang. Desktop 1440px không tràn.",
+      "conclusion": "Nhờ sửa responsive rồi bàn giao retest, chuyển Ongoing. Không đánh lỗi vì bỏ AdminSettings: PM đã chấp nhận trong PR412. Còn 5 nhóm PM giao cần kiểm đủ: mã học viên STD+6 số; mã lớp nhập hoặc tự sinh; StudentPicker server/debounce/phân trang; điểm thang10 và cột raw được giữ; lọc ngày sổ điểm qua FE-105/PR405. Không dùng PASS KPI để nghiệm thu toàn module.",
+      "probes": [
+        {
+          "dir": "testing-deep-exact-css-viewport-20261124",
+          "id": "admin-reports-kpi-vs-api-and-responsive"
+        },
+        {
+          "dir": "testing-deep-main-20261124",
+          "id": "admin-pages-smoke-responsive-and-reports-csv"
+        }
+      ],
+      "images": [
+        "test/selenium/reports/testing-deep-exact-css-viewport-20261124/admin-reports-kpi-vs-api-and-responsive-390.png",
+        "test/selenium/reports/testing-deep-exact-css-viewport-20261124/admin-reports-kpi-vs-api-and-responsive-768.png"
+      ],
+      "zip": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/FE-106-retest-20261124.zip",
+      "evidence": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/FE-106-evidence.json",
+      "sha256": "14580ad8ced389ef145c92814611fd9e3854c95022736a4eed12f2f98720d040",
+      "bytes": 84314
+    },
+    {
+      "task": "FE-83",
+      "cardId": "6af15efc8df9694e39cd221d",
+      "url": "https://trello.com/c/5lLwWPCV",
+      "pr": 418,
+      "status": "blocked",
+      "suite_id": 307,
+      "mention": "@tunnguyn601 @hvittung",
+      "actual": "Nút xuất đã có, tải xong CSV 439 bytes trong 372ms, BOM efbbbf, đúng dữ liệu học viên đã nộp/chưa nộp và điểm fixture. Lỗi cũ không tải được tệp sau 60 giây không còn trong ca này.",
+      "conclusion": "Tệp thực tế vẫn là .csv trong khi thẻ ghi .xlsx và quy ước tên khác. Chưa tìm thấy chốt PM chấp nhận đổi định dạng. Nhờ thống nhất tiêu chí hoặc hoàn thiện XLSX; chưa đóng #154 vì tiêu chí retest còn đúng định dạng. Chuyển Ongoing, không ghi sai thành thiếu nút hay không tải được file.",
+      "probes": [
+        {
+          "dir": "testing-deep-main-20261124",
+          "id": "teacher-export-download"
+        }
+      ],
+      "images": [
+        "test/selenium/reports/testing-deep-main-20261124/teacher-export-download.png"
+      ],
+      "zip": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/FE-83-retest-20261124.zip",
+      "evidence": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/FE-83-evidence.json",
+      "sha256": "4c2c76d0e81f624a94890f9d1a9b9bb294ddbe7557159be2d57ac4fc2d7b2b6d",
+      "bytes": 128647
+    },
+    {
+      "task": "FE-107",
+      "cardId": "6b03bb060bd0873969e4b507",
+      "url": "https://trello.com/c/iEk3fEQu",
+      "pr": 419,
+      "status": "failed",
+      "suite_id": 310,
+      "mention": "@tinsntrn",
+      "actual": "Đã đạt: dấu sao Email/Mật khẩu login; chặn mật khẩu mới trùng trên UI; nhãn tiêu đề/module; tên lớp trống có lỗi chữ và chặn bước tiếp; học viên chưa có bài có ghi chú hạn chế dữ liệu. Còn 2 điểm: Giáo viên chưa có lớp chỉ được gợi ý đổi bộ lọc, thiếu hướng dẫn liên hệ; submit email trống chưa hiện lỗi chữ đỏ ngay, chỉ hiện sau blur.",
+      "conclusion": "Nhờ kiểm tra lại 2 nhánh trên; chuyển Ongoing. Đóng riêng #376/#366/#378/#408 đã đạt; giữ #377/#368. #406 mới xác nhận guard UI, chưa đủ kiểm Backend/3 vai trò theo BE-91 nên giữ mở.",
+      "probes": [
+        {
+          "dir": "testing-deep-main-20261124",
+          "id": "required-login-labels"
+        },
+        {
+          "dir": "testing-deep-main-20261124",
+          "id": "student-teacher-empty-class-guidance"
+        },
+        {
+          "dir": "testing-deep-independent-20261124",
+          "id": "email-empty-submit-vs-blur"
+        },
+        {
+          "dir": "testing-deep-mobile-and-validation-20261124",
+          "id": "empty-class-name-inline-and-no-create"
+        },
+        {
+          "dir": "testing-deep-independent-20261124",
+          "id": "assignment-title-module-labels-linked"
+        },
+        {
+          "dir": "testing-deep-independent-20261124",
+          "id": "no-submissions-student-explanation"
+        }
+      ],
+      "images": [
+        "test/selenium/reports/testing-deep-main-20261124/student-teacher-empty-class-guidance.png",
+        "test/selenium/reports/testing-deep-independent-20261124/email-empty-submit-vs-blur-submit.png",
+        "test/selenium/reports/testing-deep-independent-20261124/email-empty-submit-vs-blur-blur.png",
+        "test/selenium/reports/testing-deep-main-20261124/required-login-labels.png",
+        "test/selenium/reports/testing-deep-mobile-and-validation-20261124/empty-class-name-inline-and-no-create.png",
+        "test/selenium/reports/testing-deep-independent-20261124/assignment-title-module-labels-linked.png",
+        "test/selenium/reports/testing-deep-independent-20261124/no-submissions-student-explanation.png"
+      ],
+      "zip": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/FE-107-retest-20261124.zip",
+      "evidence": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/FE-107-evidence.json",
+      "sha256": "750f042de39cf2b2d03fe94bb71e0095aa094bf7da2578b81070cf33ffa70516",
+      "bytes": 998279
+    },
+    {
+      "task": "FE-108",
+      "cardId": "6b03bb0d503eb64ab1ffc46b",
+      "url": "https://trello.com/c/9b6DEtvD",
+      "pr": 420,
+      "status": "blocked",
+      "suite_id": 299,
+      "mention": "@tinsntrn @tunnguyn601",
+      "actual": "Bộ lọc Mở/Đóng/Nháp đúng bài fixture. Khi chủ động làm POST tạo module thất bại, UI cảnh báo và không gửi PATCH publish. Giáo viên Writing đã có lượt AI_GRADED, điểm 3,5 tự hiện trước F5 và giữ sau F5. Speaking phía Giáo viên và các lượt Học viên cuối trả FAILED từ dịch vụ.",
+      "conclusion": "Đóng riêng #209 và #369 đã đạt. Giữ #379 để nghiệm thu đủ Writing/Speaking trên đúng màn; nhờ phối hợp AI/Backend kiểm nhánh FAILED rồi bàn giao lại. Không lấy 202 hoặc một lượt Writing thành công để PASS toàn bộ AI; không quy FAILED của dịch vụ thành lỗi polling FE. Chuyển Ongoing.",
+      "probes": [
+        {
+          "dir": "testing-deep-main-20261124",
+          "id": "assignment-status-filters"
+        },
+        {
+          "dir": "testing-deep-extra-20261124",
+          "id": "create-module-failure-blocks-publish"
+        },
+        {
+          "dir": "testing-deep-teacher-ai-and-history-20261124",
+          "id": "ai-teacher-original-issue379"
+        },
+        {
+          "dir": "testing-deep-ai-settled-20261124",
+          "id": "ai-live-correct-student-route-writing-speaking"
+        }
+      ],
+      "images": [
+        "test/selenium/reports/testing-deep-main-20261124/assignment-status-filters.png",
+        "test/selenium/reports/testing-deep-extra-20261124/create-module-failure-blocks-publish.png",
+        "test/selenium/reports/testing-deep-teacher-ai-and-history-20261124/ai-teacher-original-issue379-WRITING-teacher-live.png",
+        "test/selenium/reports/testing-deep-teacher-ai-and-history-20261124/ai-teacher-original-issue379-SPEAKING-teacher-live.png"
+      ],
+      "zip": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/FE-108-retest-20261124.zip",
+      "evidence": "production_artifacts/test_reports/TESTING_DEEP_RETEST_2026-11-24/sync-evidence/FE-108-evidence.json",
+      "sha256": "dffb816414f5495030de1afdf5a9f1793f993b2d48157d7250fa3cd4b5878d0d",
+      "bytes": 569689
+    }
+  ]
+}

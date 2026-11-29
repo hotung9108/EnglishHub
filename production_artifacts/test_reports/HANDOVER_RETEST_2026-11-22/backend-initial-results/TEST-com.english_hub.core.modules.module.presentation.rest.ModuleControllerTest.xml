@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.module.presentation.rest.ModuleControllerTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-22T10:41:32.542Z" hostname="TUS" time="0.126">
+  <properties/>
+  <testcase name="mapsAudioConfirmResponseForReadyAndFailedStatuses()" classname="com.english_hub.core.modules.module.presentation.rest.ModuleControllerTest" time="0.069"/>
+  <testcase name="mapsAudioUploadUrlResponse()" classname="com.english_hub.core.modules.module.presentation.rest.ModuleControllerTest" time="0.004"/>
+  <testcase name="mapsListResponseWithOrderAndScore()" classname="com.english_hub.core.modules.module.presentation.rest.ModuleControllerTest" time="0.004"/>
+  <testcase name="mapsDetailResponse()" classname="com.english_hub.core.modules.module.presentation.rest.ModuleControllerTest" time="0.002"/>
+  <testcase name="mapsAudioUploadUrlDatabaseFailureToServerError()" classname="com.english_hub.core.modules.module.presentation.rest.ModuleControllerTest" time="0.034"/>
+  <testcase name="mapsUpdateAndDeleteResponses()" classname="com.english_hub.core.modules.module.presentation.rest.ModuleControllerTest" time="0.004"/>
+  <testcase name="mapsCreateResponse()" classname="com.english_hub.core.modules.module.presentation.rest.ModuleControllerTest" time="0.003"/>
+  <testcase name="mapsModuleAudioDownloadUrlResponse()" classname="com.english_hub.core.modules.module.presentation.rest.ModuleControllerTest" time="0.003"/>
+  <system-out><![CDATA[2026-11-22T17:41:32.645+07:00 DEBUG 13132 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : 8 mappings in org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping
+2026-11-22T17:41:32.645+07:00 DEBUG 13132 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-11-22T17:41:32.646+07:00 DEBUG 13132 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-11-22T17:41:32.646+07:00  INFO 13132 --- [english_hub_backend_core] [    Test worker] o.s.mock.web.MockServletContext          : Initializing Spring TestDispatcherServlet ''
+2026-11-22T17:41:32.646+07:00  INFO 13132 --- [english_hub_backend_core] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-22T17:41:32.647+07:00  INFO 13132 --- [english_hub_backend_core] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-11-22T17:41:32.650+07:00 DEBUG 13132 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.module.presentation.rest.ModuleController#requestAudioUpload(long, AudioUploadUrlRequest)
+2026-11-22T17:41:32.653+07:00 DEBUG 13132 --- [english_hub_backend_core] [    Test worker] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [AudioUploadUrlRequest[mimeType=audio/mpeg]]
+2026-11-22T17:41:32.656+07:00 DEBUG 13132 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.english_hub.core.common.GlobalExceptionHandler#handleDatabaseError()
+2026-11-22T17:41:32.657+07:00 DEBUG 13132 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:41:32.657+07:00 DEBUG 13132 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [ApiError[error=Lỗi máy chủ.]]
+2026-11-22T17:41:32.659+07:00 DEBUG 13132 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.dao.DataAccessResourceFailureException: metadata save failed]
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

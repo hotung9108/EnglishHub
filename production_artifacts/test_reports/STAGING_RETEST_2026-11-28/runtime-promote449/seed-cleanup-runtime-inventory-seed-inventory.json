@@ -1,0 +1,151 @@
+{
+  "users": {
+    "page": 1,
+    "limit": 100,
+    "total": 77
+  },
+  "classes": {
+    "page": 1,
+    "limit": 100,
+    "total": 251
+  },
+  "oldQaUsers": [
+    {
+      "id": 2200,
+      "email": "sel179510807102828222a-teacher-ecc88fcb94@example.invalid"
+    },
+    {
+      "id": 2201,
+      "email": "sel179510807102828222a-student-691dd69123@example.invalid"
+    },
+    {
+      "id": 2202,
+      "email": "sel179510807102828222a-outsider-540571be82@example.invalid"
+    },
+    {
+      "id": 2203,
+      "email": "sel179510807102828222a-other-d232905e7d@example.invalid"
+    },
+    {
+      "id": 2204,
+      "email": "sel179510807102828222a-locked-37613ebaa4@example.invalid"
+    },
+    {
+      "id": 2205,
+      "email": "sel179510807102828222a-profile-7591f0384f@example.invalid"
+    },
+    {
+      "id": 2206,
+      "email": "sel179510807102828222a-empty-4bb0e81fba@example.invalid"
+    },
+    {
+      "id": 2207,
+      "email": "sel179510807102828222a-uiadmin-bb7523934b@example.invalid"
+    },
+    {
+      "id": 2208,
+      "email": "sel179510807102828222a-account-82581c24ab@example.invalid"
+    },
+    {
+      "id": 2209,
+      "email": "sel179510807102828222a-roletransition-b198537bf3@example.invalid"
+    },
+    {
+      "id": 6557,
+      "email": "sel179588311375374ff4b-teacher-3b2b5b8cc9@example.invalid"
+    },
+    {
+      "id": 6558,
+      "email": "sel179588311375374ff4b-student-ba2ff77c38@example.invalid"
+    },
+    {
+      "id": 6559,
+      "email": "sel179588311375374ff4b-outsider-af64e49672@example.invalid"
+    },
+    {
+      "id": 6560,
+      "email": "sel179588311375374ff4b-other-74a4e14ea7@example.invalid"
+    },
+    {
+      "id": 6561,
+      "email": "sel179588311375374ff4b-locked-70a8561eac@example.invalid"
+    },
+    {
+      "id": 6562,
+      "email": "sel179588311375374ff4b-profile-b529cae005@example.invalid"
+    },
+    {
+      "id": 6563,
+      "email": "sel179588311375374ff4b-empty-5b5eb7f7dc@example.invalid"
+    },
+    {
+      "id": 6564,
+      "email": "sel179588311375374ff4b-uiadmin-5fab2b003a@example.invalid"
+    },
+    {
+      "id": 6565,
+      "email": "sel179588311375374ff4b-lockedbadgeteacher-c00ced90f2@example.invalid"
+    },
+    {
+      "id": 6566,
+      "email": "sel1795883171798e14003-teacher-caaaaf1e8c@example.invalid"
+    },
+    {
+      "id": 6567,
+      "email": "sel1795883171798e14003-student-dedb6eed51@example.invalid"
+    },
+    {
+      "id": 6568,
+      "email": "sel1795883171798e14003-outsider-cd3ef4d443@example.invalid"
+    },
+    {
+      "id": 6569,
+      "email": "sel1795883171798e14003-other-465cd7c2a3@example.invalid"
+    },
+    {
+      "id": 6570,
+      "email": "sel1795883171798e14003-locked-0b10c9e5d6@example.invalid"
+    },
+    {
+      "id": 6571,
+      "email": "sel1795883171798e14003-profile-e2883f53d2@example.invalid"
+    },
+    {
+      "id": 6572,
+      "email": "sel1795883171798e14003-empty-ac1ea5aab6@example.invalid"
+    },
+    {
+      "id": 6573,
+      "email": "sel1795883171798e14003-uiadmin-c7af05228e@example.invalid"
+    },
+    {
+      "id": 6574,
+      "email": "sel1795883198046a6e25c-teacher-46223426a6@example.invalid"
+    },
+    {
+      "id": 6575,
+      "email": "sel1795883198046a6e25c-student-cc7214d47d@example.invalid"
+    },
+    {
+      "id": 6576,
+      "email": "sel1795883198046a6e25c-outsider-598030a0cb@example.invalid"
+    },
+    {
+      "id": 6577,
+      "email": "sel1795883198046a6e25c-other-18d3de63a1@example.invalid"
+    },
+    {
+      "id": 6578,
+      "email": "sel1795883198046a6e25c-locked-4ad4a34dd7@example.invalid"
+    },
+    {
+      "id": 6579,
+      "email": "sel1795883198046a6e25c-profile-1993c0c449@example.invalid"
+    },
+    {
+      "id": 6580,
+      "email": "sel1795883198046a6e25c-empty-b3ce72cc42@example.invalid"
+    }
+  ],
+  "fixturePrefix": "SEL179588311375374ff4b"
+}

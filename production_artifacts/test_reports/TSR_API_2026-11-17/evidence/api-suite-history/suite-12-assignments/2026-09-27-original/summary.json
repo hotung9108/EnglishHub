@@ -1,0 +1,78 @@
+{
+  "suite": 12,
+  "group": "Assignments",
+  "date": "2026-09-27",
+  "kind": "RECOVERED_ORIGINAL",
+  "report": "suite-12-assignments/2026-09-27-original/report.html",
+  "originalAttachment": "https://trello.com/1/cards/6ab6a9cea22e650799f147d0/attachments/6ab93e2d2379fa20ef47100f/download/BE15-Assignments-Report.html",
+  "trelloCard": "https://trello.com/c/DagILfwY",
+  "trelloCardId": "6ab6a9cea22e650799f147d0",
+  "trelloCurrentName": "[QA-14] API Assignments chạy test case",
+  "originalSha256": "0e63c93c39d35f669c80408c4acb1878c5c6d46c3afdd05cb634c40e44468bc1",
+  "matchesOldTsrManifest": true,
+  "matchedSourceName": "BE15-Assignments-Report API Assignments chạy test case.html",
+  "localOriginal": "D:\\ki7\\prj1-archive\\suite-history-recovery-20261117\\originals\\6ab93e2d2379fa20ef47100f.html",
+  "displayTimeInReport": "Sunday, 27 September 2026 23:01:57",
+  "assessmentCaseCountsFromTsr": {
+    "Passed": 75,
+    "Failed": 1
+  },
+  "supportCaseCountsFromTsr": {
+    "Passed": 16
+  },
+  "newmanSummaryFromOriginal": {
+    "Requests": {
+      "total": 190,
+      "failed": 0
+    },
+    "Prerequest Scripts": {
+      "total": 92,
+      "failed": 0
+    },
+    "Test Scripts": {
+      "total": 92,
+      "failed": 0
+    },
+    "Assertions": {
+      "total": 105,
+      "failed": 1
+    },
+    "Skipped Tests": {
+      "total": 0,
+      "failed": null
+    }
+  },
+  "candidateLocalCommit": "230a50b9be71165794c5020455e037761311cd16",
+  "verifiedApplicationBuild": null,
+  "commitConfidence": "UNVERIFIED_LOCAL_HEAD_CANDIDATE",
+  "notes": "HTML gốc 1 assertion FAIL ở Qase #1541. Phản hồi thiếu maxSubmissions; không đủ cơ sở gọi là DB không lưu. Có 16 bước Support ngoài 76 ca Assessment.",
+  "trelloComments": [
+    {
+      "at": "2026-09-27T16:54:58.080Z",
+      "text": "Đã hoàn thành nhiệm vụ",
+      "url": "https://trello.com/c/DagILfwY#comment-6ab94a620c951d1351e66beb"
+    },
+    {
+      "at": "2026-09-27T16:03:06.405Z",
+      "text": "[BE15-Assignments-Report.html](https://trello.com/1/cards/6ab6a9cea22e650799f147d0/attachments/6ab93e2d2379fa20ef47100f/download/BE15-Assignments-Report.html \"‌\") báo cáo test run api Assignments",
+      "url": "https://trello.com/c/DagILfwY#comment-6ab93e3abf72824cd8e56325"
+    }
+  ],
+  "issueLinks": [
+    {
+      "number": 76,
+      "url": "https://github.com/hotung9108/EnglishHub/issues/76",
+      "title": "Endpoint GET /assignments/{id} (và có thể PUT /assignments/{id} — response của chính request update) không trả field maxSubmissions trong JSON, dù cột max_submissions trong DB có giá trị đúng.",
+      "stateNowInSnapshot": "CLOSED",
+      "createdAt": "2026-09-27T15:29:15Z",
+      "closedAt": "2026-10-14T13:46:56Z",
+      "comments": [
+        {
+          "url": "https://github.com/hotung9108/EnglishHub/issues/76#issuecomment-6169859307",
+          "text": "Retest issue #76 trên staging ngày 13/10/2026: **PASS**.\n\n- GET chi tiết bài tập trả field maxSubmissions = 2.\n- PUT maxSubmissions lần lượt thành 3 và 5: response trả đúng giá trị; GET lại khớp giá trị đã cập nhật.\n- PUT chỉ description: response và GET lại vẫn giữ maxSubmissions = 5.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438461/BANG-CHUNG.html)"
+        }
+      ]
+    }
+  ],
+  "exportSource": "TSR_case_results.csv (recovered 08/10); not independently claiming same execution as HTML"
+}

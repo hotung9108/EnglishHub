@@ -1,0 +1,3763 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "LOGIN_026_STUDENT",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Xác thực",
+      "requirement": "UC001",
+      "title": "Học viên nhập sai mật khẩu rồi sửa đúng trên cùng form",
+      "precondition": "Học viên thử nghiệm ACTIVE; phiên trình duyệt mới",
+      "steps": "1. Đăng nhập bằng email đúng và mật khẩu sai.\n2. Kiểm tra từ chối, không có phiên.\n3. Thay bằng mật khẩu đúng trên cùng form.\n4. Gửi lại; kiểm tra dashboard và danh tính từ API bằng phiên trình duyệt.",
+      "testData": "Fixture student của lượt chạy; không ghi mật khẩu",
+      "expected": "Lần đầu từ chối; sau sửa đúng, xác thực đúng ID/email/vai trò STUDENT và vào dashboard student.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC001": {
+          "pdfPage": 19,
+          "printedPage": 17,
+          "latexLines": "99-109"
+        }
+      }
+    },
+    {
+      "id": "LOGIN_028_LOCKED_TEACHER",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Xác thực",
+      "requirement": "UC001",
+      "title": "Từ chối đăng nhập giáo viên bị khóa với mật khẩu đúng",
+      "precondition": "Tạo teacher riêng; khóa và đọc lại đúng ID/email/status LOCKED bằng admin điều phối",
+      "steps": "1. Mở login phiên mới.\n2. Nhập thông tin đúng của teacher bị khóa.\n3. Kiểm tra không có phiên, ở lại login và có thông báo tạm khóa.",
+      "testData": "Teacher LOCKED mới tạo cho ca; được ghi vào journal cleanup",
+      "expected": "Không cấp phiên, ở lại login; hiển thị tài khoản đang bị tạm khóa.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC001": {
+          "pdfPage": 19,
+          "printedPage": 17,
+          "latexLines": "102,110"
+        }
+      }
+    },
+    {
+      "id": "LOGIN_028_LOCKED_ADMIN",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Xác thực",
+      "requirement": "UC001",
+      "title": "Từ chối đăng nhập admin thử nghiệm bị khóa với mật khẩu đúng",
+      "precondition": "Tạo admin riêng; khóa và đọc lại đúng ID/email/status LOCKED bằng admin điều phối; không khóa admin điều phối",
+      "steps": "1. Mở login phiên mới.\n2. Nhập thông tin đúng của admin thử nghiệm bị khóa.\n3. Kiểm tra không có phiên, ở lại login và có thông báo tạm khóa.",
+      "testData": "Admin LOCKED mới tạo cho ca; được ghi vào journal cleanup",
+      "expected": "Không cấp phiên, ở lại login; hiển thị tài khoản đang bị tạm khóa.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC001": {
+          "pdfPage": 19,
+          "printedPage": 17,
+          "latexLines": "102,110"
+        }
+      }
+    },
+    {
+      "id": "LOGOUT_006_TEACHER",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Xác thực",
+      "requirement": "UC002",
+      "title": "Đăng xuất giáo viên, kết thúc phiên và chặn dashboard",
+      "precondition": "TEACHER thử nghiệm ACTIVE, đã đăng nhập bằng UI",
+      "steps": "1. Đăng nhập và xác minh danh tính bằng API.\n2. Chọn Đăng xuất.\n3. Kiểm tra về login và không còn token.\n4. Mở dashboard cũ, phải yêu cầu đăng nhập.",
+      "testData": "Fixture TEACHER, không ghi mật khẩu/token",
+      "expected": "Phiên cục bộ kết thúc; về login; không truy cập được dashboard yêu cầu xác thực. Không bắt buộc thông báo theo tài liệu đã chốt.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC002": {
+          "pdfPage": 22,
+          "printedPage": 20,
+          "latexLines": "131-155"
+        }
+      }
+    },
+    {
+      "id": "LOGOUT_006_STUDENT",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Xác thực",
+      "requirement": "UC002",
+      "title": "Đăng xuất học viên, kết thúc phiên và chặn dashboard",
+      "precondition": "STUDENT thử nghiệm ACTIVE, đã đăng nhập bằng UI",
+      "steps": "1. Đăng nhập và xác minh danh tính bằng API.\n2. Chọn Đăng xuất.\n3. Kiểm tra về login và không còn token.\n4. Mở dashboard cũ, phải yêu cầu đăng nhập.",
+      "testData": "Fixture STUDENT, không ghi mật khẩu/token",
+      "expected": "Phiên cục bộ kết thúc; về login; không truy cập được dashboard yêu cầu xác thực. Không bắt buộc thông báo theo tài liệu đã chốt.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC002": {
+          "pdfPage": 22,
+          "printedPage": 20,
+          "latexLines": "131-155"
+        }
+      }
+    },
+    {
+      "id": "LOGOUT_007_ADMIN",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Xác thực",
+      "requirement": "UC002",
+      "title": "Phiên admin đã đăng xuất thu hồi refresh token, không cấp lại phiên mới",
+      "precondition": "ADMIN thử nghiệm ACTIVE, đã đăng nhập; giữ refresh token chỉ trong bộ nhớ và danh sách che bí mật",
+      "steps": "1. Đăng nhập UI và kiểm chứng API danh tính.\n2. Giữ refresh token của phiên trong bộ nhớ, không lưu bản rõ.\n3. Đăng xuất UI và kiểm tra storage trình duyệt đã xóa token.\n4. Gửi POST /auth/refresh với refresh token vừa thu hồi.",
+      "testData": "Phiên ADMIN thử nghiệm, không ghi token",
+      "expected": "Storage trình duyệt xóa sạch token; POST /auth/refresh từ chối refresh token đã thu hồi (400/401/403/404) và không cấp accessToken mới theo DEC-LOGOUT-REFRESH.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC002": {
+          "pdfPage": 22,
+          "printedPage": 20,
+          "latexLines": "135-155"
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC002",
+        "DEC-LOGOUT-REFRESH",
+        "DEC-LOGOUT-NO-TOAST"
+      ]
+    },
+    {
+      "id": "PROF_013_MIN_BELOW",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Tài khoản cá nhân",
+      "requirement": "UC003",
+      "title": "Họ tên 1 ký tự, biên tối thiểu đã chốt 2",
+      "precondition": "Tạo tài khoản thử nghiệm riêng cho ca; đăng nhập và mở Hồ sơ",
+      "steps": "Nhập tên bằng bàn phím, lưu; kiểm tra validation và dữ liệu đọc lại qua API; nếu hợp lệ, F5 xác minh lưu bền.",
+      "testData": "Fixture mới cho mỗi ca; mật khẩu/token được che",
+      "expected": "Tên một ký tự bị từ chối, không đổi dữ liệu cũ.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC003": {
+          "pdfPage": 24,
+          "printedPage": 22
+        },
+        "approvedClarification": {
+          "file": "D:\\tmp\\đặc tả đã chốt.md",
+          "sha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c",
+          "rules": "Họ tên tối thiểu 2 và tối đa 50; mật khẩu tối thiểu 8 có chữ hoa và số khi tạo hoặc đổi lại"
+        }
+      }
+    },
+    {
+      "id": "PROF_013_MIN_AT",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Tài khoản cá nhân",
+      "requirement": "UC003",
+      "title": "Họ tên 2 ký tự, biên tối thiểu đã chốt 2",
+      "precondition": "Tạo tài khoản thử nghiệm riêng cho ca; đăng nhập và mở Hồ sơ",
+      "steps": "Nhập tên bằng bàn phím, lưu; kiểm tra validation và dữ liệu đọc lại qua API; nếu hợp lệ, F5 xác minh lưu bền.",
+      "testData": "Fixture mới cho mỗi ca; mật khẩu/token được che",
+      "expected": "Tên 2 ký tự được lưu đúng; API và F5 khớp.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC003": {
+          "pdfPage": 24,
+          "printedPage": 22
+        },
+        "approvedClarification": {
+          "file": "D:\\tmp\\đặc tả đã chốt.md",
+          "sha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c",
+          "rules": "Họ tên tối thiểu 2 và tối đa 50; mật khẩu tối thiểu 8 có chữ hoa và số khi tạo hoặc đổi lại"
+        }
+      }
+    },
+    {
+      "id": "PROF_013_MIN_ABOVE",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Tài khoản cá nhân",
+      "requirement": "UC003",
+      "title": "Họ tên 3 ký tự, biên tối thiểu đã chốt 2",
+      "precondition": "Tạo tài khoản thử nghiệm riêng cho ca; đăng nhập và mở Hồ sơ",
+      "steps": "Nhập tên bằng bàn phím, lưu; kiểm tra validation và dữ liệu đọc lại qua API; nếu hợp lệ, F5 xác minh lưu bền.",
+      "testData": "Fixture mới cho mỗi ca; mật khẩu/token được che",
+      "expected": "Tên 3 ký tự được lưu đúng; API và F5 khớp.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC003": {
+          "pdfPage": 24,
+          "printedPage": 22
+        },
+        "approvedClarification": {
+          "file": "D:\\tmp\\đặc tả đã chốt.md",
+          "sha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c",
+          "rules": "Họ tên tối thiểu 2 và tối đa 50; mật khẩu tối thiểu 8 có chữ hoa và số khi tạo hoặc đổi lại"
+        }
+      }
+    },
+    {
+      "id": "PROF_014_NO_UPPERCASE",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Tài khoản cá nhân",
+      "requirement": "UC003",
+      "title": "Mật khẩu mới 8 ký tự thiếu chữ hoa",
+      "precondition": "Tạo tài khoản thử nghiệm riêng cho ca; đăng nhập và mở Hồ sơ",
+      "steps": "Nhập đúng mật khẩu cũ; mật khẩu mới 8 ký tự thiếu chữ hoa và xác nhận khớp; lưu; kiểm tra lỗi, form còn hiển thị và mật khẩu cũ vẫn xác thực được.",
+      "testData": "Fixture mới cho mỗi ca; mật khẩu/token được che",
+      "expected": "Từ chối mật khẩu không đạt chính sách đã chốt; giữ mật khẩu cũ và form nhập.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC003": {
+          "pdfPage": 24,
+          "printedPage": 22
+        },
+        "approvedClarification": {
+          "file": "D:\\tmp\\đặc tả đã chốt.md",
+          "sha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c",
+          "rules": "Họ tên tối thiểu 2 và tối đa 50; mật khẩu tối thiểu 8 có chữ hoa và số khi tạo hoặc đổi lại"
+        }
+      }
+    },
+    {
+      "id": "PROF_014_NO_DIGIT",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Tài khoản cá nhân",
+      "requirement": "UC003",
+      "title": "Mật khẩu mới 8 ký tự thiếu số",
+      "precondition": "Tạo tài khoản thử nghiệm riêng cho ca; đăng nhập và mở Hồ sơ",
+      "steps": "Nhập đúng mật khẩu cũ; mật khẩu mới 8 ký tự thiếu số và xác nhận khớp; lưu; kiểm tra lỗi, form còn hiển thị và mật khẩu cũ vẫn xác thực được.",
+      "testData": "Fixture mới cho mỗi ca; mật khẩu/token được che",
+      "expected": "Từ chối mật khẩu không đạt chính sách đã chốt; giữ mật khẩu cũ và form nhập.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC003": {
+          "pdfPage": 24,
+          "printedPage": 22
+        },
+        "approvedClarification": {
+          "file": "D:\\tmp\\đặc tả đã chốt.md",
+          "sha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c",
+          "rules": "Họ tên tối thiểu 2 và tối đa 50; mật khẩu tối thiểu 8 có chữ hoa và số khi tạo hoặc đổi lại"
+        }
+      }
+    },
+    {
+      "id": "PROF_015_TEACHER",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Tài khoản cá nhân",
+      "requirement": "UC003",
+      "title": "Giáo viên đọc và cập nhật hồ sơ của mình",
+      "precondition": "Tạo tài khoản thử nghiệm riêng cho ca; đăng nhập và mở Hồ sơ",
+      "steps": "Tạo fixture đúng vai trò; đăng nhập, mở Hồ sơ; đọc lại ID/role qua API; đổi tên hợp lệ, lưu, F5 và đọc API lần nữa.",
+      "testData": "Fixture mới cho mỗi ca; mật khẩu/token được che",
+      "expected": "Đúng chủ hồ sơ và vai trò; tên được cập nhật bền vững, không đổi ID/vai trò.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC003": {
+          "pdfPage": 24,
+          "printedPage": 22
+        },
+        "approvedClarification": {
+          "file": "D:\\tmp\\đặc tả đã chốt.md",
+          "sha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c",
+          "rules": "Họ tên tối thiểu 2 và tối đa 50; mật khẩu tối thiểu 8 có chữ hoa và số khi tạo hoặc đổi lại"
+        }
+      }
+    },
+    {
+      "id": "PROF_015_STUDENT",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Tài khoản cá nhân",
+      "requirement": "UC003",
+      "title": "Học viên đọc và cập nhật hồ sơ của mình",
+      "precondition": "Tạo tài khoản thử nghiệm riêng cho ca; đăng nhập và mở Hồ sơ",
+      "steps": "Tạo fixture đúng vai trò; đăng nhập, mở Hồ sơ; đọc lại ID/role qua API; đổi tên hợp lệ, lưu, F5 và đọc API lần nữa.",
+      "testData": "Fixture mới cho mỗi ca; mật khẩu/token được che",
+      "expected": "Đúng chủ hồ sơ và vai trò; tên được cập nhật bền vững, không đổi ID/vai trò.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC003": {
+          "pdfPage": 24,
+          "printedPage": 22
+        },
+        "approvedClarification": {
+          "file": "D:\\tmp\\đặc tả đã chốt.md",
+          "sha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c",
+          "rules": "Họ tên tối thiểu 2 và tối đa 50; mật khẩu tối thiểu 8 có chữ hoa và số khi tạo hoặc đổi lại"
+        }
+      }
+    },
+    {
+      "id": "USER_014_TEACHER",
+      "title": "Tạo tài khoản giáo viên từ Quản lý tài khoản",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Tài khoản người dùng",
+      "requirement": "UC004",
+      "precondition": "Admin đăng nhập; dữ liệu email mới riêng",
+      "steps": "Tạo qua drawer với vai trò TEACHER; lưu; kiểm tra đúng tên/role/email qua API; F5 và tìm lại.",
+      "testData": "Fixture/email riêng; không chứa mật khẩu/token",
+      "expected": "Tạo đúng tài khoản TEACHER, hiển thị sau tải lại.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC004": {
+          "pdfPage": 27,
+          "printedPage": 25,
+          "latexSection": "UC004: tạo tài khoản với vai trò ban đầu; hủy thao tác giữ nguyên trạng thái"
+        }
+      }
+    },
+    {
+      "id": "USER_014_ADMIN",
+      "title": "Tạo tài khoản admin thử nghiệm từ Quản lý tài khoản",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Tài khoản người dùng",
+      "requirement": "UC004",
+      "precondition": "Admin điều phối đăng nhập; dữ liệu admin mới riêng",
+      "steps": "Tạo qua drawer với vai trò ADMIN; lưu; kiểm tra đúng tên/role/email qua API; F5 và tìm lại.",
+      "testData": "Fixture/email riêng; không chứa mật khẩu/token",
+      "expected": "Tạo đúng tài khoản ADMIN riêng, hiển thị sau tải lại; cleanup tài khoản mới.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC004": {
+          "pdfPage": 27,
+          "printedPage": 25,
+          "latexSection": "UC004: tạo tài khoản với vai trò ban đầu; hủy thao tác giữ nguyên trạng thái"
+        }
+      }
+    },
+    {
+      "id": "USER_015_CANCEL_LOCK",
+      "title": "Hủy khóa tài khoản giữ trạng thái ACTIVE",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Tài khoản người dùng",
+      "requirement": "UC004",
+      "precondition": "Tài khoản student riêng ACTIVE, không phải admin điều phối",
+      "steps": "Chọn Khóa tài khoản; bấm Hủy ở xác nhận; đọc API; F5 và đọc lại.",
+      "testData": "Fixture/email riêng; không chứa mật khẩu/token",
+      "expected": "Không đổi trạng thái ACTIVE, không lưu thao tác bị hủy.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC004": {
+          "pdfPage": 27,
+          "printedPage": 25,
+          "latexSection": "UC004: tạo tài khoản với vai trò ban đầu; hủy thao tác giữ nguyên trạng thái"
+        }
+      }
+    },
+    {
+      "id": "USER_015_CANCEL_UNLOCK",
+      "title": "Hủy mở khóa tài khoản giữ trạng thái LOCKED",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Tài khoản người dùng",
+      "requirement": "UC004",
+      "precondition": "Tạo và khóa student riêng; đọc lại đúng ID/LOCKED",
+      "steps": "Chọn Mở khóa; bấm Hủy ở xác nhận; đọc API; F5 và đọc lại.",
+      "testData": "Fixture/email riêng; không chứa mật khẩu/token",
+      "expected": "Không đổi trạng thái LOCKED, không lưu thao tác bị hủy.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC004": {
+          "pdfPage": 27,
+          "printedPage": 25,
+          "latexSection": "UC004: tạo tài khoản với vai trò ban đầu; hủy thao tác giữ nguyên trạng thái"
+        }
+      }
+    },
+    {
+      "id": "RBAC_007_TEACHER_ADMIN",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Phân quyền",
+      "requirement": "UC005",
+      "title": "Đổi vai trò TEACHER sang ADMIN, kiểm tra phiên tiếp theo",
+      "precondition": "Admin điều phối đã đăng nhập; tạo tài khoản TEACHER riêng, khác admin điều phối",
+      "steps": "Tìm đúng tài khoản; đọc lại role TEACHER; sửa role thành ADMIN qua UI; đọc lại API; mở phiên đăng nhập tiếp theo của tài khoản vừa đổi; kiểm tra dashboard và API danh tính.",
+      "testData": "Fixture riêng, không đổi role tài khoản thật/admin điều phối",
+      "expected": "Đúng ID tài khoản được đổi sang ADMIN; phiên đăng nhập tiếp theo nhận đúng role và dashboard ADMIN.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC005": {
+          "pdfPage": 30,
+          "printedPage": 28
+        }
+      }
+    },
+    {
+      "id": "RBAC_007_ADMIN_STUDENT",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Phân quyền",
+      "requirement": "UC005",
+      "title": "Đổi vai trò ADMIN sang STUDENT, kiểm tra phiên tiếp theo",
+      "precondition": "Admin điều phối đã đăng nhập; tạo tài khoản ADMIN riêng, khác admin điều phối",
+      "steps": "Tìm đúng tài khoản; đọc lại role ADMIN; sửa role thành STUDENT qua UI; đọc lại API; mở phiên đăng nhập tiếp theo của tài khoản vừa đổi; kiểm tra dashboard và API danh tính.",
+      "testData": "Fixture riêng, không đổi role tài khoản thật/admin điều phối",
+      "expected": "Đúng ID tài khoản được đổi sang STUDENT; phiên đăng nhập tiếp theo nhận đúng role và dashboard STUDENT.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC005": {
+          "pdfPage": 30,
+          "printedPage": 28
+        }
+      }
+    },
+    {
+      "id": "RBAC_008_TEACHER",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Phân quyền",
+      "requirement": "UC005",
+      "title": "TEACHER không có quyền đọc danh sách quản trị qua API",
+      "precondition": "Đăng nhập UI bằng fixture TEACHER, không dùng token admin pool",
+      "steps": "Từ trình duyệt gọi GET /admin/users?limit=1 bằng chính token đã đăng nhập; ghi status/body đã che bí mật.",
+      "testData": "Phiên TEACHER thử nghiệm",
+      "expected": "Request bị từ chối quyền (401/403), không trả danh sách tài khoản quản trị.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC005": {
+          "pdfPage": 30,
+          "printedPage": 28
+        }
+      }
+    },
+    {
+      "id": "RBAC_008_STUDENT",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Phân quyền",
+      "requirement": "UC005",
+      "title": "STUDENT không có quyền đọc danh sách quản trị qua API",
+      "precondition": "Đăng nhập UI bằng fixture STUDENT, không dùng token admin pool",
+      "steps": "Từ trình duyệt gọi GET /admin/users?limit=1 bằng chính token đã đăng nhập; ghi status/body đã che bí mật.",
+      "testData": "Phiên STUDENT thử nghiệm",
+      "expected": "Request bị từ chối quyền (401/403), không trả danh sách tài khoản quản trị.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC005": {
+          "pdfPage": 30,
+          "printedPage": 28
+        }
+      }
+    },
+    {
+      "id": "TCHR_005",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Giáo viên và học viên",
+      "requirement": "UC006",
+      "title": "Tìm giáo viên không tồn tại rồi xóa bộ lọc",
+      "precondition": "Admin thử nghiệm đăng nhập; dữ liệu fixture riêng đã journal",
+      "steps": "Tìm chuỗi duy nhất không trùng fixture; xác minh danh sách card rỗng; xóa search và tìm lại teacher fixture.",
+      "testData": "Prefix/email riêng, không ghi mật khẩu/token",
+      "expected": "Không hiển thị giáo viên không khớp; bỏ điều kiện tìm kiếm hoạt động; tìm lại được fixture.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC006": {
+          "pdfPage": 33,
+          "printedPage": 31
+        }
+      }
+    },
+    {
+      "id": "TCHR_006",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Giáo viên và học viên",
+      "requirement": "UC006",
+      "title": "Xem hồ sơ đúng giáo viên, đối chiếu API",
+      "precondition": "Admin thử nghiệm đăng nhập; dữ liệu fixture riêng đã journal",
+      "steps": "Tìm email fixture; mở chi tiết đúng ID; đối chiếu tên/email trên trang với API của đúng tài khoản TEACHER.",
+      "testData": "Prefix/email riêng, không ghi mật khẩu/token",
+      "expected": "Thông tin trên hồ sơ khớp giáo viên đã chọn, không lẫn người khác.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC006": {
+          "pdfPage": 33,
+          "printedPage": 31
+        }
+      }
+    },
+    {
+      "id": "STDT_005_NAME",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Giáo viên và học viên",
+      "requirement": "UC007",
+      "title": "Tạo học viên thiếu họ tên",
+      "precondition": "Admin thử nghiệm đăng nhập; dữ liệu fixture riêng đã journal",
+      "steps": "Mở wizard, điền email/mật khẩu hợp lệ, để trống tên; thử bước tiếp và lưu nếu có thể; kiểm tra validation và không tạo tài khoản.",
+      "testData": "Prefix/email riêng, không ghi mật khẩu/token",
+      "expected": "Không tạo học viên thiếu họ tên; không ghi dữ liệu sai vào API.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC007": {
+          "pdfPage": 36,
+          "printedPage": 34
+        }
+      }
+    },
+    {
+      "id": "STDT_005_EMAIL",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Giáo viên và học viên",
+      "requirement": "UC007",
+      "title": "Tạo học viên thiếu email",
+      "precondition": "Admin thử nghiệm đăng nhập; dữ liệu fixture riêng đã journal",
+      "steps": "Mở wizard, điền tên/mật khẩu hợp lệ, để trống email; thử bước tiếp và lưu nếu có thể; kiểm tra validation và không tạo tài khoản.",
+      "testData": "Prefix/email riêng, không ghi mật khẩu/token",
+      "expected": "Không tạo học viên thiếu email; không ghi dữ liệu sai vào API.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC007": {
+          "pdfPage": 36,
+          "printedPage": 34
+        }
+      }
+    },
+    {
+      "id": "STDT_005_INVALID_EMAIL",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Giáo viên và học viên",
+      "requirement": "UC007",
+      "title": "Tạo học viên có email sai định dạng",
+      "precondition": "Admin thử nghiệm đăng nhập; dữ liệu fixture riêng đã journal",
+      "steps": "Dùng email không có @ chứa prefix riêng; điền đủ các trường còn lại; thử tiếp và lưu; kiểm tra không tạo đúng email sai đó.",
+      "testData": "Prefix/email riêng, không ghi mật khẩu/token",
+      "expected": "Email sai định dạng bị chặn; tài khoản không được tạo, đọc API xác minh.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC007": {
+          "pdfPage": 36,
+          "printedPage": 34
+        }
+      }
+    },
+    {
+      "id": "CLV_004_EMPTY_TEACHER",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Lớp học và bài tập",
+      "requirement": "UC010",
+      "title": "Giáo viên chưa phụ trách lớp có thông báo và gợi ý liên hệ",
+      "precondition": "Fixture tài khoản/lớp/bài riêng của lượt chạy; điều kiện từng tình huống được chuẩn bị và đọc lại",
+      "steps": "Tạo teacher riêng chưa có lớp; đăng nhập; API xác minh danh sách rỗng; mở Danh sách lớp; kiểm thông báo chưa có lớp và gợi ý liên hệ.",
+      "testData": "Dữ liệu thử nghiệm riêng; không chứa mật khẩu/token",
+      "expected": "Thông báo chưa có lớp và gợi ý liên hệ người phụ trách; không lấy lỗi mạng làm dữ liệu rỗng.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC010": {
+          "pdfPage": 44,
+          "printedPage": 42
+        }
+      }
+    },
+    {
+      "id": "CLV_005_STUDENT",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Lớp học và bài tập",
+      "requirement": "UC010",
+      "title": "Học viên chọn lớp của mình từ danh sách để mở chi tiết",
+      "precondition": "Fixture tài khoản/lớp/bài riêng của lượt chạy; điều kiện từng tình huống được chuẩn bị và đọc lại",
+      "steps": "Tìm đúng card có tên lớp fixture; chọn nút của card đó; kiểm route chi tiết đúng ID và tên lớp.",
+      "testData": "Dữ liệu thử nghiệm riêng; không chứa mật khẩu/token",
+      "expected": "Điều hướng đến đúng lớp học viên đã tham gia, thông tin đúng lớp.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC010": {
+          "pdfPage": 44,
+          "printedPage": 42
+        }
+      }
+    },
+    {
+      "id": "CLV_005_TEACHER",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Lớp học và bài tập",
+      "requirement": "UC010",
+      "title": "Giáo viên chọn lớp phụ trách từ danh sách để quản lý",
+      "precondition": "Fixture tài khoản/lớp/bài riêng của lượt chạy; điều kiện từng tình huống được chuẩn bị và đọc lại",
+      "steps": "Tìm đúng card có tên lớp fixture; chọn nút quản lý của card; kiểm route tiến độ/chi tiết đúng ID và tên lớp.",
+      "testData": "Dữ liệu thử nghiệm riêng; không chứa mật khẩu/token",
+      "expected": "Điều hướng đúng lớp giáo viên phụ trách, thông tin đúng lớp.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC010": {
+          "pdfPage": 44,
+          "printedPage": 42
+        }
+      }
+    },
+    {
+      "id": "ASG_023_SPEAKING",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Lớp học và bài tập",
+      "requirement": "UC012",
+      "title": "Tạo bài Nói và lưu bản nháp",
+      "precondition": "Fixture tài khoản/lớp/bài riêng của lượt chạy; điều kiện từng tình huống được chuẩn bị và đọc lại",
+      "steps": "Mở form tạo; chỉ giữ module SPEAKING; nhập đủ nội dung; lưu nháp; đối chiếu API assignment/modules/instructions.",
+      "testData": "Dữ liệu thử nghiệm riêng; không chứa mật khẩu/token",
+      "expected": "Một bài DRAFT được tạo đúng lớp, đúng module SPEAKING và nội dung đã nhập.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC012": {
+          "pdfPage": 50,
+          "printedPage": 48
+        }
+      }
+    },
+    {
+      "id": "ASG_024_TITLE_BELOW",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Lớp học và bài tập",
+      "requirement": "UC012",
+      "title": "Tiêu đề 199 ký tự theo max đã chốt 200",
+      "precondition": "Fixture tài khoản/lớp/bài riêng của lượt chạy; điều kiện từng tình huống được chuẩn bị và đọc lại",
+      "steps": "Tạo nội dung Viết hợp lệ; nhập tiêu đề 199 ký tự bằng bàn phím, lưu nháp và đọc lại API.",
+      "testData": "Dữ liệu thử nghiệm riêng; không chứa mật khẩu/token",
+      "expected": "Tiêu đề 199 ký tự được lưu nguyên vẹn.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC012": {
+          "pdfPage": 50,
+          "printedPage": 48
+        },
+        "approvedClarification": {
+          "file": "D:\\tmp\\đặc tả đã chốt.md",
+          "sha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c",
+          "rule": "tiêu đề max là 200"
+        }
+      }
+    },
+    {
+      "id": "ASG_024_TITLE_AT",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Lớp học và bài tập",
+      "requirement": "UC012",
+      "title": "Tiêu đề 200 ký tự theo max đã chốt 200",
+      "precondition": "Fixture tài khoản/lớp/bài riêng của lượt chạy; điều kiện từng tình huống được chuẩn bị và đọc lại",
+      "steps": "Tạo nội dung Viết hợp lệ; nhập tiêu đề 200 ký tự bằng bàn phím, lưu nháp và đọc lại API.",
+      "testData": "Dữ liệu thử nghiệm riêng; không chứa mật khẩu/token",
+      "expected": "Tiêu đề 200 ký tự được lưu nguyên vẹn.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC012": {
+          "pdfPage": 50,
+          "printedPage": 48
+        },
+        "approvedClarification": {
+          "file": "D:\\tmp\\đặc tả đã chốt.md",
+          "sha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c",
+          "rule": "tiêu đề max là 200"
+        }
+      }
+    },
+    {
+      "id": "ASG_024_TITLE_ABOVE",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Lớp học và bài tập",
+      "requirement": "UC012",
+      "title": "Tiêu đề 201 ký tự không được lưu vượt max 200",
+      "precondition": "Fixture tài khoản/lớp/bài riêng của lượt chạy; điều kiện từng tình huống được chuẩn bị và đọc lại",
+      "steps": "Thử nhập 201 ký tự bằng bàn phím; ghi giá trị thực nhập; nếu maxlength chặn còn 200, lưu và xác minh đúng tiền tố; nếu nhập đủ 201, thử lưu và xác minh từ chối.",
+      "testData": "Dữ liệu thử nghiệm riêng; không chứa mật khẩu/token",
+      "expected": "Không lưu tiêu đề vượt 200. UI chặn nhập thì lưu đúng 200 ký tự; nếu nhận đủ 201 thì báo lỗi và không tạo bài với tiêu đề đó.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC012": {
+          "pdfPage": 50,
+          "printedPage": 48
+        },
+        "approvedClarification": {
+          "file": "D:\\tmp\\đặc tả đã chốt.md",
+          "sha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c",
+          "rule": "tiêu đề max là 200"
+        }
+      }
+    },
+    {
+      "id": "ASG_025_CANCEL_PUBLISH",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Lớp học và bài tập",
+      "requirement": "UC013",
+      "title": "Hủy xác nhận mở bản nháp không xuất bản bài",
+      "precondition": "Fixture tài khoản/lớp/bài riêng của lượt chạy; điều kiện từng tình huống được chuẩn bị và đọc lại",
+      "steps": "Mở nháp và thao tác Publish; hủy xác nhận; đọc lại DRAFT; thử đọc bài bằng student.",
+      "testData": "Dữ liệu thử nghiệm riêng; không chứa mật khẩu/token",
+      "expected": "Bài giữ DRAFT; student không được truy cập (403/404).",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC013": {
+          "pdfPage": 53,
+          "printedPage": 51
+        }
+      }
+    },
+    {
+      "id": "ASG_026_BLOCK_EXISTING_ATTEMPT",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Lớp học và bài tập",
+      "requirement": "UC014",
+      "title": "Khóa bài chặn nộp cuối lượt làm đã bắt đầu trước đó",
+      "precondition": "Fixture tài khoản/lớp/bài riêng của lượt chạy; điều kiện từng tình huống được chuẩn bị và đọc lại",
+      "steps": "Tạo bài Đọc, bắt đầu và lưu phần trả lời nhưng chưa nộp cuối; giáo viên khóa qua UI; học viên gửi request nộp cuối; đọc lại timestamp.",
+      "testData": "Dữ liệu thử nghiệm riêng; không chứa mật khẩu/token",
+      "expected": "Từ chối nộp cuối sau khóa (400/403/409/422), không ghi submittedAt; không nhầm lỗi thiếu nội dung với lỗi khóa.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC014": {
+          "pdfPage": 55,
+          "printedPage": 53
+        }
+      }
+    },
+    {
+      "id": "GRD_017_SPEAKING",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Chấm bài",
+      "requirement": "UC024",
+      "title": "Chấm Nói thủ công, nghe lại và lưu điểm/nhận xét",
+      "precondition": "Fixture bài và tài khoản riêng; thang điểm 10, từng điều kiện dữ liệu được đọc lại",
+      "steps": "Mở bài Nói có bản ghi READY; phát audio và xác minh thời gian tăng; nhập điểm 7.5/10 và nhận xét; lưu, đọc API và mở lại UI.",
+      "testData": "Dữ liệu tổng hợp, không dùng bài học viên thật; không ghi token/password",
+      "expected": "Lưu đúng điểm 7.5 và nhận xét cho đúng module Nói; mở lại không mất dữ liệu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC024": {
+          "pdfPage": 79,
+          "printedPage": 77
+        }
+      }
+    },
+    {
+      "id": "GRD_018_LISTENING_ZERO",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Chấm bài",
+      "requirement": "UC028",
+      "title": "Chấm tự động Nghe: không câu nào đúng, điểm 0/10",
+      "precondition": "Fixture bài và tài khoản riêng; thang điểm 10, từng điều kiện dữ liệu được đọc lại",
+      "steps": "Hai câu, mỗi câu 5 điểm; nhập cả hai đáp án sai; nộp qua UI; đọc điểm chính thức đúng module.",
+      "testData": "Dữ liệu tổng hợp, không dùng bài học viên thật; không ghi token/password",
+      "expected": "Điểm bằng 0, từ phép tính độc lập 0 câu đúng × 5 điểm.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC028": {
+          "pdfPage": 91,
+          "printedPage": 89
+        }
+      }
+    },
+    {
+      "id": "GRD_018_LISTENING_HALF",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Chấm bài",
+      "requirement": "UC028",
+      "title": "Chấm tự động Nghe: một trong hai câu đúng, điểm 5/10",
+      "precondition": "Fixture bài và tài khoản riêng; thang điểm 10, từng điều kiện dữ liệu được đọc lại",
+      "steps": "Hai câu, mỗi câu 5 điểm; nhập câu đầu đúng, câu sau sai; nộp UI; đọc điểm đúng module.",
+      "testData": "Dữ liệu tổng hợp, không dùng bài học viên thật; không ghi token/password",
+      "expected": "Điểm bằng 5, từ phép tính độc lập 1 câu đúng × 5 điểm.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC028": {
+          "pdfPage": 91,
+          "printedPage": 89
+        }
+      }
+    },
+    {
+      "id": "GRD_018_LISTENING_FULL",
+      "addedInCampaign": "UC_REVIEW_2026-11-18",
+      "group": "Chấm bài",
+      "requirement": "UC028",
+      "title": "Chấm tự động Nghe: cả hai câu đúng, điểm 10/10",
+      "precondition": "Fixture bài và tài khoản riêng; thang điểm 10, từng điều kiện dữ liệu được đọc lại",
+      "steps": "Hai câu, mỗi câu 5 điểm; nhập cả hai đúng; nộp UI; đọc điểm đúng module.",
+      "testData": "Dữ liệu tổng hợp, không dùng bài học viên thật; không ghi token/password",
+      "expected": "Điểm bằng 10, từ phép tính độc lập 2 câu đúng × 5 điểm.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC028": {
+          "pdfPage": 91,
+          "printedPage": 89
+        }
+      }
+    },
+    {
+      "id": "WRT_FILE_SIZE_BELOW",
+      "title": "Tệp Writing 9999999 byte",
+      "requirement": "UC016",
+      "precondition": "Học viên/lớp/bài và phiên riêng; fixture hợp lệ trong fixtures/requirements.",
+      "steps": "1. Mở bài Writing riêng.\n2. Chọn tệp đúng dữ liệu ca.\n3. Kiểm validation hoặc nộp và đọc lại API.\n4. Lưu bằng chứng và cleanup.",
+      "testData": "Tệp Writing 9999999 byte",
+      "expected": "Nhận nếu <=10.000.000 byte; vượt ngưỡng bị từ chối.",
+      "requirementDecisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "qaseSyncStatus": "UNMAPPED",
+      "addedInCampaign": "requirements-confirmation-20261120",
+      "priority": "Trung bình"
+    },
+    {
+      "id": "WRT_FILE_SIZE_AT",
+      "title": "Tệp Writing 10000000 byte",
+      "requirement": "UC016",
+      "precondition": "Học viên/lớp/bài và phiên riêng; fixture hợp lệ trong fixtures/requirements.",
+      "steps": "1. Mở bài Writing riêng.\n2. Chọn tệp đúng dữ liệu ca.\n3. Kiểm validation hoặc nộp và đọc lại API.\n4. Lưu bằng chứng và cleanup.",
+      "testData": "Tệp Writing 10000000 byte",
+      "expected": "Nhận nếu <=10.000.000 byte; vượt ngưỡng bị từ chối.",
+      "requirementDecisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "qaseSyncStatus": "UNMAPPED",
+      "addedInCampaign": "requirements-confirmation-20261120",
+      "priority": "Cao"
+    },
+    {
+      "id": "WRT_FILE_SIZE_ABOVE",
+      "title": "Tệp Writing 10000001 byte",
+      "requirement": "UC016",
+      "precondition": "Học viên/lớp/bài và phiên riêng; fixture hợp lệ trong fixtures/requirements.",
+      "steps": "1. Mở bài Writing riêng.\n2. Chọn tệp đúng dữ liệu ca.\n3. Kiểm validation hoặc nộp và đọc lại API.\n4. Lưu bằng chứng và cleanup.",
+      "testData": "Tệp Writing 10000001 byte",
+      "expected": "Nhận nếu <=10.000.000 byte; vượt ngưỡng bị từ chối.",
+      "requirementDecisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "qaseSyncStatus": "UNMAPPED",
+      "addedInCampaign": "requirements-confirmation-20261120",
+      "priority": "Cao"
+    },
+    {
+      "id": "WRT_PDF_WORDS_0",
+      "title": "Tệp PDF chứa 0 từ",
+      "requirement": "UC016",
+      "precondition": "Học viên/lớp/bài và phiên riêng; fixture hợp lệ trong fixtures/requirements.",
+      "steps": "1. Mở bài Writing riêng.\n2. Chọn tệp đúng dữ liệu ca.\n3. Kiểm validation hoặc nộp và đọc lại API.\n4. Lưu bằng chứng và cleanup.",
+      "testData": "Tệp PDF chứa 0 từ",
+      "expected": "Từ chối nếu <=20 từ;21 từ được nộp.",
+      "requirementDecisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "qaseSyncStatus": "UNMAPPED",
+      "addedInCampaign": "requirements-confirmation-20261120",
+      "priority": "Cao"
+    },
+    {
+      "id": "WRT_PDF_WORDS_19",
+      "title": "Tệp PDF chứa 19 từ",
+      "requirement": "UC016",
+      "precondition": "Học viên/lớp/bài và phiên riêng; fixture hợp lệ trong fixtures/requirements.",
+      "steps": "1. Mở bài Writing riêng.\n2. Chọn tệp đúng dữ liệu ca.\n3. Kiểm validation hoặc nộp và đọc lại API.\n4. Lưu bằng chứng và cleanup.",
+      "testData": "Tệp PDF chứa 19 từ",
+      "expected": "Từ chối nếu <=20 từ;21 từ được nộp.",
+      "requirementDecisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "qaseSyncStatus": "UNMAPPED",
+      "addedInCampaign": "requirements-confirmation-20261120",
+      "priority": "Trung bình"
+    },
+    {
+      "id": "WRT_PDF_WORDS_20",
+      "title": "Tệp PDF chứa 20 từ",
+      "requirement": "UC016",
+      "precondition": "Học viên/lớp/bài và phiên riêng; fixture hợp lệ trong fixtures/requirements.",
+      "steps": "1. Mở bài Writing riêng.\n2. Chọn tệp đúng dữ liệu ca.\n3. Kiểm validation hoặc nộp và đọc lại API.\n4. Lưu bằng chứng và cleanup.",
+      "testData": "Tệp PDF chứa 20 từ",
+      "expected": "Từ chối nếu <=20 từ;21 từ được nộp.",
+      "requirementDecisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "qaseSyncStatus": "UNMAPPED",
+      "addedInCampaign": "requirements-confirmation-20261120",
+      "priority": "Cao"
+    },
+    {
+      "id": "WRT_PDF_WORDS_21",
+      "title": "Tệp PDF chứa 21 từ",
+      "requirement": "UC016",
+      "precondition": "Học viên/lớp/bài và phiên riêng; fixture hợp lệ trong fixtures/requirements.",
+      "steps": "1. Mở bài Writing riêng.\n2. Chọn tệp đúng dữ liệu ca.\n3. Kiểm validation hoặc nộp và đọc lại API.\n4. Lưu bằng chứng và cleanup.",
+      "testData": "Tệp PDF chứa 21 từ",
+      "expected": "Từ chối nếu <=20 từ;21 từ được nộp.",
+      "requirementDecisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "qaseSyncStatus": "UNMAPPED",
+      "addedInCampaign": "requirements-confirmation-20261120",
+      "priority": "Cao"
+    },
+    {
+      "id": "WRT_DOCX_WORDS_20",
+      "title": "Tệp DOCX chứa 20 từ",
+      "requirement": "UC016",
+      "precondition": "Học viên/lớp/bài và phiên riêng; fixture hợp lệ trong fixtures/requirements.",
+      "steps": "1. Mở bài Writing riêng.\n2. Chọn tệp đúng dữ liệu ca.\n3. Kiểm validation hoặc nộp và đọc lại API.\n4. Lưu bằng chứng và cleanup.",
+      "testData": "Tệp DOCX chứa 20 từ",
+      "expected": "Từ chối nếu <=20 từ;21 từ được nộp.",
+      "requirementDecisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "qaseSyncStatus": "UNMAPPED",
+      "addedInCampaign": "requirements-confirmation-20261120",
+      "priority": "Cao"
+    },
+    {
+      "id": "WRT_DOCX_WORDS_21",
+      "title": "Tệp DOCX chứa 21 từ",
+      "requirement": "UC016",
+      "precondition": "Học viên/lớp/bài và phiên riêng; fixture hợp lệ trong fixtures/requirements.",
+      "steps": "1. Mở bài Writing riêng.\n2. Chọn tệp đúng dữ liệu ca.\n3. Kiểm validation hoặc nộp và đọc lại API.\n4. Lưu bằng chứng và cleanup.",
+      "testData": "Tệp DOCX chứa 21 từ",
+      "expected": "Từ chối nếu <=20 từ;21 từ được nộp.",
+      "requirementDecisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "qaseSyncStatus": "UNMAPPED",
+      "addedInCampaign": "requirements-confirmation-20261120",
+      "priority": "Cao"
+    },
+    {
+      "id": "WRT_FILE_FORMAT_TXT",
+      "title": "Nộp Writing định dạng TXT hợp lệ",
+      "requirement": "UC016",
+      "precondition": "Học viên/lớp/bài và phiên riêng; fixture hợp lệ trong fixtures/requirements.",
+      "steps": "1. Mở bài Writing riêng.\n2. Chọn tệp đúng dữ liệu ca.\n3. Kiểm validation hoặc nộp và đọc lại API.\n4. Lưu bằng chứng và cleanup.",
+      "testData": "Nộp Writing định dạng TXT hợp lệ",
+      "expected": "Tệp30 từ, dung lượng hợp lệ được nộp và đọc lại submittedAt.",
+      "requirementDecisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "qaseSyncStatus": "UNMAPPED",
+      "addedInCampaign": "requirements-confirmation-20261120",
+      "priority": "Cao"
+    },
+    {
+      "id": "WRT_FILE_FORMAT_DOC",
+      "title": "Nộp Writing định dạng DOC hợp lệ",
+      "requirement": "UC016",
+      "precondition": "Học viên/lớp/bài và phiên riêng; fixture hợp lệ trong fixtures/requirements.",
+      "steps": "1. Mở bài Writing riêng.\n2. Chọn tệp đúng dữ liệu ca.\n3. Kiểm validation hoặc nộp và đọc lại API.\n4. Lưu bằng chứng và cleanup.",
+      "testData": "Nộp Writing định dạng DOC hợp lệ",
+      "expected": "Tệp30 từ, dung lượng hợp lệ được nộp và đọc lại submittedAt.",
+      "requirementDecisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "qaseSyncStatus": "UNMAPPED",
+      "addedInCampaign": "requirements-confirmation-20261120",
+      "priority": "Cao"
+    },
+    {
+      "id": "WRT_FILE_FORMAT_PDF",
+      "title": "Nộp Writing định dạng PDF hợp lệ",
+      "requirement": "UC016",
+      "precondition": "Học viên/lớp/bài và phiên riêng; fixture hợp lệ trong fixtures/requirements.",
+      "steps": "1. Mở bài Writing riêng.\n2. Chọn tệp đúng dữ liệu ca.\n3. Kiểm validation hoặc nộp và đọc lại API.\n4. Lưu bằng chứng và cleanup.",
+      "testData": "Nộp Writing định dạng PDF hợp lệ",
+      "expected": "Tệp30 từ, dung lượng hợp lệ được nộp và đọc lại submittedAt.",
+      "requirementDecisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "qaseSyncStatus": "UNMAPPED",
+      "addedInCampaign": "requirements-confirmation-20261120",
+      "priority": "Cao"
+    },
+    {
+      "id": "WRT_FILE_FORMAT_DOCX",
+      "title": "Nộp Writing định dạng DOCX hợp lệ",
+      "requirement": "UC016",
+      "precondition": "Học viên/lớp/bài và phiên riêng; fixture hợp lệ trong fixtures/requirements.",
+      "steps": "1. Mở bài Writing riêng.\n2. Chọn tệp đúng dữ liệu ca.\n3. Kiểm validation hoặc nộp và đọc lại API.\n4. Lưu bằng chứng và cleanup.",
+      "testData": "Nộp Writing định dạng DOCX hợp lệ",
+      "expected": "Tệp30 từ, dung lượng hợp lệ được nộp và đọc lại submittedAt.",
+      "requirementDecisionIds": [
+        "DEC-WRITING-STUDENT-FILE-CAP",
+        "DEC-WRITING-FILE-FORMATS",
+        "DEC-WRITING-DOCUMENT-WORDS"
+      ],
+      "qaseSyncStatus": "UNMAPPED",
+      "addedInCampaign": "requirements-confirmation-20261120",
+      "priority": "Cao"
+    },
+    {
+      "id": "STDT_006_CODE_CREATE",
+      "addedInCampaign": "PM_DECISIONS_2026-11-21",
+      "group": "Quyết định PM",
+      "requirement": "UC007",
+      "title": "Tạo học viên: mã chỉ đọc/disabled",
+      "precondition": "Tài khoản/dữ liệu fixture riêng trên staging; không dùng dữ liệu thật",
+      "steps": "Mở form tạo học viên và kiểm thuộc tính readonly/disabled của trường mã.",
+      "testData": "Dữ liệu sinh riêng theo ca; không ghi thông tin đăng nhập",
+      "expected": "Trường mã học viên trên form tạo mới ở trạng thái chỉ đọc (readonly) hoặc vô hiệu hóa (disabled), không cho phép nhập tay theo chốt PM #340.",
+      "priority": "Cao",
+      "requirementDecisionIds": [
+        "SRS-UC007",
+        "DEC-STUDENT-CODE-AUTO"
+      ],
+      "qaseSyncStatus": "UNMAPPED",
+      "sourceReferences": {
+        "PM": {
+          "decisionId": "DEC-STUDENT-CODE-AUTO"
+        }
+      }
+    },
+    {
+      "id": "STDT_007_CODE_EDIT",
+      "addedInCampaign": "PM_DECISIONS_2026-11-21",
+      "group": "Quyết định PM",
+      "requirement": "UC007",
+      "title": "Sửa học viên: không sửa tay mã",
+      "precondition": "Tài khoản/dữ liệu fixture riêng trên staging; không dùng dữ liệu thật",
+      "steps": "Tạo học viên riêng, mở chỉnh sửa và kiểm trường mã chỉ đọc/disabled.",
+      "testData": "Dữ liệu sinh riêng theo ca; không ghi thông tin đăng nhập",
+      "expected": "Trường mã học viên trên form chỉnh sửa ở trạng thái chỉ đọc (readonly) hoặc vô hiệu hóa (disabled), không cho phép sửa tay theo chốt PM #340.",
+      "priority": "Cao",
+      "requirementDecisionIds": [
+        "SRS-UC007",
+        "DEC-STUDENT-CODE-AUTO"
+      ],
+      "qaseSyncStatus": "UNMAPPED",
+      "sourceReferences": {
+        "PM": {
+          "decisionId": "DEC-STUDENT-CODE-AUTO"
+        }
+      }
+    },
+    {
+      "id": "STDT_008_CODE_GENERATED",
+      "addedInCampaign": "PM_DECISIONS_2026-11-21",
+      "group": "Quyết định PM",
+      "requirement": "UC007",
+      "title": "Mã học viên tự sinh đúng chuẩn STD + 6 chữ số và không trùng",
+      "precondition": "Tài khoản/dữ liệu fixture riêng trên staging; không dùng dữ liệu thật",
+      "steps": "Tạo hai học viên riêng không truyền mã định danh; ghi danh và đọc lại mã học viên từ API.",
+      "testData": "Dữ liệu sinh riêng theo ca; không ghi thông tin đăng nhập",
+      "expected": "Hệ thống tự sinh mã học viên duy nhất đúng định dạng STD + 6 chữ số (ví dụ STD000001) theo chốt PM #340 (24/11/2026); hai học viên có hai mã khác nhau.",
+      "priority": "Cao",
+      "requirementDecisionIds": [
+        "SRS-UC007",
+        "DEC-STUDENT-CODE-AUTO"
+      ],
+      "qaseSyncStatus": "UNMAPPED",
+      "sourceReferences": {
+        "PM": {
+          "decisionId": "DEC-STUDENT-CODE-AUTO"
+        }
+      }
+    },
+    {
+      "id": "CLS_013_CODE_SUGGESTION",
+      "addedInCampaign": "PM_DECISIONS_2026-11-21",
+      "group": "Quyết định PM",
+      "requirement": "UC008",
+      "title": "Để trống mã lớp khi tạo mới: hệ thống cho phép tạo và tự sinh mã duy nhất",
+      "precondition": "Tài khoản/dữ liệu fixture riêng trên staging; không dùng dữ liệu thật",
+      "steps": "Mở form tạo lớp mới; để trống trường mã lớp, điền tên lớp, ngày bắt đầu/kết thúc và giáo viên hợp lệ cho hai lớp liên tiếp; lưu và đọc lại API.",
+      "testData": "Dữ liệu sinh riêng theo ca; không ghi thông tin đăng nhập",
+      "expected": "Hệ thống cho phép để trống trường mã lớp và tự sinh mã lớp duy nhất không trùng cho từng lớp theo chốt PM #343 (24/11/2026).",
+      "priority": "Cao",
+      "requirementDecisionIds": [
+        "DEC-CLASS-CODE-POLICY"
+      ],
+      "qaseSyncStatus": "UNMAPPED",
+      "sourceReferences": {
+        "PM": {
+          "decisionId": "DEC-CLASS-CODE-POLICY"
+        }
+      }
+    },
+    {
+      "id": "CLS_014_CODE_CUSTOM",
+      "addedInCampaign": "PM_DECISIONS_2026-11-21",
+      "group": "Quyết định PM",
+      "requirement": "UC008",
+      "title": "Admin nhập mã lớp tùy chỉnh trên form",
+      "precondition": "Tài khoản/dữ liệu fixture riêng trên staging; không dùng dữ liệu thật",
+      "steps": "Mở form, nhập mã riêng và kiểm giá trị nhập được giữ trên control. Chưa bao phủ lưu/đọc lại.",
+      "testData": "Dữ liệu sinh riêng theo ca; không ghi thông tin đăng nhập",
+      "expected": "Mở form, nhập mã riêng và kiểm giá trị nhập được giữ trên control. Chưa bao phủ lưu/đọc lại.",
+      "priority": "Cao",
+      "requirementDecisionIds": [
+        "DEC-CLASS-CODE-POLICY"
+      ],
+      "qaseSyncStatus": "UNMAPPED",
+      "sourceReferences": {
+        "PM": {
+          "decisionId": "DEC-CLASS-CODE-POLICY"
+        }
+      }
+    },
+    {
+      "id": "ASG_026_DELETE_WARNING",
+      "addedInCampaign": "PM_DECISIONS_2026-11-21",
+      "group": "Quyết định PM",
+      "requirement": "UC011",
+      "title": "Modal xóa bài có bài nộp giải thích đủ ảnh hưởng",
+      "precondition": "Tài khoản/dữ liệu fixture riêng trên staging; không dùng dữ liệu thật",
+      "steps": "Tạo bài đã có điểm, mở xóa; kiểm cảnh báo có bài nộp, ẩn/ngừng làm, bảo lưu kết quả; Hủy giữ bài.",
+      "testData": "Dữ liệu sinh riêng theo ca; không ghi thông tin đăng nhập",
+      "expected": "Tạo bài đã có điểm, mở xóa; kiểm cảnh báo có bài nộp, ẩn/ngừng làm, bảo lưu kết quả; Hủy giữ bài.",
+      "priority": "Cao",
+      "requirementDecisionIds": [
+        "DEC-ASSIGNMENT-SOFT-DELETE"
+      ],
+      "qaseSyncStatus": "UNMAPPED",
+      "sourceReferences": {
+        "PM": {
+          "decisionId": "DEC-ASSIGNMENT-SOFT-DELETE"
+        }
+      }
+    },
+    {
+      "id": "ASG_027_DELETE_HISTORY",
+      "addedInCampaign": "PM_DECISIONS_2026-11-21",
+      "group": "Quyết định PM",
+      "requirement": "UC011",
+      "title": "Xóa bài có bài nộp vẫn giữ bài và điểm lịch sử qua API",
+      "precondition": "Tài khoản/dữ liệu fixture riêng trên staging; không dùng dữ liệu thật",
+      "steps": "Tạo bài có điểm7/10; xác nhận xóa; kiểm ẩn danh sách, chặn tạo lượt; đọc lại bài nộp và điểm cũ. Checklist manual kiểm thêm sổ điểm/report.",
+      "testData": "Dữ liệu sinh riêng theo ca; không ghi thông tin đăng nhập",
+      "expected": "Tạo bài có điểm7/10; xác nhận xóa; kiểm ẩn danh sách, chặn tạo lượt; đọc lại bài nộp và điểm cũ. Checklist manual kiểm thêm sổ điểm/report.",
+      "priority": "Cao",
+      "requirementDecisionIds": [
+        "DEC-ASSIGNMENT-SOFT-DELETE"
+      ],
+      "qaseSyncStatus": "UNMAPPED",
+      "sourceReferences": {
+        "PM": {
+          "decisionId": "DEC-ASSIGNMENT-SOFT-DELETE"
+        }
+      }
+    },
+    {
+      "id": "ASG_028_CAP_BELOW_USED",
+      "addedInCampaign": "PM_DECISIONS_2026-11-21",
+      "group": "Quyết định PM",
+      "requirement": "UC013",
+      "title": "Giảm cap xuống1 khi đã làm2 lượt",
+      "precondition": "Tài khoản/dữ liệu fixture riêng trên staging; không dùng dữ liệu thật",
+      "steps": "Hai lượt đã có điểm; giảm4→1 thành công; giữ bài và điểm, UI/API không cho lượt tiếp.",
+      "testData": "Dữ liệu sinh riêng theo ca; không ghi thông tin đăng nhập",
+      "expected": "Hai lượt đã có điểm; giảm4→1 thành công; giữ bài và điểm, UI/API không cho lượt tiếp.",
+      "priority": "Cao",
+      "requirementDecisionIds": [
+        "DEC-ATTEMPT-LOWER-AFTER-SUBMIT"
+      ],
+      "qaseSyncStatus": "UNMAPPED",
+      "sourceReferences": {
+        "PM": {
+          "decisionId": "DEC-ATTEMPT-LOWER-AFTER-SUBMIT"
+        }
+      }
+    },
+    {
+      "id": "ASG_029_CAP_EQUAL_USED",
+      "addedInCampaign": "PM_DECISIONS_2026-11-21",
+      "group": "Quyết định PM",
+      "requirement": "UC013",
+      "title": "Giảm cap xuống2 khi đã làm2 lượt",
+      "precondition": "Tài khoản/dữ liệu fixture riêng trên staging; không dùng dữ liệu thật",
+      "steps": "Hai lượt đã có điểm; giảm4→2 thành công; giữ bài và điểm, UI/API không cho lượt tiếp.",
+      "testData": "Dữ liệu sinh riêng theo ca; không ghi thông tin đăng nhập",
+      "expected": "Hai lượt đã có điểm; giảm4→2 thành công; giữ bài và điểm, UI/API không cho lượt tiếp.",
+      "priority": "Cao",
+      "requirementDecisionIds": [
+        "DEC-ATTEMPT-LOWER-AFTER-SUBMIT"
+      ],
+      "qaseSyncStatus": "UNMAPPED",
+      "sourceReferences": {
+        "PM": {
+          "decisionId": "DEC-ATTEMPT-LOWER-AFTER-SUBMIT"
+        }
+      }
+    },
+    {
+      "id": "ASG_030_CAP_ABOVE_USED",
+      "addedInCampaign": "PM_DECISIONS_2026-11-21",
+      "group": "Quyết định PM",
+      "requirement": "UC013",
+      "title": "Giảm cap xuống3 khi đã làm2 lượt",
+      "precondition": "Tài khoản/dữ liệu fixture riêng trên staging; không dùng dữ liệu thật",
+      "steps": "Hai lượt đã có điểm; giảm4→3 thành công; giữ bài và điểm, UI/API cho tạo lượt thứ3.",
+      "testData": "Dữ liệu sinh riêng theo ca; không ghi thông tin đăng nhập",
+      "expected": "Hai lượt đã có điểm; giảm4→3 thành công; giữ bài và điểm, UI/API cho tạo lượt thứ3.",
+      "priority": "Cao",
+      "requirementDecisionIds": [
+        "DEC-ATTEMPT-LOWER-AFTER-SUBMIT"
+      ],
+      "qaseSyncStatus": "UNMAPPED",
+      "sourceReferences": {
+        "PM": {
+          "decisionId": "DEC-ATTEMPT-LOWER-AFTER-SUBMIT"
+        }
+      }
+    },
+    {
+      "id": "UC020_NEW_COMPLETION_STATES",
+      "addedInCampaign": "FOCUSED_UC_AUTOMATION_2026-11-24",
+      "group": "Focused UC automation",
+      "requirement": "UC020",
+      "title": "Rà trạng thái hai câu đã làm và hai câu còn trống",
+      "precondition": "Dedicated staging fixtures; student or teacher as specified by the procedure; no real user data.",
+      "steps": "Điền câu 1 và 3 với nội dung khác nhau; chọn câu 4 để rà trạng thái.",
+      "expected": "Bộ điều hướng có đúng bốn câu; hai câu đã trả lời, hai câu trống; tiến độ 2/4 và attempt chưa nộp.",
+      "testData": "Dedicated per-case Reading assignment with four distinct question IDs; no real user data.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC020": {
+          "pdfPage": 69,
+          "printedPage": 67
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC020"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "previousManualQaseCaseId": 5361,
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC020_NEW_UNANSWERED_WARNING",
+      "addedInCampaign": "FOCUSED_UC_AUTOMATION_2026-11-24",
+      "group": "Focused UC automation",
+      "requirement": "UC020",
+      "title": "Cảnh báo đúng ba câu trống trước khi xác nhận nộp",
+      "precondition": "Dedicated staging fixtures; student or teacher as specified by the procedure; no real user data.",
+      "steps": "Trả lời một trong bốn câu; yêu cầu hoàn thành; đọc cảnh báo rồi hủy xác nhận.",
+      "expected": "Cảnh báo nêu đúng ba câu chưa trả lời; hủy không tạo submittedAt hoặc lượt mới.",
+      "testData": "Dedicated per-case Reading assignment with four distinct question IDs; no real user data.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC020": {
+          "pdfPage": 69,
+          "printedPage": 67
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC020"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "previousManualQaseCaseId": 5362,
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC020_NEW_FLAGGED_STATE",
+      "addedInCampaign": "FOCUSED_UC_AUTOMATION_2026-11-24",
+      "group": "Focused UC automation",
+      "requirement": "UC020",
+      "title": "Đánh dấu đúng câu cần xem lại và giữ sau điều hướng",
+      "precondition": "Dedicated staging fixtures; student or teacher as specified by the procedure; no real user data.",
+      "steps": "Đánh dấu câu 3, chuyển về câu 1 và rà bộ điều hướng.",
+      "expected": "Chỉ câu 3 được đánh dấu; không đổi trạng thái đã trả lời; bài vẫn chưa nộp.",
+      "testData": "Dedicated per-case Reading assignment with four distinct question IDs; no real user data.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC020": {
+          "pdfPage": 69,
+          "printedPage": 67
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC020"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "previousManualQaseCaseId": 5363,
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC020_NEW_JUMP_TO_QUESTION",
+      "addedInCampaign": "FOCUSED_UC_AUTOMATION_2026-11-24",
+      "group": "Focused UC automation",
+      "requirement": "UC020",
+      "title": "Điều hướng đến đúng câu 4 và giữ nội dung riêng",
+      "precondition": "Dedicated staging fixtures; student or teacher as specified by the procedure; no real user data.",
+      "steps": "Nhảy đến câu 4, nhập delta; qua câu 2 rồi quay lại câu 4.",
+      "expected": "Input ID và đề đúng questionId; câu 2 rỗng, câu 4 giữ delta; không có lượt nộp mới.",
+      "testData": "Dedicated per-case Reading assignment with four distinct question IDs; no real user data.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC020": {
+          "pdfPage": 69,
+          "printedPage": 67
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC020"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "previousManualQaseCaseId": 5364,
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC020_NEW_EDIT_AND_RETURN",
+      "addedInCampaign": "FOCUSED_UC_AUTOMATION_2026-11-24",
+      "group": "Focused UC automation",
+      "requirement": "UC020",
+      "title": "Sửa đáp án và quay lại rà soát không mất dữ liệu",
+      "precondition": "Dedicated staging fixtures; student or teacher as specified by the procedure; no real user data.",
+      "steps": "Nhập alpha ở câu 1 và second ở câu 2; sửa câu 1 thành beta; qua lại hai câu.",
+      "expected": "Câu 1 giữ beta, câu 2 giữ second, tiến độ 2/4; vẫn chỉ một attempt IN_PROGRESS.",
+      "testData": "Dedicated per-case Reading assignment with four distinct question IDs; no real user data.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC020": {
+          "pdfPage": 69,
+          "printedPage": 67
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC020"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "previousManualQaseCaseId": 5365,
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC023_NEW_NOT_STARTED",
+      "addedInCampaign": "FOCUSED_UC_AUTOMATION_2026-11-24",
+      "group": "Focused UC automation",
+      "requirement": "UC023",
+      "title": "Nhãn Chưa làm khi chưa tồn tại lượt làm",
+      "precondition": "Dedicated staging fixtures; student or teacher as specified by the procedure; no real user data.",
+      "steps": "Học viên xem card của bài mới, đối chiếu danh sách lượt làm trước và sau.",
+      "expected": "Nhãn Chưa làm thuộc đúng bài; không có attempt và việc xem không tạo attempt.",
+      "testData": "Dedicated per-case assignment and isolated student submission state; no real user data.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC023": {
+          "pdfPage": 77,
+          "printedPage": 75
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC023",
+        "DEC-SUBMISSION-PENDING-LABEL",
+        "DEC-STUDENT-GRADE-IDENTITY"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "previousManualQaseCaseId": 5380,
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC023_NEW_IN_PROGRESS",
+      "addedInCampaign": "FOCUSED_UC_AUTOMATION_2026-11-24",
+      "group": "Focused UC automation",
+      "requirement": "UC023",
+      "title": "Nhãn Đang làm cho lượt dở thực tế",
+      "precondition": "Dedicated staging fixtures; student or teacher as specified by the procedure; no real user data.",
+      "steps": "Tạo attempt IN_PROGRESS hợp lệ; học viên mở danh sách bài tập.",
+      "expected": "Card đúng bài thể hiện Đang làm; attempt chưa có submittedAt.",
+      "testData": "Dedicated per-case assignment and isolated student submission state; no real user data.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC023": {
+          "pdfPage": 77,
+          "printedPage": 75
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC023",
+        "DEC-SUBMISSION-PENDING-LABEL",
+        "DEC-STUDENT-GRADE-IDENTITY"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "previousManualQaseCaseId": 5381,
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC023_NEW_SUBMITTED_PENDING",
+      "addedInCampaign": "FOCUSED_UC_AUTOMATION_2026-11-24",
+      "group": "Focused UC automation",
+      "requirement": "UC023",
+      "title": "Nhãn Chờ chấm cho bài đã nộp chưa có điểm",
+      "precondition": "Dedicated staging fixtures; student or teacher as specified by the procedure; no real user data.",
+      "steps": "Nộp Writing bằng fixture hợp lệ; học viên xem nhãn bài.",
+      "expected": "Có submittedAt thật, chưa có finalScore; nhãn Chờ chấm hoặc Đang chấm đúng quyết định chung.",
+      "testData": "Dedicated per-case assignment and isolated student submission state; no real user data.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC023": {
+          "pdfPage": 77,
+          "printedPage": 75
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC023",
+        "DEC-SUBMISSION-PENDING-LABEL",
+        "DEC-STUDENT-GRADE-IDENTITY"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "previousManualQaseCaseId": 5382,
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC023_NEW_GRADED_SUMMARY",
+      "addedInCampaign": "FOCUSED_UC_AUTOMATION_2026-11-24",
+      "group": "Focused UC automation",
+      "requirement": "UC023",
+      "title": "Bài chấm 7/10 có nhãn và điểm chính thức đúng",
+      "precondition": "Dedicated staging fixtures; student or teacher as specified by the procedure; no real user data.",
+      "steps": "Chuẩn bị bài Writing đã nộp; giáo viên lưu 7/10 và nhận xét riêng; học viên xem card và kết quả.",
+      "expected": "Card có nhãn đã chấm; trang đúng submission, trường điểm chính thức 7 và nhận xét đúng fixture; API COMPLETED.",
+      "testData": "Dedicated per-case assignment and isolated student submission state; no real user data.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC023": {
+          "pdfPage": 77,
+          "printedPage": 75
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC023",
+        "DEC-SUBMISSION-PENDING-LABEL",
+        "DEC-STUDENT-GRADE-IDENTITY"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "previousManualQaseCaseId": 5383,
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC023_NEW_GRADED_ZERO",
+      "addedInCampaign": "FOCUSED_UC_AUTOMATION_2026-11-24",
+      "group": "Focused UC automation",
+      "requirement": "UC023",
+      "title": "Điểm chính thức 0 không bị coi là chưa chấm",
+      "precondition": "Dedicated staging fixtures; student or teacher as specified by the procedure; no real user data.",
+      "steps": "Chuẩn bị bài Writing được chấm 0; học viên xem card và kết quả.",
+      "expected": "Card đã chấm, trường điểm thật hiển thị 0; API COMPLETED/finalScore=0, không dùng giá trị null.",
+      "testData": "Dedicated per-case assignment and isolated student submission state; no real user data.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC023": {
+          "pdfPage": 77,
+          "printedPage": 75
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC023",
+        "DEC-SUBMISSION-PENDING-LABEL",
+        "DEC-STUDENT-GRADE-IDENTITY",
+        "DEC-OVERALL-EQUAL-WEIGHT"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "previousManualQaseCaseId": 5384,
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC023_NEW_CORRECTION_LINK",
+      "addedInCampaign": "FOCUSED_UC_AUTOMATION_2026-11-24",
+      "group": "Focused UC automation",
+      "requirement": "UC023",
+      "title": "Liên kết bài chữa mở đúng lần nộp và nhận xét",
+      "precondition": "Dedicated staging fixtures; student or teacher as specified by the procedure; no real user data.",
+      "steps": "Học viên chọn nút xem bài chữa từ card đã chấm.",
+      "expected": "URL đúng submissionId, đúng tên bài và feedback duy nhất; không mở nhầm assignmentId hoặc lần nộp.",
+      "testData": "Dedicated per-case assignment and isolated student submission state; no real user data.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC023": {
+          "pdfPage": 77,
+          "printedPage": 75
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC023",
+        "DEC-SUBMISSION-PENDING-LABEL",
+        "DEC-STUDENT-GRADE-IDENTITY"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "previousManualQaseCaseId": 5385,
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC034_NEW_COMPLETION_RATE",
+      "addedInCampaign": "FOCUSED_UC_AUTOMATION_2026-11-24",
+      "group": "Focused UC automation",
+      "requirement": "UC034",
+      "title": "Một trong hai học viên nộp bài: tiến độ 50%",
+      "precondition": "Dedicated staging fixtures; student or teacher as specified by the procedure; no real user data.",
+      "steps": "Tạo lớp riêng hai học viên, một bài Reading; chỉ một học viên nộp; giáo viên mở báo cáo.",
+      "expected": "Đầu vào có 2 cặp học viên-bài, đúng 1 cặp đã nộp; API và KPI hiển thị 50%, không suy expected từ actual.",
+      "testData": "Dedicated per-case class, isolated student roster, and assignment state; no real user data.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC034": {
+          "pdfPage": 109,
+          "printedPage": 107
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC034"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "previousManualQaseCaseId": 5453,
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC034_NEW_NOT_STARTED_GROUP",
+      "addedInCampaign": "FOCUSED_UC_AUTOMATION_2026-11-24",
+      "group": "Focused UC automation",
+      "requirement": "UC034",
+      "title": "Đúng học viên chưa làm và học viên đã nộp",
+      "precondition": "Dedicated staging fixtures; student or teacher as specified by the procedure; no real user data.",
+      "steps": "Tạo lớp riêng hai học viên với một bài; một người nộp, người còn lại chưa tạo lượt; mở chi tiết người chưa làm.",
+      "expected": "Đúng hàng người đã nộp 1/1; người chưa làm 0/1 và không có attempt; drawer đúng danh tính.",
+      "testData": "Dedicated per-case class, isolated student roster, and assignment state; no real user data.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC034": {
+          "pdfPage": 109,
+          "printedPage": 107
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC034"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "previousManualQaseCaseId": 5454,
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC034_NEW_EMPTY_CLASS_DATA",
+      "addedInCampaign": "FOCUSED_UC_AUTOMATION_2026-11-24",
+      "group": "Focused UC automation",
+      "requirement": "UC034",
+      "title": "Báo cáo lớp có học viên nhưng không có bài tập",
+      "precondition": "Dedicated staging fixtures; student or teacher as specified by the procedure; no real user data.",
+      "steps": "Tạo lớp riêng hai học viên, không có bài; mở báo cáo và tab danh sách bài tập.",
+      "expected": "Sĩ số 2, API bài tập rỗng, UI không có card và có thông báo chưa có bài; không NaN/Infinity.",
+      "testData": "Dedicated per-case class, isolated student roster, and assignment state; no real user data.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC034": {
+          "pdfPage": 109,
+          "printedPage": 107
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC034"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "previousManualQaseCaseId": 5458,
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC034_NEW_ZERO_STUDENTS",
+      "addedInCampaign": "FOCUSED_UC_AUTOMATION_2026-11-24",
+      "group": "Focused UC automation",
+      "requirement": "UC034",
+      "title": "Báo cáo lớp không có học viên",
+      "precondition": "Dedicated staging fixtures; student or teacher as specified by the procedure; no real user data.",
+      "steps": "Tạo lớp riêng không thêm thành viên; giáo viên mở báo cáo.",
+      "expected": "API roster rỗng, sĩ số 0; không có hàng học viên thật, không lộ lớp đối chứng và không NaN/Infinity.",
+      "testData": "Dedicated per-case class, isolated student roster, and assignment state; no real user data.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC034": {
+          "pdfPage": 109,
+          "printedPage": 107
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC034",
+        "DEC-OVERALL-EQUAL-WEIGHT"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "previousManualQaseCaseId": 5474,
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC034_NEW_FOREIGN_CLASS_REPORT",
+      "addedInCampaign": "FOCUSED_UC_AUTOMATION_2026-11-24",
+      "group": "Focused UC automation",
+      "requirement": "UC034",
+      "title": "Giáo viên ngoài lớp không đọc được báo cáo đích",
+      "precondition": "Dedicated staging fixtures; student or teacher as specified by the procedure; no real user data.",
+      "steps": "Owner xác nhận báo cáo tồn tại; teacher ngoài lớp gọi API rồi mở URL báo cáo.",
+      "expected": "API từ chối 403/404; giao diện không lộ tên lớp và học viên đích. Không dùng lỗi mạng/5xx làm bằng chứng quyền.",
+      "testData": "Dedicated per-case class, isolated student roster, and assignment state; no real user data.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC034": {
+          "pdfPage": 109,
+          "printedPage": 107
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC034"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "previousManualQaseCaseId": 5459,
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC034_AUTO_ZERO_VS_PENDING",
+      "addedInCampaign": "FOCUSED_UC_AUTOMATION_2026-11-24",
+      "group": "Focused UC automation",
+      "requirement": "UC034",
+      "title": "Tiến độ lớp phân biệt điểm 0 đã chấm với điểm chờ chấm",
+      "precondition": "Dedicated staging fixtures; student or teacher as specified by the procedure; no real user data.",
+      "steps": "Tạo lớp riêng hai học viên cùng nộp Writing; chỉ chấm người thứ nhất 0; mở bảng tiến độ.",
+      "expected": "API có đúng một học viên được chấm; ô Writing của người thứ nhất là 0, người thứ hai là placeholder/chờ chấm.",
+      "testData": "Dedicated per-case assignment; UC020 four distinct question IDs; UC034 independent class and roster.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC034": {
+          "pdfPage": 109,
+          "printedPage": 107
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC034",
+        "DEC-OVERALL-EQUAL-WEIGHT"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "previousManualQaseCaseId": null,
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC014_AUTO_CANCEL_STILL_SUBMIT",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC014",
+      "title": "Hủy đóng bài rồi học viên thực sự nộp được bài",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Hủy đóng bài rồi học viên thực sự nộp được bài. Đối chiếu UI và API theo procedure test/selenium/cases/04-assignments/uc014/low-coverage.cases.js.",
+      "expected": "Sau hủy đóng, học viên nộp thành công có submittedAt; bài vẫn PUBLISHED.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC014": {
+          "pdfPage": 55,
+          "printedPage": 53
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC014"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC014_AUTO_CLOSED_RELOAD",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC014",
+      "title": "Trạng thái đóng được lưu sau tải lại và đồng bộ tới học viên",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Trạng thái đóng được lưu sau tải lại và đồng bộ tới học viên. Đối chiếu UI và API theo procedure test/selenium/cases/04-assignments/uc014/low-coverage.cases.js.",
+      "expected": "CLOSED tồn tại sau reload; học viên không bắt đầu được trước và sau reload.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC014": {
+          "pdfPage": 55,
+          "printedPage": 53
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC014"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC015_AUTO_EXACT_DEADLINE",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC015",
+      "title": "Hạn nộp trên tổng quan khớp đúng bài được mở",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Hạn nộp trên tổng quan khớp đúng bài được mở. Đối chiếu UI và API theo procedure test/selenium/cases/05-attempts-submissions/uc015/low-coverage.cases.js.",
+      "expected": "Ngày hạn nộp tại đúng thẻ quy tắc khớp closeAt của assignment đang xem.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC015": {
+          "pdfPage": 57,
+          "printedPage": 55
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-ASSIGN-DRAFT-HIDDEN",
+        "DEC-ATTEMPT-CONFIG",
+        "SRS-UC015"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC015_AUTO_REFRESH_NO_ATTEMPT",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC015",
+      "title": "Chỉ xem và tải lại tổng quan không tiêu hao lượt làm",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Chỉ xem và tải lại tổng quan không tiêu hao lượt làm. Đối chiếu UI và API theo procedure test/selenium/cases/05-attempts-submissions/uc015/low-coverage.cases.js.",
+      "expected": "Hai lần reload không tạo submission; số lượt đã nộp vẫn 0/3, CTA bắt đầu khả dụng.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC015": {
+          "pdfPage": 57,
+          "printedPage": 55
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-ASSIGN-DRAFT-HIDDEN",
+        "DEC-ATTEMPT-CONFIG",
+        "SRS-UC015"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC015_AUTO_FOREIGN_OVERVIEW",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC015",
+      "title": "URL tổng quan bài ngoài lớp không lộ đề hoặc tạo lượt",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. URL tổng quan bài ngoài lớp không lộ đề hoặc tạo lượt. Đối chiếu UI và API theo procedure test/selenium/cases/05-attempts-submissions/uc015/low-coverage.cases.js.",
+      "expected": "Owner đọc được bài đối chứng; học viên ngoài lớp nhận 403/404, UI không lộ tiêu đề/hướng dẫn, không có lượt làm.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC015": {
+          "pdfPage": 57,
+          "printedPage": 55
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-ASSIGN-DRAFT-HIDDEN",
+        "DEC-ATTEMPT-CONFIG",
+        "SRS-UC015"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC017_AUTO_PERMISSION_RECOVERY",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC017",
+      "title": "Từ chối micro, cấp lại quyền rồi ghi và nộp bản ghi thật",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Từ chối micro, cấp lại quyền rồi ghi và nộp bản ghi thật. Đối chiếu UI và API theo procedure test/selenium/cases/05-attempts-submissions/uc017/low-coverage.cases.js.",
+      "expected": "Lần đầu báo lỗi quyền micro; sau cấp quyền và reload ghi/nộp được, có audioStorageKey trên đáp án.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC017": {
+          "pdfPage": 62,
+          "printedPage": 60
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-SUBMIT-MODULE-ONLY",
+        "DEC-SPEAKING-AUDIO-PERSIST",
+        "DEC-SPEAKING-UPLOAD25",
+        "DEC-MULTIPART10",
+        "DEC-PRESIGNED-AUDIO",
+        "SRS-UC017"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC017_AUTO_SAVED_PLAYBACK_RELOAD",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC017",
+      "title": "Phát bản ghi đã lưu sau tải lại kết quả, không dùng blob tạm",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Phát bản ghi đã lưu sau tải lại kết quả, không dùng blob tạm. Đối chiếu UI và API theo procedure test/selenium/cases/05-attempts-submissions/uc017/low-coverage.cases.js.",
+      "expected": "Sau reload, audio HTTPS lưu trên máy chủ phát tiến thời gian; bài đã nộp có khóa audio riêng tư.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC017": {
+          "pdfPage": 62,
+          "printedPage": 60
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-SUBMIT-MODULE-ONLY",
+        "DEC-SPEAKING-AUDIO-PERSIST",
+        "DEC-SPEAKING-UPLOAD25",
+        "DEC-MULTIPART10",
+        "DEC-PRESIGNED-AUDIO",
+        "SRS-UC017"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC018_AUTO_DISTINCT_ANSWERS",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC018",
+      "title": "Ba câu trả lời khác nhau được lưu đúng questionId",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Ba câu trả lời khác nhau được lưu đúng questionId. Đối chiếu UI và API theo procedure test/selenium/cases/05-attempts-submissions/uc018/low-coverage.cases.js.",
+      "expected": "Ba questionId khác nhau lưu đúng apple/banana/orange, không thiếu hay trùng câu.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC018": {
+          "pdfPage": 65,
+          "printedPage": 63
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-SUBMIT-MODULE-ONLY",
+        "DEC-QUIZ-RENDER",
+        "SRS-UC018"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC018_AUTO_EDIT_BEFORE_SUBMIT",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC018",
+      "title": "Sửa đáp án trước nộp: chỉ lưu giá trị cuối",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Sửa đáp án trước nộp: chỉ lưu giá trị cuối. Đối chiếu UI và API theo procedure test/selenium/cases/05-attempts-submissions/uc018/low-coverage.cases.js.",
+      "expected": "Câu đầu chỉ lưu đáp án apple cuối cùng, không giữ giá trị obsolete.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC018": {
+          "pdfPage": 65,
+          "printedPage": 63
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-SUBMIT-MODULE-ONLY",
+        "DEC-QUIZ-RENDER",
+        "SRS-UC018"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC018_AUTO_NAVIGATION_RETAINS",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC018",
+      "title": "Chuyển câu qua lại giữ đúng đáp án từng câu đến khi nộp",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Chuyển câu qua lại giữ đúng đáp án từng câu đến khi nộp. Đối chiếu UI và API theo procedure test/selenium/cases/05-attempts-submissions/uc018/low-coverage.cases.js.",
+      "expected": "Chuyển qua lại ba câu giữ đúng từng giá trị; nộp xong API khớp toàn bộ ánh xạ câu/đáp án.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC018": {
+          "pdfPage": 65,
+          "printedPage": 63
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-SUBMIT-MODULE-ONLY",
+        "DEC-QUIZ-RENDER",
+        "SRS-UC018"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC019_AUTO_DISTINCT_GAPS",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC019",
+      "title": "Nghe audio thật và lưu ba chỗ trống khác nhau đúng câu",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Nghe audio thật và lưu ba chỗ trống khác nhau đúng câu. Đối chiếu UI và API theo procedure test/selenium/cases/05-attempts-submissions/uc019/low-coverage.cases.js.",
+      "expected": "Audio phát được; ba chỗ trống morning/library/seven lưu đúng questionId.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC019": {
+          "pdfPage": 67,
+          "printedPage": 65
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-SUBMIT-MODULE-ONLY",
+        "DEC-QUIZ-RENDER",
+        "DEC-PRESIGNED-AUDIO",
+        "DEC-LISTEN-UNLIMITED",
+        "SRS-UC019"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC026_AUTO_FULL_TRANSCRIPT",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC026",
+      "title": "Toàn bộ transcript Speaking trên UI khớp kết quả AI thực",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Toàn bộ transcript Speaking trên UI khớp kết quả AI thực. Đối chiếu UI và API theo procedure test/selenium/cases/06-grading-scores/uc026/low-coverage.cases.js.",
+      "expected": "Toàn bộ transcript hiển thị khớp kết quả AI thật cả trước và sau reload; AI không trả kết quả thì BLOCKED.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC026": {
+          "pdfPage": 85,
+          "printedPage": 83
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-AI-PERSISTED-RESULT",
+        "DEC-AI-NO-FAKE-FALLBACK",
+        "SRS-UC026"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC026_AUTO_SUGGESTION_NOT_OFFICIAL",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC026",
+      "title": "Điểm AI Speaking hiển thị đúng nhưng chưa thành điểm chính thức",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Điểm AI Speaking hiển thị đúng nhưng chưa thành điểm chính thức. Đối chiếu UI và API theo procedure test/selenium/cases/06-grading-scores/uc026/low-coverage.cases.js.",
+      "expected": "Điểm đề xuất tại panel Speaking khớp AI, thuộc 0..10; finalScore vẫn null, chưa COMPLETED sau reload.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC026": {
+          "pdfPage": 85,
+          "printedPage": 83
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-AI-PERSISTED-RESULT",
+        "DEC-AI-NO-FAKE-FALLBACK",
+        "SRS-UC026"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC026_AUTO_TEACHER_OVERRIDES_AI",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC026",
+      "title": "Giáo viên quyết định điểm khác đề xuất AI và học viên nhận đúng điểm đó",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Giáo viên quyết định điểm khác đề xuất AI và học viên nhận đúng điểm đó. Đối chiếu UI và API theo procedure test/selenium/cases/06-grading-scores/uc026/low-coverage.cases.js.",
+      "expected": "Giáo viên lưu một điểm khác đề xuất AI; API và kết quả học viên hiển thị đúng điểm giáo viên chọn.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC026": {
+          "pdfPage": 85,
+          "printedPage": 83
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-AI-PERSISTED-RESULT",
+        "DEC-AI-NO-FAKE-FALLBACK",
+        "SRS-UC026"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC027_AUTO_UNEQUAL_QUESTION_WEIGHTS",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC027",
+      "title": "Hai câu trọng số 3 và 7: chỉ đúng câu đầu phải được 3/10",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Hai câu trọng số 3 và 7: chỉ đúng câu đầu phải được 3/10. Đối chiếu UI và API theo procedure test/selenium/cases/06-grading-scores/uc027/low-coverage.cases.js.",
+      "expected": "Điểm hai câu xác nhận là 3 và 7; chỉ đúng câu 3 điểm thì chấm tự động 3/10 và UI hiển thị 3.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC027": {
+          "pdfPage": 88,
+          "printedPage": 86
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-QUESTION-CORRECT-ANSWER",
+        "DEC-ANSWER-NORMALIZE",
+        "DEC-ANSWER-CAMELCASE",
+        "SRS-UC027"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC029_AUTO_ZERO_VS_PENDING",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC029",
+      "title": "Bảng điểm phân biệt điểm 0 đã chấm và ô chờ chấm của bài khác",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Bảng điểm phân biệt điểm 0 đã chấm và ô chờ chấm của bài khác. Đối chiếu UI và API theo procedure test/selenium/cases/06-grading-scores/uc029/low-coverage.cases.js.",
+      "expected": "Đúng ô điểm chuẩn hóa bài đã chấm là số 0; bài còn chờ có placeholder và nhãn chờ/đang chấm.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC029": {
+          "pdfPage": 94,
+          "printedPage": 92
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-STUDENT-GRADE-IDENTITY",
+        "SRS-UC029",
+        "DEC-SCORE-DISPLAY-TEN",
+        "DEC-GRADEBOOK-DATE-RANGE"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC029_AUTO_DISTINCT_SKILL_SCORES",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC029",
+      "title": "Điểm từng bài và kỹ năng không bị gán chéo giữa hai hàng",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Điểm từng bài và kỹ năng không bị gán chéo giữa hai hàng. Đối chiếu UI và API theo procedure test/selenium/cases/06-grading-scores/uc029/low-coverage.cases.js.",
+      "expected": "Đúng hàng Reading hiển thị 3 và Writing hiển thị 8 tại cột thang 10, không lấy nhầm cột ngày hoặc điểm thô.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC029": {
+          "pdfPage": 94,
+          "printedPage": 92
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-STUDENT-GRADE-IDENTITY",
+        "SRS-UC029",
+        "DEC-SCORE-DISPLAY-TEN",
+        "DEC-GRADEBOOK-DATE-RANGE"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC030_AUTO_ADJUST_TO_ZERO",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC030",
+      "title": "Điều chỉnh điểm 5 xuống 0, lưu lý do và lịch sử chính xác",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Điều chỉnh điểm 5 xuống 0, lưu lý do và lịch sử chính xác. Đối chiếu UI và API theo procedure test/selenium/cases/06-grading-scores/uc030/low-coverage.cases.js.",
+      "expected": "Điểm mới 0 tồn tại khi mở lại; đúng một audit mới 5→0 kèm lý do đã nhập.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC030": {
+          "pdfPage": 97,
+          "printedPage": 95
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-GRADE-ADJUST-AUDIT",
+        "SRS-UC030"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC030_AUTO_MULTIPLE_AUDIT_ENTRIES",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC030",
+      "title": "Hai lần điều chỉnh giữ cả hai mốc điểm và lý do riêng",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Hai lần điều chỉnh giữ cả hai mốc điểm và lý do riêng. Đối chiếu UI và API theo procedure test/selenium/cases/06-grading-scores/uc030/low-coverage.cases.js.",
+      "expected": "Lịch sử giữ đủ hai bản ghi riêng với thời điểm và lý do riêng: 5→7 và 7→6; mở lại thấy điểm 6.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC030": {
+          "pdfPage": 97,
+          "printedPage": 95
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-GRADE-ADJUST-AUDIT",
+        "SRS-UC030"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC031_AUTO_OFFICIAL_ZERO",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC031",
+      "title": "Reading đã chấm 0 phải hiển thị 0/10 trên đúng thẻ kỹ năng",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Reading đã chấm 0 phải hiển thị 0/10 trên đúng thẻ kỹ năng. Đối chiếu UI và API theo procedure test/selenium/cases/07-results-reports/uc031/low-coverage.cases.js.",
+      "expected": "Học viên riêng chỉ có Reading đã chấm 0; API averageScorePercent=0 và đúng thẻ Reading hiển thị 0/10.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC031": {
+          "pdfPage": 100,
+          "printedPage": 98
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-STUDENT-GRADE-IDENTITY",
+        "DEC-STUDENT-ANALYTICS",
+        "DEC-OVERALL-EQUAL-WEIGHT",
+        "SRS-UC031",
+        "DEC-SCORE-DISPLAY-TEN"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC031_AUTO_DISTINCT_SKILL_AVERAGES",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC031",
+      "title": "Hai kỹ năng điểm 3 và 8 được thống kê độc lập đúng thẻ",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Hai kỹ năng điểm 3 và 8 được thống kê độc lập đúng thẻ. Đối chiếu UI và API theo procedure test/selenium/cases/07-results-reports/uc031/low-coverage.cases.js.",
+      "expected": "Học viên riêng có Reading 3 và Writing 8; API tương ứng 30%/80%, đúng thẻ 3/10 và 8/10; timeline có đúng bài.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC031": {
+          "pdfPage": 100,
+          "printedPage": 98
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-STUDENT-GRADE-IDENTITY",
+        "DEC-STUDENT-ANALYTICS",
+        "DEC-OVERALL-EQUAL-WEIGHT",
+        "SRS-UC031",
+        "DEC-SCORE-DISPLAY-TEN"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC031_AUTO_FOREIGN_REPORT_DENIED",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC031",
+      "title": "Học viên xem được báo cáo mình và bị từ chối báo cáo người khác",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Học viên xem được báo cáo mình và bị từ chối báo cáo người khác. Đối chiếu UI và API theo procedure test/selenium/cases/07-results-reports/uc031/low-coverage.cases.js.",
+      "expected": "Báo cáo cá nhân hiển thị Reading 6; teacher đọc được đối chứng, student không đọc được báo cáo người khác (403/404).",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC031": {
+          "pdfPage": 100,
+          "printedPage": 98
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-STUDENT-GRADE-IDENTITY",
+        "DEC-STUDENT-ANALYTICS",
+        "DEC-OVERALL-EQUAL-WEIGHT",
+        "SRS-UC031",
+        "DEC-SCORE-DISPLAY-TEN"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC032_AUTO_WRONG_ANSWER_COMPARISON",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC032",
+      "title": "Bài chữa hiển thị đáp án sai của học viên và đáp án đúng riêng biệt",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Bài chữa hiển thị đáp án sai của học viên và đáp án đúng riêng biệt. Đối chiếu UI và API theo procedure test/selenium/cases/07-results-reports/uc032/low-coverage.cases.js.",
+      "expected": "Trong cùng thẻ câu, đáp án học viên là banana, đáp án chuẩn apple, trạng thái sai và nhận xét đúng bài.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC032": {
+          "pdfPage": 103,
+          "printedPage": 101
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-ANSWER-CAMELCASE",
+        "DEC-GRADING-FEEDBACK",
+        "DEC-STUDENT-GRADE-IDENTITY",
+        "DEC-APPROVED-ANNOTATIONS",
+        "DEC-PRESIGNED-AUDIO",
+        "DEC-FILE-DOWNLOAD",
+        "SRS-UC032"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC032_AUTO_ATTEMPT_SPECIFIC_FEEDBACK",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC032",
+      "title": "Hai lượt cùng bài có điểm và nhận xét riêng, không lấy nhầm lượt mới nhất",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Hai lượt cùng bài có điểm và nhận xét riêng, không lấy nhầm lượt mới nhất. Đối chiếu UI và API theo procedure test/selenium/cases/07-results-reports/uc032/low-coverage.cases.js.",
+      "expected": "Mở lần lượt lượt 1, lượt 2, lượt 1: nhận xét và điểm 3/8/3 đúng submissionId, không lẫn lượt mới nhất.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC032": {
+          "pdfPage": 103,
+          "printedPage": 101
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-ANSWER-CAMELCASE",
+        "DEC-GRADING-FEEDBACK",
+        "DEC-STUDENT-GRADE-IDENTITY",
+        "DEC-APPROVED-ANNOTATIONS",
+        "DEC-PRESIGNED-AUDIO",
+        "DEC-FILE-DOWNLOAD",
+        "SRS-UC032"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC032_AUTO_WRITING_UNICODE_FEEDBACK",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC032",
+      "title": "Nhận xét Writing tiếng Việt nhiều dòng được lưu và đọc lại nguyên nội dung",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Nhận xét Writing tiếng Việt nhiều dòng được lưu và đọc lại nguyên nội dung. Đối chiếu UI và API theo procedure test/selenium/cases/07-results-reports/uc032/low-coverage.cases.js.",
+      "expected": "Nhận xét tiếng Việt nhiều dòng giữ nguyên trên API, hiển thị đủ nội dung sau reload, điểm chính thức 7.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC032": {
+          "pdfPage": 103,
+          "printedPage": 101
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-ANSWER-CAMELCASE",
+        "DEC-GRADING-FEEDBACK",
+        "DEC-STUDENT-GRADE-IDENTITY",
+        "DEC-APPROVED-ANNOTATIONS",
+        "DEC-PRESIGNED-AUDIO",
+        "DEC-FILE-DOWNLOAD",
+        "SRS-UC032"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC033_AUTO_STUDENT_ISOLATION",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC033",
+      "title": "Hai học viên cùng lớp có lịch sử nhận xét tách biệt",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Hai học viên cùng lớp có lịch sử nhận xét tách biệt. Đối chiếu UI và API theo procedure test/selenium/cases/07-results-reports/uc033/low-coverage.cases.js.",
+      "expected": "Hai học viên có hai lịch sử chỉ chứa nhận xét của chính mình; UI và API không lẫn nội dung giữa hai người.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC033": {
+          "pdfPage": 106,
+          "printedPage": 104
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-OVERALL-EQUAL-WEIGHT",
+        "SRS-UC033"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC033_AUTO_UNICODE_RELOAD",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC033",
+      "title": "Nhận xét nhiều dòng được lưu đúng lớp và còn nguyên sau tải lại",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Nhận xét nhiều dòng được lưu đúng lớp và còn nguyên sau tải lại. Đối chiếu UI và API theo procedure test/selenium/cases/07-results-reports/uc033/low-coverage.cases.js.",
+      "expected": "Đúng một đánh giá mới lưu nguyên nội dung tiếng Việt nhiều dòng, đúng classId, API chi tiết và UI sau reload khớp.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC033": {
+          "pdfPage": 106,
+          "printedPage": 104
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-OVERALL-EQUAL-WEIGHT",
+        "SRS-UC033"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC033_AUTO_FOREIGN_TEACHER_WRITE",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC033",
+      "title": "Giáo viên ngoài lớp không thêm được nhận xét vào học viên đích",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Giáo viên ngoài lớp không thêm được nhận xét vào học viên đích. Đối chiếu UI và API theo procedure test/selenium/cases/07-results-reports/uc033/low-coverage.cases.js.",
+      "expected": "Owner tạo được đánh giá đối chứng; teacher ngoài lớp nhận 403/404 khi POST, lịch sử không thêm hoặc thay đổi.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC033": {
+          "pdfPage": 106,
+          "printedPage": 104
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-OVERALL-EQUAL-WEIGHT",
+        "SRS-UC033"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC010_EXT_FOREIGN_CLASS_STUDENT_DENIED",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC010",
+      "title": "Học viên ngoài lớp không xem được chi tiết lớp học không tham gia",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Đối chứng giáo viên phụ trách đọc được lớp ngoại lai.\n2. Học viên không thuộc lớp gọi GET /classes/{id} và mở thẳng /student/classes/{id}.\n3. Kiểm tra mã từ chối và nội dung hiển thị.",
+      "expected": "API trả về 401/403/404; giao diện không làm lộ tên lớp hoặc danh sách bài tập của lớp không tham gia.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC010": {
+          "pdfPage": 44,
+          "printedPage": 42
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC010"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC010_EXT_SEARCH_FILTER_CLASS",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC010",
+      "title": "Giáo viên tìm kiếm lớp phụ trách theo tên lớp và khôi phục danh sách khi xóa lọc",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Tạo hai lớp độc lập Alpha và Beta do cùng giáo viên phụ trách.\n2. Mở /teacher/classes, nhập từ khóa Alpha vào ô tìm kiếm.\n3. Xóa từ khóa và đối chiếu danh sách khôi phục.",
+      "expected": "Khi lọc chỉ hiển thị lớp Alpha và ẩn lớp Beta; sau khi xóa bộ lọc cả hai lớp Alpha và Beta hiển thị đầy đủ.",
+      "testData": "Dedicated isolated staging fixtures (teacher); no real user credentials or shared state.",
+      "priority": "Trung bình",
+      "sourceReferences": {
+        "UC010": {
+          "pdfPage": 44,
+          "printedPage": 42
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC010"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC013_EXT_EDIT_PUBLISHED_METADATA",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC013",
+      "title": "Cập nhật tiêu đề và gia hạn hạn nộp bài tập đang mở đồng bộ sang Học viên",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Giáo viên mở chi tiết bài tập đang PUBLISHED và chọn Chỉnh sửa bài tập.\n2. Đổi tiêu đề mới, gia hạn hạn nộp và lưu cập nhật.\n3. Đăng nhập Học viên mở /student/assignments kiểm tra tiêu đề mới.",
+      "expected": "API lưu đúng tiêu đề mới và giữ trạng thái PUBLISHED; Học viên thấy ngay tiêu đề đã cập nhật trên danh sách bài tập.",
+      "testData": "Dedicated isolated staging fixtures (teacher); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC013": {
+          "pdfPage": 53,
+          "printedPage": 51
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC013"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC013_EXT_FOREIGN_TEACHER_PUBLISH_DENIED",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC013",
+      "title": "Giáo viên không phụ trách lớp bị chặn sửa hoặc xuất bản bản nháp của lớp khác",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Giáo viên chủ nhiệm tạo bài tập ở trạng thái DRAFT.\n2. Giáo viên ngoài lớp gọi PATCH /assignments/{id}/status (PUBLISHED) và PUT /assignments/{id}, đồng thời mở URL chi tiết.\n3. Đọc lại bài tập từ giáo viên chủ nhiệm.",
+      "expected": "Các yêu cầu sửa/xuất bản trái phép bị từ chối 401/403/404; bài tập giữ nguyên trạng thái DRAFT và tiêu đề gốc.",
+      "testData": "Dedicated isolated staging fixtures (teacher); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC013": {
+          "pdfPage": 53,
+          "printedPage": 51
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC013"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC014_EXT_CLOSED_PRESERVES_SUBMITTED",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC014",
+      "title": "Khóa bài tập bảo toàn nguyên vẹn bài đã nộp trước đó và khóa tạo lượt mới",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Học viên nộp hợp lệ lượt 1 khi bài tập đang mở.\n2. Giáo viên thực hiện Đóng bài tập và xác nhận chuyển sang CLOSED.\n3. Kiểm tra dữ liệu bài đã nộp trên API/UI kết quả và trạng thái nút làm bài trên trang tổng quan.",
+      "expected": "Bài nộp cũ giữ nguyên submittedAt và Học viên vẫn xem lại được kết quả; nút bắt đầu lượt mới trên trang tổng quan bị vô hiệu hóa.",
+      "testData": "Dedicated isolated staging fixtures (teacher); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC014": {
+          "pdfPage": 55,
+          "printedPage": 53
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC014"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC014_EXT_FOREIGN_TEACHER_CLOSE_DENIED",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC014",
+      "title": "Giáo viên ngoài lớp không thể đóng bài tập đang mở của lớp khác",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Chuẩn bị bài tập PUBLISHED thuộc lớp chính.\n2. Giáo viên ngoài lớp gửi PATCH /assignments/{id}/status (CLOSED) và truy cập URL quản lý bài.\n3. Đọc lại trạng thái bài tập từ giáo viên phụ trách.",
+      "expected": "API từ chối 401/403/404; bài tập của lớp chính vẫn giữ nguyên trạng thái PUBLISHED.",
+      "testData": "Dedicated isolated staging fixtures (teacher); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC014": {
+          "pdfPage": 55,
+          "printedPage": 53
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC014"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC014_EXT_STUDENT_START_AFTER_CLOSE_API",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC014",
+      "title": "Sau khi khóa bài tập, cả nút giao diện lẫn API khởi tạo lượt làm mới đều bị chặn",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Giáo viên đóng bài tập trên giao diện và xác nhận CLOSED.\n2. Học viên mở trang tổng quan kiểm tra nút bắt đầu.\n3. Gửi trực tiếp POST /assignments/{id}/submissions và kiểm tra danh sách bài nộp.",
+      "expected": "Nút bắt đầu bị khóa disabled; API trả 400/403/409/422 và không có lượt làm bài nào được sinh ra.",
+      "testData": "Dedicated isolated staging fixtures (teacher); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC014": {
+          "pdfPage": 55,
+          "printedPage": 53
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC014"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC015_EXT_DRAFT_HIDDEN_FROM_STUDENT",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC015",
+      "title": "Bài tập ở trạng thái Nháp (DRAFT) ẩn hoàn toàn khỏi Học viên trên cả danh sách và URL trực tiếp",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Tạo 1 bài DRAFT và 1 bài PUBLISHED đối chứng trong cùng lớp.\n2. Học viên tìm kiếm từng bài trên /student/assignments.\n3. Gọi GET /assignments/{draftId} và mở thẳng URL tổng quan của bài DRAFT.",
+      "expected": "Danh sách hiển thị bài PUBLISHED nhưng không xuất hiện thẻ bài DRAFT; API trả 401/403/404 và không lộ hướng dẫn đề bài nháp.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC015": {
+          "pdfPage": 57,
+          "printedPage": 55
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC015"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC015_EXT_SKILL_AND_SEARCH_FILTER",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC015",
+      "title": "Học viên tìm kiếm bài tập theo từ khóa tiêu đề lọc chính xác từng bài",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Chuẩn bị 1 bài Reading và 1 bài Writing đang PUBLISHED.\n2. Mở /student/assignments, nhập tiêu đề bài Reading rồi đổi sang tiêu đề bài Writing.\n3. Xóa ô tìm kiếm để khôi phục danh sách.",
+      "expected": "Mỗi lần lọc chỉ hiển thị đúng bài khớp tiêu đề và ẩn bài không khớp; xóa từ khóa hoạt động bình thường.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Trung bình",
+      "sourceReferences": {
+        "UC015": {
+          "pdfPage": 57,
+          "printedPage": 55
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC015"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC015_EXT_REMAINING_ATTEMPTS_DISPLAY",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC015",
+      "title": "Trang tổng quan bài tập hiển thị đúng tỷ lệ lượt làm theo maxSubmissions thực tế từ API",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Tạo bài tập cấu hình maxSubmissions = 4 và nộp hoàn tất 1 lượt.\n2. Học viên mở /student/assignments/{id}/overview.\n3. Đối chiếu thông tin lượt làm trên lưới quy tắc với giá trị API.",
+      "expected": "Giao diện hiển thị đúng tỷ lệ đã dùng 1/4 (hoặc còn 3 lượt trên tổng 4), không hiển thị cứng mặc định 3 lượt (#173).",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC015": {
+          "pdfPage": 57,
+          "printedPage": 55
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC015"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC017_EXT_SUBMIT_DISABLED_WITHOUT_AUDIO",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC017",
+      "title": "Chưa thực hiện thu âm bài Nói thì nút Nộp bài bị khóa disabled và không tạo lượt nộp",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Học viên bắt đầu bài tập Speaking mới để vào phòng thu.\n2. Không bấm thu âm, kiểm tra trạng thái nút Nộp bài Nói và nhãn trạng thái tệp.\n3. Đối chiếu danh sách bài nộp trên API.",
+      "expected": "Nút .btn-submit-speaking ở trạng thái disabled, hiển thị nhãn Chưa ghi âm và không có bản nộp nào được chốt (#183).",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC017": {
+          "pdfPage": 62,
+          "printedPage": 60
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC017"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC017_EXT_AUDIO_MIME_BOUNDARY",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC017",
+      "title": "Kiểm tra biên định dạng MIME khi xin cấp URL tải lên bản thu Speaking",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Khởi tạo lượt làm bài Speaking hợp lệ để lấy submissionModuleId.\n2. Gửi yêu cầu audio-upload-url với MIME không hợp lệ (text/plain, application/x-msdownload).\n3. Gửi yêu cầu với MIME âm thanh hợp lệ (audio/wav, audio/webm).",
+      "expected": "Các định dạng giả mạo bị từ chối 400/415/422; các định dạng âm thanh hợp lệ trả về uploadUrl giao thức HTTPS và storageKey.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC017": {
+          "pdfPage": 62,
+          "printedPage": 60
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC017"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC017_EXT_SECOND_ATTEMPT_SPEAKING",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC017",
+      "title": "Học viên thu âm và nộp lại lượt thứ 2 bài Speaking thành công với tệp lưu trữ độc lập",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Tạo bài Speaking maxSubmissions = 2 và hoàn tất nộp lượt 1.\n2. Học viên mở trang tổng quan, bấm bắt đầu lượt 2, thu âm mới từ micro và bấm Nộp bài.\n3. Đọc lại cả hai lượt nộp trên API.",
+      "expected": "Lượt 2 nộp thành công không bị lỗi phân quyền (#357); cả 2 lượt tồn tại độc lập với hai khóa audioStorageKey riêng biệt.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC017": {
+          "pdfPage": 62,
+          "printedPage": 60
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC017"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC018_EXT_MCQ_OPTION_SELECTION",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC018",
+      "title": "Làm bài Đọc dạng trắc nghiệm 4 lựa chọn (MCQ): chọn và đổi đáp án trước khi nộp",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Tạo bài Reading gồm câu hỏi MULTIPLE_CHOICE 4 phương án A–D.\n2. Học viên chọn phương án B (banana), sau đó đổi sang phương án A (apple) rồi bấm Nộp bài.\n3. Đối chiếu dữ liệu lưu tại submission-modules.",
+      "expected": "Giao diện đánh dấu đúng phương án đang chọn; API lưu chính xác selectedOptionId = A tương ứng lựa chọn cuối cùng.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC018": {
+          "pdfPage": 65,
+          "printedPage": 63
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC018"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC018_EXT_MIXED_QUESTION_TYPES",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC018",
+      "title": "Làm bài Đọc kết hợp cả câu trắc nghiệm MCQ và câu điền từ ngắn trong cùng module",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Tạo bài Reading gồm Câu 1 (MULTIPLE_CHOICE) và Câu 2 (SHORT_ANSWER).\n2. Học viên chọn phương án C ở Câu 1, chuyển sang Câu 2 nhập từ khóa rồi nộp bài.\n3. Kiểm tra huy hiệu tiến độ và dữ liệu API.",
+      "expected": "Tiến độ hiển thị 2/2 đã làm; API lưu tách biệt chính xác selectedOptionId cho Câu 1 và chuỗi text cho Câu 2.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC018": {
+          "pdfPage": 65,
+          "printedPage": 63
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC018"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC018_EXT_PREV_NEXT_BOUNDARY_NAV",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC018",
+      "title": "Điều hướng tuần tự bằng nút Câu sau và Câu trước giữ nguyên đoạn văn và đáp án đã nhập",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Mở bài Reading có 2 câu hỏi, nhập đáp án cho Câu 1.\n2. Nhấn nút Câu sau để sang Câu 2 nhập đáp án, sau đó nhấn Câu trước quay về Câu 1.\n3. Kiểm tra nội dung bài đọc và giá trị ô input.",
+      "expected": "Số thứ tự câu cập nhật đúng 1 -> 2 -> 1; nội dung đoạn văn giữ nguyên và ô đáp án Câu 1 bảo toàn giá trị đã gõ.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Trung bình",
+      "sourceReferences": {
+        "UC018": {
+          "pdfPage": 65,
+          "printedPage": 63
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC018"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC018_EXT_SUBMITTED_READONLY_LOCK",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC018",
+      "title": "Bài Đọc đã nộp hết lượt tự động khóa chỉnh sửa trên UI và từ chối nộp đè qua API",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Tạo bài Reading maxSubmissions = 1 và hoàn tất nộp bài với đáp án apple.\n2. Mở lại URL làm bài /reading kèm submissionId.\n3. Gọi trực tiếp POST /submission-modules/{id}/submit với đáp án giả mạo.",
+      "expected": "Trình duyệt tự chuyển hướng khỏi màn làm bài; API trả 400/403/409/422 và giữ nguyên đáp án gốc apple.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC018": {
+          "pdfPage": 65,
+          "printedPage": 63
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC018"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC019_EXT_MCQ_WITH_AUDIO_PLAYBACK",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC019",
+      "title": "Làm bài Nghe dạng trắc nghiệm MCQ: phát audio đề bài và lưu phương án đã chọn",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Tạo bài Listening có tệp audio đề bài và câu hỏi MULTIPLE_CHOICE.\n2. Học viên bấm Phát âm thanh xác nhận tiến trình phát > 0s, chọn phương án B và nộp bài.\n3. Đọc lại đáp án lưu trên API.",
+      "expected": "Audio đề bài phát hợp lệ không lỗi; bản nộp lưu chính xác selectedOptionId = B cho đúng questionId.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC019": {
+          "pdfPage": 67,
+          "printedPage": 65
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC019"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC019_EXT_PAUSE_SEEK_KEEPS_ANSWERS",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC019",
+      "title": "Tạm dừng và tua thời gian phát audio bài Nghe không làm mất đáp án đã điền",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Học viên bắt đầu bài Listening 2 câu và nhập đáp án cho Câu 1.\n2. Bấm phát audio, sau đó thực hiện tạm dừng (pause) và tua currentTime về 0.5s.\n3. Kiểm tra giá trị ô đáp án và tiến độ câu hỏi.",
+      "expected": "Ô đáp án vẫn giữ nguyên chuỗi đã nhập và huy hiệu tiến độ giữ đúng 1/2 đã làm.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Trung bình",
+      "sourceReferences": {
+        "UC019": {
+          "pdfPage": 67,
+          "printedPage": 65
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC019"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC019_EXT_SUBMITTED_LISTENING_LOCK",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC019",
+      "title": "Chặn gửi đè đáp án mới lên bài Nghe đã hoàn tất nộp chính thức",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Tạo bài Listening maxSubmissions = 1 và nộp hoàn tất với đáp án apple.\n2. Gửi yêu cầu POST /submission-modules/{id}/submit nhằm thay đổi đáp án sau khi đã chốt.\n3. Đọc lại chi tiết module bài nộp.",
+      "expected": "Yêu cầu ghi đè sau khi nộp bị từ chối 400/403/409/422; đáp án đã lưu giữ nguyên giá trị ban đầu.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC019": {
+          "pdfPage": 67,
+          "printedPage": 65
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC019"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC020_EXT_CONFIRM_PARTIAL_SUBMIT",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC020",
+      "title": "Xác nhận nộp bài khi vẫn còn câu bỏ trống cho phép chốt nộp và lưu đúng câu đã làm",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Mở bài Reading 3 câu, chỉ nhập đáp án cho Câu 1 và để trống Câu 2, Câu 3.\n2. Bấm Hoàn thành & Nộp và chọn Xác nhận nộp trên hộp thoại cảnh báo.\n3. Kiểm tra trạng thái bài nộp và đáp án lưu trên API.",
+      "expected": "Hệ thống ghi nhận submittedAt hợp lệ, bảo toàn đáp án Câu 1 đã nhập mà không làm treo tiến trình nộp.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC020": {
+          "pdfPage": 69,
+          "printedPage": 67
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC020"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC020_EXT_MULTIMODULE_STEPPER_STATUS",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC020",
+      "title": "Rà soát tiến độ bài tập đa kỹ năng (Đọc + Viết) khi mới hoàn thành phần Đọc",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Tạo bài tập gồm 2 module READING và WRITING.\n2. Học viên hoàn thành và nộp riêng module READING, sau đó mở trang tổng quan bài tập.\n3. Kiểm tra trạng thái từng module và trạng thái tổng thể của lượt làm.",
+      "expected": "Module READING chuyển sang SUBMITTED/GRADED trong khi module WRITING chưa nộp và toàn bài vẫn giữ submittedAt = null.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC020": {
+          "pdfPage": 69,
+          "printedPage": 67
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC020"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC021_EXT_MULTIMODULE_PARTIAL_NO_FINALIZE",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC021",
+      "title": "Nộp xong 1 kỹ năng trong bài tập đa kỹ năng không tự động khóa phần thi còn lại (#355)",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Tạo bài tập kết hợp 2 module READING và WRITING.\n2. Học viên bắt đầu làm bài trên giao diện, điền đáp án và nộp phần READING.\n3. Đọc lại trạng thái submission và module WRITING từ API.",
+      "expected": "Submission tổng chưa có submittedAt, phần WRITING vẫn mở để học viên tiếp tục làm bài bình thường (#355).",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC021": {
+          "pdfPage": 71,
+          "printedPage": 69
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC021"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC021_EXT_MULTIMODULE_COMPLETE_FINALIZE",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC021",
+      "title": "Hoàn tất đủ cả hai phần Đọc và Viết rồi xác nhận nộp chốt toàn bộ bài tập",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Chuẩn bị bài tập 2 module READING + WRITING đã nộp xong phần READING.\n2. Học viên mở phần WRITING, nhập bài luận hợp lệ và thực hiện Nộp bài chốt toàn bộ.\n3. Kiểm tra submittedAt và trạng thái cả 2 module.",
+      "expected": "Submission ghi nhận submittedAt hợp lệ và toàn bộ cả 2 module đều đạt trạng thái SUBMITTED/GRADED.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC021": {
+          "pdfPage": 71,
+          "printedPage": 69
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC021"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC021_EXT_FOREIGN_SUBMISSION_SUBMIT_DENIED",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC021",
+      "title": "Học viên khác cùng lớp bị chặn gọi API nộp hộ hoặc phá lượt làm đang dở của bạn",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Học viên A bắt đầu một lượt làm bài trạng thái IN_PROGRESS.\n2. Học viên B cùng lớp gửi POST nộp module và POST chốt submissionId của Học viên A.\n3. Kiểm tra lại trạng thái lượt làm của Học viên A.",
+      "expected": "Cả hai yêu cầu từ Học viên B đều bị chặn 401/403/404; lượt làm của Học viên A vẫn giữ nguyên IN_PROGRESS.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC021": {
+          "pdfPage": 71,
+          "printedPage": 69
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC021"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC022_EXT_PRESERVE_PREVIOUS_ATTEMPT_DATA",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC022",
+      "title": "Làm lại lượt thứ 2 với đáp án mới vẫn bảo toàn nguyên vẹn dữ liệu đáp án của lượt 1",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Tạo bài Reading 2 câu (maxSubmissions = 2); lượt 1 trả lời đúng 1/2 câu.\n2. Học viên mở tổng quan, bắt đầu lượt 2 trả lời đúng cả 2/2 câu và nộp bài.\n3. Đọc lại chi tiết cả hai lượt nộp trên API.",
+      "expected": "Tồn tại đủ 2 submissionId riêng biệt; lượt 1 vẫn giữ nguyên đáp án cũ và lượt 2 lưu đúng bộ đáp án mới.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC022": {
+          "pdfPage": 74,
+          "printedPage": 72
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC022"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC022_EXT_SINGLE_ACTIVE_IN_PROGRESS",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC022",
+      "title": "Mở lại bài tập khi đang có lượt làm dở tiếp tục đúng lượt cũ, không sinh 2 lượt IN_PROGRESS",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Học viên bắt đầu làm bài Reading (maxSubmissions = 3) và nhập tạm đáp án chưa nộp.\n2. Quay về trang tổng quan bài tập rồi bấm tiếp tục làm bài.\n3. Kiểm tra danh sách submissions của bài tập.",
+      "expected": "Hệ thống mở lại đúng submissionId đang dở, tổng số lượt tồn tại là 1 (không tạo thêm bản ghi IN_PROGRESS trùng).",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC022": {
+          "pdfPage": 74,
+          "printedPage": 72
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC022"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC022_EXT_RETRY_MULTIMODULE_FRESH_STATE",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC022",
+      "title": "Tạo lượt làm lại thứ 2 trên bài tập đa kỹ năng khởi tạo mới các module sạch sẽ",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Tạo bài tập 2 module READING + WRITING (maxSubmissions = 2) và nộp hoàn tất lượt 1.\n2. Học viên mở trang tổng quan bài tập và bấm làm lại lượt 2.\n3. Kiểm tra trạng thái các module của lượt 2 trên API.",
+      "expected": "Lượt 2 được tạo với submissionId mới ở trạng thái IN_PROGRESS và toàn bộ module con đều ở trạng thái chưa nộp.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC022": {
+          "pdfPage": 74,
+          "printedPage": 72
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC022"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC023_EXT_MULTIMODULE_MIXED_GRADING_STATUS",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC023",
+      "title": "Bài tập Đọc + Viết đã nộp hiển thị trạng thái Chờ chấm khi phần Viết chưa được chấm",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Tạo bài tập gồm READING (tự chấm) và WRITING (chấm tay), học viên nộp hoàn tất cả hai phần.\n2. Học viên mở /student/assignments tìm đúng thẻ bài tập.\n3. Kiểm tra nhãn badge trạng thái trên thẻ bài tập.",
+      "expected": "Thẻ bài tập hiển thị Chờ chấm / Đang chấm / Đã nộp, tuyệt đối không báo Đã chấm khi phần Writing chưa có finalScore.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC023": {
+          "pdfPage": 77,
+          "printedPage": 75
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC023",
+        "DEC-SUBMISSION-PENDING-LABEL"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC025_EXT_CRITERIA_SUGGESTION_NON_FINAL",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC025",
+      "title": "AI phân tích bài Viết trả về điểm gợi ý và nhận xét nhưng giữ nguyên trạng thái chưa chốt điểm",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Giáo viên mở bài nộp Writing hợp lệ và bấm Yêu cầu AI phân tích.\n2. Chờ kết quả gợi ý từ AI và kiểm tra giá trị điểm đề xuất cùng nhận xét.\n3. Tải lại trang và đọc lại trạng thái grading trên API.",
+      "expected": "AI trả về suggestedScore thuộc [0..10] và aiFeedback không rỗng; finalScore vẫn là null và trạng thái chưa COMPLETED.",
+      "testData": "Dedicated isolated staging fixtures (teacher); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC025": {
+          "pdfPage": 82,
+          "printedPage": 80
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC025"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC025_EXT_TEACHER_OVERRIDE_AI_WRITING",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC025",
+      "title": "Giáo viên chấm điểm khác đề xuất của AI Writing, Học viên nhận đúng điểm Giáo viên quyết định",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Giáo viên chạy AI phân tích bài Writing để lấy điểm gợi ý.\n2. Nhập mức điểm chính thức khác điểm AI kèm nhận xét riêng rồi bấm Lưu & Gửi điểm.\n3. Đăng nhập Học viên mở trang kết quả bài nộp.",
+      "expected": "Trạng thái chấm chuyển sang COMPLETED; Học viên nhìn thấy chính xác con điểm và nhận xét do Giáo viên chốt.",
+      "testData": "Dedicated isolated staging fixtures (teacher); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC025": {
+          "pdfPage": 82,
+          "printedPage": 80
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC025"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC025_EXT_MANUAL_GRADING_WITHOUT_AI",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC025",
+      "title": "Giáo viên chấm điểm và lưu nhận xét bài Viết trực tiếp mà không cần kích hoạt AI",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Mở bài nộp Writing mới chưa từng gọi AI (aiFeedback = null).\n2. Giáo viên nhập điểm 8 và nhận xét chi tiết rồi bấm Lưu & Gửi điểm.\n3. Đọc lại kết quả chấm trên API.",
+      "expected": "Lưu điểm hoàn tất COMPLETED (finalScore = 8) mượt mà không phụ thuộc vào dịch vụ AI.",
+      "testData": "Dedicated isolated staging fixtures (teacher); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC025": {
+          "pdfPage": 82,
+          "printedPage": 80
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC025"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC026_EXT_MANUAL_SPEAKING_WITHOUT_AI",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC026",
+      "title": "Giáo viên nghe và chấm điểm bài Nói thủ công trực tiếp không cần kích hoạt AI (Fallback)",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Giáo viên mở bài nộp Speaking chưa gọi AI (aiTranscript = null).\n2. Nhập điểm 7.5 kèm nhận xét phát âm và bấm Lưu & Gửi điểm.\n3. Học viên mở trang kết quả kiểm tra điểm hiển thị.",
+      "expected": "Hệ thống hoàn tất chấm COMPLETED và màn hình kết quả Học viên hiển thị đúng điểm 7.5/10.",
+      "testData": "Dedicated isolated staging fixtures (teacher); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC026": {
+          "pdfPage": 85,
+          "printedPage": 83
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC026"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC026_EXT_FOREIGN_TEACHER_AI_GRADING_DENIED",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC026",
+      "title": "Giáo viên ngoài lớp bị chặn kích hoạt AI hoặc lưu điểm trên bài Nói của lớp khác",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Chuẩn bị bài nộp Speaking thuộc lớp chính.\n2. Giáo viên ngoài lớp gọi POST ai-analyze và PUT /gradings/{id}.\n3. Đọc lại trạng thái chấm từ giáo viên chủ nhiệm.",
+      "expected": "Cả hai thao tác trái quyền đều bị từ chối 401/403/404; bài nộp giữ nguyên finalScore = null.",
+      "testData": "Dedicated isolated staging fixtures (teacher); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC026": {
+          "pdfPage": 85,
+          "printedPage": 83
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC026"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC026_EXT_SPEAKING_BOUNDARY_SCORE_VALIDATION",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC026",
+      "title": "Chặn lưu điểm bài Nói nằm ngoài biên thang điểm 0..10 (-1 và 11)",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Giáo viên mở bài nộp Speaking chờ chấm.\n2. Gửi yêu cầu lưu điểm với giá trị âm (-1) và vượt trần (11).\n3. Kiểm tra mã phản hồi và đọc lại trạng thái grading.",
+      "expected": "Hệ thống từ chối với mã lỗi 400/422; bài nộp không bị ghi điểm sai và chưa chuyển sang COMPLETED.",
+      "testData": "Dedicated isolated staging fixtures (teacher); no real user credentials or shared state.",
+      "priority": "Trung bình",
+      "sourceReferences": {
+        "UC026": {
+          "pdfPage": 85,
+          "printedPage": 83
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC026"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC027_EXT_MCQ_AUTO_GRADE_ACCURACY",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC027",
+      "title": "Tự động chấm bài Đọc gồm 4 câu MCQ (2.5 điểm/câu): đúng 3/4 câu đạt chính xác 7.5/10",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Tạo bài Reading gồm 4 câu MULTIPLE_CHOICE mỗi câu 2.5 điểm.\n2. Học viên nộp bài với 3 câu chọn đúng và 1 câu chọn sai.\n3. Kiểm tra điểm tự động trên API và trang kết quả Học viên.",
+      "expected": "Hệ thống tự động chấm hoàn tất với finalScore = 7.5 và hiển thị đúng 7.5 trên giao diện kết quả.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC027": {
+          "pdfPage": 88,
+          "printedPage": 86
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC027"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC027_EXT_BLANK_SUBMISSION_ZERO_SCORE",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC027",
+      "title": "Nộp bài Đọc để trống toàn bộ câu hỏi tự động hoàn tất chấm 0/10, không kẹt chờ chấm",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Học viên bắt đầu bài Reading 2 câu, không điền đáp án nào và xác nhận nộp bài.\n2. Chờ kết quả tự động chấm từ API.\n3. Mở trang kết quả bài nộp đối chiếu điểm số.",
+      "expected": "Trạng thái grading đạt COMPLETED với finalScore = 0 và giao diện hiển thị điểm 0 rõ ràng.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC027": {
+          "pdfPage": 88,
+          "printedPage": 86
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC027"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC027_EXT_SCALE_NORMALIZATION_TO_10",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC027",
+      "title": "Quy đổi chuẩn hóa thang điểm về thang 10 khi tổng điểm thô câu hỏi khác 10 (#360)",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Tạo bài Reading có maxScore = 20 gồm 2 câu (mỗi câu 10 điểm).\n2. Học viên nộp bài trả lời đúng 1/2 câu (10/20 điểm thô).\n3. Mở màn hình kết quả kiểm tra điểm hiển thị trên thang 10.",
+      "expected": "Điểm hiển thị được chuẩn hóa chính xác về mức 5 trên thang điểm 10 theo chốt PM #360.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC027": {
+          "pdfPage": 88,
+          "printedPage": 86
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC027"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC027_EXT_MIXED_READING_WRITING_AUTO_PARTIAL",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC027",
+      "title": "Bài tập ghép Đọc + Viết tự động chấm ngay phần Đọc trong khi giữ phần Viết chờ chấm tay",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Tạo bài tập gồm module READING và module WRITING, học viên nộp hoàn tất cả hai.\n2. Kiểm tra kết quả chấm của từng module trên API.",
+      "expected": "Module READING được tự động chấm 10/10 ngay lập tức, trong khi module WRITING giữ finalScore = null chờ Giáo viên.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC027": {
+          "pdfPage": 88,
+          "printedPage": 86
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC027"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC028_EXT_LISTENING_MCQ_AUTO_GRADE",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC028",
+      "title": "Tự động chấm bài Nghe 4 câu MCQ: trả lời đúng 3/4 câu đạt chính xác 7.5/10",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Tạo bài Listening có audio đề bài và 4 câu MULTIPLE_CHOICE (2.5 điểm/câu).\n2. Học viên nộp bài đúng 3 câu, sai 1 câu.\n3. Đối chiếu điểm tự động trên API và màn kết quả Học viên.",
+      "expected": "Điểm tự động lưu chính xác 7.5 và hiển thị khớp 7.5 trên giao diện kết quả bài nộp.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC028": {
+          "pdfPage": 91,
+          "printedPage": 89
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC028"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC028_EXT_LISTENING_UNEQUAL_WEIGHTS",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC028",
+      "title": "Tự động chấm bài Nghe có trọng số câu hỏi lệch nhau (2 điểm và 8 điểm)",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Tạo bài Listening gồm Câu 1 (2 điểm) và Câu 2 (8 điểm).\n2. Học viên nộp bài sai Câu 1 và đúng Câu 2.\n3. Kiểm tra điểm số trên API và trang kết quả.",
+      "expected": "Hệ thống tính đúng trọng số câu hỏi, trả về chính xác 8/10 trên cả API lẫn giao diện.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC028": {
+          "pdfPage": 91,
+          "printedPage": 89
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC028"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC029_EXT_STUDENT_CLASS_AND_SKILL_FILTER",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC029",
+      "title": "Học viên lọc theo kỹ năng và tìm kiếm tên bài trên Bảng điểm cá nhân",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Chuẩn bị 1 bài Reading đã chấm (7/10) và 1 bài Writing đã chấm (9/10).\n2. Mở /student/grades, chọn bộ lọc kỹ năng Reading rồi thử ô tìm kiếm theo tên bài Writing.\n3. Đối chiếu các dòng hiển thị trong bảng điểm.",
+      "expected": "Khi lọc Reading chỉ hiện dòng bài Reading; khi tìm tên bài Writing chỉ hiện đúng dòng bài Writing.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC029": {
+          "pdfPage": 94,
+          "printedPage": 92
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC029"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC029_EXT_RAW_AND_SCALED_10_COLUMNS",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC029",
+      "title": "Bảng điểm hiển thị đồng thời cột Điểm gốc và cột chuẩn hóa Thang 10 để đối soát (#360)",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Chuẩn bị bài nộp đã chấm điểm chính thức 8.5.\n2. Học viên mở /student/grades kiểm tra tiêu đề các cột và giá trị điểm hiển thị.",
+      "expected": "Bảng điểm có mặt cả cột Điểm gốc/thô lẫn cột Thang 10 và hiển thị đúng giá trị 8.5 theo chốt PM #360.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC029": {
+          "pdfPage": 94,
+          "printedPage": 92
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC029"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC029_EXT_FOREIGN_CLASS_GRADEBOOK_DENIED",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC029",
+      "title": "Giáo viên ngoài lớp bị từ chối xem sổ điểm và danh sách thành viên của lớp khác",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Giáo viên ngoài lớp gọi GET /reports/classes/{id}/progress và GET /classes/{id}/members của lớp chính.\n2. Mở trực tiếp URL tiến độ/sổ điểm lớp chính trên trình duyệt.",
+      "expected": "API trả về 401/403/404 và giao diện không làm lộ dữ liệu điểm hay bài tập của lớp khác.",
+      "testData": "Dedicated isolated staging fixtures (teacher); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC029": {
+          "pdfPage": 94,
+          "printedPage": 92
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC029"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC030_EXT_DECIMAL_SCORE_ADJUSTMENT",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC030",
+      "title": "Điều chỉnh điểm sang số thập phân lẻ (7.5) kèm lý do bảo toàn chính xác phần thập phân",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Giáo viên chấm điểm ban đầu là 6, sau đó thực hiện cập nhật điểm lên 7.5 kèm lý do.\n2. Kiểm tra bản ghi change-logs trên API và mở lại ô điểm trên giao diện chấm bài.",
+      "expected": "Bản ghi lịch sử lưu chính xác oldScore = 6, newScore = 7.5 kèm lý do; giao diện giữ đúng 7.5 không làm tròn sai.",
+      "testData": "Dedicated isolated staging fixtures (teacher); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC030": {
+          "pdfPage": 97,
+          "printedPage": 95
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC030"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC030_EXT_STUDENT_SEES_UPDATED_SCORE",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC030",
+      "title": "Điểm số sau khi Giáo viên điều chỉnh được đồng bộ ngay sang trang Kết quả và Bảng điểm Học viên",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Giáo viên chấm bài đạt 5 điểm, sau đó điều chỉnh lên 8.5 kèm lý do.\n2. Đăng nhập Học viên mở trang chi tiết kết quả bài nộp và trang /student/grades.",
+      "expected": "Cả trang kết quả bài nộp lẫn dòng tương ứng trên Bảng điểm Học viên đều hiển thị điểm mới 8.5.",
+      "testData": "Dedicated isolated staging fixtures (teacher); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC030": {
+          "pdfPage": 97,
+          "printedPage": 95
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC030"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC030_EXT_FOREIGN_TEACHER_ADJUST_DENIED",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC030",
+      "title": "Giáo viên ngoài lớp không thể gửi yêu cầu sửa điểm hoặc ghi thêm lịch sử audit trái phép",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Chuẩn bị bài nộp đã được Giáo viên chủ nhiệm chấm 8 điểm.\n2. Giáo viên ngoài lớp gọi PUT /gradings/{id} để hạ điểm xuống 2.\n3. Đọc lại điểm chính thức và danh sách change-logs.",
+      "expected": "Yêu cầu bị từ chối 401/403/404; điểm chính thức vẫn là 8 và số lượng bản ghi lịch sử không thay đổi.",
+      "testData": "Dedicated isolated staging fixtures (teacher); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC030": {
+          "pdfPage": 97,
+          "printedPage": 95
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC030"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC031_EXT_PENDING_EXCLUDED_FROM_AVERAGE",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC031",
+      "title": "Bài nộp đang Chờ chấm không bị tính thành 0 làm giảm điểm trung bình kỹ năng của Học viên",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Tạo học viên riêng có 1 bài Writing đã chấm 8/10 và 1 bài Writing mới nộp đang chờ chấm.\n2. Mở trang kết quả phân tích /student/analytics và đối chiếu API tiến độ.",
+      "expected": "Điểm trung bình kỹ năng Writing giữ đúng 8/10 (80%), không chia mẫu số cho bài chưa có điểm.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC031": {
+          "pdfPage": 100,
+          "printedPage": 98
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC031"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC031_EXT_UPDATED_GRADE_REFLECTS_IN_KPI",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC031",
+      "title": "Thẻ điểm trung bình kỹ năng tự cập nhật chính xác ngay sau khi Giáo viên chấm thêm bài mới",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Học viên riêng có bài Writing 1 đạt 6/10 và bài Writing 2 đang chờ chấm; mở /student/analytics kiểm tra mốc 6/10.\n2. Giáo viên chấm bài Writing 2 đạt 10/10; Học viên tải lại trang.",
+      "expected": "Thẻ kỹ năng Writing cập nhật chính xác lên mức trung bình mới 8/10 khớp với API báo cáo.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC031": {
+          "pdfPage": 100,
+          "printedPage": 98
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC031"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC031_EXT_MULTI_ATTEMPT_RESULT_CONSISTENCY",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC031",
+      "title": "Thống kê kết quả học tập cá nhân nhất quán giữa UI và API khi bài tập có nhiều lượt nộp đã chấm",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Tạo học viên riêng nộp 2 lượt trên cùng một bài Reading và được chấm lần lượt 4/10 và 8/10.\n2. Mở /student/analytics kiểm tra thẻ kỹ năng và toàn trang.",
+      "expected": "Điểm hiển thị trên thẻ Reading khớp hoàn toàn tỷ lệ phần trăm từ API báo cáo, không phát sinh lỗi NaN/Infinity.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Trung bình",
+      "sourceReferences": {
+        "UC031": {
+          "pdfPage": 100,
+          "printedPage": 98
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC031"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC032_EXT_DOCUMENT_SUBMISSION_VIEW_DOWNLOAD",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC032",
+      "title": "Xem bài chữa Writing nộp bằng tệp PDF: hiển thị đủ điểm, nhận xét và cho phép tải lại tệp (#27)",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Học viên nộp bài Writing bằng tệp PDF hợp lệ; Giáo viên chấm 8/10 kèm nhận xét.\n2. Học viên mở /student/submissions/{id} kiểm tra điểm, nhận xét và nút Tải tệp bài làm.\n3. Kiểm tra API cấp URL tải lại tệp.",
+      "expected": "Hiển thị đúng điểm 8 và nhận xét Giáo viên; nút Tải tệp bài làm bật sáng và API trả về downloadUrl HTTPS hợp lệ.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC032": {
+          "pdfPage": 103,
+          "printedPage": 101
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC032"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC032_EXT_FOREIGN_STUDENT_SUBMISSION_DENIED",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC032",
+      "title": "Học viên khác bị chặn xem trộm bài chữa và nhận xét riêng tư của bạn cùng lớp",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Học viên A có bài Writing đã chấm 9/10 kèm nhận xét riêng.\n2. Học viên B cùng lớp gọi GET /submissions/{id}, GET /gradings/{id} và mở thẳng URL bài chữa của A.",
+      "expected": "API trả về 401/403/404; giao diện không hiển thị nội dung bài làm hay nhận xét riêng của Học viên A.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC032": {
+          "pdfPage": 103,
+          "printedPage": 101
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC032"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC032_EXT_SPEAKING_FEEDBACK_AND_AUDIO",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC032",
+      "title": "Xem bài chữa Speaking đã chấm hiển thị đúng điểm, nhận xét và trình phát lại bản thu âm (#27)",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Học viên nộp bài Speaking và được Giáo viên chấm 7.5/10 kèm nhận xét phát âm.\n2. Mở /student/submissions/{id} kiểm tra điểm số, nội dung nhận xét và thẻ audio.",
+      "expected": "Hiển thị chính xác điểm 7.5, đúng nội dung nhận xét và thẻ audio gắn nguồn phát HTTPS hợp lệ.",
+      "testData": "Dedicated isolated staging fixtures (student); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC032": {
+          "pdfPage": 103,
+          "printedPage": 101
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC032"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC033_EXT_EMPTY_EVALUATION_REJECTED",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC033",
+      "title": "Chặn gửi nhận xét đánh giá học viên rỗng hoặc chỉ toàn khoảng trắng trên cả Drawer và API",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Giáo viên mở Drawer chi tiết học viên trên trang tiến độ lớp.\n2. Kiểm tra trạng thái nút Lưu đánh giá khi ô nhập trống và khi chỉ gõ khoảng trắng.\n3. Gửi trực tiếp POST evaluations với chuỗi khoảng trắng.",
+      "expected": "Nút Lưu đánh giá bị vô hiệu hóa (disabled); API trả về 400/422 và lịch sử đánh giá giữ nguyên 0 bản ghi.",
+      "testData": "Dedicated isolated staging fixtures (teacher); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC033": {
+          "pdfPage": 106,
+          "printedPage": 104
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC033"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC033_EXT_DELETE_OWN_EVALUATION",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC033",
+      "title": "Giáo viên xóa nhận xét đánh giá đã tạo và xác nhận lịch sử cập nhật sạch khi mở lại",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Tạo nhận xét đánh giá cho học viên trong lớp và mở Drawer xác nhận hiển thị.\n2. Thực hiện xóa đánh giá và mở lại Drawer học viên.",
+      "expected": "API xóa thành công (200/204); nội dung nhận xét đã xóa không còn xuất hiện trong danh sách lịch sử.",
+      "testData": "Dedicated isolated staging fixtures (teacher); no real user credentials or shared state.",
+      "priority": "Trung bình",
+      "sourceReferences": {
+        "UC033": {
+          "pdfPage": 106,
+          "printedPage": 104
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC033"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC033_EXT_MULTIPLE_CHRONOLOGICAL_HISTORY",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC033",
+      "title": "Lưu liên tiếp nhiều nhận xét cho cùng học viên giữ đầy đủ các mốc lịch sử không ghi đè",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Giáo viên mở Drawer học viên và gửi liên tiếp 2 nhận xét khác nhau.\n2. Mở lại Drawer kiểm tra số lượng và nội dung các mục trong lịch sử đánh giá.",
+      "expected": "Danh sách lịch sử hiển thị đầy đủ cả 2 bản ghi nhận xét độc lập khớp với dữ liệu API.",
+      "testData": "Dedicated isolated staging fixtures (teacher); no real user credentials or shared state.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC033": {
+          "pdfPage": 106,
+          "printedPage": 104
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC033"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC034_EXT_SEARCH_AND_STATUS_FILTER",
+      "addedInCampaign": "COMPREHENSIVE_UC_BALANCE_2026-11-25",
+      "group": "Cân bằng độ phủ toàn diện 35 UC",
+      "requirement": "UC034",
+      "title": "Tìm kiếm học viên theo họ tên trên bảng Tiến độ lớp lọc chính xác và khôi phục khi xóa lọc",
+      "precondition": "Môi trường Staging sẵn sàng; bộ chạy tự động khởi tạo tài khoản/lớp/bài tập cô lập theo ca và dọn dẹp sau khi chạy.",
+      "steps": "1. Tạo lớp riêng có 2 học viên và mở trang /teacher/classes/{id}/progress.\n2. Nhập họ tên học viên thứ nhất vào ô tìm kiếm .tcd-search-input.\n3. Xóa ô tìm kiếm để kiểm tra khôi phục bảng.",
+      "expected": "Khi lọc bảng chỉ hiển thị đúng 1 hàng của học viên cần tìm; sau khi xóa lọc bảng hiển thị lại đủ 2 học viên.",
+      "testData": "Dedicated isolated staging fixtures (teacher); no real user credentials or shared state.",
+      "priority": "Trung bình",
+      "sourceReferences": {
+        "UC034": {
+          "pdfPage": 109,
+          "printedPage": 107
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC034"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    }
+  ]
+}

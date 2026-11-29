@@ -1,0 +1,248 @@
+{
+  "actions": [
+    {
+      "href": "/student/dashboard",
+      "text": "Tổng quan",
+      "title": ""
+    },
+    {
+      "href": "/student/classes",
+      "text": "Lớp học của tôi",
+      "title": ""
+    },
+    {
+      "href": "/student/assignments",
+      "text": "Danh sách bài tập",
+      "title": ""
+    },
+    {
+      "href": "/student/grades",
+      "text": "Trạng thái & Bảng điểm",
+      "title": ""
+    },
+    {
+      "href": "/student/analytics",
+      "text": "Phân tích học tập",
+      "title": ""
+    },
+    {
+      "href": "/student/feedback",
+      "text": "Xem bài chữa & Feedback",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "VI",
+      "title": "Tiếng Việt"
+    },
+    {
+      "href": null,
+      "text": "EN",
+      "title": "English"
+    },
+    {
+      "href": null,
+      "text": "Sáng",
+      "title": "Giao diện Sáng (Alabaster)"
+    },
+    {
+      "href": null,
+      "text": "Tối",
+      "title": "Giao diện Tối (Obsidian)"
+    },
+    {
+      "href": null,
+      "text": "SI\nSelenium student ibhgagcfjj\nHọc viên",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Xem tất cả bài tập →",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Tất cả lớp học →",
+      "title": ""
+    }
+  ],
+  "network": [
+    {
+      "at": "2026-11-22T05:21:03.683Z",
+      "durationMs": 493,
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "query": "",
+      "response": {
+        "accessToken": "[REDACTED]",
+        "message": "Đăng nhập thành công.",
+        "refreshToken": "[REDACTED]",
+        "user": {
+          "email": "sel1795324833669c05f2c-student-8176a62f99@example.invalid",
+          "fullName": "Selenium student ibhgagcfjj",
+          "id": 4229,
+          "role": "STUDENT"
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T05:21:03.867Z",
+      "durationMs": 184,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1795324833669c05f2c-student-8176a62f99@example.invalid",
+        "fullName": "Selenium student ibhgagcfjj",
+        "id": 4229,
+        "role": "STUDENT",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T05:21:04.092Z",
+      "durationMs": 198,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "id": 516,
+            "name": "SEL1795324833669c05f2c-Main-6b5aa4",
+            "status": "ACTIVE",
+            "teacherId": 4228
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T05:21:04.379Z",
+      "durationMs": 287,
+      "method": "GET",
+      "path": "/api/v1/classes/516/assignments",
+      "query": "?page=1&limit=50&status=PUBLISHED",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-11-29T05:20:42.483Z",
+            "id": 1516,
+            "skills": [
+              "READING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL1795324833669c05f2c-READING-72ea5b3d96"
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T05:21:04.418Z",
+      "durationMs": 326,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?studentId=4229&page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "assignmentId": 1516,
+            "attemptNumber": 1,
+            "id": 1095,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 7.5,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                },
+                "id": 1149,
+                "moduleId": 1567,
+                "skill": "READING",
+                "status": "GRADED",
+                "taskType": "QUIZ"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 4229,
+            "submittedAt": "2026-11-22T05:20:45.822369Z"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T05:21:04.760Z",
+      "durationMs": 342,
+      "method": "GET",
+      "path": "/api/v1/reports/students/4229/progress",
+      "query": "",
+      "response": {
+        "classId": null,
+        "scoreTimeline": [
+          {
+            "assignmentId": 1516,
+            "scorePercent": 75,
+            "submittedAt": "2026-11-22T05:20:45.822369Z",
+            "title": "SEL1795324833669c05f2c-READING-72ea5b3d96"
+          }
+        ],
+        "skillAverages": [
+          {
+            "averageScorePercent": 75,
+            "skill": "READING"
+          }
+        ],
+        "studentId": 4229,
+        "studentName": "Selenium student ibhgagcfjj"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T05:21:05.069Z",
+      "durationMs": 309,
+      "method": "GET",
+      "path": "/api/v1/classes/516/assignments",
+      "query": "?page=1&limit=20",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-11-29T05:20:42.483Z",
+            "id": 1516,
+            "skills": [
+              "READING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL1795324833669c05f2c-READING-72ea5b3d96"
+          }
+        ],
+        "pagination": {
+          "limit": 20,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    }
+  ],
+  "text": "EnglishHub\nHọc viên\nTỔNG QUAN\nTổng quan\nHỌC TẬP\nLớp học của tôi\nDanh sách bài tập\nKẾT QUẢ & TIẾN ĐỘ\nTrạng thái & Bảng điểm\nPhân tích học tập\nXem bài chữa & Feedback\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSI\nSelenium student ibhgagcfjj\nHọc viên\nChào mừng trở lại, Selenium student ibhgagcfjj!\nBài tập đã hoàn thành\n1 / 1\nĐiểm TB 4 Kỹ năng\n7.5 / 10\nĐang chờ chấm điểm\n0 bài\nBài Tập Sắp Đến Hạn (Deadlines)\nXem tất cả bài tập →\nKhông có bài tập nào sắp đến hạn!\n\nBạn đã hoàn thành tất cả các bài tập hiện có.\n\nLớp Học Đang Diễn Ra\nTất cả lớp học →\nSEL1795324833669c05f2c-Main-6b5aa4\nSEL1795324833669c05f2c-Main-6b5aa4\nTrạng thái: ACTIVE\n1 bài tập\nChi tiết lớp →",
+  "url": "https://staging.hotung9108.me/student/dashboard"
+}

@@ -1,0 +1,735 @@
+{
+  "actions": [
+    {
+      "href": "/admin/dashboard",
+      "text": "Tổng quan",
+      "title": ""
+    },
+    {
+      "href": "/admin/accounts",
+      "text": "Quản lý tài khoản",
+      "title": ""
+    },
+    {
+      "href": "/admin/classes",
+      "text": "Quản lý Lớp học",
+      "title": ""
+    },
+    {
+      "href": "/admin/teachers",
+      "text": "Giáo viên",
+      "title": ""
+    },
+    {
+      "href": "/admin/students",
+      "text": "Học viên",
+      "title": ""
+    },
+    {
+      "href": "/admin/reports",
+      "text": "Báo cáo & Thống kê",
+      "title": ""
+    },
+    {
+      "href": "/admin/audit/gradings",
+      "text": "Lịch Sử Chấm Điểm",
+      "title": ""
+    },
+    {
+      "href": "/admin/settings",
+      "text": "Cài đặt hệ thống",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "VI",
+      "title": "Tiếng Việt"
+    },
+    {
+      "href": null,
+      "text": "EN",
+      "title": "English"
+    },
+    {
+      "href": null,
+      "text": "Sáng",
+      "title": "Giao diện Sáng (Alabaster)"
+    },
+    {
+      "href": null,
+      "text": "Tối",
+      "title": "Giao diện Tối (Obsidian)"
+    },
+    {
+      "href": null,
+      "text": "SC\nSelenium UiAdmin ceddafcbhe\nQuản trị viên",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Xuất CSV Lịch Sử",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Tất cả bài chấm\n100",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Đã hoàn tất\n40",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "AI Đã chấm\n7",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Chờ duyệt\n51",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Thất bại\n2",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Xem lịch sử sửa điểm",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Xem lịch sử sửa điểm",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Xem lịch sử sửa điểm",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Xem lịch sử sửa điểm",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Xem lịch sử sửa điểm",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Xem lịch sử sửa điểm",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Xem lịch sử sửa điểm",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Xem lịch sử sửa điểm",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Xem lịch sử sửa điểm",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "Xem lịch sử sửa điểm",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "",
+      "title": "Trang đầu"
+    },
+    {
+      "href": null,
+      "text": "",
+      "title": "Trang trước"
+    },
+    {
+      "href": null,
+      "text": "1",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "2",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "3",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "4",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "5",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "10",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "",
+      "title": "Trang sau"
+    },
+    {
+      "href": null,
+      "text": "",
+      "title": "Trang cuối"
+    }
+  ],
+  "network": [
+    {
+      "at": "2026-11-22T05:22:32.040Z",
+      "durationMs": 60,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel179532492586442d313-uiadmin-c4dd0f2b7e@example.invalid",
+        "fullName": "Selenium UiAdmin ceddafcbhe",
+        "id": 4246,
+        "role": "ADMIN",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-22T05:22:32.730Z",
+      "durationMs": 385,
+      "method": "GET",
+      "path": "/api/v1/gradings",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "finalScore": null,
+            "id": 1153,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": 8,
+            "id": 1152,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": 7,
+            "id": 1151,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": 10,
+            "id": 1150,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": 7.5,
+            "id": 1149,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": 10,
+            "id": 1148,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": 10,
+            "id": 1147,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": null,
+            "id": 1146,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1145,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1144,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1143,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1142,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1141,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": 10,
+            "id": 1140,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": null,
+            "id": 1139,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1138,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1137,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1136,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1135,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1134,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": 10,
+            "id": 1133,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": null,
+            "id": 1132,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": 10,
+            "id": 1131,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": null,
+            "id": 1130,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": 10,
+            "id": 1129,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": null,
+            "id": 1128,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1127,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1126,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1125,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": 7,
+            "id": 1124,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": null,
+            "id": 1123,
+            "status": "FAILED"
+          },
+          {
+            "finalScore": null,
+            "id": 1122,
+            "status": "AI_GRADED"
+          },
+          {
+            "finalScore": 10,
+            "id": 1121,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": null,
+            "id": 1120,
+            "status": "FAILED"
+          },
+          {
+            "finalScore": null,
+            "id": 1119,
+            "status": "AI_GRADED"
+          },
+          {
+            "finalScore": null,
+            "id": 1118,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1117,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": 10,
+            "id": 1116,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": 7,
+            "id": 1115,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": 4,
+            "id": 1114,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": 6,
+            "id": 1113,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": 8,
+            "id": 1112,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": 18,
+            "id": 1111,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": null,
+            "id": 1110,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1109,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1108,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1107,
+            "status": "AI_GRADED"
+          },
+          {
+            "finalScore": 4,
+            "id": 1106,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": 6,
+            "id": 1105,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": 8,
+            "id": 1104,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": 18,
+            "id": 1103,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": null,
+            "id": 1102,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1101,
+            "status": "AI_GRADED"
+          },
+          {
+            "finalScore": null,
+            "id": 1100,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": 10,
+            "id": 1099,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": null,
+            "id": 1098,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": 10,
+            "id": 1097,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": null,
+            "id": 1096,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1095,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": 10,
+            "id": 1094,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": null,
+            "id": 1093,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1092,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1091,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1090,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1089,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1088,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": 10,
+            "id": 1087,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": 7,
+            "id": 1086,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": 7,
+            "id": 1085,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": 7.5,
+            "id": 1084,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": 10,
+            "id": 1083,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": null,
+            "id": 1082,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": 7,
+            "id": 1081,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": 7,
+            "id": 1080,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": 10,
+            "id": 1079,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": 7,
+            "id": 1078,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": 7,
+            "id": 1077,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": 7,
+            "id": 1076,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": 7,
+            "id": 1075,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": null,
+            "id": 1074,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1073,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1072,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1071,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": 5,
+            "id": 1070,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": null,
+            "id": 1069,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1068,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": 5,
+            "id": 1067,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": null,
+            "id": 1066,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1065,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": 7,
+            "id": 1064,
+            "status": "COMPLETED"
+          },
+          {
+            "finalScore": null,
+            "id": 1063,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1062,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1061,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1060,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1059,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1058,
+            "status": "AI_GRADED"
+          },
+          {
+            "finalScore": null,
+            "id": 1057,
+            "status": "AI_GRADED"
+          },
+          {
+            "finalScore": null,
+            "id": 1056,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1055,
+            "status": "PENDING"
+          },
+          {
+            "finalScore": null,
+            "id": 1054,
+            "status": "AI_GRADED"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1153
+        }
+      },
+      "status": 200
+    }
+  ],
+  "text": "EnglishHub\nQuản trị viên\nTỔNG QUAN\nTổng quan\nQUẢN TRỊ HỆ THỐNG\nQuản lý tài khoản\nQuản lý Lớp học\nGiáo viên\nHọc viên\nKẾT QUẢ & TIẾN ĐỘ\nBáo cáo & Thống kê\nLịch Sử Chấm Điểm\nCài đặt hệ thống\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSC\nSelenium UiAdmin ceddafcbhe\nQuản trị viên\nLịch Sử Chấm Điểm\nXuất CSV Lịch Sử\nTất cả bài chấm\n100\nĐã hoàn tất\n40\nAI Đã chấm\n7\nChờ duyệt\n51\nThất bại\n2\nTất cả mức điểm\nĐã có điểm chốt\nChưa có điểm chốt\nMÃ CHẤM\tTRẠNG THÁI\tĐIỂM CHỐT\tNHẬT KÝ SỬA ĐIỂM\nGR-1153\tĐang chờ duyệt\tChưa có điểm\tXem lịch sử sửa điểm\nGR-1152\tĐã hoàn thành\t8\tXem lịch sử sửa điểm\nGR-1151\tĐã hoàn thành\t7\tXem lịch sử sửa điểm\nGR-1150\tĐã hoàn thành\t10\tXem lịch sử sửa điểm\nGR-1149\tĐã hoàn thành\t7.5\tXem lịch sử sửa điểm\nGR-1148\tĐã hoàn thành\t10\tXem lịch sử sửa điểm\nGR-1147\tĐã hoàn thành\t10\tXem lịch sử sửa điểm\nGR-1146\tĐang chờ duyệt\tChưa có điểm\tXem lịch sử sửa điểm\nGR-1145\tĐang chờ duyệt\tChưa có điểm\tXem lịch sử sửa điểm\nGR-1144\tĐang chờ duyệt\tChưa có điểm\tXem lịch sử sửa điểm\nHiển thị 1 - 10 trên tổng số 100 lượt chấm\nSố dòng:\n10\n20\n50\n1\n2\n3\n4\n5\n...\n10",
+  "url": "https://staging.hotung9108.me/admin/audit/gradings"
+}

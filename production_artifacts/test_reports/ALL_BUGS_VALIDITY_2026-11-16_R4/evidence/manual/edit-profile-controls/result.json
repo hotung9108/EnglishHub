@@ -1,0 +1,87 @@
+{
+  "id": "edit-profile-controls",
+  "bugs": [
+    "BUG-03"
+  ],
+  "startedAt": "2026-11-16T13:15:30.499Z",
+  "steps": [
+    "Admin mở đúng hồ sơ học viên và giáo viên fixture.",
+    "Ghi toàn bộ nút/link thao tác hiển thị để xác định đường chỉnh sửa."
+  ],
+  "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-manual\\edit-profile-controls",
+  "status": "REPRODUCED",
+  "url": "https://staging.hotung9108.me/admin/teachers/1170",
+  "actual": [
+    {
+      "type": "students",
+      "id": 1171,
+      "actions": [
+        {
+          "href": null,
+          "text": "Quay lại danh sách",
+          "title": ""
+        },
+        {
+          "href": null,
+          "text": "Khóa tài khoản",
+          "title": ""
+        },
+        {
+          "href": null,
+          "text": "Thông tin cá nhân & Hồ sơ",
+          "title": ""
+        },
+        {
+          "href": null,
+          "text": "Tiến độ học tập",
+          "title": ""
+        },
+        {
+          "href": null,
+          "text": "Nhận xét định kỳ\n0",
+          "title": ""
+        },
+        {
+          "href": null,
+          "text": "Bảo mật & Tài khoản",
+          "title": ""
+        }
+      ],
+      "edit": []
+    },
+    {
+      "type": "teachers",
+      "id": 1170,
+      "actions": [
+        {
+          "href": null,
+          "text": "Quay lại danh sách",
+          "title": ""
+        },
+        {
+          "href": null,
+          "text": "Khóa tài khoản",
+          "title": ""
+        },
+        {
+          "href": null,
+          "text": "Tổng quan chuyên môn",
+          "title": ""
+        },
+        {
+          "href": null,
+          "text": "Lớp đang phụ trách\n1",
+          "title": ""
+        },
+        {
+          "href": null,
+          "text": "Bảo mật & Tài khoản",
+          "title": ""
+        }
+      ],
+      "edit": []
+    }
+  ],
+  "conclusion": "Đã ghi nút ở hai hồ sơ; thiếu đường sửa được xác nhận trong phạm vi màn chi tiết đã mở, chưa khẳng định mọi đường toàn hệ thống.",
+  "apiEvents": []
+}

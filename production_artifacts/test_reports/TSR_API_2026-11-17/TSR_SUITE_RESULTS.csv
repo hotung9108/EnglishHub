@@ -1,0 +1,17 @@
+﻿period,suite,group,unit,total,passed,failed,blocked,skipped,application_build_verified
+2026-09-18,8,Auth,Assessment,34,31,2,0,1,False
+2026-09-21,9,User,Assessment,35,28,3,4,0,False
+2026-09-24,10,User Profile,Assessment,41,41,0,0,0,False
+2026-09-26,11,Classes,Assessment,60,49,11,0,0,False
+2026-09-27,12,Assignments,Assessment,76,75,1,0,0,False
+2026-10-03,13,Submissions,Assessment,84,84,0,0,0,False
+2026-10-05,14,Student Evaluation,Assessment,73,71,2,0,0,False
+2026-10-07,15,Grading,Assessment,121,74,0,38,9,False
+2026-10-10,8,,Rows_as_reported_in_audited_report,34,13,4,17,0,False
+2026-10-10,9,,Rows_as_reported_in_audited_report,35,33,1,1,0,False
+2026-10-10,10,,Rows_as_reported_in_audited_report,41,38,0,3,0,False
+2026-10-10,11,,Rows_as_reported_in_audited_report,60,59,1,0,0,False
+2026-10-10,12,,Rows_as_reported_in_audited_report,91,90,1,0,0,False
+2026-10-10,13,,Rows_as_reported_in_audited_report,104,78,0,26,0,False
+2026-10-10,14,,Rows_as_reported_in_audited_report,74,72,0,2,0,False
+2026-10-10,15,,Rows_as_reported_in_audited_report,121,70,0,39,12,False

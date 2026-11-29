@@ -1,0 +1,46 @@
+{
+  "firstRoute": "https://staging.hotung9108.me/student/assignments/reading/2178?submissionId=1585&moduleId=2247",
+  "after": {
+    "id": 1585,
+    "assignmentId": 2178,
+    "studentId": 6516,
+    "attemptNumber": 1,
+    "status": "IN_PROGRESS",
+    "submittedAt": null,
+    "createdAt": "2026-11-28T16:09:19.332394Z",
+    "modules": [
+      {
+        "id": 1658,
+        "moduleId": 2247,
+        "skill": "READING",
+        "taskType": "QUIZ",
+        "status": "SUBMITTED",
+        "grading": {
+          "id": 1658,
+          "method": "AUTO",
+          "status": "PENDING",
+          "finalScore": null,
+          "maxScoreSnapshot": 10,
+          "aiFeedback": null,
+          "finalFeedback": null
+        }
+      },
+      {
+        "id": 1659,
+        "moduleId": 2248,
+        "skill": "WRITING",
+        "taskType": "ESSAY",
+        "status": "IN_PROGRESS",
+        "grading": {
+          "id": 1659,
+          "method": "TEACHER_MANUAL",
+          "status": "PENDING",
+          "finalScore": null,
+          "maxScoreSnapshot": 10,
+          "aiFeedback": null,
+          "finalFeedback": null
+        }
+      }
+    ]
+  }
+}

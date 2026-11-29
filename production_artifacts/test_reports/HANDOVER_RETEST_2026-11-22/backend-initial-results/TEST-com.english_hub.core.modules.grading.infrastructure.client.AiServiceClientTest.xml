@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.grading.infrastructure.client.AiServiceClientTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-11-22T10:41:27.811Z" hostname="TUS" time="0.095">
+  <properties/>
+  <testcase name="retriesTimeoutThreeAttemptsWithOneAndTwoSecondBackoff()" classname="com.english_hub.core.modules.grading.infrastructure.client.AiServiceClientTest" time="0.009"/>
+  <testcase name="doesNotRetryClientErrorsOrResponseDeserializationErrors()" classname="com.english_hub.core.modules.grading.infrastructure.client.AiServiceClientTest" time="0.006"/>
+  <testcase name="serializeRequest_withCustomModelAndProvider_producesValidCamelCaseJson()" classname="com.english_hub.core.modules.grading.infrastructure.client.AiServiceClientTest" time="0.017"/>
+  <testcase name="retriesServerErrorsAndReturnsSuccessfulResponse()" classname="com.english_hub.core.modules.grading.infrastructure.client.AiServiceClientTest" time="0.005"/>
+  <testcase name="serializeWritingRequest_withDocumentUrl_producesValidCamelCaseJson()" classname="com.english_hub.core.modules.grading.infrastructure.client.AiServiceClientTest" time="0.004"/>
+  <testcase name="deserializeResponse_matchesPythonFastApiContract()" classname="com.english_hub.core.modules.grading.infrastructure.client.AiServiceClientTest" time="0.021"/>
+  <testcase name="serializeWritingRequest_producesValidCamelCaseJson()" classname="com.english_hub.core.modules.grading.infrastructure.client.AiServiceClientTest" time="0.003"/>
+  <testcase name="serializeRequest_producesValidCamelCaseJson()" classname="com.english_hub.core.modules.grading.infrastructure.client.AiServiceClientTest" time="0.002"/>
+  <testcase name="deserializeResponse_withModelUsedAndProviderUsed_populatesFields()" classname="com.english_hub.core.modules.grading.infrastructure.client.AiServiceClientTest" time="0.006"/>
+  <testcase name="deserializeWritingResponse_matchesPythonFastApiContract()" classname="com.english_hub.core.modules.grading.infrastructure.client.AiServiceClientTest" time="0.015"/>
+  <testcase name="deserializeMissingCriteriaOverallScoreAsNull()" classname="com.english_hub.core.modules.grading.infrastructure.client.AiServiceClientTest" time="0.003"/>
+  <system-out><![CDATA[2026-11-22T17:41:27.819+07:00  INFO 13132 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.client.AiServiceClientImpl   : Calling AI service for timeout-test (attempt 1/3)...
+2026-11-22T17:41:27.819+07:00  WARN 13132 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.client.AiServiceClientImpl   : Attempt 1 to call AI service for timeout-test failed with ResourceAccessException; retrying
+2026-11-22T17:41:27.819+07:00  INFO 13132 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.client.AiServiceClientImpl   : Calling AI service for timeout-test (attempt 2/3)...
+2026-11-22T17:41:27.820+07:00  WARN 13132 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.client.AiServiceClientImpl   : Attempt 2 to call AI service for timeout-test failed with ResourceAccessException; retrying
+2026-11-22T17:41:27.820+07:00  INFO 13132 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.client.AiServiceClientImpl   : Calling AI service for timeout-test (attempt 3/3)...
+2026-11-22T17:41:27.820+07:00  WARN 13132 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.client.AiServiceClientImpl   : AI service call for timeout-test failed without another retry: ResourceAccessException
+2026-11-22T17:41:27.825+07:00  INFO 13132 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.client.AiServiceClientImpl   : Calling AI service for client-error-test (attempt 1/3)...
+2026-11-22T17:41:27.826+07:00  WARN 13132 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.client.AiServiceClientImpl   : AI service call for client-error-test failed without another retry: HttpClientErrorException
+2026-11-22T17:41:27.827+07:00  INFO 13132 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.client.AiServiceClientImpl   : Calling AI service for conversion-error-test (attempt 1/3)...
+2026-11-22T17:41:27.827+07:00  WARN 13132 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.client.AiServiceClientImpl   : AI service call for conversion-error-test failed without another retry: HttpMessageConversionException
+2026-11-22T17:41:27.848+07:00  INFO 13132 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.client.AiServiceClientImpl   : Calling AI service for server-error-test (attempt 1/3)...
+2026-11-22T17:41:27.849+07:00  WARN 13132 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.client.AiServiceClientImpl   : Attempt 1 to call AI service for server-error-test failed with HttpServerErrorException; retrying
+2026-11-22T17:41:27.849+07:00  INFO 13132 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.client.AiServiceClientImpl   : Calling AI service for server-error-test (attempt 2/3)...
+2026-11-22T17:41:27.849+07:00  WARN 13132 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.client.AiServiceClientImpl   : Attempt 2 to call AI service for server-error-test failed with HttpServerErrorException; retrying
+2026-11-22T17:41:27.849+07:00  INFO 13132 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.i.client.AiServiceClientImpl   : Calling AI service for server-error-test (attempt 3/3)...
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

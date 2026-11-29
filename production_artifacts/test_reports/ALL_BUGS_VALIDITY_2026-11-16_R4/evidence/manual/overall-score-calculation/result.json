@@ -1,0 +1,659 @@
+{
+  "id": "overall-score-calculation",
+  "bugs": [
+    "BUG-27"
+  ],
+  "startedAt": "2026-11-16T13:18:59.913Z",
+  "steps": [
+    "Tạo bài bốn kỹ năng có maxScore lần lượt20,10,10,10.",
+    "Tạo/nộp đủ4 module với dữ liệu tổng hợp; giáo viên chấm lần lượt18,8,6,4.",
+    "Tính độc lập điểm thang10:9,8,6,4; trung bình6.75. Đối chiếu API báo cáo."
+  ],
+  "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-manual\\overall-score-calculation",
+  "status": "OBSERVED",
+  "actual": {
+    "assignmentId": 479,
+    "submissionId": 328,
+    "modules": [
+      {
+        "id": 504,
+        "skill": "WRITING",
+        "score": 18,
+        "max": 20
+      },
+      {
+        "id": 505,
+        "skill": "SPEAKING",
+        "score": 8,
+        "max": 10
+      },
+      {
+        "id": 506,
+        "skill": "READING",
+        "score": 6,
+        "max": 10,
+        "question": {
+          "message": "Tạo câu hỏi thành công.",
+          "id": 218
+        }
+      },
+      {
+        "id": 507,
+        "skill": "LISTENING",
+        "score": 4,
+        "max": 10,
+        "question": {
+          "message": "Tạo câu hỏi thành công.",
+          "id": 219
+        }
+      }
+    ],
+    "equalSkillMean": 6.75,
+    "weightedTotal": 7.2,
+    "report": {
+      "studentId": 1171,
+      "studentName": "Selenium student hfgacecach",
+      "classId": 150,
+      "skillAverages": [
+        {
+          "skill": "READING",
+          "averageScorePercent": 86.67
+        },
+        {
+          "skill": "LISTENING",
+          "averageScorePercent": 40
+        },
+        {
+          "skill": "WRITING",
+          "averageScorePercent": 90
+        },
+        {
+          "skill": "SPEAKING",
+          "averageScorePercent": 80
+        }
+      ],
+      "scoreTimeline": [
+        {
+          "assignmentId": 469,
+          "title": "SEL17948349003523fbb03-READING-fb4d628470",
+          "submittedAt": "2026-11-16T13:16:19.083488Z",
+          "scorePercent": 100
+        },
+        {
+          "assignmentId": 477,
+          "title": "SEL17948349003523fbb03-READING-eb70d41cea",
+          "submittedAt": "2026-11-16T13:18:31.373382Z",
+          "scorePercent": 100
+        },
+        {
+          "assignmentId": 479,
+          "title": "SEL17948349003523fbb03-WRITING-28102c09fe",
+          "submittedAt": "2026-11-16T13:19:10.600186Z",
+          "scorePercent": 72
+        }
+      ]
+    }
+  },
+  "conclusion": "Đã tạo bộ điểm biết trước. Cần lọc đúng bài/lượt trong API; báo cáo gộp nhiều bài không được coi là điểm tổng riêng của bài này.",
+  "url": "https://staging.hotung9108.me/student/grades",
+  "apiEvents": [
+    {
+      "role": "teacher",
+      "method": "POST",
+      "path": "/classes/150/assignments",
+      "request": {
+        "title": "SEL17948349003523fbb03-WRITING-28102c09fe",
+        "description": "Isolated SRS Selenium fixture",
+        "maxSubmissions": 2,
+        "openAt": "2026-11-15T13:18:59.914Z",
+        "closeAt": "2026-11-23T13:18:59.914Z"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo bài tập thành công.",
+        "id": 479
+      },
+      "durationMs": 335,
+      "at": "2026-11-16T13:19:00.249Z"
+    },
+    {
+      "role": "teacher",
+      "method": "POST",
+      "path": "/assignments/479/modules",
+      "request": {
+        "skill": "WRITING",
+        "taskType": "ESSAY",
+        "orderIndex": 1,
+        "instructions": "SRS WRITING: describe daily practice in English.",
+        "maxScore": 10
+      },
+      "status": 201,
+      "response": {
+        "message": "Thêm module thành công.",
+        "id": 504
+      },
+      "durationMs": 450,
+      "at": "2026-11-16T13:19:00.702Z"
+    },
+    {
+      "role": "teacher",
+      "method": "PUT",
+      "path": "/modules/504",
+      "request": {
+        "maxScore": 20
+      },
+      "status": 200,
+      "response": {
+        "message": "Cập nhật module thành công."
+      },
+      "durationMs": 596,
+      "at": "2026-11-16T13:19:01.300Z"
+    },
+    {
+      "role": "teacher",
+      "method": "POST",
+      "path": "/assignments/479/modules",
+      "request": {
+        "skill": "SPEAKING",
+        "taskType": "RECORDING",
+        "instructions": "Score calculation SPEAKING",
+        "orderIndex": 2,
+        "maxScore": 10
+      },
+      "status": 201,
+      "response": {
+        "message": "Thêm module thành công.",
+        "id": 505
+      },
+      "durationMs": 532,
+      "at": "2026-11-16T13:19:01.834Z"
+    },
+    {
+      "role": "teacher",
+      "method": "POST",
+      "path": "/assignments/479/modules",
+      "request": {
+        "skill": "READING",
+        "taskType": "QUIZ",
+        "instructions": "Score calculation READING",
+        "orderIndex": 3,
+        "maxScore": 10
+      },
+      "status": 201,
+      "response": {
+        "message": "Thêm module thành công.",
+        "id": 506
+      },
+      "durationMs": 562,
+      "at": "2026-11-16T13:19:02.399Z"
+    },
+    {
+      "role": "teacher",
+      "method": "POST",
+      "path": "/modules/506/questions",
+      "request": {
+        "content": "Synthetic score check: type apple",
+        "questionType": "SHORT_ANSWER",
+        "correctAnswer": {
+          "correctAnswer": "apple"
+        },
+        "score": 10,
+        "orderIndex": 1
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo câu hỏi thành công.",
+        "id": 218
+      },
+      "durationMs": 627,
+      "at": "2026-11-16T13:19:03.029Z"
+    },
+    {
+      "role": "teacher",
+      "method": "POST",
+      "path": "/assignments/479/modules",
+      "request": {
+        "skill": "LISTENING",
+        "taskType": "QUIZ",
+        "instructions": "Score calculation LISTENING",
+        "orderIndex": 4,
+        "maxScore": 10
+      },
+      "status": 201,
+      "response": {
+        "message": "Thêm module thành công.",
+        "id": 507
+      },
+      "durationMs": 594,
+      "at": "2026-11-16T13:19:03.625Z"
+    },
+    {
+      "role": "teacher",
+      "method": "POST",
+      "path": "/modules/507/questions",
+      "request": {
+        "content": "Synthetic score check: type apple",
+        "questionType": "SHORT_ANSWER",
+        "correctAnswer": {
+          "correctAnswer": "apple"
+        },
+        "score": 10,
+        "orderIndex": 1
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo câu hỏi thành công.",
+        "id": 219
+      },
+      "durationMs": 669,
+      "at": "2026-11-16T13:19:04.296Z"
+    },
+    {
+      "role": "teacher",
+      "method": "PATCH",
+      "path": "/assignments/479/status",
+      "request": {
+        "status": "PUBLISHED"
+      },
+      "status": 200,
+      "response": {
+        "message": "Đã công bố bài tập."
+      },
+      "durationMs": 213,
+      "at": "2026-11-16T13:19:04.512Z"
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "path": "/assignments/479/submissions",
+      "status": 201,
+      "response": {
+        "id": 328,
+        "assignmentId": 479,
+        "attemptNumber": 1,
+        "status": "IN_PROGRESS",
+        "createdAt": "2026-11-16T13:19:06.286896460Z",
+        "modules": [
+          {
+            "id": 358,
+            "moduleId": 504,
+            "skill": "WRITING",
+            "status": "IN_PROGRESS"
+          },
+          {
+            "id": 359,
+            "moduleId": 505,
+            "skill": "SPEAKING",
+            "status": "IN_PROGRESS"
+          },
+          {
+            "id": 360,
+            "moduleId": 506,
+            "skill": "READING",
+            "status": "IN_PROGRESS"
+          },
+          {
+            "id": 361,
+            "moduleId": 507,
+            "skill": "LISTENING",
+            "status": "IN_PROGRESS"
+          }
+        ]
+      },
+      "durationMs": 647,
+      "at": "2026-11-16T13:19:05.162Z"
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "path": "/submission-modules/358/document-upload-url",
+      "request": {
+        "mimeType": "text/plain"
+      },
+      "status": 200,
+      "response": {
+        "uploadUrl": "[REDACTED]",
+        "storageKey": "submissions/328/module-358/essay.txt",
+        "expiresAt": "2026-11-16T13:34:06.932900823Z"
+      },
+      "durationMs": 255,
+      "at": "2026-11-16T13:19:05.419Z"
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "path": "/submission-modules/358/submit",
+      "request": {
+        "answers": [],
+        "storageKey": "submissions/328/module-358/essay.txt"
+      },
+      "status": 200,
+      "response": {
+        "message": "Đã nộp phần làm bài.",
+        "submissionModuleId": 358,
+        "status": "SUBMITTED",
+        "answers": [
+          {
+            "id": 300,
+            "questionId": null,
+            "content": null,
+            "docStorageKey": "submissions/328/module-358/essay.txt",
+            "docMimeType": "text/plain",
+            "docUploadStatus": "READY",
+            "audioStorageKey": null,
+            "audioMimeType": null,
+            "audioUploadStatus": null
+          }
+        ]
+      },
+      "durationMs": 690,
+      "at": "2026-11-16T13:19:06.367Z"
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "path": "/submission-modules/359/audio-upload-url",
+      "request": {
+        "mimeType": "audio/wav"
+      },
+      "status": 200,
+      "response": {
+        "uploadUrl": "[REDACTED]",
+        "storageKey": "submissions/328/module-359/audio.wav",
+        "expiresAt": "2026-11-16T13:34:08.219989945Z"
+      },
+      "durationMs": 320,
+      "at": "2026-11-16T13:19:06.690Z"
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "path": "/submission-modules/359/submit",
+      "request": {
+        "answers": [],
+        "audioStorageKey": "submissions/328/module-359/audio.wav"
+      },
+      "status": 200,
+      "response": {
+        "message": "Đã nộp phần làm bài.",
+        "submissionModuleId": 359,
+        "status": "SUBMITTED",
+        "answers": [
+          {
+            "id": 301,
+            "questionId": null,
+            "content": null,
+            "docStorageKey": null,
+            "docMimeType": null,
+            "docUploadStatus": null,
+            "audioStorageKey": "submissions/328/module-359/audio.wav",
+            "audioMimeType": "audio/wav",
+            "audioUploadStatus": "READY"
+          }
+        ]
+      },
+      "durationMs": 685,
+      "at": "2026-11-16T13:19:07.576Z"
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "path": "/submission-modules/360/submit",
+      "request": {
+        "answers": [
+          {
+            "questionId": 218,
+            "content": {
+              "text": "apple"
+            }
+          }
+        ]
+      },
+      "status": 200,
+      "response": {
+        "message": "Đã nộp phần làm bài.",
+        "submissionModuleId": 360,
+        "status": "SUBMITTED",
+        "answers": [
+          {
+            "id": 302,
+            "questionId": 218,
+            "content": {
+              "text": "apple"
+            },
+            "docStorageKey": null,
+            "docMimeType": null,
+            "docUploadStatus": null,
+            "audioStorageKey": null,
+            "audioMimeType": null,
+            "audioUploadStatus": null
+          }
+        ]
+      },
+      "durationMs": 510,
+      "at": "2026-11-16T13:19:08.088Z"
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "path": "/submission-modules/361/submit",
+      "request": {
+        "answers": [
+          {
+            "questionId": 219,
+            "content": {
+              "text": "apple"
+            }
+          }
+        ]
+      },
+      "status": 200,
+      "response": {
+        "message": "Đã nộp phần làm bài.",
+        "submissionModuleId": 361,
+        "status": "SUBMITTED",
+        "answers": [
+          {
+            "id": 303,
+            "questionId": 219,
+            "content": {
+              "text": "apple"
+            },
+            "docStorageKey": null,
+            "docMimeType": null,
+            "docUploadStatus": null,
+            "audioStorageKey": null,
+            "audioMimeType": null,
+            "audioUploadStatus": null
+          }
+        ]
+      },
+      "durationMs": 682,
+      "at": "2026-11-16T13:19:08.773Z"
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "path": "/submissions/328/submit",
+      "status": 200,
+      "response": {
+        "message": "Nộp bài thành công.",
+        "status": "SUBMITTED",
+        "submittedAt": "2026-11-16T13:19:10.600186358Z"
+      },
+      "durationMs": 351,
+      "at": "2026-11-16T13:19:09.127Z"
+    },
+    {
+      "role": "teacher",
+      "method": "GET",
+      "path": "/submission-modules/358/grading",
+      "status": 200,
+      "response": {
+        "id": 358,
+        "method": "TEACHER_MANUAL",
+        "status": "PENDING",
+        "finalScore": null
+      },
+      "durationMs": 551,
+      "at": "2026-11-16T13:19:09.681Z"
+    },
+    {
+      "role": "teacher",
+      "method": "PUT",
+      "path": "/gradings/358",
+      "request": {
+        "finalScore": 18,
+        "finalFeedback": "Synthetic score audit",
+        "note": "Manual audit test fixture"
+      },
+      "status": 200,
+      "response": {
+        "message": "Cập nhật điểm thành công."
+      },
+      "durationMs": 854,
+      "at": "2026-11-16T13:19:10.537Z"
+    },
+    {
+      "role": "teacher",
+      "method": "GET",
+      "path": "/submission-modules/359/grading",
+      "status": 200,
+      "response": {
+        "id": 359,
+        "method": "TEACHER_MANUAL",
+        "status": "PENDING",
+        "finalScore": null
+      },
+      "durationMs": 366,
+      "at": "2026-11-16T13:19:10.906Z"
+    },
+    {
+      "role": "teacher",
+      "method": "PUT",
+      "path": "/gradings/359",
+      "request": {
+        "finalScore": 8,
+        "finalFeedback": "Synthetic score audit",
+        "note": "Manual audit test fixture"
+      },
+      "status": 200,
+      "response": {
+        "message": "Cập nhật điểm thành công."
+      },
+      "durationMs": 797,
+      "at": "2026-11-16T13:19:11.706Z"
+    },
+    {
+      "role": "teacher",
+      "method": "GET",
+      "path": "/submission-modules/360/grading",
+      "status": 200,
+      "response": {
+        "id": 360,
+        "method": "AUTO",
+        "status": "COMPLETED",
+        "finalScore": 10
+      },
+      "durationMs": 504,
+      "at": "2026-11-16T13:19:12.212Z"
+    },
+    {
+      "role": "teacher",
+      "method": "PUT",
+      "path": "/gradings/360",
+      "request": {
+        "finalScore": 6,
+        "finalFeedback": "Synthetic score audit",
+        "note": "Manual audit test fixture"
+      },
+      "status": 200,
+      "response": {
+        "message": "Cập nhật điểm thành công."
+      },
+      "durationMs": 635,
+      "at": "2026-11-16T13:19:12.850Z"
+    },
+    {
+      "role": "teacher",
+      "method": "GET",
+      "path": "/submission-modules/361/grading",
+      "status": 200,
+      "response": {
+        "id": 361,
+        "method": "AUTO",
+        "status": "COMPLETED",
+        "finalScore": 10
+      },
+      "durationMs": 333,
+      "at": "2026-11-16T13:19:13.186Z"
+    },
+    {
+      "role": "teacher",
+      "method": "PUT",
+      "path": "/gradings/361",
+      "request": {
+        "finalScore": 4,
+        "finalFeedback": "Synthetic score audit",
+        "note": "Manual audit test fixture"
+      },
+      "status": 200,
+      "response": {
+        "message": "Cập nhật điểm thành công."
+      },
+      "durationMs": 767,
+      "at": "2026-11-16T13:19:13.955Z"
+    },
+    {
+      "role": "teacher",
+      "method": "GET",
+      "path": "/reports/students/1171/progress?classId=150",
+      "status": 200,
+      "response": {
+        "studentId": 1171,
+        "studentName": "Selenium student hfgacecach",
+        "classId": 150,
+        "skillAverages": [
+          {
+            "skill": "READING",
+            "averageScorePercent": 86.67
+          },
+          {
+            "skill": "LISTENING",
+            "averageScorePercent": 40
+          },
+          {
+            "skill": "WRITING",
+            "averageScorePercent": 90
+          },
+          {
+            "skill": "SPEAKING",
+            "averageScorePercent": 80
+          }
+        ],
+        "scoreTimeline": [
+          {
+            "assignmentId": 469,
+            "title": "SEL17948349003523fbb03-READING-fb4d628470",
+            "submittedAt": "2026-11-16T13:16:19.083488Z",
+            "scorePercent": 100
+          },
+          {
+            "assignmentId": 477,
+            "title": "SEL17948349003523fbb03-READING-eb70d41cea",
+            "submittedAt": "2026-11-16T13:18:31.373382Z",
+            "scorePercent": 100
+          },
+          {
+            "assignmentId": 479,
+            "title": "SEL17948349003523fbb03-WRITING-28102c09fe",
+            "submittedAt": "2026-11-16T13:19:10.600186Z",
+            "scorePercent": 72
+          }
+        ]
+      },
+      "durationMs": 469,
+      "at": "2026-11-16T13:19:14.428Z"
+    }
+  ]
+}

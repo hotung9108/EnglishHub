@@ -1,0 +1,20 @@
+[
+  {
+    "issue": 102,
+    "caseId": "3022",
+    "label": "Unassigned teacher cannot list student evaluations",
+    "eventIndex": 11,
+    "expectedSatisfied": false,
+    "replayStatus": "HISTORICAL_FAILURE_REPRODUCED",
+    "actualHttpStatus": 200
+  },
+  {
+    "issue": 102,
+    "caseId": "3050",
+    "label": "Unassigned teacher cannot read evaluation detail",
+    "eventIndex": 12,
+    "expectedSatisfied": false,
+    "replayStatus": "HISTORICAL_FAILURE_REPRODUCED",
+    "actualHttpStatus": 200
+  }
+]

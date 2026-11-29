@@ -1,0 +1,602 @@
+[
+  {
+    "at": "2026-11-17T08:12:09.264840+00:00",
+    "method": "POST",
+    "path": "/auth/login",
+    "role": null,
+    "request": {
+      "email": "admin-c66ebe2@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 1,
+        "fullName": "Replay admin",
+        "email": "admin-c66ebe2@example.invalid",
+        "role": "ADMIN"
+      }
+    },
+    "elapsedMs": 297
+  },
+  {
+    "at": "2026-11-17T08:12:09.341102+00:00",
+    "method": "POST",
+    "path": "/auth/login",
+    "role": null,
+    "request": {
+      "email": "teacher-c66ebe2@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 2,
+        "fullName": "Replay teacher",
+        "email": "teacher-c66ebe2@example.invalid",
+        "role": "TEACHER"
+      }
+    },
+    "elapsedMs": 78
+  },
+  {
+    "at": "2026-11-17T08:12:09.409795+00:00",
+    "method": "POST",
+    "path": "/auth/login",
+    "role": null,
+    "request": {
+      "email": "otherteacher-c66ebe2@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 3,
+        "fullName": "Replay otherTeacher",
+        "email": "otherteacher-c66ebe2@example.invalid",
+        "role": "TEACHER"
+      }
+    },
+    "elapsedMs": 63
+  },
+  {
+    "at": "2026-11-17T08:12:09.500711+00:00",
+    "method": "POST",
+    "path": "/auth/login",
+    "role": null,
+    "request": {
+      "email": "member-c66ebe2@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 4,
+        "fullName": "Replay member",
+        "email": "member-c66ebe2@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "elapsedMs": 94
+  },
+  {
+    "at": "2026-11-17T08:12:09.589874+00:00",
+    "method": "POST",
+    "path": "/auth/login",
+    "role": null,
+    "request": {
+      "email": "nonmember-c66ebe2@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 5,
+        "fullName": "Replay nonMember",
+        "email": "nonmember-c66ebe2@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "elapsedMs": 93
+  },
+  {
+    "at": "2026-11-17T08:12:09.693134+00:00",
+    "method": "POST",
+    "path": "/auth/login",
+    "role": null,
+    "request": {
+      "email": "available-c66ebe2@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 6,
+        "fullName": "Replay available",
+        "email": "available-c66ebe2@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "elapsedMs": 94
+  },
+  {
+    "at": "2026-11-17T08:12:09.750583+00:00",
+    "method": "POST",
+    "path": "/classes",
+    "role": "admin",
+    "request": {
+      "name": "Replay DeleteProtected d4897088",
+      "level": "B1",
+      "description": "Historical bug isolated fixture",
+      "startDate": "2026-09-01",
+      "endDate": "2027-09-01",
+      "teacherId": 2
+    },
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "[REDACTED]"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo lớp thành công.",
+      "id": 1
+    },
+    "elapsedMs": 63
+  },
+  {
+    "at": "2026-11-17T08:12:09.791119+00:00",
+    "method": "POST",
+    "path": "/classes/1/members",
+    "role": "admin",
+    "request": {
+      "studentId": 4
+    },
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "[REDACTED]"
+    },
+    "status": 201,
+    "response": {
+      "message": "Đã thêm học viên vào lớp.",
+      "memberId": 1
+    },
+    "elapsedMs": 47
+  },
+  {
+    "at": "2026-11-17T08:12:09.841632+00:00",
+    "method": "DELETE",
+    "path": "/classes/1",
+    "role": "teacher",
+    "request": null,
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "[REDACTED]"
+    },
+    "status": 409,
+    "response": {
+      "error": "Không thể xoá: lớp học vẫn còn dữ liệu liên quan."
+    },
+    "elapsedMs": 46
+  },
+  {
+    "at": "2026-11-17T08:12:09.879996+00:00",
+    "method": "GET",
+    "path": "/classes/1/members",
+    "role": "nonMember",
+    "request": null,
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "memberId": 1,
+          "studentId": 4,
+          "fullName": "Replay member",
+          "studentCode": "Rmember"
+        }
+      ]
+    },
+    "elapsedMs": 32
+  },
+  {
+    "at": "2026-11-17T08:12:09.894273+00:00",
+    "method": "POST",
+    "path": "/classes",
+    "role": "admin",
+    "request": {
+      "name": "Replay TeacherAdd 05369447",
+      "level": "B1",
+      "description": "Historical bug isolated fixture",
+      "startDate": "2026-09-01",
+      "endDate": "2027-09-01",
+      "teacherId": 2
+    },
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "[REDACTED]"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo lớp thành công.",
+      "id": 2
+    },
+    "elapsedMs": 15
+  },
+  {
+    "at": "2026-11-17T08:12:09.907581+00:00",
+    "method": "POST",
+    "path": "/classes/2/members",
+    "role": "teacher",
+    "request": {
+      "studentId": 4
+    },
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "[REDACTED]"
+    },
+    "status": 201,
+    "response": {
+      "message": "Đã thêm học viên vào lớp.",
+      "memberId": 2
+    },
+    "elapsedMs": 16
+  },
+  {
+    "at": "2026-11-17T08:12:09.917834+00:00",
+    "method": "POST",
+    "path": "/classes",
+    "role": "admin",
+    "request": {
+      "name": "Replay ForeignMember d937eaa2",
+      "level": "B1",
+      "description": "Historical bug isolated fixture",
+      "startDate": "2026-09-01",
+      "endDate": "2027-09-01",
+      "teacherId": 2
+    },
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "[REDACTED]"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo lớp thành công.",
+      "id": 3
+    },
+    "elapsedMs": 16
+  },
+  {
+    "at": "2026-11-17T08:12:09.929875+00:00",
+    "method": "POST",
+    "path": "/classes/3/members",
+    "role": "admin",
+    "request": {
+      "studentId": 4
+    },
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "[REDACTED]"
+    },
+    "status": 201,
+    "response": {
+      "message": "Đã thêm học viên vào lớp.",
+      "memberId": 3
+    },
+    "elapsedMs": 15
+  },
+  {
+    "at": "2026-11-17T08:12:09.962179+00:00",
+    "method": "POST",
+    "path": "/classes",
+    "role": "admin",
+    "request": {
+      "name": "Replay WrongClass da7b81ce",
+      "level": "B1",
+      "description": "Historical bug isolated fixture",
+      "startDate": "2026-09-01",
+      "endDate": "2027-09-01",
+      "teacherId": 2
+    },
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "[REDACTED]"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo lớp thành công.",
+      "id": 4
+    },
+    "elapsedMs": 31
+  },
+  {
+    "at": "2026-11-17T08:12:09.995880+00:00",
+    "method": "DELETE",
+    "path": "/classes/4/members/3",
+    "role": "admin",
+    "request": null,
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "[REDACTED]"
+    },
+    "status": 404,
+    "response": {
+      "error": "Không tìm thấy thành viên trong lớp."
+    },
+    "elapsedMs": 32
+  },
+  {
+    "at": "2026-11-17T08:12:10.005536+00:00",
+    "method": "POST",
+    "path": "/classes",
+    "role": "admin",
+    "request": {
+      "name": "Replay TeacherDeleteMember 2fef56ce",
+      "level": "B1",
+      "description": "Historical bug isolated fixture",
+      "startDate": "2026-09-01",
+      "endDate": "2027-09-01",
+      "teacherId": 2
+    },
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "[REDACTED]"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo lớp thành công.",
+      "id": 5
+    },
+    "elapsedMs": 0
+  },
+  {
+    "at": "2026-11-17T08:12:10.017883+00:00",
+    "method": "POST",
+    "path": "/classes/5/members",
+    "role": "admin",
+    "request": {
+      "studentId": 4
+    },
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "[REDACTED]"
+    },
+    "status": 201,
+    "response": {
+      "message": "Đã thêm học viên vào lớp.",
+      "memberId": 4
+    },
+    "elapsedMs": 15
+  },
+  {
+    "at": "2026-11-17T08:12:10.032981+00:00",
+    "method": "DELETE",
+    "path": "/classes/5/members/4",
+    "role": "teacher",
+    "request": null,
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã xoá học viên khỏi lớp."
+    },
+    "elapsedMs": 16
+  },
+  {
+    "at": "2026-11-17T08:12:10.055052+00:00",
+    "method": "GET",
+    "path": "/classes/1",
+    "role": "nonMember",
+    "request": null,
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "id": 1,
+      "name": "Replay DeleteProtected d4897088",
+      "level": "B1",
+      "description": "Historical bug isolated fixture",
+      "startDate": "2026-09-01",
+      "endDate": "2027-09-01",
+      "status": "ACTIVE",
+      "teacher": {
+        "id": 2,
+        "fullName": "Replay teacher"
+      },
+      "memberCount": 1
+    },
+    "elapsedMs": 31
+  },
+  {
+    "at": "2026-11-17T08:12:10.062096+00:00",
+    "method": "POST",
+    "path": "/classes",
+    "role": "admin",
+    "request": {
+      "name": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "level": "B1",
+      "teacherId": 2
+    },
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "[REDACTED]"
+    },
+    "status": 400,
+    "response": {
+      "error": "Vui lòng nhập đầy đủ tên lớp và ngày bắt đầu."
+    },
+    "elapsedMs": 0
+  },
+  {
+    "at": "2026-11-17T08:12:10.067904+00:00",
+    "method": "POST",
+    "path": "/classes",
+    "role": "teacher",
+    "request": {
+      "name": "Replay teacher create dfffcf25",
+      "level": "B1",
+      "teacherId": 2
+    },
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "[REDACTED]"
+    },
+    "status": 400,
+    "response": {
+      "error": "Vui lòng nhập đầy đủ tên lớp và ngày bắt đầu."
+    },
+    "elapsedMs": 0
+  },
+  {
+    "at": "2026-11-17T08:12:10.073211+00:00",
+    "method": "POST",
+    "path": "/classes",
+    "role": "member",
+    "request": {
+      "name": "Replay student create 670bcda1",
+      "level": "B1",
+      "teacherId": 2
+    },
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "[REDACTED]"
+    },
+    "status": 400,
+    "response": {
+      "error": "Vui lòng nhập đầy đủ tên lớp và ngày bắt đầu."
+    },
+    "elapsedMs": 16
+  },
+  {
+    "at": "2026-11-17T08:12:10.114009+00:00",
+    "method": "POST",
+    "path": "/classes",
+    "role": "admin",
+    "request": {
+      "name": "Replay DuplicateName 4e8cb38a",
+      "level": "B1",
+      "description": "Historical bug isolated fixture",
+      "startDate": "2026-09-01",
+      "endDate": "2027-09-01",
+      "teacherId": 2
+    },
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "[REDACTED]"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo lớp thành công.",
+      "id": 6
+    },
+    "elapsedMs": 31
+  },
+  {
+    "at": "2026-11-17T08:12:10.124894+00:00",
+    "method": "POST",
+    "path": "/classes",
+    "role": "admin",
+    "request": {
+      "name": "Replay DuplicateName 4e8cb38a",
+      "level": "B1",
+      "description": "Historical bug isolated fixture",
+      "startDate": "2026-09-01",
+      "endDate": "2027-09-01",
+      "teacherId": 2
+    },
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "[REDACTED]"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo lớp thành công.",
+      "id": 7
+    },
+    "elapsedMs": 16
+  },
+  {
+    "at": "2026-11-17T08:12:10.147276+00:00",
+    "method": "POST",
+    "path": "/classes",
+    "role": "admin",
+    "request": {
+      "name": "Replay TeacherUpdate 61d5aff5",
+      "level": "B1",
+      "description": "Historical bug isolated fixture",
+      "startDate": "2026-09-01",
+      "endDate": "2027-09-01",
+      "teacherId": 2
+    },
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "[REDACTED]"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo lớp thành công.",
+      "id": 8
+    },
+    "elapsedMs": 31
+  },
+  {
+    "at": "2026-11-17T08:12:10.164595+00:00",
+    "method": "PUT",
+    "path": "/classes/8",
+    "role": "teacher",
+    "request": {
+      "name": "Replay Changed Name"
+    },
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Cập nhật lớp học thành công."
+    },
+    "elapsedMs": 16
+  }
+]

@@ -1,0 +1,3797 @@
+{
+  "270": {
+    "body": "# fix(BE-73): reject login email whitespace and normalize submission answer keys\n\n## Mô tả thay đổi\n\nSửa **BE-73 — Issue #262, #263**: login từ chối email có whitespace đầu/cuối bằng HTTP 400 trước khi tra tài khoản hoặc cấp token; GET chi tiết submission-module trả đáp án chuẩn và đáp án học viên bằng camelCase tại các đường dẫn contract. Trước khi chấm vẫn ẩn đáp án chuẩn.\n\nKiểm tra trên backend thật phát hiện thêm lỗi 500 khi đọc Essay: persistence trả văn bản thuần nhưng service parse lại như JSON. PR sửa riêng nhánh đọc answer không có questionId để giữ nguyên văn bản, bao gồm nội dung trông giống JSON, và giữ nguyên metadata file/audio.\n\n- Closes #262\n- Closes #263\n- Trello: **Cần bổ sung link card BE-73 trước khi mở PR.**\n- Nhánh: `fix/BE-73-login-email-whitespace-camelcase-answers`.\n- Nhánh đích: `develop`.\n- Contract: `docs/api/api_v4_design_chapter_6_submissions_answers.md`, mục 6.5.\n- Trạng thái review: các lượt test và Postman bên dưới đã chạy; **chưa có nghiệm thu/approve của tester, chưa kết luận hoàn tất DoD**.\n\n### Validation và payload\n\n- Validation chỉ nằm trong `AuthService.login()`, trước lookup, kiểm password và trạng thái tài khoản.\n- Thiếu credentials hoặc email chỉ gồm whitespace vẫn trả HTTP 400, `{\"error\":\"Vui lòng nhập email và mật khẩu.\"}`; thiếu password được ưu tiên.\n- Email có nội dung và whitespace đầu/cuối trả HTTP 400, `{\"error\":\"Email không được chứa khoảng trắng ở đầu hoặc cuối.\"}`; không lookup, phát JWT hoặc tạo refresh session.\n- Hai Pattern static nhận diện Unicode `White_Space`, gồm ASCII whitespace, NEL, NBSP, em space, narrow NBSP và line separator. Không thêm luật cho U+200B/U+FEFF.\n- Bỏ trim khi lookup; giữ nguyên hoa/thường, space giữa email, định dạng email và password. Không thêm bean validation vào LoginRequest/controller hoặc sửa helper hasText dùng chung.\n- Email chuẩn giữ các nhánh hiện có: thành công 200, không tồn tại/xóa mềm 404, sai password 401, LOCKED 403.\n\n### Câu hỏi và đáp án học viên\n\n- Chỉ chuẩn hóa lúc đọc `GET /api/v1/submission-modules/{id}`; dữ liệu DB giữ nguyên, không migration.\n- Với module GRADED, MC đổi `questions[].correctAnswer.options[].is_correct` thành `isCorrect`; SA đổi root `correct_answer` thành `correctAnswer`, wrap scalar chuỗi thành object có key `correctAnswer`.\n- Mapper đáp án chuẩn chỉ xử lý đường dẫn contract, không đệ quy; giữ thứ tự/id options, giá trị và metadata khác. Nếu cả hai kiểu key tồn tại, entry xuất hiện sau thắng kể cả null, khớp QuestionPersistenceMapper trên đường AUTO chấm.\n- Với answer có questionId, đổi ba key root trong `answers[].content`: `is_correct` → `isCorrect`, `selected_option_ids` → `selectedOptionIds`, `answer_text` → `text`. Áp dụng cho cả GRADED và SUBMITTED.\n- Xung đột trong content học viên ưu tiên camelCase khác null, nếu null thì fallback legacy; luôn bỏ key legacy đã ánh xạ. Luật này khác có chủ ý với đáp án chuẩn và khớp AnswerComparator.firstPresent().\n- Cả hai mapper đều thuần, deepCopy đầu vào, idempotent, không ép kiểu và không chuẩn hóa key lạ/lồng sâu.\n\n### Essay và kiểm soát ảnh hưởng\n\n- Answer không có questionId trả content dạng văn bản/null, không parse lại hoặc đổi tên key bên trong văn bản; giữ nguyên khoảng trắng, Unicode và nội dung giống JSON/số/boolean.\n- Giữ parseContent dùng chung, điều kiện hide/reveal, phân quyền, điểm/status và transaction chỉ đọc. GET không save/flush hoặc sửa dữ liệu nguồn.\n- Không sửa entity, repository, AnswerComparator, AutoGrader, QuestionPersistenceMapper, DTO hoặc FE.\n\n## Tái dùng / Tạo mới\n\n- Tái dùng ApiException/GlobalExceptionHandler, DTO, repository đọc hiện có và mẫu standalone MockMvc với service thật/dependency mock.\n- Tạo hai mapper static final class và hai bảng test parameterized; mở rộng các test service/controller/MockMvc hiện có.\n- Phạm vi implementation/test: **11 file**:\n  - `backend/src/main/java/com/english_hub/core/modules/auth/application/service/AuthService.java`\n  - `backend/src/test/java/com/english_hub/core/modules/auth/application/service/AuthServiceTest.java`\n  - `backend/src/test/java/com/english_hub/core/modules/auth/presentation/rest/AuthControllerMockMvcTest.java`\n  - `backend/src/main/java/com/english_hub/core/modules/submission/application/mapper/QuestionCorrectAnswerMapper.java`\n  - `backend/src/main/java/com/english_hub/core/modules/submission/application/mapper/AnswerContentMapper.java`\n  - `backend/src/main/java/com/english_hub/core/modules/submission/application/service/SubmissionService.java`\n  - `backend/src/test/java/com/english_hub/core/modules/submission/application/mapper/QuestionCorrectAnswerMapperTest.java`\n  - `backend/src/test/java/com/english_hub/core/modules/submission/application/mapper/AnswerContentMapperTest.java`\n  - `backend/src/test/java/com/english_hub/core/modules/submission/application/service/SubmissionServiceTest.java`\n  - `backend/src/test/java/com/english_hub/core/modules/submission/presentation/rest/SubmissionControllerTest.java`\n  - `backend/src/test/java/com/english_hub/core/modules/submission/presentation/rest/SubmissionModuleReadMockMvcTest.java`\n- Artifact ở `local-dev/be-73/`: collection, environment và file mô tả PR này. Không stage/commit artifact local hoặc thông tin đăng nhập.\n\n## Kiểm tra\n\n| Hạng mục | Kết quả / phạm vi bằng chứng |\n|---|---|\n| Lát 1 — Auth | 74/74 PASS tại lượt CODE lát 1 |\n| Lát 2 — đáp án chuẩn và hồi quy | 239/239 PASS tại lượt CODE lát 2 |\n| Sau lát 3 — chín nhóm test liên quan | 367/367 PASS, gồm Auth, hai mapper, service/controller và AnswerComparator |\n| Toàn bộ backend suite, có Docker | **1.586/1.586 PASS**, gồm **498 lượt integration**; chạy trước sửa bổ sung lỗi Essay |\n| Sau sửa Essay — năm nhóm test liên quan | **276/276 PASS**: SubmissionServiceTest 161, SubmissionModuleReadMockMvcTest 5, mỗi mapper 50, SubmissionControllerTest 10 |\n| Rebuild backend sau sửa Essay | PASS; dùng `docker compose -f docker-compose.dev.yml up -d --build --no-deps backend`, không build ai-service |\n| Postman trên backend sau rebuild cuối | **184/184 request, 939/939 assertion PASS**, exit 0; đủ 103 request từng đánh dấu FAIL, không bỏ qua request |\n| Essay từng lỗi 500 | `B263-BASE-gradedEssay` trả 200; baseline, GET lặp và các request file module cuối collection đều PASS |\n| Từ khóa cấm | Không có raw SQL/native query/JdbcTemplate/field injection trong phần thêm/sửa tại lượt rà; @Autowired có sẵn trên constructor AuthService |\n| Diff whitespace | `git diff --check` PASS sau sửa cuối |\n| Full suite sau sửa Essay / coverage / lint-format backend | Chưa chạy lại full suite sau sửa Essay; chưa đo coverage hoặc chạy công cụ lint-format riêng. Build và diff check không thay thế các kiểm tra này |\n| Tester / review độc lập | Chưa nghiệm thu hoặc approve |\n\nLượt full suite đầu có 99 lỗi xác thực datasource mặc định. Chạy lại với PostgreSQL tạm riêng, không gắn volume, đã PASS toàn bộ; các test Testcontainers giữ container riêng. Container tạm đã được dọn. Không đổi cấu hình dự án hoặc tạo migration/SQL seed.\n\nLệnh test hồi quy sau sửa Essay, chạy từ thư mục gốc:\n\n```bash\nexport JAVA_HOME=/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home\ncd backend\n./gradlew test --no-daemon \\\n  --tests '*SubmissionServiceTest' \\\n  --tests '*SubmissionModuleReadMockMvcTest' \\\n  --tests '*AnswerContentMapperTest' \\\n  --tests '*QuestionCorrectAnswerMapperTest' \\\n  --tests '*SubmissionControllerTest'\n```\n\n## Thay đổi hành vi reviewer cần lưu ý\n\n- Client gửi email có whitespace đầu/cuối phải xử lý HTTP 400; server không còn âm thầm trim. Login không thêm lowercase hoặc validate toàn bộ định dạng email.\n- Client đọc đáp án chuẩn/đáp án học viên ở endpoint module detail dùng các key camelCase trên. Không đổi contract của POST submit, GET danh sách/chi tiết submission, endpoint Question hoặc grading.\n- Hai quy tắc xung đột khác nhau là có chủ ý: đáp án chuẩn theo thứ tự entry của QuestionPersistenceMapper, đáp án học viên theo camelCase non-null của AnswerComparator.\n- Key không thuộc ba phép đổi tên/đường dẫn contract, kể cả key legacy trong metadata lồng, được giữ nguyên. Không có phép đổi snake_case toàn cây.\n- Content Essay/Recording/Rewrite không có questionId được giữ là text/null, kể cả văn bản có cú pháp JSON. Test trước đã bỏ sót raw text; test cuối bổ sung trường hợp này và kiểm HTTP thật qua collection.\n- Assertion không token trong Postman chỉ chứng minh response không cấp token; test service kiểm thêm không lookup/gọi JWT/tạo refresh session. API hiện không có endpoint đếm session để kiểm DB trực tiếp.\n\n## Findings CHECK 1 còn mở\n\nChưa có lượt CHECK 1 toàn bộ diff độc lập trong đợt này; không dùng bảng test để khẳng định không còn findings. Các lỗi đã quan sát khi chạy collection đã được xử lý: 103 request bug gốc PASS; lỗi Essay bổ sung đã sửa và toàn bộ 184 request PASS sau rebuild cuối.\n\nGiới hạn còn lại: full suite PASS được ghi trước sửa Essay; sau sửa đã chạy năm nhóm liên quan và Postman toàn collection. Chưa có số đo coverage, lint-format riêng hoặc nghiệm thu trên staging/Qase EAM-287 / Case 2855 / BE18-58. Link Trello còn cần bổ sung.\n\n## Ngoài phạm vi / Ghi chú cho task riêng\n\n- Không sửa các luồng forgot/reset password, refresh, admin tạo user hoặc PasswordResetStore.\n- Không sửa dữ liệu JSON trong DB, schema, migration/Flyway, SQL seed, entity, repository hoặc thuật toán chấm.\n- Không sửa FE, API Question, các endpoint submission khác, docs contract hoặc tracking YAML.\n- Không sửa collection/assertion để che lỗi; collection và environment giữ nguyên qua lượt sửa Essay.\n- Không tự stage, commit, push, mở PR, cập nhật Trello hoặc đóng issue trong lượt chuẩn bị mô tả này.\n\n## Kiểm tra API/UI trước khi hoàn tất review\n\n1. Bổ sung link Trello card BE-73, mở PR vào develop và bàn giao tester theo quy trình dự án.\n2. Tester chạy collection/environment trong `local-dev/be-73/` trên backend đúng source; kiểm đủ 184 request, đặc biệt 103 case lỗi cũ và Essay từng trả 500.\n3. Kiểm login email whitespace đầu/cuối trả 400 không token; email chuẩn vẫn đăng nhập được; thiếu credentials giữ đúng thông báo.\n4. Kiểm MC/SA GRADED bằng STUDENT sở hữu, TEACHER phụ trách và ADMIN; SUBMITTED vẫn ẩn correctAnswer, điểm/status và GET lặp ổn định.\n5. Kiểm UI dùng key camelCase và hiển thị nguyên văn Essay/Recording, metadata file/audio; reviewer đánh giá các giới hạn kiểm chứng ở trên trước khi approve.",
+    "comments": [],
+    "commits": [
+      {
+        "authoredDate": "2026-11-04T15:43:11Z",
+        "authors": [
+          {
+            "email": "159934378+doanthaison2706@users.noreply.github.com",
+            "id": "U_kgDOCYhnqg",
+            "login": "doanthaison2706",
+            "name": "doanthaison2706"
+          }
+        ],
+        "committedDate": "2026-11-04T15:43:11Z",
+        "messageBody": "…swer keys",
+        "messageHeadline": "fix(BE-73): reject login email whitespace and normalize submission an…",
+        "oid": "99047612705fec413fa540052a4a36eae839f112"
+      }
+    ],
+    "files": [
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/auth/application/service/AuthService.java",
+        "additions": 16,
+        "deletions": 3,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/submission/application/mapper/AnswerContentMapper.java",
+        "additions": 42,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/submission/application/mapper/QuestionCorrectAnswerMapper.java",
+        "additions": 62,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/submission/application/service/SubmissionService.java",
+        "additions": 11,
+        "deletions": 2,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/auth/application/service/AuthServiceTest.java",
+        "additions": 131,
+        "deletions": 12,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/auth/presentation/rest/AuthControllerMockMvcTest.java",
+        "additions": 118,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/submission/application/mapper/AnswerContentMapperTest.java",
+        "additions": 121,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/submission/application/mapper/QuestionCorrectAnswerMapperTest.java",
+        "additions": 145,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/submission/application/service/SubmissionServiceTest.java",
+        "additions": 129,
+        "deletions": 17,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/submission/presentation/rest/SubmissionControllerTest.java",
+        "additions": 4,
+        "deletions": 2,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/submission/presentation/rest/SubmissionModuleReadMockMvcTest.java",
+        "additions": 196,
+        "deletions": 0,
+        "changeType": "ADDED"
+      }
+    ],
+    "mergeCommit": {
+      "oid": "2205fb012d131718264010fbb92126f9b87638cb"
+    },
+    "mergedAt": "2026-11-05T07:00:03Z",
+    "number": 270,
+    "reviewDecision": "APPROVED",
+    "reviews": [
+      {
+        "id": "PRR_kwDOT6pd8s8AAAABV_6cZA",
+        "author": {
+          "login": "copilot-pull-request-reviewer"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "Copilot was unable to review this pull request because the user who requested the review has insufficient remaining quota. Try requesting a review at a lower effort level.",
+        "submittedAt": "2026-11-04T15:45:12Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "COMMENTED",
+        "commit": {
+          "oid": "99047612705fec413fa540052a4a36eae839f112"
+        }
+      },
+      {
+        "id": "PRR_kwDOT6pd8s8AAAABWJLrfA",
+        "author": {
+          "login": "hotung9108"
+        },
+        "authorAssociation": "OWNER",
+        "body": "",
+        "submittedAt": "2026-11-05T06:59:54Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "99047612705fec413fa540052a4a36eae839f112"
+        }
+      }
+    ],
+    "state": "MERGED",
+    "title": "fix(BE-73): reject login email whitespace and normalize submission answers",
+    "url": "https://github.com/hotung9108/EnglishHub/pull/270"
+  },
+  "287": {
+    "body": "## Summary of Changes\n- **Local Draft Cache for Teacher Grading (Issue #212)**:\n  - When teacher clicks \"Lưu bản nháp nhận xét\" (Save feedback draft), preserves score and feedback locally in `localStorage` (`eh_draft_grading_{submissionModuleId}`) and **does not call** `gradingService.submitGrade` to prevent premature state transition to `COMPLETED`.\n  - Resolves `BUG-QA32-GRADE` in `src/__tests__/known-bugs/TeacherGrade.known-bugs.test.tsx`.\n  - Automatically restores saved draft when loading incomplete module submissions.\n  - Clears local draft upon successful finalization and submission of grades.\n- **Score Precision & Validation Refinements (Issue #215)**:\n  - Allowed flexible score increments via `step=\"any\"` on score inputs in `TeacherSubmissionDetails.tsx`.\n  - Automatically normalizes decimal comma (`,`) to dot (`.`) for typed scores.\n\n## Related Links\n- Closes #212\n- Closes #215\n- Trello Card: https://trello.com/c/lI5FRt3U\n- Test Guide: `production_artifacts/fe_to_tester/FE_49_TEACHER_GRADING_DRAFT_AND_SCORE_PRECISION_TEST_GUIDE.md`\n\n## Checklist\n- [x] Code compiles without errors (Frontend Vite build passed)\n- [x] Unit tests passing (TeacherSubmissionDetails 128/128 tests passed, npm test 198/198 passed, known-bugs BUG-QA32-GRADE passed)\n- [x] Linting passed (ESLint 0 errors, 0 warnings)\n- [x] Tested locally and verified",
+    "comments": [],
+    "commits": [
+      {
+        "authoredDate": "2026-11-07T11:00:00Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-07T11:00:00Z",
+        "messageBody": "…core precision",
+        "messageHeadline": "feat(FE-49): implement teacher grading local draft cache and refine s…",
+        "oid": "bd212cf2acbcda6ef92016445c525ef88a3409d7"
+      }
+    ],
+    "files": [
+      {
+        "path": "frontend/src/__tests__/components/TeacherSubmissionDetails.test.tsx",
+        "additions": 46,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/TeacherSubmissionDetails.tsx",
+        "additions": 79,
+        "deletions": 6,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "production_artifacts/fe_to_tester/FE_49_TEACHER_GRADING_DRAFT_AND_SCORE_PRECISION_TEST_GUIDE.md",
+        "additions": 51,
+        "deletions": 0,
+        "changeType": "ADDED"
+      }
+    ],
+    "mergeCommit": {
+      "oid": "f10f766c8b37d4c365ef2f740f8ca09e7c733829"
+    },
+    "mergedAt": "2026-11-07T11:18:34Z",
+    "number": 287,
+    "reviewDecision": "APPROVED",
+    "reviews": [
+      {
+        "id": "PRR_kwDOT6pd8s8AAAABWmpN8A",
+        "author": {
+          "login": "hotung9108"
+        },
+        "authorAssociation": "OWNER",
+        "body": "",
+        "submittedAt": "2026-11-07T11:18:26Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "bd212cf2acbcda6ef92016445c525ef88a3409d7"
+        }
+      }
+    ],
+    "state": "MERGED",
+    "title": "feat(FE-49): implement teacher grading local draft cache and refine score precision",
+    "url": "https://github.com/hotung9108/EnglishHub/pull/287"
+  },
+  "301": {
+    "body": "## Mục tiêu\nKhai báo pypdf và python-docx để AI Service trích xuất được văn bản từ bài Writing dạng PDF/DOCX; xử lý rõ ràng các trường hợp tài liệu rỗng hoặc quá lớn.\n\n## Nguyên nhân gốc\nai-service/requirements.txt không khai báo pypdf và python-docx, Dockerfile chỉ cài từ file này. text_analyzer.py import lazy hai module trong extract_text_from_document, lỗi bị bọc thành ValueError rồi route /api/v1/analyze/writing đổi thành HTTP 400. Backend không retry 4xx, worker đổi grading PENDING sang FAILED.\nBằng chứng (image sạch englishhub-ai-service:be75-before): import pypdf và import docx đều báo ModuleNotFoundError; MOCK_MODE=false cho DOCX và PDF đều trả 400 \"No module named ...\". MOCK_MODE=true che lỗi (fallback mock 12 từ, ra 422).\n\n## Thay đổi chính\n- ai-service/requirements.txt: thêm pypdf>=4.0.0 và python-docx>=1.1.0 (giữ lazy import).\n- ai-service/app/api/v1/endpoints/writing.py: PDF/DOCX trích xuất ra text rỗng trả 400 BAD_REQUEST (trước là 422); thêm logger.warning tối thiểu ở nhánh lỗi parser (submissionModuleId, loại file, tên class nguyên nhân, không ghi URL/nội dung); giới hạn tài liệu 10 MiB ở _download_document, vượt trả 413 DOCUMENT_TOO_LARGE (thoát khỏi mock fallback).\n- ai-service/tests/test_writing_document.py, test_writing_download.py: test mới cho parser, text rỗng, biên 19/20 từ, 10 MiB, gzip, mock bật/tắt, lỗi storage và log.\n\n## Contract AI nội bộ\n- 400: PDF/DOCX trích xuất rỗng (message trung tính).\n- 422: có chữ nhưng dưới 20 từ (giữ nguyên).\n- 413 DOCUMENT_TOO_LARGE: tài liệu quá 10 MiB (chỉ áp cho tài liệu Writing qua documentUrl; Speaking không đổi).\n- 404/502: giữ nguyên.\n\n## Cách kiểm tra\n- pytest tests/ -q trong AI Service.\n- bash local-dev/be-75/verify-after.sh (build image latest, MinIO, presigned GET; chỉ chạy được trên máy có docker, thư mục local-dev không vào repo).\n\n## Minh chứng\n- Toàn bộ test AI Service: 178 pass; hai file test Writing: 110 pass.\n- Mốc tối thiểu (Python 3.11.18, pypdf==4.0.0, python-docx==1.1.0): 108 pass (trước khi thêm 2 case TB-01).\n- Image englishhub-ai-service:latest qua MinIO (mock mode, INTERNAL_SECRET trống): DOCX 36 từ, PDF 31 từ, 10 MiB + 1 byte trả 413, tài liệu trắng trả 400.\n\n## Rủi ro và lưu ý\n- Kiến trúc không đổi: backend gửi presigned GET documentUrl, AI Service tự GET.\n- Giới hạn 10 MiB tính trên bytes body sau giải nén mà HTTPX trả; HTTPX có thể giải nén tạm thời nhiều hơn 10 MiB trong một chunk nếu storage trả response nén; bytes ngoài body theo framing HTTP không vào buffer; Content-Length chỉ kiểm sớm khi không nén.\n- Mock bật: file hỏng/0 byte vẫn ra 422 (fallback mock), không phải 400.\n- DOCX chỉ có bảng bị parser bỏ qua nên trả 400; PDF không có text layer không OCR; PDF mã hóa chưa có xử lý riêng.\n- Backend cấp presigned PUT không ép dung lượng; policy MinIO/S3 chưa xác minh, nên giới hạn ở AI Service hiện là chốt chặn duy nhất.\n- FE: backend ai-analyze trả 202 và xử lý async nên FE không nhận trực tiếp 400/413; FE đang báo \"AI đã hoàn thành\" sau 3,5 giây mà không kiểm tra grading thành công (có sẵn).\n- Đề xuất cho PM, tách task: (1) mock không key khi MOCK_MODE=false vẫn trả điểm mock và backend lưu như thật; (2) parser PDF/DOCX chưa có giới hạn dữ liệu giải nén/độ phức tạp, chạy đồng bộ trong async route; (3) SSRF documentUrl và redirect, body redirect trung gian đọc hết trước khi kiểm response cuối; (4) log thư viện (pypdf ghi vài ký tự đầu khi header PDF sai) và str(e) đưa vào response 400; (5) httpx.InvalidURL ra 500; (6) timeout 30 giây không phải tổng thời gian; (7) bytes(document) nhân bản bộ nhớ, chưa đo peak RAM; (8) CI chưa có matrix mốc tối thiểu; (9) fail-fast khi thiếu dependency; (10) docs/OpenAPI chưa khai báo 400/413; (11) common-conventions.md nói AI chạy sau submit, còn code hiện tại là giáo viên trigger ai-analyze; (12) tag image MinIO trong compose dễ trôi phiên bản.",
+    "comments": [],
+    "commits": [
+      {
+        "authoredDate": "2026-11-08T05:21:06Z",
+        "authors": [
+          {
+            "email": "159934378+doanthaison2706@users.noreply.github.com",
+            "id": "U_kgDOCYhnqg",
+            "login": "doanthaison2706",
+            "name": "doanthaison2706"
+          }
+        ],
+        "committedDate": "2026-11-08T05:21:06Z",
+        "messageBody": "",
+        "messageHeadline": "fix(BE-75): add pypdf and python-docx, limit writing document size",
+        "oid": "9127243dad6ea7996e2402d9890cb7a26e71eedc"
+      }
+    ],
+    "files": [
+      {
+        "path": "ai-service/app/api/v1/endpoints/writing.py",
+        "additions": 57,
+        "deletions": 7,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "ai-service/requirements.txt",
+        "additions": 2,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "ai-service/tests/test_writing_document.py",
+        "additions": 673,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "ai-service/tests/test_writing_download.py",
+        "additions": 357,
+        "deletions": 0,
+        "changeType": "ADDED"
+      }
+    ],
+    "mergeCommit": {
+      "oid": "557a7c607421a24c5d3767070a5d268d32afd270"
+    },
+    "mergedAt": "2026-11-08T05:52:37Z",
+    "number": 301,
+    "reviewDecision": "APPROVED",
+    "reviews": [
+      {
+        "id": "PRR_kwDOT6pd8s8AAAABWrSEwQ",
+        "author": {
+          "login": "copilot-pull-request-reviewer"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "Copilot was unable to review this pull request because the user who requested the review has insufficient remaining quota. Try requesting a review at a lower effort level.",
+        "submittedAt": "2026-11-08T05:22:39Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "COMMENTED",
+        "commit": {
+          "oid": "9127243dad6ea7996e2402d9890cb7a26e71eedc"
+        }
+      },
+      {
+        "id": "PRR_kwDOT6pd8s8AAAABWrWaRQ",
+        "author": {
+          "login": "hotung9108"
+        },
+        "authorAssociation": "OWNER",
+        "body": "",
+        "submittedAt": "2026-11-08T05:51:51Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "9127243dad6ea7996e2402d9890cb7a26e71eedc"
+        }
+      }
+    ],
+    "state": "MERGED",
+    "title": "fix(BE-75): add pypdf and python-docx, limit writing document size",
+    "url": "https://github.com/hotung9108/EnglishHub/pull/301"
+  },
+  "325": {
+    "body": "## Summary of Changes (FE-88 - UC009)\n\n- Implement reusable `TransferStudentModal.tsx` supporting active destination class selection, search filter, and capacity checks.\n- Integrate Transfer student button in Admin `ClassDetails.tsx` roster table.\n- Handle automatic enrollment into new class and removal from old class with graceful error rollback.\n- Automated tests: Vitest coverage in `FrontendSprintFeatures.test.tsx`.\n\n## Trello Card\n- Card: `[FE-88] Bổ sung tính năng Điều chuyển học viên giữa các lớp cho Quản lý (Admin Class Transfer - UC009)`\n- Status: Verified and Done (Sprint 9)\n\n## Verification Checklist\n- [x] TypeScript build passes (`npm run build`)\n- [x] Unit tests pass 100%\n- [x] Zero emojis convention strictly followed",
+    "comments": [],
+    "commits": [
+      {
+        "authoredDate": "2026-11-14T01:14:02Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-14T01:14:02Z",
+        "messageBody": "",
+        "messageHeadline": "feat(FE-88): add student class transfer modal and integration for admin",
+        "oid": "8da76817c88b027181dc64233f79dd3193044393"
+      }
+    ],
+    "files": [
+      {
+        "path": "frontend/src/__tests__/components/TransferStudentModal.test.tsx",
+        "additions": 140,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "frontend/src/api/services/user.service.ts",
+        "additions": 1,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/components/classes/TransferStudentModal.tsx",
+        "additions": 285,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "frontend/src/pages/ClassDetails.tsx",
+        "additions": 36,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "production_artifacts/fe_to_tester/FE_SPRINT_9_ALL_FEATURES_HANDOFF.md",
+        "additions": 78,
+        "deletions": 0,
+        "changeType": "ADDED"
+      }
+    ],
+    "mergeCommit": {
+      "oid": "8c0e3d0223bedb510033ec207b04c9023895f68f"
+    },
+    "mergedAt": "2026-11-14T03:54:12Z",
+    "number": 325,
+    "reviewDecision": "APPROVED",
+    "reviews": [
+      {
+        "id": "PRR_kwDOT6pd8s8AAAABX7Cdvg",
+        "author": {
+          "login": "hotung9108"
+        },
+        "authorAssociation": "OWNER",
+        "body": "LGTM. Verified requirements, zero emojis, and all automated CI checks passing.",
+        "submittedAt": "2026-11-14T01:22:15Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "8da76817c88b027181dc64233f79dd3193044393"
+        }
+      }
+    ],
+    "state": "MERGED",
+    "title": "feat(FE-88): add student class transfer modal and integration for admin",
+    "url": "https://github.com/hotung9108/EnglishHub/pull/325"
+  },
+  "332": {
+    "body": "## 📌 Overview\nThis Pull Request implements the Pre-Submit Review Dashboard and Teacher Grade Adjustment Audit Reason Modal according to the project SRS `final_2` (UC020, UC021, UC030) and Activity Diagrams (AD20, AD21, AD30).\n\n### 🎯 Trello Tasks Linked\n- **[FE-96] (#547)**: `Xây dựng Màn hình Review Tổng Thể Tiến Trình & Module trước khi Nộp Bài Tập (UC020, UC021, AD20, AD21)`\n- **[FE-90] (#529)**: `Teacher Submission Details & Class Progress Grade Adjustment Audit Modal (UC030, AD30, UC31)`\n\n---\n\n## 🛠 Key Changes\n\n### 1. Pre-Submit Review Dashboard (UC020 / AD20 & UC021 / AD21)\n- **Review Dashboard**: Integrated on `StudentAssignmentOverview.tsx` when an active attempt exists, displaying per-module status badges (`Đã làm` / `Chưa nộp`), unanswered questions warning, and \"Sửa câu trả lời\" navigation button.\n- **Review Action on Exam Stepper**: Added \"Xem lại trước khi nộp\" button to all 4 skill pages (`Writing`, `Reading`, `Listening`, `Speaking`) and enabled navigation to completed steps on `ExamStepper.tsx`.\n- **Pre-Submit Confirmation Modal**: Integrated `ConfirmModal` before final packaging and submission to warn student that submission locks answers permanently.\n\n### 2. Teacher Grade Adjustment Audit Reason Modal (UC030 / AD30 / UC31)\n- **Audit Policy Enforcement**: Distinguishes between initial grading (`UC24` - saves directly) and modifying an already graded/completed submission (`UC030/UC31` - triggers mandatory `AdjustGradeAuditModal`).\n- **Validation**: Requires audit reason note >= 3 characters. Disables confirmation button if empty or whitespace.\n- **Backend Audit Trail**: Transmits `note` via `PUT /api/v1/gradings/{id}` to record entries in backend `grading_change_logs`.\n- **Class Progress Gradebook**: Validates Vietnamese decimal comma inputs and audit reason policy.\n\n---\n\n## 🧪 Quality Gates & Verification\n- **API Unit Tests**: 213/213 PASS 100% (`npm test -- --run`)\n- **Student Dashboard Component Tests**: 8/8 PASS 100% (`StudentAssignmentOverview.test.tsx`)\n- **Teacher Grading Component Tests**: 146/146 PASS 100% (`TeacherSubmissionDetails.test.tsx`)\n- **Strict UI Typechecks**: 0 errors (`npm run test:ui:types`)\n- **Production Build**: 0 errors (`npm run build`, 2236 modules transformed)\n- **Cross-Checked Verification Report**: `production_artifacts/test_reports/QA-UC020-UC021-UC030-VERIFICATION.md`\n\nSigned-off-by: Maloque18705 <maloque852@gmail.com>\n",
+    "comments": [],
+    "commits": [
+      {
+        "authoredDate": "2026-11-15T10:08:37Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-15T10:12:40Z",
+        "messageBody": "…adjustment audit modal\n\n- UC020 & AD20: Add pre-submit review dashboard on student overview with module status badges, unanswered questions warning, and 'Sua cau tra loi' navigation\n- UC021 & AD21: Add ConfirmModal before final submission with immutable lock and redirection to submission result\n- UC030 & AD30 & UC31: Enforce mandatory audit reason note (>= 3 chars) when teachers adjust scores on completed/graded submissions, syncing note to backend grading_change_logs\n- Add unit test suite in StudentAssignmentOverview.test.tsx (8 tests) and expand TeacherSubmissionDetails.test.tsx (146 tests passing)\n- Link Trello cards: [FE-96] (#547), [FE-90] (#529)",
+        "messageHeadline": "feat(FE-96): implement pre-submit review dashboard and teacher grade …",
+        "oid": "24a466e9e241d93ff5aa1450a940bc66117bd84e"
+      },
+      {
+        "authoredDate": "2026-11-15T10:25:41Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-15T10:25:41Z",
+        "messageBody": "…satisfy strict test tsconfig",
+        "messageHeadline": "test(FE-96): fix mock types in StudentAssignmentOverview.test.tsx to …",
+        "oid": "da4ca93af38858631f6ddcbd59ef0ec05efdfc08"
+      },
+      {
+        "authoredDate": "2026-11-15T10:38:47Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-15T10:38:47Z",
+        "messageBody": "…acherSubmissionDetails",
+        "messageHeadline": "test(FE-96): improve branch coverage for grade adjustment modal in Te…",
+        "oid": "727f85f811b122bfc44a1ca1c00c8e1c455bb32e"
+      }
+    ],
+    "files": [
+      {
+        "path": "frontend/src/__tests__/components/StudentAssignmentOverview.test.tsx",
+        "additions": 220,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "frontend/src/__tests__/components/TeacherSubmissionDetails.test.tsx",
+        "additions": 146,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/api/__tests__/exam-stepper-navigation.test.ts",
+        "additions": 50,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/api/services/question.service.ts",
+        "additions": 5,
+        "deletions": 6,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/components/assignments/ExamStepper.tsx",
+        "additions": 6,
+        "deletions": 3,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/StudentAssignmentListening.tsx",
+        "additions": 12,
+        "deletions": 2,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/StudentAssignmentOverview.tsx",
+        "additions": 169,
+        "deletions": 24,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/StudentAssignmentReading.tsx",
+        "additions": 12,
+        "deletions": 2,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/StudentAssignmentSpeaking.tsx",
+        "additions": 27,
+        "deletions": 15,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/StudentAssignmentWriting.tsx",
+        "additions": 21,
+        "deletions": 10,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/StudentSubmissionResult.tsx",
+        "additions": 6,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/TeacherClassProgress.tsx",
+        "additions": 3,
+        "deletions": 3,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/TeacherSubmissionDetails.tsx",
+        "additions": 214,
+        "deletions": 51,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "production_artifacts/fe_to_tester/FE_SPRINT_10_MALOQUE_HANDOFF_TEST_GUIDE.md",
+        "additions": 68,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "production_artifacts/pm_to_dev/PM_TRELLO_REPORT_SPRINT_RECONCILIATION.md",
+        "additions": 54,
+        "deletions": 0,
+        "changeType": "ADDED"
+      }
+    ],
+    "mergeCommit": {
+      "oid": "a5be34a45be1985078471715c1817d41945f0c5a"
+    },
+    "mergedAt": "2026-11-15T10:45:38Z",
+    "number": 332,
+    "reviewDecision": "APPROVED",
+    "reviews": [
+      {
+        "id": "PRR_kwDOT6pd8s8AAAABYEgNpQ",
+        "author": {
+          "login": "hotung9108"
+        },
+        "authorAssociation": "OWNER",
+        "body": "",
+        "submittedAt": "2026-11-15T10:45:32Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "727f85f811b122bfc44a1ca1c00c8e1c455bb32e"
+        }
+      }
+    ],
+    "state": "MERGED",
+    "title": "feat(FE-96): implement pre-submit review dashboard and teacher grade adjustment audit modal",
+    "url": "https://github.com/hotung9108/EnglishHub/pull/332"
+  },
+  "380": {
+    "body": "Fixes details in #346 #347 ",
+    "comments": [],
+    "commits": [
+      {
+        "authoredDate": "2026-11-17T00:39:17Z",
+        "authors": [
+          {
+            "email": "tuan.phamminh9936@gmail.com",
+            "id": "U_kgDODTtpTA",
+            "login": "tuanpham21105",
+            "name": "tuanpham21105"
+          }
+        ],
+        "committedDate": "2026-11-17T00:39:17Z",
+        "messageBody": "…T list",
+        "messageHeadline": "fĩx(BE-86): fix issue 346 - TEACHER dont have authority to get STUDEN…",
+        "oid": "9f8e80bae6eb1d038a1a10cbcb3ce93bd1cd2999"
+      },
+      {
+        "authoredDate": "2026-11-17T01:29:16Z",
+        "authors": [
+          {
+            "email": "tuan.phamminh9936@gmail.com",
+            "id": "U_kgDODTtpTA",
+            "login": "tuanpham21105",
+            "name": "tuanpham21105"
+          }
+        ],
+        "committedDate": "2026-11-17T01:29:16Z",
+        "messageBody": "",
+        "messageHeadline": "fix(BE-86): fix issue 347 - make get STUDENT list paginable",
+        "oid": "642f6c7c8c8e206cb97e3befdd1df53da77a3a7f"
+      }
+    ],
+    "files": [
+      {
+        "path": "backend/src/main/java/com/english_hub/core/infrastructure/security/ApiRoutePolicy.java",
+        "additions": 4,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/classroom/application/service/ClassService.java",
+        "additions": 16,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/classroom/domain/model/ClassCandidatePage.java",
+        "additions": 27,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/classroom/domain/model/ClassCandidateStudent.java",
+        "additions": 10,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/classroom/domain/repository/ClassMemberRepository.java",
+        "additions": 8,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/classroom/infrastructure/adapter/ClassMemberJpaAdapter.java",
+        "additions": 29,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/classroom/infrastructure/persistence/repository/ClassMemberJpaRepository.java",
+        "additions": 48,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/classroom/presentation/rest/ClassController.java",
+        "additions": 18,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/classroom/presentation/rest/dto/ClassCandidateListResponse.java",
+        "additions": 29,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/classroom/presentation/rest/dto/ClassCandidateResponse.java",
+        "additions": 20,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/classroom/integration/ClassApiIntegrationTest.java",
+        "additions": 62,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/classroom/presentation/rest/ClassControllerTest.java",
+        "additions": 26,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/api/__tests__/hooks-and-services.test.ts",
+        "additions": 39,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/api/services/class.service.ts",
+        "additions": 51,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/components/classes/SelectExistingStudentsModal.tsx",
+        "additions": 107,
+        "deletions": 11,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/vite.config.ts",
+        "additions": 15,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      }
+    ],
+    "mergeCommit": {
+      "oid": "ccddd8b05479c1af9f8168b7061b0010ea679172"
+    },
+    "mergedAt": "2026-11-17T16:37:38Z",
+    "number": 380,
+    "reviewDecision": "APPROVED",
+    "reviews": [
+      {
+        "id": "PRR_kwDOT6pd8s8AAAABYjQQNA",
+        "author": {
+          "login": "hotung9108"
+        },
+        "authorAssociation": "OWNER",
+        "body": "LGTM! Đã kiểm tra phân quyền và phân trang ứng viên học viên vào lớp.",
+        "submittedAt": "2026-11-17T16:37:02Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "642f6c7c8c8e206cb97e3befdd1df53da77a3a7f"
+        }
+      }
+    ],
+    "state": "MERGED",
+    "title": "fix(BE-86): fix issues 346, 347",
+    "url": "https://github.com/hotung9108/EnglishHub/pull/380"
+  },
+  "381": {
+    "body": "## Mô tả\nSửa lỗi cho phép gán giáo viên có tài khoản `LOCKED` làm giáo viên phụ trách lớp học khi tạo hoặc cập nhật lớp (UC008).\n\n`ClassJpaAdapter.teacherExists` trước đây chỉ kiểm tra bảng `teacher_profiles` mà không đọc `users.status`, nên `POST /classes` và `PUT /classes/{id}` vẫn thành công với `teacherId` của giáo viên bị khóa (lớp bị lưu thật xuống DB).\n\nRefs #342, #339\n\n## Thay đổi\n- `ClassJpaAdapter.teacherExists`: kiểm tra thêm user chưa xóa mềm và trạng thái tài khoản. Dùng method repository sẵn có, tối đa 2 query mỗi lần gọi, không migration, không raw SQL.\n- Test: `ClassJpaAdapterTest` (mới), bổ sung `ClassServiceTest`, `ClassApiIntegrationTest`, và `ClassTestMessages` (hằng số message dùng chung cho test).\n- Docs: bổ sung mã trạng thái cho POST/PUT `/classes` ở `api_overview_v3.md` và `EnglishHub_API_docs_eng.md`.\n\n## Hành vi sau khi sửa\n| Trạng thái giáo viên được gán | Kết quả |\n|---|---|\n| Không có `teacher_profile` | 404 (như cũ) |\n| Tài khoản đã xóa mềm | 404 |\n| `LOCKED` (kể cả gửi lại đúng ID giáo viên hiện tại) | 400, `{\"error\": \"Không thể gán giáo viên đang bị khóa tài khoản vào lớp học.\"}`, lớp giữ nguyên |\n| `ACTIVE` | Tạo/cập nhật bình thường |\n\nCập nhật lớp không gửi `teacherId` không bị ảnh hưởng, kể cả khi giáo viên hiện tại đã bị khóa sau khi được gán.\n\n## Kiểm thử\n- Tái hiện lỗi trước khi sửa bằng Postman (local): các case LOCKED và giáo viên xóa mềm trả 201/200 thay vì 400/404, lớp bị ghi dở.\n- Sau khi sửa: `ClassJpaAdapterTest` 4/4, `ClassServiceTest` 106/106, `ClassControllerTest` 10/10, `ClassApiIntegrationTest` 84/84 (PostgreSQL local).\n- Kiểm tra test không rỗng: hoàn tác `ClassJpaAdapter` về bản cũ thì đúng 5 test tích hợp mới fail, các test hồi quy khác vẫn pass.\n- `./gradlew build` toàn suite thành công trước commit cuối (commit cuối chỉ đổi literal trong test, bốn suite trên đã chạy lại sau đó).\n\n## Lưu ý cho reviewer\n- Giáo viên đã xóa mềm trả 404 là phần mở rộng thêm so với AC của task (đã chốt khi đọc code).\n- `ApiException` được ném trực tiếp trong adapter (tầng infrastructure) đúng như task yêu cầu; có coupling tầng cần ghi nhận.\n- Giới hạn đã biết, ngoài phạm vi: (1) race giữa lúc kiểm tra trạng thái và lúc lưu lớp nếu tài khoản bị khóa đồng thời; (2) `ClassMockDataSeeder` (profile `seed`) lưu lớp trực tiếp, không qua `teacherExists`; (3) `TeacherPicker` phía FE vẫn liệt kê giáo viên LOCKED, server từ chối với 400 khi lưu.\n- Không có username lookup trong luồng tạo/cập nhật lớp; API lớp dùng `teacherId` số, `users.email` có ràng buộc unique.",
+    "comments": [],
+    "commits": [
+      {
+        "authoredDate": "2026-11-17T12:29:54Z",
+        "authors": [
+          {
+            "email": "159934378+doanthaison2706@users.noreply.github.com",
+            "id": "U_kgDOCYhnqg",
+            "login": "doanthaison2706",
+            "name": "doanthaison2706"
+          }
+        ],
+        "committedDate": "2026-11-17T12:29:54Z",
+        "messageBody": "",
+        "messageHeadline": "fix(BE-83): block assigning locked teacher to class",
+        "oid": "54551ea9eeef8f52643667163939b907039e4f95"
+      }
+    ],
+    "files": [
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/classroom/infrastructure/adapter/ClassJpaAdapter.java",
+        "additions": 20,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/classroom/ClassTestMessages.java",
+        "additions": 10,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/classroom/application/service/ClassServiceTest.java",
+        "additions": 64,
+        "deletions": 8,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/classroom/infrastructure/adapter/ClassJpaAdapterTest.java",
+        "additions": 112,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/classroom/integration/ClassApiIntegrationTest.java",
+        "additions": 207,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "docs/api/EnglishHub_API_docs_eng.md",
+        "additions": 16,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "docs/api/api_overview_v3.md",
+        "additions": 2,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      }
+    ],
+    "mergeCommit": {
+      "oid": "be98f39e4238d9c0770ca051f474a2aba6e72da2"
+    },
+    "mergedAt": "2026-11-17T16:36:36Z",
+    "number": 381,
+    "reviewDecision": "APPROVED",
+    "reviews": [
+      {
+        "id": "PRR_kwDOT6pd8s8AAAABYfUmKA",
+        "author": {
+          "login": "copilot-pull-request-reviewer"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "Copilot was unable to review this pull request because the user who requested the review has insufficient remaining quota. Try requesting a review at a lower effort level.",
+        "submittedAt": "2026-11-17T12:32:09Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "COMMENTED",
+        "commit": {
+          "oid": "54551ea9eeef8f52643667163939b907039e4f95"
+        }
+      },
+      {
+        "id": "PRR_kwDOT6pd8s8AAAABYjPGDw",
+        "author": {
+          "login": "hotung9108"
+        },
+        "authorAssociation": "OWNER",
+        "body": "LGTM! Đã kiểm tra logic chặn gán giáo viên LOCKED và bộ test đi kèm đầy đủ.",
+        "submittedAt": "2026-11-17T16:35:54Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "54551ea9eeef8f52643667163939b907039e4f95"
+        }
+      }
+    ],
+    "state": "MERGED",
+    "title": "fix(BE-83): block assigning locked teacher to class",
+    "url": "https://github.com/hotung9108/EnglishHub/pull/381"
+  },
+  "387": {
+    "body": "## Summary of Changes\n- **Isolate Individual Module Submissions**: Decoupled individual module submissions (Listening, Reading, Writing, Speaking) from whole-assignment finalization. Submitting a module saves student progress and returns to the Assignment Overview with `IN_PROGRESS` status preserved instead of prematurely closing the attempt.\n- **Review & Edit Mode for In-Progress Modules**: \n  - Allows students to review submitted modules before final assignment turn-in.\n  - Added audio preview for previous Speaking recordings/uploads with support for re-recording or uploading a new audio file.\n  - Retained previous answers/files in Writing, Reading, and Listening modules with edit capabilities.\n- **Final Submission Confirmation Modal**: Introduced an explicit confirmation dialog on the Assignment Overview page before finalizing the entire attempt, preventing accidental turn-ins.\n- **Backend & CI Alignment**:\n  - Updated backend unit and integration tests (`SubmissionServiceTest`, `SubmissionApiIntegrationTest`) to support module detail retrieval and re-submissions while the parent submission is `IN_PROGRESS`.\n  - Resolved ESLint rules (`react-hooks/purity`, unused imports) and TypeScript test types; all 4 GitHub Actions CI checks are 100% passing.\n\n## Related Links\n- **Task ID**: `FE-97`\n- **Target Branch**: `develop`\n- **Author**: Maloque18705 (@Maloque18705)\n\n## Checklist\n- [x] Code compiles without errors (`npm run build`, `gradlew compileTestJava`)\n- [x] Unit & Integration tests passing (215/215 Frontend, 166/166 Backend)\n- [x] Linting passed (0 errors, 0 warnings)\n- [x] CI Quality Gates passed 100% (Validate PR, TruffleHog, Frontend, Backend)",
+    "comments": [],
+    "commits": [
+      {
+        "authoredDate": "2026-11-18T03:00:50Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-18T03:00:50Z",
+        "messageBody": "…ion (refs #355, #371)",
+        "messageHeadline": "fix(FE-97): isolate module submission from whole assignment finalizat…",
+        "oid": "993f8631def8b912406001464e86123a28ca142c"
+      },
+      {
+        "authoredDate": "2026-11-18T11:06:59Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-18T11:06:59Z",
+        "messageBody": "",
+        "messageHeadline": "fix(FE-97): restore confirm modal message and title in overview",
+        "oid": "30f92fdc339c267d6454d8522cac62676fe21d5f"
+      },
+      {
+        "authoredDate": "2026-11-18T11:59:38Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-18T11:59:38Z",
+        "messageBody": "…sion flow",
+        "messageHeadline": "fix(FE-97): restore quiz submit contract and preserve isolated submis…",
+        "oid": "8b74081e56000cd83f4a425d6138fec0cb4f61a8"
+      },
+      {
+        "authoredDate": "2026-11-18T12:12:34Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-18T12:12:34Z",
+        "messageBody": "",
+        "messageHeadline": "fix(FE-97): restore module submission completion and navigation",
+        "oid": "e135a5c6c6d3ed18b58a8c08b5ccf76385f0a319"
+      },
+      {
+        "authoredDate": "2026-11-19T17:45:11Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-19T17:45:11Z",
+        "messageBody": "…review (refs #355, #371)\n\n- Backend: allow module answers update & upload/download URLs while parent submission is IN_PROGRESS\n- Frontend: unlock review mode across Reading, Listening, Writing, and Speaking\n- Frontend Speaking: integrate dedicated previous recording audio player and safe navigation\n- Unit tests: Vitest component tests and Gradle integration tests updated and passing",
+        "messageHeadline": "fix(FE-97): enable module editing in review mode and speaking audio p…",
+        "oid": "fa1e42b60ef0b93f029f059846390e4363aa1970"
+      },
+      {
+        "authoredDate": "2026-11-20T01:01:54Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T01:01:54Z",
+        "messageBody": "…ntegration tests (refs #387)\n\n- Frontend: remove unused imports, add missing isReviewMode hook dependencies, fix impure Date.now render\n- Backend: update SubmissionServiceTest and SubmissionApiIntegrationTest to allow submitted module read and resubmission while parent submission is in progress",
+        "messageHeadline": "fix(FE-97): fix frontend eslint errors and align backend submission i…",
+        "oid": "79d86f16cc9e5fd186dd7cfbcf0cc0d461649f5f"
+      },
+      {
+        "authoredDate": "2026-11-20T01:07:03Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T01:07:03Z",
+        "messageBody": "…387)\n\n- Use import.meta.env for test mode check in StudentAssignmentListening and StudentAssignmentReading\n- Fix numericAssignmentId reference in StudentAssignmentOverview cleanup",
+        "messageHeadline": "fix(FE-97): fix client build errors and reference in overview (refs #…",
+        "oid": "c5d89b5a3df0d84fa69389686a539e8c511a4392"
+      },
+      {
+        "authoredDate": "2026-11-20T01:10:46Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T01:10:46Z",
+        "messageBody": "…387)\n\n- Fix unused React import error in test:ui:types check",
+        "messageHeadline": "fix(FE-97): remove unused React import in SpeakingReview test (refs #…",
+        "oid": "248a4ce9ad538fbe04f1347571d629a8755de2f2"
+      }
+    ],
+    "files": [
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/submission/application/service/SubmissionService.java",
+        "additions": 1,
+        "deletions": 11,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/submission/infrastructure/adapter/AnswerJpaAdapter.java",
+        "additions": 4,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/submission/infrastructure/persistence/repository/SpringDataAnswerRepository.java",
+        "additions": 2,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/submission/application/service/SubmissionServiceTest.java",
+        "additions": 36,
+        "deletions": 19,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/submission/integration/SubmissionApiIntegrationTest.java",
+        "additions": 7,
+        "deletions": 6,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/submission/integration/SubmissionUploadUrlApiIntegrationTest.java",
+        "additions": 34,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/__tests__/components/StudentAssignmentSpeakingReview.test.tsx",
+        "additions": 168,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "frontend/src/__tests__/components/StudentAssignmentWriting.test.tsx",
+        "additions": 19,
+        "deletions": 20,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/__tests__/components/useStudentQuizSubmit.test.tsx",
+        "additions": 9,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/components/layout/MainLayout.tsx",
+        "additions": 4,
+        "deletions": 2,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/hooks/useStudentQuizSubmit.ts",
+        "additions": 11,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/locales/student.ts",
+        "additions": 4,
+        "deletions": 4,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/StudentAssignmentListening.tsx",
+        "additions": 70,
+        "deletions": 49,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/StudentAssignmentOverview.tsx",
+        "additions": 53,
+        "deletions": 13,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/StudentAssignmentReading.tsx",
+        "additions": 68,
+        "deletions": 39,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/StudentAssignmentSpeaking.tsx",
+        "additions": 328,
+        "deletions": 120,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/StudentAssignmentWriting.tsx",
+        "additions": 77,
+        "deletions": 70,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/styles/layout.css",
+        "additions": 9,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/styles/student-exam.css",
+        "additions": 193,
+        "deletions": 107,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/styles/student-speaking.css",
+        "additions": 184,
+        "deletions": 52,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/styles/student-writing.css",
+        "additions": 6,
+        "deletions": 4,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/utils/examStepper.utils.ts",
+        "additions": 7,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      }
+    ],
+    "mergeCommit": {
+      "oid": "11a0b37c833ce6874f42f9f369be30bea5d546dc"
+    },
+    "mergedAt": "2026-11-20T01:29:33Z",
+    "number": 387,
+    "reviewDecision": "APPROVED",
+    "reviews": [
+      {
+        "id": "PRR_kwDOT6pd8s8AAAABZM2spQ",
+        "author": {
+          "login": "hotung9108"
+        },
+        "authorAssociation": "OWNER",
+        "body": "",
+        "submittedAt": "2026-11-20T01:29:22Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "248a4ce9ad538fbe04f1347571d629a8755de2f2"
+        }
+      }
+    ],
+    "state": "MERGED",
+    "title": "fix(FE-97): isolate module submission from whole assignment finalization (refs #355, #371)",
+    "url": "https://github.com/hotung9108/EnglishHub/pull/387"
+  },
+  "389": {
+    "body": "## Summary\nPull Request này hoàn thiện việc kiểm tra ràng buộc độ dài tối thiểu 20 từ cho bài thi Writing (UC025, Issue #361), chặn tệp đính kèm rỗng dung lượng 0 byte (BUG-19, Issue #354), tinh chỉnh giao diện đếm từ chống tràn layout, và chuẩn hóa hệ thống Toast thông báo nổi ở góc phải màn hình cho toàn bộ các bài thi học sinh (Reading, Listening, Speaking, Writing) cũng như trình soạn thảo bài tập của giáo viên.\n\n## Linked Issues & Trello Cards\n- Trello Card: [[FE-102] Kiểm tra độ dài bài viết Writing tối thiểu 20 từ cả text và file](https://trello.com/c/NUwfwIzi)\n- Closes #361\n- Closes #354\n\n## Type of Change\n- [x] `feat`: Tính năng mới\n- [x] `fix`: Sửa lỗi\n- [ ] `ci`: Cấu hình CI/CD, DevOps\n- [ ] `docs`: Cập nhật tài liệu\n- [x] `refactor`: Tái cấu trúc mã nguồn (không đổi logic nghiệp vụ)\n- [x] `test`: Bổ sung hoặc chỉnh sửa unit test\n\n## Detailed Changes\n\n### 1. Kiểm tra độ dài tối thiểu 20 từ cho Writing (Issue #361, UC025)\n- Ngăn chặn học sinh nộp bài viết ngắn dưới 20 từ khi chỉ nhập text.\n- Hiển thị Toast cảnh báo nổi góc trên bên phải: *\"Bài viết chưa đạt độ dài tối thiểu (X/20 từ). Vui lòng viết ít nhất 20 từ trước khi nộp.\"*\n- Cho phép trường hợp nộp kèm tệp đính kèm hợp lệ (Word/PDF) không bị chặn cứng bởi quy tắc 20 từ của phần văn bản.\n\n### 2. Chặn tệp đính kèm rỗng & tệp không hợp lệ (Issue #354, BUG-19)\n- Chặn hoàn toàn việc tải lên các tệp rỗng 0 bytes (`file.size === 0`).\n- Xác thực định dạng tệp (`.pdf`, `.docx`, `.doc`) và kích thước tối đa (20MB), hiển thị Toast thông báo lỗi trực quan.\n\n### 3. Tinh chỉnh giao diện đếm từ (Word Counter Badge)\n- Tách huy hiệu đếm từ thành nhóm `.writing-word-counter-group` với các pill độc lập (`.writing-word-pill`, `.writing-min-pill`).\n- Khắc phục hoàn toàn hiện tượng vỡ layout hoặc tràn ra ngoài khối chứa trên mọi độ phân giải.\n- Bổ sung tooltip giải thích: *\"Quy định hệ thống: Tối thiểu 20 từ để AI có thể chấm điểm\"*.\n\n### 4. Chuẩn hóa hệ thống Toast thông báo góc phải màn hình\n- **Cơ chế xếp chồng (Stacking)**: Thông báo mới nhất luôn nổi lên trên cùng, đẩy các thông báo cũ xuống dưới và tự động mờ dần/biến mất theo thời gian (`[newItem, ...prev.slice(0, 4)]`).\n- **Loại bỏ nút 'Thử lại' dư thừa**: Loại bỏ nút retry không cần thiết trên Toast cảnh báo/thất bại, thay thế bằng nút đóng 'X' tiêu chuẩn.\n- **Thay thế triệt để inline alert & browser `alert()`**:\n  - `StudentAssignmentReading`: Chuyển cảnh báo chưa chọn đáp án sang Toast.\n  - `StudentAssignmentListening`: Chuyển cảnh báo bài nghe chưa làm sang Toast.\n  - `StudentAssignmentSpeaking`: Chuyển cảnh báo thiếu file ghi âm/audio sang Toast.\n  - `SkillWritingEditor`: Thay thế `window.alert()` sang `toastError()`.\n- **Khắc phục trùng lặp Toast**: Loại bỏ Toast trùng lặp trong `TeacherCreateAssignment.tsx` đảm bảo toàn bộ unit test đạt 100%.\n\n## Definition of Done (DoD) Checklist\n- [x] Mã nguồn tuân thủ Coding Conventions của dự án\n- [x] Đã chạy tự kiểm tra `/doctor` đạt 100% Quality Gates (TypeScript 0 errors, ESLint 0 errors, Vite build PASS)\n- [x] Mã nguồn biên dịch thành công, không phát sinh lỗi hoặc cảnh báo linter mới\n- [x] Unit tests được bổ sung đầy đủ và pass toàn bộ (Coverage > 80%, 47/47 tests Writing pass, 23/23 tests Teacher Assignment pass)\n- [x] Đã cập nhật tài liệu kiểm thử cho Tester trong `production_artifacts/fe_to_tester/`\n\n## Author\n- Maloque18705 (@Maloque18705 - maloque852@gmail.com)\n",
+    "comments": [],
+    "commits": [
+      {
+        "authoredDate": "2026-11-18T03:32:21Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-18T03:32:21Z",
+        "messageBody": "…ock empty file uploads (refs #361, #354)",
+        "messageHeadline": "feat(FE-102): validate minimum 20 words for writing submission and bl…",
+        "oid": "4f9458aa5e9a7a0a0123662504fde66ada3f0c88"
+      },
+      {
+        "authoredDate": "2026-11-20T06:48:52Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T06:48:52Z",
+        "messageBody": "…ct (refs #361, #354)",
+        "messageHeadline": "fix(FE-102): merge develop and resolve writing submission test confli…",
+        "oid": "3d71e7826c9ac531a8421574d70dd997ece27a4a"
+      },
+      {
+        "authoredDate": "2026-11-20T07:41:36Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T07:41:36Z",
+        "messageBody": "…s and refine word counter (refs #361, #354)",
+        "messageHeadline": "feat(FE-102): standardize exam validations to top-right stacked toast…",
+        "oid": "fdb558a63c6d5eba91c393e43437e85ad726bda0"
+      },
+      {
+        "authoredDate": "2026-11-20T07:52:06Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T07:52:06Z",
+        "messageBody": "…ssignment",
+        "messageHeadline": "fix(FE-102): eliminate duplicate toast notification in TeacherCreateA…",
+        "oid": "860f7bfd86a7487236baed650b3e371378588fa7"
+      }
+    ],
+    "files": [
+      {
+        "path": "frontend/src/__tests__/components/StudentAssignmentWriting.test.tsx",
+        "additions": 24,
+        "deletions": 7,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/__tests__/components/renderPage.tsx",
+        "additions": 14,
+        "deletions": 11,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/components/assignments/editor/SkillWritingEditor.tsx",
+        "additions": 3,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/components/common/ToastContext.tsx",
+        "additions": 14,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/StudentAssignmentListening.tsx",
+        "additions": 4,
+        "deletions": 2,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/StudentAssignmentReading.tsx",
+        "additions": 4,
+        "deletions": 2,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/StudentAssignmentSpeaking.tsx",
+        "additions": 16,
+        "deletions": 19,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/StudentAssignmentWriting.tsx",
+        "additions": 44,
+        "deletions": 30,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/TeacherCreateAssignment.tsx",
+        "additions": 0,
+        "deletions": 5,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/styles/student-writing.css",
+        "additions": 88,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      }
+    ],
+    "mergeCommit": {
+      "oid": "c959bdc9bfefd08823098d90227f073c2acbbd2e"
+    },
+    "mergedAt": "2026-11-20T08:03:10Z",
+    "number": 389,
+    "reviewDecision": "APPROVED",
+    "reviews": [
+      {
+        "id": "PRR_kwDOT6pd8s8AAAABZP4csQ",
+        "author": {
+          "login": "hotung9108"
+        },
+        "authorAssociation": "OWNER",
+        "body": "",
+        "submittedAt": "2026-11-20T08:03:04Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "860f7bfd86a7487236baed650b3e371378588fa7"
+        }
+      }
+    ],
+    "state": "MERGED",
+    "title": "feat(FE-102): validate minimum 20 words for writing submission and block empty file uploads (refs #361, #354)",
+    "url": "https://github.com/hotung9108/EnglishHub/pull/389"
+  },
+  "390": {
+    "body": "## Summary of Changes\n- **Teacher Assignment Studio Aesthetics & Minimalism Overhaul**:\n  - **Refined Assignment Schedule Sidebar (`TeacherCreateAssignment.tsx`, `TeacherEditAssignment.tsx`, `teacher-assignment-edit.css`)**:\n    - Eliminated cluttered icon stacking (`Clock`, `RotateCcw`) on sub-labels.\n    - Designed unified `.tae-schedule-input` for `datetime-local` inputs with elegant borders, soft hover/focus tinting, and spacious padding.\n    - Replaced the raw number input for max submissions with a modern Stepper control `[-] X lần [+]` (`.tae-stepper-control`), eliminating ugly browser spinbuttons and enforcing min 1 / max 10.\n  - **Module Header Breathing Room**:\n    - Increased spacing in `.tae-active-mod-meta-card` to `gap-4 sm:gap-6` between the `Phần X` badge and custom title input.\n    - Enhanced `tae-meta-tag` styling with a polished pill (`#ecfdf5` background, `#a7f3d0` border, `#164E3E` text).\n  - **Audio Dropzone Modernization (`SkillListeningEditor.tsx`)**:\n    - Replaced raw text emoji `🎧` with an SVG `UploadCloud` icon enclosed in an elegant soft circular container (`w-14 h-14 rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 text-primary border border-emerald-100`).\n    - Elevated dropzone typography and smooth hover/active scaling states.\n  - **Four Skills Minimalism**:\n    - Reading: Removed redundant subtitle and auto-distribution banner, converted default statement text to empty with clean placeholder, right-aligned question insert bar.\n    - Listening: Removed redundant explanatory descriptions, cleaned up prompt defaults and question builder.\n    - Writing: Cleaned up prompt label to \"Chủ đề bài viết\", streamlined IELTS Task 1 diagram card, and redesigned word count into an inline control.\n    - Speaking: Streamlined topic prompt and AI grading instructions.\n- **Prevent Question Option Loss in Reading & Listening Editors**:\n  - Atomic `handleUpdateQuestionMultiple` updating both `options` and `correctAnswer` in a single state transition in `SkillReadingEditor.tsx` and `SkillListeningEditor.tsx`.\n- **Controlled Polling for Real-Time AI Grading**:\n  - Configured 3500ms completion timer and automated state refresh in `TeacherSubmissionDetails.tsx`.\n- **Quality Gates**:\n  - 100% pass across TypeScript test types (`tsc`), ESLint, Vitest suites (`SkillEditorOptionSync.test.tsx`), and Vite production build.\n\n## Related Links\n- **Task ID**: `FE-103` (Refs #370, #379)\n- **Target Branch**: `develop`\n- **Author**: Maloque18705 (@Maloque18705)\n\n## Checklist\n- [x] Code compiles and builds without errors (`npm run build`)\n- [x] Unit tests passing (`npm test -- SkillEditorOptionSync.test.tsx`)\n- [x] Linting passed (0 errors, 0 warnings)\n- [x] TypeScript test types passed (`npm run test:ui:types`)\n- [x] Merged cleanly with latest `develop`",
+    "comments": [],
+    "commits": [
+      {
+        "authoredDate": "2026-11-18T03:17:28Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-18T03:17:28Z",
+        "messageBody": "…polling for AI grading (refs #370, #379)",
+        "messageHeadline": "fix(FE-103): fix reading editor option loss and implement controlled …",
+        "oid": "da18052a5c607a8896045f9c49388dde220cdbaf"
+      },
+      {
+        "authoredDate": "2026-11-18T10:48:25Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-18T10:48:25Z",
+        "messageBody": "",
+        "messageHeadline": "fix(FE-103): align AI grading completion timer to 3500ms contract",
+        "oid": "68a153ffc8042b43583f1fcad2985c6fe5ca8a95"
+      },
+      {
+        "authoredDate": "2026-11-20T01:55:49Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T01:55:49Z",
+        "messageBody": "…s-and-ai-realtime-update",
+        "messageHeadline": "chore: merge origin/develop into fix/FE-103-reading-editor-option-los…",
+        "oid": "677dbdcbd8016b2e4aa5e169f91c7672a515a551"
+      },
+      {
+        "authoredDate": "2026-11-20T02:00:36Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T02:00:36Z",
+        "messageBody": "…efs #370, #390)",
+        "messageHeadline": "test(FE-103): add unit tests for Reading and Listening option sync (r…",
+        "oid": "64523fb14a497c3c2d5f8d0616f2d89db9b9ee1b"
+      },
+      {
+        "authoredDate": "2026-11-20T02:36:38Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T02:36:38Z",
+        "messageBody": "…t studio",
+        "messageHeadline": "feat(FE-103): minimalism and aesthetic overhaul for teacher assignmen…",
+        "oid": "88b299c433937ba567ff188a1feb3eaa260edc98"
+      },
+      {
+        "authoredDate": "2026-11-20T03:16:07Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T03:16:07Z",
+        "messageBody": "… dropzone aesthetics",
+        "messageHeadline": "feat(FE-103): polish schedule stepper, module meta spacing, and audio…",
+        "oid": "bce126991614200a77424356bc8116124186fc71"
+      },
+      {
+        "authoredDate": "2026-11-20T03:21:10Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T03:21:10Z",
+        "messageBody": "…splay",
+        "messageHeadline": "feat(FE-103): refine audio dropzone border and question score pill di…",
+        "oid": "8d04e21697d123fe1bda91cab759da973d44d9f0"
+      },
+      {
+        "authoredDate": "2026-11-20T04:01:44Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T04:01:44Z",
+        "messageBody": "…suite",
+        "messageHeadline": "fix(FE-103): fix input and placeholder contracts for UI tests and CI …",
+        "oid": "117fb34a34ffe45d4fa64741bfc9d49896fc41d0"
+      },
+      {
+        "authoredDate": "2026-11-20T04:07:06Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T04:07:06Z",
+        "messageBody": "…back test",
+        "messageHeadline": "test(FE-103): eliminate waitFor race in student submission audio fall…",
+        "oid": "e240b3a5fcb018917c1347e5161fee09c3fc613f"
+      }
+    ],
+    "files": [
+      {
+        "path": "frontend/src/__tests__/components/SkillEditorOptionSync.test.tsx",
+        "additions": 131,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "frontend/src/__tests__/components/StudentSubmissionResult.test.tsx",
+        "additions": 10,
+        "deletions": 2,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/components/assignments/editor/SkillListeningEditor.tsx",
+        "additions": 35,
+        "deletions": 42,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/components/assignments/editor/SkillReadingEditor.tsx",
+        "additions": 28,
+        "deletions": 35,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/components/assignments/editor/SkillSpeakingEditor.tsx",
+        "additions": 1,
+        "deletions": 11,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/components/assignments/editor/SkillWritingEditor.tsx",
+        "additions": 14,
+        "deletions": 27,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/TeacherCreateAssignment.tsx",
+        "additions": 66,
+        "deletions": 41,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/TeacherEditAssignment.tsx",
+        "additions": 89,
+        "deletions": 61,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/styles/teacher-assignment-edit.css",
+        "additions": 194,
+        "deletions": 13,
+        "changeType": "MODIFIED"
+      }
+    ],
+    "mergeCommit": {
+      "oid": "42b66824c5c2abb7f43081e69244a7cc44161765"
+    },
+    "mergedAt": "2026-11-20T04:11:55Z",
+    "number": 390,
+    "reviewDecision": "APPROVED",
+    "reviews": [
+      {
+        "id": "PRR_kwDOT6pd8s8AAAABZOAavA",
+        "author": {
+          "login": "hotung9108"
+        },
+        "authorAssociation": "OWNER",
+        "body": "",
+        "submittedAt": "2026-11-20T04:11:48Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "e240b3a5fcb018917c1347e5161fee09c3fc613f"
+        }
+      }
+    ],
+    "state": "MERGED",
+    "title": "fix(FE-103): fix reading editor option loss and implement controlled polling for AI grading (refs #370, #379)",
+    "url": "https://github.com/hotung9108/EnglishHub/pull/390"
+  },
+  "391": {
+    "body": "# BE-85: Chuẩn hóa điểm tổng hợp bốn kỹ năng\n\n## 1. Bối cảnh và nguyên nhân gốc rễ\n\n`scoreTimeline.scorePercent` của student progress đang tính tỷ lệ tổng điểm trên tổng điểm tối đa. Với Writing 18/20, Speaking 8/10, Reading 6/10, Listening 4/10, cách tính này cho 72%, trong khi `skillAverages` lần lượt đúng là 90%, 80%, 60%, 40%.\n\nĐiểm timeline cần lấy trung bình đều các tỷ lệ kỹ năng: 67.50%. Cách chọn attempt tốt nhất được giữ nguyên.\n\n## 2. Thay đổi\n\n- Sửa score timeline dùng trung bình đều tỷ lệ kỹ năng, làm tròn HALF_UP ở bước cuối.\n- Dùng `ExactFraction` với `BigInteger` để tính chính xác và tránh làm tròn trung gian.\n- Thêm `GET /api/v1/evaluations/students/{id}/overall`, trả `overallScore`, `limitedData`, `completedSkillCount` và `missingSkills`.\n- Áp dụng quyền ADMIN/TEACHER và phạm vi lớp theo hành vi student progress hiện có.\n- Giữ nguyên `skillAverages`, selector và các phép tính score của báo cáo khác.\n- Bổ sung test unit và integration cho công thức, quyền, dữ liệu thiếu, selector và nhiều lớp.",
+    "comments": [],
+    "commits": [
+      {
+        "authoredDate": "2026-11-18T15:46:19Z",
+        "authors": [
+          {
+            "email": "159934378+doanthaison2706@users.noreply.github.com",
+            "id": "U_kgDOCYhnqg",
+            "login": "doanthaison2706",
+            "name": "doanthaison2706"
+          }
+        ],
+        "committedDate": "2026-11-18T15:46:19Z",
+        "messageBody": "",
+        "messageHeadline": "fix(BE-85): standardize four-skill overall score",
+        "oid": "dcecd9654a96906aec102e97d4ee34d0d3f6a92e"
+      }
+    ],
+    "files": [
+      {
+        "path": "backend/src/main/java/com/english_hub/core/infrastructure/security/ApiRoutePolicy.java",
+        "additions": 4,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/report/application/model/StudentOverallScoreResponse.java",
+        "additions": 12,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/report/application/service/ExactFraction.java",
+        "additions": 81,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/report/application/service/ReportCalculator.java",
+        "additions": 76,
+        "deletions": 5,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/report/application/service/ReportResponseBuilder.java",
+        "additions": 1,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/report/application/service/ReportService.java",
+        "additions": 37,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/report/presentation/rest/StudentOverallScoreController.java",
+        "additions": 31,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/infrastructure/security/ApiRoutePolicyTest.java",
+        "additions": 46,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/report/application/service/ExactFractionTest.java",
+        "additions": 74,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/report/application/service/ReportCalculatorTest.java",
+        "additions": 659,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/report/application/service/ReportResponseBuilderTest.java",
+        "additions": 213,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/report/application/service/ReportServiceOverallTest.java",
+        "additions": 272,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/report/integration/ReportStudentOverallApiIntegrationTest.java",
+        "additions": 608,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/report/integration/ReportStudentProgressApiIntegrationTest.java",
+        "additions": 1,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      }
+    ],
+    "mergeCommit": {
+      "oid": "53f895a0fb4f643ca64591c743bf53bef6ffab53"
+    },
+    "mergedAt": "2026-11-19T15:29:18Z",
+    "number": 391,
+    "reviewDecision": "APPROVED",
+    "reviews": [
+      {
+        "id": "PRR_kwDOT6pd8s8AAAABYz5_wg",
+        "author": {
+          "login": "copilot-pull-request-reviewer"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "Copilot was unable to review this pull request because the user who requested the review has insufficient remaining quota. Try requesting a review at a lower effort level.",
+        "submittedAt": "2026-11-18T15:47:34Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "COMMENTED",
+        "commit": {
+          "oid": "dcecd9654a96906aec102e97d4ee34d0d3f6a92e"
+        }
+      },
+      {
+        "id": "PRR_kwDOT6pd8s8AAAABZFC95g",
+        "author": {
+          "login": "hotung9108"
+        },
+        "authorAssociation": "OWNER",
+        "body": "",
+        "submittedAt": "2026-11-19T15:29:10Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "dcecd9654a96906aec102e97d4ee34d0d3f6a92e"
+        }
+      }
+    ],
+    "state": "MERGED",
+    "title": "fix(BE-85): standardize four-skill overall score",
+    "url": "https://github.com/hotung9108/EnglishHub/pull/391"
+  },
+  "392": {
+    "body": "Fix issues #344, #345.",
+    "comments": [],
+    "commits": [
+      {
+        "authoredDate": "2026-11-18T13:15:59Z",
+        "authors": [
+          {
+            "email": "tuan.phamminh9936@gmail.com",
+            "id": "U_kgDODTtpTA",
+            "login": "tuanpham21105",
+            "name": "tuanpham21105"
+          }
+        ],
+        "committedDate": "2026-11-18T13:15:59Z",
+        "messageBody": "",
+        "messageHeadline": "fix(FE-100): fix isssue #344",
+        "oid": "bcbe36e69c6313bc8ef3369af1bb543b5aed2d1d"
+      },
+      {
+        "authoredDate": "2026-11-19T07:19:47Z",
+        "authors": [
+          {
+            "email": "tuan.phamminh9936@gmail.com",
+            "id": "U_kgDODTtpTA",
+            "login": "tuanpham21105",
+            "name": "tuanpham21105"
+          }
+        ],
+        "committedDate": "2026-11-19T07:19:47Z",
+        "messageBody": "",
+        "messageHeadline": "fix(BE-100): fix issue #345",
+        "oid": "b7b599a5fbb05f1f09d87a40e235d789db49b95c"
+      }
+    ],
+    "files": [
+      {
+        "path": "frontend/src/__tests__/components/ClassDetails.test.tsx",
+        "additions": 87,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/__tests__/components/ScheduleBuilder.test.tsx",
+        "additions": 136,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "frontend/src/__tests__/components/TeacherPicker.test.tsx",
+        "additions": 170,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "frontend/src/components/classes/ScheduleBuilder.tsx",
+        "additions": 282,
+        "deletions": 127,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/components/classes/TeacherPicker.tsx",
+        "additions": 241,
+        "deletions": 55,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/ClassDetails.tsx",
+        "additions": 159,
+        "deletions": 7,
+        "changeType": "MODIFIED"
+      }
+    ],
+    "mergeCommit": {
+      "oid": "2ac5da0e6901dbceb3ae3f4c04f91e1d2d8df161"
+    },
+    "mergedAt": "2026-11-19T15:29:42Z",
+    "number": 392,
+    "reviewDecision": "APPROVED",
+    "reviews": [
+      {
+        "id": "PRR_kwDOT6pd8s8AAAABZFDYOQ",
+        "author": {
+          "login": "hotung9108"
+        },
+        "authorAssociation": "OWNER",
+        "body": "",
+        "submittedAt": "2026-11-19T15:29:35Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "b7b599a5fbb05f1f09d87a40e235d789db49b95c"
+        }
+      }
+    ],
+    "state": "MERGED",
+    "title": "fix(FE-100): fix issues #344, #345",
+    "url": "https://github.com/hotung9108/EnglishHub/pull/392"
+  },
+  "393": {
+    "body": "Fix issues #364, #367",
+    "comments": [],
+    "commits": [
+      {
+        "authoredDate": "2026-11-19T10:03:43Z",
+        "authors": [
+          {
+            "email": "tuan.phamminh9936@gmail.com",
+            "id": "U_kgDODTtpTA",
+            "login": "tuanpham21105",
+            "name": "tuanpham21105"
+          }
+        ],
+        "committedDate": "2026-11-19T10:03:43Z",
+        "messageBody": "",
+        "messageHeadline": "fix(FE-104): fix issue #364",
+        "oid": "e86591ebee350905d869b2a01e2300b65dbab4a3"
+      },
+      {
+        "authoredDate": "2026-11-19T10:30:17Z",
+        "authors": [
+          {
+            "email": "tuan.phamminh9936@gmail.com",
+            "id": "U_kgDODTtpTA",
+            "login": "tuanpham21105",
+            "name": "tuanpham21105"
+          }
+        ],
+        "committedDate": "2026-11-19T10:30:17Z",
+        "messageBody": "",
+        "messageHeadline": "fix(FE-104): fix issue #367",
+        "oid": "45971e38a13f36708a7d9ba15f889cfd70214999"
+      },
+      {
+        "authoredDate": "2026-11-19T15:56:02Z",
+        "authors": [
+          {
+            "email": "tuan.pham21105@gmail.com",
+            "id": "U_kgDODTtpTA",
+            "login": "tuanpham21105",
+            "name": "Phạm Minh Tuấn"
+          }
+        ],
+        "committedDate": "2026-11-19T15:56:02Z",
+        "messageBody": "…ss-lifecycle",
+        "messageHeadline": "Merge branch 'develop' into feat/FE-104-locked-login-feedback-and-cla…",
+        "oid": "fd522327db9ecbda9ebb76ef30e821ecf56d2dcd"
+      }
+    ],
+    "files": [
+      {
+        "path": "frontend/src/__tests__/components/ClassDetails.test.tsx",
+        "additions": 53,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/__tests__/components/Login.test.tsx",
+        "additions": 19,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/ClassDetails.tsx",
+        "additions": 233,
+        "deletions": 129,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/Classes.tsx",
+        "additions": 98,
+        "deletions": 11,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/Login.tsx",
+        "additions": 16,
+        "deletions": 3,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/vite.config.ts",
+        "additions": 21,
+        "deletions": 13,
+        "changeType": "MODIFIED"
+      }
+    ],
+    "mergeCommit": {
+      "oid": "b045cdace688d920bdb683b451e229cb3edfaa98"
+    },
+    "mergedAt": "2026-11-19T17:24:49Z",
+    "number": 393,
+    "reviewDecision": "APPROVED",
+    "reviews": [
+      {
+        "id": "PRR_kwDOT6pd8s8AAAABZFDtmw",
+        "author": {
+          "login": "hotung9108"
+        },
+        "authorAssociation": "OWNER",
+        "body": "",
+        "submittedAt": "2026-11-19T15:29:54Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "45971e38a13f36708a7d9ba15f889cfd70214999"
+        }
+      },
+      {
+        "id": "PRR_kwDOT6pd8s8AAAABZFGg9Q",
+        "author": {
+          "login": "hotung9108"
+        },
+        "authorAssociation": "OWNER",
+        "body": "not good to approve",
+        "submittedAt": "2026-11-19T15:32:35Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "COMMENTED",
+        "commit": {
+          "oid": "45971e38a13f36708a7d9ba15f889cfd70214999"
+        }
+      }
+    ],
+    "state": "MERGED",
+    "title": "feat(FE-104): fix issues #364, #367",
+    "url": "https://github.com/hotung9108/EnglishHub/pull/393"
+  },
+  "394": {
+    "body": "# fix(BE-84): reopen closed assignments and enforce submission caps\n\n## Summary\n\nSửa **BE-84 — Mở lại bài tập CLOSED và cập nhật chính sách maxSubmissions** (UC013, UC022). Giáo viên phụ trách có thể mở lại bài còn hạn hoặc gửi hạn mới trong cùng yêu cầu. Backend cũng chặn giảm cap dưới số lượt đã làm cao nhất, từ chối cap thập phân trong PUT và đồng bộ các thao tác ghi cùng assignment với start attempt.\n\n## Mô tả thay đổi\n\n### Mở lại bài tập CLOSED\n\n- Thêm cạnh `CLOSED → PUBLISHED` vào FSM. Hai cạnh `DRAFT → PUBLISHED` và `PUBLISHED → CLOSED` vẫn hoạt động. Các cạnh không hợp lệ tiếp tục trả 400.\n- `PATCH /api/v1/assignments/{id}/status` nhận `closeAt` tùy chọn khi mở lại. Nếu thiếu hoặc `null`, dùng hạn đã lưu. Hạn hiệu lực phải sau cả `openAt` và thời điểm hiện tại. Service dùng `Clock` và lưu hạn cùng trạng thái trong một giao dịch.\n- `closeAt` khác `null` trên các cạnh khác bị từ chối. PUT vẫn từ chối chỉnh sửa bài CLOSED. Sau khi mở lại, giáo viên chỉnh sửa được bài và học viên còn lượt có thể bắt đầu lượt tiếp theo trong khung thời gian làm bài.\n\n### Giới hạn số lượt và kiểm tra PUT\n\n- Chỉ truy vấn max khi giảm cap hoặc đổi từ `null` sang số. Gửi lại cap, tăng cap hoặc gửi `null` giữ hành vi hiện tại.\n- JPQL đếm mọi submission theo từng học viên trong assignment, gồm `IN_PROGRESS`, rồi lấy nhóm có số lượt cao nhất. Kết quả rỗng là `0`. Cap bằng max được phép; cap thấp hơn trả 400 kèm số lượt, trước khi thay đổi bất kỳ field nào.\n- PUT từ chối số dạng thập phân hoặc số mũ ở `maxSubmissions` trước khi Jackson ép sang số nguyên. Test với `1.5` xác nhận 400, cap vẫn là `3` và title đi kèm giữ nguyên.\n\n### Thao tác đồng thời\n\n- Dùng lại khóa ghi JPA hiện có trên dòng assignment cho PUT, PATCH status, xóa mềm và start attempt. Transaction đến sau kiểm tra trên trạng thái và số lượt đã cập nhật.\n- PostgreSQL integration kiểm cả hai thứ tự giữa PUT giảm cap và start attempt, đồng thời xác nhận PATCH không ghi đè title/hạn vừa được PUT cập nhật.\n- Nếu repository báo không lấy được khóa, API trả 409 theo thông báo xung đột của project. Các thao tác ghi cùng assignment có thể phải chờ nhau.\n\n## Tái dùng / Tạo mới\n\n- Tái dùng mapper, kiểm tra quyền giáo viên chủ lớp, repository khóa JPA và handler lỗi HTTP. Các bản ghi submission và chấm điểm cũ không được sửa khi reopen.\n- Thêm port/adapter đếm lượt trong assignment, bộ đọc `maxSubmissions` riêng cho DTO PUT, và `AssignmentTest`. Tổng diff có **18 file trong `backend/src`**.\n- Artifact Postman và mô tả PR nằm ở `local-dev/be-84/` và không đưa vào commit.\n\n## Kiểm tra\n\nFull suite chạy bằng Java 21, PostgreSQL test riêng và Testcontainers, với `BE84_DISPOSABLE_DB=true` để chạy đủ các ca đồng thời. Các schema do bộ test chuẩn khởi tạo chỉ nằm trong DB dùng một lần. Không có migration mới.\n\n| Hạng mục | Kết quả |\n|---|---|\n| `./gradlew test --no-daemon --rerun-tasks` | **BUILD SUCCESSFUL. 2.050 PASS, 0 FAIL, 26 SKIP trên 2.076 test** |\n| `AssignmentApiIntegrationTest` | 83 PASS, 0 FAIL, 0 SKIP, gồm cả ba ca đồng thời |\n| `SubmissionApiIntegrationTest` | 69 PASS, 0 FAIL, 0 SKIP |\n| `AssignmentTest`, `AssignmentServiceTest`, `AssignmentControllerTest`, `SubmissionServiceTest` | 310 PASS, 0 FAIL, 0 SKIP |\n| `git diff --check` | PASS |\n| Rebuild backend local | PASS, health HTTP 200 `UP`, AI service giữ nguyên |\n| Postman sau bản cuối | Chờ xác nhận lại trên collection BE-84 hiện có |\n| `/doctor`, coverage, review và nghiệm thu | Chưa xác nhận |\n\n26 ca bị bỏ qua thuộc các suite module và upload/storage hiện có. Không có ca nào bị bỏ qua trong hai suite tích hợp Assignment và Submission nêu trên.\n\n## Thay đổi hành vi reviewer cần lưu ý\n\n- Payload PATCH cũ chỉ có `status` vẫn dùng được. Trường `closeAt` chỉ dành cho reopen; request hoặc deadline không hợp lệ giữ body lỗi `{\"error\":\"...\"}` hiện có.\n- Kiểm quyền và thứ tự validate ở PUT/PATCH vẫn áp dụng trước khi lưu. PUT bị guard cap hoặc lỗi số thập phân từ chối sẽ không lưu title, description hay khoảng thời gian đi kèm.\n- Bản này bổ sung xử lý đồng thời so với kế hoạch ban đầu chưa dùng khóa. Khóa tái dùng phương thức JPA đã có; không đổi schema hoặc cấu hình toàn cục.\n\n## Ngoài phạm vi / Ghi chú cho task riêng\n\n- FE chưa có thao tác reopen và có thể hiển thị số lượt còn lại khác backend khi có `IN_PROGRESS`.\n- Quy tắc final submit quá hạn và việc đọc số thập phân ở POST tạo bài là các hợp đồng liền kề chưa thay đổi.\n- Chưa cập nhật tài liệu API bên ngoài `backend/src`, chưa đo coverage và chưa có nghiệm thu độc lập.\n\n## Kiểm tra API trước khi hoàn tất review\n\n1. Chạy lại collection `local-dev/be-84/BE-84.postman_collection.json` với environment BE-84 local. Kiểm các ca reopen, FSM, giảm cap đã có lượt và hai assertion `1.5` đều PASS.\n2. Kiểm kết quả HTTP và GET sau khi PUT cap không hợp lệ để xác nhận dữ liệu cũ được giữ.\n3. Reviewer kiểm các ca đồng thời và tester xác nhận trên Staging trước khi kết luận task Done.",
+    "comments": [],
+    "commits": [
+      {
+        "authoredDate": "2026-11-19T15:13:33Z",
+        "authors": [
+          {
+            "email": "159934378+doanthaison2706@users.noreply.github.com",
+            "id": "U_kgDOCYhnqg",
+            "login": "doanthaison2706",
+            "name": "doanthaison2706"
+          }
+        ],
+        "committedDate": "2026-11-19T15:13:33Z",
+        "messageBody": "",
+        "messageHeadline": "fix(BE-84): reopen closed assignments and enforce submission caps",
+        "oid": "ed537b6df08aa0b75eb2246fcea4826fcfa1c192"
+      }
+    ],
+    "files": [
+      {
+        "path": "backend/src/main/java/com/english_hub/core/infrastructure/persistence/repository/SubmissionRepository.java",
+        "additions": 13,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/assignment/application/command/UpdateAssignmentStatusCommand.java",
+        "additions": 3,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/assignment/application/service/AssignmentService.java",
+        "additions": 71,
+        "deletions": 5,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/assignment/domain/model/Assignment.java",
+        "additions": 13,
+        "deletions": 2,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/assignment/domain/repository/AssignmentAttemptCountRepository.java",
+        "additions": 7,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/assignment/infrastructure/adapter/AssignmentAttemptCountJpaAdapter.java",
+        "additions": 25,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/assignment/presentation/rest/AssignmentController.java",
+        "additions": 1,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/assignment/presentation/rest/dto/MaxSubmissionsDeserializer.java",
+        "additions": 17,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/assignment/presentation/rest/dto/UpdateAssignmentRequest.java",
+        "additions": 2,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/assignment/presentation/rest/dto/UpdateAssignmentStatusRequest.java",
+        "additions": 3,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/submission/application/service/SubmissionService.java",
+        "additions": 12,
+        "deletions": 2,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/submission/domain/repository/AssignmentWindowRepository.java",
+        "additions": 4,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/submission/infrastructure/adapter/AssignmentWindowJpaAdapter.java",
+        "additions": 8,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/assignment/application/service/AssignmentServiceTest.java",
+        "additions": 256,
+        "deletions": 30,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/assignment/domain/model/AssignmentTest.java",
+        "additions": 75,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/assignment/integration/AssignmentApiIntegrationTest.java",
+        "additions": 410,
+        "deletions": 32,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/assignment/presentation/rest/AssignmentControllerTest.java",
+        "additions": 69,
+        "deletions": 2,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/submission/application/service/SubmissionServiceTest.java",
+        "additions": 28,
+        "deletions": 13,
+        "changeType": "MODIFIED"
+      }
+    ],
+    "mergeCommit": {
+      "oid": "f2b0cfbd360b9f2e0152b7e4c25ef85243c12ec3"
+    },
+    "mergedAt": "2026-11-19T15:33:26Z",
+    "number": 394,
+    "reviewDecision": "APPROVED",
+    "reviews": [
+      {
+        "id": "PRR_kwDOT6pd8s8AAAABZEzBxA",
+        "author": {
+          "login": "copilot-pull-request-reviewer"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "Copilot was unable to review this pull request because the user who requested the review has insufficient remaining quota. Try requesting a review at a lower effort level.",
+        "submittedAt": "2026-11-19T15:15:06Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "COMMENTED",
+        "commit": {
+          "oid": "ed537b6df08aa0b75eb2246fcea4826fcfa1c192"
+        }
+      },
+      {
+        "id": "PRR_kwDOT6pd8s8AAAABZFHRVw",
+        "author": {
+          "login": "hotung9108"
+        },
+        "authorAssociation": "OWNER",
+        "body": "",
+        "submittedAt": "2026-11-19T15:33:19Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "ed537b6df08aa0b75eb2246fcea4826fcfa1c192"
+        }
+      }
+    ],
+    "state": "MERGED",
+    "title": "fix(BE-84): reopen closed assignments and enforce submission caps",
+    "url": "https://github.com/hotung9108/EnglishHub/pull/394"
+  },
+  "395": {
+    "body": "Fix issues #365, #373",
+    "comments": [],
+    "commits": [
+      {
+        "authoredDate": "2026-11-19T14:32:54Z",
+        "authors": [
+          {
+            "email": "tuan.phamminh9936@gmail.com",
+            "id": "U_kgDODTtpTA",
+            "login": "tuanpham21105",
+            "name": "tuanpham21105"
+          }
+        ],
+        "committedDate": "2026-11-19T14:32:54Z",
+        "messageBody": "",
+        "messageHeadline": "fix(BE-88): fix issues #365, #373",
+        "oid": "53aef37095934712de7aea840d11b0b9ad84b407"
+      },
+      {
+        "authoredDate": "2026-11-19T15:40:53Z",
+        "authors": [
+          {
+            "email": "tuan.phamminh9936@gmail.com",
+            "id": "U_kgDODTtpTA",
+            "login": "tuanpham21105",
+            "name": "tuanpham21105"
+          }
+        ],
+        "committedDate": "2026-11-19T15:40:53Z",
+        "messageBody": "",
+        "messageHeadline": "fix(BE-88): add student analystic option to student UI sidebar",
+        "oid": "38e9e7fb6756a8cc2c490f5d5bcafc6bad86b264"
+      },
+      {
+        "authoredDate": "2026-11-20T01:42:54Z",
+        "authors": [
+          {
+            "email": "tuan.phamminh9936@gmail.com",
+            "id": "U_kgDODTtpTA",
+            "login": "tuanpham21105",
+            "name": "tuanpham21105"
+          }
+        ],
+        "committedDate": "2026-11-20T01:42:54Z",
+        "messageBody": "",
+        "messageHeadline": "fix(BE-88): synchronize test cases with the new business logic",
+        "oid": "09d2d805b9846daa36a86a46e44c30753da20aaa"
+      }
+    ],
+    "files": [
+      {
+        "path": "backend/src/main/java/com/english_hub/core/infrastructure/security/ApiRoutePolicy.java",
+        "additions": 4,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/report/application/service/ReportService.java",
+        "additions": 11,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/user/application/service/AdminUserService.java",
+        "additions": 2,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/user/domain/model/PhoneValidator.java",
+        "additions": 30,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/user/domain/model/User.java",
+        "additions": 2,
+        "deletions": 10,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/features/user/application/service/AdminUserServiceTest.java",
+        "additions": 19,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/features/user/application/service/UserCrudServiceTest.java",
+        "additions": 18,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/features/user/application/service/UserProfileServiceTest.java",
+        "additions": 17,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/report/integration/ReportStudentProgressApiIntegrationTest.java",
+        "additions": 23,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/user/domain/model/UserPhoneTest.java",
+        "additions": 27,
+        "deletions": 15,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/user/integration/AdminUserApiIntegrationTest.java",
+        "additions": 22,
+        "deletions": 10,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/api/__tests__/pageTitle.test.ts",
+        "additions": 2,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/api/__tests__/phoneValidation.test.ts",
+        "additions": 52,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "frontend/src/api/__tests__/studentSidebarNavigation.test.ts",
+        "additions": 19,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "frontend/src/components/layout/Sidebar.tsx",
+        "additions": 1,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/locales/common.ts",
+        "additions": 2,
+        "deletions": 2,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/Profile.tsx",
+        "additions": 32,
+        "deletions": 5,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/pages/StudentAnalytics.tsx",
+        "additions": 19,
+        "deletions": 5,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/utils/pageTitle.ts",
+        "additions": 1,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/utils/phoneValidation.ts",
+        "additions": 41,
+        "deletions": 0,
+        "changeType": "ADDED"
+      }
+    ],
+    "mergeCommit": {
+      "oid": "be212ac0705716c2af27fd01926ef35b6f26f4f4"
+    },
+    "mergedAt": "2026-11-20T02:07:15Z",
+    "number": 395,
+    "reviewDecision": "APPROVED",
+    "reviews": [
+      {
+        "id": "PRR_kwDOT6pd8s8AAAABZNI2lA",
+        "author": {
+          "login": "hotung9108"
+        },
+        "authorAssociation": "OWNER",
+        "body": "",
+        "submittedAt": "2026-11-20T02:07:05Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "09d2d805b9846daa36a86a46e44c30753da20aaa"
+        }
+      }
+    ],
+    "state": "MERGED",
+    "title": "fix(BE-88): fix issues #365, #373",
+    "url": "https://github.com/hotung9108/EnglishHub/pull/395"
+  },
+  "396": {
+    "body": "## Release Summary: Promote Develop to Staging\n\nThis Pull Request promotes integrated changes from `develop` into `staging` for end-to-end QA verification.\n\n### Major Features & Bugfixes Included:\n1. **FE-102**:\n   - Validate minimum 20 words for writing submission before enabling submission (Issue #361, UC025).\n   - Block empty (0-byte) or corrupted file attachments (Issue #354, BUG-19).\n   - Standardize top-right stacked toast notification system across all exam interfaces (Reading, Listening, Speaking, Writing) and teacher editor.\n   - Refine word counter badge group into flexible independent pills to prevent layout overflow.\n   - (PR #389)\n2. **FE-103**:\n   - Fix reading editor option loss and implement controlled polling for AI grading (Issues #370, #379).\n   - Aesthetic and minimalism overhaul for Teacher Assignment Studio (schedule stepper, audio dropzone, module meta spacing).\n   - (PR #390)\n3. **FE-97**:\n   - Isolate module submission from full assignment finalization; enable module editing in review mode and Speaking audio preview (Issues #355, #371).\n   - (PR #387)\n4. **FE-100**:\n   - Class teacher transfer and schedule UI (Issue #344, PR #392).\n5. **FE-104**:\n   - Locked login feedback and class lifecycle management (Issues #364, #367, PR #393).\n6. **BE-83 & BE-86**:\n   - Block assigning locked teacher to class; fix issues #346, #347 (PR #380, #381).\n7. **BE-84**:\n   - Reopen closed assignments and enforce submission caps (PR #394).\n8. **BE-85**:\n   - Standardize four-skill overall score calculation (PR #391).\n9. **BE-88**:\n   - Student analytics RBAC, phone validation, and student UI analytics integration (Issues #365, #373, PR #395).\n10. **BE-100**:\n    - Fix issue #345.\n11. **QA-29**:\n    - Real test suite consolidation (PR #382).\n12. **OPS-47**:\n    - Optimize backend Dockerfile caching (PR #334).\n\n### Verification Instructions for QA (@Zawn-Tsu):\nOnce merged to `staging`, CD workflows will deploy to https://staging.hotung9108.me.\nThe respective Trello cards will transition to `Testing` for Staging verification.\n\nTrello Board: https://trello.com/b/e57t2K4T/project1\n",
+    "comments": [],
+    "commits": [
+      {
+        "authoredDate": "2026-11-15T13:52:25Z",
+        "authors": [
+          {
+            "email": "tuan.phamminh9936@gmail.com",
+            "id": "U_kgDODTtpTA",
+            "login": "tuanpham21105",
+            "name": "tuanpham21105"
+          }
+        ],
+        "committedDate": "2026-11-15T13:52:25Z",
+        "messageBody": "",
+        "messageHeadline": "feat(OPS-47): upgrade using cache for backend dockerfile",
+        "oid": "cd1044fa264ba1cf42d7b218c88351d154db240d"
+      },
+      {
+        "authoredDate": "2026-11-15T16:06:18Z",
+        "authors": [
+          {
+            "email": "159934378+doanthaison2706@users.noreply.github.com",
+            "id": "U_kgDOCYhnqg",
+            "login": "doanthaison2706",
+            "name": "doanthaison2706"
+          }
+        ],
+        "committedDate": "2026-11-15T16:06:18Z",
+        "messageBody": "",
+        "messageHeadline": "feat(admin-user): implement admin reset password endpoint",
+        "oid": "2465fdf4eb50149a69b1a13259cfbcf3d85779be"
+      },
+      {
+        "authoredDate": "2026-11-16T03:51:34Z",
+        "authors": [
+          {
+            "email": "139144999+hotung9108@users.noreply.github.com",
+            "id": "U_kgDOCEsvJw",
+            "login": "hotung9108",
+            "name": "HoTung"
+          }
+        ],
+        "committedDate": "2026-11-16T03:51:34Z",
+        "messageBody": "…dockerfile\n\nfeat(OPS-47): upgrade using cache for backend dockerfile",
+        "messageHeadline": "Merge pull request #334 from hotung9108/feat/OPS-47-optimize-backend-…",
+        "oid": "5c93b7e8d96804e11e901c1d5f6b07f7eb6b2662"
+      },
+      {
+        "authoredDate": "2026-11-16T03:52:03Z",
+        "authors": [
+          {
+            "email": "139144999+hotung9108@users.noreply.github.com",
+            "id": "U_kgDOCEsvJw",
+            "login": "hotung9108",
+            "name": "HoTung"
+          }
+        ],
+        "committedDate": "2026-11-16T03:52:03Z",
+        "messageBody": "…sword\n\nfeat(BE-78): implement admin reset password endpoint",
+        "messageHeadline": "Merge pull request #335 from hotung9108/feature/BE-78-admin-reset-pas…",
+        "oid": "45a3438e460fb5252305438e9bf472a5556bcdb2"
+      },
+      {
+        "authoredDate": "2026-11-17T13:05:01Z",
+        "authors": [
+          {
+            "email": "nguyenvantu3425@gmail.com",
+            "id": "U_kgDOCzQT5Q",
+            "login": "Zawn-Tsu",
+            "name": "Zawn-Tsu"
+          }
+        ],
+        "committedDate": "2026-11-17T13:05:01Z",
+        "messageBody": "",
+        "messageHeadline": "test(QA-29): consolidate real test suite and team handoff",
+        "oid": "f869247abcf5c301cdd2e9eebaa1e30fc26717e1"
+      },
+      {
+        "authoredDate": "2026-11-17T16:36:35Z",
+        "authors": [
+          {
+            "email": "son231220886@lms.utc.edu.vn",
+            "id": "U_kgDOCYhnqg",
+            "login": "doanthaison2706",
+            "name": "ĐOÀN THÁI SƠN"
+          }
+        ],
+        "committedDate": "2026-11-17T16:36:35Z",
+        "messageBody": "Block assigning locked teacher to class (Refs #342)",
+        "messageHeadline": "fix(BE-83): block assigning locked teacher to class (#381)",
+        "oid": "be98f39e4238d9c0770ca051f474a2aba6e72da2"
+      },
+      {
+        "authoredDate": "2026-11-17T16:37:37Z",
+        "authors": [
+          {
+            "email": "tuan.pham21105@gmail.com",
+            "id": "U_kgDODTtpTA",
+            "login": "tuanpham21105",
+            "name": "Phạm Minh Tuấn"
+          }
+        ],
+        "committedDate": "2026-11-17T16:37:37Z",
+        "messageBody": "Fix teacher class enrollment 403 and pagination for candidate students (Refs #346, #347)",
+        "messageHeadline": "fix(BE-86): fix issues 346, 347 (#380)",
+        "oid": "ccddd8b05479c1af9f8168b7061b0010ea679172"
+      },
+      {
+        "authoredDate": "2026-11-18T03:00:50Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-18T03:00:50Z",
+        "messageBody": "…ion (refs #355, #371)",
+        "messageHeadline": "fix(FE-97): isolate module submission from whole assignment finalizat…",
+        "oid": "993f8631def8b912406001464e86123a28ca142c"
+      },
+      {
+        "authoredDate": "2026-11-18T03:17:28Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-18T03:17:28Z",
+        "messageBody": "…polling for AI grading (refs #370, #379)",
+        "messageHeadline": "fix(FE-103): fix reading editor option loss and implement controlled …",
+        "oid": "da18052a5c607a8896045f9c49388dde220cdbaf"
+      },
+      {
+        "authoredDate": "2026-11-18T03:24:50Z",
+        "authors": [
+          {
+            "email": "139144999+hotung9108@users.noreply.github.com",
+            "id": "U_kgDOCEsvJw",
+            "login": "hotung9108",
+            "name": "HoTung"
+          }
+        ],
+        "committedDate": "2026-11-18T03:24:50Z",
+        "messageBody": "feat(QA-29): hợp nhất bộ test thật và bàn giao source dùng chung",
+        "messageHeadline": "Merge pull request #382 from hotung9108/feat/QA-29-real-test-suite",
+        "oid": "86373af9d47cbcfef7ec7ea0aeed0fb517a4203d"
+      },
+      {
+        "authoredDate": "2026-11-18T03:32:21Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-18T03:32:21Z",
+        "messageBody": "…ock empty file uploads (refs #361, #354)",
+        "messageHeadline": "feat(FE-102): validate minimum 20 words for writing submission and bl…",
+        "oid": "4f9458aa5e9a7a0a0123662504fde66ada3f0c88"
+      },
+      {
+        "authoredDate": "2026-11-18T10:48:25Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-18T10:48:25Z",
+        "messageBody": "",
+        "messageHeadline": "fix(FE-103): align AI grading completion timer to 3500ms contract",
+        "oid": "68a153ffc8042b43583f1fcad2985c6fe5ca8a95"
+      },
+      {
+        "authoredDate": "2026-11-18T11:06:59Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-18T11:06:59Z",
+        "messageBody": "",
+        "messageHeadline": "fix(FE-97): restore confirm modal message and title in overview",
+        "oid": "30f92fdc339c267d6454d8522cac62676fe21d5f"
+      },
+      {
+        "authoredDate": "2026-11-18T11:59:38Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-18T11:59:38Z",
+        "messageBody": "…sion flow",
+        "messageHeadline": "fix(FE-97): restore quiz submit contract and preserve isolated submis…",
+        "oid": "8b74081e56000cd83f4a425d6138fec0cb4f61a8"
+      },
+      {
+        "authoredDate": "2026-11-18T12:12:34Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-18T12:12:34Z",
+        "messageBody": "",
+        "messageHeadline": "fix(FE-97): restore module submission completion and navigation",
+        "oid": "e135a5c6c6d3ed18b58a8c08b5ccf76385f0a319"
+      },
+      {
+        "authoredDate": "2026-11-18T13:15:59Z",
+        "authors": [
+          {
+            "email": "tuan.phamminh9936@gmail.com",
+            "id": "U_kgDODTtpTA",
+            "login": "tuanpham21105",
+            "name": "tuanpham21105"
+          }
+        ],
+        "committedDate": "2026-11-18T13:15:59Z",
+        "messageBody": "",
+        "messageHeadline": "fix(FE-100): fix isssue #344",
+        "oid": "bcbe36e69c6313bc8ef3369af1bb543b5aed2d1d"
+      },
+      {
+        "authoredDate": "2026-11-18T15:46:19Z",
+        "authors": [
+          {
+            "email": "159934378+doanthaison2706@users.noreply.github.com",
+            "id": "U_kgDOCYhnqg",
+            "login": "doanthaison2706",
+            "name": "doanthaison2706"
+          }
+        ],
+        "committedDate": "2026-11-18T15:46:19Z",
+        "messageBody": "",
+        "messageHeadline": "fix(BE-85): standardize four-skill overall score",
+        "oid": "dcecd9654a96906aec102e97d4ee34d0d3f6a92e"
+      },
+      {
+        "authoredDate": "2026-11-19T07:19:47Z",
+        "authors": [
+          {
+            "email": "tuan.phamminh9936@gmail.com",
+            "id": "U_kgDODTtpTA",
+            "login": "tuanpham21105",
+            "name": "tuanpham21105"
+          }
+        ],
+        "committedDate": "2026-11-19T07:19:47Z",
+        "messageBody": "",
+        "messageHeadline": "fix(BE-100): fix issue #345",
+        "oid": "b7b599a5fbb05f1f09d87a40e235d789db49b95c"
+      },
+      {
+        "authoredDate": "2026-11-19T10:03:43Z",
+        "authors": [
+          {
+            "email": "tuan.phamminh9936@gmail.com",
+            "id": "U_kgDODTtpTA",
+            "login": "tuanpham21105",
+            "name": "tuanpham21105"
+          }
+        ],
+        "committedDate": "2026-11-19T10:03:43Z",
+        "messageBody": "",
+        "messageHeadline": "fix(FE-104): fix issue #364",
+        "oid": "e86591ebee350905d869b2a01e2300b65dbab4a3"
+      },
+      {
+        "authoredDate": "2026-11-19T10:30:17Z",
+        "authors": [
+          {
+            "email": "tuan.phamminh9936@gmail.com",
+            "id": "U_kgDODTtpTA",
+            "login": "tuanpham21105",
+            "name": "tuanpham21105"
+          }
+        ],
+        "committedDate": "2026-11-19T10:30:17Z",
+        "messageBody": "",
+        "messageHeadline": "fix(FE-104): fix issue #367",
+        "oid": "45971e38a13f36708a7d9ba15f889cfd70214999"
+      },
+      {
+        "authoredDate": "2026-11-19T14:32:54Z",
+        "authors": [
+          {
+            "email": "tuan.phamminh9936@gmail.com",
+            "id": "U_kgDODTtpTA",
+            "login": "tuanpham21105",
+            "name": "tuanpham21105"
+          }
+        ],
+        "committedDate": "2026-11-19T14:32:54Z",
+        "messageBody": "",
+        "messageHeadline": "fix(BE-88): fix issues #365, #373",
+        "oid": "53aef37095934712de7aea840d11b0b9ad84b407"
+      },
+      {
+        "authoredDate": "2026-11-19T15:13:33Z",
+        "authors": [
+          {
+            "email": "159934378+doanthaison2706@users.noreply.github.com",
+            "id": "U_kgDOCYhnqg",
+            "login": "doanthaison2706",
+            "name": "doanthaison2706"
+          }
+        ],
+        "committedDate": "2026-11-19T15:13:33Z",
+        "messageBody": "",
+        "messageHeadline": "fix(BE-84): reopen closed assignments and enforce submission caps",
+        "oid": "ed537b6df08aa0b75eb2246fcea4826fcfa1c192"
+      },
+      {
+        "authoredDate": "2026-11-19T15:29:17Z",
+        "authors": [
+          {
+            "email": "139144999+hotung9108@users.noreply.github.com",
+            "id": "U_kgDOCEsvJw",
+            "login": "hotung9108",
+            "name": "HoTung"
+          }
+        ],
+        "committedDate": "2026-11-19T15:29:17Z",
+        "messageBody": "…-score-calculation\n\nfix(BE-85): standardize four-skill overall score",
+        "messageHeadline": "Merge pull request #391 from hotung9108/fix/BE-85-standardize-overall…",
+        "oid": "53f895a0fb4f643ca64591c743bf53bef6ffab53"
+      },
+      {
+        "authoredDate": "2026-11-19T15:29:41Z",
+        "authors": [
+          {
+            "email": "139144999+hotung9108@users.noreply.github.com",
+            "id": "U_kgDOCEsvJw",
+            "login": "hotung9108",
+            "name": "HoTung"
+          }
+        ],
+        "committedDate": "2026-11-19T15:29:41Z",
+        "messageBody": "…nsfer-and-schedule-ui\n\nfix(FE-100): fix issues #344, #345",
+        "messageHeadline": "Merge pull request #392 from hotung9108/feat/FE-100-class-teacher-tra…",
+        "oid": "2ac5da0e6901dbceb3ae3f4c04f91e1d2d8df161"
+      },
+      {
+        "authoredDate": "2026-11-19T15:33:26Z",
+        "authors": [
+          {
+            "email": "139144999+hotung9108@users.noreply.github.com",
+            "id": "U_kgDOCEsvJw",
+            "login": "hotung9108",
+            "name": "HoTung"
+          }
+        ],
+        "committedDate": "2026-11-19T15:33:26Z",
+        "messageBody": "…nd-attempts-policy\n\nfix(BE-84): reopen closed assignments and enforce submission caps",
+        "messageHeadline": "Merge pull request #394 from hotung9108/fix/BE-84-assignment-reopen-a…",
+        "oid": "f2b0cfbd360b9f2e0152b7e4c25ef85243c12ec3"
+      },
+      {
+        "authoredDate": "2026-11-19T15:40:53Z",
+        "authors": [
+          {
+            "email": "tuan.phamminh9936@gmail.com",
+            "id": "U_kgDODTtpTA",
+            "login": "tuanpham21105",
+            "name": "tuanpham21105"
+          }
+        ],
+        "committedDate": "2026-11-19T15:40:53Z",
+        "messageBody": "",
+        "messageHeadline": "fix(BE-88): add student analystic option to student UI sidebar",
+        "oid": "38e9e7fb6756a8cc2c490f5d5bcafc6bad86b264"
+      },
+      {
+        "authoredDate": "2026-11-19T15:56:02Z",
+        "authors": [
+          {
+            "email": "tuan.pham21105@gmail.com",
+            "id": "U_kgDODTtpTA",
+            "login": "tuanpham21105",
+            "name": "Phạm Minh Tuấn"
+          }
+        ],
+        "committedDate": "2026-11-19T15:56:02Z",
+        "messageBody": "…ss-lifecycle",
+        "messageHeadline": "Merge branch 'develop' into feat/FE-104-locked-login-feedback-and-cla…",
+        "oid": "fd522327db9ecbda9ebb76ef30e821ecf56d2dcd"
+      },
+      {
+        "authoredDate": "2026-11-19T17:24:49Z",
+        "authors": [
+          {
+            "email": "139144999+hotung9108@users.noreply.github.com",
+            "id": "U_kgDOCEsvJw",
+            "login": "hotung9108",
+            "name": "HoTung"
+          }
+        ],
+        "committedDate": "2026-11-19T17:24:49Z",
+        "messageBody": "…back-and-class-lifecycle\n\nfeat(FE-104): fix issues #364, #367",
+        "messageHeadline": "Merge pull request #393 from hotung9108/feat/FE-104-locked-login-feed…",
+        "oid": "b045cdace688d920bdb683b451e229cb3edfaa98"
+      },
+      {
+        "authoredDate": "2026-11-19T17:45:11Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-19T17:45:11Z",
+        "messageBody": "…review (refs #355, #371)\n\n- Backend: allow module answers update & upload/download URLs while parent submission is IN_PROGRESS\n- Frontend: unlock review mode across Reading, Listening, Writing, and Speaking\n- Frontend Speaking: integrate dedicated previous recording audio player and safe navigation\n- Unit tests: Vitest component tests and Gradle integration tests updated and passing",
+        "messageHeadline": "fix(FE-97): enable module editing in review mode and speaking audio p…",
+        "oid": "fa1e42b60ef0b93f029f059846390e4363aa1970"
+      },
+      {
+        "authoredDate": "2026-11-20T01:01:54Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T01:01:54Z",
+        "messageBody": "…ntegration tests (refs #387)\n\n- Frontend: remove unused imports, add missing isReviewMode hook dependencies, fix impure Date.now render\n- Backend: update SubmissionServiceTest and SubmissionApiIntegrationTest to allow submitted module read and resubmission while parent submission is in progress",
+        "messageHeadline": "fix(FE-97): fix frontend eslint errors and align backend submission i…",
+        "oid": "79d86f16cc9e5fd186dd7cfbcf0cc0d461649f5f"
+      },
+      {
+        "authoredDate": "2026-11-20T01:07:03Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T01:07:03Z",
+        "messageBody": "…387)\n\n- Use import.meta.env for test mode check in StudentAssignmentListening and StudentAssignmentReading\n- Fix numericAssignmentId reference in StudentAssignmentOverview cleanup",
+        "messageHeadline": "fix(FE-97): fix client build errors and reference in overview (refs #…",
+        "oid": "c5d89b5a3df0d84fa69389686a539e8c511a4392"
+      },
+      {
+        "authoredDate": "2026-11-20T01:10:46Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T01:10:46Z",
+        "messageBody": "…387)\n\n- Fix unused React import error in test:ui:types check",
+        "messageHeadline": "fix(FE-97): remove unused React import in SpeakingReview test (refs #…",
+        "oid": "248a4ce9ad538fbe04f1347571d629a8755de2f2"
+      },
+      {
+        "authoredDate": "2026-11-20T01:29:32Z",
+        "authors": [
+          {
+            "email": "139144999+hotung9108@users.noreply.github.com",
+            "id": "U_kgDOCEsvJw",
+            "login": "hotung9108",
+            "name": "HoTung"
+          }
+        ],
+        "committedDate": "2026-11-20T01:29:32Z",
+        "messageBody": "…ission-flow\n\nfix(FE-97): isolate module submission from whole assignment finalization (refs #355, #371)",
+        "messageHeadline": "Merge pull request #387 from hotung9108/fix/FE-97-isolate-module-subm…",
+        "oid": "11a0b37c833ce6874f42f9f369be30bea5d546dc"
+      },
+      {
+        "authoredDate": "2026-11-20T01:42:54Z",
+        "authors": [
+          {
+            "email": "tuan.phamminh9936@gmail.com",
+            "id": "U_kgDODTtpTA",
+            "login": "tuanpham21105",
+            "name": "tuanpham21105"
+          }
+        ],
+        "committedDate": "2026-11-20T01:42:54Z",
+        "messageBody": "",
+        "messageHeadline": "fix(BE-88): synchronize test cases with the new business logic",
+        "oid": "09d2d805b9846daa36a86a46e44c30753da20aaa"
+      },
+      {
+        "authoredDate": "2026-11-20T01:55:49Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T01:55:49Z",
+        "messageBody": "…s-and-ai-realtime-update",
+        "messageHeadline": "chore: merge origin/develop into fix/FE-103-reading-editor-option-los…",
+        "oid": "677dbdcbd8016b2e4aa5e169f91c7672a515a551"
+      },
+      {
+        "authoredDate": "2026-11-20T02:00:36Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T02:00:36Z",
+        "messageBody": "…efs #370, #390)",
+        "messageHeadline": "test(FE-103): add unit tests for Reading and Listening option sync (r…",
+        "oid": "64523fb14a497c3c2d5f8d0616f2d89db9b9ee1b"
+      },
+      {
+        "authoredDate": "2026-11-20T02:07:15Z",
+        "authors": [
+          {
+            "email": "139144999+hotung9108@users.noreply.github.com",
+            "id": "U_kgDOCEsvJw",
+            "login": "hotung9108",
+            "name": "HoTung"
+          }
+        ],
+        "committedDate": "2026-11-20T02:07:15Z",
+        "messageBody": "…bac-and-phone-validation\n\nfix(BE-88): fix issues #365, #373",
+        "messageHeadline": "Merge pull request #395 from hotung9108/fix/BE-88-student-analytics-r…",
+        "oid": "be212ac0705716c2af27fd01926ef35b6f26f4f4"
+      },
+      {
+        "authoredDate": "2026-11-20T02:36:38Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T02:36:38Z",
+        "messageBody": "…t studio",
+        "messageHeadline": "feat(FE-103): minimalism and aesthetic overhaul for teacher assignmen…",
+        "oid": "88b299c433937ba567ff188a1feb3eaa260edc98"
+      },
+      {
+        "authoredDate": "2026-11-20T03:16:07Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T03:16:07Z",
+        "messageBody": "… dropzone aesthetics",
+        "messageHeadline": "feat(FE-103): polish schedule stepper, module meta spacing, and audio…",
+        "oid": "bce126991614200a77424356bc8116124186fc71"
+      },
+      {
+        "authoredDate": "2026-11-20T03:21:10Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T03:21:10Z",
+        "messageBody": "…splay",
+        "messageHeadline": "feat(FE-103): refine audio dropzone border and question score pill di…",
+        "oid": "8d04e21697d123fe1bda91cab759da973d44d9f0"
+      },
+      {
+        "authoredDate": "2026-11-20T04:01:44Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T04:01:44Z",
+        "messageBody": "…suite",
+        "messageHeadline": "fix(FE-103): fix input and placeholder contracts for UI tests and CI …",
+        "oid": "117fb34a34ffe45d4fa64741bfc9d49896fc41d0"
+      },
+      {
+        "authoredDate": "2026-11-20T04:07:06Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T04:07:06Z",
+        "messageBody": "…back test",
+        "messageHeadline": "test(FE-103): eliminate waitFor race in student submission audio fall…",
+        "oid": "e240b3a5fcb018917c1347e5161fee09c3fc613f"
+      },
+      {
+        "authoredDate": "2026-11-20T04:11:55Z",
+        "authors": [
+          {
+            "email": "139144999+hotung9108@users.noreply.github.com",
+            "id": "U_kgDOCEsvJw",
+            "login": "hotung9108",
+            "name": "HoTung"
+          }
+        ],
+        "committedDate": "2026-11-20T04:11:55Z",
+        "messageBody": "…ion-loss-and-ai-realtime-update\n\nfix(FE-103): fix reading editor option loss and implement controlled polling for AI grading (refs #370, #379)",
+        "messageHeadline": "Merge pull request #390 from hotung9108/fix/FE-103-reading-editor-opt…",
+        "oid": "42b66824c5c2abb7f43081e69244a7cc44161765"
+      },
+      {
+        "authoredDate": "2026-11-20T06:48:52Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T06:48:52Z",
+        "messageBody": "…ct (refs #361, #354)",
+        "messageHeadline": "fix(FE-102): merge develop and resolve writing submission test confli…",
+        "oid": "3d71e7826c9ac531a8421574d70dd997ece27a4a"
+      },
+      {
+        "authoredDate": "2026-11-20T07:41:36Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T07:41:36Z",
+        "messageBody": "…s and refine word counter (refs #361, #354)",
+        "messageHeadline": "feat(FE-102): standardize exam validations to top-right stacked toast…",
+        "oid": "fdb558a63c6d5eba91c393e43437e85ad726bda0"
+      },
+      {
+        "authoredDate": "2026-11-20T07:52:06Z",
+        "authors": [
+          {
+            "email": "maloque852@gmail.com",
+            "id": "MDQ6VXNlcjg5NjM4MzUy",
+            "login": "Maloque18705",
+            "name": "Maloque18705"
+          }
+        ],
+        "committedDate": "2026-11-20T07:52:06Z",
+        "messageBody": "…ssignment",
+        "messageHeadline": "fix(FE-102): eliminate duplicate toast notification in TeacherCreateA…",
+        "oid": "860f7bfd86a7487236baed650b3e371378588fa7"
+      },
+      {
+        "authoredDate": "2026-11-20T08:03:10Z",
+        "authors": [
+          {
+            "email": "139144999+hotung9108@users.noreply.github.com",
+            "id": "U_kgDOCEsvJw",
+            "login": "hotung9108",
+            "name": "HoTung"
+          }
+        ],
+        "committedDate": "2026-11-20T08:03:10Z",
+        "messageBody": "…ords-validation\n\nfeat(FE-102): validate minimum 20 words for writing submission and block empty file uploads (refs #361, #354)",
+        "messageHeadline": "Merge pull request #389 from hotung9108/feat/FE-102-writing-minimum-w…",
+        "oid": "c959bdc9bfefd08823098d90227f073c2acbbd2e"
+      }
+    ],
+    "files": [
+      {
+        "path": ".github/workflows/cd-backend-development.yml",
+        "additions": 5,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": ".github/workflows/cd-backend.yml",
+        "additions": 5,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": ".gitignore",
+        "additions": 6,
+        "deletions": 4,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/Dockerfile",
+        "additions": 17,
+        "deletions": 7,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/infrastructure/persistence/repository/SubmissionRepository.java",
+        "additions": 13,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/infrastructure/security/ApiRoutePolicy.java",
+        "additions": 13,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/assignment/application/command/UpdateAssignmentStatusCommand.java",
+        "additions": 3,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/assignment/application/service/AssignmentService.java",
+        "additions": 71,
+        "deletions": 5,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/assignment/domain/model/Assignment.java",
+        "additions": 13,
+        "deletions": 2,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/assignment/domain/repository/AssignmentAttemptCountRepository.java",
+        "additions": 7,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/assignment/infrastructure/adapter/AssignmentAttemptCountJpaAdapter.java",
+        "additions": 25,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/assignment/presentation/rest/AssignmentController.java",
+        "additions": 1,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/assignment/presentation/rest/dto/MaxSubmissionsDeserializer.java",
+        "additions": 17,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/assignment/presentation/rest/dto/UpdateAssignmentRequest.java",
+        "additions": 2,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/assignment/presentation/rest/dto/UpdateAssignmentStatusRequest.java",
+        "additions": 3,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/auth/application/event/AdminUserPasswordResetListener.java",
+        "additions": 47,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/classroom/application/service/ClassService.java",
+        "additions": 16,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/classroom/domain/model/ClassCandidatePage.java",
+        "additions": 27,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/classroom/domain/model/ClassCandidateStudent.java",
+        "additions": 10,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/classroom/domain/repository/ClassMemberRepository.java",
+        "additions": 8,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/classroom/infrastructure/adapter/ClassJpaAdapter.java",
+        "additions": 20,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/classroom/infrastructure/adapter/ClassMemberJpaAdapter.java",
+        "additions": 29,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/classroom/infrastructure/persistence/repository/ClassMemberJpaRepository.java",
+        "additions": 48,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/classroom/presentation/rest/ClassController.java",
+        "additions": 18,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/classroom/presentation/rest/dto/ClassCandidateListResponse.java",
+        "additions": 29,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/classroom/presentation/rest/dto/ClassCandidateResponse.java",
+        "additions": 20,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/report/application/model/StudentOverallScoreResponse.java",
+        "additions": 12,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/report/application/service/ExactFraction.java",
+        "additions": 81,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/report/application/service/ReportCalculator.java",
+        "additions": 76,
+        "deletions": 5,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/report/application/service/ReportResponseBuilder.java",
+        "additions": 1,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/report/application/service/ReportService.java",
+        "additions": 48,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/report/presentation/rest/StudentOverallScoreController.java",
+        "additions": 31,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/submission/application/service/SubmissionService.java",
+        "additions": 13,
+        "deletions": 13,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/submission/domain/repository/AssignmentWindowRepository.java",
+        "additions": 4,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/submission/infrastructure/adapter/AnswerJpaAdapter.java",
+        "additions": 4,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/submission/infrastructure/adapter/AssignmentWindowJpaAdapter.java",
+        "additions": 8,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/submission/infrastructure/persistence/repository/SpringDataAnswerRepository.java",
+        "additions": 2,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/user/application/port/PasswordGenerator.java",
+        "additions": 6,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/user/application/service/AdminUserService.java",
+        "additions": 46,
+        "deletions": 2,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/user/domain/event/AdminUserPasswordResetEvent.java",
+        "additions": 6,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/user/domain/model/PhoneValidator.java",
+        "additions": 30,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/user/domain/model/User.java",
+        "additions": 2,
+        "deletions": 10,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/user/infrastructure/security/SecureRandomPasswordGenerator.java",
+        "additions": 47,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/user/presentation/rest/AdminUserController.java",
+        "additions": 14,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/user/presentation/rest/dto/AdminResetPasswordResponse.java",
+        "additions": 25,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/features/user/application/service/AdminUserDetailServiceTest.java",
+        "additions": 5,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/features/user/application/service/AdminUserServiceTest.java",
+        "additions": 263,
+        "deletions": 2,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/features/user/application/service/UserCrudServiceTest.java",
+        "additions": 18,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/features/user/application/service/UserProfileServiceTest.java",
+        "additions": 17,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/features/user/interfaces/rest/AdminUserControllerTest.java",
+        "additions": 65,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/infrastructure/security/ApiRoutePolicyTest.java",
+        "additions": 46,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/assignment/application/service/AssignmentServiceTest.java",
+        "additions": 256,
+        "deletions": 30,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/assignment/domain/model/AssignmentTest.java",
+        "additions": 75,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/assignment/integration/AssignmentApiIntegrationTest.java",
+        "additions": 410,
+        "deletions": 32,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/assignment/presentation/rest/AssignmentControllerTest.java",
+        "additions": 69,
+        "deletions": 2,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/auth/application/event/AdminUserPasswordResetListenerTest.java",
+        "additions": 157,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/classroom/ClassTestMessages.java",
+        "additions": 10,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/classroom/application/service/ClassServiceTest.java",
+        "additions": 64,
+        "deletions": 8,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/classroom/infrastructure/adapter/ClassJpaAdapterTest.java",
+        "additions": 112,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/classroom/integration/ClassApiIntegrationTest.java",
+        "additions": 269,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/classroom/presentation/rest/ClassControllerTest.java",
+        "additions": 26,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/report/application/service/ExactFractionTest.java",
+        "additions": 74,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/report/application/service/ReportCalculatorTest.java",
+        "additions": 659,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/report/application/service/ReportResponseBuilderTest.java",
+        "additions": 213,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/report/application/service/ReportServiceOverallTest.java",
+        "additions": 272,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/report/integration/ReportStudentOverallApiIntegrationTest.java",
+        "additions": 608,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/report/integration/ReportStudentProgressApiIntegrationTest.java",
+        "additions": 24,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/submission/application/service/SubmissionServiceTest.java",
+        "additions": 64,
+        "deletions": 32,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/submission/integration/SubmissionApiIntegrationTest.java",
+        "additions": 7,
+        "deletions": 6,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/submission/integration/SubmissionUploadUrlApiIntegrationTest.java",
+        "additions": 34,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/user/domain/model/UserPhoneTest.java",
+        "additions": 27,
+        "deletions": 15,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/user/infrastructure/security/SecureRandomPasswordGeneratorTest.java",
+        "additions": 125,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/user/integration/AdminPasswordResetApiIntegrationTest.java",
+        "additions": 812,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/user/integration/AdminUserApiIntegrationTest.java",
+        "additions": 22,
+        "deletions": 10,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/user/integration/AdminUserDetailWebIntegrationTest.java",
+        "additions": 2,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/user/presentation/rest/AdminPasswordResetWebTest.java",
+        "additions": 415,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "docs/api/EnglishHub_API_docs_eng.md",
+        "additions": 89,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "docs/api/api-contract.md",
+        "additions": 81,
+        "deletions": 6,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "docs/api/api_overview_v3.md",
+        "additions": 5,
+        "deletions": 2,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/__tests__/components/ClassDetails.test.tsx",
+        "additions": 140,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/__tests__/components/Login.test.tsx",
+        "additions": 19,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/__tests__/components/ScheduleBuilder.test.tsx",
+        "additions": 136,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "frontend/src/__tests__/components/SkillEditorOptionSync.test.tsx",
+        "additions": 131,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "frontend/src/__tests__/components/StudentAssignmentSpeakingReview.test.tsx",
+        "additions": 168,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "frontend/src/__tests__/components/StudentAssignmentWriting.test.tsx",
+        "additions": 43,
+        "deletions": 27,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/__tests__/components/StudentSubmissionResult.test.tsx",
+        "additions": 10,
+        "deletions": 2,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/__tests__/components/TeacherPicker.test.tsx",
+        "additions": 170,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "frontend/src/__tests__/components/renderPage.tsx",
+        "additions": 14,
+        "deletions": 11,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/__tests__/components/useStudentQuizSubmit.test.tsx",
+        "additions": 9,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/api/__tests__/hooks-and-services.test.ts",
+        "additions": 39,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/api/__tests__/pageTitle.test.ts",
+        "additions": 2,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/api/__tests__/phoneValidation.test.ts",
+        "additions": 52,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "frontend/src/api/__tests__/studentSidebarNavigation.test.ts",
+        "additions": 19,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "frontend/src/api/services/class.service.ts",
+        "additions": 51,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/components/assignments/editor/SkillListeningEditor.tsx",
+        "additions": 35,
+        "deletions": 42,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/components/assignments/editor/SkillReadingEditor.tsx",
+        "additions": 28,
+        "deletions": 35,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/components/assignments/editor/SkillSpeakingEditor.tsx",
+        "additions": 1,
+        "deletions": 11,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/components/assignments/editor/SkillWritingEditor.tsx",
+        "additions": 17,
+        "deletions": 28,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/components/classes/ScheduleBuilder.tsx",
+        "additions": 282,
+        "deletions": 127,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "frontend/src/components/classes/SelectExistingStudentsModal.tsx",
+        "additions": 107,
+        "deletions": 11,
+        "changeType": "MODIFIED"
+      }
+    ],
+    "mergeCommit": {
+      "oid": "8252cd6f5f5e85c1847d21a3cc6c4e66200eb33c"
+    },
+    "mergedAt": "2026-11-20T08:21:09Z",
+    "number": 396,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "reviews": [
+      {
+        "id": "PRR_kwDOT6pd8s8AAAABZP71NQ",
+        "author": {
+          "login": "copilot-pull-request-reviewer"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "Copilot was unable to review this pull request because the user who requested the review has insufficient remaining quota. Try requesting a review at a lower effort level.",
+        "submittedAt": "2026-11-20T08:08:31Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "COMMENTED",
+        "commit": {
+          "oid": "c959bdc9bfefd08823098d90227f073c2acbbd2e"
+        }
+      }
+    ],
+    "state": "MERGED",
+    "title": "chore(OPS-48): promote develop to staging with FE-102 and integrated sprint features",
+    "url": "https://github.com/hotung9108/EnglishHub/pull/396"
+  },
+  "334": {
+    "body": "",
+    "comments": [],
+    "commits": [
+      {
+        "authoredDate": "2026-11-15T13:52:25Z",
+        "authors": [
+          {
+            "email": "tuan.phamminh9936@gmail.com",
+            "id": "U_kgDODTtpTA",
+            "login": "tuanpham21105",
+            "name": "tuanpham21105"
+          }
+        ],
+        "committedDate": "2026-11-15T13:52:25Z",
+        "messageBody": "",
+        "messageHeadline": "feat(OPS-47): upgrade using cache for backend dockerfile",
+        "oid": "cd1044fa264ba1cf42d7b218c88351d154db240d"
+      }
+    ],
+    "files": [
+      {
+        "path": ".github/workflows/cd-backend-development.yml",
+        "additions": 5,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": ".github/workflows/cd-backend.yml",
+        "additions": 5,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/Dockerfile",
+        "additions": 17,
+        "deletions": 7,
+        "changeType": "MODIFIED"
+      }
+    ],
+    "mergeCommit": {
+      "oid": "5c93b7e8d96804e11e901c1d5f6b07f7eb6b2662"
+    },
+    "mergedAt": "2026-11-16T03:51:34Z",
+    "number": 334,
+    "reviewDecision": "APPROVED",
+    "reviews": [
+      {
+        "id": "PRR_kwDOT6pd8s8AAAABYI0QRA",
+        "author": {
+          "login": "hotung9108"
+        },
+        "authorAssociation": "OWNER",
+        "body": "",
+        "submittedAt": "2026-11-16T03:51:23Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "cd1044fa264ba1cf42d7b218c88351d154db240d"
+        }
+      }
+    ],
+    "state": "MERGED",
+    "title": "feat(OPS-47): upgrade using cache for backend dockerfile",
+    "url": "https://github.com/hotung9108/EnglishHub/pull/334"
+  },
+  "335": {
+    "body": "## Tóm tắt\nThêm API cho Admin đặt lại mật khẩu người dùng: POST /api/v1/admin/users/{id}/reset-password. Server tự sinh mật khẩu ngẫu nhiên 16 ký tự (SecureRandom), hash BCrypt rồi lưu, thu hồi toàn bộ refresh token chưa revoked của target trong cùng transaction, ghi log audit sau commit. FE-92 sẽ nối UI (BE chỉ cung cấp contract).\n\n## Đáp ứng tiêu chí nghiệm thu\n1. Chỉ ROLE_ADMIN: ApiRoutePolicy + requireAdmin(); Teacher/Student 403, chưa đăng nhập 401.\n2. Mật khẩu được hash BCrypt trước khi lưu (test kiểm trên mock và trên PostgreSQL thật).\n3. Đăng nhập bằng mật khẩu mới thành công ngay (tài khoản ACTIVE), mật khẩu cũ bị từ chối, refresh token cũ trả 401 (integration test).\n4. Unit test: xem mục Test. Chưa đo được % coverage, xem mục DoD.\n\n## Hành vi chính\n- 200 {message, newPassword}; newPassword chỉ xuất hiện một lần, không có API đọc lại, không gửi email. Response có Cache-Control: no-store, Pragma: no-cache, Expires: 0.\n- Target hợp lệ: Teacher, Student, Admin khác, tài khoản LOCKED (reset không mở khóa). id <= 0 / target không tồn tại / đã xóa mềm: 404. Admin tự reset: 400 (dùng PATCH /users/me/password). id sai kiểu: 400.\n- Audit: log INFO sau commit, định dạng event=ADMIN_PASSWORD_RESET adminId=.. targetUserId=.. occurredAt=.. revokedRefreshTokens=.., không chứa mật khẩu. Không có bảng Audit Trail trong DB (schema V6 không có; tạo bảng cần migration, chưa được duyệt).\n- Không thêm migration, không native query, không sửa FE, không sửa luồng login/refresh/forgot-password hiện có.\n\n## Test\n- Unit: SecureRandomPasswordGeneratorTest, AdminUserServiceTest, AdminUserPasswordResetListenerTest, AdminUserControllerTest.\n- Web slice (security thật): AdminPasswordResetWebTest.\n- Integration (PostgreSQL + Flyway V1-V5): AdminPasswordResetApiIntegrationTest (login, revoke, rollback thật, hai reset đồng thời, audit log).\n- Chạy: ./gradlew test (toàn suite) và ./gradlew bootJar -x test đều thành công.\n\n## Giới hạn đã biết (đã ghi trong api-contract.md)\n- Access token còn hạn của target vẫn dùng được đến khi hết hạn (không blacklist).\n- Login/refresh đang chạy dở khi reset, và lỗi ở mức commit JDBC: chưa kiểm thử riêng.\n- Endpoint không idempotent; hai Admin reset đồng thời thì lần commit sau quyết định mật khẩu cuối (không khóa dòng).\n- id chỉ gồm khoảng trắng (%20) bị StrictHttpFirewall trả 400 body rỗng.\n- Method khác POST trên path này nhận 403 (allowlist), không phải 405.",
+    "comments": [],
+    "commits": [
+      {
+        "authoredDate": "2026-11-15T16:06:18Z",
+        "authors": [
+          {
+            "email": "159934378+doanthaison2706@users.noreply.github.com",
+            "id": "U_kgDOCYhnqg",
+            "login": "doanthaison2706",
+            "name": "doanthaison2706"
+          }
+        ],
+        "committedDate": "2026-11-15T16:06:18Z",
+        "messageBody": "",
+        "messageHeadline": "feat(admin-user): implement admin reset password endpoint",
+        "oid": "2465fdf4eb50149a69b1a13259cfbcf3d85779be"
+      }
+    ],
+    "files": [
+      {
+        "path": "backend/src/main/java/com/english_hub/core/infrastructure/security/ApiRoutePolicy.java",
+        "additions": 1,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/auth/application/event/AdminUserPasswordResetListener.java",
+        "additions": 47,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/user/application/port/PasswordGenerator.java",
+        "additions": 6,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/user/application/service/AdminUserService.java",
+        "additions": 44,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/user/domain/event/AdminUserPasswordResetEvent.java",
+        "additions": 6,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/user/infrastructure/security/SecureRandomPasswordGenerator.java",
+        "additions": 47,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/user/presentation/rest/AdminUserController.java",
+        "additions": 14,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/main/java/com/english_hub/core/modules/user/presentation/rest/dto/AdminResetPasswordResponse.java",
+        "additions": 25,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/features/user/application/service/AdminUserDetailServiceTest.java",
+        "additions": 5,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/features/user/application/service/AdminUserServiceTest.java",
+        "additions": 244,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/features/user/interfaces/rest/AdminUserControllerTest.java",
+        "additions": 65,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/auth/application/event/AdminUserPasswordResetListenerTest.java",
+        "additions": 157,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/user/infrastructure/security/SecureRandomPasswordGeneratorTest.java",
+        "additions": 125,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/user/integration/AdminPasswordResetApiIntegrationTest.java",
+        "additions": 812,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/user/integration/AdminUserDetailWebIntegrationTest.java",
+        "additions": 2,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "backend/src/test/java/com/english_hub/core/modules/user/presentation/rest/AdminPasswordResetWebTest.java",
+        "additions": 415,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "docs/api/EnglishHub_API_docs_eng.md",
+        "additions": 73,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "docs/api/api-contract.md",
+        "additions": 81,
+        "deletions": 6,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "docs/api/api_overview_v3.md",
+        "additions": 3,
+        "deletions": 2,
+        "changeType": "MODIFIED"
+      }
+    ],
+    "mergeCommit": {
+      "oid": "45a3438e460fb5252305438e9bf472a5556bcdb2"
+    },
+    "mergedAt": "2026-11-16T03:52:03Z",
+    "number": 335,
+    "reviewDecision": "APPROVED",
+    "reviews": [
+      {
+        "id": "PRR_kwDOT6pd8s8AAAABYFx33w",
+        "author": {
+          "login": "copilot-pull-request-reviewer"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "Copilot was unable to review this pull request because the user who requested the review has insufficient remaining quota. Try requesting a review at a lower effort level.",
+        "submittedAt": "2026-11-15T16:07:51Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "COMMENTED",
+        "commit": {
+          "oid": "2465fdf4eb50149a69b1a13259cfbcf3d85779be"
+        }
+      },
+      {
+        "id": "PRR_kwDOT6pd8s8AAAABYI0ZSQ",
+        "author": {
+          "login": "hotung9108"
+        },
+        "authorAssociation": "OWNER",
+        "body": "",
+        "submittedAt": "2026-11-16T03:51:50Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "2465fdf4eb50149a69b1a13259cfbcf3d85779be"
+        }
+      }
+    ],
+    "state": "MERGED",
+    "title": "feat(BE-78): implement admin reset password endpoint",
+    "url": "https://github.com/hotung9108/EnglishHub/pull/335"
+  }
+}

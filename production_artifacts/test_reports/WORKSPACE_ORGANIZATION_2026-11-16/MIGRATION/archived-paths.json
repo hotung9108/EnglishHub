@@ -1,0 +1,1070 @@
+[
+  {
+    "old": "build-master-dashboard.mjs",
+    "archive": "test/archive/selenium-before-layout-20261116/build-master-dashboard.mjs",
+    "sha256": "dc5d82e21b34a90243d40465645c64f06c76683bf2b3485243af95130d48d6ab",
+    "action": "moved"
+  },
+  {
+    "old": "package.json",
+    "archive": "test/archive/selenium-before-layout-20261116/package.json",
+    "sha256": "dd67d4e899746d02c621ae33e9c8339058f71791b248b2296da9aefc13175e3c",
+    "action": "original snapshot"
+  },
+  {
+    "old": "QA29-README.md",
+    "archive": "test/archive/selenium-before-layout-20261116/QA29-README.md",
+    "sha256": "85e3cf5d9db1afb0f101ae01347fcd65d3e24c6b7ce04d1e2672d2fba8c85ca7",
+    "action": "moved"
+  },
+  {
+    "old": "QA29-TEST-CASES.md",
+    "archive": "test/archive/selenium-before-layout-20261116/QA29-TEST-CASES.md",
+    "sha256": "c8a1963133a8e79542abdd8603fd0d28e6ee2525ea6e4895564d6ebefc515ef1",
+    "action": "moved"
+  },
+  {
+    "old": "QA30-README.md",
+    "archive": "test/archive/selenium-before-layout-20261116/QA30-README.md",
+    "sha256": "8bc1f673abb04db994e4b577c75704b7ebf78c761a04e4c9f389886cced360a2",
+    "action": "moved"
+  },
+  {
+    "old": "QA30-TEST-CASES.md",
+    "archive": "test/archive/selenium-before-layout-20261116/QA30-TEST-CASES.md",
+    "sha256": "4833603c51aa654a36c1e1d7f6b3612befe27bfc01bf61e0c8cbd08eda5c7ee5",
+    "action": "moved"
+  },
+  {
+    "old": "QA30-UI-MAP.md",
+    "archive": "test/archive/selenium-before-layout-20261116/QA30-UI-MAP.md",
+    "sha256": "55e25989f8809fabfbfeeea56e4db2fdc735e46b545ae96a7bbbcec3c862965e",
+    "action": "moved"
+  },
+  {
+    "old": "QA31-README.md",
+    "archive": "test/archive/selenium-before-layout-20261116/QA31-README.md",
+    "sha256": "a8bf017ab59ab511737f628e913c1e99b9918de4284c0da2b7070e419a38e6c3",
+    "action": "moved"
+  },
+  {
+    "old": "QA31-TEST-CASES.md",
+    "archive": "test/archive/selenium-before-layout-20261116/QA31-TEST-CASES.md",
+    "sha256": "ecc273cfd7562d9ffd6e661bab939ce0ce3cab94443283bf83b5212d62f2d0d1",
+    "action": "moved"
+  },
+  {
+    "old": "README.md",
+    "archive": "test/archive/selenium-before-layout-20261116/ORIGINAL_README.md",
+    "sha256": "fe953ed74ad51b2bc39c804bf687733e13636e4f43e3aee9e4ee764c1b4c1f7e",
+    "action": "original snapshot"
+  },
+  {
+    "old": "run-admin.js",
+    "archive": "test/archive/selenium-before-layout-20261116/run-admin.js",
+    "sha256": "4fa805005aaf32c763947c8ae3e35d9d897638a17d1211fbac6780c30515c19a",
+    "action": "moved"
+  },
+  {
+    "old": "run-all-batches.js",
+    "archive": "test/archive/selenium-before-layout-20261116/run-all-batches.js",
+    "sha256": "df301971d4735cf6fceb829cfbc80f07bfe58b0ad3170a5cf0b18a8c0b3ed6b3",
+    "action": "moved"
+  },
+  {
+    "old": "run-pilot.js",
+    "archive": "test/archive/selenium-before-layout-20261116/run-pilot.js",
+    "sha256": "95dddc58d9678e02543a1863ad3bc758d0adf8267b8eda5e3356a142e5351947",
+    "action": "moved"
+  },
+  {
+    "old": "run-student.js",
+    "archive": "test/archive/selenium-before-layout-20261116/run-student.js",
+    "sha256": "2b40099c3fa54429db6ece15650db23d5f6ee0393faa9e741168dd3b426ac846",
+    "action": "moved"
+  },
+  {
+    "old": "run-teacher.js",
+    "archive": "test/archive/selenium-before-layout-20261116/run-teacher.js",
+    "sha256": "9c8a3bb8e87f5d45aef7c7b85a247e74fefa413784d285cfa215e0cb15adf199",
+    "action": "moved"
+  },
+  {
+    "old": "run.js",
+    "archive": "test/archive/selenium-before-layout-20261116/run.js",
+    "sha256": "cf52f85396657b73ac50fd56a5649e97cdf5e0253d0132e098fd646503079a54",
+    "action": "original snapshot"
+  },
+  {
+    "old": "batch1/run-batch1.js",
+    "archive": "test/archive/selenium-before-layout-20261116/batch1/run-batch1.js",
+    "sha256": "4818399e676c183c5aaa885f9709984d3cb80e4ade0470a8e7f5006fbcb28535",
+    "action": "moved"
+  },
+  {
+    "old": "batch1/pages/Batch1AccountsPage.js",
+    "archive": "test/archive/selenium-before-layout-20261116/batch1/pages/Batch1AccountsPage.js",
+    "sha256": "7207c73bca47d283a7fe27438b2c41461ff91605c50b79e09d9e4955a28ebb67",
+    "action": "moved"
+  },
+  {
+    "old": "batch1/pages/Batch1AuthPage.js",
+    "archive": "test/archive/selenium-before-layout-20261116/batch1/pages/Batch1AuthPage.js",
+    "sha256": "d1a9a63ab12eefcf9775871648c77bcd118a80fa8d56d762099ee900ef5df7b9",
+    "action": "moved"
+  },
+  {
+    "old": "batch1/pages/Batch1ClassesPage.js",
+    "archive": "test/archive/selenium-before-layout-20261116/batch1/pages/Batch1ClassesPage.js",
+    "sha256": "a4e14303e7294df9d81ca249de4a03d505d22f4db84e239f07e071341acfa0bc",
+    "action": "moved"
+  },
+  {
+    "old": "batch1/pages/Batch1ProfilePage.js",
+    "archive": "test/archive/selenium-before-layout-20261116/batch1/pages/Batch1ProfilePage.js",
+    "sha256": "1aa35b5ed3453417ac264fc1ed51afca41cd290bc1ddbf2fd2cec8fc66bcd989",
+    "action": "moved"
+  },
+  {
+    "old": "batch1/reporter/Batch1HtmlReporter.js",
+    "archive": "test/archive/selenium-before-layout-20261116/batch1/reporter/Batch1HtmlReporter.js",
+    "sha256": "a41f63e9b3817226e884e5f24c4a2161c4cc1162f28f6a6c0b66339da0ccdca4",
+    "action": "moved"
+  },
+  {
+    "old": "batch1/support/AutomationHelper.js",
+    "archive": "test/archive/selenium-before-layout-20261116/batch1/support/AutomationHelper.js",
+    "sha256": "c23a95d2fb72356de3d406ffa0eb8c1c5d59a9f33a9e4aa8f2f4070a1cfbb643",
+    "action": "moved"
+  },
+  {
+    "old": "batch1/support/ResourceRegistry.js",
+    "archive": "test/archive/selenium-before-layout-20261116/batch1/support/ResourceRegistry.js",
+    "sha256": "01fdf590f080cb4da6deacba6c11aaf790c282c577abde5157660d8355bfb391",
+    "action": "moved"
+  },
+  {
+    "old": "batch2/run-batch2.js",
+    "archive": "test/archive/selenium-before-layout-20261116/batch2/run-batch2.js",
+    "sha256": "02efb2511ec2535feb6bf4ef543bac56905b38ea30fdfce34f1032530dcfefe0",
+    "action": "moved"
+  },
+  {
+    "old": "batch2/pages/Batch2AssignmentsPage.js",
+    "archive": "test/archive/selenium-before-layout-20261116/batch2/pages/Batch2AssignmentsPage.js",
+    "sha256": "822c4458e76c29a3cb5946dc7e79f23dee1c2cbd24b5556cd00f8a2992b5c66d",
+    "action": "moved"
+  },
+  {
+    "old": "batch3/run-batch3.js",
+    "archive": "test/archive/selenium-before-layout-20261116/batch3/run-batch3.js",
+    "sha256": "74bf5eaf1d3cc14adb0e9998b86a57615b735d92a086ca99ff7c61e8cd053fa2",
+    "action": "moved"
+  },
+  {
+    "old": "batch3/pages/Batch3StudentExamPage.js",
+    "archive": "test/archive/selenium-before-layout-20261116/batch3/pages/Batch3StudentExamPage.js",
+    "sha256": "f40ab8f94297c2cf7ee9a91e4c29df21459fbbe211fada6908c7bd650b955fcd",
+    "action": "moved"
+  },
+  {
+    "old": "batch4/run-batch4.js",
+    "archive": "test/archive/selenium-before-layout-20261116/batch4/run-batch4.js",
+    "sha256": "ee305bce0709b89967e8385d3c2464e514ff9f7708058bb527d123f3bc8b8354",
+    "action": "moved"
+  },
+  {
+    "old": "batch4/pages/Batch4GradingPage.js",
+    "archive": "test/archive/selenium-before-layout-20261116/batch4/pages/Batch4GradingPage.js",
+    "sha256": "2d8a6aa7c926ebc510aeb0c12ac3bc46ea7a35e825a9f4a9eacfaaaf4231c74e",
+    "action": "moved"
+  },
+  {
+    "old": "batch5/run-batch5.js",
+    "archive": "test/archive/selenium-before-layout-20261116/batch5/run-batch5.js",
+    "sha256": "47cdd9898cca89103f18b1df0d2330e47499031ae49591b0a95e5aefb67d5879",
+    "action": "moved"
+  },
+  {
+    "old": "batch5/pages/Batch5ReportsPage.js",
+    "archive": "test/archive/selenium-before-layout-20261116/batch5/pages/Batch5ReportsPage.js",
+    "sha256": "b796b29af010411dd5bf4af58f7d6edc588f0183b9d0b55f1dd5a13700a8084c",
+    "action": "moved"
+  },
+  {
+    "old": "common/config.js",
+    "archive": "test/archive/selenium-before-layout-20261116/common/config.js",
+    "sha256": "93fb14bfb2df86242c3c37e5e302d4f6035f3f057ce65dba428f485d342c96a8",
+    "action": "original snapshot"
+  },
+  {
+    "old": "config/env.js",
+    "archive": "test/archive/selenium-before-layout-20261116/config/env.js",
+    "sha256": "ba25d5b58a4b1172b43cfa4f7624567501cf57d6f492b4421883724b9ab6beaa",
+    "action": "moved"
+  },
+  {
+    "old": "legacy/README.md",
+    "archive": "test/archive/selenium-before-layout-20261116/legacy/README.md",
+    "sha256": "8a381f1d4b40adb69343c9308cb0976df9056ac1c612a256a87f559d4942f6ae",
+    "action": "moved"
+  },
+  {
+    "old": "legacy/pages/auth/LoginPage.js",
+    "archive": "test/archive/selenium-before-layout-20261116/legacy/pages/auth/LoginPage.js",
+    "sha256": "d935d5fbe3d38e00cfc31cdba9489d93baf5283f80b3a41330282fa1bf41ab49",
+    "action": "moved"
+  },
+  {
+    "old": "legacy/pages/teacher/AssignmentPreviewModal.js",
+    "archive": "test/archive/selenium-before-layout-20261116/legacy/pages/teacher/AssignmentPreviewModal.js",
+    "sha256": "235a7e5c9a6f1c73291717e5ec5450153bf7e861395679231b741d5ba7b1139e",
+    "action": "moved"
+  },
+  {
+    "old": "legacy/pages/teacher/TeacherAssignmentsPage.js",
+    "archive": "test/archive/selenium-before-layout-20261116/legacy/pages/teacher/TeacherAssignmentsPage.js",
+    "sha256": "9f38b6967bebd875fb27fa95011bd62497ad1c85e2f9eb2e803eddc029d6ccc9",
+    "action": "moved"
+  },
+  {
+    "old": "legacy/pages/teacher/TeacherEditAssignmentPage.js",
+    "archive": "test/archive/selenium-before-layout-20261116/legacy/pages/teacher/TeacherEditAssignmentPage.js",
+    "sha256": "c0db812eacaed5223a7c55fffc4ec5c3395b42d2f1470412a50f9b42c8c92d96",
+    "action": "moved"
+  },
+  {
+    "old": "legacy/suites/dev/auth-flow.spec.js",
+    "archive": "test/archive/selenium-before-layout-20261116/legacy/suites/dev/auth-flow.spec.js",
+    "sha256": "7f935aeb2fe9f1baad70f45def527e6ffc8caa2b8ff0a5bda422ef95fc66ef25",
+    "action": "moved"
+  },
+  {
+    "old": "legacy/suites/dev/run-dev.js",
+    "archive": "test/archive/selenium-before-layout-20261116/legacy/suites/dev/run-dev.js",
+    "sha256": "4642b4dfc30e6e348e938da6e9fdd08427a13302dd36b6b6ad2cb73880abd443",
+    "action": "moved"
+  },
+  {
+    "old": "legacy/suites/dev/teacher-assignment-edit.spec.js",
+    "archive": "test/archive/selenium-before-layout-20261116/legacy/suites/dev/teacher-assignment-edit.spec.js",
+    "sha256": "b77384cb13e5a5430debdb393019b3d09254d74694d98343a60affb0571c86fd",
+    "action": "moved"
+  },
+  {
+    "old": "legacy/suites/staging/auth-flow.spec.js",
+    "archive": "test/archive/selenium-before-layout-20261116/legacy/suites/staging/auth-flow.spec.js",
+    "sha256": "804fb67b2aa9a7d91ec2cfaf85837362dff331b5124d17da54caca5ecd6078a1",
+    "action": "moved"
+  },
+  {
+    "old": "legacy/suites/staging/run-staging.js",
+    "archive": "test/archive/selenium-before-layout-20261116/legacy/suites/staging/run-staging.js",
+    "sha256": "879b47eb3306738a351ac860605b4f9044bc4eb439b1a5414f79a9fa001d3ef4",
+    "action": "moved"
+  },
+  {
+    "old": "legacy/suites/staging/teacher-assignment-edit.spec.js",
+    "archive": "test/archive/selenium-before-layout-20261116/legacy/suites/staging/teacher-assignment-edit.spec.js",
+    "sha256": "2401f02be5a063dce20eae70de69056d38c7e7775245b80faec67d47e985f755",
+    "action": "moved"
+  },
+  {
+    "old": "legacy/tests/login.test.js",
+    "archive": "test/archive/selenium-before-layout-20261116/legacy/tests/login.test.js",
+    "sha256": "e33aaac2791ce9a1a0bbad72ea3392665b14dc742c9646fc245f55f1d7160ac6",
+    "action": "moved"
+  },
+  {
+    "old": "legacy/tests/run-all.js",
+    "archive": "test/archive/selenium-before-layout-20261116/legacy/tests/run-all.js",
+    "sha256": "0229ff93828abf5c6b017ed0e6944de784ed86907c0e78b0304ef644f487035f",
+    "action": "moved"
+  },
+  {
+    "old": "legacy/utils/browser-factory.js",
+    "archive": "test/archive/selenium-before-layout-20261116/legacy/utils/browser-factory.js",
+    "sha256": "7b83be5af5d1a0c18749115e532089c1d553dab258805b466f8aa17fd8ca44a5",
+    "action": "moved"
+  },
+  {
+    "old": "legacy/utils/env-helper.js",
+    "archive": "test/archive/selenium-before-layout-20261116/legacy/utils/env-helper.js",
+    "sha256": "2e8786b72b749be3f569f8f4a20232dfc718cf0bb8e7243d8c4e3992fdf4d4cb",
+    "action": "moved"
+  },
+  {
+    "old": "pages/BasePage.js",
+    "archive": "test/archive/selenium-before-layout-20261116/pages/BasePage.js",
+    "sha256": "20559debd31a5d3195ca39d5c34c723075a36208c53dcd43c899608b4fd13e85",
+    "action": "moved"
+  },
+  {
+    "old": "pages/admin/AdminPage.js",
+    "archive": "test/archive/selenium-before-layout-20261116/pages/admin/AdminPage.js",
+    "sha256": "272df0a300bd02197eedac8d383816e79f1fef8be4f7ecae3776f278377fb4f4",
+    "action": "moved"
+  },
+  {
+    "old": "pages/auth/LoginPage.js",
+    "archive": "test/archive/selenium-before-layout-20261116/pages/auth/LoginPage.js",
+    "sha256": "b22980d7df2ac0814179bc1e7023bfb3c5ac4151941d8530fdb89f24489cd16a",
+    "action": "moved"
+  },
+  {
+    "old": "pages/student/StudentPage.js",
+    "archive": "test/archive/selenium-before-layout-20261116/pages/student/StudentPage.js",
+    "sha256": "8422f711ea4f5dc8eb4152cc46f509a5a1ec15bcdb436951736bce94867bf197",
+    "action": "moved"
+  },
+  {
+    "old": "pages/teacher/TeacherExtendedPage.js",
+    "archive": "test/archive/selenium-before-layout-20261116/pages/teacher/TeacherExtendedPage.js",
+    "sha256": "f11eaca05a3edc58e3d9a93efef74aa3af39733ba79b2a3b8bb2fd79ebb77e0d",
+    "action": "moved"
+  },
+  {
+    "old": "pages/teacher/TeacherPage.js",
+    "archive": "test/archive/selenium-before-layout-20261116/pages/teacher/TeacherPage.js",
+    "sha256": "e4719951ed80607976987b273a6b9eed2bf1c87c296bc48fa07d8ffa69c1495f",
+    "action": "moved"
+  },
+  {
+    "old": "remake/accounts.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/accounts.js",
+    "sha256": "6d7bfffb9b20e1ded51238c8e3a8ddf78484f329e4c7168342873542d12fed16",
+    "action": "moved"
+  },
+  {
+    "old": "remake/admin.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/admin.js",
+    "sha256": "b74c42c93996b049d279a22b2c84c61ae501334a14902ddcdf16df047a39db68",
+    "action": "moved"
+  },
+  {
+    "old": "remake/assignments.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/assignments.js",
+    "sha256": "1b513a53f286893f878bfcf5a94ed8c5e693e8b9a4882092d9538b634a3b8c56",
+    "action": "moved"
+  },
+  {
+    "old": "remake/browser-observer.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/browser-observer.js",
+    "sha256": "8d58fe9d2a6767fd1916a51d637cad42282555f8fe9d9a438296a61a4b8020e3",
+    "action": "moved"
+  },
+  {
+    "old": "remake/build-traceability.py",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/build-traceability.py",
+    "sha256": "577e9f77552cc03b9ff2432bfefcfffedb53a99389a5e7a2a90b131816060642",
+    "action": "moved"
+  },
+  {
+    "old": "remake/catalog.json",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/catalog.json",
+    "sha256": "6e5582b725ea22a540baa9945087d583dbbcd036999ad7a2a76b72c3aef4523b",
+    "action": "moved"
+  },
+  {
+    "old": "remake/cli.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/cli.js",
+    "sha256": "bf9a2355fa53c3379f596e958f2d44bb22ab4f81a3bcfd1780d9a93ad9f27e90",
+    "action": "moved"
+  },
+  {
+    "old": "remake/consolidate.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/consolidate.js",
+    "sha256": "67aa430169ee4d180f014f758a0b8609ff2665e916d71de35fd29974e4d22849",
+    "action": "moved"
+  },
+  {
+    "old": "remake/core.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/core.js",
+    "sha256": "e767202ea7709af92bf206af0d7d1d0efdab94b4f844e207ffc287ee4af7e564",
+    "action": "moved"
+  },
+  {
+    "old": "remake/core.test.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/core.test.js",
+    "sha256": "22003b3db18d2638a66c0acf7c9d2ff68f43349c16aeba817e64bf373e7dec16",
+    "action": "moved"
+  },
+  {
+    "old": "remake/csv-evidence.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/csv-evidence.js",
+    "sha256": "fe153afbd947ae7a251c5dbd292429a2805aff033a603dc46b76d5684c82607a",
+    "action": "moved"
+  },
+  {
+    "old": "remake/csv-evidence.test.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/csv-evidence.test.js",
+    "sha256": "86a8017d56437135d61f3fe90c8b665cdc829d40fcef3124a0eb85c43d32d3f7",
+    "action": "moved"
+  },
+  {
+    "old": "remake/fixtures.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/fixtures.js",
+    "sha256": "2a98a9063f05aa6b4c75da217660b6a85054fcfb6bc033c1c18700dc29caac0e",
+    "action": "moved"
+  },
+  {
+    "old": "remake/grading.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/grading.js",
+    "sha256": "5ae12f732d7e5b68ffb4fe4c6dbf725c556c3599d524ea35451e35d4eae7e33d",
+    "action": "moved"
+  },
+  {
+    "old": "remake/learning.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/learning.js",
+    "sha256": "a733b1953af56a71d37617dd3cb8584ee4c9b21def6d9202445dd40d3089fcd1",
+    "action": "moved"
+  },
+  {
+    "old": "remake/login.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/login.js",
+    "sha256": "f19cf2a2e6c531f76c49f0496e6c56ee294345055584c978298f647350fb9699",
+    "action": "moved"
+  },
+  {
+    "old": "remake/management.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/management.js",
+    "sha256": "aad707fd42405ac9af8f49905234831e6e76cc9c32822d7331f5976d42850026",
+    "action": "moved"
+  },
+  {
+    "old": "remake/mapping-review.test.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/mapping-review.test.js",
+    "sha256": "8bdd71c76223ece6bd0b7a244a1c41fb75e8ba63b470460454147e9e22a8fb0a",
+    "action": "moved"
+  },
+  {
+    "old": "remake/nfr.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/nfr.js",
+    "sha256": "b0df60562c4f683ef66a17a6fd50ec95b5f099657e835a7a057b7a62a4c7dc69",
+    "action": "moved"
+  },
+  {
+    "old": "remake/personal.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/personal.js",
+    "sha256": "27f8f5a623ae75452345c6ef3e3b4186a687df3a137aa25451541c43c8eedeec",
+    "action": "moved"
+  },
+  {
+    "old": "remake/profile.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/profile.js",
+    "sha256": "eed1e56276f624cad4c7c7d423c307252ab18012f5803ae6f104d335f49309c4",
+    "action": "moved"
+  },
+  {
+    "old": "remake/provenance.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/provenance.js",
+    "sha256": "45ee3f541ef35cf0591d475d15a1e5a67a0ad71767057dab9381d7d0a0c28886",
+    "action": "moved"
+  },
+  {
+    "old": "remake/read-cases.py",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/read-cases.py",
+    "sha256": "95841796500c94a97337a9f1694a5c3e8c05d5784e10832c5479216366d65c82",
+    "action": "moved"
+  },
+  {
+    "old": "remake/README.md",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/README.md",
+    "sha256": "4a3b27c8228c4373899f1e057e7b174c6d57957923b9ed8546fee0dc5d76d7eb",
+    "action": "moved"
+  },
+  {
+    "old": "remake/recover-cleanup.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/recover-cleanup.js",
+    "sha256": "aa380d027a84a33fa0a18ab8cacc9cc516af32a07dec1fabd0035f7d0a4c3d94",
+    "action": "moved"
+  },
+  {
+    "old": "remake/report-viewer.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/report-viewer.js",
+    "sha256": "30dfd0dca668bdad680f8baddcce3f3f390f7d4a3d7d7b79afc098edd198feb7",
+    "action": "moved"
+  },
+  {
+    "old": "remake/run-batches.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/run-batches.js",
+    "sha256": "b4dc13d0df1808ef1374f44e57dfb45c220f23f92e8b5d98803a2e5fa09905fb",
+    "action": "moved"
+  },
+  {
+    "old": "remake/run.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/run.js",
+    "sha256": "ab9ad1b6dc5bc55f309a2468a579c6df19479837bb36182035fb2244c2a785da",
+    "action": "moved"
+  },
+  {
+    "old": "remake/time.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/time.js",
+    "sha256": "927b186edbdf96ba6769de0e40c1e1c04072b939b7772a782e3cf325d6e4bbbb",
+    "action": "moved"
+  },
+  {
+    "old": "remake/ui.js",
+    "archive": "test/archive/selenium-before-layout-20261116/remake/ui.js",
+    "sha256": "5a57f300e6f24a92ca8e0f44f96ca0a1ebb02e6efbeed5524eeb90248644adb9",
+    "action": "moved"
+  },
+  {
+    "old": "support/admin/assertions.js",
+    "archive": "test/archive/selenium-before-layout-20261116/support/admin/assertions.js",
+    "sha256": "082efa1839e7c436532c2f54cb19707244c9fb24eff0dbbc2744b39bf58eb695",
+    "action": "moved"
+  },
+  {
+    "old": "support/admin/extended-scenarios.js",
+    "archive": "test/archive/selenium-before-layout-20261116/support/admin/extended-scenarios.js",
+    "sha256": "624aac016d7ed6d133cc5a091377f1c50b9b6b860d1abd4fadf0ef2fe5d47473",
+    "action": "moved"
+  },
+  {
+    "old": "support/admin/fixtures.js",
+    "archive": "test/archive/selenium-before-layout-20261116/support/admin/fixtures.js",
+    "sha256": "6fd840612905c1b87d53929eadf1850c23e214f6bec6c4855544855a2b9ad951",
+    "action": "moved"
+  },
+  {
+    "old": "support/admin/issue-registry.js",
+    "archive": "test/archive/selenium-before-layout-20261116/support/admin/issue-registry.js",
+    "sha256": "ae51e53a4164df267d2623cd18036b8b52765cfda6702ccc37442929c4cede48",
+    "action": "moved"
+  },
+  {
+    "old": "support/admin/network.js",
+    "archive": "test/archive/selenium-before-layout-20261116/support/admin/network.js",
+    "sha256": "2064db8db7c927fe5780591382e1ea9b7aa8973b17573ff7bbb06fada1e4f846",
+    "action": "moved"
+  },
+  {
+    "old": "support/admin/options.js",
+    "archive": "test/archive/selenium-before-layout-20261116/support/admin/options.js",
+    "sha256": "5425218441e44c811f8419e2fa36bd80d31848064f7bb5faaf9d8ea7ffd131a0",
+    "action": "moved"
+  },
+  {
+    "old": "support/admin/runtime.js",
+    "archive": "test/archive/selenium-before-layout-20261116/support/admin/runtime.js",
+    "sha256": "f7c068ce23feb0ebe1fbe05af7c62c2816998e945897b0dee4a61e2046f73139",
+    "action": "moved"
+  },
+  {
+    "old": "support/admin/staging-health.js",
+    "archive": "test/archive/selenium-before-layout-20261116/support/admin/staging-health.js",
+    "sha256": "579440dffd8abdadca2c359a38645b28d0ee2f21bb40525fb5dc9d157e2c669e",
+    "action": "moved"
+  },
+  {
+    "old": "support/student/failure-policy.js",
+    "archive": "test/archive/selenium-before-layout-20261116/support/student/failure-policy.js",
+    "sha256": "2dea32084ef34c85796511f90060f6048634e7dcef418e0ddd540d90c1d3909c",
+    "action": "moved"
+  },
+  {
+    "old": "support/student/fixtures.js",
+    "archive": "test/archive/selenium-before-layout-20261116/support/student/fixtures.js",
+    "sha256": "c7b860bb9409c75d365bcb2071c6a99a36909f8d3943ebfaeaa9ff67c105df5c",
+    "action": "moved"
+  },
+  {
+    "old": "support/student/network.js",
+    "archive": "test/archive/selenium-before-layout-20261116/support/student/network.js",
+    "sha256": "2064db8db7c927fe5780591382e1ea9b7aa8973b17573ff7bbb06fada1e4f846",
+    "action": "moved"
+  },
+  {
+    "old": "support/student/quick-fixtures.js",
+    "archive": "test/archive/selenium-before-layout-20261116/support/student/quick-fixtures.js",
+    "sha256": "fa0c7ec3c034fa9ccdb71b00941a1e8059cd08f0953f693f8ad5a87e43be1e9e",
+    "action": "moved"
+  },
+  {
+    "old": "support/student/runtime.js",
+    "archive": "test/archive/selenium-before-layout-20261116/support/student/runtime.js",
+    "sha256": "59bac333b388354d8c5b809a810661dc21c7ebabefb46785ee3319a8796bd7cc",
+    "action": "moved"
+  },
+  {
+    "old": "support/student/scenario-plan.js",
+    "archive": "test/archive/selenium-before-layout-20261116/support/student/scenario-plan.js",
+    "sha256": "62ed07d17363ffaedf8dbd00100e4f2de034e855bb068d65ad40b47eeff1d4ca",
+    "action": "moved"
+  },
+  {
+    "old": "support/student/staging-health.js",
+    "archive": "test/archive/selenium-before-layout-20261116/support/student/staging-health.js",
+    "sha256": "71e5ac7f48dc0b834e31aa669857d087cf1be7900af61b73e5aa0202cc60c205",
+    "action": "moved"
+  },
+  {
+    "old": "support/student/ui-contract.js",
+    "archive": "test/archive/selenium-before-layout-20261116/support/student/ui-contract.js",
+    "sha256": "79000a2f3ee61238edf473a5f2f7e03209a3ec4a5c81389fda612b9f08e23d30",
+    "action": "moved"
+  },
+  {
+    "old": "support/teacher/classification.js",
+    "archive": "test/archive/selenium-before-layout-20261116/support/teacher/classification.js",
+    "sha256": "f85a8701492b53c2dfc2aad0b6a26966ceff8109abf4927c947cf753c9c56147",
+    "action": "moved"
+  },
+  {
+    "old": "support/teacher/cleanup-fixtures.js",
+    "archive": "test/archive/selenium-before-layout-20261116/support/teacher/cleanup-fixtures.js",
+    "sha256": "fa4911f962cda3adbd8f08a8531e15cbdfe6d41eb1a625f2af9603cfe994afa6",
+    "action": "moved"
+  },
+  {
+    "old": "support/teacher/cleanup.js",
+    "archive": "test/archive/selenium-before-layout-20261116/support/teacher/cleanup.js",
+    "sha256": "4241598448476e4f63dd3421de752100cd39b401a1d77add367c0c77c42f19a7",
+    "action": "moved"
+  },
+  {
+    "old": "support/teacher/config.js",
+    "archive": "test/archive/selenium-before-layout-20261116/support/teacher/config.js",
+    "sha256": "cf46f005a62504eeb44ee7d3ae6ad4b9b11422244e16a2e2577d15cdf2d5a486",
+    "action": "moved"
+  },
+  {
+    "old": "support/teacher/expanded-api.js",
+    "archive": "test/archive/selenium-before-layout-20261116/support/teacher/expanded-api.js",
+    "sha256": "2f6da04382803cf5b1936230f5864dd31449e9374492f8391b47b35b2cc9d05e",
+    "action": "moved"
+  },
+  {
+    "old": "support/teacher/prepare-fixtures.js",
+    "archive": "test/archive/selenium-before-layout-20261116/support/teacher/prepare-fixtures.js",
+    "sha256": "ec9b3c4f06c643c1e3c1ed697e7e58519b59655894d40b8c3f5cd74793fc0766",
+    "action": "moved"
+  },
+  {
+    "old": "support/teacher/report.js",
+    "archive": "test/archive/selenium-before-layout-20261116/support/teacher/report.js",
+    "sha256": "fb3d8626191bd0233721eb713ec7342e934d6adaf3a043f9cc56e2a73b94846e",
+    "action": "moved"
+  },
+  {
+    "old": "support/teacher/run-lock.js",
+    "archive": "test/archive/selenium-before-layout-20261116/support/teacher/run-lock.js",
+    "sha256": "16a685447e3ce001236cc4cf799af7b0cae14f520f74f620b6f211adb8355027",
+    "action": "moved"
+  },
+  {
+    "old": "tests/framework.test.mjs",
+    "archive": "test/archive/selenium-before-layout-20261116/tests/framework.test.mjs",
+    "sha256": "34f54935d4f700d395d0cf7a4adb9b9f8e5effc59284f3f74dd0e37e03a10d87",
+    "action": "moved"
+  },
+  {
+    "old": "tests/admin/cases.js",
+    "archive": "test/archive/selenium-before-layout-20261116/tests/admin/cases.js",
+    "sha256": "80227a8707899f81addc0aea6f7e484de8442e3145b90c648fdb3d00ba76e467",
+    "action": "moved"
+  },
+  {
+    "old": "tests/admin/procedures.js",
+    "archive": "test/archive/selenium-before-layout-20261116/tests/admin/procedures.js",
+    "sha256": "a31bbbae24ef75fbf624b84d8b1fd3fd833b52b970c5dd0252d8a47c4813f735",
+    "action": "moved"
+  },
+  {
+    "old": "tests/auth/login.test.js",
+    "archive": "test/archive/selenium-before-layout-20261116/tests/auth/login.test.js",
+    "sha256": "6879440d48771e98b900e5f0fe3211ff583901c417c475bfbddf059aea516fae",
+    "action": "moved"
+  },
+  {
+    "old": "tests/framework/admin-extensions.test.js",
+    "archive": "test/archive/selenium-before-layout-20261116/tests/framework/admin-extensions.test.js",
+    "sha256": "85b7b9751f64806d5273518e4d00796621abefb4fdcf7958efd343c81ef8bdcc",
+    "action": "moved"
+  },
+  {
+    "old": "tests/framework/admin.test.js",
+    "archive": "test/archive/selenium-before-layout-20261116/tests/framework/admin.test.js",
+    "sha256": "bb3d0ac0cf6703a60e4a47cf8667a821b952db51adb49678b176e3e4cd2f066f",
+    "action": "moved"
+  },
+  {
+    "old": "tests/framework/cleanup.test.js",
+    "archive": "test/archive/selenium-before-layout-20261116/tests/framework/cleanup.test.js",
+    "sha256": "7bb6daccc066f64a0c6acb6c9f8e2f67b480611f4725f134acc88b1280d9da27",
+    "action": "moved"
+  },
+  {
+    "old": "tests/framework/config.test.js",
+    "archive": "test/archive/selenium-before-layout-20261116/tests/framework/config.test.js",
+    "sha256": "153d3c6f1305f7731168a84c12f5945b9b5728f9894ed8dbe00380806607465a",
+    "action": "moved"
+  },
+  {
+    "old": "tests/framework/harness.test.js",
+    "archive": "test/archive/selenium-before-layout-20261116/tests/framework/harness.test.js",
+    "sha256": "960378e7f6f3d0151aeb8b88983ccfe595d081e02b8d5d1eec7c3efad3695bbf",
+    "action": "moved"
+  },
+  {
+    "old": "tests/framework/outside-class.test.js",
+    "archive": "test/archive/selenium-before-layout-20261116/tests/framework/outside-class.test.js",
+    "sha256": "4a531ab466f496d9155608af98985165b80da6b214f9ae19013aaf29b178f908",
+    "action": "moved"
+  },
+  {
+    "old": "tests/framework/postman-039.test.js",
+    "archive": "test/archive/selenium-before-layout-20261116/tests/framework/postman-039.test.js",
+    "sha256": "7be72fc936f94d83908eb0c8d92bf143ae6501dede6ce966eaf7f44cad462b57",
+    "action": "moved"
+  },
+  {
+    "old": "tests/framework/student-contract.test.js",
+    "archive": "test/archive/selenium-before-layout-20261116/tests/framework/student-contract.test.js",
+    "sha256": "5e54594482e7dd8e17a0ba47ed0d335edca85312e82e6fc2956d54477b5f279d",
+    "action": "moved"
+  },
+  {
+    "old": "tests/framework/student-health.test.js",
+    "archive": "test/archive/selenium-before-layout-20261116/tests/framework/student-health.test.js",
+    "sha256": "cc0a2fe21a8ea10ef5f6bad675f8f8e3fe00c85dba2096eded29847fc59239e5",
+    "action": "moved"
+  },
+  {
+    "old": "tests/framework/student-menu.test.js",
+    "archive": "test/archive/selenium-before-layout-20261116/tests/framework/student-menu.test.js",
+    "sha256": "2dc7514561644dbcc6c30dbd4bf6700d260c209859f0e3f79f9391d73f9b5f64",
+    "action": "moved"
+  },
+  {
+    "old": "tests/framework/student-module-contract.test.js",
+    "archive": "test/archive/selenium-before-layout-20261116/tests/framework/student-module-contract.test.js",
+    "sha256": "182ffef584377a9ce7de0318262dfcae418887f38a352732a52b533b02495b0d",
+    "action": "moved"
+  },
+  {
+    "old": "tests/framework/student-quick.test.js",
+    "archive": "test/archive/selenium-before-layout-20261116/tests/framework/student-quick.test.js",
+    "sha256": "602e19a92d062b0b60726c0c606de4d5d3a110660c164df4f79e5493b706922e",
+    "action": "moved"
+  },
+  {
+    "old": "tests/framework/student-runtime.test.js",
+    "archive": "test/archive/selenium-before-layout-20261116/tests/framework/student-runtime.test.js",
+    "sha256": "ae4b438ac566f4c7d4fb2801ac1c271da1f482e02ed6d226c3d1d3314b8214ce",
+    "action": "moved"
+  },
+  {
+    "old": "tests/framework/student.test.js",
+    "archive": "test/archive/selenium-before-layout-20261116/tests/framework/student.test.js",
+    "sha256": "b42567665c412ecb897e8c57e6c7b4e80cbe6d95a5ef1cbe4a111baf2598f183",
+    "action": "moved"
+  },
+  {
+    "old": "tests/framework/teacher.test.js",
+    "archive": "test/archive/selenium-before-layout-20261116/tests/framework/teacher.test.js",
+    "sha256": "8964ba103ac4f5a757e23d086859c429d918bd7277e786d4897911f96ec6b53d",
+    "action": "moved"
+  },
+  {
+    "old": "tests/student/cases.js",
+    "archive": "test/archive/selenium-before-layout-20261116/tests/student/cases.js",
+    "sha256": "69bed9b39799d2f52d22ad20c0f17df18424fb985a191f0de23dde91ab5df4ed",
+    "action": "moved"
+  },
+  {
+    "old": "tests/student/navigation-cases.js",
+    "archive": "test/archive/selenium-before-layout-20261116/tests/student/navigation-cases.js",
+    "sha256": "7b39cdc7428bd769242fd4743f6e00f564cb9b1777abc00b067483463b407faf",
+    "action": "moved"
+  },
+  {
+    "old": "tests/teacher/cases.js",
+    "archive": "test/archive/selenium-before-layout-20261116/tests/teacher/cases.js",
+    "sha256": "c4b6c1246f080aa417f62db1fbd95e608f0b600d3c38f4706c0d2453c73c8454",
+    "action": "moved"
+  },
+  {
+    "old": "tests/teacher/expanded-cases.js",
+    "archive": "test/archive/selenium-before-layout-20261116/tests/teacher/expanded-cases.js",
+    "sha256": "551851dbad8bf9f408debf17f4c2b28644ca3dc48a041f9475ec96693ab91c76",
+    "action": "moved"
+  },
+  {
+    "old": "tools/build-039-postman.mjs",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/build-039-postman.mjs",
+    "sha256": "4ec31ae806400d59deff5d5bfbdc0764393256276a8a7374f95614bcc5f5ea8a",
+    "action": "moved"
+  },
+  {
+    "old": "tools/capture-more-screens.mjs",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/capture-more-screens.mjs",
+    "sha256": "fedb2e04268a5fd2c1f992f7dbd3b1c9fff1a6f77aa956514bd0952a8b659b31",
+    "action": "moved"
+  },
+  {
+    "old": "tools/capture-teacher-detail.mjs",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/capture-teacher-detail.mjs",
+    "sha256": "ed4e68d3f64679c89ece907a076cdf0ea188ee9b597bef4370795d38b9663b61",
+    "action": "moved"
+  },
+  {
+    "old": "tools/check-student-runtime.mjs",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/check-student-runtime.mjs",
+    "sha256": "bf4522f020697700fbb06581e000ff7a5c265cb5bcbbd23061933e6ab9def06d",
+    "action": "moved"
+  },
+  {
+    "old": "tools/check-student-staging.mjs",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/check-student-staging.mjs",
+    "sha256": "21c8975ffcf6ef76718a5dc4b2ab5ce4c5b859bb2e3d36ec42f6c0706821c2b9",
+    "action": "moved"
+  },
+  {
+    "old": "tools/deep-audit-runner.mjs",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/deep-audit-runner.mjs",
+    "sha256": "4203834cbfb86f9a0bd3ee36bde360994d7f82312f0c880efc0c02083b4dce7e",
+    "action": "moved"
+  },
+  {
+    "old": "tools/document-admin-cases.mjs",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/document-admin-cases.mjs",
+    "sha256": "2bc632602e4eb4fc459a819a4c6ef9b682f004b2901155e0570cf644b8ce41aa",
+    "action": "moved"
+  },
+  {
+    "old": "tools/document-student-cases.mjs",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/document-student-cases.mjs",
+    "sha256": "f9da5e45d99b330915d7da7bd2ca3b1b9baa6ae5bc905d0425f22c9ac7d58bc3",
+    "action": "moved"
+  },
+  {
+    "old": "tools/document-teacher-cases.mjs",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/document-teacher-cases.mjs",
+    "sha256": "98f8618aa864293080e046a420e25681645c9660da83deda8b7b9cea5412b6e7",
+    "action": "moved"
+  },
+  {
+    "old": "tools/inspect-student.mjs",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/inspect-student.mjs",
+    "sha256": "1178396369436f95a23d75df1b4786a88b73a394aa7df673233c64dd81449b72",
+    "action": "moved"
+  },
+  {
+    "old": "tools/local-comprehensive-chaos-audit.mjs",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/local-comprehensive-chaos-audit.mjs",
+    "sha256": "f17ddecdeedaa7a1528066821139a677aeda38893878748a701b30e4cf192dab",
+    "action": "moved"
+  },
+  {
+    "old": "tools/map-admin-ui.mjs",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/map-admin-ui.mjs",
+    "sha256": "d2ae1b731401da1dcfcf919722f485b0cebfed96112943f499f8916343997cc8",
+    "action": "moved"
+  },
+  {
+    "old": "tools/map-student-ui.mjs",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/map-student-ui.mjs",
+    "sha256": "db9b072e9e3882ab9f31fc4aba9db2ad8273aa367b6622ea7a7ecea7a37645f1",
+    "action": "moved"
+  },
+  {
+    "old": "tools/recheck-admin-create-api.mjs",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/recheck-admin-create-api.mjs",
+    "sha256": "ccc21b864475840145cfc56ca604da2f8f3c33a00fb3235716e99bf5beda7c85",
+    "action": "moved"
+  },
+  {
+    "old": "tools/run-5-personas-lifecycle-audit.mjs",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/run-5-personas-lifecycle-audit.mjs",
+    "sha256": "621498d0a4a49425f0aaa70ef01327dc07bc00ceb120f8ddde57cf74ec68837e",
+    "action": "moved"
+  },
+  {
+    "old": "tools/run-full-audit-lifecycle.mjs",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/run-full-audit-lifecycle.mjs",
+    "sha256": "a50ea49ec2eb807b5aebd62b1fa5d2847609d747e205d30a4b2c74634bff506a",
+    "action": "moved"
+  },
+  {
+    "old": "tools/run-srs-full-live-audit.mjs",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/run-srs-full-live-audit.mjs",
+    "sha256": "4bb0df206781b6c3805d00d0ad8dbee57b11e21af0b60aea594b22cd1cc3a1e8",
+    "action": "moved"
+  },
+  {
+    "old": "tools/run-staging-full-audit.mjs",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/run-staging-full-audit.mjs",
+    "sha256": "189687d1b0b160e5150279bc9b1301d28f23508947961998cdb104bfd81b9905",
+    "action": "moved"
+  },
+  {
+    "old": "tools/test-connection.mjs",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/test-connection.mjs",
+    "sha256": "208d40374f54a267631b771aaf8ac1270f2118b5b55c4f97dc5e7f59cde7d91e",
+    "action": "moved"
+  },
+  {
+    "old": "tools/test-inspect.mjs",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/test-inspect.mjs",
+    "sha256": "e9b77eb18590da224bd11a8c7dbb5e7cb7e0355c239bba3c3287c89b4c6b3d99",
+    "action": "moved"
+  },
+  {
+    "old": "tools/watch-admin.mjs",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/watch-admin.mjs",
+    "sha256": "04bc337087a7f1c4a643a91bcb2573ecb86b898eadff0335d0566f20535e8446",
+    "action": "moved"
+  },
+  {
+    "old": "utils/browser-factory.js",
+    "archive": "test/archive/selenium-before-layout-20261116/utils/browser-factory.js",
+    "sha256": "bda64a246ff378aeb6afae4896f7f5e2d5ac7c30e275de687a4501faae696546",
+    "action": "moved"
+  },
+  {
+    "old": "utils/reporter.js",
+    "archive": "test/archive/selenium-before-layout-20261116/utils/reporter.js",
+    "sha256": "07a87e8ec986630c846b4c21fd21651fb53a2a594e22ba0ecd6a2473f564c537",
+    "action": "moved"
+  },
+  {
+    "old": "utils/suite-reporter.js",
+    "archive": "test/archive/selenium-before-layout-20261116/utils/suite-reporter.js",
+    "sha256": "d69d91aab543e9529c0c2195b75f489b81dd034209f515bc7eace9b61026813e",
+    "action": "moved"
+  },
+  {
+    "old": "tools/verify-admin-created-users.mjs",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/verify-admin-created-users.mjs",
+    "sha256": "a7cb1b1064a086020845fc9e588b67c48d09e8bb1f6d5fbd61a2f7d44c4268ad",
+    "action": "moved"
+  },
+  {
+    "old": "test/scripts/QA29-Cleanup.cmd",
+    "archive": "test/archive/selenium-before-layout-20261116/workspace-scripts/QA29-Cleanup.cmd",
+    "sha256": "2d01a9b3ee5feb1c48f35d5a1ce10fc94521e7fce7c97bfd2986b6aab818b75f",
+    "action": "moved"
+  },
+  {
+    "old": "test/scripts/QA29-Prepare-Fixtures.cmd",
+    "archive": "test/archive/selenium-before-layout-20261116/workspace-scripts/QA29-Prepare-Fixtures.cmd",
+    "sha256": "ae89baa95b8c59afaf4dcc1caddb8c6db95b23269a687461e8de07a58ed9fdb0",
+    "action": "moved"
+  },
+  {
+    "old": "test/scripts/QA29-Run-Report.cmd",
+    "archive": "test/archive/selenium-before-layout-20261116/workspace-scripts/QA29-Run-Report.cmd",
+    "sha256": "81325b829acfd6fd567b46d7990df71e9ac5bc2cb587ea42614a3cd622bae435",
+    "action": "moved"
+  },
+  {
+    "old": "test/scripts/QA29-Run-Teacher.cmd",
+    "archive": "test/archive/selenium-before-layout-20261116/workspace-scripts/QA29-Run-Teacher.cmd",
+    "sha256": "a48bc960fa3fabaf0e177ee815a50ce57517d2324b2d9f27ccc917be1c0fee94",
+    "action": "moved"
+  },
+  {
+    "old": "test/scripts/QA29-Watch-Teacher.cmd",
+    "archive": "test/archive/selenium-before-layout-20261116/workspace-scripts/QA29-Watch-Teacher.cmd",
+    "sha256": "2873fb5da362b9d97facd75b736067622149855ac94c190eae88f1f281d1c2f2",
+    "action": "moved"
+  },
+  {
+    "old": "test/scripts/QA30-Run-Report.cmd",
+    "archive": "test/archive/selenium-before-layout-20261116/workspace-scripts/QA30-Run-Report.cmd",
+    "sha256": "a58f02deef261865faf79c80e13ce7597bf0b419416ee93383f5887ac8c82094",
+    "action": "moved"
+  },
+  {
+    "old": "test/scripts/QA30-Run-Student.cmd",
+    "archive": "test/archive/selenium-before-layout-20261116/workspace-scripts/QA30-Run-Student.cmd",
+    "sha256": "ef5fe394418434a1c7cf7a998cccdd4eba4f486cecebd2d5f574fd93b55eab06",
+    "action": "moved"
+  },
+  {
+    "old": "test/scripts/QA30-Watch-Student.cmd",
+    "archive": "test/archive/selenium-before-layout-20261116/workspace-scripts/QA30-Watch-Student.cmd",
+    "sha256": "52f5b2a2a9d96b5b696f4caf45cd43be1e693bb8170a5cd123655e9b581759fd",
+    "action": "moved"
+  },
+  {
+    "old": "test/scripts/QA31-Run-Report.cmd",
+    "archive": "test/archive/selenium-before-layout-20261116/workspace-scripts/QA31-Run-Report.cmd",
+    "sha256": "8eb0763d026d09c224db6ee8ed1ce9585a9563b9f6d49754e7c72fd5fab4e327",
+    "action": "moved"
+  },
+  {
+    "old": "test/scripts/QA31-Watch-Admin.cmd",
+    "archive": "test/archive/selenium-before-layout-20261116/workspace-scripts/QA31-Watch-Admin.cmd",
+    "sha256": "f69bc494d6430de1df07962a0a8cd23a178f18cedf12273a0d3e6c2ec94cab8f",
+    "action": "moved"
+  },
+  {
+    "old": "tools/Run-Report.ps1",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/Run-Report.ps1",
+    "sha256": "c3645e707debd1a1a5ca8d9828eea98a9494f4f0ce79f84c198049da7dc78f47",
+    "action": "moved"
+  },
+  {
+    "old": "tools/Run-Student.ps1",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/Run-Student.ps1",
+    "sha256": "d8f00c513b5aa3904a67c28ae512da60ac0bf988085b98f4ecc599a173c8e08a",
+    "action": "moved"
+  },
+  {
+    "old": "tools/Student-Menu.ps1",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/Student-Menu.ps1",
+    "sha256": "ad8134f816ac46df790a212ee4c7faddc1302e4f5683778795d3a23e04cbf02b",
+    "action": "moved"
+  },
+  {
+    "old": "tools/Test-Student-Menu.ps1",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/Test-Student-Menu.ps1",
+    "sha256": "d48b4839a8fecd6f97b6db058b47c781f19761cf4c81ac4c9d22e11692102631",
+    "action": "moved"
+  },
+  {
+    "old": "tools/Watch-Student.ps1",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/Watch-Student.ps1",
+    "sha256": "7aee98251c9cf216be2ee7118a91881b37278e2515f81e02eb75bc6c4b82bb89",
+    "action": "moved"
+  },
+  {
+    "old": "tools/Watch-Teacher.ps1",
+    "archive": "test/archive/selenium-before-layout-20261116/tools/Watch-Teacher.ps1",
+    "sha256": "3a8b7e2e5f4eb2a9df06fe4dfad31d0dfeed4c5de6615098904c475620101ff7",
+    "action": "moved"
+  },
+  {
+    "old": "pages/admin/.gitkeep",
+    "archive": "test/archive/selenium-before-layout-20261116/pages/admin/.gitkeep",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "action": "moved"
+  },
+  {
+    "old": "pages/student/.gitkeep",
+    "archive": "test/archive/selenium-before-layout-20261116/pages/student/.gitkeep",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "action": "moved"
+  },
+  {
+    "old": "pages/teacher/.gitkeep",
+    "archive": "test/archive/selenium-before-layout-20261116/pages/teacher/.gitkeep",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "action": "moved"
+  },
+  {
+    "old": "support/student/issue-links.json",
+    "archive": "test/archive/selenium-before-layout-20261116/support/student/issue-links.json",
+    "sha256": "2d1513c0466ba27c83698359ed99675d8321e05526c2f4cf2fc000e4c5dd5b4a",
+    "action": "moved"
+  },
+  {
+    "old": "legacy/config.json",
+    "privateArchive": "D:\\ki7\\prj1\\backups\\selenium-before-layout-20261116-232744\\retired-state\\legacy\\config.json",
+    "sha256": "00679c1b4c022d4d2fe147ced74117d8339b4dae7cb88fa4cfc78135d05fe9dd",
+    "action": "moved to private backup"
+  }
+]

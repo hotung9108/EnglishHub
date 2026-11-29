@@ -1,0 +1,15 @@
+{
+  "id": "empty-class-guidance",
+  "caseIds": [
+    "CLV_003"
+  ],
+  "startedAt": "2026-11-16T13:19:07.573Z",
+  "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\empty-class-guidance",
+  "steps": [],
+  "status": "OBSERVED",
+  "actual": {
+    "text": "Lớp học của tôi\nTất cả lớp học\n0\nĐang diễn ra\n0\nĐã hoàn thành\n0\nChứng chỉ hoàn thành\n0\nTất cả (0)\nĐang diễn ra (0)\nĐã hoàn thành (0)\nBạn chưa tham gia lớp học nào\nKhi bạn được ghi danh vào lớp học, thông tin lớp và bài tập sẽ xuất hiện tại đây."
+  },
+  "events": [],
+  "finishedAt": "2026-11-16T13:19:10.749Z"
+}

@@ -1,0 +1,89 @@
+{
+  "supersedesPrevious": true,
+  "currentSource": "test/requirements/pending.json",
+  "questions": [
+    {
+      "id": "PENDING-WRITING-FILE-CAP",
+      "title": "Thống nhất giới hạn tệpWriting của FE và mô tảPR",
+      "question": "PR389 mô tả 20 MB nhưng source đã merge chặn 10 MiB; AI contractPR 301 cũng chặn 10 MiB. Chốt con số ở UI upload là 10 MiB hay 20 MiB, và nếu cho upload>10 MiB thì luồng AI xử lý thế nào?",
+      "sources": [
+        "pr:389",
+        "pr:301",
+        "card:NUwfwIzi"
+      ],
+      "evidence": "origin/develop StudentAssignmentWriting.tsx: maxSize=10*1024*1024. Đây là mâu thuẫn nguồn, không phải chưa biết ngưỡngAI 10 MiB.",
+      "example": "FileWriting 12 MiB: UI chặn ngay, hay cho lưu rồi giải thích chưa thểAI chấm?",
+      "affected": [
+        "UC016",
+        "UC025"
+      ],
+      "reason": "Conflicting accepted description and merged implementation"
+    },
+    {
+      "id": "PENDING-WRITING-FILE-FORMATS",
+      "title": "Phạm vi nhậnTXT/DOC/PDF/DOCX",
+      "question": "ACFE 102 yêu cầu đọcTXT và chặnTXT<20 từ; PR389 nóiPDF/DOCX/DOC, trong khi UI chỉ nêuPDF/DOCX và xét MIME. Chốt danh sách định dạng nhập ở mànWriting, đặc biệtTXT, để đồng bộAC/PR/UI.",
+      "sources": [
+        "card:NUwfwIzi",
+        "pr:389"
+      ],
+      "evidence": "TXT đã được nêu trong task nhưng không được mô tả cùng cách ở bảnPRmerged; đừng lẫn tệp essay.txt do ứng dụng tự đóng gói vớiTXTngười dùng chọn.",
+      "example": "Người dùng chọnTXT 30 từ: phải nhận để đếm từ hay báo không hỗ trợ?",
+      "affected": [
+        "UC016"
+      ],
+      "reason": "Conflicting task acceptance criteria and merged feature description"
+    },
+    {
+      "id": "PENDING-WRITING-MIN-FILE",
+      "title": "TệpPDF/DOCX nhỏ hơn 1 KB",
+      "question": "TaskFE 102 ghiPDF/DOCX tối thiểu>1 KB; bảnmerged chỉ chặn 0 byte. Chốt có thật sự bắt buộc>1 KB không, hay chỉ chặn rỗng và kiểm nội dung trích xuất?",
+      "sources": [
+        "card:NUwfwIzi",
+        "pr:389"
+      ],
+      "evidence": "Quy tắc 0 byte đã chốt; phần còn xung đột là 1–1024 bytes. Kích thước>1 KB không chứng minh có 20 từ.",
+      "example": "DOCX hợp lệ 900 bytes nhưng có 20 từ: nhận hay chặn theo kích thước?",
+      "affected": [
+        "UC016"
+      ],
+      "reason": "Task and merged implementation enforce different minimums"
+    },
+    {
+      "id": "PENDING-PASSWORD-COMPARE",
+      "title": "Đối tượng so sánh ở câu mật khẩu không được trùng",
+      "question": "Câu nguyên văn “mật khẩu nhập lại không được trùng” đang so mật khẩu mới với mật khẩu cũ hay mật khẩu đã dùng trước? Chưa tìm được commentquyết định/PRfix giải thích câu này sau khi rà các nguồn đã thu thập.",
+      "sources": [
+        "user:confirmed",
+        "issue:336",
+        "issue:363"
+      ],
+      "evidence": "Passwordpolicy 8+hoa+số đã rõ. UserProfileService mới nhất chỉ kiểm mật khẩu cũ và độ mạnh; chưa có guardtừ chối dùng lại. Việc code chưa guard không tự xác định yêu cầu.",
+      "example": "Mật khẩu cũAbcdef 12, mật khẩu mớiAbcdef 12: có phải từ chối theo câu này không? Ô xác nhận vẫn phải khớp mật khẩu mới.",
+      "affected": [
+        "UC003",
+        "PROF_012"
+      ],
+      "reason": "Ambiguous wording remains after history search"
+    },
+    {
+      "id": "PENDING-LISTENING-AUDIO-CAP",
+      "title": "Trần dung lượng audio đềListening qua presignedPUT",
+      "question": "Cần trần riêng cho audio đề Listening của giáo viên qua presignedS 3. Đã có 25 MiBSpeaking,10 MiBAI document vàBE 90 multipart 10 MiB nhưng chưa thấy nguồn gán một trong các ngưỡng đó cho flowListening direct PUT.",
+      "sources": [
+        "doc:docs/api/file-upload-guide-module-audio-and-submission-files.md",
+        "card:dFQtgh3Y",
+        "pr:329"
+      ],
+      "evidence": "Backendguide nói bytes upload trực tiếpS 3, không quaSpringmultipart. Chưa thấy sốbyte củaListeningđề bài trongAC/docs/PRđã rà; không tự mượn giới hạn khác loại tệp.",
+      "example": "AudiođềListening 11 MiB: policy của flow này cho phép hay chặn? Sau khi có sốbyte mới kiểmlimit−1/limit/limit+1.",
+      "affected": [
+        "UC012",
+        "ASG_008_BELOW",
+        "ASG_008_AT",
+        "ASG_008_ABOVE"
+      ],
+      "reason": "Missing scope-specific limit, not missing all upload policies"
+    }
+  ]
+}

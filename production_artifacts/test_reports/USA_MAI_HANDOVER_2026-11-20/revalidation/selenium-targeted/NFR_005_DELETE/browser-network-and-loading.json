@@ -1,0 +1,247 @@
+{
+  "controls": [
+    {
+      "ariaLabel": null,
+      "className": "select-input font-semibold text-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "SELECT",
+      "text": "Tất cả các lớp\nSEL17951907341437f0376-Main-5ae84d",
+      "title": "",
+      "type": "select-one"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-primary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Giao bài tập mới",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "teacher-pill active",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Tất cả kỹ năng\n0",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "teacher-pill ",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Writing",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "teacher-pill ",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Speaking",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "teacher-pill ",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Reading",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "teacher-pill ",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Listening",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "teacher-search-input",
+      "href": null,
+      "placeholder": "Tìm bài tập theo tên hoặc mã HW...",
+      "tag": "INPUT",
+      "text": "",
+      "title": "",
+      "type": "text"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-primary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Giao bài tập mới ngay",
+      "title": "",
+      "type": "submit"
+    }
+  ],
+  "errors": [],
+  "loading": [
+    {
+      "at": "2026-11-20T16:05:59.321Z",
+      "buttons": [
+        {
+          "disabled": true,
+          "spinner": false,
+          "text": "Đang xác thực..."
+        }
+      ],
+      "route": "/login"
+    }
+  ],
+  "requests": [
+    {
+      "at": "2026-11-20T16:05:59.743Z",
+      "durationMs": 422,
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "query": "",
+      "response": {
+        "accessToken": "[REDACTED]",
+        "message": "Đăng nhập thành công.",
+        "refreshToken": "[REDACTED]",
+        "user": {
+          "email": "sel17951907341437f0376-teacher-44038ad840@example.invalid",
+          "fullName": "Selenium teacher eeadiadiea",
+          "id": 3143,
+          "role": "TEACHER"
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-20T16:05:59.815Z",
+      "durationMs": 71,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel17951907341437f0376-teacher-44038ad840@example.invalid",
+        "fullName": "Selenium teacher eeadiadiea",
+        "id": 3143,
+        "role": "TEACHER",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-20T16:06:00.220Z",
+      "durationMs": 323,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "id": 435,
+            "name": "SEL17951907341437f0376-Main-5ae84d",
+            "status": "ACTIVE",
+            "teacherId": 3143
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-20T16:06:00.313Z",
+      "durationMs": 183,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "id": 435,
+            "name": "SEL17951907341437f0376-Main-5ae84d",
+            "status": "ACTIVE",
+            "teacherId": 3143
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-20T16:06:00.427Z",
+      "durationMs": 208,
+      "method": "GET",
+      "path": "/api/v1/classes/435/assignments",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-20T16:06:00.539Z",
+      "durationMs": 320,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?classId=435&page=1&limit=100",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-20T16:06:00.654Z",
+      "durationMs": 435,
+      "method": "GET",
+      "path": "/api/v1/classes/435/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student bcbdfbjcjb",
+            "memberId": 1324,
+            "studentCode": null,
+            "studentId": 3144
+          },
+          {
+            "fullName": "Selenium other edgfbiegjc",
+            "memberId": 1325,
+            "studentCode": null,
+            "studentId": 3146
+          }
+        ]
+      },
+      "status": 200
+    }
+  ],
+  "url": "https://staging.hotung9108.me/teacher/assignments"
+}

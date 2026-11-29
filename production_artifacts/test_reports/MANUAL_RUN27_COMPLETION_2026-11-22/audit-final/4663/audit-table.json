@@ -1,0 +1,11 @@
+{
+  "text": "EnglishHub\nQuản trị viên\nTỔNG QUAN\nTổng quan\nQUẢN TRỊ HỆ THỐNG\nQuản lý tài khoản\nQuản lý Lớp học\nGiáo viên\nHọc viên\nKẾT QUẢ & TIẾN ĐỘ\nBáo cáo & Thống kê\nLịch Sử Chấm Điểm\nCài đặt hệ thống\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSB\nSelenium UiAdmin bbceecbfdj\nQuản trị viên\nLịch Sử Chấm Điểm\nXuất CSV Lịch Sử\nTất cả bài chấm\n100\nĐã hoàn tất\n41\nAI Đã chấm\n6\nChờ duyệt\n51\nThất bại\n2\nTất cả mức điểm\nĐã có điểm chốt\nChưa có điểm chốt\nMÃ CHẤM TRẠNG THÁI ĐIỂM CHỐT NHẬT KÝ SỬA ĐIỂM\nGR-1155\nĐã hoàn thành\n8\nXem lịch sử sửa điểm\nGR-1154\nĐang chờ duyệt\nChưa có điểm\nXem lịch sử sửa điểm\nGR-1153\nĐang chờ duyệt\nChưa có điểm\nXem lịch sử sửa điểm\nGR-1152\nĐã hoàn thành\n8\nXem lịch sử sửa điểm\nGR-1151\nĐã hoàn thành\n7\nXem lịch sử sửa điểm\nGR-1150\nĐã hoàn thành\n10\nXem lịch sử sửa điểm\nGR-1149\nĐã hoàn thành\n7.5\nXem lịch sử sửa điểm\nGR-1148\nĐã hoàn thành\n10\nXem lịch sử sửa điểm\nGR-1147\nĐã hoàn thành\n10\nXem lịch sử sửa điểm\nGR-1146\nĐang chờ duyệt\nChưa có điểm\nXem lịch sử sửa điểm\nHiển thị 1 - 10 trên tổng số 100 lượt chấm\nSố dòng:\n10\n20\n50\n1\n2\n3\n4\n5\n...\n10\nChi Tiết Kiểm Toán & Lịch Sử Sửa Điểm: GR-1155\nHồ sơ chấm điểm #GR-1155\nTrạng thái\nĐã hoàn thành\nPhương thức\nTEACHER_MANUAL\nĐiểm chốt hiện tại\n8\nLời phê chính thức\nCorrected isolated QA feedback\nNhật Ký Các Lần Sửa Điểm (Change Logs Audit)\nNGƯỜI ĐIỀU CHỈNH ĐIỂM CŨ ĐIỂM MỚI LÝ DO / GHI CHÚ THỜI GIAN\nSelenium teacher gcegdffcad 7.5 8 Manual27 audit correction SEL179532497734409e795 2026-11-22T05:23:11.726032Z\nSelenium teacher gcegdffcad 10 7.5 Isolated QA fixture 2026-11-22T05:23:10.129039Z\nĐóng",
+  "note": "Manual27 audit correction SEL179532497734409e795",
+  "log": {
+    "changedBy": "Selenium teacher gcegdffcad",
+    "oldScore": 7.5,
+    "newScore": 8,
+    "note": "Manual27 audit correction SEL179532497734409e795",
+    "changedAt": "2026-11-22T05:23:11.726032Z"
+  }
+}

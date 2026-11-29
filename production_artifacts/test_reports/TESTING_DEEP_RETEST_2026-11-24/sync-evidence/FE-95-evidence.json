@@ -1,0 +1,67 @@
+{
+  "task": "FE-95",
+  "card": "https://trello.com/c/XpC4pr1t",
+  "pr": 411,
+  "sourceSHA": "454b635dd09e6024160080a4c1493d2291750598",
+  "baseUrl": "https://staging.hotung9108.me",
+  "businessStatus": "passed",
+  "actual": "Đã kiểm lại highlight 3 màu, tải lại vẫn giữ, xóa từng vùng và xóa tất cả. Tab xem bài chữa khôi phục đúng đáp án của lượt đã chọn; đối chiếu đáp án sai và nhận xét từng lượt đều đạt.",
+  "conclusion": "PASS các luồng chức năng đã kiểm. Chuyển Done (Sprint 10).",
+  "note": "Trạng thái thô PASSED chỉ có thể xác nhận phép thu thập. businessStatus là kết luận nghiệp vụ sau đối chiếu PM; không cộng PASS thô để nghiệm thu toàn thẻ. Network body/page text không được đưa vào gói chia sẻ.",
+  "observations": [
+    {
+      "source": "test/selenium/reports/testing-deep-main-20261124/summary.json",
+      "sourceSha256": "e422c4e62817442fd1646410dde51aabbff5cf6d922f24ded23a7efdb6f2ef9a",
+      "runStartedAt": "2026-11-24T15:51:21.209Z",
+      "runFinishedAt": "2026-11-24T15:53:26.298Z",
+      "cleanupErrors": [],
+      "result": {
+        "id": "reading-highlight-colors-persistence-remove",
+        "task": "FE-95",
+        "startedAt": "2026-11-24T15:51:38.170Z",
+        "status": "PASSED",
+        "observed": {
+          "marks": [
+            {
+              "style": null,
+              "text": "SRS READ"
+            },
+            {
+              "style": null,
+              "text": "describe"
+            },
+            {
+              "style": null,
+              "text": "ly prac"
+            }
+          ],
+          "reloadPreserved": true,
+          "singleRemoval": true,
+          "clearAll": true
+        },
+        "url": "https://staging.hotung9108.me/student/assignments/reading/1998?[QUERY_REDACTED]"
+      }
+    },
+    {
+      "source": "test/selenium/reports/testing-deep-extra-20261124/summary.json",
+      "sourceSha256": "18e61120a5a3e705fa4cef8fb8e4b53ce46e1adea7a756c2ba4f410125c2a8bf",
+      "runStartedAt": "2026-11-24T15:51:21.217Z",
+      "runFinishedAt": "2026-11-24T15:54:09.845Z",
+      "cleanupErrors": [],
+      "result": {
+        "id": "reading-review-mode-exact-attempt",
+        "task": "FE-95",
+        "startedAt": "2026-11-24T15:51:34.557Z",
+        "status": "PASSED",
+        "observed": {
+          "url": "https://staging.hotung9108.me/student/assignments/reading/1997?[QUERY_REDACTED]",
+          "wrongAnswer": "banana",
+          "correctAnswer": "apple",
+          "submitButtons": [],
+          "text": "Tổng quan bài thi\nTrang chủ\nDanh sách bài tập\nSEL1795535481217548c93-READING-1aa1cfcd18\nKỸ NĂNG ĐỌC\nREADING PASSAGE\nHighlight\nSEL1795535481217548c93-READING-1aa1cfcd18\nĐọc đoạn văn sau và trả lời các câu hỏi từ 1 đến 1.\nPARAGRAPH 1\nSRS READING: describe daily practice in English.\nChế độ xem lại bài làm & Đối chiếu đáp án (UC020, UC032)\nĐối chiếu trực quan câu trả lời của bạn với đáp án chuẩn, giải thích chi tiết và dẫn chứng bài đọc.\n✓ Đúng: 0 / 1\n✗ Sai: 1\nĐiểm: 0%\nTất cả (1)\nĐúng (0)\nSai (1)\nChưa làm (0)\nDanh sách câu hỏi (1 - 1)\nXem lại câu trả lời và đối chiếu với đáp án chuẩn bên dưới\n1\n1\nTRẢ LỜI NGẮN\n✗ Sai\nSRS question 1: type apple\nĐiền đáp án cho ô trống [1]:\nĐáp án chuẩn: apple\nGiải thích chi tiết & Dẫn chứng\nĐối chiếu với dẫn chứng trong bài đọc và đáp án chuẩn của bài thi.\nCâu trước\nCâu sau\nQuay lại tổng quan bài thi"
+        },
+        "url": "https://staging.hotung9108.me/student/assignments/reading/1997?[QUERY_REDACTED]"
+      }
+    }
+  ]
+}

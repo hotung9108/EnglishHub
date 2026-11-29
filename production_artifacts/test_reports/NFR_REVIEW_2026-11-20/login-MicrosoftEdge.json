@@ -1,0 +1,52 @@
+{
+  "browser": "MicrosoftEdge",
+  "startedAt": "2026-11-20T07:59:15.658Z",
+  "scope": "Public login only; supplemental accessibility, not full USA acceptance",
+  "capabilities": {
+    "browserVersion": "157.0.4341.60"
+  },
+  "viewport": {
+    "dpr": 1,
+    "innerHeight": 451,
+    "innerWidth": 774,
+    "outerHeight": 600,
+    "outerWidth": 800,
+    "url": "https://staging.hotung9108.me/login",
+    "zoom": "1"
+  },
+  "fields": [
+    {
+      "id": "login-email",
+      "label": "Email",
+      "required": true,
+      "type": "email",
+      "visible": true
+    },
+    {
+      "id": "login-password",
+      "label": "Mật khẩu",
+      "required": true,
+      "type": "password",
+      "visible": true
+    },
+    {
+      "id": "",
+      "label": "Ghi nhớ đăng nhập",
+      "required": false,
+      "type": "checkbox",
+      "visible": true
+    }
+  ],
+  "axe": {
+    "version": "4.14.0",
+    "passes": 20,
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 7
+      }
+    ],
+    "violations": []
+  },
+  "finishedAt": "2026-11-20T07:59:19.805Z"
+}

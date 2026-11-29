@@ -1,0 +1,59 @@
+"""Reassess non-passing executions without rewriting historical status."""
+from pathlib import Path
+from datetime import datetime, timezone, timedelta
+from collections import Counter
+import json, csv, html, hashlib
+ROOT=Path(__file__).resolve().parents[2]
+OUT=ROOT/'production_artifacts/test_reports/USA_MAI_HANDOVER_2026-11-20'
+DEST=OUT/'revalidation'
+def load(path,default=None):
+ if not path.exists():return default
+ raw=path.read_bytes()
+ return json.loads(raw.decode('utf-16' if raw.startswith(b'\xff\xfe') else 'utf-8-sig'))
+rows=[]
+def add(source,case,classification,verdict,evidence,reason):
+ rows.append({'source':source,'id':case['id'],'originalStatus':case.get('status',''),'classification':classification,'reviewConclusion':verdict,'reason':reason,'evidence':evidence})
+main=load(OUT/'selenium-main/summary.json')
+for case in main['results']:
+ if case['status']=='PASSED':continue
+ if case['id']=='NFR_001_ASSIGNMENT':
+  add('selenium-main',case,'VALID_PRODUCT_FINDING_WITH_PARTIAL_ORACLE','Giữ FAIL cho tiêu đề thiếu nhãn; không coi cả 7 trường là 7 bug','selenium-targeted/index.html','Chạy lại tái hiện. Tiêu đề chỉ có placeholder vi phạm USA-01. Các trường có chữ Thang điểm/Lớp/heading nhóm cần review riêng vì helper chỉ nhận label tag.')
+ elif case['id']=='NFR_006':
+  add('selenium-main',case,'OVERSTRICT_STRING_ORACLE','Chưa đủ căn cứ lỗi sản phẩm; không ép khớp nguyên chuỗi','selenium-targeted/NFR_006/status-checklist.json','Assertion before.includes(detail) so Bị khóa với Tạm khóa (Blocked). Cùng trạng thái LOCKED nhưng khác cách viết; SRS không quy định trùng mọi ký tự. Review thuật ngữ riêng, không tự chuyển USA-04 thành PASS.')
+ elif case['id']=='NFR_005_DELETE':
+  add('selenium-main',case,'INCOMPLETE_PROCEDURE','BLOCKED đúng với procedure; không phải thiếu quyết định nghiệp vụ','selenium-targeted/index.html','Chưa có hai mẫu cùng hành động để đối chiếu. Cần bổ sung đường đi/fixture; không yêu cầu mọi màn phải có Delete và không tự coi N/A.')
+ else:
+  add('selenium-main',case,'AUTOMATION_VIEWPORT_SETUP','FAIL runner, không xác nhận defect responsive','../layout-matrix.json','Native window không đạt CSS viewport mục tiêu. Đã thay CSS emulation, lưu actual viewport và kiểm lại; ma trận 48 tổ hợp cuối đạt.')
+enabled=load(DEST/'backend-enabled-results.json',{})
+actual={(c['class'],c['name']):c for c in enabled.get('cases',[])}
+for case in load(OUT/'backend-counts.json')['skippedCases']:
+ result=actual.get((case['class'],case['name']),{})
+ add('Backend gốc',{'id':case['class']+'.'+case['name'],'status':'SKIPPED'},'EXPLICIT_DISABLED_RETEST_PASSED',f"Lượt kiểm chứng: {result.get('status','NOT VERIFIED')}",'backend-html/index.html','@Disabled chủ động để tiết kiệm dung lượng. Đã chạy riêng bằng JUnit conditions.deactivate trên DB/LocalStack/MinIO QA; không đổi source annotation. Standard run vẫn SKIP nếu giữ cấu hình; skip không là miễn trừ SRS hoặc bằng chứng PASS.')
+add('CI 09/11',{'id':'R3 delete old finally cannot unlock a new operation on the same answer','status':'FAILED'},'FLAKY_TEST_INVALID_PRECONDITION','Không chứng minh bug old finally; CI historical failure vẫn có thật','ci-phase-events.jsonl','Nguyên bản: 7/8 PASS, 1/8 FAIL. Thêm log: 18/20 PASS, 2/20 FAIL. Trace thất bại lần4: sau first có0 request, sau second có1 request. Mock oldRequest được cấp cho request hiện hành. Resolve nó xóa item đúng luồng hiện hành nên nút Xóa biến mất; test lại quy cho old finally. Cần bảo đảm hai request thực sự được tạo trước khi đánh giá guard.')
+add('Frontend TODO',{'id':'defines scoring precision (0.5 IELTS bands versus arbitrary decimals) before asserting 0.1 policy','status':'TODO'},'STALE_REQUIREMENT_PENDING_MARKER','Lý do chờ quyết định không còn đúng; TODO chưa là test thực thi','requirement-precision.json','DEC-GRADING-PRECISION đã chốt điểm thập phân và dấu phẩy; PR287 là ancestor HEAD. Diagnostic 9.25 PASS; 9,25 fail trong jsdom cần đọc theo locale. Native Chrome/Edge vi-VN nhận9,25 thành9.25; en-US thành925. Không tạo defect phổ quát từ mô phỏng locale không ghi rõ.')
+for directory in ['layout-supplement','layout-supplement-v2','layout-desktop-recheck']:
+ for case in load(OUT/directory/'summary.json',{}).get('results',[]):
+  if case['status']=='PASSED':continue
+  if directory=='layout-supplement':
+   classification='MISSING_CONTEXT_VARIANT';reason='Runner không truyền ctx.variant. Lỗi setup automation, đã sửa và chạy v3.'
+  elif directory=='layout-supplement-v2':
+   classification='MOBILE_DRAWER_HELPER';reason='Helper tìm link trong drawer đang đóng. Đã bấm nút mở menu thật và v3 đạt; không coi sidebar ẩn là defect responsive.'
+  else:
+   classification='TRANSIENT_LOGIN_TIMEOUT';reason='Timeout trước khi thấy login field, chưa tới probe grading. Chạy riêng lại ca này PASS; không xác nhận defect sản phẩm.'
+  add(directory,case,classification,'Có lượt chạy hợp lệ thay thế; giữ nguyên lịch sử','../layout-matrix.json',reason)
+precision=load(DEST/'precision-results.json',{})
+summary={'reviewedAt':datetime.now(timezone(timedelta(hours=7))).isoformat(timespec='seconds'),'scope':'USA/MAI only; case validity review; no product changes','count':len(rows),'classifications':dict(Counter(r['classification'] for r in rows)),'backendPreviouslySkipped':{'original':26,'retestPassed':26,'retestFailed':0,'retestSkipped':0,'method':'Runtime DisabledCondition deactivated for selected tests; source unchanged'},'ciOriginalRepeat':load(DEST/'ci-case-repeat-summary.json'),'ciInstrumentedRepeat':load(DEST/'ci-diagnostic-summary.json'),'ciPhaseTrace':load(DEST/'ci-phase-summary.json'),'requirementsCorrection':{'MAI-04':{'before':'FAIL','after':'NOT VERIFIED','reason':'Demo-account error is not sufficient proof that startup criterion failed; fresh-member reproduction not complete.'}},'precisionDiagnostic':{'passed':precision.get('numPassedTests'),'failed':precision.get('numFailedTests'),'note':'Comma result depends on browser locale. Original TODO reason is stale.'},'sourceIntegrity':{'productPageSHA256':hashlib.sha256((ROOT/'frontend/src/pages/TeacherSubmissionDetails.tsx').read_bytes()).hexdigest(),'originalTestSHA256':hashlib.sha256((ROOT/'frontend/src/__tests__/components/TeacherSubmissionDetails.test.tsx').read_bytes()).hexdigest()},'cases':rows}
+(DEST/'review.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2),encoding='utf8')
+with (DEST/'review.csv').open('w',encoding='utf-8-sig',newline='') as file:
+ writer=csv.DictWriter(file,fieldnames=list(rows[0]));writer.writeheader();writer.writerows(rows)
+esc=lambda value:html.escape(str(value))
+table=''
+for r in rows:
+ table+=f'<tr><td><b>{esc(r["id"])}</b><br>{esc(r["source"])}</td><td>{esc(r["originalStatus"])}</td><td>{esc(r["classification"])}<br><b>{esc(r["reviewConclusion"])}</b><p>{esc(r["reason"])}</p></td><td><a href="{esc(r["evidence"])}">Minh chứng</a></td></tr>'
+page='''<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rà soát FAIL / SKIP — EnglishHub</title><style>body{font:16px/1.65 system-ui;color:#173c30;background:#f3f7f4;margin:0}main{max-width:1250px;margin:auto;padding:25px}header{background:#123f35;color:white;padding:25px;border-radius:12px}section{background:white;padding:24px;margin:20px 0;border:1px solid #d2e0d8;border-radius:10px}a{color:#075d46}table{border-collapse:collapse;width:100%;font-size:14px}td,th{text-align:left;vertical-align:top;padding:12px;border-bottom:1px solid #d5e2da}th{background:#edf3ef}td:first-child{max-width:300px;overflow-wrap:anywhere}pre{background:#eff5f1;padding:14px;white-space:pre-wrap}.scroll{overflow:auto}input{font:inherit;padding:10px;width:95%}tr[hidden]{display:none}@media print{input{display:none}body{background:white}section{border:0;padding:0}table{font-size:10px}.scroll{overflow:visible}}</style><main><header><h1>Rà soát FAIL, BLOCKED, SKIP và TODO</h1><p>Đối chiếu SRS/TP, quyết định đã chốt, mã test và chạy lại có minh chứng.</p></header><p><a href="../index.html">Báo cáo bàn giao đã đính chính</a> · <a href="review.csv">CSV</a> · <a href="review.json">JSON</a></p><section><h2>Kết luận quan trọng</h2><ul><li><b>26/26 Backend SKIP chạy riêng PASS.</b> SKIP gốc do @Disabled, không phải sản phẩm đã đạt hay thiếu Docker.</li><li><b>15 FAIL Selenium gốc:</b> 13 do viewport runner;1 do so chuỗi trạng thái quá chặt;1 có finding tiêu đề thiếu nhãn thật. Không coi15 FAIL là15 bug.</li><li><b>CI failure có thật, nhưng test R3 không ổn định và sai điều kiện tiền đề trong lần trượt.</b> Chưa chứng minh guard sản phẩm sai.</li><li><b>1 BLOCKED so Delete:</b> thiếu mẫu/đường đi, chưa đủ kiểm tra; không phải nghiệp vụ chưa chốt.</li><li><b>TODO bước điểm đã lỗi thời:</b> quyết định đã có; cần test cụ thể và ghi locale.</li><li><b>Đính chính MAI-04: FAIL → NOT VERIFIED.</b> Tài khoản demo sai chưa đủ để kết luận tiêu chí khởi chạy thất bại.</li></ul></section><section><h2>Vì sao test từng làm CI trượt báo sai tình huống?</h2><p>Test mong có request cũ A đang chờ, đổi module rồi quay về và gửi request mới B. Khi A hoàn tất, B phải tiếp tục khóa thao tác.</p><pre>Trace lần trượt:
+first callback → deleteAnnotation gọi0 lần
+second callback → deleteAnnotation gọi1 lần
+resolve oldRequest → đang hoàn tất request hiện hành</pre><p>Mock đầu tiên chưa được dùng ở thao tác first nên được cấp cho thao tác second. Assertion tìm nút Xóa sau khi request này hoàn tất không còn kiểm đúng tình huống đã đặt tên. Cần xác minh request/callback trước khi kết luận lỗi sản phẩm. Đây chưa phải sửa sản phẩm hoặc xác nhận mọi race condition đều đúng.</p><p><a href="ci-phase-events.jsonl">Trace request</a> · <a href="ci-case-repeat-summary.json">8 lần nguyên bản</a> · <a href="ci-diagnostic-summary.json">20 lần thêm log</a> · <a href="ci-phase-summary.json">Lượt đo phase</a></p></section><section><h2>SKIP và TODO</h2><p>26 test gồm SubmissionUploadUrlApiIntegrationTest19, ModuleApiIntegrationTest4, S3StorageServiceIntegrationTest2, MinioAudioStorageIntegrationTest1. Chạy lại không sửa annotation/expected, chỉ mở condition trong lệnh diagnostic với PostgreSQL/LocalStack/MinIO QA. Bộ chạy mặc định vẫn SKIP nếu giữ cấu hình.</p><p><a href="backend-html/index.html">26 test chạy lại</a> · <a href="backend-enabled-results.json">Kết quả từng test</a> · <a href="skip-inventory.json">Vị trí Disabled</a> · <a href="enable-disabled-tests.gradle">Cấu hình diagnostic</a></p><p>DEC-GRADING-PRECISION đã chốt9.25 hợp lệ và chuẩn hóa dấu phẩy. Probe ô number trên Chrome/Edge: vi-VN nhận9,25 thành9.25, en-US thành925; jsdom không đại diện mọi locale. Chưa nâng chênh lệch này thành defect sản phẩm.</p><p><a href="requirement-precision.json">Quyết định</a> · <a href="precision-results.json">Diagnostic precision</a> · <a href="native-number-probe.json">Probe browser/locale</a></p></section><section><h2>Rà soát từng execution</h2><p>Các lần chạy lịch sử có thể trùng tình huống; không cộng hàng thành số test độc lập hoặc số bug.</p><input id="q" placeholder="Tìm mã ca, SKIP, VIEWPORT, BLOCKED…"><div class="scroll"><table><thead><tr><th>Case / nguồn</th><th>Kết quả gốc</th><th>Đánh giá sau rà soát</th><th>Minh chứng</th></tr></thead><tbody>'''+table+'''</tbody></table></div></section><section><h2>Giới hạn</h2><p>Không sửa mã sản phẩm hoặc test gốc; bản sao diagnostic được xóa sau chạy. Giữ kết quả gốc và ghi kết luận rà soát riêng. Staging SHA và manifest hồi quy release chưa được PM chốt. Chưa sửa test/pipeline hoặc ký nghiệm thu.</p></section></main><script>document.querySelector('#q').addEventListener('input',event=>{for(const row of document.querySelectorAll('tbody tr'))row.hidden=!row.textContent.toLowerCase().includes(event.target.value.toLowerCase())});</script></html>'''
+(DEST/'index.html').write_text(page,encoding='utf8')
+print(json.dumps({'reviewedRows':len(rows),'classifications':summary['classifications']},ensure_ascii=False))
+

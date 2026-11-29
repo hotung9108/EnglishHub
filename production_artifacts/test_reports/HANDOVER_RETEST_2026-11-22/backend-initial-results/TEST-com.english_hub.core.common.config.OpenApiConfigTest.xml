@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.common.config.OpenApiConfigTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-22T10:41:10.903Z" hostname="TUS" time="0.016">
+  <properties/>
+  <testcase name="advertisesTheConfiguredServerFirstAndLocalSecond()" classname="com.english_hub.core.common.config.OpenApiConfigTest" time="0.013"/>
+  <testcase name="exposesASpecWithTheBearerJwtScheme()" classname="com.english_hub.core.common.config.OpenApiConfigTest" time="0.001"/>
+  <testcase name="requiresBearerAuthGloballyByDefault()" classname="com.english_hub.core.common.config.OpenApiConfigTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

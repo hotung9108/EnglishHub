@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.grading.application.service.GradingAiResultPersistenceServiceTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-20T15:24:54.849Z" hostname="TUS" time="0.457">
+  <properties/>
+  <testcase name="markFailedIfStillPending_doesNotOverwriteCompletedGrading()" classname="com.english_hub.core.modules.grading.application.service.GradingAiResultPersistenceServiceTest" time="0.45"/>
+  <testcase name="markFailedIfStillPending_changesOnlyPendingGrading()" classname="com.english_hub.core.modules.grading.application.service.GradingAiResultPersistenceServiceTest" time="0.003"/>
+  <testcase name="persistAiResult_whenGradingIsCompleted_discardsGradeAndAnnotations()" classname="com.english_hub.core.modules.grading.application.service.GradingAiResultPersistenceServiceTest" time="0.004"/>
+  <system-out><![CDATA[2026-11-20T22:24:55.305+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] .g.a.s.GradingAiResultPersistenceService : Ignoring AI result for completed grading: submissionModuleId=71, gradingId=11, status=COMPLETED
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

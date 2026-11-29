@@ -1,0 +1,241 @@
+{
+  "actions": [
+    {
+      "disabled": false,
+      "href": null,
+      "text": "",
+      "title": ""
+    },
+    {
+      "disabled": true,
+      "href": null,
+      "text": "Tiếp theo: Phân công giáo viên",
+      "title": ""
+    }
+  ],
+  "errors": [],
+  "fields": [
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "Ví dụ: Tiếng Anh Tổng Quát 4 Kỹ Năng K24",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "text"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "Tự động tạo hoặc nhập",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "text"
+    },
+    {
+      "max": null,
+      "maxLength": null,
+      "min": null,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "SELECT",
+      "type": "select-one"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "date"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "2026-11-16",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "date"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "Phòng 202 hoặc Zoom/Teams link",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "text"
+    }
+  ],
+  "network": [
+    {
+      "at": "2026-11-16T13:15:54.200Z",
+      "durationMs": 154,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel17948349003523fbb03-uiadmin-5715c04d8d@example.invalid",
+        "fullName": "Selenium UiAdmin fhbfcaedid",
+        "id": 1177,
+        "role": "ADMIN",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:15:54.801Z",
+      "durationMs": 285,
+      "method": "GET",
+      "path": "/api/v1/admin/users",
+      "query": "?page=1&limit=50&role=TEACHER",
+      "response": {
+        "data": [
+          {
+            "email": "user-94b65ba3f2@redacted.invalid",
+            "fullName": "Trần Anh Thắng",
+            "id": 2,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-f067b82eca@redacted.invalid",
+            "fullName": "Giáo viên Test Automation",
+            "id": 7,
+            "role": "TEACHER",
+            "status": "LOCKED"
+          },
+          {
+            "email": "user-e5ddf3ef04@redacted.invalid",
+            "fullName": "Giáo viên Test Automation",
+            "id": 9,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-fd08438228@redacted.invalid",
+            "fullName": "Giáo viên Test Automation",
+            "id": 11,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-fe596c0851@redacted.invalid",
+            "fullName": "Giáo viên Test Automation",
+            "id": 13,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-900c0404cf@redacted.invalid",
+            "fullName": "Giáo viên Test QA",
+            "id": 15,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-6935bfae0a@redacted.invalid",
+            "fullName": "Giáo viên Test Automation",
+            "id": 16,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-8fc9941267@redacted.invalid",
+            "fullName": "Giáo viên Test Automation",
+            "id": 18,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-004d97f6ad@redacted.invalid",
+            "fullName": "Giáo viên Test Automation",
+            "id": 20,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-7fa1655c4d@redacted.invalid",
+            "fullName": "Giáo viên Test Automation",
+            "id": 22,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-fb5356d90b@redacted.invalid",
+            "fullName": "Giáo viên Test Automation",
+            "id": 24,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-39b3f969cf@redacted.invalid",
+            "fullName": "Giáo viên Test Automation",
+            "id": 26,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-c8dfc80dba@redacted.invalid",
+            "fullName": "Giáo viên Test Automation",
+            "id": 28,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-f80b96779e@redacted.invalid",
+            "fullName": "Giáo viên Test Automation",
+            "id": 30,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-625f885f5d@redacted.invalid",
+            "fullName": "Giáo viên Test Automation",
+            "id": 32,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-2e17ddea85@redacted.invalid",
+            "fullName": "Giáo viên Test Automation",
+            "id": 34,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-teacher-daec308159@example.invalid",
+            "fullName": "Selenium teacher daecdaibfj",
+            "id": 1170,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-outsider-b1deff4559@example.invalid",
+            "fullName": "Selenium outsider bbdeffeffj",
+            "id": 1172,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-resetteacher-a882755a8e@example.invalid",
+            "fullName": "Selenium ResetTeacher aiichffaie",
+            "id": 1179,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 19
+        }
+      },
+      "status": 200
+    }
+  ],
+  "text": "EnglishHub\nQuản trị viên\nTỔNG QUAN\nTổng quan\nQUẢN TRỊ HỆ THỐNG\nQuản lý tài khoản\nQuản lý Lớp học\nGiáo viên\nHọc viên\nKẾT QUẢ & TIẾN ĐỘ\nBáo cáo & Thống kê\nLịch Sử Chấm Điểm\nCài đặt hệ thống\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSF\nSelenium UiAdmin fhbfcaedid\nQuản trị viên\nTạo lớp học mới\n1\nBƯỚC 1\nThông tin lớp học\n2\nBƯỚC 2\nGiáo viên & Lịch học\n3\nBƯỚC 3\nSĩ số & Hoàn tất\nTên lớp học đầy đủ *\nMã định danh lớp\nTrình độ / Level\nSơ cấp (A2 - B1)\nTrung cấp (B1 - B2)\nCao cấp (C1)\nGiao tiếp 4 kỹ năng\nNgày bắt đầu (Khai giảng) *\nNgày kết thúc dự kiến\nPhòng học / Link trực tuyến\nTiếp theo: Phân công giáo viên\nXEM TRƯỚC THẺ LỚP HỌC (LIVE PREVIEW)\nENG-NEW\nTrung cấp (B1-B2)\nSắp mở\nTên lớp học...\nTrần Anh Thắng\nT2 - T4 - T6 (18:00 - 20:00)\nKhai giảng: 2026-11-16\nSĩ số tối đa: 20 học viên"
+}

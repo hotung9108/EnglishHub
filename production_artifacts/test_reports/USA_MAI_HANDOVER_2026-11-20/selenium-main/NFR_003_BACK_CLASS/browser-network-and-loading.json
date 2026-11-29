@@ -1,0 +1,476 @@
+{
+  "controls": [
+    {
+      "ariaLabel": null,
+      "className": "btn btn-primary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Giao bài tập mới",
+      "title": "",
+      "type": "submit"
+    }
+  ],
+  "errors": [],
+  "loading": [
+    {
+      "at": "2026-11-20T15:21:36.964Z",
+      "buttons": [
+        {
+          "disabled": true,
+          "spinner": false,
+          "text": "Đang xác thực..."
+        }
+      ],
+      "route": "/login"
+    }
+  ],
+  "requests": [
+    {
+      "at": "2026-11-20T15:21:37.297Z",
+      "durationMs": 332,
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "query": "",
+      "response": {
+        "accessToken": "[REDACTED]",
+        "message": "Đăng nhập thành công.",
+        "refreshToken": "[REDACTED]",
+        "user": {
+          "email": "sel1795187993418d6c54e-teacher-2a126f1c45@example.invalid",
+          "fullName": "Selenium teacher cabcgfbcef",
+          "id": 2970,
+          "role": "TEACHER"
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-20T15:21:37.359Z",
+      "durationMs": 62,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1795187993418d6c54e-teacher-2a126f1c45@example.invalid",
+        "fullName": "Selenium teacher cabcgfbcef",
+        "id": 2970,
+        "role": "TEACHER",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-20T15:21:37.635Z",
+      "durationMs": 218,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "id": 393,
+            "name": "SEL1795187993418d6c54e-Main-a63424",
+            "status": "ACTIVE",
+            "teacherId": 2970
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-20T15:21:37.723Z",
+      "durationMs": 197,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "id": 393,
+            "name": "SEL1795187993418d6c54e-Main-a63424",
+            "status": "ACTIVE",
+            "teacherId": 2970
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-20T15:21:37.930Z",
+      "durationMs": 295,
+      "method": "GET",
+      "path": "/api/v1/classes/393/assignments",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-11-27T15:21:17.429Z",
+            "id": 1252,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL1795187993418d6c54e-WRITING-f868f9f85c"
+          },
+          {
+            "closeAt": "2026-11-27T15:21:02.689Z",
+            "id": 1251,
+            "skills": [
+              "READING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL1795187993418d6c54e-READING-c177bc5066"
+          },
+          {
+            "closeAt": "2026-11-27T15:20:00Z",
+            "id": 1250,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "DRAFT",
+            "title": "SEL1795187993418d6c54e-UI-1795188054682"
+          },
+          {
+            "closeAt": "2026-11-27T15:20:31.628Z",
+            "id": 1249,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL1795187993418d6c54e-WRITING-5c317dfcc8"
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 4
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-20T15:21:37.989Z",
+      "durationMs": 354,
+      "method": "GET",
+      "path": "/api/v1/classes/393/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student hdiacjjcaa",
+            "memberId": 1261,
+            "studentCode": null,
+            "studentId": 2971
+          },
+          {
+            "fullName": "Selenium other beedhdfaeb",
+            "memberId": 1262,
+            "studentCode": null,
+            "studentId": 2973
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-20T15:21:38.047Z",
+      "durationMs": 412,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?classId=393&page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "assignmentId": 1252,
+            "attemptNumber": 1,
+            "id": 878,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 7,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                },
+                "id": 916,
+                "moduleId": 1286,
+                "skill": "WRITING",
+                "status": "SUBMITTED",
+                "taskType": "ESSAY"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 2971,
+            "submittedAt": "2026-11-20T15:21:24.104469Z"
+          },
+          {
+            "assignmentId": 1251,
+            "attemptNumber": 1,
+            "id": 877,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 10,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                },
+                "id": 915,
+                "moduleId": 1285,
+                "skill": "READING",
+                "status": "GRADED",
+                "taskType": "QUIZ"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 2971,
+            "submittedAt": "2026-11-20T15:21:18.138889Z"
+          },
+          {
+            "assignmentId": 1249,
+            "attemptNumber": 1,
+            "id": 876,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": null,
+                  "maxScoreSnapshot": 10,
+                  "status": "PENDING"
+                },
+                "id": 914,
+                "moduleId": 1283,
+                "skill": "WRITING",
+                "status": "SUBMITTED",
+                "taskType": "ESSAY"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 2971,
+            "submittedAt": "2026-11-20T15:20:38.803574Z"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 3
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-20T15:21:38.843Z",
+      "durationMs": 188,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "id": 393,
+            "name": "SEL1795187993418d6c54e-Main-a63424",
+            "status": "ACTIVE",
+            "teacherId": 2970
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-20T15:21:39.094Z",
+      "durationMs": 252,
+      "method": "GET",
+      "path": "/api/v1/classes/393/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student hdiacjjcaa",
+            "memberId": 1261,
+            "studentCode": null,
+            "studentId": 2971
+          },
+          {
+            "fullName": "Selenium other beedhdfaeb",
+            "memberId": 1262,
+            "studentCode": null,
+            "studentId": 2973
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-20T15:21:39.102Z",
+      "durationMs": 260,
+      "method": "GET",
+      "path": "/api/v1/classes/393/assignments",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-11-27T15:21:17.429Z",
+            "id": 1252,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL1795187993418d6c54e-WRITING-f868f9f85c"
+          },
+          {
+            "closeAt": "2026-11-27T15:21:02.689Z",
+            "id": 1251,
+            "skills": [
+              "READING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL1795187993418d6c54e-READING-c177bc5066"
+          },
+          {
+            "closeAt": "2026-11-27T15:20:00Z",
+            "id": 1250,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "DRAFT",
+            "title": "SEL1795187993418d6c54e-UI-1795188054682"
+          },
+          {
+            "closeAt": "2026-11-27T15:20:31.628Z",
+            "id": 1249,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL1795187993418d6c54e-WRITING-5c317dfcc8"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 4
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-20T15:21:39.148Z",
+      "durationMs": 305,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?classId=393&page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "assignmentId": 1252,
+            "attemptNumber": 1,
+            "id": 878,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 7,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                },
+                "id": 916,
+                "moduleId": 1286,
+                "skill": "WRITING",
+                "status": "SUBMITTED",
+                "taskType": "ESSAY"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 2971,
+            "submittedAt": "2026-11-20T15:21:24.104469Z"
+          },
+          {
+            "assignmentId": 1251,
+            "attemptNumber": 1,
+            "id": 877,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 10,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                },
+                "id": 915,
+                "moduleId": 1285,
+                "skill": "READING",
+                "status": "GRADED",
+                "taskType": "QUIZ"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 2971,
+            "submittedAt": "2026-11-20T15:21:18.138889Z"
+          },
+          {
+            "assignmentId": 1249,
+            "attemptNumber": 1,
+            "id": 876,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": null,
+                  "maxScoreSnapshot": 10,
+                  "status": "PENDING"
+                },
+                "id": 914,
+                "moduleId": 1283,
+                "skill": "WRITING",
+                "status": "SUBMITTED",
+                "taskType": "ESSAY"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 2971,
+            "submittedAt": "2026-11-20T15:20:38.803574Z"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 3
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-20T15:21:39.208Z",
+      "durationMs": 367,
+      "method": "GET",
+      "path": "/api/v1/classes/393",
+      "query": "",
+      "response": {
+        "description": null,
+        "endDate": "2027-11-20",
+        "id": 393,
+        "level": "B1",
+        "memberCount": 2,
+        "name": "SEL1795187993418d6c54e-Main-a63424",
+        "startDate": "2026-11-13",
+        "status": "ACTIVE",
+        "teacher": {
+          "fullName": "Selenium teacher cabcgfbcef",
+          "id": 2970
+        }
+      },
+      "status": 200
+    }
+  ],
+  "url": "https://staging.hotung9108.me/teacher/classes"
+}

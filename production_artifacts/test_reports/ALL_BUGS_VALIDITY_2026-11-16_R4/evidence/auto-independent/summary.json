@@ -1,0 +1,3754 @@
+{
+  "startedAt": "2026-11-16T13:18:15.612Z",
+  "baseUrl": "https://staging.hotung9108.me",
+  "method": "Independent UI observations + keyboard input + API readback; helper navigation reused; no historical result changes",
+  "results": [
+    {
+      "id": "locked-login",
+      "caseIds": [
+        "LOGIN_004"
+      ],
+      "startedAt": "2026-11-16T13:18:26.118Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\locked-login",
+      "steps": [],
+      "status": "OBSERVED",
+      "actual": {
+        "locked": {
+          "email": "sel179483509561254d3c6-locked-14a08a3285@example.invalid",
+          "fullName": "Selenium locked beaaiadcif",
+          "id": 1259,
+          "role": "STUDENT",
+          "status": "LOCKED"
+        },
+        "url": "https://staging.hotung9108.me/login",
+        "visible": "Tiếng Việt\nEnglishHub\nĐăng nhập vào tài khoản của bạn\nTài khoản hoặc mật khẩu không chính xác.\nEmail\nMật khẩu\nQuên mật khẩu?\nGhi nhớ đăng nhập\nĐăng nhập\n© 2026 EnglishHub"
+      },
+      "events": [
+        {
+          "role": "admin",
+          "method": "GET",
+          "path": "/admin/users/1259",
+          "status": 200,
+          "response": {
+            "email": "sel179483509561254d3c6-locked-14a08a3285@example.invalid",
+            "fullName": "Selenium locked beaaiadcif",
+            "id": 1259,
+            "role": "STUDENT",
+            "status": "LOCKED"
+          },
+          "durationMs": 287,
+          "at": "2026-11-16T13:18:27.507Z"
+        }
+      ],
+      "finishedAt": "2026-11-16T13:18:27.621Z"
+    },
+    {
+      "id": "logout",
+      "caseIds": [
+        "LOGOUT_001"
+      ],
+      "startedAt": "2026-11-16T13:18:27.623Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\logout",
+      "steps": [],
+      "status": "OBSERVED",
+      "actual": {
+        "clicked": true,
+        "url": "https://staging.hotung9108.me/login",
+        "tokenRemains": "[REDACTED]",
+        "text": "Tiếng Việt\nEnglishHub\nĐăng nhập vào tài khoản của bạn\nEmail\nMật khẩu\nQuên mật khẩu?\nGhi nhớ đăng nhập\nĐăng nhập\n© 2026 EnglishHub"
+      },
+      "events": [],
+      "finishedAt": "2026-11-16T13:18:32.126Z"
+    },
+    {
+      "id": "invalid-phone",
+      "caseIds": [
+        "PROF_005"
+      ],
+      "startedAt": "2026-11-16T13:18:32.127Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\invalid-phone",
+      "steps": [],
+      "status": "BLOCKED",
+      "error": "stale element reference: stale element not found in the current frame\n  (Session info: chrome=157.0.8103.52)",
+      "events": [
+        {
+          "role": "profile",
+          "method": "GET",
+          "path": "/users/me",
+          "status": 200,
+          "response": {
+            "email": "sel179483509561254d3c6-profile-a648f056b8@example.invalid",
+            "fullName": "Selenium profile ageifafgbi",
+            "id": 1260,
+            "role": "ADMIN",
+            "status": "ACTIVE"
+          },
+          "durationMs": 262,
+          "at": "2026-11-16T13:18:36.064Z"
+        }
+      ],
+      "finishedAt": "2026-11-16T13:18:36.943Z"
+    },
+    {
+      "id": "empty-search",
+      "caseIds": [
+        "USER_003",
+        "NFR_009"
+      ],
+      "startedAt": "2026-11-16T13:18:36.945Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\empty-search",
+      "steps": [],
+      "status": "OBSERVED",
+      "actual": [
+        {
+          "route": "accounts",
+          "clicked": false,
+          "value": "zzzzz",
+          "controls": [
+            {
+              "label": null,
+              "text": "Thêm tài khoản mới",
+              "title": ""
+            },
+            {
+              "label": null,
+              "text": "Tất cả\n0",
+              "title": ""
+            },
+            {
+              "label": null,
+              "text": "Student\n0",
+              "title": ""
+            },
+            {
+              "label": null,
+              "text": "Teacher\n0",
+              "title": ""
+            },
+            {
+              "label": null,
+              "text": "Admin\n0",
+              "title": ""
+            },
+            {
+              "label": null,
+              "text": "Trạng thái",
+              "title": ""
+            },
+            {
+              "label": null,
+              "text": "Hoạt động",
+              "title": ""
+            },
+            {
+              "label": null,
+              "text": "Khóa",
+              "title": ""
+            }
+          ]
+        },
+        {
+          "route": "classes",
+          "clicked": false,
+          "value": "zzzzz",
+          "controls": [
+            {
+              "label": null,
+              "text": "Kho Lưu Trữ & Lịch Sử Lớp Học",
+              "title": ""
+            },
+            {
+              "label": null,
+              "text": "Tạo lớp học mới",
+              "title": ""
+            },
+            {
+              "label": null,
+              "text": "Tất cả lớp học",
+              "title": ""
+            },
+            {
+              "label": null,
+              "text": "Đang mở",
+              "title": ""
+            },
+            {
+              "label": null,
+              "text": "Đã hoàn thành",
+              "title": ""
+            },
+            {
+              "label": null,
+              "text": "Đã hủy",
+              "title": ""
+            },
+            {
+              "label": null,
+              "text": "Tạo lớp học mới",
+              "title": ""
+            }
+          ]
+        },
+        {
+          "route": "assignments",
+          "clicked": false,
+          "value": "zzzzz",
+          "controls": [
+            {
+              "label": null,
+              "text": "Giao bài tập mới",
+              "title": ""
+            },
+            {
+              "label": null,
+              "text": "Tất cả kỹ năng\n0",
+              "title": ""
+            },
+            {
+              "label": null,
+              "text": "Writing",
+              "title": ""
+            },
+            {
+              "label": null,
+              "text": "Speaking",
+              "title": ""
+            },
+            {
+              "label": null,
+              "text": "Reading",
+              "title": ""
+            },
+            {
+              "label": null,
+              "text": "Listening",
+              "title": ""
+            },
+            {
+              "label": null,
+              "text": "Giao bài tập mới ngay",
+              "title": ""
+            }
+          ]
+        }
+      ],
+      "events": [],
+      "finishedAt": "2026-11-16T13:18:52.589Z"
+    },
+    {
+      "id": "class-required-name",
+      "caseIds": [
+        "CLS_002"
+      ],
+      "startedAt": "2026-11-16T13:18:52.591Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\class-required-name",
+      "steps": [],
+      "status": "OBSERVED",
+      "actual": {
+        "before": "Tạo lớp học mới\n1\nBƯỚC 1\nThông tin lớp học\n2\nBƯỚC 2\nGiáo viên & Lịch học\n3\nBƯỚC 3\nSĩ số & Hoàn tất\nTên lớp học đầy đủ *\nMã định danh lớp\nTrình độ / Level\nSơ cấp (A2 - B1)\nTrung cấp (B1 - B2)\nCao cấp (C1)\nGiao tiếp 4 kỹ năng\nNgày bắt đầu (Khai giảng) *\nNgày kết thúc dự kiến\nPhòng học / Link trực tuyến\nTiếp theo: Phân công giáo viên\nXEM TRƯỚC THẺ LỚP HỌC (LIVE PREVIEW)\nENG-NEW\nTrung cấp (B1-B2)\nSắp mở\nTên lớp học...\nChưa chọn giáo viên\nT2 - T4 - T6 (18:00 - 20:00)\nKhai giảng: 2026-11-16\nSĩ số tối đa: 20 học viên",
+        "controls": [
+          {
+            "disabled": false,
+            "text": ""
+          },
+          {
+            "disabled": true,
+            "text": "Tiếp theo: Phân công giáo viên"
+          }
+        ],
+        "after": "Tạo lớp học mới\n1\nBƯỚC 1\nThông tin lớp học\n2\nBƯỚC 2\nGiáo viên & Lịch học\n3\nBƯỚC 3\nSĩ số & Hoàn tất\nTên lớp học đầy đủ *\nMã định danh lớp\nTrình độ / Level\nSơ cấp (A2 - B1)\nTrung cấp (B1 - B2)\nCao cấp (C1)\nGiao tiếp 4 kỹ năng\nNgày bắt đầu (Khai giảng) *\nNgày kết thúc dự kiến\nPhòng học / Link trực tuyến\nTiếp theo: Phân công giáo viên\nXEM TRƯỚC THẺ LỚP HỌC (LIVE PREVIEW)\nENG-NEW\nTrung cấp (B1-B2)\nSắp mở\nTên lớp học...\nTrần Anh Thắng\nT2 - T4 - T6 (18:00 - 20:00)\nKhai giảng: 2026-11-16\nSĩ số tối đa: 20 học viên",
+        "url": "https://staging.hotung9108.me/admin/classes/create",
+        "validation": {
+          "message": "Vui lòng điền vào trường này.",
+          "required": true,
+          "valid": false
+        }
+      },
+      "events": [],
+      "finishedAt": "2026-11-16T13:18:57.377Z"
+    },
+    {
+      "id": "class-close-path",
+      "caseIds": [
+        "CLS_007"
+      ],
+      "startedAt": "2026-11-16T13:18:57.379Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\class-close-path",
+      "steps": [],
+      "status": "OBSERVED",
+      "actual": {
+        "class": {
+          "id": 153,
+          "name": "SEL179483509561254d3c6-Main-527a20",
+          "level": "B1",
+          "description": null,
+          "startDate": "2026-11-09",
+          "endDate": "2027-11-16",
+          "status": "ACTIVE",
+          "teacher": {
+            "id": 1255,
+            "fullName": "Selenium teacher chafiahidf"
+          },
+          "memberCount": 2
+        }
+      },
+      "events": [
+        {
+          "role": "admin",
+          "method": "GET",
+          "path": "/classes/153",
+          "status": 200,
+          "response": {
+            "id": 153,
+            "name": "SEL179483509561254d3c6-Main-527a20",
+            "level": "B1",
+            "description": null,
+            "startDate": "2026-11-09",
+            "endDate": "2027-11-16",
+            "status": "ACTIVE",
+            "teacher": {
+              "id": 1255,
+              "fullName": "Selenium teacher chafiahidf"
+            },
+            "memberCount": 2
+          },
+          "durationMs": 505,
+          "at": "2026-11-16T13:19:04.007Z"
+        }
+      ],
+      "finishedAt": "2026-11-16T13:19:04.054Z"
+    },
+    {
+      "id": "duplicate-member",
+      "caseIds": [
+        "MEM_002"
+      ],
+      "startedAt": "2026-11-16T13:19:04.055Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\duplicate-member",
+      "steps": [],
+      "status": "BLOCKED",
+      "error": "element not interactable\n  (Session info: chrome=157.0.8103.52)",
+      "events": [],
+      "finishedAt": "2026-11-16T13:19:07.571Z"
+    },
+    {
+      "id": "empty-class-guidance",
+      "caseIds": [
+        "CLV_003"
+      ],
+      "startedAt": "2026-11-16T13:19:07.573Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\empty-class-guidance",
+      "steps": [],
+      "status": "OBSERVED",
+      "actual": {
+        "text": "Lớp học của tôi\nTất cả lớp học\n0\nĐang diễn ra\n0\nĐã hoàn thành\n0\nChứng chỉ hoàn thành\n0\nTất cả (0)\nĐang diễn ra (0)\nĐã hoàn thành (0)\nBạn chưa tham gia lớp học nào\nKhi bạn được ghi danh vào lớp học, thông tin lớp và bài tập sẽ xuất hiện tại đây."
+      },
+      "events": [],
+      "finishedAt": "2026-11-16T13:19:10.749Z"
+    },
+    {
+      "id": "assignment-filter",
+      "caseIds": [
+        "ASG_002"
+      ],
+      "startedAt": "2026-11-16T13:19:10.752Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\assignment-filter",
+      "steps": [],
+      "status": "OBSERVED",
+      "actual": {
+        "selects": [
+          {
+            "options": [
+              {
+                "text": "Tất cả các lớp",
+                "value": "all"
+              },
+              {
+                "text": "SEL179483509561254d3c6-Main-527a20",
+                "value": "153"
+              }
+            ],
+            "value": "153"
+          },
+          {
+            "options": [
+              {
+                "text": "5",
+                "value": "5"
+              },
+              {
+                "text": "10",
+                "value": "10"
+              },
+              {
+                "text": "20",
+                "value": "20"
+              },
+              {
+                "text": "50",
+                "value": "50"
+              }
+            ],
+            "value": "10"
+          }
+        ]
+      },
+      "events": [
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/classes/153/assignments",
+          "request": {
+            "title": "SEL179483509561254d3c6-WRITING-8ccc0d6cac",
+            "description": "Isolated SRS Selenium fixture",
+            "maxSubmissions": 2,
+            "openAt": "2026-11-15T13:19:10.753Z",
+            "closeAt": "2026-11-23T13:19:10.753Z"
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo bài tập thành công.",
+            "id": 480
+          },
+          "durationMs": 309,
+          "at": "2026-11-16T13:19:11.062Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/assignments/480/modules",
+          "request": {
+            "skill": "WRITING",
+            "taskType": "ESSAY",
+            "orderIndex": 1,
+            "instructions": "SRS WRITING: describe daily practice in English.",
+            "maxScore": 10
+          },
+          "status": 201,
+          "response": {
+            "message": "Thêm module thành công.",
+            "id": 508
+          },
+          "durationMs": 642,
+          "at": "2026-11-16T13:19:11.705Z"
+        },
+        {
+          "role": "teacher",
+          "method": "PATCH",
+          "path": "/assignments/480/status",
+          "request": {
+            "status": "PUBLISHED"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đã công bố bài tập."
+          },
+          "durationMs": 240,
+          "at": "2026-11-16T13:19:11.947Z"
+        }
+      ],
+      "finishedAt": "2026-11-16T13:19:15.927Z"
+    },
+    {
+      "id": "assignment-publish-close",
+      "caseIds": [
+        "ASG_016",
+        "ASG_017",
+        "ASG_018",
+        "ASG_021"
+      ],
+      "startedAt": "2026-11-16T13:19:15.929Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\assignment-publish-close",
+      "steps": [],
+      "status": "BLOCKED",
+      "error": "stale element reference: stale element not found in the current frame\n  (Session info: chrome=157.0.8103.52)",
+      "events": [
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/classes/153/assignments",
+          "request": {
+            "title": "SEL179483509561254d3c6-WRITING-32a46f3a2c",
+            "description": "Isolated SRS Selenium fixture",
+            "maxSubmissions": 2,
+            "openAt": "2026-11-15T13:19:15.931Z",
+            "closeAt": "2026-11-16T12:19:15.930Z"
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo bài tập thành công.",
+            "id": 481
+          },
+          "durationMs": 241,
+          "at": "2026-11-16T13:19:16.172Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/assignments/481/modules",
+          "request": {
+            "skill": "WRITING",
+            "taskType": "ESSAY",
+            "orderIndex": 1,
+            "instructions": "SRS WRITING: describe daily practice in English.",
+            "maxScore": 10
+          },
+          "status": 201,
+          "response": {
+            "message": "Thêm module thành công.",
+            "id": 509
+          },
+          "durationMs": 574,
+          "at": "2026-11-16T13:19:16.748Z"
+        }
+      ],
+      "finishedAt": "2026-11-16T13:19:20.414Z"
+    },
+    {
+      "id": "reading-unanswered-confirm-save",
+      "caseIds": [
+        "DO_009",
+        "DO_010",
+        "DO_013",
+        "DO_014"
+      ],
+      "startedAt": "2026-11-16T13:19:20.416Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\reading-unanswered-confirm-save",
+      "steps": [],
+      "status": "BLOCKED",
+      "error": "GET /submission-modules/362: HTTP 400 {\"error\":\"Phần làm bài chưa được nộp.\"}",
+      "events": [
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/classes/153/assignments",
+          "request": {
+            "title": "SEL179483509561254d3c6-READING-880741a5c6",
+            "description": "Isolated SRS Selenium fixture",
+            "maxSubmissions": 2,
+            "openAt": "2026-11-15T13:19:20.417Z",
+            "closeAt": "2026-11-23T13:19:20.417Z"
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo bài tập thành công.",
+            "id": 482
+          },
+          "durationMs": 259,
+          "at": "2026-11-16T13:19:20.676Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/assignments/482/modules",
+          "request": {
+            "skill": "READING",
+            "taskType": "QUIZ",
+            "orderIndex": 1,
+            "instructions": "SRS READING: describe daily practice in English.",
+            "maxScore": 10
+          },
+          "status": 201,
+          "response": {
+            "message": "Thêm module thành công.",
+            "id": 510
+          },
+          "durationMs": 489,
+          "at": "2026-11-16T13:19:21.166Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/modules/510/questions",
+          "request": {
+            "content": "SRS question 1: type apple",
+            "questionType": "SHORT_ANSWER",
+            "correctAnswer": {
+              "correctAnswer": "apple"
+            },
+            "score": 2.5,
+            "orderIndex": 1
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo câu hỏi thành công.",
+            "id": 220
+          },
+          "durationMs": 545,
+          "at": "2026-11-16T13:19:21.712Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/modules/510/questions",
+          "request": {
+            "content": "SRS question 2: type apple",
+            "questionType": "SHORT_ANSWER",
+            "correctAnswer": {
+              "correctAnswer": "apple"
+            },
+            "score": 2.5,
+            "orderIndex": 2
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo câu hỏi thành công.",
+            "id": 221
+          },
+          "durationMs": 680,
+          "at": "2026-11-16T13:19:22.393Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/modules/510/questions",
+          "request": {
+            "content": "SRS question 3: type apple",
+            "questionType": "SHORT_ANSWER",
+            "correctAnswer": {
+              "correctAnswer": "apple"
+            },
+            "score": 2.5,
+            "orderIndex": 3
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo câu hỏi thành công.",
+            "id": 222
+          },
+          "durationMs": 779,
+          "at": "2026-11-16T13:19:23.173Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/modules/510/questions",
+          "request": {
+            "content": "SRS question 4: type apple",
+            "questionType": "SHORT_ANSWER",
+            "correctAnswer": {
+              "correctAnswer": "apple"
+            },
+            "score": 2.5,
+            "orderIndex": 4
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo câu hỏi thành công.",
+            "id": 223
+          },
+          "durationMs": 609,
+          "at": "2026-11-16T13:19:23.783Z"
+        },
+        {
+          "role": "teacher",
+          "method": "PATCH",
+          "path": "/assignments/482/status",
+          "request": {
+            "status": "PUBLISHED"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đã công bố bài tập."
+          },
+          "durationMs": 281,
+          "at": "2026-11-16T13:19:24.065Z"
+        },
+        {
+          "role": "student",
+          "method": "GET",
+          "path": "/submissions?assignmentId=482&limit=100",
+          "status": 200,
+          "response": {
+            "data": [],
+            "pagination": {
+              "page": 1,
+              "limit": 100,
+              "total": 0
+            }
+          },
+          "durationMs": 201,
+          "at": "2026-11-16T13:19:25.920Z"
+        },
+        {
+          "role": "student",
+          "method": "GET",
+          "path": "/submissions?assignmentId=482&limit=100",
+          "status": 200,
+          "response": {
+            "data": [
+              {
+                "id": 329,
+                "assignmentId": 482,
+                "studentId": 1256,
+                "attemptNumber": 1,
+                "status": "IN_PROGRESS",
+                "submittedAt": null,
+                "modules": [
+                  {
+                    "id": 362,
+                    "moduleId": 510,
+                    "skill": "READING",
+                    "taskType": "QUIZ",
+                    "status": "IN_PROGRESS",
+                    "grading": {
+                      "finalScore": null,
+                      "maxScoreSnapshot": 10,
+                      "status": "PENDING"
+                    }
+                  }
+                ]
+              }
+            ],
+            "pagination": {
+              "page": 1,
+              "limit": 100,
+              "total": 1
+            }
+          },
+          "durationMs": 457,
+          "at": "2026-11-16T13:19:30.630Z"
+        },
+        {
+          "role": "student",
+          "method": "GET",
+          "path": "/submissions/329",
+          "status": 200,
+          "response": {
+            "id": 329,
+            "assignmentId": 482,
+            "studentId": 1256,
+            "attemptNumber": 1,
+            "status": "IN_PROGRESS",
+            "submittedAt": null,
+            "createdAt": "2026-11-16T13:19:30.041965Z",
+            "modules": [
+              {
+                "id": 362,
+                "moduleId": 510,
+                "skill": "READING",
+                "taskType": "QUIZ",
+                "status": "SUBMITTED",
+                "grading": {
+                  "id": 362,
+                  "method": "AUTO",
+                  "status": "PENDING",
+                  "finalScore": null,
+                  "maxScoreSnapshot": 10,
+                  "aiFeedback": null,
+                  "finalFeedback": null
+                }
+              }
+            ]
+          },
+          "durationMs": 366,
+          "at": "2026-11-16T13:19:32.042Z"
+        },
+        {
+          "role": "student",
+          "method": "GET",
+          "path": "/submission-modules/362",
+          "status": 400,
+          "response": {
+            "error": "Phần làm bài chưa được nộp."
+          },
+          "durationMs": 225,
+          "at": "2026-11-16T13:19:32.268Z"
+        }
+      ],
+      "finishedAt": "2026-11-16T13:19:32.322Z"
+    },
+    {
+      "id": "listening-save",
+      "caseIds": [
+        "DO_011"
+      ],
+      "startedAt": "2026-11-16T13:19:32.325Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\listening-save",
+      "steps": [],
+      "status": "OBSERVED",
+      "actual": {
+        "audio": [
+          {
+            "currentTime": 0.067829,
+            "duration": 3,
+            "error": null,
+            "paused": false
+          }
+        ],
+        "submission": {
+          "id": 330,
+          "assignmentId": 483,
+          "studentId": 1256,
+          "attemptNumber": 1,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "createdAt": "2026-11-16T13:19:41.606399Z",
+          "modules": [
+            {
+              "id": 363,
+              "moduleId": 511,
+              "skill": "LISTENING",
+              "taskType": "QUIZ",
+              "status": "SUBMITTED",
+              "grading": {
+                "id": 363,
+                "method": "AUTO",
+                "status": "PENDING",
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "aiFeedback": null,
+                "finalFeedback": null
+              }
+            }
+          ]
+        },
+        "module": {
+          "id": 363,
+          "moduleId": 511,
+          "skill": "LISTENING",
+          "taskType": "QUIZ",
+          "status": "SUBMITTED",
+          "grading": {
+            "id": 363,
+            "method": "AUTO",
+            "status": "COMPLETED",
+            "finalScore": 10,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": null
+          },
+          "questions": [
+            {
+              "id": 224,
+              "content": "SRS question 1: type apple",
+              "questionType": "SHORT_ANSWER",
+              "score": 10,
+              "orderIndex": 1,
+              "correctAnswer": null
+            }
+          ],
+          "answers": [
+            {
+              "id": 305,
+              "questionId": 224,
+              "content": {
+                "text": "apple",
+                "score": 10,
+                "isCorrect": true
+              },
+              "docStorageKey": null,
+              "docMimeType": null,
+              "docUploadStatus": null,
+              "audioStorageKey": null,
+              "audioMimeType": null,
+              "audioUploadStatus": null,
+              "audioDownloadUrl": "[REDACTED]",
+              "docDownloadUrl": "[REDACTED]"
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/classes/153/assignments",
+          "request": {
+            "title": "SEL179483509561254d3c6-LISTENING-22cfa370ba",
+            "description": "Isolated SRS Selenium fixture",
+            "maxSubmissions": 2,
+            "openAt": "2026-11-15T13:19:32.326Z",
+            "closeAt": "2026-11-23T13:19:32.325Z"
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo bài tập thành công.",
+            "id": 483
+          },
+          "durationMs": 169,
+          "at": "2026-11-16T13:19:32.495Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/assignments/483/modules",
+          "request": {
+            "skill": "LISTENING",
+            "taskType": "QUIZ",
+            "orderIndex": 1,
+            "instructions": "SRS LISTENING: describe daily practice in English.",
+            "maxScore": 10
+          },
+          "status": 201,
+          "response": {
+            "message": "Thêm module thành công.",
+            "id": 511
+          },
+          "durationMs": 539,
+          "at": "2026-11-16T13:19:33.035Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/modules/511/audio",
+          "request": {
+            "mimeType": "audio/wav"
+          },
+          "status": 200,
+          "response": {
+            "message": "Lấy link upload audio thành công.",
+            "uploadUrl": "[REDACTED]",
+            "storageKey": "modules/511/audio/8c93f123-ac3d-40f7-be31-7284bdd518ef.wav",
+            "expiresAt": "2026-11-16T13:34:34.845128764Z",
+            "sourceAudioUploadStatus": "UPLOADING"
+          },
+          "durationMs": 351,
+          "at": "2026-11-16T13:19:33.387Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/modules/511/audio/confirm",
+          "request": {
+            "storageKey": "modules/511/audio/8c93f123-ac3d-40f7-be31-7284bdd518ef.wav"
+          },
+          "status": 200,
+          "response": {
+            "message": "Xác nhận upload audio thành công.",
+            "sourceAudioStorageKey": "modules/511/audio/8c93f123-ac3d-40f7-be31-7284bdd518ef.wav",
+            "sourceAudioUploadStatus": "READY"
+          },
+          "durationMs": 517,
+          "at": "2026-11-16T13:19:34.452Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/modules/511/questions",
+          "request": {
+            "content": "SRS question 1: type apple",
+            "questionType": "SHORT_ANSWER",
+            "correctAnswer": {
+              "correctAnswer": "apple"
+            },
+            "score": 10,
+            "orderIndex": 1
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo câu hỏi thành công.",
+            "id": 224
+          },
+          "durationMs": 688,
+          "at": "2026-11-16T13:19:35.141Z"
+        },
+        {
+          "role": "teacher",
+          "method": "PATCH",
+          "path": "/assignments/483/status",
+          "request": {
+            "status": "PUBLISHED"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đã công bố bài tập."
+          },
+          "durationMs": 258,
+          "at": "2026-11-16T13:19:35.399Z"
+        },
+        {
+          "role": "student",
+          "method": "GET",
+          "path": "/submissions?assignmentId=483&limit=100",
+          "status": 200,
+          "response": {
+            "data": [],
+            "pagination": {
+              "page": 1,
+              "limit": 100,
+              "total": 0
+            }
+          },
+          "durationMs": 235,
+          "at": "2026-11-16T13:19:37.162Z"
+        },
+        {
+          "role": "student",
+          "method": "GET",
+          "path": "/submissions?assignmentId=483&limit=100",
+          "status": 200,
+          "response": {
+            "data": [
+              {
+                "id": 330,
+                "assignmentId": 483,
+                "studentId": 1256,
+                "attemptNumber": 1,
+                "status": "IN_PROGRESS",
+                "submittedAt": null,
+                "modules": [
+                  {
+                    "id": 363,
+                    "moduleId": 511,
+                    "skill": "LISTENING",
+                    "taskType": "QUIZ",
+                    "status": "IN_PROGRESS",
+                    "grading": {
+                      "finalScore": null,
+                      "maxScoreSnapshot": 10,
+                      "status": "PENDING"
+                    }
+                  }
+                ]
+              }
+            ],
+            "pagination": {
+              "page": 1,
+              "limit": 100,
+              "total": 1
+            }
+          },
+          "durationMs": 428,
+          "at": "2026-11-16T13:19:42.271Z"
+        },
+        {
+          "role": "student",
+          "method": "GET",
+          "path": "/submissions/330",
+          "status": 200,
+          "response": {
+            "id": 330,
+            "assignmentId": 483,
+            "studentId": 1256,
+            "attemptNumber": 1,
+            "status": "IN_PROGRESS",
+            "submittedAt": null,
+            "createdAt": "2026-11-16T13:19:41.606399Z",
+            "modules": [
+              {
+                "id": 363,
+                "moduleId": 511,
+                "skill": "LISTENING",
+                "taskType": "QUIZ",
+                "status": "SUBMITTED",
+                "grading": {
+                  "id": 363,
+                  "method": "AUTO",
+                  "status": "PENDING",
+                  "finalScore": null,
+                  "maxScoreSnapshot": 10,
+                  "aiFeedback": null,
+                  "finalFeedback": null
+                }
+              }
+            ]
+          },
+          "durationMs": 482,
+          "at": "2026-11-16T13:19:44.531Z"
+        },
+        {
+          "role": "student",
+          "method": "GET",
+          "path": "/submission-modules/363",
+          "status": 200,
+          "response": {
+            "id": 363,
+            "moduleId": 511,
+            "skill": "LISTENING",
+            "taskType": "QUIZ",
+            "status": "SUBMITTED",
+            "grading": {
+              "id": 363,
+              "method": "AUTO",
+              "status": "COMPLETED",
+              "finalScore": 10,
+              "maxScoreSnapshot": 10,
+              "aiFeedback": null,
+              "finalFeedback": null
+            },
+            "questions": [
+              {
+                "id": 224,
+                "content": "SRS question 1: type apple",
+                "questionType": "SHORT_ANSWER",
+                "score": 10,
+                "orderIndex": 1,
+                "correctAnswer": null
+              }
+            ],
+            "answers": [
+              {
+                "id": 305,
+                "questionId": 224,
+                "content": {
+                  "text": "apple",
+                  "score": 10,
+                  "isCorrect": true
+                },
+                "docStorageKey": null,
+                "docMimeType": null,
+                "docUploadStatus": null,
+                "audioStorageKey": null,
+                "audioMimeType": null,
+                "audioUploadStatus": null,
+                "audioDownloadUrl": "[REDACTED]",
+                "docDownloadUrl": "[REDACTED]"
+              }
+            ]
+          },
+          "durationMs": 464,
+          "at": "2026-11-16T13:19:44.996Z"
+        }
+      ],
+      "finishedAt": "2026-11-16T13:19:45.078Z"
+    },
+    {
+      "id": "attempt-limit-cta",
+      "caseIds": [
+        "DO_019"
+      ],
+      "startedAt": "2026-11-16T13:19:45.081Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\attempt-limit-cta",
+      "steps": [],
+      "status": "OBSERVED",
+      "actual": {
+        "before": {
+          "text": "Xem kết quả bài nộp tốt nhất",
+          "enabled": true
+        },
+        "extraAttempt": {
+          "status": 400,
+          "data": {
+            "error": "Không thể bắt đầu làm bài tập này lúc này."
+          }
+        },
+        "url": "https://staging.hotung9108.me/student/submissions/332",
+        "attempts": {
+          "data": [
+            {
+              "id": 332,
+              "assignmentId": 484,
+              "studentId": 1256,
+              "attemptNumber": 2,
+              "status": "SUBMITTED",
+              "submittedAt": "2026-11-16T13:19:51.034267Z",
+              "modules": [
+                {
+                  "id": 365,
+                  "moduleId": 512,
+                  "skill": "READING",
+                  "taskType": "QUIZ",
+                  "status": "GRADED",
+                  "grading": {
+                    "finalScore": 10,
+                    "maxScoreSnapshot": 10,
+                    "status": "COMPLETED"
+                  }
+                }
+              ]
+            },
+            {
+              "id": 331,
+              "assignmentId": 484,
+              "studentId": 1256,
+              "attemptNumber": 1,
+              "status": "SUBMITTED",
+              "submittedAt": "2026-11-16T13:19:49.656433Z",
+              "modules": [
+                {
+                  "id": 364,
+                  "moduleId": 512,
+                  "skill": "READING",
+                  "taskType": "QUIZ",
+                  "status": "GRADED",
+                  "grading": {
+                    "finalScore": 10,
+                    "maxScoreSnapshot": 10,
+                    "status": "COMPLETED"
+                  }
+                }
+              ]
+            }
+          ],
+          "pagination": {
+            "page": 1,
+            "limit": 100,
+            "total": 2
+          }
+        }
+      },
+      "events": [
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/classes/153/assignments",
+          "request": {
+            "title": "SEL179483509561254d3c6-READING-bc3d9bcb0b",
+            "description": "Isolated SRS Selenium fixture",
+            "maxSubmissions": 2,
+            "openAt": "2026-11-15T13:19:45.083Z",
+            "closeAt": "2026-11-23T13:19:45.082Z"
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo bài tập thành công.",
+            "id": 484
+          },
+          "durationMs": 211,
+          "at": "2026-11-16T13:19:45.294Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/assignments/484/modules",
+          "request": {
+            "skill": "READING",
+            "taskType": "QUIZ",
+            "orderIndex": 1,
+            "instructions": "SRS READING: describe daily practice in English.",
+            "maxScore": 10
+          },
+          "status": 201,
+          "response": {
+            "message": "Thêm module thành công.",
+            "id": 512
+          },
+          "durationMs": 500,
+          "at": "2026-11-16T13:19:45.796Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/modules/512/questions",
+          "request": {
+            "content": "SRS question 1: type apple",
+            "questionType": "SHORT_ANSWER",
+            "correctAnswer": {
+              "correctAnswer": "apple"
+            },
+            "score": 10,
+            "orderIndex": 1
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo câu hỏi thành công.",
+            "id": 225
+          },
+          "durationMs": 671,
+          "at": "2026-11-16T13:19:46.468Z"
+        },
+        {
+          "role": "teacher",
+          "method": "PATCH",
+          "path": "/assignments/484/status",
+          "request": {
+            "status": "PUBLISHED"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đã công bố bài tập."
+          },
+          "durationMs": 305,
+          "at": "2026-11-16T13:19:46.774Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/assignments/484/submissions",
+          "status": 201,
+          "response": {
+            "id": 331,
+            "assignmentId": 484,
+            "attemptNumber": 1,
+            "status": "IN_PROGRESS",
+            "createdAt": "2026-11-16T13:19:48.672651679Z",
+            "modules": [
+              {
+                "id": 364,
+                "moduleId": 512,
+                "skill": "READING",
+                "status": "IN_PROGRESS"
+              }
+            ]
+          },
+          "durationMs": 597,
+          "at": "2026-11-16T13:19:47.372Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/submission-modules/364/submit",
+          "request": {
+            "answers": [
+              {
+                "questionId": 225,
+                "content": {
+                  "text": "apple"
+                }
+              }
+            ]
+          },
+          "status": 200,
+          "response": {
+            "message": "Đã nộp phần làm bài.",
+            "submissionModuleId": 364,
+            "status": "SUBMITTED",
+            "answers": [
+              {
+                "id": 306,
+                "questionId": 225,
+                "content": {
+                  "text": "apple"
+                },
+                "docStorageKey": null,
+                "docMimeType": null,
+                "docUploadStatus": null,
+                "audioStorageKey": null,
+                "audioMimeType": null,
+                "audioUploadStatus": null
+              }
+            ]
+          },
+          "durationMs": 458,
+          "at": "2026-11-16T13:19:47.832Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/submissions/331/submit",
+          "status": 200,
+          "response": {
+            "message": "Nộp bài thành công.",
+            "status": "SUBMITTED",
+            "submittedAt": "2026-11-16T13:19:49.656432717Z"
+          },
+          "durationMs": 338,
+          "at": "2026-11-16T13:19:48.171Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/assignments/484/submissions",
+          "status": 201,
+          "response": {
+            "id": 332,
+            "assignmentId": 484,
+            "attemptNumber": 2,
+            "status": "IN_PROGRESS",
+            "createdAt": "2026-11-16T13:19:49.993800710Z",
+            "modules": [
+              {
+                "id": 365,
+                "moduleId": 512,
+                "skill": "READING",
+                "status": "IN_PROGRESS"
+              }
+            ]
+          },
+          "durationMs": 504,
+          "at": "2026-11-16T13:19:48.676Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/submission-modules/365/submit",
+          "request": {
+            "answers": [
+              {
+                "questionId": 225,
+                "content": {
+                  "text": "apple"
+                }
+              }
+            ]
+          },
+          "status": 200,
+          "response": {
+            "message": "Đã nộp phần làm bài.",
+            "submissionModuleId": 365,
+            "status": "SUBMITTED",
+            "answers": [
+              {
+                "id": 307,
+                "questionId": 225,
+                "content": {
+                  "text": "apple"
+                },
+                "docStorageKey": null,
+                "docMimeType": null,
+                "docUploadStatus": null,
+                "audioStorageKey": null,
+                "audioMimeType": null,
+                "audioUploadStatus": null
+              }
+            ]
+          },
+          "durationMs": 483,
+          "at": "2026-11-16T13:19:49.160Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/submissions/332/submit",
+          "status": 200,
+          "response": {
+            "message": "Nộp bài thành công.",
+            "status": "SUBMITTED",
+            "submittedAt": "2026-11-16T13:19:51.034266533Z"
+          },
+          "durationMs": 391,
+          "at": "2026-11-16T13:19:49.552Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/assignments/484/submissions",
+          "status": 400,
+          "response": {
+            "error": "Không thể bắt đầu làm bài tập này lúc này."
+          },
+          "durationMs": 411,
+          "at": "2026-11-16T13:19:56.353Z"
+        },
+        {
+          "role": "student",
+          "method": "GET",
+          "path": "/submissions?assignmentId=484&limit=100",
+          "status": 200,
+          "response": {
+            "data": [
+              {
+                "id": 332,
+                "assignmentId": 484,
+                "studentId": 1256,
+                "attemptNumber": 2,
+                "status": "SUBMITTED",
+                "submittedAt": "2026-11-16T13:19:51.034267Z",
+                "modules": [
+                  {
+                    "id": 365,
+                    "moduleId": 512,
+                    "skill": "READING",
+                    "taskType": "QUIZ",
+                    "status": "GRADED",
+                    "grading": {
+                      "finalScore": 10,
+                      "maxScoreSnapshot": 10,
+                      "status": "COMPLETED"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": 331,
+                "assignmentId": 484,
+                "studentId": 1256,
+                "attemptNumber": 1,
+                "status": "SUBMITTED",
+                "submittedAt": "2026-11-16T13:19:49.656433Z",
+                "modules": [
+                  {
+                    "id": 364,
+                    "moduleId": 512,
+                    "skill": "READING",
+                    "taskType": "QUIZ",
+                    "status": "GRADED",
+                    "grading": {
+                      "finalScore": 10,
+                      "maxScoreSnapshot": 10,
+                      "status": "COMPLETED"
+                    }
+                  }
+                ]
+              }
+            ],
+            "pagination": {
+              "page": 1,
+              "limit": 100,
+              "total": 2
+            }
+          },
+          "durationMs": 371,
+          "at": "2026-11-16T13:19:56.727Z"
+        }
+      ],
+      "finishedAt": "2026-11-16T13:19:56.785Z"
+    },
+    {
+      "id": "grade-adjustment",
+      "caseIds": [
+        "SCR_004",
+        "SCR_005"
+      ],
+      "startedAt": "2026-11-16T13:19:56.792Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\grade-adjustment",
+      "steps": [],
+      "status": "OBSERVED",
+      "actual": {
+        "grading": {
+          "id": 366,
+          "submissionModuleId": 366,
+          "method": "TEACHER_MANUAL",
+          "status": "COMPLETED",
+          "aiFeedback": null,
+          "aiTranscript": null,
+          "finalScore": 5,
+          "finalFeedback": "Independent initial feedback",
+          "maxScoreSnapshot": 10,
+          "reviewedBy": 1255,
+          "reviewedAt": "2026-11-16T13:20:15.007507Z",
+          "gradedAt": "2026-11-16T13:20:15.007507Z",
+          "aiInstructionSnapshot": null
+        },
+        "history": {
+          "status": 200,
+          "data": {
+            "data": [
+              {
+                "changedBy": "Selenium teacher chafiahidf",
+                "oldScore": null,
+                "newScore": 5,
+                "note": null,
+                "changedAt": "2026-11-16T13:20:15.007507Z"
+              }
+            ]
+          }
+        }
+      },
+      "events": [
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/classes/153/assignments",
+          "request": {
+            "title": "SEL179483509561254d3c6-WRITING-eef3041a12",
+            "description": "Isolated SRS Selenium fixture",
+            "maxSubmissions": 2,
+            "openAt": "2026-11-15T13:19:56.793Z",
+            "closeAt": "2026-11-23T13:19:56.793Z"
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo bài tập thành công.",
+            "id": 485
+          },
+          "durationMs": 242,
+          "at": "2026-11-16T13:19:57.036Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/assignments/485/modules",
+          "request": {
+            "skill": "WRITING",
+            "taskType": "ESSAY",
+            "orderIndex": 1,
+            "instructions": "SRS WRITING: describe daily practice in English.",
+            "maxScore": 10
+          },
+          "status": 201,
+          "response": {
+            "message": "Thêm module thành công.",
+            "id": 513
+          },
+          "durationMs": 563,
+          "at": "2026-11-16T13:19:57.600Z"
+        },
+        {
+          "role": "teacher",
+          "method": "PATCH",
+          "path": "/assignments/485/status",
+          "request": {
+            "status": "PUBLISHED"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đã công bố bài tập."
+          },
+          "durationMs": 362,
+          "at": "2026-11-16T13:19:57.963Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/assignments/485/submissions",
+          "status": 201,
+          "response": {
+            "id": 333,
+            "assignmentId": 485,
+            "attemptNumber": 1,
+            "status": "IN_PROGRESS",
+            "createdAt": "2026-11-16T13:19:59.787583434Z",
+            "modules": [
+              {
+                "id": 366,
+                "moduleId": 513,
+                "skill": "WRITING",
+                "status": "IN_PROGRESS"
+              }
+            ]
+          },
+          "durationMs": 513,
+          "at": "2026-11-16T13:19:58.477Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/submission-modules/366/document-upload-url",
+          "request": {
+            "mimeType": "text/plain"
+          },
+          "status": 200,
+          "response": {
+            "uploadUrl": "[REDACTED]",
+            "storageKey": "submissions/333/module-366/essay.txt",
+            "expiresAt": "2026-11-16T13:35:00.298955106Z"
+          },
+          "durationMs": 280,
+          "at": "2026-11-16T13:19:58.758Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/submission-modules/366/submit",
+          "request": {
+            "answers": [],
+            "storageKey": "submissions/333/module-366/essay.txt"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đã nộp phần làm bài.",
+            "submissionModuleId": 366,
+            "status": "SUBMITTED",
+            "answers": [
+              {
+                "id": 308,
+                "questionId": null,
+                "content": null,
+                "docStorageKey": "submissions/333/module-366/essay.txt",
+                "docMimeType": "text/plain",
+                "docUploadStatus": "READY",
+                "audioStorageKey": null,
+                "audioMimeType": null,
+                "audioUploadStatus": null
+              }
+            ]
+          },
+          "durationMs": 595,
+          "at": "2026-11-16T13:19:59.672Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/submissions/333/submit",
+          "status": 200,
+          "response": {
+            "message": "Nộp bài thành công.",
+            "status": "SUBMITTED",
+            "submittedAt": "2026-11-16T13:20:01.504975414Z"
+          },
+          "durationMs": 340,
+          "at": "2026-11-16T13:20:00.013Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/submission-modules/366/grading",
+          "status": 200,
+          "response": {
+            "id": 366,
+            "method": "TEACHER_MANUAL",
+            "status": "PENDING",
+            "finalScore": null
+          },
+          "durationMs": 459,
+          "at": "2026-11-16T13:20:00.473Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/gradings/366",
+          "status": 200,
+          "response": {
+            "id": 366,
+            "submissionModuleId": 366,
+            "method": "TEACHER_MANUAL",
+            "status": "PENDING",
+            "aiFeedback": null,
+            "aiTranscript": null,
+            "finalScore": null,
+            "finalFeedback": null,
+            "maxScoreSnapshot": 10,
+            "reviewedBy": null,
+            "reviewedAt": null,
+            "gradedAt": null,
+            "aiInstructionSnapshot": null
+          },
+          "durationMs": 575,
+          "at": "2026-11-16T13:20:13.317Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/gradings/366",
+          "status": 200,
+          "response": {
+            "id": 366,
+            "submissionModuleId": 366,
+            "method": "TEACHER_MANUAL",
+            "status": "COMPLETED",
+            "aiFeedback": null,
+            "aiTranscript": null,
+            "finalScore": 5,
+            "finalFeedback": "Independent initial feedback",
+            "maxScoreSnapshot": 10,
+            "reviewedBy": 1255,
+            "reviewedAt": "2026-11-16T13:20:15.007507Z",
+            "gradedAt": "2026-11-16T13:20:15.007507Z",
+            "aiInstructionSnapshot": null
+          },
+          "durationMs": 484,
+          "at": "2026-11-16T13:20:14.006Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/gradings/366",
+          "status": 200,
+          "response": {
+            "id": 366,
+            "submissionModuleId": 366,
+            "method": "TEACHER_MANUAL",
+            "status": "COMPLETED",
+            "aiFeedback": null,
+            "aiTranscript": null,
+            "finalScore": 5,
+            "finalFeedback": "Independent initial feedback",
+            "maxScoreSnapshot": 10,
+            "reviewedBy": 1255,
+            "reviewedAt": "2026-11-16T13:20:15.007507Z",
+            "gradedAt": "2026-11-16T13:20:15.007507Z",
+            "aiInstructionSnapshot": null
+          },
+          "durationMs": 453,
+          "at": "2026-11-16T13:20:14.460Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/gradings/366",
+          "status": 200,
+          "response": {
+            "id": 366,
+            "submissionModuleId": 366,
+            "method": "TEACHER_MANUAL",
+            "status": "COMPLETED",
+            "aiFeedback": null,
+            "aiTranscript": null,
+            "finalScore": 5,
+            "finalFeedback": "Independent initial feedback",
+            "maxScoreSnapshot": 10,
+            "reviewedBy": 1255,
+            "reviewedAt": "2026-11-16T13:20:15.007507Z",
+            "gradedAt": "2026-11-16T13:20:15.007507Z",
+            "aiInstructionSnapshot": null
+          },
+          "durationMs": 639,
+          "at": "2026-11-16T13:20:25.313Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/gradings/366/change-logs",
+          "status": 200,
+          "response": {
+            "data": [
+              {
+                "changedBy": "Selenium teacher chafiahidf",
+                "oldScore": null,
+                "newScore": 5,
+                "note": null,
+                "changedAt": "2026-11-16T13:20:15.007507Z"
+              }
+            ]
+          },
+          "durationMs": 738,
+          "at": "2026-11-16T13:20:26.052Z"
+        }
+      ],
+      "finishedAt": "2026-11-16T13:20:26.119Z"
+    },
+    {
+      "id": "student-analytics",
+      "caseIds": [
+        "RES_001",
+        "RES_002"
+      ],
+      "startedAt": "2026-11-16T13:20:26.123Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\student-analytics",
+      "steps": [],
+      "status": "OBSERVED",
+      "actual": [
+        {
+          "role": "student",
+          "text": "Phân tích tiến độ học tập\nBạn không có quyền thực hiện thao tác này.\nThử lại\nĐiểm trung bình tích lũy\n—\nSố bài tập đã chấm\n0\nĐiểm trung bình theo kỹ năng\nListening (Nghe)\nĐiểm trung bình\nChưa có điểm\nReading (Đọc)\nĐiểm trung bình\nChưa có điểm\nWriting (Viết)\nĐiểm trung bình\nChưa có điểm\nSpeaking (Nói)\nĐiểm trung bình\nChưa có điểm\nLịch sử điểm số theo bài tập\nChưa có bài tập nào được chấm điểm.",
+          "requests": [
+            {
+              "at": "2026-11-16T13:20:31.472Z",
+              "durationMs": 138,
+              "method": "GET",
+              "path": "/api/v1/reports/students/1256/progress",
+              "query": "",
+              "response": {
+                "error": "Bạn không có quyền thực hiện thao tác này."
+              },
+              "status": 403
+            }
+          ]
+        },
+        {
+          "role": "empty",
+          "text": "Phân tích tiến độ học tập\nBạn không có quyền thực hiện thao tác này.\nThử lại\nĐiểm trung bình tích lũy\n—\nSố bài tập đã chấm\n0\nĐiểm trung bình theo kỹ năng\nListening (Nghe)\nĐiểm trung bình\nChưa có điểm\nReading (Đọc)\nĐiểm trung bình\nChưa có điểm\nWriting (Viết)\nĐiểm trung bình\nChưa có điểm\nSpeaking (Nói)\nĐiểm trung bình\nChưa có điểm\nLịch sử điểm số theo bài tập\nChưa có bài tập nào được chấm điểm.",
+          "requests": [
+            {
+              "at": "2026-11-16T13:20:34.366Z",
+              "durationMs": 67,
+              "method": "GET",
+              "path": "/api/v1/reports/students/1261/progress",
+              "query": "",
+              "response": {
+                "error": "Bạn không có quyền thực hiện thao tác này."
+              },
+              "status": 403
+            }
+          ]
+        }
+      ],
+      "events": [
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/classes/153/assignments",
+          "request": {
+            "title": "SEL179483509561254d3c6-READING-12f55941df",
+            "description": "Isolated SRS Selenium fixture",
+            "maxSubmissions": 2,
+            "openAt": "2026-11-15T13:20:26.124Z",
+            "closeAt": "2026-11-23T13:20:26.123Z"
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo bài tập thành công.",
+            "id": 486
+          },
+          "durationMs": 248,
+          "at": "2026-11-16T13:20:26.372Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/assignments/486/modules",
+          "request": {
+            "skill": "READING",
+            "taskType": "QUIZ",
+            "orderIndex": 1,
+            "instructions": "SRS READING: describe daily practice in English.",
+            "maxScore": 10
+          },
+          "status": 201,
+          "response": {
+            "message": "Thêm module thành công.",
+            "id": 514
+          },
+          "durationMs": 559,
+          "at": "2026-11-16T13:20:26.932Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/modules/514/questions",
+          "request": {
+            "content": "SRS question 1: type apple",
+            "questionType": "SHORT_ANSWER",
+            "correctAnswer": {
+              "correctAnswer": "apple"
+            },
+            "score": 10,
+            "orderIndex": 1
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo câu hỏi thành công.",
+            "id": 226
+          },
+          "durationMs": 606,
+          "at": "2026-11-16T13:20:27.539Z"
+        },
+        {
+          "role": "teacher",
+          "method": "PATCH",
+          "path": "/assignments/486/status",
+          "request": {
+            "status": "PUBLISHED"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đã công bố bài tập."
+          },
+          "durationMs": 310,
+          "at": "2026-11-16T13:20:27.850Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/assignments/486/submissions",
+          "status": 201,
+          "response": {
+            "id": 334,
+            "assignmentId": 486,
+            "attemptNumber": 1,
+            "status": "IN_PROGRESS",
+            "createdAt": "2026-11-16T13:20:29.710311715Z",
+            "modules": [
+              {
+                "id": 367,
+                "moduleId": 514,
+                "skill": "READING",
+                "status": "IN_PROGRESS"
+              }
+            ]
+          },
+          "durationMs": 520,
+          "at": "2026-11-16T13:20:28.371Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/submission-modules/367/submit",
+          "request": {
+            "answers": [
+              {
+                "questionId": 226,
+                "content": {
+                  "text": "apple"
+                }
+              }
+            ]
+          },
+          "status": 200,
+          "response": {
+            "message": "Đã nộp phần làm bài.",
+            "submissionModuleId": 367,
+            "status": "SUBMITTED",
+            "answers": [
+              {
+                "id": 309,
+                "questionId": 226,
+                "content": {
+                  "text": "apple"
+                },
+                "docStorageKey": null,
+                "docMimeType": null,
+                "docUploadStatus": null,
+                "audioStorageKey": null,
+                "audioMimeType": null,
+                "audioUploadStatus": null
+              }
+            ]
+          },
+          "durationMs": 564,
+          "at": "2026-11-16T13:20:28.936Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/submissions/334/submit",
+          "status": 200,
+          "response": {
+            "message": "Nộp bài thành công.",
+            "status": "SUBMITTED",
+            "submittedAt": "2026-11-16T13:20:30.789395049Z"
+          },
+          "durationMs": 356,
+          "at": "2026-11-16T13:20:29.293Z"
+        }
+      ],
+      "finishedAt": "2026-11-16T13:20:34.908Z"
+    },
+    {
+      "id": "teacher-progress",
+      "caseIds": [
+        "SCR_002",
+        "RES_006",
+        "RES_007"
+      ],
+      "startedAt": "2026-11-16T13:20:34.912Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\teacher-progress",
+      "steps": [],
+      "status": "OBSERVED",
+      "actual": {
+        "report": {
+          "classId": 153,
+          "completionRatePercent": 27.78,
+          "belowAverageRatePercent": 0,
+          "totalStudentCount": 3,
+          "scoredStudentCount": 1,
+          "belowAverageCount": 0,
+          "assignmentScores": [
+            {
+              "assignmentId": 480,
+              "title": "SEL179483509561254d3c6-WRITING-8ccc0d6cac",
+              "averageScorePercent": 0
+            },
+            {
+              "assignmentId": 482,
+              "title": "SEL179483509561254d3c6-READING-880741a5c6",
+              "averageScorePercent": 25
+            },
+            {
+              "assignmentId": 483,
+              "title": "SEL179483509561254d3c6-LISTENING-22cfa370ba",
+              "averageScorePercent": 100
+            },
+            {
+              "assignmentId": 484,
+              "title": "SEL179483509561254d3c6-READING-bc3d9bcb0b",
+              "averageScorePercent": 100
+            },
+            {
+              "assignmentId": 485,
+              "title": "SEL179483509561254d3c6-WRITING-eef3041a12",
+              "averageScorePercent": 50
+            },
+            {
+              "assignmentId": 486,
+              "title": "SEL179483509561254d3c6-READING-12f55941df",
+              "averageScorePercent": 100
+            }
+          ],
+          "laggingStudents": [],
+          "unscoredStudents": [
+            {
+              "studentId": 1332,
+              "fullName": "Selenium EmptyReport dfeebjbcea",
+              "completedAssignments": 0,
+              "totalAssignments": 6,
+              "completionRatePercent": 0,
+              "averageScorePercent": null
+            },
+            {
+              "studentId": 1258,
+              "fullName": "Selenium other bcdeeecaeh",
+              "completedAssignments": 0,
+              "totalAssignments": 6,
+              "completionRatePercent": 0,
+              "averageScorePercent": null
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "role": "admin",
+          "method": "POST",
+          "path": "/admin/users",
+          "request": {
+            "fullName": "Selenium EmptyReport dfeebjbcea",
+            "email": "sel179483509561254d3c6-emptyreport-354419b24a@example.invalid",
+            "password": "[REDACTED]",
+            "role": "STUDENT"
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo tài khoản thành công.",
+            "user": {
+              "id": 1332,
+              "email": "sel179483509561254d3c6-emptyreport-354419b24a@example.invalid",
+              "role": "STUDENT"
+            }
+          },
+          "durationMs": 553,
+          "at": "2026-11-16T13:20:35.467Z"
+        },
+        {
+          "role": "admin",
+          "method": "POST",
+          "path": "/classes/153/members",
+          "request": {
+            "studentId": 1332
+          },
+          "status": 201,
+          "response": {
+            "message": "Đã thêm học viên vào lớp.",
+            "memberId": 426
+          },
+          "durationMs": 410,
+          "at": "2026-11-16T13:20:35.878Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/reports/classes/153/progress",
+          "status": 200,
+          "response": {
+            "classId": 153,
+            "completionRatePercent": 27.78,
+            "belowAverageRatePercent": 0,
+            "totalStudentCount": 3,
+            "scoredStudentCount": 1,
+            "belowAverageCount": 0,
+            "assignmentScores": [
+              {
+                "assignmentId": 480,
+                "title": "SEL179483509561254d3c6-WRITING-8ccc0d6cac",
+                "averageScorePercent": 0
+              },
+              {
+                "assignmentId": 482,
+                "title": "SEL179483509561254d3c6-READING-880741a5c6",
+                "averageScorePercent": 25
+              },
+              {
+                "assignmentId": 483,
+                "title": "SEL179483509561254d3c6-LISTENING-22cfa370ba",
+                "averageScorePercent": 100
+              },
+              {
+                "assignmentId": 484,
+                "title": "SEL179483509561254d3c6-READING-bc3d9bcb0b",
+                "averageScorePercent": 100
+              },
+              {
+                "assignmentId": 485,
+                "title": "SEL179483509561254d3c6-WRITING-eef3041a12",
+                "averageScorePercent": 50
+              },
+              {
+                "assignmentId": 486,
+                "title": "SEL179483509561254d3c6-READING-12f55941df",
+                "averageScorePercent": 100
+              }
+            ],
+            "laggingStudents": [],
+            "unscoredStudents": [
+              {
+                "studentId": 1332,
+                "fullName": "Selenium EmptyReport dfeebjbcea",
+                "completedAssignments": 0,
+                "totalAssignments": 6,
+                "completionRatePercent": 0,
+                "averageScorePercent": null
+              },
+              {
+                "studentId": 1258,
+                "fullName": "Selenium other bcdeeecaeh",
+                "completedAssignments": 0,
+                "totalAssignments": 6,
+                "completionRatePercent": 0,
+                "averageScorePercent": null
+              }
+            ]
+          },
+          "durationMs": 905,
+          "at": "2026-11-16T13:20:43.539Z"
+        }
+      ],
+      "finishedAt": "2026-11-16T13:20:43.598Z"
+    },
+    {
+      "id": "admin-reports",
+      "caseIds": [
+        "RES_008",
+        "RES_009",
+        "RES_010"
+      ],
+      "startedAt": "2026-11-16T13:20:43.603Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\admin-reports",
+      "steps": [],
+      "status": "OBSERVED",
+      "actual": {
+        "before": "Báo cáo & Thống kê\nXuất báo cáo (CSV)\nBộ lọc dữ liệu báo cáo\nTùy chỉnh khoảng thời gian, giảng viên hoặc lớp học\nMốc nhanh:\nToàn thời gian\nHôm nay\n7 ngày qua\n30 ngày qua\nTháng này\nTừ ngày\nĐến ngày\nGiáo viên phụ trách\nTất cả giảng viên\nTrần Anh Thắng (GV-002)\nGiáo viên Test Automation (GV-007)\nGiáo viên Test Automation (GV-009)\nGiáo viên Test Automation (GV-011)\nGiáo viên Test Automation (GV-013)\nGiáo viên Test QA (GV-015)\nGiáo viên Test Automation (GV-016)\nGiáo viên Test Automation (GV-018)\nGiáo viên Test Automation (GV-020)\nGiáo viên Test Automation (GV-022)\nGiáo viên Test Automation (GV-024)\nGiáo viên Test Automation (GV-026)\nGiáo viên Test Automation (GV-028)\nGiáo viên Test Automation (GV-030)\nGiáo viên Test Automation (GV-032)\nGiáo viên Test Automation (GV-034)\nSelenium teacher daecdaibfj (GV-1170)\nSelenium outsider bbdeffeffj (GV-1172)\nSelenium ResetTeacher aiichffaie (GV-1179)\nSelenium teacher chafiahidf (GV-1255)\nSelenium outsider ifcjceechb (GV-1257)\nLớp học\nTất cả lớp học\nSEL17948349003523fbb03-Capacity150-c6f8b9\nSEL179483509561254d3c6-Foreign-f57a82\nSEL179483509561254d3c6-Main-527a20\nSEL17948349003523fbb03-LockedClass\nSEL17948349003523fbb03-Foreign-7d041e\nSEL17948349003523fbb03-Main-8d80cf\nSEL179483379301053be1a-Main-ae15ba\nSEL17948336502943d6f33-Main-fe502e\nSEL1794833591996c21a59-Main-e36f51\nSEL179483325234053648d-Main-c4c772\nSEL179483315675105fd3b-Main-d299bb\nSEL1794833079240602dda-Main-3b8dbf\nSEL17948329962060462b8-Main-d7475b\nSEL1794832958797e0e817-Main-8f6bd3\nSEL179483277069890b884-Main-858a83\nSEL179483274511130f4a2-Main-cda819\nSEL17948325529412c8059-Main-9515bd\nSEL1794832347506ec8f0e-Main-2923d4\nSEL1794832134104b88e75-Main-24e932\nSEL17948222549150562fb-Main-5d87fd\nSEL179482222116487f8a3-Main-2bce58\nSEL1794821196880db7e41-Main-25ce95\nSEL1794821030961722626-Main-691adf\nSEL17948208775870af88a-Main-764ad4\nSEL17948205808021965c1-Main-8aae57\nSEL179482024508753eac1-Main-0e1262\nSEL179480916962796aa54-Main-7b2294\nSEL1794808660957aedeec-Main-72ce02\nSEL17948083198448634b2-Main-d375e8\nSEL1794808079605296328-Main-06f93c\nSEL17948078963682a49bd-Main-06315c\nSEL17948073316325752f7-Main-87978d\nSEL17948069890959224d3-Main-f66326\nSEL1794806754664880c8c-Main-4379ca\nSEL1794806574935a2165d-Main-e30152\nSEL17947605683662ae44b-Main-7df359\nSEL1794760282725ae9018-Main-49bd21\nSEL1794760206122761437-Main-f646f2\nSEL17947601025851f579e-Main-232002\nSEL17947598860793fd18b-Main-0995ed\nSEL179475969029782e1c5-Main-737eaa\nSEL17947593162041cdb66-Main-9dcfed\nSEL1794759239189de2bc6-Main-e7682e\nSEL1794758926657eb9715-Main-e436cf\nSEL17947587848825d5397-Main-77c5e5\nSEL17947580512229ab6ea-Main-03bb76\nSEL1794757338227ee4b03-Main-f430b1\nSEL1794757226544511fd3-Main-8eb7bc\nSEL1794757085802017dc7-Main-c8db75\nSEL179475685532710533f-Main-9dc30e\nSEL179475605558080cb3f-Foreign-563348\nSEL179475605558080cb3f-Main-9b78de\nLớp học Claude Code\nIELTS Foundation – Lớp kiểm thử 01\nLớp TS276\nTỔNG LỚP ĐANG THEO DÕI\n9\nTỶ LỆ HOÀN THÀNH BÀI TẬP\n34.43%\nĐIỂM TRUNG BÌNH TOÀN KHÓA\n82.95%\nBÀI TẬP CHỜ CHẤM\n23\nMÃ LỚP TÊN LỚP HỌC BÀI TẬP ĐÃ GIAO ĐIỂM TRUNG BÌNH TỶ LỆ NỘP BÀI TRẠNG THÁI TIẾN ĐỘ\nENG-155 SEL17948349003523fbb03-Capacity150-c6f8b9 0 bài 0%\n0%\nCần cải thiện\nChi tiết\nENG-154 SEL179483509561254d3c6-Foreign-f57a82 0 bài 0%\n0%\nCần cải thiện\nChi tiết\nENG-153 SEL179483509561254d3c6-Main-527a20 6 bài 75%\n27.78%\nCần cải thiện\nChi tiết\nENG-152 SEL17948349003523fbb03-LockedClass 0 bài 0%\n0%\nCần cải thiện\nChi tiết\nENG-151 SEL17948349003523fbb03-Foreign-7d041e 0 bài 0%\n0%\nCần cải thiện\nChi tiết\nENG-150 SEL17948349003523fbb03-Main-8d80cf 10 bài 90.67%\n25%\nCần cải thiện\nChi tiết\nENG-3 Lớp học Claude Code 0 bài 0%\n0%\nCần cải thiện\nChi tiết\nENG-2 IELTS Foundation – Lớp kiểm thử 01 8 bài 88%\n87.5%\nĐạt mục tiêu\nChi tiết\nENG-1 Lớp TS276 5 bài 89.5%\n26.67%\nCần cải thiện\nChi tiết\nHiển thị 1 - 9 trên tổng số 9 lớp học\nSố dòng:\n5\n10\n20\n1",
+        "text": "Báo cáo & Thống kê\nXuất báo cáo (CSV)\nBộ lọc dữ liệu báo cáo\n2 đang áp dụng\nTùy chỉnh khoảng thời gian, giảng viên hoặc lớp học\nMốc nhanh:\nToàn thời gian\nHôm nay\n7 ngày qua\n30 ngày qua\nTháng này\nXóa bộ lọc\nTừ ngày\nĐến ngày\nGiáo viên phụ trách\nTất cả giảng viên\nTrần Anh Thắng (GV-002)\nGiáo viên Test Automation (GV-007)\nGiáo viên Test Automation (GV-009)\nGiáo viên Test Automation (GV-011)\nGiáo viên Test Automation (GV-013)\nGiáo viên Test QA (GV-015)\nGiáo viên Test Automation (GV-016)\nGiáo viên Test Automation (GV-018)\nGiáo viên Test Automation (GV-020)\nGiáo viên Test Automation (GV-022)\nGiáo viên Test Automation (GV-024)\nGiáo viên Test Automation (GV-026)\nGiáo viên Test Automation (GV-028)\nGiáo viên Test Automation (GV-030)\nGiáo viên Test Automation (GV-032)\nGiáo viên Test Automation (GV-034)\nSelenium teacher daecdaibfj (GV-1170)\nSelenium outsider bbdeffeffj (GV-1172)\nSelenium ResetTeacher aiichffaie (GV-1179)\nSelenium teacher chafiahidf (GV-1255)\nSelenium outsider ifcjceechb (GV-1257)\nLớp học\nTất cả lớp học\nSEL17948349003523fbb03-Capacity150-c6f8b9\nSEL179483509561254d3c6-Foreign-f57a82\nSEL179483509561254d3c6-Main-527a20\nSEL17948349003523fbb03-LockedClass\nSEL17948349003523fbb03-Foreign-7d041e\nSEL17948349003523fbb03-Main-8d80cf\nSEL179483379301053be1a-Main-ae15ba\nSEL17948336502943d6f33-Main-fe502e\nSEL1794833591996c21a59-Main-e36f51\nSEL179483325234053648d-Main-c4c772\nSEL179483315675105fd3b-Main-d299bb\nSEL1794833079240602dda-Main-3b8dbf\nSEL17948329962060462b8-Main-d7475b\nSEL1794832958797e0e817-Main-8f6bd3\nSEL179483277069890b884-Main-858a83\nSEL179483274511130f4a2-Main-cda819\nSEL17948325529412c8059-Main-9515bd\nSEL1794832347506ec8f0e-Main-2923d4\nSEL1794832134104b88e75-Main-24e932\nSEL17948222549150562fb-Main-5d87fd\nSEL179482222116487f8a3-Main-2bce58\nSEL1794821196880db7e41-Main-25ce95\nSEL1794821030961722626-Main-691adf\nSEL17948208775870af88a-Main-764ad4\nSEL17948205808021965c1-Main-8aae57\nSEL179482024508753eac1-Main-0e1262\nSEL179480916962796aa54-Main-7b2294\nSEL1794808660957aedeec-Main-72ce02\nSEL17948083198448634b2-Main-d375e8\nSEL1794808079605296328-Main-06f93c\nSEL17948078963682a49bd-Main-06315c\nSEL17948073316325752f7-Main-87978d\nSEL17948069890959224d3-Main-f66326\nSEL1794806754664880c8c-Main-4379ca\nSEL1794806574935a2165d-Main-e30152\nSEL17947605683662ae44b-Main-7df359\nSEL1794760282725ae9018-Main-49bd21\nSEL1794760206122761437-Main-f646f2\nSEL17947601025851f579e-Main-232002\nSEL17947598860793fd18b-Main-0995ed\nSEL179475969029782e1c5-Main-737eaa\nSEL17947593162041cdb66-Main-9dcfed\nSEL1794759239189de2bc6-Main-e7682e\nSEL1794758926657eb9715-Main-e436cf\nSEL17947587848825d5397-Main-77c5e5\nSEL17947580512229ab6ea-Main-03bb76\nSEL1794757338227ee4b03-Main-f430b1\nSEL1794757226544511fd3-Main-8eb7bc\nSEL1794757085802017dc7-Main-c8db75\nSEL179475685532710533f-Main-9dc30e\nSEL179475605558080cb3f-Foreign-563348\nSEL179475605558080cb3f-Main-9b78de\nLớp học Claude Code\nIELTS Foundation – Lớp kiểm thử 01\nLớp TS276\nTỔNG LỚP ĐANG THEO DÕI\n9\nTỶ LỆ HOÀN THÀNH BÀI TẬP\n0%\nĐIỂM TRUNG BÌNH TOÀN KHÓA\n0%\nBÀI TẬP CHỜ CHẤM\n0\nMÃ LỚP TÊN LỚP HỌC BÀI TẬP ĐÃ GIAO ĐIỂM TRUNG BÌNH TỶ LỆ NỘP BÀI TRẠNG THÁI TIẾN ĐỘ\nENG-155 SEL17948349003523fbb03-Capacity150-c6f8b9 0 bài 0%\n0%\nCần cải thiện\nChi tiết\nENG-154 SEL179483509561254d3c6-Foreign-f57a82 0 bài 0%\n0%\nCần cải thiện\nChi tiết\nENG-153 SEL179483509561254d3c6-Main-527a20 0 bài 0%\n0%\nCần cải thiện\nChi tiết\nENG-152 SEL17948349003523fbb03-LockedClass 0 bài 0%\n0%\nCần cải thiện\nChi tiết\nENG-151 SEL17948349003523fbb03-Foreign-7d041e 0 bài 0%\n0%\nCần cải thiện\nChi tiết\nENG-150 SEL17948349003523fbb03-Main-8d80cf 0 bài 0%\n0%\nCần cải thiện\nChi tiết\nENG-3 Lớp học Claude Code 0 bài 0%\n0%\nCần cải thiện\nChi tiết\nENG-2 IELTS Foundation – Lớp kiểm thử 01 0 bài 0%\n0%\nCần cải thiện\nChi tiết\nENG-1 Lớp TS276 0 bài 0%\n0%\nCần cải thiện\nChi tiết\nHiển thị 1 - 9 trên tổng số 9 lớp học\nSố dòng:\n5\n10\n20\n1",
+        "api": {
+          "classCount": 9,
+          "assignedAssignmentCount": 0,
+          "completionRatePercent": 0,
+          "averageScorePercent": 0,
+          "pendingGradingCount": 0,
+          "pendingByStatus": {
+            "PENDING": 0,
+            "AI_GRADED": 0,
+            "FAILED": 0
+          }
+        }
+      },
+      "events": [
+        {
+          "role": "admin",
+          "method": "GET",
+          "path": "/reports/overview?from=1990-01-01&to=1990-01-02",
+          "status": 200,
+          "response": {
+            "classCount": 9,
+            "assignedAssignmentCount": 0,
+            "completionRatePercent": 0,
+            "averageScorePercent": 0,
+            "pendingGradingCount": 0,
+            "pendingByStatus": {
+              "PENDING": 0,
+              "AI_GRADED": 0,
+              "FAILED": 0
+            }
+          },
+          "durationMs": 634,
+          "at": "2026-11-16T13:20:49.669Z"
+        }
+      ],
+      "finishedAt": "2026-11-16T13:20:49.727Z"
+    },
+    {
+      "id": "required-labels",
+      "caseIds": [
+        "NFR_001"
+      ],
+      "startedAt": "2026-11-16T13:20:49.732Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\required-labels",
+      "steps": [],
+      "status": "OBSERVED",
+      "actual": [
+        {
+          "ariaRequired": null,
+          "label": "Email",
+          "required": true,
+          "type": "email"
+        },
+        {
+          "ariaRequired": null,
+          "label": "Mật khẩu",
+          "required": true,
+          "type": "password"
+        },
+        {
+          "ariaRequired": null,
+          "label": "Ghi nhớ đăng nhập",
+          "required": false,
+          "type": "checkbox"
+        }
+      ],
+      "events": [],
+      "finishedAt": "2026-11-16T13:20:49.980Z"
+    },
+    {
+      "id": "action-names",
+      "caseIds": [
+        "NFR_004"
+      ],
+      "startedAt": "2026-11-16T13:20:49.984Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\action-names",
+      "steps": [],
+      "status": "OBSERVED",
+      "actual": [
+        {
+          "screen": "assignment",
+          "text": "Quản lý bài tập\n/\nSEL179483509561254d3c6-Main-527a20\n/\nGiao bài tập mới\nLớp: SEL179483509561254d3c6-Main-527a20\nCác phần thi / Modules của bài tập\n1 phần thi\nThêm module\n1\nViết (Writing)\nĐANG CHỈNH SỬA: PHẦN 1\nThang điểm:\nĐề Bài & Yêu Cầu Bài Viết\nNhập chủ đề bài viết và cấu hình độ dài yêu cầu cho học viên.\nNỘI DUNG ĐỀ BÀI (ESSAY TOPIC & QUESTION STATEMENT) *\nĐộ dài đề bài: 0 từ\nHình ảnh / Biểu đồ đề bài (Task 1 Diagram/Chart)\nHỗ trợ tải lên ảnh biểu đồ (IELTS Writing Task 1) hoặc dán đường dẫn ảnh trực tiếp.\nTải ảnh lên\nSố từ tối thiểu (Minimum Word Count)\nSố từ tối thiểu học viên cần hoàn thành để được tính hợp lệ.\ntừ\nLịch trình bài tập\nThời gian mở đề\nHạn chót nộp bài (Deadline)\nSố lần nộp tối đa\nTổng quan đề thi\n#1\nViết (Writing)\n10 điểm\nHủy bỏ\nXem thử giao diện học viên\nLưu bản nháp\nGiao bài tập"
+        },
+        {
+          "screen": "account",
+          "text": "EnglishHub\nQuản trị viên\nTỔNG QUAN\nTổng quan\nQUẢN TRỊ HỆ THỐNG\nQuản lý tài khoản\nQuản lý Lớp học\nGiáo viên\nHọc viên\nKẾT QUẢ & TIẾN ĐỘ\nBáo cáo & Thống kê\nLịch Sử Chấm Điểm\nCài đặt hệ thống\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSG\nSelenium UiAdmin gccdjjfccc\nQuản trị viên\nQuản lý tài khoản\nThêm tài khoản mới\nTất cả\n227\nStudent\n6\nTeacher\n3\nAdmin\n1\nTrạng thái\nHoạt động\nKhóa\nID / AVATAR EMAIL & SĐT VAI TRÒ TRẠNG THÁI THAO TÁC\nTN\nHoàng Thanh Ngân\nAD-0001\user-0673f6ee38@redacted.invalid\nADMIN\nHoạt động\nAT\nTrần Anh Thắng\nGV-0002\user-fb1487130f@redacted.invalid\nTEACHER\nHoạt động\nDM\nNguyễn Diệu Mai\nHV-0003\user-b835309d92@redacted.invalid\nSTUDENT\nHoạt động\nVT\nNguyen Van Test\nHV-0004\user-77b858c39c@redacted.invalid\nSTUDENT\nHoạt động\nVT\nNguyễn Văn Tú\nHV-0005\user-585cd029ca@redacted.invalid\nSTUDENT\nHoạt động\nVT\nHo Viet Tung\nHV-0006\user-dc6ed66ef1@redacted.invalid\nSTUDENT\nHoạt động\nTA\nGiáo viên Test Automation\nGV-0007\user-f97da0771c@redacted.invalid\nTEACHER\nBị khóa\nTA\nHọc viên Test Automation\nHV-0008\user-518253cfa2@redacted.invalid\nSTUDENT\nHoạt động\nTA\nGiáo viên Test Automation\nGV-0009\user-85d7d1eeda@redacted.invalid\nTEACHER\nHoạt động\nTA\nHọc viên Test Automation\nHV-0010\user-1d3ff33094@redacted.invalid\nSTUDENT\nHoạt động\nHiển thị 1 - 10 trên tổng số 227 tài khoản\nSố dòng:\n10\n20\n50\n100\n1\n2\n3\n4\n5\n...\n23\nThêm Tài Khoản Mới\nHỌ VÀ TÊN *\nChỉ gồm chữ cái, dấu cách, gạch nối hoặc dấu nháy đơn (2 - 50 ký tự)\nEmail *\nMật khẩu ban đầu\nSố điện thoại\nVAI TRÒ\nStudent (Học viên)\nTeacher (Giáo viên)\nAdmin (Quản trị viên)\nTRẠNG THÁI\nHoạt động (Active)\nTạm khóa (Blocked)\nChính sách bảo mật tài khoản\nTài khoản mới sẽ có hiệu lực trực tiếp trên cơ sở dữ liệu hệ thống.\nHủy\nLưu tài khoản"
+        }
+      ],
+      "events": [],
+      "finishedAt": "2026-11-16T13:20:57.214Z"
+    },
+    {
+      "id": "status-labels",
+      "caseIds": [
+        "NFR_006"
+      ],
+      "startedAt": "2026-11-16T13:20:57.219Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\status-labels",
+      "steps": [],
+      "status": "OBSERVED",
+      "actual": {
+        "listText": "LB\nSelenium locked beaaiadcif\nHV-1259\nsel179483509561254d3c6-locked-14a08a3285@example.invalid\nSTUDENT\nBị khóa",
+        "detail": "Tạm khóa (Blocked)"
+      },
+      "events": [],
+      "finishedAt": "2026-11-16T13:21:01.589Z"
+    },
+    {
+      "id": "writing-ai-controls",
+      "caseIds": [
+        "GRD_008"
+      ],
+      "startedAt": "2026-11-16T13:21:01.594Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\writing-ai-controls",
+      "steps": [],
+      "status": "OBSERVED",
+      "actual": {
+        "actual": {
+          "id": 368,
+          "submissionModuleId": 368,
+          "method": "AUTO",
+          "status": "AI_GRADED",
+          "aiFeedback": "### Đánh giá Tổng quan Kỹ năng Viết (IELTS Writing)\n\n#### Điểm mạnh nổi bật:\n- Người viết có ý thức về việc sử dụng các cấu trúc câu đơn giản.\n\n#### Điểm yếu cần khắc phục:\n- **Lỗi lặp lại (Repetition):** Bài viết lặp lại cùng một nội dung nhiều lần, điều này không được chấp nhận trong bài thi IELTS.\n- **Lỗi ngữ pháp cơ bản:** Sai sót nghiêm trọng về sự hòa hợp giữa chủ ngữ và động từ (ví dụ: 'he go', 'she do not likes', 'students was').\n- **Thiếu tính logic:** Không trả lời đúng trọng tâm đề bài về việc mô tả thói quen học tập.\n\n#### Kế hoạch hành động 3 bước nâng band điểm:\n1. **Học lại căn bản:** Tập trung vào thì hiện tại đơn và sự hòa hợp chủ ngữ - động từ.\n2. **Phát triển ý tưởng:** Học cách viết đoạn văn có mở bài, thân bài và kết luận thay vì lặp lại câu.\n3. **Mở rộng từ vựng:** Thay vì dùng các câu đơn giản, hãy học cách sử dụng các từ nối (linking words) để kết nối các ý tưởng.",
+          "aiTranscript": "{\"modelUsed\":\"gemini-3.1-flash-lite\",\"textMetrics\":{\"wordCount\":430,\"sentenceCount\":40,\"lexicalDiversity\":0.0884,\"fleschKincaidGrade\":7.3,\"averageSentenceLength\":10.75},\"providerUsed\":\"gemini\",\"criteriaScores\":{\"overallScore\":3.5,\"taskResponse\":3.0,\"lexicalResource\":4.0,\"coherenceAndCohesion\":3.0,\"grammaticalRangeAndAccuracy\":3.0}}",
+          "finalScore": null,
+          "finalFeedback": null,
+          "maxScoreSnapshot": 10,
+          "reviewedBy": null,
+          "reviewedAt": null,
+          "gradedAt": null,
+          "aiInstructionSnapshot": null
+        },
+        "suggestion": {
+          "status": 200,
+          "data": {
+            "submissionModuleId": 368,
+            "gradingId": 368,
+            "skill": "WRITING",
+            "status": "AI_GRADED",
+            "suggestedScore": 3.5,
+            "maxScore": 10,
+            "aiFeedback": "### Đánh giá Tổng quan Kỹ năng Viết (IELTS Writing)\n\n#### Điểm mạnh nổi bật:\n- Người viết có ý thức về việc sử dụng các cấu trúc câu đơn giản.\n\n#### Điểm yếu cần khắc phục:\n- **Lỗi lặp lại (Repetition):** Bài viết lặp lại cùng một nội dung nhiều lần, điều này không được chấp nhận trong bài thi IELTS.\n- **Lỗi ngữ pháp cơ bản:** Sai sót nghiêm trọng về sự hòa hợp giữa chủ ngữ và động từ (ví dụ: 'he go', 'she do not likes', 'students was').\n- **Thiếu tính logic:** Không trả lời đúng trọng tâm đề bài về việc mô tả thói quen học tập.\n\n#### Kế hoạch hành động 3 bước nâng band điểm:\n1. **Học lại căn bản:** Tập trung vào thì hiện tại đơn và sự hòa hợp chủ ngữ - động từ.\n2. **Phát triển ý tưởng:** Học cách viết đoạn văn có mở bài, thân bài và kết luận thay vì lặp lại câu.\n3. **Mở rộng từ vựng:** Thay vì dùng các câu đơn giản, hãy học cách sử dụng các từ nối (linking words) để kết nối các ý tưởng.",
+            "criteriaScores": {
+              "array": false,
+              "bigDecimal": false,
+              "bigInteger": false,
+              "binary": false,
+              "boolean": false,
+              "containerNode": true,
+              "double": false,
+              "empty": false,
+              "float": false,
+              "floatingPointNumber": false,
+              "int": false,
+              "integralNumber": false,
+              "long": false,
+              "missingNode": false,
+              "nodeType": "OBJECT",
+              "null": false,
+              "number": false,
+              "object": true,
+              "pojo": false,
+              "short": false,
+              "textual": false,
+              "valueNode": false
+            },
+            "metrics": {
+              "array": false,
+              "bigDecimal": false,
+              "bigInteger": false,
+              "binary": false,
+              "boolean": false,
+              "containerNode": true,
+              "double": false,
+              "empty": false,
+              "float": false,
+              "floatingPointNumber": false,
+              "int": false,
+              "integralNumber": false,
+              "long": false,
+              "missingNode": false,
+              "nodeType": "OBJECT",
+              "null": false,
+              "number": false,
+              "object": true,
+              "pojo": false,
+              "short": false,
+              "textual": false,
+              "valueNode": false
+            },
+            "annotations": [
+              {
+                "id": 45,
+                "source": "AI",
+                "startOffset": 10,
+                "endOffset": 15,
+                "errorType": "GRAMMAR",
+                "comment": "Chủ ngữ ngôi thứ ba số ít 'he' cần động từ chia ở dạng 'goes' trong thì hiện tại đơn.",
+                "suggestedFix": "he goes",
+                "reviewStatus": "PENDING"
+              },
+              {
+                "id": 46,
+                "source": "AI",
+                "startOffset": 30,
+                "endOffset": 46,
+                "errorType": "GRAMMAR",
+                "comment": "Cấu trúc phủ định với 'she' phải là 'does not like'. Lưu ý: sau 'does not', động từ phải ở dạng nguyên thể.",
+                "suggestedFix": "she does not like",
+                "reviewStatus": "PENDING"
+              },
+              {
+                "id": 47,
+                "source": "AI",
+                "startOffset": 59,
+                "endOffset": 75,
+                "errorType": "GRAMMAR",
+                "comment": "Chủ ngữ số nhiều 'students' phải đi với động từ to-be số nhiều là 'were'.",
+                "suggestedFix": "The students were",
+                "reviewStatus": "PENDING"
+              },
+              {
+                "id": 48,
+                "source": "AI",
+                "startOffset": 92,
+                "endOffset": 112,
+                "errorType": "GRAMMAR",
+                "comment": "Danh động từ 'learning' đóng vai trò là chủ ngữ số ít, nên động từ phải là 'is'.",
+                "suggestedFix": "learning English is",
+                "reviewStatus": "PENDING"
+              },
+              {
+                "id": 49,
+                "source": "AI",
+                "startOffset": 121,
+                "endOffset": 134,
+                "errorType": "GRAMMAR",
+                "comment": "Chủ ngữ 'I' đi với trợ động từ 'have' trong thì hiện tại hoàn thành.",
+                "suggestedFix": "I have studied",
+                "reviewStatus": "PENDING"
+              },
+              {
+                "id": 50,
+                "source": "AI",
+                "startOffset": 153,
+                "endOffset": 166,
+                "errorType": "GRAMMAR",
+                "comment": "Chủ ngữ 'I' không chia động từ thêm 's'.",
+                "suggestedFix": "I still make",
+                "reviewStatus": "PENDING"
+              }
+            ],
+            "transcript": null,
+            "modelUsed": "gemini-3.1-flash-lite",
+            "providerUsed": "gemini",
+            "canTriggerAi": false,
+            "fallbackManualGradingAvailable": true,
+            "fallbackMessage": "AI đã hoàn tất gợi ý chấm điểm. Giáo viên có thể duyệt gợi ý hoặc chỉnh sửa lại điểm số và nhận xét trước khi lưu chính thức."
+          }
+        }
+      },
+      "events": [
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/classes/153/assignments",
+          "request": {
+            "title": "SEL179483509561254d3c6-WRITING-f0dc941a11",
+            "description": "Isolated SRS Selenium fixture",
+            "maxSubmissions": 2,
+            "openAt": "2026-11-15T13:21:01.595Z",
+            "closeAt": "2026-11-23T13:21:01.595Z"
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo bài tập thành công.",
+            "id": 487
+          },
+          "durationMs": 300,
+          "at": "2026-11-16T13:21:01.895Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/assignments/487/modules",
+          "request": {
+            "skill": "WRITING",
+            "taskType": "ESSAY",
+            "orderIndex": 1,
+            "instructions": "SRS WRITING: describe daily practice in English.",
+            "maxScore": 10
+          },
+          "status": 201,
+          "response": {
+            "message": "Thêm module thành công.",
+            "id": 515
+          },
+          "durationMs": 657,
+          "at": "2026-11-16T13:21:02.554Z"
+        },
+        {
+          "role": "teacher",
+          "method": "PATCH",
+          "path": "/assignments/487/status",
+          "request": {
+            "status": "PUBLISHED"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đã công bố bài tập."
+          },
+          "durationMs": 442,
+          "at": "2026-11-16T13:21:02.997Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/assignments/487/submissions",
+          "status": 201,
+          "response": {
+            "id": 335,
+            "assignmentId": 487,
+            "attemptNumber": 1,
+            "status": "IN_PROGRESS",
+            "createdAt": "2026-11-16T13:21:04.855896140Z",
+            "modules": [
+              {
+                "id": 368,
+                "moduleId": 515,
+                "skill": "WRITING",
+                "status": "IN_PROGRESS"
+              }
+            ]
+          },
+          "durationMs": 510,
+          "at": "2026-11-16T13:21:03.508Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/submission-modules/368/document-upload-url",
+          "request": {
+            "mimeType": "text/plain"
+          },
+          "status": 200,
+          "response": {
+            "uploadUrl": "[REDACTED]",
+            "storageKey": "submissions/335/module-368/essay.txt",
+            "expiresAt": "2026-11-16T13:36:05.41384968Z"
+          },
+          "durationMs": 367,
+          "at": "2026-11-16T13:21:03.877Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/submission-modules/368/submit",
+          "request": {
+            "answers": [],
+            "storageKey": "submissions/335/module-368/essay.txt"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đã nộp phần làm bài.",
+            "submissionModuleId": 368,
+            "status": "SUBMITTED",
+            "answers": [
+              {
+                "id": 310,
+                "questionId": null,
+                "content": null,
+                "docStorageKey": "submissions/335/module-368/essay.txt",
+                "docMimeType": "text/plain",
+                "docUploadStatus": "READY",
+                "audioStorageKey": null,
+                "audioMimeType": null,
+                "audioUploadStatus": null
+              }
+            ]
+          },
+          "durationMs": 756,
+          "at": "2026-11-16T13:21:04.873Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/submissions/335/submit",
+          "status": 200,
+          "response": {
+            "message": "Nộp bài thành công.",
+            "status": "SUBMITTED",
+            "submittedAt": "2026-11-16T13:21:06.725076467Z"
+          },
+          "durationMs": 374,
+          "at": "2026-11-16T13:21:05.249Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/submission-modules/368/grading",
+          "status": 200,
+          "response": {
+            "id": 368,
+            "method": "TEACHER_MANUAL",
+            "status": "PENDING",
+            "finalScore": null
+          },
+          "durationMs": 458,
+          "at": "2026-11-16T13:21:05.708Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/gradings/368",
+          "status": 200,
+          "response": {
+            "id": 368,
+            "submissionModuleId": 368,
+            "method": "TEACHER_MANUAL",
+            "status": "PENDING",
+            "aiFeedback": null,
+            "aiTranscript": null,
+            "finalScore": null,
+            "finalFeedback": null,
+            "maxScoreSnapshot": 10,
+            "reviewedBy": null,
+            "reviewedAt": null,
+            "gradedAt": null,
+            "aiInstructionSnapshot": null
+          },
+          "durationMs": 565,
+          "at": "2026-11-16T13:21:17.932Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/gradings/368",
+          "status": 200,
+          "response": {
+            "id": 368,
+            "submissionModuleId": 368,
+            "method": "TEACHER_MANUAL",
+            "status": "PENDING",
+            "aiFeedback": null,
+            "aiTranscript": null,
+            "finalScore": null,
+            "finalFeedback": null,
+            "maxScoreSnapshot": 10,
+            "reviewedBy": null,
+            "reviewedAt": null,
+            "gradedAt": null,
+            "aiInstructionSnapshot": null
+          },
+          "durationMs": 446,
+          "at": "2026-11-16T13:21:19.879Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/gradings/368",
+          "status": 200,
+          "response": {
+            "id": 368,
+            "submissionModuleId": 368,
+            "method": "TEACHER_MANUAL",
+            "status": "PENDING",
+            "aiFeedback": null,
+            "aiTranscript": null,
+            "finalScore": null,
+            "finalFeedback": null,
+            "maxScoreSnapshot": 10,
+            "reviewedBy": null,
+            "reviewedAt": null,
+            "gradedAt": null,
+            "aiInstructionSnapshot": null
+          },
+          "durationMs": 579,
+          "at": "2026-11-16T13:21:21.974Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/gradings/368",
+          "status": 200,
+          "response": {
+            "id": 368,
+            "submissionModuleId": 368,
+            "method": "TEACHER_MANUAL",
+            "status": "PENDING",
+            "aiFeedback": null,
+            "aiTranscript": null,
+            "finalScore": null,
+            "finalFeedback": null,
+            "maxScoreSnapshot": 10,
+            "reviewedBy": null,
+            "reviewedAt": null,
+            "gradedAt": null,
+            "aiInstructionSnapshot": null
+          },
+          "durationMs": 496,
+          "at": "2026-11-16T13:21:23.974Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/gradings/368",
+          "status": 200,
+          "response": {
+            "id": 368,
+            "submissionModuleId": 368,
+            "method": "AUTO",
+            "status": "AI_GRADED",
+            "aiFeedback": "### Đánh giá Tổng quan Kỹ năng Viết (IELTS Writing)\n\n#### Điểm mạnh nổi bật:\n- Người viết có ý thức về việc sử dụng các cấu trúc câu đơn giản.\n\n#### Điểm yếu cần khắc phục:\n- **Lỗi lặp lại (Repetition):** Bài viết lặp lại cùng một nội dung nhiều lần, điều này không được chấp nhận trong bài thi IELTS.\n- **Lỗi ngữ pháp cơ bản:** Sai sót nghiêm trọng về sự hòa hợp giữa chủ ngữ và động từ (ví dụ: 'he go', 'she do not likes', 'students was').\n- **Thiếu tính logic:** Không trả lời đúng trọng tâm đề bài về việc mô tả thói quen học tập.\n\n#### Kế hoạch hành động 3 bước nâng band điểm:\n1. **Học lại căn bản:** Tập trung vào thì hiện tại đơn và sự hòa hợp chủ ngữ - động từ.\n2. **Phát triển ý tưởng:** Học cách viết đoạn văn có mở bài, thân bài và kết luận thay vì lặp lại câu.\n3. **Mở rộng từ vựng:** Thay vì dùng các câu đơn giản, hãy học cách sử dụng các từ nối (linking words) để kết nối các ý tưởng.",
+            "aiTranscript": "{\"modelUsed\":\"gemini-3.1-flash-lite\",\"textMetrics\":{\"wordCount\":430,\"sentenceCount\":40,\"lexicalDiversity\":0.0884,\"fleschKincaidGrade\":7.3,\"averageSentenceLength\":10.75},\"providerUsed\":\"gemini\",\"criteriaScores\":{\"overallScore\":3.5,\"taskResponse\":3.0,\"lexicalResource\":4.0,\"coherenceAndCohesion\":3.0,\"grammaticalRangeAndAccuracy\":3.0}}",
+            "finalScore": null,
+            "finalFeedback": null,
+            "maxScoreSnapshot": 10,
+            "reviewedBy": null,
+            "reviewedAt": null,
+            "gradedAt": null,
+            "aiInstructionSnapshot": null
+          },
+          "durationMs": 468,
+          "at": "2026-11-16T13:21:25.952Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/submission-modules/368/grading/ai-suggestion",
+          "status": 200,
+          "response": {
+            "submissionModuleId": 368,
+            "gradingId": 368,
+            "skill": "WRITING",
+            "status": "AI_GRADED",
+            "suggestedScore": 3.5,
+            "maxScore": 10,
+            "aiFeedback": "### Đánh giá Tổng quan Kỹ năng Viết (IELTS Writing)\n\n#### Điểm mạnh nổi bật:\n- Người viết có ý thức về việc sử dụng các cấu trúc câu đơn giản.\n\n#### Điểm yếu cần khắc phục:\n- **Lỗi lặp lại (Repetition):** Bài viết lặp lại cùng một nội dung nhiều lần, điều này không được chấp nhận trong bài thi IELTS.\n- **Lỗi ngữ pháp cơ bản:** Sai sót nghiêm trọng về sự hòa hợp giữa chủ ngữ và động từ (ví dụ: 'he go', 'she do not likes', 'students was').\n- **Thiếu tính logic:** Không trả lời đúng trọng tâm đề bài về việc mô tả thói quen học tập.\n\n#### Kế hoạch hành động 3 bước nâng band điểm:\n1. **Học lại căn bản:** Tập trung vào thì hiện tại đơn và sự hòa hợp chủ ngữ - động từ.\n2. **Phát triển ý tưởng:** Học cách viết đoạn văn có mở bài, thân bài và kết luận thay vì lặp lại câu.\n3. **Mở rộng từ vựng:** Thay vì dùng các câu đơn giản, hãy học cách sử dụng các từ nối (linking words) để kết nối các ý tưởng.",
+            "criteriaScores": {
+              "array": false,
+              "bigDecimal": false,
+              "bigInteger": false,
+              "binary": false,
+              "boolean": false,
+              "containerNode": true,
+              "double": false,
+              "empty": false,
+              "float": false,
+              "floatingPointNumber": false,
+              "int": false,
+              "integralNumber": false,
+              "long": false,
+              "missingNode": false,
+              "nodeType": "OBJECT",
+              "null": false,
+              "number": false,
+              "object": true,
+              "pojo": false,
+              "short": false,
+              "textual": false,
+              "valueNode": false
+            },
+            "metrics": {
+              "array": false,
+              "bigDecimal": false,
+              "bigInteger": false,
+              "binary": false,
+              "boolean": false,
+              "containerNode": true,
+              "double": false,
+              "empty": false,
+              "float": false,
+              "floatingPointNumber": false,
+              "int": false,
+              "integralNumber": false,
+              "long": false,
+              "missingNode": false,
+              "nodeType": "OBJECT",
+              "null": false,
+              "number": false,
+              "object": true,
+              "pojo": false,
+              "short": false,
+              "textual": false,
+              "valueNode": false
+            },
+            "annotations": [
+              {
+                "id": 45,
+                "source": "AI",
+                "startOffset": 10,
+                "endOffset": 15,
+                "errorType": "GRAMMAR",
+                "comment": "Chủ ngữ ngôi thứ ba số ít 'he' cần động từ chia ở dạng 'goes' trong thì hiện tại đơn.",
+                "suggestedFix": "he goes",
+                "reviewStatus": "PENDING"
+              },
+              {
+                "id": 46,
+                "source": "AI",
+                "startOffset": 30,
+                "endOffset": 46,
+                "errorType": "GRAMMAR",
+                "comment": "Cấu trúc phủ định với 'she' phải là 'does not like'. Lưu ý: sau 'does not', động từ phải ở dạng nguyên thể.",
+                "suggestedFix": "she does not like",
+                "reviewStatus": "PENDING"
+              },
+              {
+                "id": 47,
+                "source": "AI",
+                "startOffset": 59,
+                "endOffset": 75,
+                "errorType": "GRAMMAR",
+                "comment": "Chủ ngữ số nhiều 'students' phải đi với động từ to-be số nhiều là 'were'.",
+                "suggestedFix": "The students were",
+                "reviewStatus": "PENDING"
+              },
+              {
+                "id": 48,
+                "source": "AI",
+                "startOffset": 92,
+                "endOffset": 112,
+                "errorType": "GRAMMAR",
+                "comment": "Danh động từ 'learning' đóng vai trò là chủ ngữ số ít, nên động từ phải là 'is'.",
+                "suggestedFix": "learning English is",
+                "reviewStatus": "PENDING"
+              },
+              {
+                "id": 49,
+                "source": "AI",
+                "startOffset": 121,
+                "endOffset": 134,
+                "errorType": "GRAMMAR",
+                "comment": "Chủ ngữ 'I' đi với trợ động từ 'have' trong thì hiện tại hoàn thành.",
+                "suggestedFix": "I have studied",
+                "reviewStatus": "PENDING"
+              },
+              {
+                "id": 50,
+                "source": "AI",
+                "startOffset": 153,
+                "endOffset": 166,
+                "errorType": "GRAMMAR",
+                "comment": "Chủ ngữ 'I' không chia động từ thêm 's'.",
+                "suggestedFix": "I still make",
+                "reviewStatus": "PENDING"
+              }
+            ],
+            "transcript": null,
+            "modelUsed": "gemini-3.1-flash-lite",
+            "providerUsed": "gemini",
+            "canTriggerAi": false,
+            "fallbackManualGradingAvailable": true,
+            "fallbackMessage": "AI đã hoàn tất gợi ý chấm điểm. Giáo viên có thể duyệt gợi ý hoặc chỉnh sửa lại điểm số và nhận xét trước khi lưu chính thức."
+          },
+          "durationMs": 770,
+          "at": "2026-11-16T13:21:26.798Z"
+        }
+      ],
+      "finishedAt": "2026-11-16T13:21:26.877Z"
+    },
+    {
+      "id": "speaking-ai-ipa",
+      "caseIds": [
+        "GRD_011"
+      ],
+      "startedAt": "2026-11-16T13:21:26.883Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\speaking-ai-ipa",
+      "steps": [],
+      "status": "OBSERVED",
+      "actual": {
+        "actual": {
+          "id": 369,
+          "submissionModuleId": 369,
+          "method": "AUTO",
+          "status": "AI_GRADED",
+          "aiFeedback": "### Đánh giá Tổng quan Kỹ năng Nói (IELTS Speaking)\n\n#### Điểm mạnh:\n- Phát âm rõ ràng, tốc độ nói tự nhiên và trôi chảy.\n- Sử dụng từ vựng phù hợp với chủ đề học tập.\n- Cấu trúc câu đơn giản nhưng chính xác về mặt ngữ pháp.\n\n#### Cần cải thiện:\n- Cần mở rộng thêm các cấu trúc câu phức tạp hơn để đạt điểm cao hơn ở tiêu chí Grammatical Range.\n- Cần chú ý nhấn trọng âm vào các từ đa âm tiết như 'interesting' để bài nói tự nhiên hơn.",
+          "aiTranscript": "{\"modelUsed\":\"gemini-3.1-flash-lite\",\"transcript\":[{\"end\":0.3,\"word\":\"Today\",\"start\":0.0,\"confidence\":0.99},{\"end\":0.4,\"word\":\"I\",\"start\":0.3,\"confidence\":0.99},{\"end\":0.6,\"word\":\"would\",\"start\":0.4,\"confidence\":0.99},{\"end\":0.8,\"word\":\"like\",\"start\":0.6,\"confidence\":0.99},{\"end\":0.9,\"word\":\"to\",\"start\":0.8,\"confidence\":0.99},{\"end\":1.2,\"word\":\"talk\",\"start\":0.9,\"confidence\":0.99},{\"end\":1.4,\"word\":\"about\",\"start\":1.2,\"confidence\":0.99},{\"end\":1.8,\"word\":\"learning\",\"start\":1.4,\"confidence\":0.99},{\"end\":2.3,\"word\":\"English.\",\"start\":1.8,\"confidence\":0.99},{\"end\":3.7,\"word\":\"Daily\",\"start\":3.3,\"confidence\":0.99},{\"end\":4.1,\"word\":\"practice\",\"start\":3.7,\"confidence\":0.99},{\"end\":4.4,\"word\":\"helps\",\"start\":4.1,\"confidence\":0.99},{\"end\":4.8,\"word\":\"students\",\"start\":4.4,\"confidence\":0.99},{\"end\":5.1,\"word\":\"build\",\"start\":4.8,\"confidence\":0.99},{\"end\":5.6,\"word\":\"confidence\",\"start\":5.1,\"confidence\":0.99},{\"end\":5.8,\"word\":\"and\",\"start\":5.6,\"confidence\":0.99},{\"end\":6.2,\"word\":\"improve\",\"start\":5.8,\"confidence\":0.99},{\"end\":7.0,\"word\":\"communication.\",\"start\":6.2,\"confidence\":0.99},{\"end\":8.3,\"word\":\"We\",\"start\":8.1,\"confidence\":0.99},{\"end\":8.5,\"word\":\"can\",\"start\":8.3,\"confidence\":0.99},{\"end\":8.8,\"word\":\"read\",\"start\":8.5,\"confidence\":0.99},{\"end\":9.3,\"word\":\"interesting\",\"start\":8.8,\"confidence\":0.99},{\"end\":9.6,\"word\":\"books\",\"start\":9.3,\"confidence\":0.99},{\"end\":9.8,\"word\":\"and\",\"start\":9.6,\"confidence\":0.99},{\"end\":10.2,\"word\":\"discuss\",\"start\":9.8,\"confidence\":0.99},{\"end\":10.4,\"word\":\"new\",\"start\":10.2,\"confidence\":0.99},{\"end\":10.8,\"word\":\"ideas\",\"start\":10.4,\"confidence\":0.99},{\"end\":11.0,\"word\":\"with\",\"start\":10.8,\"confidence\":0.99},{\"end\":11.2,\"word\":\"our\",\"start\":11.0,\"confidence\":0.99},{\"end\":11.8,\"word\":\"teachers.\",\"start\":11.2,\"confidence\":0.99}],\"providerUsed\":\"gemini\",\"criteriaScores\":{\"overallScore\":7.5,\"pronunciation\":7.5,\"lexicalResource\":7.0,\"fluencyAndCoherence\":7.5,\"grammaticalRangeAndAccuracy\":7.5},\"fluencyMetrics\":{\"pauseCount\":2,\"wordsPerMinute\":152.5,\"phonationTimeRatio\":0.82,\"totalDurationSeconds\":11.8}}",
+          "finalScore": null,
+          "finalFeedback": null,
+          "maxScoreSnapshot": 10,
+          "reviewedBy": null,
+          "reviewedAt": null,
+          "gradedAt": null,
+          "aiInstructionSnapshot": null
+        },
+        "suggestion": {
+          "status": 200,
+          "data": {
+            "submissionModuleId": 369,
+            "gradingId": 369,
+            "skill": "SPEAKING",
+            "status": "AI_GRADED",
+            "suggestedScore": 7.5,
+            "maxScore": 10,
+            "aiFeedback": "### Đánh giá Tổng quan Kỹ năng Nói (IELTS Speaking)\n\n#### Điểm mạnh:\n- Phát âm rõ ràng, tốc độ nói tự nhiên và trôi chảy.\n- Sử dụng từ vựng phù hợp với chủ đề học tập.\n- Cấu trúc câu đơn giản nhưng chính xác về mặt ngữ pháp.\n\n#### Cần cải thiện:\n- Cần mở rộng thêm các cấu trúc câu phức tạp hơn để đạt điểm cao hơn ở tiêu chí Grammatical Range.\n- Cần chú ý nhấn trọng âm vào các từ đa âm tiết như 'interesting' để bài nói tự nhiên hơn.",
+            "criteriaScores": {
+              "array": false,
+              "bigDecimal": false,
+              "bigInteger": false,
+              "binary": false,
+              "boolean": false,
+              "containerNode": true,
+              "double": false,
+              "empty": false,
+              "float": false,
+              "floatingPointNumber": false,
+              "int": false,
+              "integralNumber": false,
+              "long": false,
+              "missingNode": false,
+              "nodeType": "OBJECT",
+              "null": false,
+              "number": false,
+              "object": true,
+              "pojo": false,
+              "short": false,
+              "textual": false,
+              "valueNode": false
+            },
+            "metrics": {
+              "array": false,
+              "bigDecimal": false,
+              "bigInteger": false,
+              "binary": false,
+              "boolean": false,
+              "containerNode": true,
+              "double": false,
+              "empty": false,
+              "float": false,
+              "floatingPointNumber": false,
+              "int": false,
+              "integralNumber": false,
+              "long": false,
+              "missingNode": false,
+              "nodeType": "OBJECT",
+              "null": false,
+              "number": false,
+              "object": true,
+              "pojo": false,
+              "short": false,
+              "textual": false,
+              "valueNode": false
+            },
+            "annotations": [
+              {
+                "id": 51,
+                "source": "AI",
+                "startOffset": 137,
+                "endOffset": 148,
+                "errorType": "PRONUNCIATION",
+                "comment": "Từ này có 3 hoặc 4 âm tiết, cần nhấn mạnh vào âm tiết đầu tiên để nghe tự nhiên hơn.",
+                "suggestedFix": "/ˈɪn.trə.stɪŋ/ (nhấn âm 1)",
+                "reviewStatus": "PENDING"
+              },
+              {
+                "id": 52,
+                "source": "AI",
+                "startOffset": 110,
+                "endOffset": 123,
+                "errorType": "PRONUNCIATION",
+                "comment": "Trọng âm của từ này rơi vào âm tiết thứ tư, cần chú ý để phát âm chuẩn xác hơn.",
+                "suggestedFix": "/kəˌmjuː.nɪˈkeɪ.ʃən/ (nhấn âm 4)",
+                "reviewStatus": "PENDING"
+              }
+            ],
+            "transcript": {
+              "array": true,
+              "bigDecimal": false,
+              "bigInteger": false,
+              "binary": false,
+              "boolean": false,
+              "containerNode": true,
+              "double": false,
+              "empty": false,
+              "float": false,
+              "floatingPointNumber": false,
+              "int": false,
+              "integralNumber": false,
+              "long": false,
+              "missingNode": false,
+              "nodeType": "ARRAY",
+              "null": false,
+              "number": false,
+              "object": false,
+              "pojo": false,
+              "short": false,
+              "textual": false,
+              "valueNode": false
+            },
+            "modelUsed": "gemini-3.1-flash-lite",
+            "providerUsed": "gemini",
+            "canTriggerAi": false,
+            "fallbackManualGradingAvailable": true,
+            "fallbackMessage": "AI đã hoàn tất gợi ý chấm điểm. Giáo viên có thể duyệt gợi ý hoặc chỉnh sửa lại điểm số và nhận xét trước khi lưu chính thức."
+          }
+        }
+      },
+      "events": [
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/classes/153/assignments",
+          "request": {
+            "title": "SEL179483509561254d3c6-SPEAKING-28ef990c88",
+            "description": "Isolated SRS Selenium fixture",
+            "maxSubmissions": 2,
+            "openAt": "2026-11-15T13:21:26.885Z",
+            "closeAt": "2026-11-23T13:21:26.884Z"
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo bài tập thành công.",
+            "id": 488
+          },
+          "durationMs": 345,
+          "at": "2026-11-16T13:21:27.230Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/assignments/488/modules",
+          "request": {
+            "skill": "SPEAKING",
+            "taskType": "RECORDING",
+            "orderIndex": 1,
+            "instructions": "SRS SPEAKING: describe daily practice in English.",
+            "maxScore": 10
+          },
+          "status": 201,
+          "response": {
+            "message": "Thêm module thành công.",
+            "id": 516
+          },
+          "durationMs": 574,
+          "at": "2026-11-16T13:21:27.806Z"
+        },
+        {
+          "role": "teacher",
+          "method": "PATCH",
+          "path": "/assignments/488/status",
+          "request": {
+            "status": "PUBLISHED"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đã công bố bài tập."
+          },
+          "durationMs": 319,
+          "at": "2026-11-16T13:21:28.127Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/assignments/488/submissions",
+          "status": 201,
+          "response": {
+            "id": 336,
+            "assignmentId": 488,
+            "attemptNumber": 1,
+            "status": "IN_PROGRESS",
+            "createdAt": "2026-11-16T13:21:29.947288240Z",
+            "modules": [
+              {
+                "id": 369,
+                "moduleId": 516,
+                "skill": "SPEAKING",
+                "status": "IN_PROGRESS"
+              }
+            ]
+          },
+          "durationMs": 513,
+          "at": "2026-11-16T13:21:28.642Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/submission-modules/369/audio-upload-url",
+          "request": {
+            "mimeType": "audio/wav"
+          },
+          "status": 200,
+          "response": {
+            "uploadUrl": "[REDACTED]",
+            "storageKey": "submissions/336/module-369/audio.wav",
+            "expiresAt": "2026-11-16T13:36:30.452855384Z"
+          },
+          "durationMs": 258,
+          "at": "2026-11-16T13:21:28.902Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/submission-modules/369/submit",
+          "request": {
+            "answers": [],
+            "audioStorageKey": "submissions/336/module-369/audio.wav"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đã nộp phần làm bài.",
+            "submissionModuleId": 369,
+            "status": "SUBMITTED",
+            "answers": [
+              {
+                "id": 311,
+                "questionId": null,
+                "content": null,
+                "docStorageKey": null,
+                "docMimeType": null,
+                "docUploadStatus": null,
+                "audioStorageKey": "submissions/336/module-369/audio.wav",
+                "audioMimeType": "audio/wav",
+                "audioUploadStatus": "READY"
+              }
+            ]
+          },
+          "durationMs": 720,
+          "at": "2026-11-16T13:21:30.915Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/submissions/336/submit",
+          "status": 200,
+          "response": {
+            "message": "Nộp bài thành công.",
+            "status": "SUBMITTED",
+            "submittedAt": "2026-11-16T13:21:32.792181028Z"
+          },
+          "durationMs": 392,
+          "at": "2026-11-16T13:21:31.308Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/submission-modules/369/grading",
+          "status": 200,
+          "response": {
+            "id": 369,
+            "method": "TEACHER_MANUAL",
+            "status": "PENDING",
+            "finalScore": null
+          },
+          "durationMs": 455,
+          "at": "2026-11-16T13:21:31.764Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/gradings/369",
+          "status": 200,
+          "response": {
+            "id": 369,
+            "submissionModuleId": 369,
+            "method": "TEACHER_MANUAL",
+            "status": "PENDING",
+            "aiFeedback": null,
+            "aiTranscript": null,
+            "finalScore": null,
+            "finalFeedback": null,
+            "maxScoreSnapshot": 10,
+            "reviewedBy": null,
+            "reviewedAt": null,
+            "gradedAt": null,
+            "aiInstructionSnapshot": null
+          },
+          "durationMs": 548,
+          "at": "2026-11-16T13:21:44.159Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/gradings/369",
+          "status": 200,
+          "response": {
+            "id": 369,
+            "submissionModuleId": 369,
+            "method": "TEACHER_MANUAL",
+            "status": "PENDING",
+            "aiFeedback": null,
+            "aiTranscript": null,
+            "finalScore": null,
+            "finalFeedback": null,
+            "maxScoreSnapshot": 10,
+            "reviewedBy": null,
+            "reviewedAt": null,
+            "gradedAt": null,
+            "aiInstructionSnapshot": null
+          },
+          "durationMs": 501,
+          "at": "2026-11-16T13:21:46.169Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/gradings/369",
+          "status": 200,
+          "response": {
+            "id": 369,
+            "submissionModuleId": 369,
+            "method": "TEACHER_MANUAL",
+            "status": "PENDING",
+            "aiFeedback": null,
+            "aiTranscript": null,
+            "finalScore": null,
+            "finalFeedback": null,
+            "maxScoreSnapshot": 10,
+            "reviewedBy": null,
+            "reviewedAt": null,
+            "gradedAt": null,
+            "aiInstructionSnapshot": null
+          },
+          "durationMs": 473,
+          "at": "2026-11-16T13:21:48.155Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/gradings/369",
+          "status": 200,
+          "response": {
+            "id": 369,
+            "submissionModuleId": 369,
+            "method": "TEACHER_MANUAL",
+            "status": "PENDING",
+            "aiFeedback": null,
+            "aiTranscript": null,
+            "finalScore": null,
+            "finalFeedback": null,
+            "maxScoreSnapshot": 10,
+            "reviewedBy": null,
+            "reviewedAt": null,
+            "gradedAt": null,
+            "aiInstructionSnapshot": null
+          },
+          "durationMs": 510,
+          "at": "2026-11-16T13:21:50.180Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/gradings/369",
+          "status": 200,
+          "response": {
+            "id": 369,
+            "submissionModuleId": 369,
+            "method": "TEACHER_MANUAL",
+            "status": "PENDING",
+            "aiFeedback": null,
+            "aiTranscript": null,
+            "finalScore": null,
+            "finalFeedback": null,
+            "maxScoreSnapshot": 10,
+            "reviewedBy": null,
+            "reviewedAt": null,
+            "gradedAt": null,
+            "aiInstructionSnapshot": null
+          },
+          "durationMs": 539,
+          "at": "2026-11-16T13:21:52.226Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/gradings/369",
+          "status": 200,
+          "response": {
+            "id": 369,
+            "submissionModuleId": 369,
+            "method": "TEACHER_MANUAL",
+            "status": "PENDING",
+            "aiFeedback": null,
+            "aiTranscript": null,
+            "finalScore": null,
+            "finalFeedback": null,
+            "maxScoreSnapshot": 10,
+            "reviewedBy": null,
+            "reviewedAt": null,
+            "gradedAt": null,
+            "aiInstructionSnapshot": null
+          },
+          "durationMs": 374,
+          "at": "2026-11-16T13:21:54.109Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/gradings/369",
+          "status": 200,
+          "response": {
+            "id": 369,
+            "submissionModuleId": 369,
+            "method": "AUTO",
+            "status": "AI_GRADED",
+            "aiFeedback": "### Đánh giá Tổng quan Kỹ năng Nói (IELTS Speaking)\n\n#### Điểm mạnh:\n- Phát âm rõ ràng, tốc độ nói tự nhiên và trôi chảy.\n- Sử dụng từ vựng phù hợp với chủ đề học tập.\n- Cấu trúc câu đơn giản nhưng chính xác về mặt ngữ pháp.\n\n#### Cần cải thiện:\n- Cần mở rộng thêm các cấu trúc câu phức tạp hơn để đạt điểm cao hơn ở tiêu chí Grammatical Range.\n- Cần chú ý nhấn trọng âm vào các từ đa âm tiết như 'interesting' để bài nói tự nhiên hơn.",
+            "aiTranscript": "{\"modelUsed\":\"gemini-3.1-flash-lite\",\"transcript\":[{\"end\":0.3,\"word\":\"Today\",\"start\":0.0,\"confidence\":0.99},{\"end\":0.4,\"word\":\"I\",\"start\":0.3,\"confidence\":0.99},{\"end\":0.6,\"word\":\"would\",\"start\":0.4,\"confidence\":0.99},{\"end\":0.8,\"word\":\"like\",\"start\":0.6,\"confidence\":0.99},{\"end\":0.9,\"word\":\"to\",\"start\":0.8,\"confidence\":0.99},{\"end\":1.2,\"word\":\"talk\",\"start\":0.9,\"confidence\":0.99},{\"end\":1.4,\"word\":\"about\",\"start\":1.2,\"confidence\":0.99},{\"end\":1.8,\"word\":\"learning\",\"start\":1.4,\"confidence\":0.99},{\"end\":2.3,\"word\":\"English.\",\"start\":1.8,\"confidence\":0.99},{\"end\":3.7,\"word\":\"Daily\",\"start\":3.3,\"confidence\":0.99},{\"end\":4.1,\"word\":\"practice\",\"start\":3.7,\"confidence\":0.99},{\"end\":4.4,\"word\":\"helps\",\"start\":4.1,\"confidence\":0.99},{\"end\":4.8,\"word\":\"students\",\"start\":4.4,\"confidence\":0.99},{\"end\":5.1,\"word\":\"build\",\"start\":4.8,\"confidence\":0.99},{\"end\":5.6,\"word\":\"confidence\",\"start\":5.1,\"confidence\":0.99},{\"end\":5.8,\"word\":\"and\",\"start\":5.6,\"confidence\":0.99},{\"end\":6.2,\"word\":\"improve\",\"start\":5.8,\"confidence\":0.99},{\"end\":7.0,\"word\":\"communication.\",\"start\":6.2,\"confidence\":0.99},{\"end\":8.3,\"word\":\"We\",\"start\":8.1,\"confidence\":0.99},{\"end\":8.5,\"word\":\"can\",\"start\":8.3,\"confidence\":0.99},{\"end\":8.8,\"word\":\"read\",\"start\":8.5,\"confidence\":0.99},{\"end\":9.3,\"word\":\"interesting\",\"start\":8.8,\"confidence\":0.99},{\"end\":9.6,\"word\":\"books\",\"start\":9.3,\"confidence\":0.99},{\"end\":9.8,\"word\":\"and\",\"start\":9.6,\"confidence\":0.99},{\"end\":10.2,\"word\":\"discuss\",\"start\":9.8,\"confidence\":0.99},{\"end\":10.4,\"word\":\"new\",\"start\":10.2,\"confidence\":0.99},{\"end\":10.8,\"word\":\"ideas\",\"start\":10.4,\"confidence\":0.99},{\"end\":11.0,\"word\":\"with\",\"start\":10.8,\"confidence\":0.99},{\"end\":11.2,\"word\":\"our\",\"start\":11.0,\"confidence\":0.99},{\"end\":11.8,\"word\":\"teachers.\",\"start\":11.2,\"confidence\":0.99}],\"providerUsed\":\"gemini\",\"criteriaScores\":{\"overallScore\":7.5,\"pronunciation\":7.5,\"lexicalResource\":7.0,\"fluencyAndCoherence\":7.5,\"grammaticalRangeAndAccuracy\":7.5},\"fluencyMetrics\":{\"pauseCount\":2,\"wordsPerMinute\":152.5,\"phonationTimeRatio\":0.82,\"totalDurationSeconds\":11.8}}",
+            "finalScore": null,
+            "finalFeedback": null,
+            "maxScoreSnapshot": 10,
+            "reviewedBy": null,
+            "reviewedAt": null,
+            "gradedAt": null,
+            "aiInstructionSnapshot": null
+          },
+          "durationMs": 406,
+          "at": "2026-11-16T13:21:56.031Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/submission-modules/369/grading/ai-suggestion",
+          "status": 200,
+          "response": {
+            "submissionModuleId": 369,
+            "gradingId": 369,
+            "skill": "SPEAKING",
+            "status": "AI_GRADED",
+            "suggestedScore": 7.5,
+            "maxScore": 10,
+            "aiFeedback": "### Đánh giá Tổng quan Kỹ năng Nói (IELTS Speaking)\n\n#### Điểm mạnh:\n- Phát âm rõ ràng, tốc độ nói tự nhiên và trôi chảy.\n- Sử dụng từ vựng phù hợp với chủ đề học tập.\n- Cấu trúc câu đơn giản nhưng chính xác về mặt ngữ pháp.\n\n#### Cần cải thiện:\n- Cần mở rộng thêm các cấu trúc câu phức tạp hơn để đạt điểm cao hơn ở tiêu chí Grammatical Range.\n- Cần chú ý nhấn trọng âm vào các từ đa âm tiết như 'interesting' để bài nói tự nhiên hơn.",
+            "criteriaScores": {
+              "array": false,
+              "bigDecimal": false,
+              "bigInteger": false,
+              "binary": false,
+              "boolean": false,
+              "containerNode": true,
+              "double": false,
+              "empty": false,
+              "float": false,
+              "floatingPointNumber": false,
+              "int": false,
+              "integralNumber": false,
+              "long": false,
+              "missingNode": false,
+              "nodeType": "OBJECT",
+              "null": false,
+              "number": false,
+              "object": true,
+              "pojo": false,
+              "short": false,
+              "textual": false,
+              "valueNode": false
+            },
+            "metrics": {
+              "array": false,
+              "bigDecimal": false,
+              "bigInteger": false,
+              "binary": false,
+              "boolean": false,
+              "containerNode": true,
+              "double": false,
+              "empty": false,
+              "float": false,
+              "floatingPointNumber": false,
+              "int": false,
+              "integralNumber": false,
+              "long": false,
+              "missingNode": false,
+              "nodeType": "OBJECT",
+              "null": false,
+              "number": false,
+              "object": true,
+              "pojo": false,
+              "short": false,
+              "textual": false,
+              "valueNode": false
+            },
+            "annotations": [
+              {
+                "id": 51,
+                "source": "AI",
+                "startOffset": 137,
+                "endOffset": 148,
+                "errorType": "PRONUNCIATION",
+                "comment": "Từ này có 3 hoặc 4 âm tiết, cần nhấn mạnh vào âm tiết đầu tiên để nghe tự nhiên hơn.",
+                "suggestedFix": "/ˈɪn.trə.stɪŋ/ (nhấn âm 1)",
+                "reviewStatus": "PENDING"
+              },
+              {
+                "id": 52,
+                "source": "AI",
+                "startOffset": 110,
+                "endOffset": 123,
+                "errorType": "PRONUNCIATION",
+                "comment": "Trọng âm của từ này rơi vào âm tiết thứ tư, cần chú ý để phát âm chuẩn xác hơn.",
+                "suggestedFix": "/kəˌmjuː.nɪˈkeɪ.ʃən/ (nhấn âm 4)",
+                "reviewStatus": "PENDING"
+              }
+            ],
+            "transcript": {
+              "array": true,
+              "bigDecimal": false,
+              "bigInteger": false,
+              "binary": false,
+              "boolean": false,
+              "containerNode": true,
+              "double": false,
+              "empty": false,
+              "float": false,
+              "floatingPointNumber": false,
+              "int": false,
+              "integralNumber": false,
+              "long": false,
+              "missingNode": false,
+              "nodeType": "ARRAY",
+              "null": false,
+              "number": false,
+              "object": false,
+              "pojo": false,
+              "short": false,
+              "textual": false,
+              "valueNode": false
+            },
+            "modelUsed": "gemini-3.1-flash-lite",
+            "providerUsed": "gemini",
+            "canTriggerAi": false,
+            "fallbackManualGradingAvailable": true,
+            "fallbackMessage": "AI đã hoàn tất gợi ý chấm điểm. Giáo viên có thể duyệt gợi ý hoặc chỉnh sửa lại điểm số và nhận xét trước khi lưu chính thức."
+          },
+          "durationMs": 866,
+          "at": "2026-11-16T13:21:56.959Z"
+        }
+      ],
+      "finishedAt": "2026-11-16T13:21:57.034Z"
+    },
+    {
+      "id": "reduced-attempts-new-module",
+      "caseIds": [
+        "BUG-23"
+      ],
+      "startedAt": "2026-11-16T13:21:57.042Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\reduced-attempts-new-module",
+      "steps": [],
+      "status": "OBSERVED",
+      "actual": {
+        "reduced": {
+          "status": 200,
+          "data": {
+            "message": "Cập nhật bài tập thành công.",
+            "maxSubmissions": 1
+          }
+        },
+        "added": {
+          "status": 201,
+          "data": {
+            "message": "Thêm module thành công.",
+            "id": 518
+          }
+        },
+        "oldSubmission": {
+          "id": 337,
+          "assignmentId": 489,
+          "studentId": 1256,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-16T13:22:01.713459Z",
+          "createdAt": "2026-11-16T13:22:00.627550Z",
+          "modules": [
+            {
+              "id": 370,
+              "moduleId": 517,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "id": 370,
+                "method": "AUTO",
+                "status": "COMPLETED",
+                "finalScore": 10,
+                "maxScoreSnapshot": 10,
+                "aiFeedback": null,
+                "finalFeedback": null
+              }
+            }
+          ]
+        },
+        "assignment": {
+          "id": 489,
+          "title": "SEL179483509561254d3c6-READING-5613e70035",
+          "status": "PUBLISHED",
+          "maxSubmissions": 1,
+          "modules": [
+            {
+              "id": 517,
+              "skill": "READING"
+            },
+            {
+              "id": 518,
+              "skill": "WRITING"
+            }
+          ]
+        },
+        "newAttempt": {
+          "status": 400,
+          "data": {
+            "error": "Không thể bắt đầu làm bài tập này lúc này."
+          }
+        }
+      },
+      "events": [
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/classes/153/assignments",
+          "request": {
+            "title": "SEL179483509561254d3c6-READING-5613e70035",
+            "description": "Isolated SRS Selenium fixture",
+            "maxSubmissions": 3,
+            "openAt": "2026-11-15T13:21:57.043Z",
+            "closeAt": "2026-11-23T13:21:57.042Z"
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo bài tập thành công.",
+            "id": 489
+          },
+          "durationMs": 287,
+          "at": "2026-11-16T13:21:57.330Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/assignments/489/modules",
+          "request": {
+            "skill": "READING",
+            "taskType": "QUIZ",
+            "orderIndex": 1,
+            "instructions": "SRS READING: describe daily practice in English.",
+            "maxScore": 10
+          },
+          "status": 201,
+          "response": {
+            "message": "Thêm module thành công.",
+            "id": 517
+          },
+          "durationMs": 551,
+          "at": "2026-11-16T13:21:57.883Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/modules/517/questions",
+          "request": {
+            "content": "SRS question 1: type apple",
+            "questionType": "SHORT_ANSWER",
+            "correctAnswer": {
+              "correctAnswer": "apple"
+            },
+            "score": 10,
+            "orderIndex": 1
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo câu hỏi thành công.",
+            "id": 227
+          },
+          "durationMs": 486,
+          "at": "2026-11-16T13:21:58.370Z"
+        },
+        {
+          "role": "teacher",
+          "method": "PATCH",
+          "path": "/assignments/489/status",
+          "request": {
+            "status": "PUBLISHED"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đã công bố bài tập."
+          },
+          "durationMs": 353,
+          "at": "2026-11-16T13:21:58.725Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/assignments/489/submissions",
+          "status": 201,
+          "response": {
+            "id": 337,
+            "assignmentId": 489,
+            "attemptNumber": 1,
+            "status": "IN_PROGRESS",
+            "createdAt": "2026-11-16T13:22:00.627550117Z",
+            "modules": [
+              {
+                "id": 370,
+                "moduleId": 517,
+                "skill": "READING",
+                "status": "IN_PROGRESS"
+              }
+            ]
+          },
+          "durationMs": 582,
+          "at": "2026-11-16T13:21:59.309Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/submission-modules/370/submit",
+          "request": {
+            "answers": [
+              {
+                "questionId": 227,
+                "content": {
+                  "text": "apple"
+                }
+              }
+            ]
+          },
+          "status": 200,
+          "response": {
+            "message": "Đã nộp phần làm bài.",
+            "submissionModuleId": 370,
+            "status": "SUBMITTED",
+            "answers": [
+              {
+                "id": 312,
+                "questionId": 227,
+                "content": {
+                  "text": "apple"
+                },
+                "docStorageKey": null,
+                "docMimeType": null,
+                "docUploadStatus": null,
+                "audioStorageKey": null,
+                "audioMimeType": null,
+                "audioUploadStatus": null
+              }
+            ]
+          },
+          "durationMs": 515,
+          "at": "2026-11-16T13:21:59.826Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/submissions/337/submit",
+          "status": 200,
+          "response": {
+            "message": "Nộp bài thành công.",
+            "status": "SUBMITTED",
+            "submittedAt": "2026-11-16T13:22:01.713459398Z"
+          },
+          "durationMs": 436,
+          "at": "2026-11-16T13:22:00.263Z"
+        },
+        {
+          "role": "teacher",
+          "method": "PUT",
+          "path": "/assignments/489",
+          "request": {
+            "maxSubmissions": 1
+          },
+          "status": 200,
+          "response": {
+            "message": "Cập nhật bài tập thành công.",
+            "maxSubmissions": 1
+          },
+          "durationMs": 400,
+          "at": "2026-11-16T13:22:00.664Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/assignments/489/modules",
+          "request": {
+            "skill": "WRITING",
+            "taskType": "ESSAY",
+            "orderIndex": 2,
+            "instructions": "Independent module added after submission",
+            "maxScore": 10
+          },
+          "status": 201,
+          "response": {
+            "message": "Thêm module thành công.",
+            "id": 518
+          },
+          "durationMs": 473,
+          "at": "2026-11-16T13:22:01.138Z"
+        },
+        {
+          "role": "student",
+          "method": "GET",
+          "path": "/submissions/337",
+          "status": 200,
+          "response": {
+            "id": 337,
+            "assignmentId": 489,
+            "studentId": 1256,
+            "attemptNumber": 1,
+            "status": "SUBMITTED",
+            "submittedAt": "2026-11-16T13:22:01.713459Z",
+            "createdAt": "2026-11-16T13:22:00.627550Z",
+            "modules": [
+              {
+                "id": 370,
+                "moduleId": 517,
+                "skill": "READING",
+                "taskType": "QUIZ",
+                "status": "GRADED",
+                "grading": {
+                  "id": 370,
+                  "method": "AUTO",
+                  "status": "COMPLETED",
+                  "finalScore": 10,
+                  "maxScoreSnapshot": 10,
+                  "aiFeedback": null,
+                  "finalFeedback": null
+                }
+              }
+            ]
+          },
+          "durationMs": 462,
+          "at": "2026-11-16T13:22:07.372Z"
+        },
+        {
+          "role": "student",
+          "method": "GET",
+          "path": "/assignments/489",
+          "status": 200,
+          "response": {
+            "id": 489,
+            "title": "SEL179483509561254d3c6-READING-5613e70035",
+            "status": "PUBLISHED",
+            "maxSubmissions": 1,
+            "modules": [
+              {
+                "id": 517,
+                "skill": "READING"
+              },
+              {
+                "id": 518,
+                "skill": "WRITING"
+              }
+            ]
+          },
+          "durationMs": 457,
+          "at": "2026-11-16T13:22:07.830Z"
+        },
+        {
+          "role": "student",
+          "method": "POST",
+          "path": "/assignments/489/submissions",
+          "status": 400,
+          "response": {
+            "error": "Không thể bắt đầu làm bài tập này lúc này."
+          },
+          "durationMs": 342,
+          "at": "2026-11-16T13:22:08.174Z"
+        }
+      ],
+      "finishedAt": "2026-11-16T13:22:08.235Z"
+    }
+  ],
+  "scriptSha256": "bf6bc24da7048a535d76601ba18a3789b5c4cc0ea5a24fc6803a494eb3a7fd87",
+  "scripts": [
+    "https://staging.hotung9108.me/assets/index-D48xMHjm.js"
+  ],
+  "bundleHashes": [
+    {
+      "url": "https://staging.hotung9108.me/assets/index-D48xMHjm.js",
+      "status": 200,
+      "sha256": "52bbdc95343cc6469d2e3b18c8cf3385e1f897f4cdf9e6acbe66b1f759e6bb0d"
+    }
+  ],
+  "cleanupErrors": [],
+  "retainedFixtures": [
+    {
+      "type": "class",
+      "name": "SEL179483509561254d3c6-Main-527a20",
+      "teacherId": 1255,
+      "state": "ARCHIVED",
+      "id": 153,
+      "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+    }
+  ],
+  "remainingFixtures": [],
+  "finishedAt": "2026-11-16T13:22:28.782Z"
+}

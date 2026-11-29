@@ -1,0 +1,12 @@
+[
+  {
+    "issue": 76,
+    "caseId": "1541",
+    "label": "GET detail must include maxSubmissions=3",
+    "eventIndex": 9,
+    "expectedSatisfied": true,
+    "replayStatus": "EXPECTATION_PASSED",
+    "actualHttpStatus": 200,
+    "databaseReadback": "3"
+  }
+]

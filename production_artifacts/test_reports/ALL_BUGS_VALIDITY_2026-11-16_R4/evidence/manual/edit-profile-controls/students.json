@@ -1,0 +1,106 @@
+{
+  "actions": [
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Quay lại danh sách",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Khóa tài khoản",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Thông tin cá nhân & Hồ sơ",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Tiến độ học tập",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Nhận xét định kỳ\n0",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Bảo mật & Tài khoản",
+      "title": ""
+    }
+  ],
+  "errors": [],
+  "fields": [],
+  "network": [
+    {
+      "at": "2026-11-16T13:15:32.647Z",
+      "durationMs": 106,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel17948349003523fbb03-uiadmin-5715c04d8d@example.invalid",
+        "fullName": "Selenium UiAdmin fhbfcaedid",
+        "id": 1177,
+        "role": "ADMIN",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:15:33.224Z",
+      "durationMs": 271,
+      "method": "GET",
+      "path": "/api/v1/reports/students/1171/progress",
+      "query": "",
+      "response": {
+        "classId": null,
+        "scoreTimeline": [],
+        "skillAverages": [],
+        "studentId": 1171,
+        "studentName": "Selenium student hfgacecach"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:15:33.291Z",
+      "durationMs": 338,
+      "method": "GET",
+      "path": "/api/v1/students/1171/evaluations",
+      "query": "",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 20,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:15:33.324Z",
+      "durationMs": 370,
+      "method": "GET",
+      "path": "/api/v1/admin/users/1171",
+      "query": "",
+      "response": {
+        "email": "sel17948349003523fbb03-student-7560ceca27@example.invalid",
+        "fullName": "Selenium student hfgacecach",
+        "id": 1171,
+        "role": "STUDENT",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    }
+  ],
+  "text": "EnglishHub\nQuản trị viên\nTỔNG QUAN\nTổng quan\nQUẢN TRỊ HỆ THỐNG\nQuản lý tài khoản\nQuản lý Lớp học\nGiáo viên\nHọc viên\nKẾT QUẢ & TIẾN ĐỘ\nBáo cáo & Thống kê\nLịch Sử Chấm Điểm\nCài đặt hệ thống\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSF\nSelenium UiAdmin fhbfcaedid\nQuản trị viên\nQuay lại danh sách\nSH\nSelenium student hfgacecach\nHV-1171\nHoạt động\nKhóa tài khoản\nsel17948349003523fbb03-student-7560ceca27@example.invalid\nBài đã hoàn thành:\n0 bài\nĐiểm TB: 0%\n0 kỹ năng\nThông tin cá nhân & Hồ sơ\nTiến độ học tập\nNhận xét định kỳ\n0\nBảo mật & Tài khoản\nHồ Sơ CSDL (Student Profile)\nMã định danh hệ thống (ID)\nHV-1171\nEmail\nsel17948349003523fbb03-student-7560ceca27@example.invalid\nTrạng thái học vụ\nHoạt động"
+}

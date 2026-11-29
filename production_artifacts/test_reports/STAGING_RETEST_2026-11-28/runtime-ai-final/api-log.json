@@ -1,0 +1,5281 @@
+[
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "hoang.thanh.ngan@hotung9108.me",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 1,
+        "fullName": "Hoàng Thanh Ngân",
+        "email": "hoang.thanh.ngan@hotung9108.me",
+        "role": "ADMIN"
+      }
+    },
+    "durationMs": 763,
+    "at": "2026-11-28T16:05:15.057Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium teacher ghadecddef",
+      "email": "sel1795881914292321be6-teacher-6703ec334f@example.invalid",
+      "password": "[REDACTED]",
+      "role": "TEACHER"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 6480,
+        "email": "sel1795881914292321be6-teacher-6703ec334f@example.invalid",
+        "role": "TEACHER"
+      }
+    },
+    "durationMs": 521,
+    "at": "2026-11-28T16:05:15.582Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "sel1795881914292321be6-teacher-6703ec334f@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 6480,
+        "fullName": "Selenium teacher ghadecddef",
+        "email": "sel1795881914292321be6-teacher-6703ec334f@example.invalid",
+        "role": "TEACHER"
+      }
+    },
+    "durationMs": 468,
+    "at": "2026-11-28T16:05:16.052Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium student ffddabheai",
+      "email": "sel1795881914292321be6-student-f5dda17ea8@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 6482,
+        "email": "sel1795881914292321be6-student-f5dda17ea8@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 499,
+    "at": "2026-11-28T16:05:16.553Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "sel1795881914292321be6-student-f5dda17ea8@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 6482,
+        "fullName": "Selenium student ffddabheai",
+        "email": "sel1795881914292321be6-student-f5dda17ea8@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 384,
+    "at": "2026-11-28T16:05:16.938Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium outsider fajfadbheb",
+      "email": "sel1795881914292321be6-outsider-5a9fa3b7e1@example.invalid",
+      "password": "[REDACTED]",
+      "role": "TEACHER"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 6484,
+        "email": "sel1795881914292321be6-outsider-5a9fa3b7e1@example.invalid",
+        "role": "TEACHER"
+      }
+    },
+    "durationMs": 509,
+    "at": "2026-11-28T16:05:17.449Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "sel1795881914292321be6-outsider-5a9fa3b7e1@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 6484,
+        "fullName": "Selenium outsider fajfadbheb",
+        "email": "sel1795881914292321be6-outsider-5a9fa3b7e1@example.invalid",
+        "role": "TEACHER"
+      }
+    },
+    "durationMs": 353,
+    "at": "2026-11-28T16:05:17.804Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium other bibiaacghi",
+      "email": "sel1795881914292321be6-other-1818002678@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 6486,
+        "email": "sel1795881914292321be6-other-1818002678@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 447,
+    "at": "2026-11-28T16:05:18.253Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "sel1795881914292321be6-other-1818002678@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 6486,
+        "fullName": "Selenium other bibiaacghi",
+        "email": "sel1795881914292321be6-other-1818002678@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 370,
+    "at": "2026-11-28T16:05:18.624Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium locked dadjfecddb",
+      "email": "sel1795881914292321be6-locked-303954c33b@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 6488,
+        "email": "sel1795881914292321be6-locked-303954c33b@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 438,
+    "at": "2026-11-28T16:05:19.066Z"
+  },
+  {
+    "role": "admin",
+    "method": "PATCH",
+    "path": "/admin/users/6488/status",
+    "request": {
+      "status": "LOCKED"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã khoá tài khoản."
+    },
+    "durationMs": 332,
+    "at": "2026-11-28T16:05:19.400Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795881914292321be6-locked-303954c33b%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 6488,
+          "fullName": "Selenium locked dadjfecddb",
+          "email": "sel1795881914292321be6-locked-303954c33b@example.invalid",
+          "role": "STUDENT",
+          "status": "LOCKED"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 173,
+    "at": "2026-11-28T16:05:19.574Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium profile efdccdbaff",
+      "email": "sel1795881914292321be6-profile-e5dcc3ba5f@example.invalid",
+      "password": "[REDACTED]",
+      "role": "ADMIN"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 6491,
+        "email": "sel1795881914292321be6-profile-e5dcc3ba5f@example.invalid",
+        "role": "ADMIN"
+      }
+    },
+    "durationMs": 331,
+    "at": "2026-11-28T16:05:19.907Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "sel1795881914292321be6-profile-e5dcc3ba5f@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 6491,
+        "fullName": "Selenium profile efdccdbaff",
+        "email": "sel1795881914292321be6-profile-e5dcc3ba5f@example.invalid",
+        "role": "ADMIN"
+      }
+    },
+    "durationMs": 367,
+    "at": "2026-11-28T16:05:20.275Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium empty fdibfjbdbc",
+      "email": "sel1795881914292321be6-empty-f381f91312@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 6492,
+        "email": "sel1795881914292321be6-empty-f381f91312@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 513,
+    "at": "2026-11-28T16:05:20.789Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "sel1795881914292321be6-empty-f381f91312@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 6492,
+        "fullName": "Selenium empty fdibfjbdbc",
+        "email": "sel1795881914292321be6-empty-f381f91312@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 404,
+    "at": "2026-11-28T16:05:21.195Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/classes",
+    "request": {
+      "name": "SEL1795881914292321be6-Main-2d85d2",
+      "level": "B1",
+      "teacherId": 6480,
+      "startDate": "2026-11-21",
+      "endDate": "2027-11-28"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo lớp thành công.",
+      "id": 719
+    },
+    "durationMs": 349,
+    "at": "2026-11-28T16:05:21.559Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/classes",
+    "request": {
+      "name": "SEL1795881914292321be6-Foreign-701f1a",
+      "level": "B1",
+      "teacherId": 6484,
+      "startDate": "2026-11-21",
+      "endDate": "2027-11-28"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo lớp thành công.",
+      "id": 720
+    },
+    "durationMs": 310,
+    "at": "2026-11-28T16:05:21.871Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/classes/719/members",
+    "request": {
+      "studentId": 6482
+    },
+    "status": 201,
+    "response": {
+      "message": "Đã thêm học viên vào lớp.",
+      "memberId": 3044
+    },
+    "durationMs": 300,
+    "at": "2026-11-28T16:05:22.172Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/classes/719/members",
+    "request": {
+      "studentId": 6486
+    },
+    "status": 201,
+    "response": {
+      "message": "Đã thêm học viên vào lớp.",
+      "memberId": 3045
+    },
+    "durationMs": 329,
+    "at": "2026-11-28T16:05:22.502Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/classes/720/members",
+    "request": {
+      "studentId": 6486
+    },
+    "status": 201,
+    "response": {
+      "message": "Đã thêm học viên vào lớp.",
+      "memberId": 3046
+    },
+    "durationMs": 314,
+    "at": "2026-11-28T16:05:22.818Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium UiAdmin difcafhigh",
+      "email": "sel1795881914292321be6-uiadmin-38f2af7867@example.invalid",
+      "password": "[REDACTED]",
+      "role": "ADMIN"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 6494,
+        "email": "sel1795881914292321be6-uiadmin-38f2af7867@example.invalid",
+        "role": "ADMIN"
+      }
+    },
+    "durationMs": 378,
+    "at": "2026-11-28T16:05:23.198Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/classes/719/assignments",
+    "request": {
+      "title": "SEL1795881914292321be6-WRITING-9d7f934540",
+      "description": "Isolated SRS Selenium fixture",
+      "maxSubmissions": 2,
+      "openAt": "2026-11-27T16:05:23.820Z",
+      "closeAt": "2026-12-05T16:05:23.820Z"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo bài tập thành công.",
+      "id": 2157
+    },
+    "durationMs": 371,
+    "at": "2026-11-28T16:05:24.191Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/assignments/2157/modules",
+    "request": {
+      "skill": "WRITING",
+      "taskType": "ESSAY",
+      "orderIndex": 1,
+      "instructions": "SRS WRITING: describe daily practice in English.",
+      "maxScore": 10
+    },
+    "status": 201,
+    "response": {
+      "message": "Thêm module thành công.",
+      "id": 2222
+    },
+    "durationMs": 618,
+    "at": "2026-11-28T16:05:24.811Z"
+  },
+  {
+    "role": "teacher",
+    "method": "PATCH",
+    "path": "/assignments/2157/status",
+    "request": {
+      "status": "PUBLISHED"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã công bố bài tập."
+    },
+    "durationMs": 403,
+    "at": "2026-11-28T16:05:25.215Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/assignments/2157/submissions",
+    "status": 201,
+    "response": {
+      "id": 1567,
+      "assignmentId": 2157,
+      "attemptNumber": 1,
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-11-28T16:05:25.395236304Z",
+      "modules": [
+        {
+          "id": 1638,
+          "moduleId": 2222,
+          "skill": "WRITING",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    "durationMs": 715,
+    "at": "2026-11-28T16:05:25.931Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submission-modules/1638/document-upload-url",
+    "request": {
+      "mimeType": "text/plain"
+    },
+    "status": 200,
+    "response": {
+      "uploadUrl": "[REDACTED]",
+      "storageKey": "submissions/1567/module-1638/essay.txt",
+      "expiresAt": "2026-11-28T16:20:25.96285809Z"
+    },
+    "durationMs": 406,
+    "at": "2026-11-28T16:05:26.338Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submission-modules/1638/submit",
+    "request": {
+      "answers": [],
+      "storageKey": "submissions/1567/module-1638/essay.txt"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã nộp phần làm bài.",
+      "submissionModuleId": 1638,
+      "status": "SUBMITTED",
+      "answers": [
+        {
+          "id": 1502,
+          "questionId": null,
+          "content": null,
+          "docStorageKey": "submissions/1567/module-1638/essay.txt",
+          "docMimeType": "text/plain",
+          "docUploadStatus": "READY",
+          "audioStorageKey": null,
+          "audioMimeType": null,
+          "audioUploadStatus": null
+        }
+      ]
+    },
+    "durationMs": 986,
+    "at": "2026-11-28T16:05:27.874Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submissions/1567/submit",
+    "status": 200,
+    "response": {
+      "message": "Nộp bài thành công.",
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-28T16:05:27.898648394Z"
+    },
+    "durationMs": 406,
+    "at": "2026-11-28T16:05:28.281Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading",
+    "status": 200,
+    "response": {
+      "id": 1638,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "finalScore": null
+    },
+    "durationMs": 592,
+    "at": "2026-11-28T16:05:28.874Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 930,
+    "at": "2026-11-28T16:05:42.492Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 499,
+    "at": "2026-11-28T16:05:43.205Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 511,
+    "at": "2026-11-28T16:05:43.921Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 585,
+    "at": "2026-11-28T16:05:44.718Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 529,
+    "at": "2026-11-28T16:05:45.450Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 493,
+    "at": "2026-11-28T16:05:46.157Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 576,
+    "at": "2026-11-28T16:05:46.949Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 555,
+    "at": "2026-11-28T16:05:47.718Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 547,
+    "at": "2026-11-28T16:05:48.473Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 558,
+    "at": "2026-11-28T16:05:49.242Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 524,
+    "at": "2026-11-28T16:05:49.978Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 511,
+    "at": "2026-11-28T16:05:50.694Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 527,
+    "at": "2026-11-28T16:05:51.428Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 565,
+    "at": "2026-11-28T16:05:52.204Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 482,
+    "at": "2026-11-28T16:05:52.899Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 571,
+    "at": "2026-11-28T16:05:53.686Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 511,
+    "at": "2026-11-28T16:05:54.401Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 480,
+    "at": "2026-11-28T16:05:55.086Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 567,
+    "at": "2026-11-28T16:05:55.856Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 528,
+    "at": "2026-11-28T16:05:56.594Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 539,
+    "at": "2026-11-28T16:05:57.347Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 479,
+    "at": "2026-11-28T16:05:58.031Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 578,
+    "at": "2026-11-28T16:05:58.810Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 533,
+    "at": "2026-11-28T16:05:59.559Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 531,
+    "at": "2026-11-28T16:06:00.302Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 522,
+    "at": "2026-11-28T16:06:01.037Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 558,
+    "at": "2026-11-28T16:06:01.803Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 526,
+    "at": "2026-11-28T16:06:02.536Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 553,
+    "at": "2026-11-28T16:06:03.292Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 841,
+    "at": "2026-11-28T16:06:04.336Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 565,
+    "at": "2026-11-28T16:06:05.102Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 497,
+    "at": "2026-11-28T16:06:05.812Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 524,
+    "at": "2026-11-28T16:06:06.549Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 559,
+    "at": "2026-11-28T16:06:07.310Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 577,
+    "at": "2026-11-28T16:06:08.103Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 480,
+    "at": "2026-11-28T16:06:08.798Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 489,
+    "at": "2026-11-28T16:06:09.502Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 490,
+    "at": "2026-11-28T16:06:10.195Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 508,
+    "at": "2026-11-28T16:06:10.912Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 487,
+    "at": "2026-11-28T16:06:11.604Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 482,
+    "at": "2026-11-28T16:06:12.298Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 560,
+    "at": "2026-11-28T16:06:13.060Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 532,
+    "at": "2026-11-28T16:06:13.806Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 487,
+    "at": "2026-11-28T16:06:14.495Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 555,
+    "at": "2026-11-28T16:06:15.260Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 522,
+    "at": "2026-11-28T16:06:15.986Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 557,
+    "at": "2026-11-28T16:06:16.755Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 521,
+    "at": "2026-11-28T16:06:17.491Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 560,
+    "at": "2026-11-28T16:06:18.256Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 487,
+    "at": "2026-11-28T16:06:18.956Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 524,
+    "at": "2026-11-28T16:06:19.692Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 509,
+    "at": "2026-11-28T16:06:20.415Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 564,
+    "at": "2026-11-28T16:06:21.186Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 510,
+    "at": "2026-11-28T16:06:21.910Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 528,
+    "at": "2026-11-28T16:06:22.643Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 559,
+    "at": "2026-11-28T16:06:23.416Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 555,
+    "at": "2026-11-28T16:06:24.184Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 567,
+    "at": "2026-11-28T16:06:24.955Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 561,
+    "at": "2026-11-28T16:06:25.726Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 487,
+    "at": "2026-11-28T16:06:26.425Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 522,
+    "at": "2026-11-28T16:06:27.155Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 529,
+    "at": "2026-11-28T16:06:27.891Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 559,
+    "at": "2026-11-28T16:06:28.664Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 535,
+    "at": "2026-11-28T16:06:29.415Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 557,
+    "at": "2026-11-28T16:06:30.179Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1638/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1638,
+      "gradingId": 1638,
+      "skill": "WRITING",
+      "status": "AI_GRADED",
+      "suggestedScore": 3.5,
+      "maxScore": 10,
+      "aiFeedback": "### Đánh giá Tổng quan Kỹ năng Viết (IELTS Writing)\n\n#### Điểm mạnh nổi bật:\n- Các câu đơn lẻ trong bài viết có cấu trúc ngữ pháp cơ bản chính xác.\n\n#### Điểm yếu cần khắc phục:\n- **Sự lặp lại cực đoan:** Bài viết chỉ lặp đi lặp lại một nội dung duy nhất, không có sự phát triển ý tưởng.\n- **Thiếu cấu trúc bài viết:** Không có sự phân chia đoạn văn (paragraphs) và không có sự liên kết logic.\n- **Thiếu chiều sâu:** Bài viết không trả lời được yêu cầu của đề bài một cách nghiêm túc.\n\n#### Kế hoạch hành động 3 bước nâng band điểm:\n1. **Phát triển ý tưởng:** Học cách lập dàn ý (brainstorming) để mở rộng các khía cạnh của chủ đề thay vì lặp lại một câu.\n2. **Cấu trúc bài viết:** Luôn tuân thủ cấu trúc 4 đoạn (Mở bài, 2 đoạn thân bài, Kết bài) để đảm bảo tính mạch lạc.\n3. **Đa dạng hóa từ vựng và cấu trúc:** Sử dụng các từ nối (linking words) và các cấu trúc câu phức (complex sentences) để tăng điểm số.",
+      "criteriaScores": {
+        "array": false,
+        "bigDecimal": false,
+        "bigInteger": false,
+        "binary": false,
+        "boolean": false,
+        "containerNode": true,
+        "double": false,
+        "empty": false,
+        "float": false,
+        "floatingPointNumber": false,
+        "int": false,
+        "integralNumber": false,
+        "long": false,
+        "missingNode": false,
+        "nodeType": "OBJECT",
+        "null": false,
+        "number": false,
+        "object": true,
+        "pojo": false,
+        "short": false,
+        "textual": false,
+        "valueNode": false
+      },
+      "metrics": {
+        "array": false,
+        "bigDecimal": false,
+        "bigInteger": false,
+        "binary": false,
+        "boolean": false,
+        "containerNode": true,
+        "double": false,
+        "empty": false,
+        "float": false,
+        "floatingPointNumber": false,
+        "int": false,
+        "integralNumber": false,
+        "long": false,
+        "missingNode": false,
+        "nodeType": "OBJECT",
+        "null": false,
+        "number": false,
+        "object": true,
+        "pojo": false,
+        "short": false,
+        "textual": false,
+        "valueNode": false
+      },
+      "annotations": [
+        {
+          "id": 271,
+          "source": "AI",
+          "startOffset": 0,
+          "endOffset": 228,
+          "errorType": "COHESION",
+          "comment": "Việc lặp lại cùng một đoạn văn bản nhiều lần khiến bài viết không có tính mạch lạc và không thể hiện được khả năng tư duy logic.",
+          "suggestedFix": "Cần viết các đoạn văn mới với ý tưởng phát triển thay vì sao chép nội dung cũ.",
+          "reviewStatus": "PENDING"
+        }
+      ],
+      "transcript": null,
+      "modelUsed": "gemini-3.1-flash-lite",
+      "providerUsed": "gemini",
+      "canTriggerAi": false,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đã hoàn tất gợi ý chấm điểm. Giáo viên có thể duyệt gợi ý hoặc chỉnh sửa lại điểm số và nhận xét trước khi lưu chính thức."
+    },
+    "durationMs": 716,
+    "at": "2026-11-28T16:06:31.109Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/classes/719/assignments",
+    "request": {
+      "title": "SEL1795881914292321be6-SPEAKING-5c1dd57d45",
+      "description": "Isolated SRS Selenium fixture",
+      "maxSubmissions": 2,
+      "openAt": "2026-11-27T16:06:37.822Z",
+      "closeAt": "2026-12-05T16:06:37.822Z"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo bài tập thành công.",
+      "id": 2165
+    },
+    "durationMs": 410,
+    "at": "2026-11-28T16:06:38.233Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/assignments/2165/modules",
+    "request": {
+      "skill": "SPEAKING",
+      "taskType": "RECORDING",
+      "orderIndex": 1,
+      "instructions": "SRS SPEAKING: describe daily practice in English.",
+      "maxScore": 10
+    },
+    "status": 201,
+    "response": {
+      "message": "Thêm module thành công.",
+      "id": 2233
+    },
+    "durationMs": 631,
+    "at": "2026-11-28T16:06:38.866Z"
+  },
+  {
+    "role": "teacher",
+    "method": "PATCH",
+    "path": "/assignments/2165/status",
+    "request": {
+      "status": "PUBLISHED"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã công bố bài tập."
+    },
+    "durationMs": 434,
+    "at": "2026-11-28T16:06:39.301Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/assignments/2165/submissions",
+    "status": 201,
+    "response": {
+      "id": 1572,
+      "assignmentId": 2165,
+      "attemptNumber": 1,
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-11-28T16:06:39.404747354Z",
+      "modules": [
+        {
+          "id": 1644,
+          "moduleId": 2233,
+          "skill": "SPEAKING",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    "durationMs": 623,
+    "at": "2026-11-28T16:06:39.926Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submission-modules/1644/audio-upload-url",
+    "request": {
+      "mimeType": "audio/wav"
+    },
+    "status": 200,
+    "response": {
+      "uploadUrl": "[REDACTED]",
+      "storageKey": "submissions/1572/module-1644/audio.wav",
+      "expiresAt": "2026-11-28T16:21:39.878347117Z"
+    },
+    "durationMs": 284,
+    "at": "2026-11-28T16:06:40.212Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submission-modules/1644/submit",
+    "request": {
+      "answers": [],
+      "audioStorageKey": "submissions/1572/module-1644/audio.wav"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã nộp phần làm bài.",
+      "submissionModuleId": 1644,
+      "status": "SUBMITTED",
+      "answers": [
+        {
+          "id": 1506,
+          "questionId": null,
+          "content": null,
+          "docStorageKey": null,
+          "docMimeType": null,
+          "docUploadStatus": null,
+          "audioStorageKey": "submissions/1572/module-1644/audio.wav",
+          "audioMimeType": "audio/wav",
+          "audioUploadStatus": "READY"
+        }
+      ]
+    },
+    "durationMs": 775,
+    "at": "2026-11-28T16:06:42.243Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submissions/1572/submit",
+    "status": 200,
+    "response": {
+      "message": "Nộp bài thành công.",
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-28T16:06:42.205245021Z"
+    },
+    "durationMs": 347,
+    "at": "2026-11-28T16:06:42.592Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading",
+    "status": 200,
+    "response": {
+      "id": 1644,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "finalScore": null
+    },
+    "durationMs": 397,
+    "at": "2026-11-28T16:06:42.990Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 654,
+    "at": "2026-11-28T16:06:53.128Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 570,
+    "at": "2026-11-28T16:06:53.903Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 546,
+    "at": "2026-11-28T16:06:54.654Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 531,
+    "at": "2026-11-28T16:06:55.398Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 589,
+    "at": "2026-11-28T16:06:56.198Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 500,
+    "at": "2026-11-28T16:06:56.913Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 486,
+    "at": "2026-11-28T16:06:57.612Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 566,
+    "at": "2026-11-28T16:06:58.393Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 548,
+    "at": "2026-11-28T16:06:59.154Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 566,
+    "at": "2026-11-28T16:06:59.930Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 534,
+    "at": "2026-11-28T16:07:00.669Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 490,
+    "at": "2026-11-28T16:07:01.365Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 532,
+    "at": "2026-11-28T16:07:02.112Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 579,
+    "at": "2026-11-28T16:07:02.904Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 550,
+    "at": "2026-11-28T16:07:03.663Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 496,
+    "at": "2026-11-28T16:07:04.367Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 547,
+    "at": "2026-11-28T16:07:05.131Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 596,
+    "at": "2026-11-28T16:07:05.939Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 547,
+    "at": "2026-11-28T16:07:06.691Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 502,
+    "at": "2026-11-28T16:07:07.406Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 488,
+    "at": "2026-11-28T16:07:08.101Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 569,
+    "at": "2026-11-28T16:07:08.877Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 576,
+    "at": "2026-11-28T16:07:09.660Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 596,
+    "at": "2026-11-28T16:07:10.468Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 554,
+    "at": "2026-11-28T16:07:11.229Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 520,
+    "at": "2026-11-28T16:07:11.952Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 563,
+    "at": "2026-11-28T16:07:12.727Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 573,
+    "at": "2026-11-28T16:07:13.511Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 492,
+    "at": "2026-11-28T16:07:14.208Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 566,
+    "at": "2026-11-28T16:07:14.977Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 575,
+    "at": "2026-11-28T16:07:15.760Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 541,
+    "at": "2026-11-28T16:07:16.517Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 498,
+    "at": "2026-11-28T16:07:17.220Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 524,
+    "at": "2026-11-28T16:07:17.958Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 511,
+    "at": "2026-11-28T16:07:18.671Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 491,
+    "at": "2026-11-28T16:07:19.378Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 521,
+    "at": "2026-11-28T16:07:20.107Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 495,
+    "at": "2026-11-28T16:07:20.811Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 496,
+    "at": "2026-11-28T16:07:21.522Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 496,
+    "at": "2026-11-28T16:07:22.230Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 519,
+    "at": "2026-11-28T16:07:22.965Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 517,
+    "at": "2026-11-28T16:07:23.693Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 536,
+    "at": "2026-11-28T16:07:24.596Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 709,
+    "at": "2026-11-28T16:07:25.511Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 498,
+    "at": "2026-11-28T16:07:26.214Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 496,
+    "at": "2026-11-28T16:07:26.921Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 499,
+    "at": "2026-11-28T16:07:27.633Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 564,
+    "at": "2026-11-28T16:07:28.403Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 569,
+    "at": "2026-11-28T16:07:29.180Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 531,
+    "at": "2026-11-28T16:07:29.914Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 530,
+    "at": "2026-11-28T16:07:30.650Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 517,
+    "at": "2026-11-28T16:07:31.378Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 521,
+    "at": "2026-11-28T16:07:32.104Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 512,
+    "at": "2026-11-28T16:07:32.825Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 564,
+    "at": "2026-11-28T16:07:33.592Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "PENDING",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6."
+    },
+    "durationMs": 487,
+    "at": "2026-11-28T16:07:34.290Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1644/grading/ai-suggestion",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1644,
+      "gradingId": 1644,
+      "skill": "SPEAKING",
+      "status": "AI_GRADED",
+      "suggestedScore": 7.9,
+      "maxScore": 10,
+      "aiFeedback": "### Đánh giá Tổng quan Kỹ năng Nói (IELTS Speaking)\n\n#### Điểm mạnh:\n- Phát âm rõ ràng, tốc độ nói tự nhiên và trôi chảy.\n- Sử dụng từ vựng phù hợp với chủ đề học tập.\n- Cấu trúc câu đơn giản nhưng chính xác về ngữ pháp.\n\n#### Cần cải thiện:\n- Mặc dù bài nói rất tốt, bạn có thể nâng cao điểm số bằng cách sử dụng các từ nối (discourse markers) phức tạp hơn để tăng tính liên kết.\n- Chú ý nhấn trọng âm vào các từ đa âm tiết như 'interesting' để bài nói tự nhiên hơn.",
+      "criteriaScores": {
+        "array": false,
+        "bigDecimal": false,
+        "bigInteger": false,
+        "binary": false,
+        "boolean": false,
+        "containerNode": true,
+        "double": false,
+        "empty": false,
+        "float": false,
+        "floatingPointNumber": false,
+        "int": false,
+        "integralNumber": false,
+        "long": false,
+        "missingNode": false,
+        "nodeType": "OBJECT",
+        "null": false,
+        "number": false,
+        "object": true,
+        "pojo": false,
+        "short": false,
+        "textual": false,
+        "valueNode": false
+      },
+      "metrics": {
+        "array": false,
+        "bigDecimal": false,
+        "bigInteger": false,
+        "binary": false,
+        "boolean": false,
+        "containerNode": true,
+        "double": false,
+        "empty": false,
+        "float": false,
+        "floatingPointNumber": false,
+        "int": false,
+        "integralNumber": false,
+        "long": false,
+        "missingNode": false,
+        "nodeType": "OBJECT",
+        "null": false,
+        "number": false,
+        "object": true,
+        "pojo": false,
+        "short": false,
+        "textual": false,
+        "valueNode": false
+      },
+      "annotations": [
+        {
+          "id": 272,
+          "source": "AI",
+          "startOffset": 137,
+          "endOffset": 148,
+          "errorType": "PRONUNCIATION",
+          "comment": "Từ này có 3 hoặc 4 âm tiết, cần nhấn mạnh vào âm tiết đầu tiên /ˈɪn.trə.stɪŋ/ thay vì phát âm đều các âm.",
+          "suggestedFix": "/ˈɪn.trə.stɪŋ/ (nhấn âm 1)",
+          "reviewStatus": "PENDING"
+        },
+        {
+          "id": 273,
+          "source": "AI",
+          "startOffset": 110,
+          "endOffset": 123,
+          "errorType": "PRONUNCIATION",
+          "comment": "Cần chú ý trọng âm chính rơi vào âm tiết thứ tư /kəˌmjuː.nɪˈkeɪ.ʃən/.",
+          "suggestedFix": "/kəˌmjuː.nɪˈkeɪ.ʃən/ (nhấn âm 4)",
+          "reviewStatus": "PENDING"
+        }
+      ],
+      "transcript": {
+        "array": true,
+        "bigDecimal": false,
+        "bigInteger": false,
+        "binary": false,
+        "boolean": false,
+        "containerNode": true,
+        "double": false,
+        "empty": false,
+        "float": false,
+        "floatingPointNumber": false,
+        "int": false,
+        "integralNumber": false,
+        "long": false,
+        "missingNode": false,
+        "nodeType": "ARRAY",
+        "null": false,
+        "number": false,
+        "object": false,
+        "pojo": false,
+        "short": false,
+        "textual": false,
+        "valueNode": false
+      },
+      "modelUsed": "gemini-3.1-flash-lite",
+      "providerUsed": "gemini",
+      "canTriggerAi": false,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI đã hoàn tất gợi ý chấm điểm. Giáo viên có thể duyệt gợi ý hoặc chỉnh sửa lại điểm số và nhận xét trước khi lưu chính thức."
+    },
+    "durationMs": 509,
+    "at": "2026-11-28T16:07:35.010Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/classes/719/assignments",
+    "request": {
+      "title": "SEL1795881914292321be6-WRITING-861b82c02e",
+      "description": "Isolated SRS Selenium fixture",
+      "maxSubmissions": 2,
+      "openAt": "2026-11-27T16:08:09.793Z",
+      "closeAt": "2026-12-05T16:08:09.792Z"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo bài tập thành công.",
+      "id": 2175
+    },
+    "durationMs": 279,
+    "at": "2026-11-28T16:08:10.072Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/assignments/2175/modules",
+    "request": {
+      "skill": "WRITING",
+      "taskType": "ESSAY",
+      "orderIndex": 1,
+      "instructions": "SRS WRITING: describe daily practice in English.",
+      "maxScore": 10
+    },
+    "status": 201,
+    "response": {
+      "message": "Thêm module thành công.",
+      "id": 2244
+    },
+    "durationMs": 566,
+    "at": "2026-11-28T16:08:10.640Z"
+  },
+  {
+    "role": "teacher",
+    "method": "PATCH",
+    "path": "/assignments/2175/status",
+    "request": {
+      "status": "PUBLISHED"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã công bố bài tập."
+    },
+    "durationMs": 418,
+    "at": "2026-11-28T16:08:11.060Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/assignments/2175/submissions",
+    "status": 201,
+    "response": {
+      "id": 1582,
+      "assignmentId": 2175,
+      "attemptNumber": 1,
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-11-28T16:08:11.181642089Z",
+      "modules": [
+        {
+          "id": 1655,
+          "moduleId": 2244,
+          "skill": "WRITING",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    "durationMs": 645,
+    "at": "2026-11-28T16:08:11.707Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submission-modules/1655/document-upload-url",
+    "request": {
+      "mimeType": "text/plain"
+    },
+    "status": 200,
+    "response": {
+      "uploadUrl": "[REDACTED]",
+      "storageKey": "submissions/1582/module-1655/essay.txt",
+      "expiresAt": "2026-11-28T16:23:11.698227316Z"
+    },
+    "durationMs": 327,
+    "at": "2026-11-28T16:08:12.035Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submission-modules/1655/submit",
+    "request": {
+      "answers": [],
+      "storageKey": "submissions/1582/module-1655/essay.txt"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã nộp phần làm bài.",
+      "submissionModuleId": 1655,
+      "status": "SUBMITTED",
+      "answers": [
+        {
+          "id": 1515,
+          "questionId": null,
+          "content": null,
+          "docStorageKey": "submissions/1582/module-1655/essay.txt",
+          "docMimeType": "text/plain",
+          "docUploadStatus": "READY",
+          "audioStorageKey": null,
+          "audioMimeType": null,
+          "audioUploadStatus": null
+        }
+      ]
+    },
+    "durationMs": 749,
+    "at": "2026-11-28T16:08:13.003Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submissions/1582/submit",
+    "status": 200,
+    "response": {
+      "message": "Nộp bài thành công.",
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-28T16:08:12.9815829Z"
+    },
+    "durationMs": 362,
+    "at": "2026-11-28T16:08:13.366Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1655/grading",
+    "status": 200,
+    "response": {
+      "id": 1655,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "finalScore": null
+    },
+    "durationMs": 424,
+    "at": "2026-11-28T16:08:13.791Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/submission-modules/1655/grading/ai-analyze",
+    "status": 202,
+    "response": {
+      "message": "Đã gửi yêu cầu phân tích, vui lòng chờ."
+    },
+    "durationMs": 700,
+    "at": "2026-11-28T16:08:18.728Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1655",
+    "status": 200,
+    "response": {
+      "id": 1655,
+      "submissionModuleId": 1655,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 531,
+    "at": "2026-11-28T16:08:19.261Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1655",
+    "status": 200,
+    "response": {
+      "id": 1655,
+      "submissionModuleId": 1655,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 394,
+    "at": "2026-11-28T16:08:19.858Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1655",
+    "status": 200,
+    "response": {
+      "id": 1655,
+      "submissionModuleId": 1655,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 446,
+    "at": "2026-11-28T16:08:20.513Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1655",
+    "status": 200,
+    "response": {
+      "id": 1655,
+      "submissionModuleId": 1655,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 411,
+    "at": "2026-11-28T16:08:21.126Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1655",
+    "status": 200,
+    "response": {
+      "id": 1655,
+      "submissionModuleId": 1655,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 452,
+    "at": "2026-11-28T16:08:21.785Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1655",
+    "status": 200,
+    "response": {
+      "id": 1655,
+      "submissionModuleId": 1655,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 469,
+    "at": "2026-11-28T16:08:22.470Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1655",
+    "status": 200,
+    "response": {
+      "id": 1655,
+      "submissionModuleId": 1655,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 438,
+    "at": "2026-11-28T16:08:23.117Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1655",
+    "status": 200,
+    "response": {
+      "id": 1655,
+      "submissionModuleId": 1655,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 444,
+    "at": "2026-11-28T16:08:23.774Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1655",
+    "status": 200,
+    "response": {
+      "id": 1655,
+      "submissionModuleId": 1655,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 481,
+    "at": "2026-11-28T16:08:24.460Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1655",
+    "status": 200,
+    "response": {
+      "id": 1655,
+      "submissionModuleId": 1655,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 413,
+    "at": "2026-11-28T16:08:25.083Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1655",
+    "status": 200,
+    "response": {
+      "id": 1655,
+      "submissionModuleId": 1655,
+      "method": "AUTO",
+      "status": "AI_GRADED",
+      "aiFeedback": "### Đánh giá Tổng quan Kỹ năng Viết (IELTS Writing)\n\n#### Điểm mạnh nổi bật:\n- Các câu đơn lẻ trong bài viết có cấu trúc ngữ pháp cơ bản chính xác.\n\n#### Điểm yếu cần khắc phục:\n- **Sự lặp lại cực đoan:** Bài viết chỉ lặp đi lặp lại một nội dung duy nhất, không có sự phát triển ý tưởng (development of ideas).\n- **Thiếu cấu trúc bài viết:** Không có sự phân chia đoạn văn (paragraphs), thiếu mở bài, thân bài và kết luận.\n- **Thiếu tính logic:** Bài viết không trả lời câu hỏi một cách nghiêm túc mà chỉ là các câu lệnh lặp lại.\n\n#### Kế hoạch hành động 3 bước nâng band điểm:\n1. **Phát triển ý tưởng:** Học cách lập dàn ý (brainstorming) để mở rộng nội dung thay vì lặp lại một câu.\n2. **Cấu trúc bài viết:** Luôn tuân thủ cấu trúc 4 đoạn văn tiêu chuẩn cho bài viết IELTS (Mở bài, 2 đoạn thân bài, kết luận).\n3. **Đa dạng hóa từ vựng và ngữ pháp:** Sử dụng các từ nối (linking words) và các cấu trúc câu phức (complex sentences) để tăng tính liên kết và độ khó cho bài viết.",
+      "aiTranscript": "{\"modelUsed\":\"gemini-3.1-flash-lite\",\"textMetrics\":{\"wordCount\":360,\"sentenceCount\":36,\"lexicalDiversity\":0.0806,\"fleschKincaidGrade\":12.7,\"averageSentenceLength\":10.0},\"providerUsed\":\"gemini\",\"criteriaScores\":{\"overallScore\":3.5,\"taskResponse\":3.0,\"lexicalResource\":4.0,\"coherenceAndCohesion\":3.0,\"grammaticalRangeAndAccuracy\":4.0}}",
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 490,
+    "at": "2026-11-28T16:08:25.781Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/classes/719/assignments",
+    "request": {
+      "title": "SEL1795881914292321be6-SPEAKING-a990330f6e",
+      "description": "Isolated SRS Selenium fixture",
+      "maxSubmissions": 2,
+      "openAt": "2026-11-27T16:08:34.005Z",
+      "closeAt": "2026-12-05T16:08:34.004Z"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo bài tập thành công.",
+      "id": 2177
+    },
+    "durationMs": 266,
+    "at": "2026-11-28T16:08:34.271Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/assignments/2177/modules",
+    "request": {
+      "skill": "SPEAKING",
+      "taskType": "RECORDING",
+      "orderIndex": 1,
+      "instructions": "SRS SPEAKING: describe daily practice in English.",
+      "maxScore": 10
+    },
+    "status": 201,
+    "response": {
+      "message": "Thêm module thành công.",
+      "id": 2246
+    },
+    "durationMs": 964,
+    "at": "2026-11-28T16:08:35.238Z"
+  },
+  {
+    "role": "teacher",
+    "method": "PATCH",
+    "path": "/assignments/2177/status",
+    "request": {
+      "status": "PUBLISHED"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã công bố bài tập."
+    },
+    "durationMs": 1000,
+    "at": "2026-11-28T16:08:36.240Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/assignments/2177/submissions",
+    "status": 201,
+    "response": {
+      "id": 1584,
+      "assignmentId": 2177,
+      "attemptNumber": 1,
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-11-28T16:08:36.348726277Z",
+      "modules": [
+        {
+          "id": 1657,
+          "moduleId": 2246,
+          "skill": "SPEAKING",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    "durationMs": 630,
+    "at": "2026-11-28T16:08:36.872Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submission-modules/1657/audio-upload-url",
+    "request": {
+      "mimeType": "audio/wav"
+    },
+    "status": 200,
+    "response": {
+      "uploadUrl": "[REDACTED]",
+      "storageKey": "submissions/1584/module-1657/audio.wav",
+      "expiresAt": "2026-11-28T16:23:36.879130153Z"
+    },
+    "durationMs": 340,
+    "at": "2026-11-28T16:08:37.214Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submission-modules/1657/submit",
+    "request": {
+      "answers": [],
+      "audioStorageKey": "submissions/1584/module-1657/audio.wav"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã nộp phần làm bài.",
+      "submissionModuleId": 1657,
+      "status": "SUBMITTED",
+      "answers": [
+        {
+          "id": 1517,
+          "questionId": null,
+          "content": null,
+          "docStorageKey": null,
+          "docMimeType": null,
+          "docUploadStatus": null,
+          "audioStorageKey": "submissions/1584/module-1657/audio.wav",
+          "audioMimeType": "audio/wav",
+          "audioUploadStatus": "READY"
+        }
+      ]
+    },
+    "durationMs": 763,
+    "at": "2026-11-28T16:08:39.437Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submissions/1584/submit",
+    "status": 200,
+    "response": {
+      "message": "Nộp bài thành công.",
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-28T16:08:39.437896049Z"
+    },
+    "durationMs": 385,
+    "at": "2026-11-28T16:08:39.823Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1657/grading",
+    "status": 200,
+    "response": {
+      "id": 1657,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "finalScore": null
+    },
+    "durationMs": 414,
+    "at": "2026-11-28T16:08:40.239Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2177",
+    "status": 502,
+    "response": {
+      "raw": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]-->\n<head>\n\n<title>hotung9108.me | 502: Bad gateway</title>\n<meta charset=\"UTF-8\" />\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\" />\n<meta name=\"robots\" content=\"noindex, nofollow\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\" />\n<link rel=\"stylesheet\" id=\"cf_styles-css\" href=\"/cdn-cgi/styles/main.css\" />\n</head>\n<body>\n<div id=\"cf-wrapper\">\n    <div id=\"cf-error-details\" class=\"p-0\">\n        <header class=\"mx-auto pt-10 lg:pt-6 lg:px-8 w-240 lg:w-full mb-8\">\n            <h1 class=\"inline-block sm:block sm:mb-2 font-light text-60 lg:text-4xl text-black-dark leading-tight mr-2\">\n                <span class=\"inline-block\">Bad gateway</span>\n                <span class=\"code-label\">Error code 502</span>\n            </h1>\n            <div>\n                Visit <a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_502&utm_campaign=api-staging.hotung9108.me\" target=\"_blank\" rel=\"noopener noreferrer\">cloudflare.com</a> for more information.\n            </div>\n            <div class=\"mt-3\">2026-11-28 16:08:50 UTC</div>\n        </header>\n        <div class=\"my-8 bg-gradient-gray\">\n            <div class=\"w-240 lg:w-full mx-auto\">\n                <div class=\"clearfix md:px-8\">\n                    <div id=\"cf-browser-status\" class=\" relative w-1/3 md:w-full py-15 md:p-0 md:py-8 md:text-left md:border-solid md:border-0 md:border-b md:border-gray-400 overflow-hidden float-left md:float-none text-center\">\n  <div class=\"relative mb-10 md:m-0\">\n    \n    <span class=\"cf-icon-browser block md:hidden h-20 bg-center bg-no-repeat\"></span>\n    <span class=\"cf-icon-ok w-12 h-12 absolute left-1/2 md:left-auto md:right-0 md:top-0 -ml-6 -bottom-4\"></span>\n    \n  </div>\n  <span class=\"md:block w-full truncate\">You</span>\n  <h3 class=\"md:inline-block mt-3 md:mt-0 text-2xl text-gray-600 font-light leading-1.3\">\n  \n    Browser\n  \n  </h3>\n  \n  <span class=\"leading-1.3 text-2xl text-green-success\">Working</span>\n  \n</div>\n                    <div id=\"cf-cloudflare-status\" class=\" relative w-1/3 md:w-full py-15 md:p-0 md:py-8 md:text-left md:border-solid md:border-0 md:border-b md:border-gray-400 overflow-hidden float-left md:float-none text-center\">\n  <div class=\"relative mb-10 md:m-0\">\n    <a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_502&#38;utm_campaign=api-staging.hotung9108.me\" target=\"_blank\" rel=\"noopener noreferrer\">\n    <span class=\"cf-icon-cloud block md:hidden h-20 bg-center bg-no-repeat\"></span>\n    <span class=\"cf-icon-ok w-12 h-12 absolute left-1/2 md:left-auto md:right-0 md:top-0 -ml-6 -bottom-4\"></span>\n    </a>\n  </div>\n  <span class=\"md:block w-full truncate\">Hong Kong</span>\n  <h3 class=\"md:inline-block mt-3 md:mt-0 text-2xl text-gray-600 font-light leading-1.3\">\n  <a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_502&utm_campaign=api-staging.hotung9108.me\" target=\"_blank\" rel=\"noopener noreferrer\">\n    Cloudflare\n  </a>\n  </h3>\n  \n  <span class=\"leading-1.3 text-2xl text-green-success\">Working</span>\n  \n</div>\n                    <div id=\"cf-host-status\" class=\"cf-error-source relative w-1/3 md:w-full py-15 md:p-0 md:py-8 md:text-left md:border-solid md:border-0 md:border-b md:border-gray-400 overflow-hidden float-left md:float-none text-center\">\n  <div class=\"relative mb-10 md:m-0\">\n    \n    <span class=\"cf-icon-server block md:hidden h-20 bg-center bg-no-repeat\"></span>\n    <span class=\"cf-icon-error w-12 h-12 absolute left-1/2 md:left-auto md:right-0 md:top-0 -ml-6 -bottom-4\"></span>\n    \n  </div>\n  <span class=\"md:block w-full truncate\">api-staging.hotung"
+    },
+    "durationMs": 144,
+    "at": "2026-11-28T16:08:51.145Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2175",
+    "status": 502,
+    "response": {
+      "raw": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]-->\n<head>\n\n<title>hotung9108.me | 502: Bad gateway</title>\n<meta charset=\"UTF-8\" />\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\" />\n<meta name=\"robots\" content=\"noindex, nofollow\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\" />\n<link rel=\"stylesheet\" id=\"cf_styles-css\" href=\"/cdn-cgi/styles/main.css\" />\n</head>\n<body>\n<div id=\"cf-wrapper\">\n    <div id=\"cf-error-details\" class=\"p-0\">\n        <header class=\"mx-auto pt-10 lg:pt-6 lg:px-8 w-240 lg:w-full mb-8\">\n            <h1 class=\"inline-block sm:block sm:mb-2 font-light text-60 lg:text-4xl text-black-dark leading-tight mr-2\">\n                <span class=\"inline-block\">Bad gateway</span>\n                <span class=\"code-label\">Error code 502</span>\n            </h1>\n            <div>\n                Visit <a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_502&utm_campaign=api-staging.hotung9108.me\" target=\"_blank\" rel=\"noopener noreferrer\">cloudflare.com</a> for more information.\n            </div>\n            <div class=\"mt-3\">2026-11-28 16:08:50 UTC</div>\n        </header>\n        <div class=\"my-8 bg-gradient-gray\">\n            <div class=\"w-240 lg:w-full mx-auto\">\n                <div class=\"clearfix md:px-8\">\n                    <div id=\"cf-browser-status\" class=\" relative w-1/3 md:w-full py-15 md:p-0 md:py-8 md:text-left md:border-solid md:border-0 md:border-b md:border-gray-400 overflow-hidden float-left md:float-none text-center\">\n  <div class=\"relative mb-10 md:m-0\">\n    \n    <span class=\"cf-icon-browser block md:hidden h-20 bg-center bg-no-repeat\"></span>\n    <span class=\"cf-icon-ok w-12 h-12 absolute left-1/2 md:left-auto md:right-0 md:top-0 -ml-6 -bottom-4\"></span>\n    \n  </div>\n  <span class=\"md:block w-full truncate\">You</span>\n  <h3 class=\"md:inline-block mt-3 md:mt-0 text-2xl text-gray-600 font-light leading-1.3\">\n  \n    Browser\n  \n  </h3>\n  \n  <span class=\"leading-1.3 text-2xl text-green-success\">Working</span>\n  \n</div>\n                    <div id=\"cf-cloudflare-status\" class=\" relative w-1/3 md:w-full py-15 md:p-0 md:py-8 md:text-left md:border-solid md:border-0 md:border-b md:border-gray-400 overflow-hidden float-left md:float-none text-center\">\n  <div class=\"relative mb-10 md:m-0\">\n    <a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_502&#38;utm_campaign=api-staging.hotung9108.me\" target=\"_blank\" rel=\"noopener noreferrer\">\n    <span class=\"cf-icon-cloud block md:hidden h-20 bg-center bg-no-repeat\"></span>\n    <span class=\"cf-icon-ok w-12 h-12 absolute left-1/2 md:left-auto md:right-0 md:top-0 -ml-6 -bottom-4\"></span>\n    </a>\n  </div>\n  <span class=\"md:block w-full truncate\">Hong Kong</span>\n  <h3 class=\"md:inline-block mt-3 md:mt-0 text-2xl text-gray-600 font-light leading-1.3\">\n  <a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_502&utm_campaign=api-staging.hotung9108.me\" target=\"_blank\" rel=\"noopener noreferrer\">\n    Cloudflare\n  </a>\n  </h3>\n  \n  <span class=\"leading-1.3 text-2xl text-green-success\">Working</span>\n  \n</div>\n                    <div id=\"cf-host-status\" class=\"cf-error-source relative w-1/3 md:w-full py-15 md:p-0 md:py-8 md:text-left md:border-solid md:border-0 md:border-b md:border-gray-400 overflow-hidden float-left md:float-none text-center\">\n  <div class=\"relative mb-10 md:m-0\">\n    \n    <span class=\"cf-icon-server block md:hidden h-20 bg-center bg-no-repeat\"></span>\n    <span class=\"cf-icon-error w-12 h-12 absolute left-1/2 md:left-auto md:right-0 md:top-0 -ml-6 -bottom-4\"></span>\n    \n  </div>\n  <span class=\"md:block w-full truncate\">api-staging.hotung"
+    },
+    "durationMs": 64,
+    "at": "2026-11-28T16:08:51.211Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2165",
+    "status": 502,
+    "response": {
+      "raw": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]-->\n<head>\n\n<title>hotung9108.me | 502: Bad gateway</title>\n<meta charset=\"UTF-8\" />\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\" />\n<meta name=\"robots\" content=\"noindex, nofollow\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\" />\n<link rel=\"stylesheet\" id=\"cf_styles-css\" href=\"/cdn-cgi/styles/main.css\" />\n</head>\n<body>\n<div id=\"cf-wrapper\">\n    <div id=\"cf-error-details\" class=\"p-0\">\n        <header class=\"mx-auto pt-10 lg:pt-6 lg:px-8 w-240 lg:w-full mb-8\">\n            <h1 class=\"inline-block sm:block sm:mb-2 font-light text-60 lg:text-4xl text-black-dark leading-tight mr-2\">\n                <span class=\"inline-block\">Bad gateway</span>\n                <span class=\"code-label\">Error code 502</span>\n            </h1>\n            <div>\n                Visit <a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_502&utm_campaign=api-staging.hotung9108.me\" target=\"_blank\" rel=\"noopener noreferrer\">cloudflare.com</a> for more information.\n            </div>\n            <div class=\"mt-3\">2026-11-28 16:08:51 UTC</div>\n        </header>\n        <div class=\"my-8 bg-gradient-gray\">\n            <div class=\"w-240 lg:w-full mx-auto\">\n                <div class=\"clearfix md:px-8\">\n                    <div id=\"cf-browser-status\" class=\" relative w-1/3 md:w-full py-15 md:p-0 md:py-8 md:text-left md:border-solid md:border-0 md:border-b md:border-gray-400 overflow-hidden float-left md:float-none text-center\">\n  <div class=\"relative mb-10 md:m-0\">\n    \n    <span class=\"cf-icon-browser block md:hidden h-20 bg-center bg-no-repeat\"></span>\n    <span class=\"cf-icon-ok w-12 h-12 absolute left-1/2 md:left-auto md:right-0 md:top-0 -ml-6 -bottom-4\"></span>\n    \n  </div>\n  <span class=\"md:block w-full truncate\">You</span>\n  <h3 class=\"md:inline-block mt-3 md:mt-0 text-2xl text-gray-600 font-light leading-1.3\">\n  \n    Browser\n  \n  </h3>\n  \n  <span class=\"leading-1.3 text-2xl text-green-success\">Working</span>\n  \n</div>\n                    <div id=\"cf-cloudflare-status\" class=\" relative w-1/3 md:w-full py-15 md:p-0 md:py-8 md:text-left md:border-solid md:border-0 md:border-b md:border-gray-400 overflow-hidden float-left md:float-none text-center\">\n  <div class=\"relative mb-10 md:m-0\">\n    <a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_502&#38;utm_campaign=api-staging.hotung9108.me\" target=\"_blank\" rel=\"noopener noreferrer\">\n    <span class=\"cf-icon-cloud block md:hidden h-20 bg-center bg-no-repeat\"></span>\n    <span class=\"cf-icon-ok w-12 h-12 absolute left-1/2 md:left-auto md:right-0 md:top-0 -ml-6 -bottom-4\"></span>\n    </a>\n  </div>\n  <span class=\"md:block w-full truncate\">Hong Kong</span>\n  <h3 class=\"md:inline-block mt-3 md:mt-0 text-2xl text-gray-600 font-light leading-1.3\">\n  <a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_502&utm_campaign=api-staging.hotung9108.me\" target=\"_blank\" rel=\"noopener noreferrer\">\n    Cloudflare\n  </a>\n  </h3>\n  \n  <span class=\"leading-1.3 text-2xl text-green-success\">Working</span>\n  \n</div>\n                    <div id=\"cf-host-status\" class=\"cf-error-source relative w-1/3 md:w-full py-15 md:p-0 md:py-8 md:text-left md:border-solid md:border-0 md:border-b md:border-gray-400 overflow-hidden float-left md:float-none text-center\">\n  <div class=\"relative mb-10 md:m-0\">\n    \n    <span class=\"cf-icon-server block md:hidden h-20 bg-center bg-no-repeat\"></span>\n    <span class=\"cf-icon-error w-12 h-12 absolute left-1/2 md:left-auto md:right-0 md:top-0 -ml-6 -bottom-4\"></span>\n    \n  </div>\n  <span class=\"md:block w-full truncate\">api-staging.hotung"
+    },
+    "durationMs": 105,
+    "at": "2026-11-28T16:08:51.318Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2157",
+    "status": 502,
+    "response": {
+      "raw": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]-->\n<head>\n\n<title>hotung9108.me | 502: Bad gateway</title>\n<meta charset=\"UTF-8\" />\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\" />\n<meta name=\"robots\" content=\"noindex, nofollow\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\" />\n<link rel=\"stylesheet\" id=\"cf_styles-css\" href=\"/cdn-cgi/styles/main.css\" />\n</head>\n<body>\n<div id=\"cf-wrapper\">\n    <div id=\"cf-error-details\" class=\"p-0\">\n        <header class=\"mx-auto pt-10 lg:pt-6 lg:px-8 w-240 lg:w-full mb-8\">\n            <h1 class=\"inline-block sm:block sm:mb-2 font-light text-60 lg:text-4xl text-black-dark leading-tight mr-2\">\n                <span class=\"inline-block\">Bad gateway</span>\n                <span class=\"code-label\">Error code 502</span>\n            </h1>\n            <div>\n                Visit <a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_502&utm_campaign=api-staging.hotung9108.me\" target=\"_blank\" rel=\"noopener noreferrer\">cloudflare.com</a> for more information.\n            </div>\n            <div class=\"mt-3\">2026-11-28 16:08:51 UTC</div>\n        </header>\n        <div class=\"my-8 bg-gradient-gray\">\n            <div class=\"w-240 lg:w-full mx-auto\">\n                <div class=\"clearfix md:px-8\">\n                    <div id=\"cf-browser-status\" class=\" relative w-1/3 md:w-full py-15 md:p-0 md:py-8 md:text-left md:border-solid md:border-0 md:border-b md:border-gray-400 overflow-hidden float-left md:float-none text-center\">\n  <div class=\"relative mb-10 md:m-0\">\n    \n    <span class=\"cf-icon-browser block md:hidden h-20 bg-center bg-no-repeat\"></span>\n    <span class=\"cf-icon-ok w-12 h-12 absolute left-1/2 md:left-auto md:right-0 md:top-0 -ml-6 -bottom-4\"></span>\n    \n  </div>\n  <span class=\"md:block w-full truncate\">You</span>\n  <h3 class=\"md:inline-block mt-3 md:mt-0 text-2xl text-gray-600 font-light leading-1.3\">\n  \n    Browser\n  \n  </h3>\n  \n  <span class=\"leading-1.3 text-2xl text-green-success\">Working</span>\n  \n</div>\n                    <div id=\"cf-cloudflare-status\" class=\" relative w-1/3 md:w-full py-15 md:p-0 md:py-8 md:text-left md:border-solid md:border-0 md:border-b md:border-gray-400 overflow-hidden float-left md:float-none text-center\">\n  <div class=\"relative mb-10 md:m-0\">\n    <a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_502&#38;utm_campaign=api-staging.hotung9108.me\" target=\"_blank\" rel=\"noopener noreferrer\">\n    <span class=\"cf-icon-cloud block md:hidden h-20 bg-center bg-no-repeat\"></span>\n    <span class=\"cf-icon-ok w-12 h-12 absolute left-1/2 md:left-auto md:right-0 md:top-0 -ml-6 -bottom-4\"></span>\n    </a>\n  </div>\n  <span class=\"md:block w-full truncate\">Hong Kong</span>\n  <h3 class=\"md:inline-block mt-3 md:mt-0 text-2xl text-gray-600 font-light leading-1.3\">\n  <a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_502&utm_campaign=api-staging.hotung9108.me\" target=\"_blank\" rel=\"noopener noreferrer\">\n    Cloudflare\n  </a>\n  </h3>\n  \n  <span class=\"leading-1.3 text-2xl text-green-success\">Working</span>\n  \n</div>\n                    <div id=\"cf-host-status\" class=\"cf-error-source relative w-1/3 md:w-full py-15 md:p-0 md:py-8 md:text-left md:border-solid md:border-0 md:border-b md:border-gray-400 overflow-hidden float-left md:float-none text-center\">\n  <div class=\"relative mb-10 md:m-0\">\n    \n    <span class=\"cf-icon-server block md:hidden h-20 bg-center bg-no-repeat\"></span>\n    <span class=\"cf-icon-error w-12 h-12 absolute left-1/2 md:left-auto md:right-0 md:top-0 -ml-6 -bottom-4\"></span>\n    \n  </div>\n  <span class=\"md:block w-full truncate\">api-staging.hotung"
+    },
+    "durationMs": 76,
+    "at": "2026-11-28T16:08:51.396Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/classes/720/members/3046",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá học viên khỏi lớp."
+    },
+    "durationMs": 451,
+    "at": "2026-11-28T16:08:51.849Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/classes/719/members/3045",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá học viên khỏi lớp."
+    },
+    "durationMs": 234,
+    "at": "2026-11-28T16:08:52.086Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/classes/719/members/3044",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá học viên khỏi lớp."
+    },
+    "durationMs": 228,
+    "at": "2026-11-28T16:08:52.317Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/720",
+    "status": 200,
+    "response": {
+      "id": 720,
+      "name": "SEL1795881914292321be6-Foreign-701f1a",
+      "level": "B1",
+      "description": null,
+      "startDate": "2026-11-21",
+      "endDate": "2027-11-28",
+      "status": "ACTIVE",
+      "teacher": {
+        "id": 6484,
+        "fullName": "Selenium outsider fajfadbheb"
+      },
+      "memberCount": 0
+    },
+    "durationMs": 696,
+    "at": "2026-11-28T16:08:53.015Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/720/members",
+    "status": 200,
+    "response": {
+      "data": []
+    },
+    "durationMs": 307,
+    "at": "2026-11-28T16:08:53.325Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/classes/720",
+    "status": 200,
+    "response": {
+      "message": "Xoá lớp học thành công."
+    },
+    "durationMs": 447,
+    "at": "2026-11-28T16:08:53.774Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/720",
+    "status": 404,
+    "response": {
+      "error": "Không tìm thấy lớp học."
+    },
+    "durationMs": 168,
+    "at": "2026-11-28T16:08:53.944Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/719",
+    "status": 200,
+    "response": {
+      "id": 719,
+      "name": "SEL1795881914292321be6-Main-2d85d2",
+      "level": "B1",
+      "description": null,
+      "startDate": "2026-11-21",
+      "endDate": "2027-11-28",
+      "status": "ACTIVE",
+      "teacher": {
+        "id": 6480,
+        "fullName": "Selenium teacher ghadecddef"
+      },
+      "memberCount": 0
+    },
+    "durationMs": 359,
+    "at": "2026-11-28T16:08:54.305Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/719/members",
+    "status": 200,
+    "response": {
+      "data": []
+    },
+    "durationMs": 333,
+    "at": "2026-11-28T16:08:54.640Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/classes/719",
+    "status": 409,
+    "response": {
+      "error": "Không thể xoá: lớp học vẫn còn dữ liệu liên quan."
+    },
+    "durationMs": 274,
+    "at": "2026-11-28T16:08:54.916Z"
+  },
+  {
+    "role": "admin",
+    "method": "PUT",
+    "path": "/classes/719",
+    "request": {
+      "status": "COMPLETED"
+    },
+    "status": 200,
+    "response": {
+      "message": "Cập nhật lớp học thành công."
+    },
+    "durationMs": 242,
+    "at": "2026-11-28T16:08:55.160Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/719",
+    "status": 200,
+    "response": {
+      "id": 719,
+      "name": "SEL1795881914292321be6-Main-2d85d2",
+      "level": "B1",
+      "description": null,
+      "startDate": "2026-11-21",
+      "endDate": "2027-11-28",
+      "status": "COMPLETED",
+      "teacher": {
+        "id": 6480,
+        "fullName": "Selenium teacher ghadecddef"
+      },
+      "memberCount": 0
+    },
+    "durationMs": 264,
+    "at": "2026-11-28T16:08:55.426Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795881914292321be6-uiadmin-38f2af7867%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 6494,
+          "fullName": "Selenium UiAdmin difcafhigh",
+          "email": "sel1795881914292321be6-uiadmin-38f2af7867@example.invalid",
+          "role": "ADMIN",
+          "status": "ACTIVE"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 252,
+    "at": "2026-11-28T16:08:55.681Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/6494",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 336,
+    "at": "2026-11-28T16:08:56.020Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795881914292321be6-uiadmin-38f2af7867%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 176,
+    "at": "2026-11-28T16:08:56.198Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795881914292321be6-empty-f381f91312%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 6492,
+          "fullName": "Selenium empty fdibfjbdbc",
+          "email": "sel1795881914292321be6-empty-f381f91312@example.invalid",
+          "role": "STUDENT",
+          "status": "ACTIVE"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 175,
+    "at": "2026-11-28T16:08:56.375Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/6492",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 363,
+    "at": "2026-11-28T16:08:56.740Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795881914292321be6-empty-f381f91312%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 222,
+    "at": "2026-11-28T16:08:56.964Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795881914292321be6-profile-e5dcc3ba5f%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 6491,
+          "fullName": "Selenium profile efdccdbaff",
+          "email": "sel1795881914292321be6-profile-e5dcc3ba5f@example.invalid",
+          "role": "ADMIN",
+          "status": "ACTIVE"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 169,
+    "at": "2026-11-28T16:08:57.135Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/6491",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 321,
+    "at": "2026-11-28T16:08:57.458Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795881914292321be6-profile-e5dcc3ba5f%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 169,
+    "at": "2026-11-28T16:08:57.630Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795881914292321be6-locked-303954c33b%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 6488,
+          "fullName": "Selenium locked dadjfecddb",
+          "email": "sel1795881914292321be6-locked-303954c33b@example.invalid",
+          "role": "STUDENT",
+          "status": "LOCKED"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 213,
+    "at": "2026-11-28T16:08:57.845Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/6488",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 380,
+    "at": "2026-11-28T16:08:58.227Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795881914292321be6-locked-303954c33b%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 165,
+    "at": "2026-11-28T16:08:58.394Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795881914292321be6-other-1818002678%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 6486,
+          "fullName": "Selenium other bibiaacghi",
+          "email": "sel1795881914292321be6-other-1818002678@example.invalid",
+          "role": "STUDENT",
+          "status": "ACTIVE"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 165,
+    "at": "2026-11-28T16:08:58.562Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/6486",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 365,
+    "at": "2026-11-28T16:08:58.929Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795881914292321be6-other-1818002678%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 171,
+    "at": "2026-11-28T16:08:59.102Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795881914292321be6-outsider-5a9fa3b7e1%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 6484,
+          "fullName": "Selenium outsider fajfadbheb",
+          "email": "sel1795881914292321be6-outsider-5a9fa3b7e1@example.invalid",
+          "role": "TEACHER",
+          "status": "ACTIVE"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 216,
+    "at": "2026-11-28T16:08:59.321Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/6484",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 368,
+    "at": "2026-11-28T16:08:59.693Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795881914292321be6-outsider-5a9fa3b7e1%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 173,
+    "at": "2026-11-28T16:08:59.868Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795881914292321be6-student-f5dda17ea8%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 6482,
+          "fullName": "Selenium student ffddabheai",
+          "email": "sel1795881914292321be6-student-f5dda17ea8@example.invalid",
+          "role": "STUDENT",
+          "status": "ACTIVE"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 169,
+    "at": "2026-11-28T16:09:00.039Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/6482",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 408,
+    "at": "2026-11-28T16:09:00.448Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795881914292321be6-student-f5dda17ea8%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 167,
+    "at": "2026-11-28T16:09:00.617Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795881914292321be6-teacher-6703ec334f%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 6480,
+          "fullName": "Selenium teacher ghadecddef",
+          "email": "sel1795881914292321be6-teacher-6703ec334f@example.invalid",
+          "role": "TEACHER",
+          "status": "ACTIVE"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 165,
+    "at": "2026-11-28T16:09:00.784Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/6480",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 359,
+    "at": "2026-11-28T16:09:01.145Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1795881914292321be6-teacher-6703ec334f%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 171,
+    "at": "2026-11-28T16:09:01.319Z"
+  }
+]

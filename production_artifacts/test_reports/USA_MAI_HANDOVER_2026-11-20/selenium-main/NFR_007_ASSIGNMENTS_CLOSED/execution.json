@@ -1,0 +1,100 @@
+{
+  "row": 169,
+  "id": "NFR_007_ASSIGNMENTS_CLOSED",
+  "group": "Phi chức năng",
+  "requirement": "USA04",
+  "technique": "Kiểm thử phi chức năng",
+  "title": "Badge assignments CLOSED",
+  "precondition": "Đăng nhập Quản lý",
+  "steps": "1. Chuẩn bị dữ liệu và phiên riêng.\n2. Badge assignments CLOSED.\n3. Kiểm tra kết quả, lưu bằng chứng và cleanup.",
+  "testData": "{\"role\":\"teacher\",\"route\":\"assignments\",\"status\":\"CLOSED\",\"loginRole\":\"teacher\"}",
+  "expected": "Badge trạng thái đã chọn vẫn có chữ mô tả khi chuyển thang xám.",
+  "priority": "Trung bình",
+  "sourceReferences": {
+    "USA04": {
+      "pdfPages": [
+        114,
+        115
+      ],
+      "section": "4.1 Usability"
+    }
+  },
+  "parentId": "NFR_007",
+  "variant": {
+    "role": "teacher",
+    "route": "assignments",
+    "status": "CLOSED",
+    "loginRole": "teacher"
+  },
+  "originalSteps": "1. Mở danh sách bài tập (Nháp/Mở/Đã khóa) và danh sách tài khoản (Hoạt động/Bị khóa)\n2. Với mỗi badge trạng thái, đọc nội dung chữ bên trong\n3. Bật bộ lọc thang xám (grayscale) của DevTools và kiểm tra vẫn phân biệt được",
+  "originalExpected": "Mọi badge trạng thái đều có chữ mô tả; ở chế độ thang xám vẫn phân biệt được các trạng thái",
+  "qaseSyncStatus": "SEE_QASE_MAPPING",
+  "startedAt": "2026-11-20T15:27:06.276Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:27:06.277Z",
+      "status": "PASSED",
+      "durationMs": 931
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:27:07.219Z",
+      "status": "PASSED",
+      "durationMs": 1634
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated teacher fixture",
+      "at": "2026-11-20T15:27:08.855Z",
+      "status": "PASSED",
+      "durationMs": 2119
+    },
+    {
+      "phase": "Execution",
+      "description": "Badge assignments CLOSED có chữ khi chuyển thang xám",
+      "at": "2026-11-20T15:27:11.083Z",
+      "status": "PASSED",
+      "durationMs": 3893
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:27:15.114Z",
+      "status": "PASSED",
+      "durationMs": 255
+    }
+  ],
+  "screenshots": [
+    "NFR_007_ASSIGNMENTS_CLOSED/001-step.png",
+    "NFR_007_ASSIGNMENTS_CLOSED/002-assignments-grayscale.png",
+    "NFR_007_ASSIGNMENTS_CLOSED/003-step.png",
+    "NFR_007_ASSIGNMENTS_CLOSED/004-final.png"
+  ],
+  "evidence": [
+    "NFR_007_ASSIGNMENTS_CLOSED/text-status-badges.json",
+    "NFR_007_ASSIGNMENTS_CLOSED/browser-network-and-loading.json",
+    "NFR_007_ASSIGNMENTS_CLOSED/api-responses.json"
+  ],
+  "actualData": {
+    "items": [
+      {
+        "message": "Tạo bài tập thành công.",
+        "id": 1274,
+        "moduleId": 1315,
+        "title": "SEL1795187993418d6c54e-WRITING-594a0ca5ca",
+        "skill": "WRITING",
+        "instructions": "SRS WRITING: describe daily practice in English.",
+        "questions": [],
+        "classId": 393,
+        "owner": "teacher",
+        "maxSubmissions": 2
+      }
+    ]
+  },
+  "status": "PASSED",
+  "durationMs": 9097,
+  "finishedAt": "2026-11-20T15:27:15.373Z"
+}

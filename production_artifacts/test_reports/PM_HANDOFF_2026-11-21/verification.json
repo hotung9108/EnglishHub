@@ -1,0 +1,18 @@
+{
+  "utf8": true,
+  "noReplacementCharacter": true,
+  "uniqueCases": 17,
+  "counts": {
+    "PASSED": 7,
+    "FAILED": 10
+  },
+  "catalogCases": 361,
+  "manualNotRun": 16,
+  "allDecisionReferencesResolve": true,
+  "cleanupStates": {
+    "DELETED": 77,
+    "ARCHIVED": 3
+  },
+  "cleanupErrors": 0,
+  "internalPassed": 41
+}

@@ -1,0 +1,32 @@
+{
+  "id": "required-labels",
+  "caseIds": [
+    "NFR_001"
+  ],
+  "startedAt": "2026-11-16T13:20:49.732Z",
+  "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\required-labels",
+  "steps": [],
+  "status": "OBSERVED",
+  "actual": [
+    {
+      "ariaRequired": null,
+      "label": "Email",
+      "required": true,
+      "type": "email"
+    },
+    {
+      "ariaRequired": null,
+      "label": "Mật khẩu",
+      "required": true,
+      "type": "password"
+    },
+    {
+      "ariaRequired": null,
+      "label": "Ghi nhớ đăng nhập",
+      "required": false,
+      "type": "checkbox"
+    }
+  ],
+  "events": [],
+  "finishedAt": "2026-11-16T13:20:49.980Z"
+}

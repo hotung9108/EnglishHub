@@ -1,0 +1,7 @@
+M	backend/src/main/java/com/english_hub/core/modules/classroom/infrastructure/adapter/ClassJpaAdapter.java
+A	backend/src/test/java/com/english_hub/core/modules/classroom/ClassTestMessages.java
+M	backend/src/test/java/com/english_hub/core/modules/classroom/application/service/ClassServiceTest.java
+A	backend/src/test/java/com/english_hub/core/modules/classroom/infrastructure/adapter/ClassJpaAdapterTest.java
+M	backend/src/test/java/com/english_hub/core/modules/classroom/integration/ClassApiIntegrationTest.java
+M	docs/api/EnglishHub_API_docs_eng.md
+M	docs/api/api_overview_v3.md

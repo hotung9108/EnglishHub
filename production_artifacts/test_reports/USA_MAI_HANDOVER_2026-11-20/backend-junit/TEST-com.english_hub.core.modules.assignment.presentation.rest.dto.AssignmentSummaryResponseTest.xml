@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.assignment.presentation.rest.dto.AssignmentSummaryResponseTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-20T15:23:27.909Z" hostname="TUS" time="0.046">
+  <properties/>
+  <testcase name="mapsAllSkillsAndLegacyFields()" classname="com.english_hub.core.modules.assignment.presentation.rest.dto.AssignmentSummaryResponseTest" time="0.001"/>
+  <testcase name="normalizesNullSkillsToEmptyArray()" classname="com.english_hub.core.modules.assignment.presentation.rest.dto.AssignmentSummaryResponseTest" time="0.02"/>
+  <testcase name="copiesSkillsToKeepResponseStable()" classname="com.english_hub.core.modules.assignment.presentation.rest.dto.AssignmentSummaryResponseTest" time="0.001"/>
+  <testcase name="serializesSkillsAsExactEnumNames()" classname="com.english_hub.core.modules.assignment.presentation.rest.dto.AssignmentSummaryResponseTest" time="0.008"/>
+  <testcase name="mapsEmptySkillsAsEmptyArray()" classname="com.english_hub.core.modules.assignment.presentation.rest.dto.AssignmentSummaryResponseTest" time="0.009"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

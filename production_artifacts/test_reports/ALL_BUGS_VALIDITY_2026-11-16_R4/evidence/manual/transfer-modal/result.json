@@ -1,0 +1,154 @@
+{
+  "id": "transfer-modal",
+  "bugs": [
+    "BUG-13"
+  ],
+  "startedAt": "2026-11-16T13:17:44.893Z",
+  "steps": [
+    "Admin mở lớp nguồn fixture và chọn Chuyển lớp trên đúng hàng học viên fixture.",
+    "Quan sát thông tin lớp nguồn/đích, ô tìm kiếm và xác nhận; không chuyển vào lớp có dữ liệu thật."
+  ],
+  "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-manual\\transfer-modal",
+  "status": "OBSERVED",
+  "url": "https://staging.hotung9108.me/admin/classes/150",
+  "actual": {
+    "classId": 150,
+    "targetClassId": 151,
+    "studentId": 1171,
+    "text": "Admin\nQuản lý lớp học\nSEL17948349003523fbb03-Main-8d80cf\nENG-150\nACTIVE\nSEL17948349003523fbb03-Main-8d80cf\nGIÁO VIÊN PHỤ TRÁCH\nSelenium teacher daecdaibfj\nLịch học tiêu chuẩn\nSĨ SỐ HIỆN TẠI\n2/25\n8% lấp đầy\n(23 chỗ trống)\nBÀI TẬP ĐÃ GIAO\n7\n5 đang mở\nDanh sách học viên\n2\nBài tập & Điểm số\n7\nCài đặt lớp học\nDanh Sách Học Viên Đang Theo Học\nChọn học viên có sẵn\nThêm mới\nMÃ HV HỌ VÀ TÊN THAO TÁC\nHV-1171\nSH\nSelenium student hfgacecach\nHồ sơ\nChuyển lớp\nHV-1173\nOA\nSelenium other ahgaededib\nHồ sơ\nChuyển lớp\nHiển thị 1 - 2 trên tổng số 2 học viên\nSố dòng:\n5\n10\n20\n1\nĐiều chuyển học viên sang lớp khác\nSelenium student hfgacecach (HV-1171)\nLớp hiện tạiSEL17948349003523fbb03-Main-8d80cf\nSẽ rời khỏi lớp này\nChọn lớp học chuyển đến\nSEL17948349003523fbb03-LockedClass\nID: #152\nACTIVE\nSEL17948349003523fbb03-Foreign-7d041e\nID: #151\nACTIVE\nLớp học Claude Code\nID: #3\nACTIVE\nIELTS Foundation – Lớp kiểm thử 01\nID: #2\nACTIVE\nLớp TS276\nID: #1\nACTIVE\nHủy\nXác nhận chuyển lớp",
+    "actions": [
+      {
+        "href": "/admin/dashboard",
+        "text": "Admin",
+        "title": ""
+      },
+      {
+        "href": "/admin/classes",
+        "text": "Quản lý lớp học",
+        "title": ""
+      },
+      {
+        "href": null,
+        "text": "Danh sách học viên\n2",
+        "title": ""
+      },
+      {
+        "href": null,
+        "text": "Bài tập & Điểm số\n7",
+        "title": ""
+      },
+      {
+        "href": null,
+        "text": "Cài đặt lớp học",
+        "title": ""
+      },
+      {
+        "href": null,
+        "text": "Chọn học viên có sẵn",
+        "title": ""
+      },
+      {
+        "href": null,
+        "text": "Thêm mới",
+        "title": "Thêm học viên mới"
+      },
+      {
+        "href": null,
+        "text": "Hồ sơ",
+        "title": ""
+      },
+      {
+        "href": null,
+        "text": "Chuyển lớp",
+        "title": "Điều chuyển học viên sang lớp khác"
+      },
+      {
+        "href": null,
+        "text": "",
+        "title": "Xóa khỏi lớp"
+      },
+      {
+        "href": null,
+        "text": "Hồ sơ",
+        "title": ""
+      },
+      {
+        "href": null,
+        "text": "Chuyển lớp",
+        "title": "Điều chuyển học viên sang lớp khác"
+      },
+      {
+        "href": null,
+        "text": "",
+        "title": "Xóa khỏi lớp"
+      },
+      {
+        "href": null,
+        "text": "",
+        "title": "Trang đầu"
+      },
+      {
+        "href": null,
+        "text": "",
+        "title": "Trang trước"
+      },
+      {
+        "href": null,
+        "text": "1",
+        "title": ""
+      },
+      {
+        "href": null,
+        "text": "",
+        "title": "Trang sau"
+      },
+      {
+        "href": null,
+        "text": "",
+        "title": "Trang cuối"
+      },
+      {
+        "href": null,
+        "text": "",
+        "title": ""
+      },
+      {
+        "href": null,
+        "text": "SEL17948349003523fbb03-LockedClass\nID: #152\nACTIVE",
+        "title": ""
+      },
+      {
+        "href": null,
+        "text": "SEL17948349003523fbb03-Foreign-7d041e\nID: #151\nACTIVE",
+        "title": ""
+      },
+      {
+        "href": null,
+        "text": "Lớp học Claude Code\nID: #3\nACTIVE",
+        "title": ""
+      },
+      {
+        "href": null,
+        "text": "IELTS Foundation – Lớp kiểm thử 01\nID: #2\nACTIVE",
+        "title": ""
+      },
+      {
+        "href": null,
+        "text": "Lớp TS276\nID: #1\nACTIVE",
+        "title": ""
+      },
+      {
+        "href": null,
+        "text": "Hủy",
+        "title": ""
+      },
+      {
+        "href": null,
+        "text": "Xác nhận chuyển lớp",
+        "title": ""
+      }
+    ]
+  },
+  "conclusion": "Đã mở được modal Chuyển lớp trên staging; mô tả không có luồng chuyển lớp trong khảo sát source local không phản ánh đầy đủ bản deploy. Chưa kiểm sức chứa150 hoặc xác nhận chuyển.",
+  "apiEvents": []
+}

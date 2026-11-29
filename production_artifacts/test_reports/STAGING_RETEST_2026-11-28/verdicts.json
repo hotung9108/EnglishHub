@@ -1,0 +1,187 @@
+[
+  {
+    "task": "FE-94",
+    "status": "PASSED",
+    "actual": "Toolbar đậm/nghiêng, preview và đếm từ hoạt động; tệp nộp giữ nguyên nội dung, trang Giáo viên render đúng Daily/English.",
+    "evidence": [
+      "runtime-stable449/writing-teacher-render-and-wordcount-teacher.png",
+      "runtime-stable449/summary.json"
+    ],
+    "note": "Đạt chức năng đã kiểm; không dùng kết quả này để tự chứng nhận coverage/Doctor."
+  },
+  {
+    "task": "FE-101",
+    "status": "FAILED",
+    "actual": "Modal đã giải thích bảo lưu. Nhưng bài đã chấm 7/10 bị mất khỏi scoreTimeline/skillAverages sau xóa mềm; Admin vẫn đọc điểm cũ, Giáo viên/Học viên đọc bản chấm bị 404.",
+    "evidence": [
+      "runtime-core449/report-before-after-soft-delete-control-report-before-after.json",
+      "runtime-core449/delete-warning-and-history-rbac-delete-comparison.json",
+      "runtime-core449/delete-warning-and-history-rbac-warning.png"
+    ],
+    "note": "Lỗi bảo lưu báo cáo #351 vẫn còn trên lượt sau promote #449. Không kết luận DB đã xóa điểm."
+  },
+  {
+    "task": "FE-83",
+    "status": "PASSED",
+    "actual": "Tải được XLSX thật, chữ ký ZIP hợp lệ; mở bằng openpyxl và đối chiếu có đủ học viên đã nộp/chưa nộp cùng dữ liệu fixture.",
+    "evidence": [
+      "runtime-stable449/xlsx-download-and-data.png",
+      "xlsx-verified.json",
+      "runtime-stable449/summary.json"
+    ],
+    "note": "Không còn chênh CSV/XLSX của ngày 24/11. Đã đọc lại dữ liệu workbook, không chỉ kiểm phần mở rộng."
+  },
+  {
+    "task": "FE-106",
+    "status": "BLOCKED",
+    "actual": "7 KPI hiện đủ, 5 KPI chính khớp overview; báo cáo không còn tràn ở CSS viewport 1440/768/414/390. Khoảng ngày trống có giải thích/gợi ý. Chưa phủ hết 5 nhóm yêu cầu PM.",
+    "evidence": [
+      "runtime-core449/summary.json",
+      "runtime-extra/empty-date-range-and-distribution.png",
+      "runtime-pm-menu/pm-identity-and-classcode-readback-pm-readback.json"
+    ],
+    "note": "Chưa đủ nghiệm thu toàn module: chưa kiểm StudentPicker >100/debounce và hết các nhánh điểm/sổ điểm/mã học viên. Mã lớp đang vướng BE-93/FE-110, không quy mọi thiếu sót cho PR412."
+  },
+  {
+    "task": "FE-107",
+    "status": "PASSED",
+    "actual": "Email trống submit đã hiện lỗi chữ đỏ ngay; cả Học viên và Giáo viên thật sự chưa có lớp đều có hướng dẫn liên hệ. Nhãn tiêu đề/module, lỗi tên lớp, ghi chú thiếu dữ liệu và chặn mật khẩu trùng đã kiểm.",
+    "evidence": [
+      "runtime-core449/email-empty-submit-vs-blur-native-vs-inline.json",
+      "runtime-stable449/empty-classes-both-roles-both-roles.json",
+      "runtime-core/assignment-title-module-labels-linked-labels.json"
+    ],
+    "note": "Backend đổi mật khẩu được kiểm riêng trên đủ 3 vai trò ở BE-91."
+  },
+  {
+    "task": "FE-108",
+    "status": "PASSED",
+    "actual": "Module tạo lỗi có kiểm soát không phát hành bài; lọc Mở/Đóng/Nháp đúng. AI thật Writing/Speaking hoàn tất và dữ liệu trình duyệt cập nhật trước F5; Speaking hiện transcript.",
+    "evidence": [
+      "runtime-extra/create-module-failure-blocks-publish.png",
+      "runtime-final/assignment-status-filters-filter-options.json",
+      "runtime-ai-student-retry/ai-live-correct-student-route-writing-speaking-ai-comparison.json",
+      "runtime-ai-final/ai-teacher-original-issue379-teacher-ai-comparison.json"
+    ],
+    "note": "Giáo viên Writing 3.5, Speaking 7.9; điểm Speaking đọc từ chữ trên giao diện, không dùng selector metric-card của Writing. Chưa chạy lại nhánh Backend FAILED sau bản sửa."
+  },
+  {
+    "task": "FE-102",
+    "status": "FAILED",
+    "actual": "Text 19 bị chặn, 20/21 được nộp; TXT rỗng/19 bị chặn, 20/21 nộp và đọc lại đúng. Nhưng PDF/DOCX >1KB chứa 0/19/20 từ vẫn được nộp; 21 từ cũng được nhận.",
+    "evidence": [
+      "runtime-final/pdf-19-word-content-binary-content.json",
+      "runtime-final/docx-19-word-content-binary-content.json",
+      "runtime-final/pdf-0-word-content.png",
+      "runtime-final/docx-0-word-content.png",
+      "fixtures/19-words.pdf",
+      "fixtures/19-words.docx"
+    ],
+    "note": "Đối chiếu DEC-WRITING-DOCUMENT-WORDS và chốt người dùng 20/11: phải trích nội dung, không thay bằng kiểm >1KB. Chưa tìm thấy chốt mới bỏ yêu cầu này."
+  },
+  {
+    "task": "FE-97",
+    "status": "FAILED",
+    "actual": "Reading nộp xong giữ parent IN_PROGRESS và về Overview. Chọn tiếp Writing, nhập bài đủ từ rồi bấm Nộp: báo Không tìm thấy phiên làm bài hợp lệ; không có POST upload/submit Writing.",
+    "evidence": [
+      "runtime-promote449/multimodule-ui-submit-and-finalize-module-click-WRITING.json",
+      "runtime-promote449/multimodule-ui-submit-and-finalize-module-click-WRITING.png",
+      "runtime-multi-diagnostic/multimodule-ui-submit-and-finalize-module-click-WRITING.json"
+    ],
+    "note": "Lỗi thực tế khác timeout/hộp thoại của test. Chưa nghiệm thu được nộp toàn bài qua UI; không lấy phép thử API ngày 27/11 để gọi UI PASS."
+  },
+  {
+    "task": "FE-103",
+    "status": "PASSED",
+    "actual": "Gõ Option A = apple trên trình soạn thảo, lưu rồi đọc API vẫn đủ ký tự; đối chiếu AI cập nhật qua cùng lượt kiểm FE-108.",
+    "evidence": [
+      "runtime-stable449/reading-option-a-real-editor-mcq-input-observations.json",
+      "runtime-stable449/reading-option-a-real-editor-assignment-readback.json",
+      "runtime-ai-final/ai-teacher-original-issue379-teacher-ai-comparison.json"
+    ],
+    "note": "Không dùng tạo câu hỏi trực tiếp bằng API làm bằng chứng cho lỗi gõ Option A."
+  },
+  {
+    "task": "FE-109",
+    "status": "FAILED",
+    "actual": "Các trang và màn làm bài không tràn ngoài viewport; đã thao tác nộp 4 kỹ năng trên giả lập mobile. Nhưng nhiều nút toolbar Writing 30x30px, nút hành động khác cao 34/36px, dưới mức >=44x44 trên thẻ.",
+    "evidence": [
+      "runtime-mobile-multi/mobile-exam-WRITING-exam-layouts.json",
+      "runtime-pm-menu/mobile-menu-and-touch-targets-menu-and-targets.json",
+      "runtime-module-confirm/mobile-exam-READING.png",
+      "runtime-submission-final/mobile-exam-SPEAKING.png"
+    ],
+    "note": "Đây là CSS viewport 375/390/412/768, không phải thử điện thoại thật. Chưa kiểm bàn phím ảo/safe-area trên thiết bị thật; không dùng 0 tràn ngang để PASS mọi AC."
+  },
+  {
+    "task": "OPS-49",
+    "status": "BLOCKED",
+    "actual": "CI Frontend đã có các lượt success; SHA 639f942 có 2 lần success trên Staging tại thời điểm đọc. Chưa đủ 5 lần trigger liên tiếp của cùng candidate và chưa có bằng chứng lặp test 10/10.",
+    "evidence": [
+      "ci-runs-latest.json"
+    ],
+    "note": "Không gọi một lần success là chứng nhận hết flaky test. Chưa tự trigger pipeline hoặc thay hạ tầng."
+  },
+  {
+    "task": "BE-91",
+    "status": "PASSED",
+    "actual": "Cả Admin/Giáo viên/Học viên: mật khẩu trùng trả 400, đổi khác hợp lệ trả 200, mật khẩu cũ đăng nhập 401. Module maxScore 0/100.01/1000 bị 400, 0.01/100 hợp lệ; điểm câu hỏi 0 hợp lệ và >100 bị 400.",
+    "evidence": [
+      "runtime-stable449/summary.json"
+    ],
+    "note": "Đã kiểm tạo/sửa module và sửa điểm câu hỏi; không tự chứng nhận toàn bộ coverage/Doctor từ runtime."
+  },
+  {
+    "task": "OPS-48",
+    "status": "FAILED",
+    "actual": "Release v1.0.0 mới là Draft, published_at=null, chưa có assets. Chưa có release chính thức như thẻ yêu cầu.",
+    "evidence": [
+      "releases.json"
+    ],
+    "note": "Không tự publish release hoặc chạy production. Chưa nghiệm thu image 3 dịch vụ và fresh compose/seed 4 kỹ năng."
+  },
+  {
+    "task": "BE-92",
+    "status": "BLOCKED",
+    "actual": "PR442 có script dry-run mặc định và token xác nhận xóa theo tên DB; giữ flyway_schema_history, dự kiến 16 bảng/14 sequence. Chưa chạy script trên sandbox/môi trường đích để chứng nhận FK, sequence và dữ liệu sạch.",
+    "evidence": [
+      "source/clean-old-seed-data.sql",
+      "promote449-sources.json",
+      "runtime-promote449/seed-cleanup-runtime-inventory-seed-inventory.json"
+    ],
+    "note": "Docker daemon local chưa hoạt động. Không thực hiện lệnh xóa toàn bộ DB Staging đang có dữ liệu."
+  },
+  {
+    "task": "BE-93/FE-110",
+    "status": "FAILED",
+    "actual": "Tạo 2 lớp để trống mã và 1 lớp mã tùy chỉnh, đọc lại cả 3: API không trả trường code. AC tự sinh/lưu mã chưa đạt dù PR446 đã thêm Frontend.",
+    "evidence": [
+      "runtime-promote449/class-code-auto-custom-readback-codes.json",
+      "runtime-promote449/class-code-auto-custom-readback.png",
+      "promote449-sources.json"
+    ],
+    "note": "Không dùng mã fallback ENG-{id} trên giao diện làm bằng chứng Backend đã lưu mã. Chưa đóng #441."
+  },
+  {
+    "task": "FE-111",
+    "status": "PASSED",
+    "actual": "Tài khoản Học viên và Giáo viên khóa hiện cùng nhãn Bị khóa trên Accounts, trang chi tiết và danh sách đã tìm đúng fixture.",
+    "evidence": [
+      "runtime-normalized-badges/locked-badge-across-accounts-and-profiles-badge-pages.json",
+      "runtime-normalized-badges/locked-badge-across-accounts-and-profiles-detail-students.png",
+      "runtime-normalized-badges/locked-badge-across-accounts-and-profiles-list-teachers.png"
+    ],
+    "note": "Đã chạy trên bản sau promote #449, không dùng kết quả của bản cũ."
+  },
+  {
+    "task": "FE-112",
+    "status": "FAILED",
+    "actual": "Cả 4 kỹ năng phía Học viên hiển thị 5.0/10.0 kèm raw 10/20 đúng. Studio chấm của Giáo viên vẫn không có điểm quy đổi 5.0/10, nên chưa đạt toàn phạm vi hai vai trò.",
+    "evidence": [
+      "runtime-normalized-badges/normalized-score-READING-normalized.json",
+      "runtime-normalized-badges/normalized-score-READING-teacher.png",
+      "runtime-normalized-badges/normalized-score-WRITING-student.png"
+    ],
+    "note": "PR445 chỉ sửa StudentSubmissionResult. Không đánh lỗi vì giữ điểm thô; thiếu là điểm chuẩn thang 10 bên Giáo viên theo phạm vi thẻ."
+  }
+]

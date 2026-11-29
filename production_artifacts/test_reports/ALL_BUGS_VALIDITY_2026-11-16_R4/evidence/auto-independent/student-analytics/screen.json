@@ -1,0 +1,58 @@
+{
+  "controls": [
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Thử lại",
+      "title": ""
+    }
+  ],
+  "fields": [],
+  "network": [
+    {
+      "at": "2026-11-16T13:20:33.988Z",
+      "durationMs": 117,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel179483509561254d3c6-empty-56ba41944b@example.invalid",
+        "fullName": "Selenium empty fgbaebjeeb",
+        "id": 1261,
+        "role": "STUDENT",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:20:34.366Z",
+      "durationMs": 67,
+      "method": "GET",
+      "path": "/api/v1/reports/students/1261/progress",
+      "query": "",
+      "response": {
+        "error": "Bạn không có quyền thực hiện thao tác này."
+      },
+      "status": 403
+    },
+    {
+      "at": "2026-11-16T13:20:34.508Z",
+      "durationMs": 209,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    }
+  ],
+  "text": "EnglishHub\nHọc viên\nTỔNG QUAN\nTổng quan\nHỌC TẬP\nLớp học của tôi\nDanh sách bài tập\nKẾT QUẢ & TIẾN ĐỘ\nTrạng thái & Bảng điểm\nXem bài chữa & Feedback\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSF\nSelenium empty fgbaebjeeb\nHọc viên\nPhân tích tiến độ học tập\nBạn không có quyền thực hiện thao tác này.\nThử lại\nĐiểm trung bình tích lũy\n—\nSố bài tập đã chấm\n0\nĐiểm trung bình theo kỹ năng\nListening (Nghe)\nĐiểm trung bình\nChưa có điểm\nReading (Đọc)\nĐiểm trung bình\nChưa có điểm\nWriting (Viết)\nĐiểm trung bình\nChưa có điểm\nSpeaking (Nói)\nĐiểm trung bình\nChưa có điểm\nLịch sử điểm số theo bài tập\nChưa có bài tập nào được chấm điểm.",
+  "url": "https://staging.hotung9108.me/student/analytics"
+}

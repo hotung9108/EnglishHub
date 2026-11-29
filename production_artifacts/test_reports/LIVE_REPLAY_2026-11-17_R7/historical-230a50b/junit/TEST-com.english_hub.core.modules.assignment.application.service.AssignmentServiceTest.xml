@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" tests="26" skipped="0" failures="0" errors="0" timestamp="2026-11-17T07:19:41.886Z" hostname="TUS" time="1.769">
+  <properties/>
+  <testcase name="studentCanListAssignmentsForAClassTheyAttend()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="1.435"/>
+  <testcase name="rejectsInvalidAssignmentWindowAndSubmissionLimit()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.137"/>
+  <testcase name="teacherCanPublishThenCloseAssignment()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.015"/>
+  <testcase name="teacherCanUpdateAssignmentOwnedByTheirClass()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.017"/>
+  <testcase name="teacherCannotCreateAssignmentForUnassignedClass()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.004"/>
+  <testcase name="studentCannotCreateAssignment()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.004"/>
+  <testcase name="teacherCannotUpdateAssignmentOwnedByAnotherTeacher()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.004"/>
+  <testcase name="adminCannotReadAssignmentDetail()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.006"/>
+  <testcase name="teacherSoftDeletesAssignmentOwnedByTheirClass()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.008"/>
+  <testcase name="teacherCannotListAnotherTeachersClass()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="studentCannotDeleteAssignment()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.004"/>
+  <testcase name="teacherCanReadAssignmentDetailWithModuleSummaries()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.023"/>
+  <testcase name="studentCannotUpdateAssignment()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.004"/>
+  <testcase name="rejectsUnknownAssignmentStatusFilter()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="studentCannotListAClassTheyDoNotAttend()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="adminCannotCreateAssignment()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.005"/>
+  <testcase name="adminCannotChangeAssignmentStatus()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.004"/>
+  <testcase name="teacherCreatesDraftAssignmentForOwnedClass()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.011"/>
+  <testcase name="studentCannotChangeAssignmentStatus()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.006"/>
+  <testcase name="adminIsForbiddenFromListingClassAssignments()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.006"/>
+  <testcase name="teacherCannotMoveAssignmentBackwards()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.004"/>
+  <testcase name="adminCannotDeleteAssignment()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="teacherCanListAssignmentsForOwnedClassWithStatusFilter()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="closedAssignmentCannotBeUpdated()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.004"/>
+  <testcase name="invalidStatusReturnsTheContractMessage()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.004"/>
+  <testcase name="studentCanReadAssignmentDetailWhenTheyAreAClassMember()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.006"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\nguye\.gradle\caches\modules-2\files-2.1\net.bytebuddy\byte-buddy-agent\1.18.11\82212e5b3633e7a65fca8bec525762cfb6c9bae4\byte-buddy-agent-1.18.11.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>

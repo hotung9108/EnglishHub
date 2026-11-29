@@ -1,0 +1,446 @@
+[
+  {
+    "scrollWidth": 360,
+    "targets": [
+      {
+        "height": 36,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Tổng quan bài thi",
+        "width": 139.203125
+      },
+      {
+        "height": 30,
+        "label": "In đậm (Ctrl+B)",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "In nghiêng (Ctrl+I)",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Gạch chân (Ctrl+U)",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Danh sách dấu đầu dòng",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Danh sách số",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Căn trái",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Căn giữa",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Hoàn tác (Ctrl+Z)",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Làm lại (Ctrl+Y)",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 23,
+        "label": "Chế độ soạn thảo",
+        "tag": "BUTTON",
+        "text": "Soạn thảo",
+        "width": 78.34375
+      },
+      {
+        "height": 23,
+        "label": "Chế độ xem trước định dạng",
+        "tag": "BUTTON",
+        "text": "Xem trước",
+        "width": 79.03125
+      },
+      {
+        "height": 16.796875,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Xóa bài viết & Làm lại từ đầu",
+        "width": 157.65625
+      },
+      {
+        "height": 40,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Nộp bài (Submit)",
+        "width": 238
+      },
+      {
+        "height": 40,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Lưu bản nháp",
+        "width": 238
+      }
+    ],
+    "width": 375
+  },
+  {
+    "scrollWidth": 375,
+    "targets": [
+      {
+        "height": 36,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Tổng quan bài thi",
+        "width": 139.203125
+      },
+      {
+        "height": 30,
+        "label": "In đậm (Ctrl+B)",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "In nghiêng (Ctrl+I)",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Gạch chân (Ctrl+U)",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Danh sách dấu đầu dòng",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Danh sách số",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Căn trái",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Căn giữa",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Hoàn tác (Ctrl+Z)",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Làm lại (Ctrl+Y)",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 23,
+        "label": "Chế độ soạn thảo",
+        "tag": "BUTTON",
+        "text": "Soạn thảo",
+        "width": 78.34375
+      },
+      {
+        "height": 23,
+        "label": "Chế độ xem trước định dạng",
+        "tag": "BUTTON",
+        "text": "Xem trước",
+        "width": 79.03125
+      },
+      {
+        "height": 16.796875,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Xóa bài viết & Làm lại từ đầu",
+        "width": 157.65625
+      },
+      {
+        "height": 40,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Nộp bài (Submit)",
+        "width": 253
+      },
+      {
+        "height": 40,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Lưu bản nháp",
+        "width": 253
+      }
+    ],
+    "width": 390
+  },
+  {
+    "scrollWidth": 397,
+    "targets": [
+      {
+        "height": 36,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Tổng quan bài thi",
+        "width": 139.203125
+      },
+      {
+        "height": 30,
+        "label": "In đậm (Ctrl+B)",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "In nghiêng (Ctrl+I)",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Gạch chân (Ctrl+U)",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Danh sách dấu đầu dòng",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Danh sách số",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Căn trái",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Căn giữa",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Hoàn tác (Ctrl+Z)",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Làm lại (Ctrl+Y)",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 23,
+        "label": "Chế độ soạn thảo",
+        "tag": "BUTTON",
+        "text": "Soạn thảo",
+        "width": 78.34375
+      },
+      {
+        "height": 23,
+        "label": "Chế độ xem trước định dạng",
+        "tag": "BUTTON",
+        "text": "Xem trước",
+        "width": 79.03125
+      },
+      {
+        "height": 16.796875,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Xóa bài viết & Làm lại từ đầu",
+        "width": 157.65625
+      },
+      {
+        "height": 40,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Nộp bài (Submit)",
+        "width": 275
+      },
+      {
+        "height": 40,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Lưu bản nháp",
+        "width": 275
+      }
+    ],
+    "width": 412
+  },
+  {
+    "scrollWidth": 753,
+    "targets": [
+      {
+        "height": 36,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Tổng quan bài thi",
+        "width": 139.203125
+      },
+      {
+        "height": 30,
+        "label": "In đậm (Ctrl+B)",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "In nghiêng (Ctrl+I)",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Gạch chân (Ctrl+U)",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Danh sách dấu đầu dòng",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Danh sách số",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Căn trái",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Căn giữa",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Hoàn tác (Ctrl+Z)",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "label": "Làm lại (Ctrl+Y)",
+        "tag": "BUTTON",
+        "text": "",
+        "width": 30
+      },
+      {
+        "height": 23,
+        "label": "Chế độ soạn thảo",
+        "tag": "BUTTON",
+        "text": "Soạn thảo",
+        "width": 78.34375
+      },
+      {
+        "height": 23,
+        "label": "Chế độ xem trước định dạng",
+        "tag": "BUTTON",
+        "text": "Xem trước",
+        "width": 79.03125
+      },
+      {
+        "height": 16.796875,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Xóa bài viết & Làm lại từ đầu",
+        "width": 157.65625
+      },
+      {
+        "height": 40,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Nộp bài (Submit)",
+        "width": 631
+      },
+      {
+        "height": 40,
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Lưu bản nháp",
+        "width": 631
+      }
+    ],
+    "width": 768
+  }
+]

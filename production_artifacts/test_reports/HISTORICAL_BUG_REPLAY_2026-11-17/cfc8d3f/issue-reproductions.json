@@ -1,0 +1,29 @@
+[
+  {
+    "issue": 34,
+    "caseId": "665",
+    "label": "Update own fullName should not return500",
+    "eventIndex": 6,
+    "expectedSatisfied": true,
+    "replayStatus": "EXPECTATION_PASSED",
+    "actualHttpStatus": 200
+  },
+  {
+    "issue": 37,
+    "caseId": "672",
+    "label": "Change password with valid current password",
+    "eventIndex": 7,
+    "expectedSatisfied": true,
+    "replayStatus": "EXPECTATION_PASSED",
+    "actualHttpStatus": 200
+  },
+  {
+    "issue": 38,
+    "caseId": "688",
+    "label": "Admin update student profile",
+    "eventIndex": 8,
+    "expectedSatisfied": true,
+    "replayStatus": "EXPECTATION_PASSED",
+    "actualHttpStatus": 200
+  }
+]

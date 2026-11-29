@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.question.presentation.rest.dto.QuestionResponseTest" tests="24" skipped="0" failures="0" errors="0" timestamp="2026-11-20T15:28:32.125Z" hostname="TUS" time="0.103">
+  <properties/>
+  <testcase name="omitsOptionsForShortAnswerForBothRoles()" classname="com.english_hub.core.modules.question.presentation.rest.dto.QuestionResponseTest" time="0.004"/>
+  <testcase name="preservesDynamicOptionCounts()" classname="com.english_hub.core.modules.question.presentation.rest.dto.QuestionResponseTest" time="0.001"/>
+  <testcase name="&quot;null options&quot;" classname="com.english_hub.core.modules.question.presentation.rest.dto.QuestionResponseTest" time="0.004"/>
+  <testcase name="&quot;object options&quot;" classname="com.english_hub.core.modules.question.presentation.rest.dto.QuestionResponseTest" time="0.003"/>
+  <testcase name="&quot;string options&quot;" classname="com.english_hub.core.modules.question.presentation.rest.dto.QuestionResponseTest" time="0.003"/>
+  <testcase name="&quot;empty options&quot;" classname="com.english_hub.core.modules.question.presentation.rest.dto.QuestionResponseTest" time="0.004"/>
+  <testcase name="&quot;one option&quot;" classname="com.english_hub.core.modules.question.presentation.rest.dto.QuestionResponseTest" time="0.004"/>
+  <testcase name="&quot;non-map item&quot;" classname="com.english_hub.core.modules.question.presentation.rest.dto.QuestionResponseTest" time="0.002"/>
+  <testcase name="&quot;null item&quot;" classname="com.english_hub.core.modules.question.presentation.rest.dto.QuestionResponseTest" time="0.003"/>
+  <testcase name="&quot;missing id&quot;" classname="com.english_hub.core.modules.question.presentation.rest.dto.QuestionResponseTest" time="0.002"/>
+  <testcase name="&quot;null id&quot;" classname="com.english_hub.core.modules.question.presentation.rest.dto.QuestionResponseTest" time="0.003"/>
+  <testcase name="&quot;string id&quot;" classname="com.english_hub.core.modules.question.presentation.rest.dto.QuestionResponseTest" time="0.003"/>
+  <testcase name="&quot;missing content&quot;" classname="com.english_hub.core.modules.question.presentation.rest.dto.QuestionResponseTest" time="0.004"/>
+  <testcase name="&quot;null content&quot;" classname="com.english_hub.core.modules.question.presentation.rest.dto.QuestionResponseTest" time="0.002"/>
+  <testcase name="&quot;non-string content&quot;" classname="com.english_hub.core.modules.question.presentation.rest.dto.QuestionResponseTest" time="0.004"/>
+  <testcase name="&quot;empty content&quot;" classname="com.english_hub.core.modules.question.presentation.rest.dto.QuestionResponseTest" time="0.004"/>
+  <testcase name="&quot;blank content&quot;" classname="com.english_hub.core.modules.question.presentation.rest.dto.QuestionResponseTest" time="0.003"/>
+  <testcase name="&quot;duplicate id&quot;" classname="com.english_hub.core.modules.question.presentation.rest.dto.QuestionResponseTest" time="0.004"/>
+  <testcase name="&quot;same numeric id with different type&quot;" classname="com.english_hub.core.modules.question.presentation.rest.dto.QuestionResponseTest" time="0.003"/>
+  <testcase name="&quot;same numeric id with different scale&quot;" classname="com.english_hub.core.modules.question.presentation.rest.dto.QuestionResponseTest" time="0.004"/>
+  <testcase name="&quot;non-JSON numeric id&quot;" classname="com.english_hub.core.modules.question.presentation.rest.dto.QuestionResponseTest" time="0.007"/>
+  <testcase name="omitsOptionsWhenCorrectAnswerOrOptionsAreMissing()" classname="com.english_hub.core.modules.question.presentation.rest.dto.QuestionResponseTest" time="0.0"/>
+  <testcase name="preservesNumericIdsAndContentWithoutCoercionOrTrimming()" classname="com.english_hub.core.modules.question.presentation.rest.dto.QuestionResponseTest" time="0.001"/>
+  <testcase name="projectsCsvOptionsInSourceOrderForBothRolesWithoutChangingSource()" classname="com.english_hub.core.modules.question.presentation.rest.dto.QuestionResponseTest" time="0.012"/>
+  <system-out><![CDATA[2026-11-20T22:28:32.136+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=options_not_list
+2026-11-20T22:28:32.137+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=options_not_list
+2026-11-20T22:28:32.139+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=options_not_list
+2026-11-20T22:28:32.142+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=options_not_list
+2026-11-20T22:28:32.144+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=options_not_list
+2026-11-20T22:28:32.146+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=options_not_list
+2026-11-20T22:28:32.148+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=option_count_less_than_two
+2026-11-20T22:28:32.150+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=option_count_less_than_two
+2026-11-20T22:28:32.152+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=option_count_less_than_two
+2026-11-20T22:28:32.154+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=option_count_less_than_two
+2026-11-20T22:28:32.156+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=option_not_map
+2026-11-20T22:28:32.159+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=option_not_map
+2026-11-20T22:28:32.159+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=option_not_map
+2026-11-20T22:28:32.162+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=option_not_map
+2026-11-20T22:28:32.163+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=id_missing_or_not_number
+2026-11-20T22:28:32.165+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=id_missing_or_not_number
+2026-11-20T22:28:32.166+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=id_missing_or_not_number
+2026-11-20T22:28:32.168+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=id_missing_or_not_number
+2026-11-20T22:28:32.170+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=id_missing_or_not_number
+2026-11-20T22:28:32.174+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=id_missing_or_not_number
+2026-11-20T22:28:32.175+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=content_missing_or_blank_or_not_string
+2026-11-20T22:28:32.178+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=content_missing_or_blank_or_not_string
+2026-11-20T22:28:32.179+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=content_missing_or_blank_or_not_string
+2026-11-20T22:28:32.182+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=content_missing_or_blank_or_not_string
+2026-11-20T22:28:32.183+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=content_missing_or_blank_or_not_string
+2026-11-20T22:28:32.187+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=content_missing_or_blank_or_not_string
+2026-11-20T22:28:32.188+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=content_missing_or_blank_or_not_string
+2026-11-20T22:28:32.191+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=content_missing_or_blank_or_not_string
+2026-11-20T22:28:32.192+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=content_missing_or_blank_or_not_string
+2026-11-20T22:28:32.196+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=content_missing_or_blank_or_not_string
+2026-11-20T22:28:32.197+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=duplicate_id
+2026-11-20T22:28:32.199+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=duplicate_id
+2026-11-20T22:28:32.201+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=duplicate_id
+2026-11-20T22:28:32.202+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=duplicate_id
+2026-11-20T22:28:32.204+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=duplicate_id
+2026-11-20T22:28:32.207+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=duplicate_id
+2026-11-20T22:28:32.209+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=id_not_json_number
+2026-11-20T22:28:32.215+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=id_not_json_number
+2026-11-20T22:28:32.216+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=options_not_list
+2026-11-20T22:28:32.216+07:00  WARN 30016 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=81 optionsError=options_not_list
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

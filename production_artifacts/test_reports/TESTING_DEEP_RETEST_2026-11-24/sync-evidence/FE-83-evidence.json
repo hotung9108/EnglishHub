@@ -1,0 +1,36 @@
+{
+  "task": "FE-83",
+  "card": "https://trello.com/c/5lLwWPCV",
+  "pr": 418,
+  "sourceSHA": "454b635dd09e6024160080a4c1493d2291750598",
+  "baseUrl": "https://staging.hotung9108.me",
+  "businessStatus": "blocked",
+  "actual": "Nút xuất đã có, tải xong CSV 439 bytes trong 372ms, BOM efbbbf, đúng dữ liệu học viên đã nộp/chưa nộp và điểm fixture. Lỗi cũ không tải được tệp sau 60 giây không còn trong ca này.",
+  "conclusion": "Tệp thực tế vẫn là .csv trong khi thẻ ghi .xlsx và quy ước tên khác. Chưa tìm thấy chốt PM chấp nhận đổi định dạng. Nhờ thống nhất tiêu chí hoặc hoàn thiện XLSX; chưa đóng #154 vì tiêu chí retest còn đúng định dạng. Chuyển Ongoing, không ghi sai thành thiếu nút hay không tải được file.",
+  "note": "Trạng thái thô PASSED chỉ có thể xác nhận phép thu thập. businessStatus là kết luận nghiệp vụ sau đối chiếu PM; không cộng PASS thô để nghiệm thu toàn thẻ. Network body/page text không được đưa vào gói chia sẻ.",
+  "observations": [
+    {
+      "source": "test/selenium/reports/testing-deep-main-20261124/summary.json",
+      "sourceSha256": "e422c4e62817442fd1646410dde51aabbff5cf6d922f24ded23a7efdb6f2ef9a",
+      "runStartedAt": "2026-11-24T15:51:21.209Z",
+      "runFinishedAt": "2026-11-24T15:53:26.298Z",
+      "cleanupErrors": [],
+      "result": {
+        "id": "teacher-export-download",
+        "task": "FE-83",
+        "startedAt": "2026-11-24T15:52:06.577Z",
+        "status": "PASSED",
+        "observed": {
+          "file": "submissions-assignment-2004-2026-11-24.csv",
+          "ms": 372,
+          "bytes": 439,
+          "bom": "efbbbf",
+          "text": "﻿DANH SÁCH BÀI NỘP BÀI TẬP\r\nMã bài tập,2004\r\nTiêu đề bài tập,SEL179553548120922497d-READING-761781cf1b\r\nLớp học,SEL179553548120922497d-Main-a7a15f\r\nThời gian xuất,22:52:13 24/11/2026\r\n\r\nMã học viên,Họ và tên,Trạng thái nộp,Trạng thái chấm,Điểm số (/10)\r\nHV-6196,Selenium student debdfjefcd,Đã nộp bài,Đã chấm,10\r\nHV-6199,Selenium other djhdecafha,Chưa nộp bài,Chưa có bài,",
+          "underFiveSeconds": true,
+          "requestedXlsx": false
+        },
+        "url": "https://staging.hotung9108.me/teacher/assignments/2004"
+      }
+    }
+  ]
+}

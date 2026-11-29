@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.grading.application.service.GradingServiceTest" tests="43" skipped="0" failures="0" errors="0" timestamp="2026-11-22T10:51:37.318Z" hostname="TUS" time="0.553">
+  <properties/>
+  <testcase name="getAiSuggestion_readingSkill_throwsBadRequestWithoutReadingGradingOrCallingAi()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.452"/>
+  <testcase name="[1] role = TEACHER" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.002"/>
+  <testcase name="[2] role = STUDENT" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.001"/>
+  <testcase name="[1] role = TEACHER" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.002"/>
+  <testcase name="[2] role = STUDENT" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.001"/>
+  <testcase name="owningStudentReceivesOnlyAcceptedAnnotationsFromBothSourcesInRepositoryOrder()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.003"/>
+  <testcase name="getAiSuggestion_pendingStatus_providesManualFallbackGuidance()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.004"/>
+  <testcase name="rejectsLegacyScoreAboveModuleMaxWithoutSavingSnapshotOrChangeLog()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.003"/>
+  <testcase name="getAiSuggestion_withoutCriteriaOverallScore_doesNotFallbackToFinalScore()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.0"/>
+  <testcase name="existingSnapshotTakesPrecedenceOverChangedModuleMaxScore()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.002"/>
+  <testcase name="nonPositiveExistingSnapshotDoesNotFallbackToModuleMaxScore()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.002"/>
+  <testcase name="updateFinalGrade_whenPessimisticLockTimesOut_returnsBadRequest()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.002"/>
+  <testcase name="numericallyEqualScoreDoesNotAppendChangeLog()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.003"/>
+  <testcase name="legacyNullSnapshotUsesModuleMaxScoreAndPersistsSnapshotWithTeacherGrade()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.002"/>
+  <testcase name="[1] previous = &quot;PENDING&quot;, current = &quot;ACCEPTED&quot;" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.002"/>
+  <testcase name="[2] previous = &quot;ACCEPTED&quot;, current = &quot;REJECTED&quot;" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.002"/>
+  <testcase name="requestAiAnalysis_releasesClaimWhenRequestTransactionRollsBack()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.006"/>
+  <testcase name="savesTeacherGradeAndAppendsChangeLogWhenScoreChanges()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.002"/>
+  <testcase name="teacherCreatedAnnotationIsAcceptedImmediately()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.001"/>
+  <testcase name="[1] status = PENDING" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.0"/>
+  <testcase name="[2] status = REJECTED" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.001"/>
+  <testcase name="[3] status = null" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.001"/>
+  <testcase name="forbidsTeacherWhoDoesNotOwnTheClassFromChangingScore()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.002"/>
+  <testcase name="rejectsAnnotationOutsideAnswerContent()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.003"/>
+  <testcase name="owningTeacherReceivesEveryAnnotationInRepositoryOrder()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.001"/>
+  <testcase name="rejectsLegacyFallbackWhenModuleMaxScoreIsNotPositive()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.002"/>
+  <testcase name="getAiSuggestion_writingSkill_returnsAggregatedSuggestion()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.01"/>
+  <testcase name="studentCannotReadAnotherStudentsGradingById()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.003"/>
+  <testcase name="getAiSuggestion_speakingSkill_returnsAggregatedSuggestion()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.002"/>
+  <testcase name="requestAiAnalysis_allowsRetryWhenStatusIsFailed()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.003"/>
+  <testcase name="getAiSuggestion_unsupportedSkill_throwsBadRequest()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.003"/>
+  <testcase name="nonOwnerTeacherCannotReadGradingById()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.002"/>
+  <testcase name="getAiSuggestion_nonOwnerTeacher_throwsForbidden()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.001"/>
+  <testcase name="rejectsLegacyNegativeScoreWithoutSavingSnapshotOrChangeLog()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.003"/>
+  <testcase name="rejectsNegativeFinalScore()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.002"/>
+  <testcase name="feedbackOnlyChangeDoesNotAppendChangeLog()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.001"/>
+  <testcase name="requestAiAnalysis_whenAlreadyInFlight_rejectsDuplicateTrigger()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.002"/>
+  <testcase name="rejectsFinalScoreAboveMaxScoreSnapshot()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.002"/>
+  <testcase name="requestAiAnalysis_whenExecutorRejects_marksPendingFailedAndReleasesClaim()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.002"/>
+  <testcase name="adminCanReadAnyGradingById()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.001"/>
+  <testcase name="acceptsFinalScoreEqualToMaxScoreSnapshot()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.001"/>
+  <testcase name="getAiSuggestion_failedStatus_providesManualFallbackGuidancePerPPR6()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.002"/>
+  <testcase name="aiAnalysisStubLeavesExistingPendingGradingAndAnnotationsUntouched()" classname="com.english_hub.core.modules.grading.application.service.GradingServiceTest" time="0.001"/>
+  <system-out><![CDATA[2026-11-22T17:51:37.866+07:00  WARN 9596 --- [english_hub_backend_core] [    Test worker] c.e.c.m.g.a.service.GradingService       : AI analysis worker could not be scheduled for submission module 14: RejectedExecutionException
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

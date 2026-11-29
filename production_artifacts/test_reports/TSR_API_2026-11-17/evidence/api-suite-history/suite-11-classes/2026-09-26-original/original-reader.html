@@ -1,0 +1,5635 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Report gốc suite 11 — bản đọc đã che thông tin</title><style>body{font:16px/1.65 Segoe UI,Arial;max-width:1240px;margin:32px auto;padding:0 22px;color:#172b4d}a{color:#0758a6}table{width:100%;border-collapse:collapse}td,th{padding:10px;border:1px solid #d5dfe9;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#edf3fa}.note{padding:16px;background:#fff3d6}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f6f8;padding:14px}details{margin:14px 0}nav a{margin-right:18px}input{padding:10px;width:80%;margin:18px 0}code{overflow-wrap:anywhere}</style><body><h1>Report gốc suite 11 — bản đọc đã che thông tin</h1><p>Bản trích văn bản từ report gốc. Không chạy lại và không sửa kết quả. Bố cục/JavaScript gốc không được giữ trong bản đọc; bản nhị phân nguyên gốc lưu riêng, có SHA-256.</p><pre>Newman Summary Report
+Light
+Dark
+Summary
+Total Requests
+135
+Failed Tests
+11
+Skipped Tests
+0
+Newman Run Dashboard
+Saturday, 26 September 2026 21:40:41
+Total Iterations
+1
+Total Assertions
+68
+Total Failed Tests
+11
+Total Skipped Tests
+0
+File Information
+Collection:
+SUITE 11 - Classes API (60 case Qase) Copy 3
+Environment:
+EnglishHub - Local - Suite 11 Classes
+Collection Description
+Tên test bằng tiếng Việt. Tên kỹ thuật giữ tiếng Anh: teacherId, studentId, memberId, memberCount, /members. Chạy toàn bộ collection từ Setup.
+Timings and Data
+Total run duration:
+10.9s
+Total data received:
+35.98KB
+Average response time:
+52ms
+Summary Item
+Total
+Failed
+Requests
+135
+0
+Prerequest Scripts
+68
+0
+Test Scripts
+68
+0
+Assertions
+68
+11
+Skipped Tests
+0
+-
+Go To Top
+Expand All Failed Tests
+Showing 11 Failures
+Iteration 1 - AssertionError - 02 - UC13 - EAM-1278 | Học viên không phải thành viên xem chi tiết lớp
+Failed Test:
+HTTP 403
+Assertion Error Message
+expected response to have status code 403 but got 200
+Iteration 1 - AssertionError - 02 - UC14 - EAM-1284 | Từ chối name 151 ký tự
+Failed Test:
+HTTP 400
+Assertion Error Message
+expected response to have status code 400 but got 201
+Iteration 1 - AssertionError - 02 - UC14 - EAM-1286 | Từ chối tên lớp trùng (cần xác nhận rule)
+Failed Test:
+HTTP 400
+Assertion Error Message
+expected response to have status code 400 but got 201
+Iteration 1 - AssertionError - 02 - UC14 - EAM-1287 | Giáo viên không được tạo lớp
+Failed Test:
+HTTP 403
+Assertion Error Message
+expected response to have status code 403 but got 201
+Iteration 1 - AssertionError - 02 - UC14 - EAM-1288 | Học viên không được tạo lớp
+Failed Test:
+HTTP 403
+Assertion Error Message
+expected response to have status code 403 but got 201
+Iteration 1 - AssertionError - 02 - UC15 - EAM-1297 | Giáo viên không được update lớp
+Failed Test:
+HTTP 403
+Assertion Error Message
+expected response to have status code 403 but got 200
+Iteration 1 - AssertionError - 02 - UC16 - EAM-1303 | Giáo viên không được xóa lớp
+Failed Test:
+HTTP 403
+Assertion Error Message
+expected response to have status code 403 but got 409
+Iteration 1 - AssertionError - 02 - UC17 - EAM-1306 | Học viên không phải thành viên xem thành viên lớp
+Failed Test:
+HTTP 403
+Assertion Error Message
+expected response to have status code 403 but got 200
+Iteration 1 - AssertionError - 02 - UC18 - EAM-1313 | Giáo viên không được thêm thành viên
+Failed Test:
+HTTP 403
+Assertion Error Message
+expected response to have status code 403 but got 201
+Iteration 1 - AssertionError - 02 - UC19 - EAM-1316 | Xóa thành viên thuộc lớp khác
+Failed Test:
+HTTP 404
+Assertion Error Message
+expected response to have status code 404 but got 200
+Iteration 1 - AssertionError - 02 - UC19 - EAM-1318 | Giáo viên không được xóa thành viên
+Failed Test:
+HTTP 403
+Assertion Error Message
+expected response to have status code 403 but got 200
+Go To Top
+There are no skipped tests
+Go To Top
+Show Failed Iterations
+Expand Folders
+Expand Requests
+1 Iteration available to view
+01 - Chuẩn bị dữ liệu - 8 Requests in the folder
+Iteration: 1 - Tạo classMainId
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes
+Response Information
+Response Code:
+201 - Created
+Mean time per request:
+48ms
+Mean size per request:
+46B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+75
+Request Body
+{&quot;name&quot;:&quot;classMainId-1790433630759&quot;,&quot;startDate&quot;:&quot;2026-09-15&quot;,&quot;teacherId&quot;:4}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:31 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Tạo lớp thành công.&quot;,&quot;id&quot;:7}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 201
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - Tạo classUnassignedId
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes
+Response Information
+Response Code:
+201 - Created
+Mean time per request:
+11ms
+Mean size per request:
+46B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+67
+Request Body
+{&quot;name&quot;:&quot;classUnassignedId-1790433630759&quot;,&quot;startDate&quot;:&quot;2026-09-15&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:31 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Tạo lớp thành công.&quot;,&quot;id&quot;:8}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 201
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - Tạo classUpdId
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes
+Response Information
+Response Code:
+201 - Created
+Mean time per request:
+18ms
+Mean size per request:
+46B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+74
+Request Body
+{&quot;name&quot;:&quot;classUpdId-1790433630759&quot;,&quot;startDate&quot;:&quot;2026-09-15&quot;,&quot;teacherId&quot;:4}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:31 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Tạo lớp thành công.&quot;,&quot;id&quot;:9}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 201
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - Tạo classBlockId
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes
+Response Information
+Response Code:
+201 - Created
+Mean time per request:
+14ms
+Mean size per request:
+47B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+76
+Request Body
+{&quot;name&quot;:&quot;classBlockId-1790433630759&quot;,&quot;startDate&quot;:&quot;2026-09-15&quot;,&quot;teacherId&quot;:4}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:31 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Tạo lớp thành công.&quot;,&quot;id&quot;:10}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 201
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - Tạo emptyClassId
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes
+Response Information
+Response Code:
+201 - Created
+Mean time per request:
+10ms
+Mean size per request:
+47B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+62
+Request Body
+{&quot;name&quot;:&quot;emptyClassId-1790433630759&quot;,&quot;startDate&quot;:&quot;2026-09-15&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:31 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Tạo lớp thành công.&quot;,&quot;id&quot;:11}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 201
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - Tạo classAddId
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes
+Response Information
+Response Code:
+201 - Created
+Mean time per request:
+11ms
+Mean size per request:
+47B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+74
+Request Body
+{&quot;name&quot;:&quot;classAddId-1790433630759&quot;,&quot;startDate&quot;:&quot;2026-09-15&quot;,&quot;teacherId&quot;:4}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:32 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Tạo lớp thành công.&quot;,&quot;id&quot;:12}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 201
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - Thêm member chính
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes/7/members
+Response Information
+Response Code:
+201 - Created
+Mean time per request:
+32ms
+Mean size per request:
+62B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+16
+Request Body
+{&quot;studentId&quot;:12}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:32 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Đã thêm học viên vào lớp.&quot;,&quot;memberId&quot;:93}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 201
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - Thêm member chặn xóa
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes/10/members
+Response Information
+Response Code:
+201 - Created
+Mean time per request:
+12ms
+Mean size per request:
+62B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+16
+Request Body
+{&quot;studentId&quot;:12}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:32 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Đã thêm học viên vào lớp.&quot;,&quot;memberId&quot;:94}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 201
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+02 - UC12 - 16 Requests in the folder
+Iteration: 1 - EAM-1264 | Admin xem danh sách có phân trang
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/classes?page=1&amp;limit=20
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+52ms
+Mean size per request:
+999B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:32 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;data&quot;:[{&quot;id&quot;:12,&quot;name&quot;:&quot;classAddId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:11,&quot;name&quot;:&quot;emptyClassId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:null},{&quot;id&quot;:10,&quot;name&quot;:&quot;classBlockId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:9,&quot;name&quot;:&quot;classUpdId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:8,&quot;name&quot;:&quot;classUnassignedId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:null},{&quot;id&quot;:7,&quot;name&quot;:&quot;classMainId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:6,&quot;name&quot;:&quot;Lớp Ôn Thi B2 - Tạm Huỷ&quot;,&quot;status&quot;:&quot;CANCELLED&quot;,&quot;teacherId&quot;:null},{&quot;id&quot;:5,&quot;name&quot;:&quot;TOEIC Pre-Intermediate A2&quot;,&quot;status&quot;:&quot;COMPLETED&quot;,&quot;teacherId&quot;:6},{&quot;id&quot;:4,&quot;name&quot;:&quot;Tiếng Anh Tổng Quát B1&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:3,&quot;name&quot;:&quot;IELTS Intensive 6.5+&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:9},{&quot;id&quot;:2,&quot;name&quot;:&quot;Tiếng Anh Giao Tiếp Cơ Bản A1&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:1,&quot;name&quot;:&quot;IELTS Foundation K1&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:9}],&quot;pagination&quot;:{&quot;page&quot;:1,&quot;limit&quot;:20,&quot;total&quot;:12}}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 200
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1265 | Giáo viên chỉ thấy lớp được phân công
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/classes?limit=100
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+19ms
+Mean size per request:
+1000B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:32 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;data&quot;:[{&quot;id&quot;:12,&quot;name&quot;:&quot;classAddId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:11,&quot;name&quot;:&quot;emptyClassId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:null},{&quot;id&quot;:10,&quot;name&quot;:&quot;classBlockId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:9,&quot;name&quot;:&quot;classUpdId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:8,&quot;name&quot;:&quot;classUnassignedId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:null},{&quot;id&quot;:7,&quot;name&quot;:&quot;classMainId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:6,&quot;name&quot;:&quot;Lớp Ôn Thi B2 - Tạm Huỷ&quot;,&quot;status&quot;:&quot;CANCELLED&quot;,&quot;teacherId&quot;:null},{&quot;id&quot;:5,&quot;name&quot;:&quot;TOEIC Pre-Intermediate A2&quot;,&quot;status&quot;:&quot;COMPLETED&quot;,&quot;teacherId&quot;:6},{&quot;id&quot;:4,&quot;name&quot;:&quot;Tiếng Anh Tổng Quát B1&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:3,&quot;name&quot;:&quot;IELTS Intensive 6.5+&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:9},{&quot;id&quot;:2,&quot;name&quot;:&quot;Tiếng Anh Giao Tiếp Cơ Bản A1&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:1,&quot;name&quot;:&quot;IELTS Foundation K1&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:9}],&quot;pagination&quot;:{&quot;page&quot;:1,&quot;limit&quot;:100,&quot;total&quot;:12}}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 200
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1266 | Học viên thành viên thấy lớp mình tham gia
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/classes?limit=100
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+11ms
+Mean size per request:
+1000B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:32 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;data&quot;:[{&quot;id&quot;:12,&quot;name&quot;:&quot;classAddId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:11,&quot;name&quot;:&quot;emptyClassId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:null},{&quot;id&quot;:10,&quot;name&quot;:&quot;classBlockId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:9,&quot;name&quot;:&quot;classUpdId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:8,&quot;name&quot;:&quot;classUnassignedId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:null},{&quot;id&quot;:7,&quot;name&quot;:&quot;classMainId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:6,&quot;name&quot;:&quot;Lớp Ôn Thi B2 - Tạm Huỷ&quot;,&quot;status&quot;:&quot;CANCELLED&quot;,&quot;teacherId&quot;:null},{&quot;id&quot;:5,&quot;name&quot;:&quot;TOEIC Pre-Intermediate A2&quot;,&quot;status&quot;:&quot;COMPLETED&quot;,&quot;teacherId&quot;:6},{&quot;id&quot;:4,&quot;name&quot;:&quot;Tiếng Anh Tổng Quát B1&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:3,&quot;name&quot;:&quot;IELTS Intensive 6.5+&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:9},{&quot;id&quot;:2,&quot;name&quot;:&quot;Tiếng Anh Giao Tiếp Cơ Bản A1&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:1,&quot;name&quot;:&quot;IELTS Foundation K1&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:9}],&quot;pagination&quot;:{&quot;page&quot;:1,&quot;limit&quot;:100,&quot;total&quot;:12}}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 200
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1267 | Học viên không phải thành viên không thấy lớp
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/classes?limit=100
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+11ms
+Mean size per request:
+1000B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:32 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;data&quot;:[{&quot;id&quot;:12,&quot;name&quot;:&quot;classAddId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:11,&quot;name&quot;:&quot;emptyClassId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:null},{&quot;id&quot;:10,&quot;name&quot;:&quot;classBlockId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:9,&quot;name&quot;:&quot;classUpdId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:8,&quot;name&quot;:&quot;classUnassignedId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:null},{&quot;id&quot;:7,&quot;name&quot;:&quot;classMainId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:6,&quot;name&quot;:&quot;Lớp Ôn Thi B2 - Tạm Huỷ&quot;,&quot;status&quot;:&quot;CANCELLED&quot;,&quot;teacherId&quot;:null},{&quot;id&quot;:5,&quot;name&quot;:&quot;TOEIC Pre-Intermediate A2&quot;,&quot;status&quot;:&quot;COMPLETED&quot;,&quot;teacherId&quot;:6},{&quot;id&quot;:4,&quot;name&quot;:&quot;Tiếng Anh Tổng Quát B1&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:3,&quot;name&quot;:&quot;IELTS Intensive 6.5+&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:9},{&quot;id&quot;:2,&quot;name&quot;:&quot;Tiếng Anh Giao Tiếp Cơ Bản A1&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:1,&quot;name&quot;:&quot;IELTS Foundation K1&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:9}],&quot;pagination&quot;:{&quot;page&quot;:1,&quot;limit&quot;:100,&quot;total&quot;:12}}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 200
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1268 | Lọc status=ACTIVE
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/classes?status=ACTIVE&amp;limit=100
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+17ms
+Mean size per request:
+834B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:33 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;data&quot;:[{&quot;id&quot;:12,&quot;name&quot;:&quot;classAddId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:11,&quot;name&quot;:&quot;emptyClassId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:null},{&quot;id&quot;:10,&quot;name&quot;:&quot;classBlockId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:9,&quot;name&quot;:&quot;classUpdId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:8,&quot;name&quot;:&quot;classUnassignedId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:null},{&quot;id&quot;:7,&quot;name&quot;:&quot;classMainId-1790433630759&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:4,&quot;name&quot;:&quot;Tiếng Anh Tổng Quát B1&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:3,&quot;name&quot;:&quot;IELTS Intensive 6.5+&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:9},{&quot;id&quot;:2,&quot;name&quot;:&quot;Tiếng Anh Giao Tiếp Cơ Bản A1&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:4},{&quot;id&quot;:1,&quot;name&quot;:&quot;IELTS Foundation K1&quot;,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacherId&quot;:9}],&quot;pagination&quot;:{&quot;page&quot;:1,&quot;limit&quot;:100,&quot;total&quot;:10}}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 200
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1269 | Lọc status=COMPLETED
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/classes?status=COMPLETED&amp;limit=100
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+11ms
+Mean size per request:
+135B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:33 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;data&quot;:[{&quot;id&quot;:5,&quot;name&quot;:&quot;TOEIC Pre-Intermediate A2&quot;,&quot;status&quot;:&quot;COMPLETED&quot;,&quot;teacherId&quot;:6}],&quot;pagination&quot;:{&quot;page&quot;:1,&quot;limit&quot;:100,&quot;total&quot;:1}}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 200
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1270 | Lọc status=CANCELLED
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/classes?status=CANCELLED&amp;limit=100
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+12ms
+Mean size per request:
+143B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:33 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;data&quot;:[{&quot;id&quot;:6,&quot;name&quot;:&quot;Lớp Ôn Thi B2 - Tạm Huỷ&quot;,&quot;status&quot;:&quot;CANCELLED&quot;,&quot;teacherId&quot;:null}],&quot;pagination&quot;:{&quot;page&quot;:1,&quot;limit&quot;:100,&quot;total&quot;:1}}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 200
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1271 | Từ chối status filter sai
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/classes?status=FROZEN
+Response Information
+Response Code:
+400 - Bad Request
+Mean time per request:
+14ms
+Mean size per request:
+37B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:33 GMT
+Connection
+close
+Response Body
+{&quot;error&quot;:&quot;status không hợp lệ.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 400
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1272 | Từ chối page=0
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/classes?page=0&amp;limit=20
+Response Information
+Response Code:
+400 - Bad Request
+Mean time per request:
+6ms
+Mean size per request:
+42B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:33 GMT
+Connection
+close
+Response Body
+{&quot;error&quot;:&quot;Dữ liệu không hợp lệ.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 400
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1273 | Từ chối limit=0
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/classes?page=1&amp;limit=0
+Response Information
+Response Code:
+400 - Bad Request
+Mean time per request:
+6ms
+Mean size per request:
+42B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:33 GMT
+Connection
+close
+Response Body
+{&quot;error&quot;:&quot;Dữ liệu không hợp lệ.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 400
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1274 | Không có token
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/classes
+Response Information
+Response Code:
+401 - Unauthorized
+Mean time per request:
+9ms
+Mean size per request:
+77B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json;charset=UTF-8
+Content-Length
+77
+Date
+Sat, 26 Sep 2026 14:40:33 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;error&quot;:&quot;Chưa đăng nhập hoặc phiên đăng nhập đã hết hạn.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 401
+1
+0
+0
+Total
+1
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1319 | S11-ID-01 - Tạo lớp có teacherId rỗng phải trả 4xx, không được 5xx
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes
+Response Information
+Response Code:
+400 - Bad Request
+Mean time per request:
+7ms
+Mean size per request:
+42B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+0
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:34 GMT
+Connection
+close
+Response Body
+{&quot;error&quot;:&quot;Dữ liệu không hợp lệ.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Trả về 4xx, không phải 5xx
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1320 | S11-ID-02 - Cập nhật lớp có teacherId rỗng phải trả 4xx, không được 5xx
+Request Information
+Request Method:
+PUT
+Request URL:
+http://localhost:8080/api/v1/classes/7
+Response Information
+Response Code:
+400 - Bad Request
+Mean time per request:
+7ms
+Mean size per request:
+42B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+0
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:34 GMT
+Connection
+close
+Response Body
+{&quot;error&quot;:&quot;Dữ liệu không hợp lệ.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Trả về 4xx, không phải 5xx
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1321 | S11-ID-03 - Thêm học viên có studentId rỗng phải trả 4xx, không được 5xx
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes/12/members
+Response Information
+Response Code:
+400 - Bad Request
+Mean time per request:
+7ms
+Mean size per request:
+42B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+0
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:34 GMT
+Connection
+close
+Response Body
+{&quot;error&quot;:&quot;Dữ liệu không hợp lệ.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Trả về 4xx, không phải 5xx
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1322 | S11-ID-04 - Thiếu classId trên URL phải trả 4xx, không được 5xx
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/classes/.
+Response Information
+Response Code:
+400 - Bad Request
+Mean time per request:
+13ms
+Mean size per request:
+102B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:34 GMT
+Connection
+close
+Response Body
+{&quot;timestamp&quot;:&quot;2026-09-26T14:40:34.420Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/v1/classes/.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Trả về 4xx, không phải 5xx
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1323 | S11-ID-05 - Thiếu memberId trên URL phải trả 4xx, không được 5xx
+Request Information
+Request Method:
+DELETE
+Request URL:
+http://localhost:8080/api/v1/classes/12/members/.
+Response Information
+Response Code:
+400 - Bad Request
+Mean time per request:
+5ms
+Mean size per request:
+113B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:34 GMT
+Connection
+close
+Response Body
+{&quot;timestamp&quot;:&quot;2026-09-26T14:40:34.561Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/v1/classes/12/members/.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+Trả về 4xx, không phải 5xx
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+02 - UC13 - 4 Requests in the folder
+Iteration: 1 - EAM-1275 | Chi tiết lớp có giáo viên và thành viênCount
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/classes/7
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+27ms
+Mean size per request:
+199B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:34 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;id&quot;:7,&quot;name&quot;:&quot;classMainId-1790433630759&quot;,&quot;level&quot;:null,&quot;description&quot;:null,&quot;startDate&quot;:&quot;2026-09-15&quot;,&quot;endDate&quot;:null,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacher&quot;:{&quot;id&quot;:4,&quot;fullName&quot;:&quot;Phạm Diệu Anh&quot;},&quot;memberCount&quot;:1}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 200
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1276 | Chi tiết lớp chưa có giáo viên
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/classes/8
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+10ms
+Mean size per request:
+170B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:34 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;id&quot;:8,&quot;name&quot;:&quot;classUnassignedId-1790433630759&quot;,&quot;level&quot;:null,&quot;description&quot;:null,&quot;startDate&quot;:&quot;2026-09-15&quot;,&quot;endDate&quot;:null,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacher&quot;:null,&quot;memberCount&quot;:0}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 200
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1277 | Lớp không tồn tại
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/classes/999999999
+Response Information
+Response Code:
+404 - Not Found
+Mean time per request:
+8ms
+Mean size per request:
+43B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:34 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;error&quot;:&quot;Không tìm thấy lớp học.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 404
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1278 | Học viên không phải thành viên xem chi tiết lớp
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/classes/7
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+12ms
+Mean size per request:
+199B
+Test Pass Percentage
+0 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:35 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;id&quot;:7,&quot;name&quot;:&quot;classMainId-1790433630759&quot;,&quot;level&quot;:null,&quot;description&quot;:null,&quot;startDate&quot;:&quot;2026-09-15&quot;,&quot;endDate&quot;:null,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacher&quot;:{&quot;id&quot;:4,&quot;fullName&quot;:&quot;Phạm Diệu Anh&quot;},&quot;memberCount&quot;:1}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 403
+0
+2
+0
+Total
+0
+2
+0
+Test Failures
+Test Name
+Assertion Error
+HTTP 403
+expected response to have status code 403 but got 200
+02 - UC14 - 10 Requests in the folder
+Iteration: 1 - EAM-1279 | Tạo lớp hợp lệ
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes
+Response Information
+Response Code:
+201 - Created
+Mean time per request:
+11ms
+Mean size per request:
+47B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+143
+Request Body
+{&quot;name&quot;: &quot;AUTO-1790433630759-create-ok&quot;, &quot;level&quot;: &quot;B1&quot;, &quot;description&quot;: &quot;Postman auto test&quot;, &quot;startDate&quot;: &quot;2026-09-15&quot;, &quot;endDate&quot;: &quot;2027-01-31&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:35 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Tạo lớp thành công.&quot;,&quot;id&quot;:13}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 201
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1280 | Từ chối name rỗng
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes
+Response Information
+Response Code:
+400 - Bad Request
+Mean time per request:
+7ms
+Mean size per request:
+76B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+39
+Request Body
+{&quot;name&quot;: &quot;&quot;, &quot;startDate&quot;: &quot;2026-09-15&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:35 GMT
+Connection
+close
+Response Body
+{&quot;error&quot;:&quot;Vui lòng nhập đầy đủ tên lớp và ngày bắt đầu.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 400
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1281 | Từ chối endDate trước startDate
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes
+Response Information
+Response Code:
+400 - Bad Request
+Mean time per request:
+6ms
+Mean size per request:
+60B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+141
+Request Body
+{&quot;name&quot;: &quot;AUTO-1790433630759-baddate&quot;, &quot;level&quot;: &quot;B1&quot;, &quot;description&quot;: &quot;Postman auto test&quot;, &quot;startDate&quot;: &quot;2026-09-15&quot;, &quot;endDate&quot;: &quot;2026-09-01&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:35 GMT
+Connection
+close
+Response Body
+{&quot;error&quot;:&quot;Ngày kết thúc phải sau ngày bắt đầu.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 400
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1282 | Từ chối giáo viênId không tồn tại
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes
+Response Information
+Response Code:
+404 - Not Found
+Mean time per request:
+10ms
+Mean size per request:
+74B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+168
+Request Body
+{&quot;name&quot;: &quot;AUTO-1790433630759-nogiáo viên&quot;, &quot;level&quot;: &quot;B1&quot;, &quot;description&quot;: &quot;Postman auto test&quot;, &quot;startDate&quot;: &quot;2026-09-15&quot;, &quot;endDate&quot;: &quot;2027-01-31&quot;, &quot;teacherId&quot;: 999999}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:35 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;error&quot;:&quot;Không tìm thấy giáo viên (teacherId không tồn tại).&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 404
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1283 | Từ chối giáo viênId là học viên
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes
+Response Information
+Response Code:
+404 - Not Found
+Mean time per request:
+10ms
+Mean size per request:
+74B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+177
+Request Body
+{&quot;name&quot;: &quot;AUTO-1790433630759-học viênasgiáo viên&quot;, &quot;level&quot;: &quot;B1&quot;, &quot;description&quot;: &quot;Postman auto test&quot;, &quot;startDate&quot;: &quot;2026-09-15&quot;, &quot;endDate&quot;: &quot;2027-01-31&quot;, &quot;teacherId&quot;: &quot;12&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:35 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;error&quot;:&quot;Không tìm thấy giáo viên (teacherId không tồn tại).&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 400 hoặc 404
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1284 | Từ chối name 151 ký tự
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes
+Response Information
+Response Code:
+201 - Created
+Mean time per request:
+8ms
+Mean size per request:
+47B
+Test Pass Percentage
+0 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+47
+Request Body
+{&quot;name&quot;:&quot;{{name151}}&quot;,&quot;startDate&quot;:&quot;2026-09-15&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:35 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Tạo lớp thành công.&quot;,&quot;id&quot;:14}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 400
+0
+2
+0
+Total
+0
+2
+0
+Test Failures
+Test Name
+Assertion Error
+HTTP 400
+expected response to have status code 400 but got 201
+Iteration: 1 - EAM-1285 | Chấp nhận name đúng 150 ký tự (biên)
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes
+Response Information
+Response Code:
+201 - Created
+Mean time per request:
+9ms
+Mean size per request:
+47B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+47
+Request Body
+{&quot;name&quot;:&quot;{{name150}}&quot;,&quot;startDate&quot;:&quot;2026-09-15&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:36 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Tạo lớp thành công.&quot;,&quot;id&quot;:15}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 201
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1286 | Từ chối tên lớp trùng (cần xác nhận rule)
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes
+Response Information
+Response Code:
+201 - Created
+Mean time per request:
+9ms
+Mean size per request:
+47B
+Test Pass Percentage
+0 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+143
+Request Body
+{&quot;name&quot;: &quot;AUTO-1790433630759-create-ok&quot;, &quot;level&quot;: &quot;B1&quot;, &quot;description&quot;: &quot;Postman auto test&quot;, &quot;startDate&quot;: &quot;2026-09-15&quot;, &quot;endDate&quot;: &quot;2027-01-31&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:36 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Tạo lớp thành công.&quot;,&quot;id&quot;:16}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 400
+0
+2
+0
+Total
+0
+2
+0
+Test Failures
+Test Name
+Assertion Error
+HTTP 400
+expected response to have status code 400 but got 201
+Iteration: 1 - EAM-1287 | Giáo viên không được tạo lớp
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes
+Response Information
+Response Code:
+201 - Created
+Mean time per request:
+10ms
+Mean size per request:
+47B
+Test Pass Percentage
+0 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+148
+Request Body
+{&quot;name&quot;: &quot;AUTO-1790433630759-by-giáo viên&quot;, &quot;level&quot;: &quot;B1&quot;, &quot;description&quot;: &quot;Postman auto test&quot;, &quot;startDate&quot;: &quot;2026-09-15&quot;, &quot;endDate&quot;: &quot;2027-01-31&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:36 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Tạo lớp thành công.&quot;,&quot;id&quot;:17}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 403
+0
+2
+0
+Total
+0
+2
+0
+Test Failures
+Test Name
+Assertion Error
+HTTP 403
+expected response to have status code 403 but got 201
+Iteration: 1 - EAM-1288 | Học viên không được tạo lớp
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes
+Response Information
+Response Code:
+201 - Created
+Mean time per request:
+9ms
+Mean size per request:
+47B
+Test Pass Percentage
+0 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+148
+Request Body
+{&quot;name&quot;: &quot;AUTO-1790433630759-by-học viên&quot;, &quot;level&quot;: &quot;B1&quot;, &quot;description&quot;: &quot;Postman auto test&quot;, &quot;startDate&quot;: &quot;2026-09-15&quot;, &quot;endDate&quot;: &quot;2027-01-31&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:36 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Tạo lớp thành công.&quot;,&quot;id&quot;:18}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 403
+0
+2
+0
+Total
+0
+2
+0
+Test Failures
+Test Name
+Assertion Error
+HTTP 403
+expected response to have status code 403 but got 201
+02 - UC15 - 9 Requests in the folder
+Iteration: 1 - EAM-1289 | Cập nhật level, status, giáo viên hợp lệ
+Request Information
+Request Method:
+PUT
+Request URL:
+http://localhost:8080/api/v1/classes/9
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+37ms
+Mean size per request:
+52B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+59
+Request Body
+{&quot;level&quot;: &quot;Advanced&quot;, &quot;status&quot;: &quot;ACTIVE&quot;, &quot;teacherId&quot;: &quot;4&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:36 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Cập nhật lớp học thành công.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 200
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1290 | Dữ liệu update được lưu
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/classes/9
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+10ms
+Mean size per request:
+204B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:36 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;id&quot;:9,&quot;name&quot;:&quot;classUpdId-1790433630759&quot;,&quot;level&quot;:&quot;Advanced&quot;,&quot;description&quot;:null,&quot;startDate&quot;:&quot;2026-09-15&quot;,&quot;endDate&quot;:null,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacher&quot;:{&quot;id&quot;:4,&quot;fullName&quot;:&quot;Phạm Diệu Anh&quot;},&quot;memberCount&quot;:0}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 200
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1291 | Từ chối body rỗng
+Request Information
+Request Method:
+PUT
+Request URL:
+http://localhost:8080/api/v1/classes/9
+Response Information
+Response Code:
+400 - Bad Request
+Mean time per request:
+9ms
+Mean size per request:
+54B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+2
+Request Body
+{}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:36 GMT
+Connection
+close
+Response Body
+{&quot;error&quot;:&quot;Không có dữ liệu để cập nhật.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 400
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1292 | Từ chối status không hợp lệ
+Request Information
+Request Method:
+PUT
+Request URL:
+http://localhost:8080/api/v1/classes/9
+Response Information
+Response Code:
+400 - Bad Request
+Mean time per request:
+7ms
+Mean size per request:
+75B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+20
+Request Body
+{&quot;status&quot;: &quot;FROZEN&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:37 GMT
+Connection
+close
+Response Body
+{&quot;error&quot;:&quot;status phải là ACTIVE, INACTIVE, COMPLETED hoặc CANCELLED.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 400
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1293 | Từ chối endDate trước startDate
+Request Information
+Request Method:
+PUT
+Request URL:
+http://localhost:8080/api/v1/classes/9
+Response Information
+Response Code:
+400 - Bad Request
+Mean time per request:
+8ms
+Mean size per request:
+60B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+25
+Request Body
+{&quot;endDate&quot;: &quot;2020-01-01&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:37 GMT
+Connection
+close
+Response Body
+{&quot;error&quot;:&quot;Ngày kết thúc phải sau ngày bắt đầu.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 400
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1294 | Chuyển status COMPLETED và xác nhận đã lưu
+Request Information
+Request Method:
+PUT
+Request URL:
+http://localhost:8080/api/v1/classes/9
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+11ms
+Mean size per request:
+52B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+23
+Request Body
+{&quot;status&quot;: &quot;COMPLETED&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:37 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Cập nhật lớp học thành công.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 200
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1295 | Update lớp không tồn tại
+Request Information
+Request Method:
+PUT
+Request URL:
+http://localhost:8080/api/v1/classes/999999999
+Response Information
+Response Code:
+404 - Not Found
+Mean time per request:
+7ms
+Mean size per request:
+43B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+15
+Request Body
+{&quot;level&quot;: &quot;A1&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:37 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;error&quot;:&quot;Không tìm thấy lớp học.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 404
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1296 | Update giáo viênId không tồn tại
+Request Information
+Request Method:
+PUT
+Request URL:
+http://localhost:8080/api/v1/classes/9
+Response Information
+Response Code:
+404 - Not Found
+Mean time per request:
+9ms
+Mean size per request:
+74B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+21
+Request Body
+{&quot;teacherId&quot;: 999999}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:37 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;error&quot;:&quot;Không tìm thấy giáo viên (teacherId không tồn tại).&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 404
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1297 | Giáo viên không được update lớp
+Request Information
+Request Method:
+PUT
+Request URL:
+http://localhost:8080/api/v1/classes/9
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+9ms
+Mean size per request:
+52B
+Test Pass Percentage
+0 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+15
+Request Body
+{&quot;level&quot;: &quot;C1&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:37 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Cập nhật lớp học thành công.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 403
+0
+2
+0
+Total
+0
+2
+0
+Test Failures
+Test Name
+Assertion Error
+HTTP 403
+expected response to have status code 403 but got 200
+02 - UC16 - 6 Requests in the folder
+Iteration: 1 - EAM-1298 | Không xóa lớp còn thành viên
+Request Information
+Request Method:
+DELETE
+Request URL:
+http://localhost:8080/api/v1/classes/10
+Response Information
+Response Code:
+409 - Conflict
+Mean time per request:
+15ms
+Mean size per request:
+77B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:37 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;error&quot;:&quot;Không thể xoá: lớp học vẫn còn dữ liệu liên quan.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 409
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1299 | Lớp vẫn còn nguyên sau khi bị từ chối
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/classes/10
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+12ms
+Mean size per request:
+201B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:37 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;id&quot;:10,&quot;name&quot;:&quot;classBlockId-1790433630759&quot;,&quot;level&quot;:null,&quot;description&quot;:null,&quot;startDate&quot;:&quot;2026-09-15&quot;,&quot;endDate&quot;:null,&quot;status&quot;:&quot;ACTIVE&quot;,&quot;teacher&quot;:{&quot;id&quot;:4,&quot;fullName&quot;:&quot;Phạm Diệu Anh&quot;},&quot;memberCount&quot;:1}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 200
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1300 | Xóa lớp rỗng
+Request Information
+Request Method:
+DELETE
+Request URL:
+http://localhost:8080/api/v1/classes/11
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+29ms
+Mean size per request:
+44B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:38 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Xoá lớp học thành công.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 200
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1301 | Lớp đã xóa không còn
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/classes/11
+Response Information
+Response Code:
+404 - Not Found
+Mean time per request:
+7ms
+Mean size per request:
+43B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:38 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;error&quot;:&quot;Không tìm thấy lớp học.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 404
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1302 | Xóa lớp không tồn tại
+Request Information
+Request Method:
+DELETE
+Request URL:
+http://localhost:8080/api/v1/classes/999999999
+Response Information
+Response Code:
+404 - Not Found
+Mean time per request:
+14ms
+Mean size per request:
+43B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:38 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;error&quot;:&quot;Không tìm thấy lớp học.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 404
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1303 | Giáo viên không được xóa lớp
+Request Information
+Request Method:
+DELETE
+Request URL:
+http://localhost:8080/api/v1/classes/7
+Response Information
+Response Code:
+409 - Conflict
+Mean time per request:
+8ms
+Mean size per request:
+77B
+Test Pass Percentage
+0 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:38 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;error&quot;:&quot;Không thể xoá: lớp học vẫn còn dữ liệu liên quan.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 403
+0
+2
+0
+Total
+0
+2
+0
+Test Failures
+Test Name
+Assertion Error
+HTTP 403
+expected response to have status code 403 but got 409
+02 - UC17 - 3 Requests in the folder
+Iteration: 1 - EAM-1304 | Liệt kê thành viên lớp
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/classes/7/members
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+29ms
+Mean size per request:
+99B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:39 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;data&quot;:[{&quot;memberId&quot;:93,&quot;studentId&quot;:12,&quot;fullName&quot;:&quot;Ngô Thị Phương&quot;,&quot;studentCode&quot;:&quot;SV000001&quot;}]}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 200
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1305 | Lớp không tồn tại
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/classes/999999999/members
+Response Information
+Response Code:
+404 - Not Found
+Mean time per request:
+7ms
+Mean size per request:
+43B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:39 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;error&quot;:&quot;Không tìm thấy lớp học.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 404
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1306 | Học viên không phải thành viên xem thành viên lớp
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/classes/7/members
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+10ms
+Mean size per request:
+99B
+Test Pass Percentage
+0 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:39 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;data&quot;:[{&quot;memberId&quot;:93,&quot;studentId&quot;:12,&quot;fullName&quot;:&quot;Ngô Thị Phương&quot;,&quot;studentCode&quot;:&quot;SV000001&quot;}]}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 403
+0
+2
+0
+Total
+0
+2
+0
+Test Failures
+Test Name
+Assertion Error
+HTTP 403
+expected response to have status code 403 but got 200
+02 - UC18 - 7 Requests in the folder
+Iteration: 1 - EAM-1307 | Thêm học viên hợp lệ
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes/12/members
+Response Information
+Response Code:
+201 - Created
+Mean time per request:
+56ms
+Mean size per request:
+62B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+19
+Request Body
+{&quot;studentId&quot;: &quot;15&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:39 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Đã thêm học viên vào lớp.&quot;,&quot;memberId&quot;:95}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 201
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1308 | Từ chối thiếu học viênId
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes/12/members
+Response Information
+Response Code:
+400 - Bad Request
+Mean time per request:
+6ms
+Mean size per request:
+36B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+2
+Request Body
+{}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:39 GMT
+Connection
+close
+Response Body
+{&quot;error&quot;:&quot;Thiếu mã học viên.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 400
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1309 | Từ chối thêm trùng
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes/12/members
+Response Information
+Response Code:
+409 - Conflict
+Mean time per request:
+9ms
+Mean size per request:
+45B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+19
+Request Body
+{&quot;studentId&quot;: &quot;15&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:40 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;error&quot;:&quot;Học viên đã có trong lớp.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 409
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1310 | Lớp không tồn tại
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes/999999999/members
+Response Information
+Response Code:
+404 - Not Found
+Mean time per request:
+7ms
+Mean size per request:
+62B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+19
+Request Body
+{&quot;studentId&quot;: &quot;15&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:40 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;error&quot;:&quot;Không tìm thấy lớp học hoặc học viên.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 404
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1311 | Học viên không tồn tại
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes/12/members
+Response Information
+Response Code:
+404 - Not Found
+Mean time per request:
+11ms
+Mean size per request:
+62B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+21
+Request Body
+{&quot;studentId&quot;: 999999}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:40 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;error&quot;:&quot;Không tìm thấy lớp học hoặc học viên.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 404
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1312 | Từ chối học viênId là giáo viên
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes/1/members
+Response Information
+Response Code:
+404 - Not Found
+Mean time per request:
+8ms
+Mean size per request:
+62B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+18
+Request Body
+{&quot;studentId&quot;: &quot;4&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:40 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;error&quot;:&quot;Không tìm thấy lớp học hoặc học viên.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 400 hoặc 404
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1313 | Giáo viên không được thêm thành viên
+Request Information
+Request Method:
+POST
+Request URL:
+http://localhost:8080/api/v1/classes/12/members
+Response Information
+Response Code:
+201 - Created
+Mean time per request:
+68ms
+Mean size per request:
+62B
+Test Pass Percentage
+0 %
+Request Headers
+Header Name
+Header Value
+Content-Type
+application/json
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Content-Length
+19
+Request Body
+{&quot;studentId&quot;: &quot;12&quot;}
+Copy to Clipboard
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:40 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Đã thêm học viên vào lớp.&quot;,&quot;memberId&quot;:96}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 403
+0
+2
+0
+Total
+0
+2
+0
+Test Failures
+Test Name
+Assertion Error
+HTTP 403
+expected response to have status code 403 but got 201
+02 - UC19 - 5 Requests in the folder
+Iteration: 1 - EAM-1314 | Xóa thành viên hợp lệ
+Request Information
+Request Method:
+DELETE
+Request URL:
+http://localhost:8080/api/v1/classes/1/members/4
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+54ms
+Mean size per request:
+49B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:40 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Đã xoá học viên khỏi lớp.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 200
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1315 | Member không còn trong danh sách
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/classes/12/members
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+14ms
+Mean size per request:
+184B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:41 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;data&quot;:[{&quot;memberId&quot;:95,&quot;studentId&quot;:15,&quot;fullName&quot;:&quot;Mai Hữu Kiên&quot;,&quot;studentCode&quot;:&quot;SV000004&quot;},{&quot;memberId&quot;:96,&quot;studentId&quot;:12,&quot;fullName&quot;:&quot;Ngô Thị Phương&quot;,&quot;studentCode&quot;:&quot;SV000001&quot;}]}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 200
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1316 | Xóa thành viên thuộc lớp khác
+Request Information
+Request Method:
+DELETE
+Request URL:
+http://localhost:8080/api/v1/classes/1/members/6
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+38ms
+Mean size per request:
+49B
+Test Pass Percentage
+0 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:41 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Đã xoá học viên khỏi lớp.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 404
+0
+2
+0
+Total
+0
+2
+0
+Test Failures
+Test Name
+Assertion Error
+HTTP 404
+expected response to have status code 404 but got 200
+Iteration: 1 - EAM-1317 | Member lớp khác không bị ảnh hưởng
+Request Information
+Request Method:
+GET
+Request URL:
+http://localhost:8080/api/v1/classes/7/members
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+11ms
+Mean size per request:
+99B
+Test Pass Percentage
+100 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:41 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;data&quot;:[{&quot;memberId&quot;:93,&quot;studentId&quot;:12,&quot;fullName&quot;:&quot;Ngô Thị Phương&quot;,&quot;studentCode&quot;:&quot;SV000001&quot;}]}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 200
+2
+0
+0
+Total
+2
+0
+0
+Test Failure
+Test Name
+Assertion Error
+Iteration: 1 - EAM-1318 | Giáo viên không được xóa thành viên
+Request Information
+Request Method:
+DELETE
+Request URL:
+http://localhost:8080/api/v1/classes/1/members/7
+Response Information
+Response Code:
+200 - OK
+Mean time per request:
+52ms
+Mean size per request:
+49B
+Test Pass Percentage
+0 %
+Request Headers
+Header Name
+Header Value
+Authorization
+Bearer [JWT ĐÃ CHE]
+User-Agent
+PostmanRuntime/7.39.1
+Accept
+*/*
+Cache-Control
+no-cache
+Postman-Token
+[UUID ĐÃ CHE]
+Host
+localhost:8080
+Accept-Encoding
+gzip, deflate, br
+Connection
+keep-alive
+Response Headers
+Header Name
+Header Value
+X-Content-Type-Options
+nosniff
+X-XSS-Protection
+0
+Cache-Control
+no-cache, no-store, max-age=0, must-revalidate
+Pragma
+no-cache
+Expires
+0
+X-Frame-Options
+DENY
+Content-Type
+application/json
+Transfer-Encoding
+chunked
+Date
+Sat, 26 Sep 2026 14:40:41 GMT
+Keep-Alive
+timeout=60
+Connection
+keep-alive
+Response Body
+{&quot;message&quot;:&quot;Đã xoá học viên khỏi lớp.&quot;}
+Copy to Clipboard
+Test Information
+Name
+Passed
+Failed
+Skipped
+HTTP 403
+0
+2
+0
+Total
+0
+2
+0
+Test Failures
+Test Name
+Assertion Error
+HTTP 403
+expected response to have status code 403 but got 200</pre></body></html>

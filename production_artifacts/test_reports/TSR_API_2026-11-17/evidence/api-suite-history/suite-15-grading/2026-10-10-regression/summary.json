@@ -1,0 +1,867 @@
+{
+  "suite": 15,
+  "date": "2026-10-10",
+  "kind": "RECOVERED_REGRESSION_ORIGINAL",
+  "caseCountsAsReported": {
+    "total": 121,
+    "Passed": 70,
+    "Failed": 0,
+    "Blocked": 39,
+    "Skipped": 12
+  },
+  "httpRequests": 2063,
+  "runner": "COMPLETED",
+  "verifiedApplicationBuild": null,
+  "trello": "https://trello.com/c/vAkapymL",
+  "sourceAttachment": "https://trello.com/1/cards/6ab4bdd95a8ade9c1c0695ae/attachments/6aca615200aab17132dfb07c/download/report-audited.html",
+  "sourceSha256": "a6f4aabc076e20d6eac3bc8ff656344421b48d9e922fa3853b3997e719168f41",
+  "cases": [
+    {
+      "suite": "15",
+      "qaseId": "EAM-3258",
+      "title": "[BE19-REQ-001] Giáo viên phụ trách xem điểm theo submission module",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3354",
+      "title": "[BE19-REQ-097] Module mới tạo luôn có grading, không 404 chưa chấm",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3356",
+      "title": "[BE19-REQ-099] AI chưa được duyệt không được ghi điểm cuối",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-099: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3357",
+      "title": "[BE19-REQ-100] Học viên xem điểm của mình sau giáo viên duyệt",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-100: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3377",
+      "title": "[BE19-REQ-104] Học viên chưa được xem điểm/kết quả grading trước giáo viên duyệt",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-104: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3259",
+      "title": "[BE19-REQ-002] Yêu cầu AI cho WRITING PENDING đã nộp [Có điều kiện phạm vi]",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-002: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3260",
+      "title": "[BE19-REQ-003] Yêu cầu AI cho SPEAKING PENDING đã nộp",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-003: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3261",
+      "title": "[BE19-REQ-004] Module chưa nộp",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3262",
+      "title": "[BE19-REQ-005] Không phân tích AI cho READING",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-005: BLOCKED Submitted READING/LISTENING with grading PENDING required; normal submit auto-completes. Requires controlled QA fixture."
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3263",
+      "title": "[BE19-REQ-006] Không phân tích AI cho LISTENING",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-006: BLOCKED Submitted READING/LISTENING with grading PENDING required; normal submit auto-completes. Requires controlled QA fixture."
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3264",
+      "title": "[BE19-REQ-007] Nhập điểm hợp lệ 0 với M=10",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3265",
+      "title": "[BE19-REQ-008] Nhập điểm hợp lệ 10 với M=10",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3266",
+      "title": "[BE19-REQ-009] Nhập điểm hợp lệ 7.5 với M=10",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3267",
+      "title": "[BE19-REQ-010] Thiếu finalScore",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3268",
+      "title": "[BE19-REQ-011] finalScore null",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3269",
+      "title": "[BE19-REQ-012] Điểm âm",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3270",
+      "title": "[BE19-REQ-013] Điểm vượt M",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3271",
+      "title": "[BE19-REQ-014] Điểm sai kiểu chuỗi chữ",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3272",
+      "title": "[BE19-REQ-015] Điểm sai kiểu object",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3273",
+      "title": "[BE19-REQ-016] Điểm sai kiểu boolean",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3355",
+      "title": "[BE19-REQ-098] Điểm bằng giá trị số không tạo log mới",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3360",
+      "title": "[BE19-REQ-103] Đã nộp bài, giáo viên chấm ngay khi chưa hết hạn",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3298",
+      "title": "[BE19-REQ-041] Teacher xem lịch sử điểm",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3299",
+      "title": "[BE19-REQ-042] Admin xem lịch sử điểm lớp giáo viên khác",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3300",
+      "title": "[BE19-REQ-043] Grading chưa có lịch sử",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3274",
+      "title": "[BE19-REQ-017] Teacher đọc annotation",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3275",
+      "title": "[BE19-REQ-018] Answer chưa có annotation",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3378",
+      "title": "[BE19-REQ-105] Học viên chưa được xem kết quả chữa bài/annotation trước giáo viên duyệt",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-105: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3276",
+      "title": "[BE19-REQ-019] Thêm annotation teacher",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3277",
+      "title": "[BE19-REQ-020] Offset bắt đầu bằng kết thúc",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3278",
+      "title": "[BE19-REQ-021] Thiếu startOffset",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3279",
+      "title": "[BE19-REQ-022] Thiếu endOffset",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3280",
+      "title": "[BE19-REQ-023] startOffset null",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3281",
+      "title": "[BE19-REQ-024] endOffset null",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3282",
+      "title": "[BE19-REQ-025] endOffset nhỏ hơn startOffset",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3283",
+      "title": "[BE19-REQ-026] Offset chuỗi chữ",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3284",
+      "title": "[BE19-REQ-027] Offset sai kiểu object",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3285",
+      "title": "[BE19-REQ-028] Duyệt annotation AI thành ACCEPTED",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-028: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3286",
+      "title": "[BE19-REQ-029] Duyệt annotation AI thành REJECTED",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-029: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3287",
+      "title": "[BE19-REQ-030] Không duyệt annotation do teacher tạo",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3288",
+      "title": "[BE19-REQ-031] Thiếu reviewStatus",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-031: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3289",
+      "title": "[BE19-REQ-032] reviewStatus null",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-032: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3290",
+      "title": "[BE19-REQ-033] reviewStatus rỗng",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-033: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3291",
+      "title": "[BE19-REQ-034] reviewStatus chỉ khoảng trắng",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-034: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3292",
+      "title": "[BE19-REQ-035] Không cho đưa về PENDING",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-035: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3293",
+      "title": "[BE19-REQ-036] Enum không hợp lệ",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-036: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3294",
+      "title": "[BE19-REQ-037] reviewStatus sai kiểu object",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-037: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3358",
+      "title": "[BE19-REQ-101] Đổi duyệt annotation AI ACCEPTED sang REJECTED",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-101: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3359",
+      "title": "[BE19-REQ-102] Đổi duyệt annotation AI REJECTED sang ACCEPTED",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-102: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3295",
+      "title": "[BE19-REQ-038] Xóa annotation TEACHER",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3296",
+      "title": "[BE19-REQ-039] Xóa annotation AI",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-039: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3297",
+      "title": "[BE19-REQ-040] Xóa lần hai",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3301",
+      "title": "[BE19-REQ-044] Không token bị từ chối",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3302",
+      "title": "[BE19-REQ-045] Token sai chữ ký bị từ chối",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3303",
+      "title": "[BE19-REQ-046] Token đã hết hạn bị từ chối",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-046: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3304",
+      "title": "[BE19-REQ-047] Không token bị từ chối",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3305",
+      "title": "[BE19-REQ-048] Token sai chữ ký bị từ chối",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3306",
+      "title": "[BE19-REQ-049] Token đã hết hạn bị từ chối",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-049: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3307",
+      "title": "[BE19-REQ-050] Không token bị từ chối",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3308",
+      "title": "[BE19-REQ-051] Token sai chữ ký bị từ chối",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3309",
+      "title": "[BE19-REQ-052] Token đã hết hạn bị từ chối",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-052: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3310",
+      "title": "[BE19-REQ-053] Không token bị từ chối",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3311",
+      "title": "[BE19-REQ-054] Token sai chữ ký bị từ chối",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3312",
+      "title": "[BE19-REQ-055] Token đã hết hạn bị từ chối",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-055: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3313",
+      "title": "[BE19-REQ-056] Không token bị từ chối",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3314",
+      "title": "[BE19-REQ-057] Token sai chữ ký bị từ chối",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3315",
+      "title": "[BE19-REQ-058] Token đã hết hạn bị từ chối",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-058: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3316",
+      "title": "[BE19-REQ-059] Không token bị từ chối",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-059: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3317",
+      "title": "[BE19-REQ-060] Token sai chữ ký bị từ chối",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-060: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3318",
+      "title": "[BE19-REQ-061] Token đã hết hạn bị từ chối",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-061: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3319",
+      "title": "[BE19-REQ-062] Không token bị từ chối",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3320",
+      "title": "[BE19-REQ-063] Token sai chữ ký bị từ chối",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3321",
+      "title": "[BE19-REQ-064] Token đã hết hạn bị từ chối",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-064: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3322",
+      "title": "[BE19-REQ-065] Không token bị từ chối",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3323",
+      "title": "[BE19-REQ-066] Token sai chữ ký bị từ chối",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3324",
+      "title": "[BE19-REQ-067] Token đã hết hạn bị từ chối",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-067: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3325",
+      "title": "[BE19-REQ-068] Role S1 không có quyền endpoint",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3326",
+      "title": "[BE19-REQ-069] Role S1 không có quyền endpoint",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3327",
+      "title": "[BE19-REQ-070] Giáo viên lớp khác truy cập tài nguyên T1",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3328",
+      "title": "[BE19-REQ-071] Role S1 không có quyền endpoint",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3329",
+      "title": "[BE19-REQ-072] Role S1 không có quyền endpoint",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-072: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3330",
+      "title": "[BE19-REQ-073] Role S1 không có quyền endpoint",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3331",
+      "title": "[BE19-REQ-074] Role S1 không có quyền endpoint",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3332",
+      "title": "[BE19-REQ-075] ID dương không tồn tại",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3333",
+      "title": "[BE19-REQ-076] Path ID sai định dạng",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3334",
+      "title": "[BE19-REQ-077] ID dương không tồn tại",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3335",
+      "title": "[BE19-REQ-078] Path ID sai định dạng",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3336",
+      "title": "[BE19-REQ-079] ID dương không tồn tại",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3337",
+      "title": "[BE19-REQ-080] Path ID sai định dạng",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3338",
+      "title": "[BE19-REQ-081] ID dương không tồn tại",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3339",
+      "title": "[BE19-REQ-082] Path ID sai định dạng",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3340",
+      "title": "[BE19-REQ-083] ID dương không tồn tại",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3341",
+      "title": "[BE19-REQ-084] Path ID sai định dạng",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3342",
+      "title": "[BE19-REQ-085] ID dương không tồn tại",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-085: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3343",
+      "title": "[BE19-REQ-086] Path ID sai định dạng",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-086: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3344",
+      "title": "[BE19-REQ-087] ID dương không tồn tại",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3345",
+      "title": "[BE19-REQ-088] Path ID sai định dạng",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3346",
+      "title": "[BE19-REQ-089] ID dương không tồn tại",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3347",
+      "title": "[BE19-REQ-090] Path ID sai định dạng",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3348",
+      "title": "[BE19-REQ-091] JSON hỏng cú pháp",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3349",
+      "title": "[BE19-REQ-092] Không có request body",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3350",
+      "title": "[BE19-REQ-093] JSON hỏng cú pháp",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3351",
+      "title": "[BE19-REQ-094] Không có request body",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3352",
+      "title": "[BE19-REQ-095] JSON hỏng cú pháp",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-095: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3353",
+      "title": "[BE19-REQ-096] Không có request body",
+      "status": "BLOCKED",
+      "evidence": "BE19-REQ-096: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3361",
+      "title": "[BE19-OBS-001] Đọc grading qua #51",
+      "status": "SKIPPED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3362",
+      "title": "[BE19-OBS-002] Quan sát quyền admin ở #51",
+      "status": "SKIPPED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3363",
+      "title": "[BE19-OBS-003] Danh sách grading qua #52",
+      "status": "SKIPPED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3364",
+      "title": "[BE19-OBS-004] Quan sát bộ lọc và quyền admin ở #52",
+      "status": "SKIPPED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3365",
+      "title": "[BE19-OBS-005] Offset trên text so với JSON",
+      "status": "SKIPPED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3366",
+      "title": "[BE19-OBS-006] Offset trên Unicode và emoji",
+      "status": "SKIPPED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3367",
+      "title": "[BE19-OBS-007] Offset thập phân",
+      "status": "SKIPPED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3368",
+      "title": "[BE19-OBS-008] Enum hoa thường và khoảng trắng",
+      "status": "BLOCKED",
+      "evidence": "BE19-OBS-008: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3369",
+      "title": "[BE19-OBS-009] Gọi lại AI ở FAILED",
+      "status": "BLOCKED",
+      "evidence": "BE19-OBS-009: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3370",
+      "title": "[BE19-OBS-010] Gửi yêu cầu AI lặp",
+      "status": "BLOCKED",
+      "evidence": "BE19-OBS-010: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3371",
+      "title": "[BE19-OBS-011] Quan sát phân trang annotation",
+      "status": "SKIPPED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3372",
+      "title": "[BE19-OBS-012] Quan sát phân trang change-log",
+      "status": "SKIPPED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3373",
+      "title": "[BE19-OBS-013] AI và giáo viên chấm xen kẽ",
+      "status": "BLOCKED",
+      "evidence": "BE19-OBS-013: BLOCKED external AI/audio/approval fixture"
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3374",
+      "title": "[BE19-OBS-014] Bài chưa nộp: quan sát response và dữ liệu",
+      "status": "SKIPPED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3375",
+      "title": "[BE19-OBS-015] Offset vượt độ dài text hiển thị",
+      "status": "SKIPPED",
+      "evidence": ""
+    },
+    {
+      "suite": "15",
+      "qaseId": "EAM-3376",
+      "title": "[BE19-OBS-016] Điểm dạng numeric string",
+      "status": "SKIPPED",
+      "evidence": ""
+    }
+  ]
+}

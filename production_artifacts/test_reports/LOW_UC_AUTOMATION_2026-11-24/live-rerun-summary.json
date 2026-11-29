@@ -1,0 +1,2908 @@
+{
+  "selection": "28 additions from LOW_UC_AUTOMATION_2026-11-24",
+  "policy": "Latest actual result per case; earlier failures preserved in their original runs. Test-only corrections; no product code changes.",
+  "total": 28,
+  "counts": {
+    "PASSED": 23,
+    "FAILED": 3,
+    "BLOCKED": 2,
+    "SKIPPED": 0
+  },
+  "runs": [
+    {
+      "path": "test/selenium/reports/low-uc-rerun-20261124-213933",
+      "counts": {
+        "PASSED": 15,
+        "FAILED": 11,
+        "BLOCKED": 2,
+        "SKIPPED": 0
+      },
+      "cleanupDisposition": {
+        "deleted": 58,
+        "retained": 5,
+        "remaining": 0,
+        "allFixturesDeleted": false,
+        "status": "RETAINED_DATA_REQUIRES_FOLLOWUP",
+        "retentionPolicy": "ARCHIVED classes still exist. No automatic purge or database deletion is performed. The environment owner must approve a long-term retention/purge policy."
+      },
+      "complete": true,
+      "status": "FAILED"
+    },
+    {
+      "path": "test/selenium/reports/low-uc-retest-20261124-215319",
+      "counts": {
+        "PASSED": 8,
+        "FAILED": 1,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "cleanupDisposition": {
+        "deleted": 21,
+        "retained": 1,
+        "remaining": 0,
+        "allFixturesDeleted": false,
+        "status": "RETAINED_DATA_REQUIRES_FOLLOWUP",
+        "retentionPolicy": "ARCHIVED classes still exist. No automatic purge or database deletion is performed. The environment owner must approve a long-term retention/purge policy."
+      },
+      "complete": true,
+      "status": "FAILED"
+    },
+    {
+      "path": "test/selenium/reports/low-uc-deadline-retest-20261124-215757",
+      "counts": {
+        "PASSED": 0,
+        "FAILED": 1,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "cleanupDisposition": {
+        "deleted": 13,
+        "retained": 1,
+        "remaining": 0,
+        "allFixturesDeleted": false,
+        "status": "RETAINED_DATA_REQUIRES_FOLLOWUP",
+        "retentionPolicy": "ARCHIVED classes still exist. No automatic purge or database deletion is performed. The environment owner must approve a long-term retention/purge policy."
+      },
+      "complete": true,
+      "status": "FAILED"
+    }
+  ],
+  "results": [
+    {
+      "id": "UC014_AUTO_CANCEL_STILL_SUBMIT",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC014",
+      "title": "Hủy đóng bài rồi học viên thực sự nộp được bài",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Hủy đóng bài rồi học viên thực sự nộp được bài. Đối chiếu UI và API theo procedure test/selenium/cases/04-assignments/uc014/low-coverage.cases.js.",
+      "expected": "Sau hủy đóng, học viên nộp thành công có submittedAt; bài vẫn PUBLISHED.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC014": {
+          "pdfPage": 55,
+          "printedPage": 53
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC014"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:39:46.210Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:39:46.211Z",
+          "status": "PASSED",
+          "durationMs": 4836
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:39:51.049Z",
+          "status": "PASSED",
+          "durationMs": 2972
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated teacher fixture",
+          "at": "2026-11-24T14:39:54.023Z",
+          "status": "PASSED",
+          "durationMs": 2251
+        },
+        {
+          "phase": "Execution",
+          "description": "Hủy đóng bài rồi học viên thực sự nộp được bài",
+          "at": "2026-11-24T14:39:56.354Z",
+          "status": "PASSED",
+          "durationMs": 18349
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:40:14.881Z",
+          "status": "PASSED",
+          "durationMs": 71
+        }
+      ],
+      "screenshots": [
+        "UC014_AUTO_CANCEL_STILL_SUBMIT/001-step.png",
+        "UC014_AUTO_CANCEL_STILL_SUBMIT/002-step.png",
+        "UC014_AUTO_CANCEL_STILL_SUBMIT/003-final.png"
+      ],
+      "evidence": [
+        "UC014_AUTO_CANCEL_STILL_SUBMIT/submitted-readback.json",
+        "UC014_AUTO_CANCEL_STILL_SUBMIT/browser-network-and-loading.json",
+        "UC014_AUTO_CANCEL_STILL_SUBMIT/api-responses.json"
+      ],
+      "actualData": {
+        "item": {
+          "message": "Tạo bài tập thành công.",
+          "id": 1907,
+          "moduleId": 1966,
+          "title": "SEL17955311749651f5da5-READING-d608c0bca1",
+          "skill": "READING",
+          "instructions": "SRS READING: describe daily practice in English.",
+          "questions": [
+            {
+              "message": "Tạo câu hỏi thành công.",
+              "id": 903
+            }
+          ],
+          "classId": 611,
+          "owner": "teacher",
+          "maxSubmissions": 2
+        }
+      },
+      "status": "PASSED",
+      "durationMs": 28744,
+      "finishedAt": "2026-11-24T14:40:14.954Z",
+      "sourceRun": "2026-11-24T14-39-34-959Z",
+      "sourceReport": "test/selenium/reports/low-uc-rerun-20261124-213933"
+    },
+    {
+      "id": "UC014_AUTO_CLOSED_RELOAD",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC014",
+      "title": "Trạng thái đóng được lưu sau tải lại và đồng bộ tới học viên",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Trạng thái đóng được lưu sau tải lại và đồng bộ tới học viên. Đối chiếu UI và API theo procedure test/selenium/cases/04-assignments/uc014/low-coverage.cases.js.",
+      "expected": "CLOSED tồn tại sau reload; học viên không bắt đầu được trước và sau reload.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC014": {
+          "pdfPage": 55,
+          "printedPage": 53
+        }
+      },
+      "requirementDecisionIds": [
+        "SRS-UC014"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:40:14.962Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:40:14.963Z",
+          "status": "PASSED",
+          "durationMs": 662
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:40:15.626Z",
+          "status": "PASSED",
+          "durationMs": 1976
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated teacher fixture",
+          "at": "2026-11-24T14:40:17.603Z",
+          "status": "PASSED",
+          "durationMs": 2988
+        },
+        {
+          "phase": "Execution",
+          "description": "Trạng thái đóng được lưu sau tải lại và đồng bộ tới học viên",
+          "at": "2026-11-24T14:40:20.731Z",
+          "status": "PASSED",
+          "durationMs": 11263
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:40:32.199Z",
+          "status": "PASSED",
+          "durationMs": 78
+        }
+      ],
+      "screenshots": [
+        "UC014_AUTO_CLOSED_RELOAD/001-step.png",
+        "UC014_AUTO_CLOSED_RELOAD/002-step.png",
+        "UC014_AUTO_CLOSED_RELOAD/003-final.png"
+      ],
+      "evidence": [
+        "UC014_AUTO_CLOSED_RELOAD/closed-after-reload.json",
+        "UC014_AUTO_CLOSED_RELOAD/browser-network-and-loading.json",
+        "UC014_AUTO_CLOSED_RELOAD/api-responses.json"
+      ],
+      "actualData": {
+        "item": {
+          "message": "Tạo bài tập thành công.",
+          "id": 1908,
+          "moduleId": 1967,
+          "title": "SEL17955311749651f5da5-READING-cc57708550",
+          "skill": "READING",
+          "instructions": "SRS READING: describe daily practice in English.",
+          "questions": [
+            {
+              "message": "Tạo câu hỏi thành công.",
+              "id": 904
+            }
+          ],
+          "classId": 611,
+          "owner": "teacher",
+          "maxSubmissions": 2
+        }
+      },
+      "status": "PASSED",
+      "durationMs": 17316,
+      "finishedAt": "2026-11-24T14:40:32.278Z",
+      "sourceRun": "2026-11-24T14-39-34-959Z",
+      "sourceReport": "test/selenium/reports/low-uc-rerun-20261124-213933"
+    },
+    {
+      "id": "UC015_AUTO_EXACT_DEADLINE",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC015",
+      "title": "Hạn nộp trên tổng quan khớp đúng bài được mở",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Hạn nộp trên tổng quan khớp đúng bài được mở. Đối chiếu UI và API theo procedure test/selenium/cases/05-attempts-submissions/uc015/low-coverage.cases.js.",
+      "expected": "Ngày hạn nộp tại đúng thẻ quy tắc khớp closeAt của assignment đang xem.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC015": {
+          "pdfPage": 57,
+          "printedPage": 55
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-ASSIGN-DRAFT-HIDDEN",
+        "DEC-ATTEMPT-CONFIG",
+        "SRS-UC015"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:58:07.404Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:58:07.405Z",
+          "status": "PASSED",
+          "durationMs": 601
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:58:08.008Z",
+          "status": "PASSED",
+          "durationMs": 1915
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated student fixture",
+          "at": "2026-11-24T14:58:09.926Z",
+          "status": "PASSED",
+          "durationMs": 2802
+        },
+        {
+          "phase": "Execution",
+          "description": "Hạn nộp trên tổng quan khớp đúng bài được mở",
+          "at": "2026-11-24T14:58:12.944Z",
+          "status": "FAILED",
+          "error": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'Mở trực tuyến'\n- '7/12/2026'\n",
+          "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'Mở trực tuyến'\n- '7/12/2026'\n\n    at file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/05-attempts-submissions/uc015/low-coverage.cases.js:18:14\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async Object.step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:76:25)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/05-attempts-submissions/uc015/low-coverage.cases.js:7:5\n    at async Object.run (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/ui/ui.js:117:7)\n    at async executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:103:5)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/cli.js:70:22",
+          "durationMs": 4165
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:58:17.328Z",
+          "status": "PASSED",
+          "durationMs": 573
+        }
+      ],
+      "screenshots": [
+        "UC015_AUTO_EXACT_DEADLINE/001-step.png",
+        "UC015_AUTO_EXACT_DEADLINE/002-failure.png",
+        "UC015_AUTO_EXACT_DEADLINE/003-final.png"
+      ],
+      "evidence": [
+        "UC015_AUTO_EXACT_DEADLINE/browser-network-and-loading.json",
+        "UC015_AUTO_EXACT_DEADLINE/api-responses.json"
+      ],
+      "actualData": {
+        "item": {
+          "message": "Tạo bài tập thành công.",
+          "id": 1944,
+          "moduleId": 2003,
+          "title": "SEL17955322775507f319d-READING-b6fe7fedc5",
+          "skill": "READING",
+          "instructions": "SRS READING: describe daily practice in English.",
+          "questions": [
+            {
+              "message": "Tạo câu hỏi thành công.",
+              "id": 933
+            }
+          ],
+          "classId": 621,
+          "owner": "teacher",
+          "maxSubmissions": 2
+        },
+        "closeAt": "2026-12-07T14:58:08.008Z"
+      },
+      "status": "FAILED",
+      "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'Mở trực tuyến'\n- '7/12/2026'\n",
+      "failureType": "ASSERTION_MISMATCH",
+      "durationMs": 10499,
+      "finishedAt": "2026-11-24T14:58:17.904Z",
+      "sourceRun": "2026-11-24T14-57-57-545Z",
+      "sourceReport": "test/selenium/reports/low-uc-deadline-retest-20261124-215757"
+    },
+    {
+      "id": "UC015_AUTO_REFRESH_NO_ATTEMPT",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC015",
+      "title": "Chỉ xem và tải lại tổng quan không tiêu hao lượt làm",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Chỉ xem và tải lại tổng quan không tiêu hao lượt làm. Đối chiếu UI và API theo procedure test/selenium/cases/05-attempts-submissions/uc015/low-coverage.cases.js.",
+      "expected": "Hai lần reload không tạo submission; số lượt đã nộp vẫn 0/3, CTA bắt đầu khả dụng.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC015": {
+          "pdfPage": 57,
+          "printedPage": 55
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-ASSIGN-DRAFT-HIDDEN",
+        "DEC-ATTEMPT-CONFIG",
+        "SRS-UC015"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:40:37.883Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:40:37.884Z",
+          "status": "PASSED",
+          "durationMs": 648
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:40:38.537Z",
+          "status": "PASSED",
+          "durationMs": 2044
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated student fixture",
+          "at": "2026-11-24T14:40:40.582Z",
+          "status": "PASSED",
+          "durationMs": 2373
+        },
+        {
+          "phase": "Execution",
+          "description": "Chỉ xem và tải lại tổng quan không tiêu hao lượt làm",
+          "at": "2026-11-24T14:40:43.104Z",
+          "status": "PASSED",
+          "durationMs": 5757
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:40:49.038Z",
+          "status": "PASSED",
+          "durationMs": 91
+        }
+      ],
+      "screenshots": [
+        "UC015_AUTO_REFRESH_NO_ATTEMPT/001-step.png",
+        "UC015_AUTO_REFRESH_NO_ATTEMPT/002-step.png",
+        "UC015_AUTO_REFRESH_NO_ATTEMPT/003-final.png"
+      ],
+      "evidence": [
+        "UC015_AUTO_REFRESH_NO_ATTEMPT/browser-network-and-loading.json",
+        "UC015_AUTO_REFRESH_NO_ATTEMPT/api-responses.json"
+      ],
+      "actualData": {
+        "item": {
+          "message": "Tạo bài tập thành công.",
+          "id": 1910,
+          "moduleId": 1969,
+          "title": "SEL17955311749651f5da5-READING-c9f70f55dd",
+          "skill": "READING",
+          "instructions": "SRS READING: describe daily practice in English.",
+          "questions": [
+            {
+              "message": "Tạo câu hỏi thành công.",
+              "id": 906
+            }
+          ],
+          "classId": 611,
+          "owner": "teacher",
+          "maxSubmissions": 3
+        }
+      },
+      "status": "PASSED",
+      "durationMs": 11247,
+      "finishedAt": "2026-11-24T14:40:49.130Z",
+      "sourceRun": "2026-11-24T14-39-34-959Z",
+      "sourceReport": "test/selenium/reports/low-uc-rerun-20261124-213933"
+    },
+    {
+      "id": "UC015_AUTO_FOREIGN_OVERVIEW",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC015",
+      "title": "URL tổng quan bài ngoài lớp không lộ đề hoặc tạo lượt",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. URL tổng quan bài ngoài lớp không lộ đề hoặc tạo lượt. Đối chiếu UI và API theo procedure test/selenium/cases/05-attempts-submissions/uc015/low-coverage.cases.js.",
+      "expected": "Owner đọc được bài đối chứng; học viên ngoài lớp nhận 403/404, UI không lộ tiêu đề/hướng dẫn, không có lượt làm.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC015": {
+          "pdfPage": 57,
+          "printedPage": 55
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-ASSIGN-DRAFT-HIDDEN",
+        "DEC-ATTEMPT-CONFIG",
+        "SRS-UC015"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:40:49.138Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:40:49.138Z",
+          "status": "PASSED",
+          "durationMs": 1362
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:40:50.503Z",
+          "status": "PASSED",
+          "durationMs": 2154
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated student fixture",
+          "at": "2026-11-24T14:40:52.658Z",
+          "status": "PASSED",
+          "durationMs": 1788
+        },
+        {
+          "phase": "Execution",
+          "description": "URL tổng quan bài ngoài lớp không lộ đề hoặc tạo lượt",
+          "at": "2026-11-24T14:40:54.628Z",
+          "status": "PASSED",
+          "durationMs": 2507
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:40:57.299Z",
+          "status": "PASSED",
+          "durationMs": 85
+        }
+      ],
+      "screenshots": [
+        "UC015_AUTO_FOREIGN_OVERVIEW/001-step.png",
+        "UC015_AUTO_FOREIGN_OVERVIEW/002-step.png",
+        "UC015_AUTO_FOREIGN_OVERVIEW/003-final.png"
+      ],
+      "evidence": [
+        "UC015_AUTO_FOREIGN_OVERVIEW/foreign-overview-denied.json",
+        "UC015_AUTO_FOREIGN_OVERVIEW/browser-network-and-loading.json",
+        "UC015_AUTO_FOREIGN_OVERVIEW/api-responses.json"
+      ],
+      "actualData": {
+        "item": {
+          "message": "Tạo bài tập thành công.",
+          "id": 1911,
+          "moduleId": 1970,
+          "title": "SEL17955311749651f5da5-READING-00db714868",
+          "skill": "READING",
+          "instructions": "SRS READING: describe daily practice in English.",
+          "questions": [
+            {
+              "message": "Tạo câu hỏi thành công.",
+              "id": 907
+            }
+          ],
+          "classId": 612,
+          "owner": "outsider",
+          "maxSubmissions": 2
+        }
+      },
+      "status": "PASSED",
+      "durationMs": 8248,
+      "finishedAt": "2026-11-24T14:40:57.386Z",
+      "sourceRun": "2026-11-24T14-39-34-959Z",
+      "sourceReport": "test/selenium/reports/low-uc-rerun-20261124-213933"
+    },
+    {
+      "id": "UC017_AUTO_PERMISSION_RECOVERY",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC017",
+      "title": "Từ chối micro, cấp lại quyền rồi ghi và nộp bản ghi thật",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Từ chối micro, cấp lại quyền rồi ghi và nộp bản ghi thật. Đối chiếu UI và API theo procedure test/selenium/cases/05-attempts-submissions/uc017/low-coverage.cases.js.",
+      "expected": "Lần đầu báo lỗi quyền micro; sau cấp quyền và reload ghi/nộp được, có audioStorageKey trên đáp án.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC017": {
+          "pdfPage": 62,
+          "printedPage": 60
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-SUBMIT-MODULE-ONLY",
+        "DEC-SPEAKING-AUDIO-PERSIST",
+        "DEC-SPEAKING-UPLOAD25",
+        "DEC-MULTIPART10",
+        "DEC-PRESIGNED-AUDIO",
+        "SRS-UC017"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:53:38.540Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:53:38.541Z",
+          "status": "PASSED",
+          "durationMs": 720
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:53:39.263Z",
+          "status": "PASSED",
+          "durationMs": 1200
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated student fixture",
+          "at": "2026-11-24T14:53:40.464Z",
+          "status": "PASSED",
+          "durationMs": 1640
+        },
+        {
+          "phase": "Execution",
+          "description": "Từ chối micro, cấp lại quyền rồi ghi và nộp bản ghi thật",
+          "at": "2026-11-24T14:53:42.252Z",
+          "status": "PASSED",
+          "durationMs": 16997
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:53:59.412Z",
+          "status": "PASSED",
+          "durationMs": 59
+        }
+      ],
+      "screenshots": [
+        "UC017_AUTO_PERMISSION_RECOVERY/001-step.png",
+        "UC017_AUTO_PERMISSION_RECOVERY/002-step.png",
+        "UC017_AUTO_PERMISSION_RECOVERY/003-final.png"
+      ],
+      "evidence": [
+        "UC017_AUTO_PERMISSION_RECOVERY/submitted-readback.json",
+        "UC017_AUTO_PERMISSION_RECOVERY/browser-network-and-loading.json",
+        "UC017_AUTO_PERMISSION_RECOVERY/api-responses.json"
+      ],
+      "actualData": {
+        "item": {
+          "message": "Tạo bài tập thành công.",
+          "id": 1936,
+          "moduleId": 1995,
+          "title": "SEL17955320002849e5e27-SPEAKING-2620c2ce58",
+          "skill": "SPEAKING",
+          "instructions": "SRS SPEAKING: describe daily practice in English.",
+          "questions": [],
+          "classId": 619,
+          "owner": "teacher",
+          "maxSubmissions": 2
+        }
+      },
+      "status": "PASSED",
+      "durationMs": 20933,
+      "finishedAt": "2026-11-24T14:53:59.473Z",
+      "sourceRun": "2026-11-24T14-53-20-279Z",
+      "sourceReport": "test/selenium/reports/low-uc-retest-20261124-215319"
+    },
+    {
+      "id": "UC017_AUTO_SAVED_PLAYBACK_RELOAD",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC017",
+      "title": "Phát bản ghi đã lưu sau tải lại kết quả, không dùng blob tạm",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Phát bản ghi đã lưu sau tải lại kết quả, không dùng blob tạm. Đối chiếu UI và API theo procedure test/selenium/cases/05-attempts-submissions/uc017/low-coverage.cases.js.",
+      "expected": "Sau reload, audio HTTPS lưu trên máy chủ phát tiến thời gian; bài đã nộp có khóa audio riêng tư.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC017": {
+          "pdfPage": 62,
+          "printedPage": 60
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-SUBMIT-MODULE-ONLY",
+        "DEC-SPEAKING-AUDIO-PERSIST",
+        "DEC-SPEAKING-UPLOAD25",
+        "DEC-MULTIPART10",
+        "DEC-PRESIGNED-AUDIO",
+        "SRS-UC017"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:53:59.481Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:53:59.482Z",
+          "status": "PASSED",
+          "durationMs": 655
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:54:00.140Z",
+          "status": "PASSED",
+          "durationMs": 5006
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated student fixture",
+          "at": "2026-11-24T14:54:05.148Z",
+          "status": "PASSED",
+          "durationMs": 2266
+        },
+        {
+          "phase": "Execution",
+          "description": "Phát bản ghi đã lưu sau tải lại kết quả, không dùng blob tạm",
+          "at": "2026-11-24T14:54:07.540Z",
+          "status": "PASSED",
+          "durationMs": 7763
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:54:15.481Z",
+          "status": "PASSED",
+          "durationMs": 106
+        }
+      ],
+      "screenshots": [
+        "UC017_AUTO_SAVED_PLAYBACK_RELOAD/001-step.png",
+        "UC017_AUTO_SAVED_PLAYBACK_RELOAD/002-step.png",
+        "UC017_AUTO_SAVED_PLAYBACK_RELOAD/003-final.png"
+      ],
+      "evidence": [
+        "UC017_AUTO_SAVED_PLAYBACK_RELOAD/private-audio-playback.json",
+        "UC017_AUTO_SAVED_PLAYBACK_RELOAD/browser-network-and-loading.json",
+        "UC017_AUTO_SAVED_PLAYBACK_RELOAD/api-responses.json"
+      ],
+      "actualData": {
+        "item": {
+          "message": "Tạo bài tập thành công.",
+          "id": 1937,
+          "moduleId": 1996,
+          "title": "SEL17955320002849e5e27-SPEAKING-92a111c8cb",
+          "skill": "SPEAKING",
+          "instructions": "SRS SPEAKING: describe daily practice in English.",
+          "questions": [],
+          "classId": 619,
+          "owner": "teacher",
+          "maxSubmissions": 2
+        },
+        "submissionId": 1400,
+        "submissionModuleId": 1460
+      },
+      "status": "PASSED",
+      "durationMs": 16108,
+      "finishedAt": "2026-11-24T14:54:15.589Z",
+      "sourceRun": "2026-11-24T14-53-20-279Z",
+      "sourceReport": "test/selenium/reports/low-uc-retest-20261124-215319"
+    },
+    {
+      "id": "UC018_AUTO_DISTINCT_ANSWERS",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC018",
+      "title": "Ba câu trả lời khác nhau được lưu đúng questionId",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Ba câu trả lời khác nhau được lưu đúng questionId. Đối chiếu UI và API theo procedure test/selenium/cases/05-attempts-submissions/uc018/low-coverage.cases.js.",
+      "expected": "Ba questionId khác nhau lưu đúng apple/banana/orange, không thiếu hay trùng câu.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC018": {
+          "pdfPage": 65,
+          "printedPage": 63
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-SUBMIT-MODULE-ONLY",
+        "DEC-QUIZ-RENDER",
+        "SRS-UC018"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:41:21.760Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:41:21.762Z",
+          "status": "PASSED",
+          "durationMs": 1024
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:41:22.788Z",
+          "status": "PASSED",
+          "durationMs": 3361
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated student fixture",
+          "at": "2026-11-24T14:41:26.150Z",
+          "status": "PASSED",
+          "durationMs": 2215
+        },
+        {
+          "phase": "Execution",
+          "description": "Ba câu trả lời khác nhau được lưu đúng questionId",
+          "at": "2026-11-24T14:41:28.520Z",
+          "status": "PASSED",
+          "durationMs": 11727
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:41:40.423Z",
+          "status": "PASSED",
+          "durationMs": 59
+        }
+      ],
+      "screenshots": [
+        "UC018_AUTO_DISTINCT_ANSWERS/001-step.png",
+        "UC018_AUTO_DISTINCT_ANSWERS/002-step.png",
+        "UC018_AUTO_DISTINCT_ANSWERS/003-final.png"
+      ],
+      "evidence": [
+        "UC018_AUTO_DISTINCT_ANSWERS/submitted-readback.json",
+        "UC018_AUTO_DISTINCT_ANSWERS/exact-question-answers.json",
+        "UC018_AUTO_DISTINCT_ANSWERS/browser-network-and-loading.json",
+        "UC018_AUTO_DISTINCT_ANSWERS/api-responses.json"
+      ],
+      "actualData": {
+        "skill": "READING",
+        "maxSubmissions": 2,
+        "input": "apple"
+      },
+      "status": "PASSED",
+      "durationMs": 18724,
+      "finishedAt": "2026-11-24T14:41:40.483Z",
+      "sourceRun": "2026-11-24T14-39-34-959Z",
+      "sourceReport": "test/selenium/reports/low-uc-rerun-20261124-213933"
+    },
+    {
+      "id": "UC018_AUTO_EDIT_BEFORE_SUBMIT",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC018",
+      "title": "Sửa đáp án trước nộp: chỉ lưu giá trị cuối",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Sửa đáp án trước nộp: chỉ lưu giá trị cuối. Đối chiếu UI và API theo procedure test/selenium/cases/05-attempts-submissions/uc018/low-coverage.cases.js.",
+      "expected": "Câu đầu chỉ lưu đáp án apple cuối cùng, không giữ giá trị obsolete.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC018": {
+          "pdfPage": 65,
+          "printedPage": 63
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-SUBMIT-MODULE-ONLY",
+        "DEC-QUIZ-RENDER",
+        "SRS-UC018"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:41:40.493Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:41:40.494Z",
+          "status": "PASSED",
+          "durationMs": 675
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:41:41.171Z",
+          "status": "PASSED",
+          "durationMs": 1951
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated student fixture",
+          "at": "2026-11-24T14:41:43.123Z",
+          "status": "PASSED",
+          "durationMs": 2263
+        },
+        {
+          "phase": "Execution",
+          "description": "Sửa đáp án trước nộp: chỉ lưu giá trị cuối",
+          "at": "2026-11-24T14:41:45.465Z",
+          "status": "PASSED",
+          "durationMs": 10406
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:41:56.057Z",
+          "status": "PASSED",
+          "durationMs": 94
+        }
+      ],
+      "screenshots": [
+        "UC018_AUTO_EDIT_BEFORE_SUBMIT/001-step.png",
+        "UC018_AUTO_EDIT_BEFORE_SUBMIT/002-step.png",
+        "UC018_AUTO_EDIT_BEFORE_SUBMIT/003-final.png"
+      ],
+      "evidence": [
+        "UC018_AUTO_EDIT_BEFORE_SUBMIT/submitted-readback.json",
+        "UC018_AUTO_EDIT_BEFORE_SUBMIT/exact-question-answers.json",
+        "UC018_AUTO_EDIT_BEFORE_SUBMIT/browser-network-and-loading.json",
+        "UC018_AUTO_EDIT_BEFORE_SUBMIT/api-responses.json"
+      ],
+      "actualData": {
+        "skill": "READING",
+        "maxSubmissions": 2,
+        "input": "apple"
+      },
+      "status": "PASSED",
+      "durationMs": 15659,
+      "finishedAt": "2026-11-24T14:41:56.152Z",
+      "sourceRun": "2026-11-24T14-39-34-959Z",
+      "sourceReport": "test/selenium/reports/low-uc-rerun-20261124-213933"
+    },
+    {
+      "id": "UC018_AUTO_NAVIGATION_RETAINS",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC018",
+      "title": "Chuyển câu qua lại giữ đúng đáp án từng câu đến khi nộp",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Chuyển câu qua lại giữ đúng đáp án từng câu đến khi nộp. Đối chiếu UI và API theo procedure test/selenium/cases/05-attempts-submissions/uc018/low-coverage.cases.js.",
+      "expected": "Chuyển qua lại ba câu giữ đúng từng giá trị; nộp xong API khớp toàn bộ ánh xạ câu/đáp án.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC018": {
+          "pdfPage": 65,
+          "printedPage": 63
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-SUBMIT-MODULE-ONLY",
+        "DEC-QUIZ-RENDER",
+        "SRS-UC018"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:41:56.162Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:41:56.163Z",
+          "status": "PASSED",
+          "durationMs": 687
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:41:56.853Z",
+          "status": "PASSED",
+          "durationMs": 3230
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated student fixture",
+          "at": "2026-11-24T14:42:00.084Z",
+          "status": "PASSED",
+          "durationMs": 2007
+        },
+        {
+          "phase": "Execution",
+          "description": "Chuyển câu qua lại giữ đúng đáp án từng câu đến khi nộp",
+          "at": "2026-11-24T14:42:02.257Z",
+          "status": "PASSED",
+          "durationMs": 11577
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:42:14.040Z",
+          "status": "PASSED",
+          "durationMs": 59
+        }
+      ],
+      "screenshots": [
+        "UC018_AUTO_NAVIGATION_RETAINS/001-step.png",
+        "UC018_AUTO_NAVIGATION_RETAINS/002-step.png",
+        "UC018_AUTO_NAVIGATION_RETAINS/003-final.png"
+      ],
+      "evidence": [
+        "UC018_AUTO_NAVIGATION_RETAINS/submitted-readback.json",
+        "UC018_AUTO_NAVIGATION_RETAINS/exact-question-answers.json",
+        "UC018_AUTO_NAVIGATION_RETAINS/browser-network-and-loading.json",
+        "UC018_AUTO_NAVIGATION_RETAINS/api-responses.json"
+      ],
+      "actualData": {
+        "skill": "READING",
+        "maxSubmissions": 2,
+        "input": "apple"
+      },
+      "status": "PASSED",
+      "durationMs": 17938,
+      "finishedAt": "2026-11-24T14:42:14.100Z",
+      "sourceRun": "2026-11-24T14-39-34-959Z",
+      "sourceReport": "test/selenium/reports/low-uc-rerun-20261124-213933"
+    },
+    {
+      "id": "UC019_AUTO_DISTINCT_GAPS",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC019",
+      "title": "Nghe audio thật và lưu ba chỗ trống khác nhau đúng câu",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Nghe audio thật và lưu ba chỗ trống khác nhau đúng câu. Đối chiếu UI và API theo procedure test/selenium/cases/05-attempts-submissions/uc019/low-coverage.cases.js.",
+      "expected": "Audio phát được; ba chỗ trống morning/library/seven lưu đúng questionId.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC019": {
+          "pdfPage": 67,
+          "printedPage": 65
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-SUBMIT-MODULE-ONLY",
+        "DEC-QUIZ-RENDER",
+        "DEC-PRESIGNED-AUDIO",
+        "DEC-LISTEN-UNLIMITED",
+        "SRS-UC019"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:54:15.597Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:54:15.598Z",
+          "status": "PASSED",
+          "durationMs": 758
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:54:16.358Z",
+          "status": "PASSED",
+          "durationMs": 4581
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated student fixture",
+          "at": "2026-11-24T14:54:20.940Z",
+          "status": "PASSED",
+          "durationMs": 2285
+        },
+        {
+          "phase": "Execution",
+          "description": "Nghe audio thật và lưu ba chỗ trống khác nhau đúng câu",
+          "at": "2026-11-24T14:54:23.401Z",
+          "status": "PASSED",
+          "durationMs": 12061
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:54:35.662Z",
+          "status": "PASSED",
+          "durationMs": 110
+        }
+      ],
+      "screenshots": [
+        "UC019_AUTO_DISTINCT_GAPS/001-step.png",
+        "UC019_AUTO_DISTINCT_GAPS/002-step.png",
+        "UC019_AUTO_DISTINCT_GAPS/003-final.png"
+      ],
+      "evidence": [
+        "UC019_AUTO_DISTINCT_GAPS/submitted-readback.json",
+        "UC019_AUTO_DISTINCT_GAPS/exact-question-answers.json",
+        "UC019_AUTO_DISTINCT_GAPS/browser-network-and-loading.json",
+        "UC019_AUTO_DISTINCT_GAPS/api-responses.json"
+      ],
+      "actualData": {
+        "skill": "LISTENING",
+        "maxSubmissions": 2,
+        "input": "apple"
+      },
+      "status": "PASSED",
+      "durationMs": 20176,
+      "finishedAt": "2026-11-24T14:54:35.773Z",
+      "sourceRun": "2026-11-24T14-53-20-279Z",
+      "sourceReport": "test/selenium/reports/low-uc-retest-20261124-215319"
+    },
+    {
+      "id": "UC026_AUTO_FULL_TRANSCRIPT",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC026",
+      "title": "Toàn bộ transcript Speaking trên UI khớp kết quả AI thực",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Toàn bộ transcript Speaking trên UI khớp kết quả AI thực. Đối chiếu UI và API theo procedure test/selenium/cases/06-grading-scores/uc026/low-coverage.cases.js.",
+      "expected": "Toàn bộ transcript hiển thị khớp kết quả AI thật cả trước và sau reload; AI không trả kết quả thì BLOCKED.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC026": {
+          "pdfPage": 85,
+          "printedPage": 83
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-AI-PERSISTED-RESULT",
+        "DEC-AI-NO-FAKE-FALLBACK",
+        "SRS-UC026"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:42:37.624Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:42:37.625Z",
+          "status": "PASSED",
+          "durationMs": 649
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:42:38.276Z",
+          "status": "PASSED",
+          "durationMs": 4822
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated teacher fixture",
+          "at": "2026-11-24T14:42:43.099Z",
+          "status": "PASSED",
+          "durationMs": 2188
+        },
+        {
+          "phase": "Execution",
+          "description": "Toàn bộ transcript Speaking trên UI khớp kết quả AI thực",
+          "at": "2026-11-24T14:42:45.395Z",
+          "status": "FAILED",
+          "error": "TimeoutError: Missing visible control .tsd-speaking-transcript-text\nWait timed out after 10177ms",
+          "stack": "TimeoutError: Missing visible control .tsd-speaking-transcript-text\nWait timed out after 10177ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)",
+          "durationMs": 76361
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:44:01.973Z",
+          "status": "PASSED",
+          "durationMs": 81
+        }
+      ],
+      "screenshots": [
+        "UC026_AUTO_FULL_TRANSCRIPT/001-step.png",
+        "UC026_AUTO_FULL_TRANSCRIPT/002-failure.png",
+        "UC026_AUTO_FULL_TRANSCRIPT/003-final.png"
+      ],
+      "evidence": [
+        "UC026_AUTO_FULL_TRANSCRIPT/actual-speaking-ai.json",
+        "UC026_AUTO_FULL_TRANSCRIPT/browser-network-and-loading.json",
+        "UC026_AUTO_FULL_TRANSCRIPT/api-responses.json"
+      ],
+      "actualData": {
+        "assignmentId": 1918,
+        "title": "SEL17955311749651f5da5-SPEAKING-8a39e9ecee",
+        "submissionId": 1381,
+        "skill": "SPEAKING",
+        "maxScore": 10
+      },
+      "status": "FAILED",
+      "reason": "TimeoutError: Missing visible control .tsd-speaking-transcript-text\nWait timed out after 10177ms",
+      "failureType": "UI_WAIT_MISMATCH",
+      "durationMs": 84431,
+      "finishedAt": "2026-11-24T14:44:02.056Z",
+      "sourceRun": "2026-11-24T14-39-34-959Z",
+      "sourceReport": "test/selenium/reports/low-uc-rerun-20261124-213933"
+    },
+    {
+      "id": "UC026_AUTO_SUGGESTION_NOT_OFFICIAL",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC026",
+      "title": "Điểm AI Speaking hiển thị đúng nhưng chưa thành điểm chính thức",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Điểm AI Speaking hiển thị đúng nhưng chưa thành điểm chính thức. Đối chiếu UI và API theo procedure test/selenium/cases/06-grading-scores/uc026/low-coverage.cases.js.",
+      "expected": "Điểm đề xuất tại panel Speaking khớp AI, thuộc 0..10; finalScore vẫn null, chưa COMPLETED sau reload.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC026": {
+          "pdfPage": 85,
+          "printedPage": 83
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-AI-PERSISTED-RESULT",
+        "DEC-AI-NO-FAKE-FALLBACK",
+        "SRS-UC026"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:44:02.068Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:44:02.069Z",
+          "status": "PASSED",
+          "durationMs": 641
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:44:02.711Z",
+          "status": "PASSED",
+          "durationMs": 5319
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated teacher fixture",
+          "at": "2026-11-24T14:44:08.031Z",
+          "status": "PASSED",
+          "durationMs": 2415
+        },
+        {
+          "phase": "Execution",
+          "description": "Điểm AI Speaking hiển thị đúng nhưng chưa thành điểm chính thức",
+          "at": "2026-11-24T14:44:10.606Z",
+          "status": "BLOCKED",
+          "error": "Blocked: Actual Speaking AI failed to produce a transcript.",
+          "stack": "Blocked: Actual Speaking AI failed to produce a transcript.\n    at actualSpeakingAI (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/low-uc-support.js:58:65)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/06-grading-scores/uc026/low-coverage.cases.js:18:28\n    at async Object.step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:76:25)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/06-grading-scores/uc026/low-coverage.cases.js:17:5\n    at async Object.run (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/ui/ui.js:117:7)\n    at async executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:103:5)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/cli.js:70:22",
+          "durationMs": 73510
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:45:24.316Z",
+          "status": "PASSED",
+          "durationMs": 76
+        }
+      ],
+      "screenshots": [
+        "UC026_AUTO_SUGGESTION_NOT_OFFICIAL/001-step.png",
+        "UC026_AUTO_SUGGESTION_NOT_OFFICIAL/002-failure.png",
+        "UC026_AUTO_SUGGESTION_NOT_OFFICIAL/003-final.png"
+      ],
+      "evidence": [
+        "UC026_AUTO_SUGGESTION_NOT_OFFICIAL/browser-network-and-loading.json",
+        "UC026_AUTO_SUGGESTION_NOT_OFFICIAL/api-responses.json"
+      ],
+      "actualData": {
+        "assignmentId": 1919,
+        "title": "SEL17955311749651f5da5-SPEAKING-67b19bd1d3",
+        "submissionId": 1382,
+        "skill": "SPEAKING",
+        "maxScore": 10
+      },
+      "status": "BLOCKED",
+      "reason": "Blocked: Actual Speaking AI failed to produce a transcript.",
+      "failureType": "PREREQUISITE_OR_ORACLE",
+      "durationMs": 82325,
+      "finishedAt": "2026-11-24T14:45:24.393Z",
+      "sourceRun": "2026-11-24T14-39-34-959Z",
+      "sourceReport": "test/selenium/reports/low-uc-rerun-20261124-213933"
+    },
+    {
+      "id": "UC026_AUTO_TEACHER_OVERRIDES_AI",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC026",
+      "title": "Giáo viên quyết định điểm khác đề xuất AI và học viên nhận đúng điểm đó",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Giáo viên quyết định điểm khác đề xuất AI và học viên nhận đúng điểm đó. Đối chiếu UI và API theo procedure test/selenium/cases/06-grading-scores/uc026/low-coverage.cases.js.",
+      "expected": "Giáo viên lưu một điểm khác đề xuất AI; API và kết quả học viên hiển thị đúng điểm giáo viên chọn.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC026": {
+          "pdfPage": 85,
+          "printedPage": 83
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-AI-PERSISTED-RESULT",
+        "DEC-AI-NO-FAKE-FALLBACK",
+        "SRS-UC026"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:45:24.408Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:45:24.409Z",
+          "status": "PASSED",
+          "durationMs": 680
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:45:25.091Z",
+          "status": "PASSED",
+          "durationMs": 5725
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated teacher fixture",
+          "at": "2026-11-24T14:45:30.817Z",
+          "status": "PASSED",
+          "durationMs": 2413
+        },
+        {
+          "phase": "Execution",
+          "description": "Giáo viên quyết định điểm khác đề xuất AI và học viên nhận đúng điểm đó",
+          "at": "2026-11-24T14:45:33.421Z",
+          "status": "BLOCKED",
+          "error": "Blocked: Actual Speaking AI failed to produce a transcript.",
+          "stack": "Blocked: Actual Speaking AI failed to produce a transcript.\n    at actualSpeakingAI (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/low-uc-support.js:58:65)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/06-grading-scores/uc026/low-coverage.cases.js:31:28\n    at async Object.step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:76:25)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/06-grading-scores/uc026/low-coverage.cases.js:30:5\n    at async Object.run (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/ui/ui.js:117:7)\n    at async executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:103:5)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/cli.js:70:22",
+          "durationMs": 73044
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:46:46.650Z",
+          "status": "PASSED",
+          "durationMs": 76
+        }
+      ],
+      "screenshots": [
+        "UC026_AUTO_TEACHER_OVERRIDES_AI/001-step.png",
+        "UC026_AUTO_TEACHER_OVERRIDES_AI/002-failure.png",
+        "UC026_AUTO_TEACHER_OVERRIDES_AI/003-final.png"
+      ],
+      "evidence": [
+        "UC026_AUTO_TEACHER_OVERRIDES_AI/browser-network-and-loading.json",
+        "UC026_AUTO_TEACHER_OVERRIDES_AI/api-responses.json"
+      ],
+      "actualData": {
+        "assignmentId": 1920,
+        "title": "SEL17955311749651f5da5-SPEAKING-31cc039de0",
+        "submissionId": 1383,
+        "skill": "SPEAKING",
+        "maxScore": 10
+      },
+      "status": "BLOCKED",
+      "reason": "Blocked: Actual Speaking AI failed to produce a transcript.",
+      "failureType": "PREREQUISITE_OR_ORACLE",
+      "durationMs": 82319,
+      "finishedAt": "2026-11-24T14:46:46.728Z",
+      "sourceRun": "2026-11-24T14-39-34-959Z",
+      "sourceReport": "test/selenium/reports/low-uc-rerun-20261124-213933"
+    },
+    {
+      "id": "UC027_AUTO_UNEQUAL_QUESTION_WEIGHTS",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC027",
+      "title": "Hai câu trọng số 3 và 7: chỉ đúng câu đầu phải được 3/10",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Hai câu trọng số 3 và 7: chỉ đúng câu đầu phải được 3/10. Đối chiếu UI và API theo procedure test/selenium/cases/06-grading-scores/uc027/low-coverage.cases.js.",
+      "expected": "Điểm hai câu xác nhận là 3 và 7; chỉ đúng câu 3 điểm thì chấm tự động 3/10 và UI hiển thị 3.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC027": {
+          "pdfPage": 88,
+          "printedPage": 86
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-QUESTION-CORRECT-ANSWER",
+        "DEC-ANSWER-NORMALIZE",
+        "DEC-ANSWER-CAMELCASE",
+        "SRS-UC027"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:54:35.782Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:54:35.783Z",
+          "status": "PASSED",
+          "durationMs": 750
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:54:36.534Z",
+          "status": "PASSED",
+          "durationMs": 4622
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated student fixture",
+          "at": "2026-11-24T14:54:41.157Z",
+          "status": "PASSED",
+          "durationMs": 2161
+        },
+        {
+          "phase": "Execution",
+          "description": "Hai câu trọng số 3 và 7: chỉ đúng câu đầu phải được 3/10",
+          "at": "2026-11-24T14:54:43.539Z",
+          "status": "PASSED",
+          "durationMs": 15025
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:54:58.797Z",
+          "status": "PASSED",
+          "durationMs": 268
+        }
+      ],
+      "screenshots": [
+        "UC027_AUTO_UNEQUAL_QUESTION_WEIGHTS/001-step.png",
+        "UC027_AUTO_UNEQUAL_QUESTION_WEIGHTS/002-step.png",
+        "UC027_AUTO_UNEQUAL_QUESTION_WEIGHTS/003-final.png"
+      ],
+      "evidence": [
+        "UC027_AUTO_UNEQUAL_QUESTION_WEIGHTS/submitted-readback.json",
+        "UC027_AUTO_UNEQUAL_QUESTION_WEIGHTS/weighted-auto-grade.json",
+        "UC027_AUTO_UNEQUAL_QUESTION_WEIGHTS/browser-network-and-loading.json",
+        "UC027_AUTO_UNEQUAL_QUESTION_WEIGHTS/api-responses.json"
+      ],
+      "actualData": {
+        "item": {
+          "message": "Tạo bài tập thành công.",
+          "id": 1939,
+          "moduleId": 1998,
+          "title": "SEL17955320002849e5e27-READING-908e915acc",
+          "skill": "READING",
+          "instructions": "SRS READING: describe daily practice in English.",
+          "questions": [
+            {
+              "message": "Tạo câu hỏi thành công.",
+              "id": 930
+            },
+            {
+              "message": "Tạo câu hỏi thành công.",
+              "id": 931
+            }
+          ],
+          "classId": 619,
+          "owner": "teacher",
+          "maxSubmissions": 2
+        }
+      },
+      "status": "PASSED",
+      "durationMs": 23283,
+      "finishedAt": "2026-11-24T14:54:59.066Z",
+      "sourceRun": "2026-11-24T14-53-20-279Z",
+      "sourceReport": "test/selenium/reports/low-uc-retest-20261124-215319"
+    },
+    {
+      "id": "UC029_AUTO_ZERO_VS_PENDING",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC029",
+      "title": "Bảng điểm phân biệt điểm 0 đã chấm và ô chờ chấm của bài khác",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Bảng điểm phân biệt điểm 0 đã chấm và ô chờ chấm của bài khác. Đối chiếu UI và API theo procedure test/selenium/cases/06-grading-scores/uc029/low-coverage.cases.js.",
+      "expected": "Đúng ô điểm chuẩn hóa bài đã chấm là số 0; bài còn chờ có placeholder và nhãn chờ/đang chấm.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC029": {
+          "pdfPage": 94,
+          "printedPage": 92
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-STUDENT-GRADE-IDENTITY",
+        "SRS-UC029",
+        "DEC-SCORE-DISPLAY-TEN",
+        "DEC-GRADEBOOK-DATE-RANGE"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:47:10.730Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:47:10.731Z",
+          "status": "PASSED",
+          "durationMs": 689
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:47:11.422Z",
+          "status": "PASSED",
+          "durationMs": 10608
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated student fixture",
+          "at": "2026-11-24T14:47:22.031Z",
+          "status": "PASSED",
+          "durationMs": 2556
+        },
+        {
+          "phase": "Execution",
+          "description": "Bảng điểm phân biệt điểm 0 đã chấm và ô chờ chấm của bài khác",
+          "at": "2026-11-24T14:47:24.769Z",
+          "status": "PASSED",
+          "durationMs": 2495
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:47:27.464Z",
+          "status": "PASSED",
+          "durationMs": 87
+        }
+      ],
+      "screenshots": [
+        "UC029_AUTO_ZERO_VS_PENDING/001-step.png",
+        "UC029_AUTO_ZERO_VS_PENDING/002-step.png",
+        "UC029_AUTO_ZERO_VS_PENDING/003-final.png"
+      ],
+      "evidence": [
+        "UC029_AUTO_ZERO_VS_PENDING/browser-network-and-loading.json",
+        "UC029_AUTO_ZERO_VS_PENDING/api-responses.json"
+      ],
+      "actualData": {
+        "zero": {
+          "item": {
+            "message": "Tạo bài tập thành công.",
+            "id": 1922,
+            "moduleId": 1981,
+            "title": "SEL17955311749651f5da5-WRITING-2d9d02f167",
+            "skill": "WRITING",
+            "instructions": "SRS WRITING: describe daily practice in English.",
+            "questions": [],
+            "classId": 611,
+            "owner": "teacher",
+            "maxSubmissions": 2
+          },
+          "submissionId": 1385,
+          "submissionModuleId": 1445,
+          "grading": {
+            "id": 1445,
+            "method": "TEACHER_MANUAL",
+            "status": "PENDING",
+            "finalScore": null
+          },
+          "publicData": {
+            "assignmentId": 1922,
+            "title": "SEL17955311749651f5da5-WRITING-2d9d02f167",
+            "submissionId": 1385,
+            "skill": "WRITING",
+            "maxScore": 10
+          }
+        },
+        "pending": {
+          "item": {
+            "message": "Tạo bài tập thành công.",
+            "id": 1923,
+            "moduleId": 1982,
+            "title": "SEL17955311749651f5da5-WRITING-944d8965d3",
+            "skill": "WRITING",
+            "instructions": "SRS WRITING: describe daily practice in English.",
+            "questions": [],
+            "classId": 611,
+            "owner": "teacher",
+            "maxSubmissions": 2
+          },
+          "submissionId": 1386,
+          "submissionModuleId": 1446,
+          "grading": {
+            "id": 1446,
+            "method": "TEACHER_MANUAL",
+            "status": "PENDING",
+            "finalScore": null
+          },
+          "publicData": {
+            "assignmentId": 1923,
+            "title": "SEL17955311749651f5da5-WRITING-944d8965d3",
+            "submissionId": 1386,
+            "skill": "WRITING",
+            "maxScore": 10
+          }
+        }
+      },
+      "status": "PASSED",
+      "durationMs": 16823,
+      "finishedAt": "2026-11-24T14:47:27.553Z",
+      "sourceRun": "2026-11-24T14-39-34-959Z",
+      "sourceReport": "test/selenium/reports/low-uc-rerun-20261124-213933"
+    },
+    {
+      "id": "UC029_AUTO_DISTINCT_SKILL_SCORES",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC029",
+      "title": "Điểm từng bài và kỹ năng không bị gán chéo giữa hai hàng",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Điểm từng bài và kỹ năng không bị gán chéo giữa hai hàng. Đối chiếu UI và API theo procedure test/selenium/cases/06-grading-scores/uc029/low-coverage.cases.js.",
+      "expected": "Đúng hàng Reading hiển thị 3 và Writing hiển thị 8 tại cột thang 10, không lấy nhầm cột ngày hoặc điểm thô.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC029": {
+          "pdfPage": 94,
+          "printedPage": 92
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-STUDENT-GRADE-IDENTITY",
+        "SRS-UC029",
+        "DEC-SCORE-DISPLAY-TEN",
+        "DEC-GRADEBOOK-DATE-RANGE"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:47:27.565Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:47:27.566Z",
+          "status": "PASSED",
+          "durationMs": 617
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:47:28.184Z",
+          "status": "PASSED",
+          "durationMs": 10711
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated student fixture",
+          "at": "2026-11-24T14:47:38.897Z",
+          "status": "PASSED",
+          "durationMs": 2818
+        },
+        {
+          "phase": "Execution",
+          "description": "Điểm từng bài và kỹ năng không bị gán chéo giữa hai hàng",
+          "at": "2026-11-24T14:47:41.840Z",
+          "status": "PASSED",
+          "durationMs": 2190
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:47:44.229Z",
+          "status": "PASSED",
+          "durationMs": 75
+        }
+      ],
+      "screenshots": [
+        "UC029_AUTO_DISTINCT_SKILL_SCORES/001-step.png",
+        "UC029_AUTO_DISTINCT_SKILL_SCORES/002-step.png",
+        "UC029_AUTO_DISTINCT_SKILL_SCORES/003-final.png"
+      ],
+      "evidence": [
+        "UC029_AUTO_DISTINCT_SKILL_SCORES/browser-network-and-loading.json",
+        "UC029_AUTO_DISTINCT_SKILL_SCORES/api-responses.json"
+      ],
+      "actualData": {
+        "reading": {
+          "item": {
+            "message": "Tạo bài tập thành công.",
+            "id": 1924,
+            "moduleId": 1983,
+            "title": "SEL17955311749651f5da5-READING-7db464e3c4",
+            "skill": "READING",
+            "instructions": "SRS READING: describe daily practice in English.",
+            "questions": [
+              {
+                "message": "Tạo câu hỏi thành công.",
+                "id": 920
+              }
+            ],
+            "classId": 611,
+            "owner": "teacher",
+            "maxSubmissions": 2
+          },
+          "submissionId": 1387,
+          "submissionModuleId": 1447,
+          "grading": {
+            "id": 1447,
+            "method": "AUTO",
+            "status": "COMPLETED",
+            "finalScore": 10
+          },
+          "publicData": {
+            "assignmentId": 1924,
+            "title": "SEL17955311749651f5da5-READING-7db464e3c4",
+            "submissionId": 1387,
+            "skill": "READING",
+            "maxScore": 10
+          }
+        },
+        "writing": {
+          "item": {
+            "message": "Tạo bài tập thành công.",
+            "id": 1925,
+            "moduleId": 1984,
+            "title": "SEL17955311749651f5da5-WRITING-4025fad8bb",
+            "skill": "WRITING",
+            "instructions": "SRS WRITING: describe daily practice in English.",
+            "questions": [],
+            "classId": 611,
+            "owner": "teacher",
+            "maxSubmissions": 2
+          },
+          "submissionId": 1388,
+          "submissionModuleId": 1448,
+          "grading": {
+            "id": 1448,
+            "method": "TEACHER_MANUAL",
+            "status": "PENDING",
+            "finalScore": null
+          },
+          "publicData": {
+            "assignmentId": 1925,
+            "title": "SEL17955311749651f5da5-WRITING-4025fad8bb",
+            "submissionId": 1388,
+            "skill": "WRITING",
+            "maxScore": 10
+          }
+        }
+      },
+      "status": "PASSED",
+      "durationMs": 16741,
+      "finishedAt": "2026-11-24T14:47:44.306Z",
+      "sourceRun": "2026-11-24T14-39-34-959Z",
+      "sourceReport": "test/selenium/reports/low-uc-rerun-20261124-213933"
+    },
+    {
+      "id": "UC030_AUTO_ADJUST_TO_ZERO",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC030",
+      "title": "Điều chỉnh điểm 5 xuống 0, lưu lý do và lịch sử chính xác",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Điều chỉnh điểm 5 xuống 0, lưu lý do và lịch sử chính xác. Đối chiếu UI và API theo procedure test/selenium/cases/06-grading-scores/uc030/low-coverage.cases.js.",
+      "expected": "Điểm mới 0 tồn tại khi mở lại; đúng một audit mới 5→0 kèm lý do đã nhập.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC030": {
+          "pdfPage": 97,
+          "printedPage": 95
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-GRADE-ADJUST-AUDIT",
+        "SRS-UC030"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:54:59.074Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:54:59.075Z",
+          "status": "PASSED",
+          "durationMs": 923
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:55:00.000Z",
+          "status": "PASSED",
+          "durationMs": 4184
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated teacher fixture",
+          "at": "2026-11-24T14:55:04.186Z",
+          "status": "PASSED",
+          "durationMs": 2395
+        },
+        {
+          "phase": "Execution",
+          "description": "Mở bài nộp fixture để chấm",
+          "at": "2026-11-24T14:55:06.796Z",
+          "status": "PASSED",
+          "durationMs": 9947
+        },
+        {
+          "phase": "Execution",
+          "description": "Điều chỉnh điểm 5 xuống 0, lưu lý do và lịch sử chính xác",
+          "at": "2026-11-24T14:55:16.935Z",
+          "status": "PASSED",
+          "durationMs": 23373
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:55:40.524Z",
+          "status": "PASSED",
+          "durationMs": 73
+        }
+      ],
+      "screenshots": [
+        "UC030_AUTO_ADJUST_TO_ZERO/001-step.png",
+        "UC030_AUTO_ADJUST_TO_ZERO/002-step.png",
+        "UC030_AUTO_ADJUST_TO_ZERO/003-step.png",
+        "UC030_AUTO_ADJUST_TO_ZERO/004-final.png"
+      ],
+      "evidence": [
+        "UC030_AUTO_ADJUST_TO_ZERO/final-grade.json",
+        "UC030_AUTO_ADJUST_TO_ZERO/zero-adjustment-audit.json",
+        "UC030_AUTO_ADJUST_TO_ZERO/browser-network-and-loading.json",
+        "UC030_AUTO_ADJUST_TO_ZERO/api-responses.json"
+      ],
+      "actualData": {
+        "assignmentId": 1940,
+        "title": "SEL17955320002849e5e27-WRITING-f5dd84e8dc",
+        "submissionId": 1403,
+        "skill": "WRITING",
+        "maxScore": 10
+      },
+      "status": "PASSED",
+      "durationMs": 41525,
+      "finishedAt": "2026-11-24T14:55:40.599Z",
+      "sourceRun": "2026-11-24T14-53-20-279Z",
+      "sourceReport": "test/selenium/reports/low-uc-retest-20261124-215319"
+    },
+    {
+      "id": "UC030_AUTO_MULTIPLE_AUDIT_ENTRIES",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC030",
+      "title": "Hai lần điều chỉnh giữ cả hai mốc điểm và lý do riêng",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Hai lần điều chỉnh giữ cả hai mốc điểm và lý do riêng. Đối chiếu UI và API theo procedure test/selenium/cases/06-grading-scores/uc030/low-coverage.cases.js.",
+      "expected": "Lịch sử giữ đủ hai bản ghi khác ID: 5→7 và 7→6 với lý do riêng; mở lại thấy điểm 6.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC030": {
+          "pdfPage": 97,
+          "printedPage": 95
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-GRADE-ADJUST-AUDIT",
+        "SRS-UC030"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:55:40.606Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:55:40.607Z",
+          "status": "PASSED",
+          "durationMs": 598
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:55:41.207Z",
+          "status": "PASSED",
+          "durationMs": 4122
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated teacher fixture",
+          "at": "2026-11-24T14:55:45.330Z",
+          "status": "PASSED",
+          "durationMs": 1989
+        },
+        {
+          "phase": "Execution",
+          "description": "Mở bài nộp fixture để chấm",
+          "at": "2026-11-24T14:55:47.482Z",
+          "status": "PASSED",
+          "durationMs": 9282
+        },
+        {
+          "phase": "Execution",
+          "description": "Hai lần điều chỉnh giữ cả hai mốc điểm và lý do riêng",
+          "at": "2026-11-24T14:55:56.935Z",
+          "status": "PASSED",
+          "durationMs": 35376
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:56:32.550Z",
+          "status": "PASSED",
+          "durationMs": 56
+        }
+      ],
+      "screenshots": [
+        "UC030_AUTO_MULTIPLE_AUDIT_ENTRIES/001-step.png",
+        "UC030_AUTO_MULTIPLE_AUDIT_ENTRIES/002-step.png",
+        "UC030_AUTO_MULTIPLE_AUDIT_ENTRIES/003-step.png",
+        "UC030_AUTO_MULTIPLE_AUDIT_ENTRIES/004-final.png"
+      ],
+      "evidence": [
+        "UC030_AUTO_MULTIPLE_AUDIT_ENTRIES/final-grade.json",
+        "UC030_AUTO_MULTIPLE_AUDIT_ENTRIES/two-adjustment-audit.json",
+        "UC030_AUTO_MULTIPLE_AUDIT_ENTRIES/browser-network-and-loading.json",
+        "UC030_AUTO_MULTIPLE_AUDIT_ENTRIES/api-responses.json"
+      ],
+      "actualData": {
+        "assignmentId": 1941,
+        "title": "SEL17955320002849e5e27-WRITING-1a8ec61757",
+        "submissionId": 1404,
+        "skill": "WRITING",
+        "maxScore": 10
+      },
+      "status": "PASSED",
+      "durationMs": 52002,
+      "finishedAt": "2026-11-24T14:56:32.608Z",
+      "sourceRun": "2026-11-24T14-53-20-279Z",
+      "sourceReport": "test/selenium/reports/low-uc-retest-20261124-215319"
+    },
+    {
+      "id": "UC031_AUTO_OFFICIAL_ZERO",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC031",
+      "title": "Reading đã chấm 0 phải hiển thị 0/10 trên đúng thẻ kỹ năng",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Reading đã chấm 0 phải hiển thị 0/10 trên đúng thẻ kỹ năng. Đối chiếu UI và API theo procedure test/selenium/cases/07-results-reports/uc031/low-coverage.cases.js.",
+      "expected": "Học viên riêng chỉ có Reading đã chấm 0; API averageScorePercent=0 và đúng thẻ Reading hiển thị 0/10.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC031": {
+          "pdfPage": 100,
+          "printedPage": 98
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-STUDENT-GRADE-IDENTITY",
+        "DEC-STUDENT-ANALYTICS",
+        "DEC-OVERALL-EQUAL-WEIGHT",
+        "SRS-UC031",
+        "DEC-SCORE-DISPLAY-TEN"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:49:04.887Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:49:04.888Z",
+          "status": "PASSED",
+          "durationMs": 605
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:49:05.495Z",
+          "status": "PASSED",
+          "durationMs": 7113
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated student fixture",
+          "at": "2026-11-24T14:49:12.610Z",
+          "status": "PASSED",
+          "durationMs": 2272
+        },
+        {
+          "phase": "Execution",
+          "description": "Reading đã chấm 0 phải hiển thị 0/10 trên đúng thẻ kỹ năng",
+          "at": "2026-11-24T14:49:14.973Z",
+          "status": "FAILED",
+          "error": "AssertionError: Expected an actual numeric score cell, got Chưa có điểm",
+          "stack": "AssertionError [ERR_ASSERTION]: Expected an actual numeric score cell, got Chưa có điểm\n    at numericScore (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/uc-review-assertions.js:28:10)\n    at skillValue (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/07-results-reports/uc031/low-coverage.cases.js:26:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async report (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/07-results-reports/uc031/low-coverage.cases.js:34:18)\n    at async Object.step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:76:25)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/07-results-reports/uc031/low-coverage.cases.js:40:5\n    at async Object.run (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/ui/ui.js:117:7)\n    at async executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:103:5)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/cli.js:70:22",
+          "durationMs": 2292
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Restore primary student identity after isolated analytics",
+          "at": "2026-11-24T14:49:17.423Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:49:17.425Z",
+          "status": "PASSED",
+          "durationMs": 64
+        }
+      ],
+      "screenshots": [
+        "UC031_AUTO_OFFICIAL_ZERO/001-step.png",
+        "UC031_AUTO_OFFICIAL_ZERO/002-failure.png",
+        "UC031_AUTO_OFFICIAL_ZERO/003-final.png"
+      ],
+      "evidence": [
+        "UC031_AUTO_OFFICIAL_ZERO/browser-network-and-loading.json",
+        "UC031_AUTO_OFFICIAL_ZERO/api-responses.json"
+      ],
+      "actualData": {
+        "classId": 613,
+        "studentId": 6096,
+        "values": [
+          [
+            "READING",
+            0
+          ]
+        ]
+      },
+      "status": "FAILED",
+      "reason": "AssertionError: Expected an actual numeric score cell, got Chưa có điểm",
+      "failureType": "ASSERTION_MISMATCH",
+      "durationMs": 12604,
+      "finishedAt": "2026-11-24T14:49:17.491Z",
+      "sourceRun": "2026-11-24T14-39-34-959Z",
+      "sourceReport": "test/selenium/reports/low-uc-rerun-20261124-213933"
+    },
+    {
+      "id": "UC031_AUTO_DISTINCT_SKILL_AVERAGES",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC031",
+      "title": "Hai kỹ năng điểm 3 và 8 được thống kê độc lập đúng thẻ",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Hai kỹ năng điểm 3 và 8 được thống kê độc lập đúng thẻ. Đối chiếu UI và API theo procedure test/selenium/cases/07-results-reports/uc031/low-coverage.cases.js.",
+      "expected": "Học viên riêng có Reading 3 và Writing 8; API tương ứng 30%/80%, đúng thẻ 3/10 và 8/10; timeline có đúng bài.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC031": {
+          "pdfPage": 100,
+          "printedPage": 98
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-STUDENT-GRADE-IDENTITY",
+        "DEC-STUDENT-ANALYTICS",
+        "DEC-OVERALL-EQUAL-WEIGHT",
+        "SRS-UC031",
+        "DEC-SCORE-DISPLAY-TEN"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:49:17.503Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:49:17.504Z",
+          "status": "PASSED",
+          "durationMs": 711
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:49:18.216Z",
+          "status": "PASSED",
+          "durationMs": 12579
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated student fixture",
+          "at": "2026-11-24T14:49:30.797Z",
+          "status": "PASSED",
+          "durationMs": 2674
+        },
+        {
+          "phase": "Execution",
+          "description": "Hai kỹ năng điểm 3 và 8 được thống kê độc lập đúng thẻ",
+          "at": "2026-11-24T14:49:33.634Z",
+          "status": "PASSED",
+          "durationMs": 2088
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Restore primary student identity after isolated analytics",
+          "at": "2026-11-24T14:49:35.914Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:49:35.916Z",
+          "status": "PASSED",
+          "durationMs": 86
+        }
+      ],
+      "screenshots": [
+        "UC031_AUTO_DISTINCT_SKILL_AVERAGES/001-step.png",
+        "UC031_AUTO_DISTINCT_SKILL_AVERAGES/002-step.png",
+        "UC031_AUTO_DISTINCT_SKILL_AVERAGES/003-final.png"
+      ],
+      "evidence": [
+        "UC031_AUTO_DISTINCT_SKILL_AVERAGES/isolated-student-analytics.json",
+        "UC031_AUTO_DISTINCT_SKILL_AVERAGES/browser-network-and-loading.json",
+        "UC031_AUTO_DISTINCT_SKILL_AVERAGES/api-responses.json"
+      ],
+      "actualData": {
+        "classId": 614,
+        "studentId": 6097,
+        "values": [
+          [
+            "READING",
+            3
+          ],
+          [
+            "WRITING",
+            8
+          ]
+        ]
+      },
+      "status": "PASSED",
+      "durationMs": 18501,
+      "finishedAt": "2026-11-24T14:49:36.004Z",
+      "sourceRun": "2026-11-24T14-39-34-959Z",
+      "sourceReport": "test/selenium/reports/low-uc-rerun-20261124-213933"
+    },
+    {
+      "id": "UC031_AUTO_FOREIGN_REPORT_DENIED",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC031",
+      "title": "Học viên xem được báo cáo mình và bị từ chối báo cáo người khác",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Học viên xem được báo cáo mình và bị từ chối báo cáo người khác. Đối chiếu UI và API theo procedure test/selenium/cases/07-results-reports/uc031/low-coverage.cases.js.",
+      "expected": "Báo cáo cá nhân hiển thị Reading 6; teacher đọc được đối chứng, student không đọc được báo cáo người khác (403/404).",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC031": {
+          "pdfPage": 100,
+          "printedPage": 98
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-STUDENT-GRADE-IDENTITY",
+        "DEC-STUDENT-ANALYTICS",
+        "DEC-OVERALL-EQUAL-WEIGHT",
+        "SRS-UC031",
+        "DEC-SCORE-DISPLAY-TEN"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:49:36.015Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:49:36.015Z",
+          "status": "PASSED",
+          "durationMs": 567
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:49:36.584Z",
+          "status": "PASSED",
+          "durationMs": 6964
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated student fixture",
+          "at": "2026-11-24T14:49:43.550Z",
+          "status": "PASSED",
+          "durationMs": 2331
+        },
+        {
+          "phase": "Execution",
+          "description": "Học viên xem được báo cáo mình và bị từ chối báo cáo người khác",
+          "at": "2026-11-24T14:49:46.017Z",
+          "status": "PASSED",
+          "durationMs": 2422
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Restore primary student identity after isolated analytics",
+          "at": "2026-11-24T14:49:48.605Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:49:48.607Z",
+          "status": "PASSED",
+          "durationMs": 73
+        }
+      ],
+      "screenshots": [
+        "UC031_AUTO_FOREIGN_REPORT_DENIED/001-step.png",
+        "UC031_AUTO_FOREIGN_REPORT_DENIED/002-step.png",
+        "UC031_AUTO_FOREIGN_REPORT_DENIED/003-final.png"
+      ],
+      "evidence": [
+        "UC031_AUTO_FOREIGN_REPORT_DENIED/isolated-student-analytics.json",
+        "UC031_AUTO_FOREIGN_REPORT_DENIED/foreign-student-report.json",
+        "UC031_AUTO_FOREIGN_REPORT_DENIED/browser-network-and-loading.json",
+        "UC031_AUTO_FOREIGN_REPORT_DENIED/api-responses.json"
+      ],
+      "actualData": {
+        "classId": 615,
+        "studentId": 6098,
+        "values": [
+          [
+            "READING",
+            6
+          ]
+        ]
+      },
+      "status": "PASSED",
+      "durationMs": 12667,
+      "finishedAt": "2026-11-24T14:49:48.682Z",
+      "sourceRun": "2026-11-24T14-39-34-959Z",
+      "sourceReport": "test/selenium/reports/low-uc-rerun-20261124-213933"
+    },
+    {
+      "id": "UC032_AUTO_WRONG_ANSWER_COMPARISON",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC032",
+      "title": "Bài chữa hiển thị đáp án sai của học viên và đáp án đúng riêng biệt",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Bài chữa hiển thị đáp án sai của học viên và đáp án đúng riêng biệt. Đối chiếu UI và API theo procedure test/selenium/cases/07-results-reports/uc032/low-coverage.cases.js.",
+      "expected": "Trong cùng thẻ câu, đáp án học viên là banana, đáp án chuẩn apple, trạng thái sai và nhận xét đúng bài.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC032": {
+          "pdfPage": 103,
+          "printedPage": 101
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-ANSWER-CAMELCASE",
+        "DEC-GRADING-FEEDBACK",
+        "DEC-STUDENT-GRADE-IDENTITY",
+        "DEC-APPROVED-ANNOTATIONS",
+        "DEC-PRESIGNED-AUDIO",
+        "DEC-FILE-DOWNLOAD",
+        "SRS-UC032"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:49:48.693Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:49:48.693Z",
+          "status": "PASSED",
+          "durationMs": 722
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:49:49.417Z",
+          "status": "PASSED",
+          "durationMs": 5199
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated student fixture",
+          "at": "2026-11-24T14:49:54.618Z",
+          "status": "PASSED",
+          "durationMs": 2121
+        },
+        {
+          "phase": "Execution",
+          "description": "Bài chữa hiển thị đáp án sai của học viên và đáp án đúng riêng biệt",
+          "at": "2026-11-24T14:49:56.906Z",
+          "status": "PASSED",
+          "durationMs": 3570
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:50:00.649Z",
+          "status": "PASSED",
+          "durationMs": 99
+        }
+      ],
+      "screenshots": [
+        "UC032_AUTO_WRONG_ANSWER_COMPARISON/001-step.png",
+        "UC032_AUTO_WRONG_ANSWER_COMPARISON/002-step.png",
+        "UC032_AUTO_WRONG_ANSWER_COMPARISON/003-final.png"
+      ],
+      "evidence": [
+        "UC032_AUTO_WRONG_ANSWER_COMPARISON/browser-network-and-loading.json",
+        "UC032_AUTO_WRONG_ANSWER_COMPARISON/api-responses.json"
+      ],
+      "actualData": {
+        "item": {
+          "message": "Tạo bài tập thành công.",
+          "id": 1932,
+          "moduleId": 1991,
+          "title": "SEL17955311749651f5da5-READING-1caa2f8af1",
+          "skill": "READING",
+          "instructions": "SRS READING: describe daily practice in English.",
+          "questions": [
+            {
+              "message": "Tạo câu hỏi thành công.",
+              "id": 924
+            }
+          ],
+          "classId": 611,
+          "owner": "teacher",
+          "maxSubmissions": 2
+        },
+        "submissionId": 1395,
+        "submissionModuleId": 1455,
+        "grading": {
+          "id": 1455,
+          "method": "AUTO",
+          "status": "COMPLETED",
+          "finalScore": 0
+        },
+        "note": "Wrong answer reviewed 1395"
+      },
+      "status": "PASSED",
+      "durationMs": 12058,
+      "finishedAt": "2026-11-24T14:50:00.751Z",
+      "sourceRun": "2026-11-24T14-39-34-959Z",
+      "sourceReport": "test/selenium/reports/low-uc-rerun-20261124-213933"
+    },
+    {
+      "id": "UC032_AUTO_ATTEMPT_SPECIFIC_FEEDBACK",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC032",
+      "title": "Hai lượt cùng bài có điểm và nhận xét riêng, không lấy nhầm lượt mới nhất",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Hai lượt cùng bài có điểm và nhận xét riêng, không lấy nhầm lượt mới nhất. Đối chiếu UI và API theo procedure test/selenium/cases/07-results-reports/uc032/low-coverage.cases.js.",
+      "expected": "Mở lần lượt lượt 1, lượt 2, lượt 1: nhận xét và điểm 3/8/3 đúng submissionId, không lẫn lượt mới nhất.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC032": {
+          "pdfPage": 103,
+          "printedPage": 101
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-ANSWER-CAMELCASE",
+        "DEC-GRADING-FEEDBACK",
+        "DEC-STUDENT-GRADE-IDENTITY",
+        "DEC-APPROVED-ANNOTATIONS",
+        "DEC-PRESIGNED-AUDIO",
+        "DEC-FILE-DOWNLOAD",
+        "SRS-UC032"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:56:32.616Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:56:32.617Z",
+          "status": "PASSED",
+          "durationMs": 594
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:56:33.212Z",
+          "status": "PASSED",
+          "durationMs": 9001
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated student fixture",
+          "at": "2026-11-24T14:56:42.214Z",
+          "status": "PASSED",
+          "durationMs": 2341
+        },
+        {
+          "phase": "Execution",
+          "description": "Hai lượt cùng bài có điểm và nhận xét riêng, không lấy nhầm lượt mới nhất",
+          "at": "2026-11-24T14:56:44.671Z",
+          "status": "PASSED",
+          "durationMs": 11020
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:56:55.867Z",
+          "status": "PASSED",
+          "durationMs": 78
+        }
+      ],
+      "screenshots": [
+        "UC032_AUTO_ATTEMPT_SPECIFIC_FEEDBACK/001-step.png",
+        "UC032_AUTO_ATTEMPT_SPECIFIC_FEEDBACK/002-step.png",
+        "UC032_AUTO_ATTEMPT_SPECIFIC_FEEDBACK/003-final.png"
+      ],
+      "evidence": [
+        "UC032_AUTO_ATTEMPT_SPECIFIC_FEEDBACK/browser-network-and-loading.json",
+        "UC032_AUTO_ATTEMPT_SPECIFIC_FEEDBACK/api-responses.json"
+      ],
+      "actualData": {
+        "first": {
+          "item": {
+            "message": "Tạo bài tập thành công.",
+            "id": 1942,
+            "moduleId": 2001,
+            "title": "SEL17955320002849e5e27-READING-cad92d945d",
+            "skill": "READING",
+            "instructions": "SRS READING: describe daily practice in English.",
+            "questions": [
+              {
+                "message": "Tạo câu hỏi thành công.",
+                "id": 932
+              }
+            ],
+            "classId": 619,
+            "owner": "teacher",
+            "maxSubmissions": 2
+          },
+          "submissionId": 1405,
+          "submissionModuleId": 1465,
+          "grading": {
+            "id": 1465,
+            "method": "AUTO",
+            "status": "COMPLETED",
+            "finalScore": 10
+          },
+          "publicData": {
+            "assignmentId": 1942,
+            "title": "SEL17955320002849e5e27-READING-cad92d945d",
+            "submissionId": 1405,
+            "skill": "READING",
+            "maxScore": 10
+          },
+          "note": "First attempt 1405"
+        },
+        "second": {
+          "item": {
+            "message": "Tạo bài tập thành công.",
+            "id": 1942,
+            "moduleId": 2001,
+            "title": "SEL17955320002849e5e27-READING-cad92d945d",
+            "skill": "READING",
+            "instructions": "SRS READING: describe daily practice in English.",
+            "questions": [
+              {
+                "message": "Tạo câu hỏi thành công.",
+                "id": 932
+              }
+            ],
+            "classId": 619,
+            "owner": "teacher",
+            "maxSubmissions": 2
+          },
+          "submissionId": 1406,
+          "submissionModuleId": 1466,
+          "grading": {
+            "id": 1466,
+            "method": "AUTO",
+            "status": "COMPLETED",
+            "finalScore": 10
+          },
+          "note": "Second attempt 1406"
+        }
+      },
+      "status": "PASSED",
+      "durationMs": 23330,
+      "finishedAt": "2026-11-24T14:56:55.947Z",
+      "sourceRun": "2026-11-24T14-53-20-279Z",
+      "sourceReport": "test/selenium/reports/low-uc-retest-20261124-215319"
+    },
+    {
+      "id": "UC032_AUTO_WRITING_UNICODE_FEEDBACK",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC032",
+      "title": "Nhận xét Writing tiếng Việt nhiều dòng được lưu và đọc lại nguyên nội dung",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Nhận xét Writing tiếng Việt nhiều dòng được lưu và đọc lại nguyên nội dung. Đối chiếu UI và API theo procedure test/selenium/cases/07-results-reports/uc032/low-coverage.cases.js.",
+      "expected": "Nhận xét tiếng Việt nhiều dòng giữ nguyên trên API, hiển thị đủ nội dung sau reload, điểm chính thức 7.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC032": {
+          "pdfPage": 103,
+          "printedPage": 101
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-ANSWER-CAMELCASE",
+        "DEC-GRADING-FEEDBACK",
+        "DEC-STUDENT-GRADE-IDENTITY",
+        "DEC-APPROVED-ANNOTATIONS",
+        "DEC-PRESIGNED-AUDIO",
+        "DEC-FILE-DOWNLOAD",
+        "SRS-UC032"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:56:55.957Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:56:55.957Z",
+          "status": "PASSED",
+          "durationMs": 644
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:56:56.602Z",
+          "status": "PASSED",
+          "durationMs": 5822
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated student fixture",
+          "at": "2026-11-24T14:57:02.425Z",
+          "status": "PASSED",
+          "durationMs": 2174
+        },
+        {
+          "phase": "Execution",
+          "description": "Nhận xét Writing tiếng Việt nhiều dòng được lưu và đọc lại nguyên nội dung",
+          "at": "2026-11-24T14:57:04.815Z",
+          "status": "PASSED",
+          "durationMs": 8762
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:57:13.819Z",
+          "status": "PASSED",
+          "durationMs": 74
+        }
+      ],
+      "screenshots": [
+        "UC032_AUTO_WRITING_UNICODE_FEEDBACK/001-step.png",
+        "UC032_AUTO_WRITING_UNICODE_FEEDBACK/002-step.png",
+        "UC032_AUTO_WRITING_UNICODE_FEEDBACK/003-final.png"
+      ],
+      "evidence": [
+        "UC032_AUTO_WRITING_UNICODE_FEEDBACK/browser-network-and-loading.json",
+        "UC032_AUTO_WRITING_UNICODE_FEEDBACK/api-responses.json"
+      ],
+      "actualData": {
+        "assignmentId": 1943,
+        "title": "SEL17955320002849e5e27-WRITING-82db4e1850",
+        "submissionId": 1407,
+        "skill": "WRITING",
+        "maxScore": 10
+      },
+      "status": "PASSED",
+      "durationMs": 17938,
+      "finishedAt": "2026-11-24T14:57:13.894Z",
+      "sourceRun": "2026-11-24T14-53-20-279Z",
+      "sourceReport": "test/selenium/reports/low-uc-retest-20261124-215319"
+    },
+    {
+      "id": "UC033_AUTO_STUDENT_ISOLATION",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC033",
+      "title": "Hai học viên cùng lớp có lịch sử nhận xét tách biệt",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Hai học viên cùng lớp có lịch sử nhận xét tách biệt. Đối chiếu UI và API theo procedure test/selenium/cases/07-results-reports/uc033/low-coverage.cases.js.",
+      "expected": "Hai học viên có hai lịch sử chỉ chứa nhận xét của chính mình; UI và API không lẫn nội dung giữa hai người.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC033": {
+          "pdfPage": 106,
+          "printedPage": 104
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-OVERALL-EQUAL-WEIGHT",
+        "SRS-UC033"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:50:35.022Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:50:35.023Z",
+          "status": "PASSED",
+          "durationMs": 591
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:50:35.615Z",
+          "status": "PASSED",
+          "durationMs": 1257
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated teacher fixture",
+          "at": "2026-11-24T14:50:36.873Z",
+          "status": "PASSED",
+          "durationMs": 2569
+        },
+        {
+          "phase": "Execution",
+          "description": "Hai học viên cùng lớp có lịch sử nhận xét tách biệt",
+          "at": "2026-11-24T14:50:39.591Z",
+          "status": "PASSED",
+          "durationMs": 13182
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:50:53.056Z",
+          "status": "PASSED",
+          "durationMs": 80
+        }
+      ],
+      "screenshots": [
+        "UC033_AUTO_STUDENT_ISOLATION/001-step.png",
+        "UC033_AUTO_STUDENT_ISOLATION/002-step.png",
+        "UC033_AUTO_STUDENT_ISOLATION/003-final.png"
+      ],
+      "evidence": [
+        "UC033_AUTO_STUDENT_ISOLATION/exact-saved-evaluation.json",
+        "UC033_AUTO_STUDENT_ISOLATION/exact-saved-evaluation.json",
+        "UC033_AUTO_STUDENT_ISOLATION/browser-network-and-loading.json",
+        "UC033_AUTO_STUDENT_ISOLATION/api-responses.json"
+      ],
+      "actualData": {
+        "clazz": {
+          "name": "SEL17955311749651f5da5-Evaluation-4cee94",
+          "level": "B1",
+          "teacherId": 6088,
+          "startDate": "2026-11-17",
+          "endDate": "2027-11-24",
+          "id": 616
+        },
+        "users": [
+          {
+            "id": 6089,
+            "email": "sel17955311749651f5da5-student-e5132fe9e0@example.invalid",
+            "password": "[REDACTED]",
+            "fullName": "Selenium student efbdcfejea",
+            "role": "STUDENT"
+          },
+          {
+            "id": 6091,
+            "email": "sel17955311749651f5da5-other-728f7eee3d@example.invalid",
+            "password": "[REDACTED]",
+            "fullName": "Selenium other hcifheeedd",
+            "role": "STUDENT"
+          }
+        ]
+      },
+      "status": "PASSED",
+      "durationMs": 18117,
+      "finishedAt": "2026-11-24T14:50:53.138Z",
+      "sourceRun": "2026-11-24T14-39-34-959Z",
+      "sourceReport": "test/selenium/reports/low-uc-rerun-20261124-213933"
+    },
+    {
+      "id": "UC033_AUTO_UNICODE_RELOAD",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC033",
+      "title": "Nhận xét nhiều dòng được lưu đúng lớp và còn nguyên sau tải lại",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Nhận xét nhiều dòng được lưu đúng lớp và còn nguyên sau tải lại. Đối chiếu UI và API theo procedure test/selenium/cases/07-results-reports/uc033/low-coverage.cases.js.",
+      "expected": "Đúng một đánh giá mới lưu nguyên nội dung tiếng Việt nhiều dòng, đúng classId, API chi tiết và UI sau reload khớp.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC033": {
+          "pdfPage": 106,
+          "printedPage": 104
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-OVERALL-EQUAL-WEIGHT",
+        "SRS-UC033"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:50:53.149Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:50:53.150Z",
+          "status": "PASSED",
+          "durationMs": 793
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:50:53.945Z",
+          "status": "PASSED",
+          "durationMs": 1070
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated teacher fixture",
+          "at": "2026-11-24T14:50:55.017Z",
+          "status": "PASSED",
+          "durationMs": 1752
+        },
+        {
+          "phase": "Execution",
+          "description": "Nhận xét nhiều dòng được lưu đúng lớp và còn nguyên sau tải lại",
+          "at": "2026-11-24T14:50:56.900Z",
+          "status": "PASSED",
+          "durationMs": 6355
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:51:03.547Z",
+          "status": "PASSED",
+          "durationMs": 74
+        }
+      ],
+      "screenshots": [
+        "UC033_AUTO_UNICODE_RELOAD/001-step.png",
+        "UC033_AUTO_UNICODE_RELOAD/002-step.png",
+        "UC033_AUTO_UNICODE_RELOAD/003-final.png"
+      ],
+      "evidence": [
+        "UC033_AUTO_UNICODE_RELOAD/exact-saved-evaluation.json",
+        "UC033_AUTO_UNICODE_RELOAD/browser-network-and-loading.json",
+        "UC033_AUTO_UNICODE_RELOAD/api-responses.json"
+      ],
+      "actualData": {
+        "clazz": {
+          "name": "SEL17955311749651f5da5-Evaluation-48c4a2",
+          "level": "B1",
+          "teacherId": 6088,
+          "startDate": "2026-11-17",
+          "endDate": "2027-11-24",
+          "id": 617
+        },
+        "users": [
+          {
+            "id": 6089,
+            "email": "sel17955311749651f5da5-student-e5132fe9e0@example.invalid",
+            "password": "[REDACTED]",
+            "fullName": "Selenium student efbdcfejea",
+            "role": "STUDENT"
+          },
+          {
+            "id": 6091,
+            "email": "sel17955311749651f5da5-other-728f7eee3d@example.invalid",
+            "password": "[REDACTED]",
+            "fullName": "Selenium other hcifheeedd",
+            "role": "STUDENT"
+          }
+        ]
+      },
+      "status": "PASSED",
+      "durationMs": 10474,
+      "finishedAt": "2026-11-24T14:51:03.624Z",
+      "sourceRun": "2026-11-24T14-39-34-959Z",
+      "sourceReport": "test/selenium/reports/low-uc-rerun-20261124-213933"
+    },
+    {
+      "id": "UC033_AUTO_FOREIGN_TEACHER_WRITE",
+      "addedInCampaign": "LOW_UC_AUTOMATION_2026-11-24",
+      "group": "Bổ sung UC ít ca tự động",
+      "requirement": "UC033",
+      "title": "Giáo viên ngoài lớp không thêm được nhận xét vào học viên đích",
+      "precondition": "Staging khả dụng; fixture mới do bộ chạy tạo, đúng vai trò; không dùng dữ liệu học viên thật.",
+      "steps": "Đăng nhập bằng Selenium với tài khoản fixture. Giáo viên ngoài lớp không thêm được nhận xét vào học viên đích. Đối chiếu UI và API theo procedure test/selenium/cases/07-results-reports/uc033/low-coverage.cases.js.",
+      "expected": "Owner tạo được đánh giá đối chứng; teacher ngoài lớp nhận 403/404 khi POST, lịch sử không thêm hoặc thay đổi.",
+      "testData": "Dữ liệu biệt lập theo procedure, ID/lịch sử được đọc lại; audio và AI thực khi ca yêu cầu.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC033": {
+          "pdfPage": 106,
+          "printedPage": 104
+        }
+      },
+      "requirementDecisionIds": [
+        "DEC-OVERALL-EQUAL-WEIGHT",
+        "SRS-UC033"
+      ],
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "executionMode": "selenium",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "startedAt": "2026-11-24T14:51:03.637Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-24T14:51:03.638Z",
+          "status": "PASSED",
+          "durationMs": 718
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-24T14:51:04.358Z",
+          "status": "PASSED",
+          "durationMs": 1182
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated teacher fixture",
+          "at": "2026-11-24T14:51:05.542Z",
+          "status": "PASSED",
+          "durationMs": 2062
+        },
+        {
+          "phase": "Execution",
+          "description": "Giáo viên ngoài lớp không thêm được nhận xét vào học viên đích",
+          "at": "2026-11-24T14:51:07.721Z",
+          "status": "PASSED",
+          "durationMs": 7309
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-24T14:51:15.344Z",
+          "status": "PASSED",
+          "durationMs": 146
+        }
+      ],
+      "screenshots": [
+        "UC033_AUTO_FOREIGN_TEACHER_WRITE/001-step.png",
+        "UC033_AUTO_FOREIGN_TEACHER_WRITE/002-step.png",
+        "UC033_AUTO_FOREIGN_TEACHER_WRITE/003-final.png"
+      ],
+      "evidence": [
+        "UC033_AUTO_FOREIGN_TEACHER_WRITE/exact-saved-evaluation.json",
+        "UC033_AUTO_FOREIGN_TEACHER_WRITE/foreign-evaluation-write-denied.json",
+        "UC033_AUTO_FOREIGN_TEACHER_WRITE/browser-network-and-loading.json",
+        "UC033_AUTO_FOREIGN_TEACHER_WRITE/api-responses.json"
+      ],
+      "actualData": {
+        "clazz": {
+          "name": "SEL17955311749651f5da5-Evaluation-cf5c9d",
+          "level": "B1",
+          "teacherId": 6088,
+          "startDate": "2026-11-17",
+          "endDate": "2027-11-24",
+          "id": 618
+        },
+        "users": [
+          {
+            "id": 6089,
+            "email": "sel17955311749651f5da5-student-e5132fe9e0@example.invalid",
+            "password": "[REDACTED]",
+            "fullName": "Selenium student efbdcfejea",
+            "role": "STUDENT"
+          },
+          {
+            "id": 6091,
+            "email": "sel17955311749651f5da5-other-728f7eee3d@example.invalid",
+            "password": "[REDACTED]",
+            "fullName": "Selenium other hcifheeedd",
+            "role": "STUDENT"
+          }
+        ]
+      },
+      "status": "PASSED",
+      "durationMs": 11854,
+      "finishedAt": "2026-11-24T14:51:15.491Z",
+      "sourceRun": "2026-11-24T14-39-34-959Z",
+      "sourceReport": "test/selenium/reports/low-uc-rerun-20261124-213933"
+    }
+  ],
+  "qaseRunId": 33,
+  "qaseUrl": "https://app.qase.io/run/EAM/dashboard/33",
+  "frameworkChecks": {
+    "passed": 47,
+    "failed": 0
+  }
+}

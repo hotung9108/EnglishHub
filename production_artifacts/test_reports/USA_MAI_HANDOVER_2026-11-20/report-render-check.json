@@ -1,0 +1,21 @@
+{
+  "desktop": {
+    "width": 1366,
+    "scrollWidth": 1351,
+    "tableRows": 12,
+    "headings": [
+      "Chưa đủ điều kiện nghiệm thu release",
+      "Phạm vi và phiên bản",
+      "Ma trận truy vết 12 NFR",
+      "Đính chính sau kiểm chứng lại",
+      "Kết quả thực thi",
+      "Vấn đề và hướng kiểm tra lại",
+      "Việc cần hoàn tất trước nghiệm thu"
+    ]
+  },
+  "mobile": {
+    "width": 390,
+    "scrollWidth": 375
+  },
+  "status": "PASSED"
+}

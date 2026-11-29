@@ -1,0 +1,732 @@
+{
+  "actions": [
+    {
+      "disabled": null,
+      "href": "/admin/dashboard",
+      "text": "Admin",
+      "title": ""
+    },
+    {
+      "disabled": null,
+      "href": "/admin/classes",
+      "text": "Quản lý lớp học",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Danh sách học viên\n2",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Bài tập & Điểm số\n0",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Cài đặt lớp học",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Chọn học viên có sẵn",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Thêm mới",
+      "title": "Thêm học viên mới"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Hồ sơ",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Chuyển lớp",
+      "title": "Điều chuyển học viên sang lớp khác"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "",
+      "title": "Xóa khỏi lớp"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Hồ sơ",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Chuyển lớp",
+      "title": "Điều chuyển học viên sang lớp khác"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "",
+      "title": "Xóa khỏi lớp"
+    },
+    {
+      "disabled": true,
+      "href": null,
+      "text": "",
+      "title": "Trang đầu"
+    },
+    {
+      "disabled": true,
+      "href": null,
+      "text": "",
+      "title": "Trang trước"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "1",
+      "title": ""
+    },
+    {
+      "disabled": true,
+      "href": null,
+      "text": "",
+      "title": "Trang sau"
+    },
+    {
+      "disabled": true,
+      "href": null,
+      "text": "",
+      "title": "Trang cuối"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Chọn tất cả",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "text": "Hủy",
+      "title": ""
+    },
+    {
+      "disabled": true,
+      "href": null,
+      "text": "Thêm vào lớp",
+      "title": ""
+    }
+  ],
+  "errors": [],
+  "fields": [
+    {
+      "max": null,
+      "maxLength": null,
+      "min": null,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "SELECT",
+      "type": "select-one"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "Tìm kiếm học viên theo tên, email, mã HV...",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "text"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    },
+    {
+      "max": "",
+      "maxLength": -1,
+      "min": "",
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "type": "checkbox"
+    }
+  ],
+  "network": [
+    {
+      "at": "2026-11-16T13:16:09.094Z",
+      "durationMs": 110,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel17948349003523fbb03-uiadmin-5715c04d8d@example.invalid",
+        "fullName": "Selenium UiAdmin fhbfcaedid",
+        "id": 1177,
+        "role": "ADMIN",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:16:09.713Z",
+      "durationMs": 316,
+      "method": "GET",
+      "path": "/api/v1/classes/150",
+      "query": "",
+      "response": {
+        "description": null,
+        "endDate": "2027-11-16",
+        "id": 150,
+        "level": "B1",
+        "memberCount": 2,
+        "name": "SEL17948349003523fbb03-Main-8d80cf",
+        "startDate": "2026-11-09",
+        "status": "ACTIVE",
+        "teacher": {
+          "fullName": "Selenium teacher daecdaibfj",
+          "id": 1170
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:16:09.714Z",
+      "durationMs": 316,
+      "method": "GET",
+      "path": "/api/v1/classes/150/assignments",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:16:09.776Z",
+      "durationMs": 378,
+      "method": "GET",
+      "path": "/api/v1/classes/150/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student hfgacecach",
+            "memberId": 351,
+            "studentCode": null,
+            "studentId": 1171
+          },
+          {
+            "fullName": "Selenium other ahgaededib",
+            "memberId": 352,
+            "studentCode": null,
+            "studentId": 1173
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:16:11.071Z",
+      "durationMs": 233,
+      "method": "GET",
+      "path": "/api/v1/admin/users",
+      "query": "?page=1&limit=100&role=STUDENT",
+      "response": {
+        "data": [
+          {
+            "email": "user-bae1efd1f6@redacted.invalid",
+            "fullName": "Nguyễn Diệu Mai",
+            "id": 3,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-f40da9508a@redacted.invalid",
+            "fullName": "Nguyen Van Test",
+            "id": 4,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-eab85c9a9d@redacted.invalid",
+            "fullName": "Nguyễn Văn Tú",
+            "id": 5,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-a78b814f7c@redacted.invalid",
+            "fullName": "Ho Viet Tung",
+            "id": 6,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-0de1a66a6c@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 8,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-1ea168c9cf@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 10,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-77611f9b5f@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 12,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-4e95903395@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 14,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-d01e0d3161@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 17,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-9adfccbcb4@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 19,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-60aaad0d55@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 21,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-b7bef3aeed@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 23,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-f204c89601@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 25,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-84a4041377@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 27,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-6bbe6ceee6@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 29,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-a81ae1ebd9@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 31,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-7d0c11d0d3@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 33,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-ca2489a7fa@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 35,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-4ea93e34d8@redacted.invalid",
+            "fullName": "Nguyễn Diệu Mai",
+            "id": 36,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-16832cbc26@redacted.invalid",
+            "fullName": "Nguyễn Văn Hoàng",
+            "id": 37,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-d9308eb9a9@redacted.invalid",
+            "fullName": "test ban",
+            "id": 241,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-50d6bf8053@redacted.invalid",
+            "fullName": "nguyen van tu",
+            "id": 242,
+            "role": "STUDENT",
+            "status": "LOCKED"
+          },
+          {
+            "email": "sel17948349003523fbb03-student-7560ceca27@example.invalid",
+            "fullName": "Selenium student hfgacecach",
+            "id": 1171,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-other-a76a4de381@example.invalid",
+            "fullName": "Selenium other ahgaededib",
+            "id": 1173,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-locked-9677039a9f@example.invalid",
+            "fullName": "Selenium locked jghhadjajf",
+            "id": 1174,
+            "role": "STUDENT",
+            "status": "LOCKED"
+          },
+          {
+            "email": "sel17948349003523fbb03-empty-103b466dd7@example.invalid",
+            "fullName": "Selenium empty badbeggddh",
+            "id": 1176,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-resettarget-5898af7d0c@example.invalid",
+            "fullName": "Selenium ResetTarget fijiafhdac",
+            "id": 1178,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-uname0@example.invalid",
+            "fullName": "Manual Username Tester",
+            "id": 1180,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-uname1@example.invalid",
+            "fullName": "Manual Username Tester",
+            "id": 1181,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-codeone-05e2893d3c@example.invalid",
+            "fullName": "Selenium CodeOne afecijdddc",
+            "id": 1182,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel17948349003523fbb03-codetwo-98f34e401a@example.invalid",
+            "fullName": "Selenium CodeTwo jifdeeeaba",
+            "id": 1183,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 31
+        }
+      },
+      "status": 200
+    }
+  ],
+  "text": "EnglishHub\nQuản trị viên\nTỔNG QUAN\nTổng quan\nQUẢN TRỊ HỆ THỐNG\nQuản lý tài khoản\nQuản lý Lớp học\nGiáo viên\nHọc viên\nKẾT QUẢ & TIẾN ĐỘ\nBáo cáo & Thống kê\nLịch Sử Chấm Điểm\nCài đặt hệ thống\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSF\nSelenium UiAdmin fhbfcaedid\nQuản trị viên\nAdmin\nQuản lý lớp học\nSEL17948349003523fbb03-Main-8d80cf\nENG-150\nACTIVE\nSEL17948349003523fbb03-Main-8d80cf\nGIÁO VIÊN PHỤ TRÁCH\nSelenium teacher daecdaibfj\nLịch học tiêu chuẩn\nSĨ SỐ HIỆN TẠI\n2/25\n8% lấp đầy\n(23 chỗ trống)\nBÀI TẬP ĐÃ GIAO\n0\n0 đang mở\nDanh sách học viên\n2\nBài tập & Điểm số\n0\nCài đặt lớp học\nDanh Sách Học Viên Đang Theo Học\nChọn học viên có sẵn\nThêm mới\nMÃ HV\tHỌ VÀ TÊN\tTHAO TÁC\nHV-1171\t\nSH\nSelenium student hfgacecach\n\t\nHồ sơ\nChuyển lớp\n\nHV-1173\t\nOA\nSelenium other ahgaededib\n\t\nHồ sơ\nChuyển lớp\nHiển thị 1 - 2 trên tổng số 2 học viên\nSố dòng:\n5\n10\n20\n1\nChọn học viên đã có trong hệ thống\n\nGhi danh học viên vào lớp \"SEL17948349003523fbb03-Main-8d80cf\"\n\nSĩ số hiện tại: 2/25 học viên • Còn trống 23 chỗ\nTìm thấy 29 học viên khả dụng\nChọn tất cả\nNM\nNguyễn Diệu Mai\nHV-0003\user-b835309d92@redacted.invalid\nACTIVE\nNT\nNguyen Van Test\nHV-0004\user-77b858c39c@redacted.invalid\nACTIVE\nNT\nNguyễn Văn Tú\nHV-0005\user-585cd029ca@redacted.invalid\nACTIVE\nHT\nHo Viet Tung\nHV-0006\user-dc6ed66ef1@redacted.invalid\nACTIVE\nHA\nHọc viên Test Automation\nHV-0008\user-518253cfa2@redacted.invalid\nACTIVE\nHA\nHọc viên Test Automation\nHV-0010\user-1d3ff33094@redacted.invalid\nACTIVE\nHA\nHọc viên Test Automation\nHV-0012\user-ba3b4f8446@redacted.invalid\nACTIVE\nHA\nHọc viên Test Automation\nHV-0014\user-b77d6bd51c@redacted.invalid\nACTIVE\nHA\nHọc viên Test Automation\nHV-0017\user-0043c5e567@redacted.invalid\nACTIVE\nHA\nHọc viên Test Automation\nHV-0019\user-64756cef19@redacted.invalid\nACTIVE\nHA\nHọc viên Test Automation\nHV-0021\user-91fef498c2@redacted.invalid\nACTIVE\nHA\nHọc viên Test Automation\nHV-0023\user-6c9933b6b2@redacted.invalid\nACTIVE\nHA\nHọc viên Test Automation\nHV-0025\user-09d03409c9@redacted.invalid\nACTIVE\nHA\nHọc viên Test Automation\nHV-0027\user-49fea3a97d@redacted.invalid\nACTIVE\nHA\nHọc viên Test Automation\nHV-0029\user-13e1e9b08a@redacted.invalid\nACTIVE\nHA\nHọc viên Test Automation\nHV-0031\user-b8487fc981@redacted.invalid\nACTIVE\nHA\nHọc viên Test Automation\nHV-0033\user-1c16ad10e6@redacted.invalid\nACTIVE\nHA\nHọc viên Test Automation\nHV-0035\user-9d6f467eb5@redacted.invalid\nACTIVE\nNM\nNguyễn Diệu Mai\nHV-0036\user-2b0c858fa3@redacted.invalid\nACTIVE\nNH\nNguyễn Văn Hoàng\nHV-0037\user-901b8693d7@redacted.invalid\nACTIVE\nTB\ntest ban\nHV-0241\user-bc6993dfcb@redacted.invalid\nACTIVE\nNT\nnguyen van tu\nHV-0242\user-062ea4a54c@redacted.invalid\nBị khóa\nSJ\nSelenium locked jghhadjajf\nHV-1174\nsel17948349003523fbb03-locked-9677039a9f@example.invalid\nBị khóa\nSB\nSelenium empty badbeggddh\nHV-1176\nsel17948349003523fbb03-empty-103b466dd7@example.invalid\nACTIVE\nSF\nSelenium ResetTarget fijiafhdac\nHV-1178\nsel17948349003523fbb03-resettarget-5898af7d0c@example.invalid\nACTIVE\nMT\nManual Username Tester\nHV-1180\nsel17948349003523fbb03-uname0@example.invalid\nACTIVE\nMT\nManual Username Tester\nHV-1181\nsel17948349003523fbb03-uname1@example.invalid\nACTIVE\nSA\nSelenium CodeOne afecijdddc\nHV-1182\nsel17948349003523fbb03-codeone-05e2893d3c@example.invalid\nACTIVE\nSJ\nSelenium CodeTwo jifdeeeaba\nHV-1183\nsel17948349003523fbb03-codetwo-98f34e401a@example.invalid\nACTIVE\nĐã chọn: 0 học viên\nHủy\nThêm vào lớp"
+}

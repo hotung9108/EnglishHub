@@ -1,0 +1,141 @@
+{
+  "updatedAt": "2026-11-21",
+  "refs": {
+    "HEAD": "ec5f9caed7c86cdba93fd2f7e8e31c2ebace2e3a",
+    "origin/develop": "c959bdc9bfefd08823098d90227f073c2acbbd2e",
+    "origin/staging": "8252cd6f5f5e85c1847d21a3cc6c4e66200eb33c"
+  },
+  "totalMatches": 4,
+  "rules": [
+    {
+      "id": "DEC-STUDENT-GRADE-IDENTITY",
+      "title": "Điểm/kết quả dùng đúng bài nộp và trạng thái",
+      "uc": [
+        "UC023",
+        "UC029",
+        "UC031",
+        "UC032"
+      ],
+      "rule": "Không nhầm submissionId với assignmentId; bài đã chấm xuất hiện đúng tab/trạng thái/điểm chính thức.",
+      "examples": [
+        "Cùng assignment nhiềuattempt → mở đúng submission đã chọn."
+      ],
+      "sources": [
+        {
+          "id": "issue:178",
+          "title": "[FE/API][Student Grades] Bảng điểm không hiển thị đúng bài đã chấm do nhầm submissionId với assignmentId",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/178",
+          "state": "CLOSED",
+          "date": "2026-11-13T15:50:01Z"
+        },
+        {
+          "id": "issue:185",
+          "title": "[FE][Student Overview] Lịch sử hiện Chờ chấm điểm dù cùng lượt đã có điểm chính thức 7.5/10",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/185",
+          "state": "CLOSED",
+          "date": "2026-11-05T14:19:19Z"
+        },
+        {
+          "id": "issue:186",
+          "title": "[FE][Student Assignments] Bài đã có điểm chính thức không xuất hiện ở tab Đã có kết quả",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/186",
+          "state": "CLOSED",
+          "date": "2026-11-05T14:19:23Z"
+        }
+      ],
+      "cases": [
+        "DO_023"
+      ],
+      "status": "DECIDED",
+      "version": "Theo nguồn và phiên bản liên kết",
+      "notes": []
+    },
+    {
+      "id": "SRS-UC029",
+      "title": "Xem điểm số",
+      "uc": [
+        "UC029"
+      ],
+      "rule": "Mã Use case\nUC029\nTên Use case\nXem điểm số\nTác nhân\nGiáo viên, Học viên.\nMục tiêu\nXem điểm chi tiết của các bài tập đã hoàn thành theo từng kỹnăng và điểm\ntrung bình chung.\nMô tảtổng quan\nGiáo viên theo dõi điểm của học sinh trong lớp; Học viên tra cứu điểm các bài\nthi và xem phân bốđiểm theo 4 kỹnăng.\nYêu cầu tham\nkhảo\nBảng tra cứu điểm sốvà xếp hạng học tập.\nTiền điều kiện\nBài tập đã được chấm điểm và công bốkết quả.\nDòng sựkiện\nchính\n1. Người dùng chọn mục Điểm sốtrên menu quản lý hoặc màn hình học tập.\n2. Hệthống tải dữliệu điểm sốtương ứng với quyền của tài khoản (Giáo viên\nxem cảlớp, Học viên chỉxem của cá nhân).\n3. Hệthống hiển thịdanh sách các bài tập kèm theo điểm sốtừng kỹnăng\n(Nghe, Nói, Đọc, Viết) và điểm tổng kết.\n4. Người dùng có thểlọc theo lớp, theo bài tập hoặc theo khoảng thời gian.\nCác dòng sựkiện\nphụ\n- Bài tập chưa được chấm xong: Hệthống hiển thịtrạng thái ”Đang chấm”\nthay cho điểm số.\nHậu điều kiện\nNgười dùng nắm bắt được thông tin điểm sốchính xác và minh bạch.\nBảng 32: Đặc tảca sửdụng UC029: Xem điểm số\n92",
+      "examples": [],
+      "sources": [
+        {
+          "id": "srs:final-pdf-2026-11-21",
+          "title": "01.-SRS-Đặc-tả-yêu-cầu-Group-04 (1).pdf",
+          "path": "D:\\tmp\\01.-SRS-Đặc-tả-yêu-cầu-Group-04 (1).pdf",
+          "date": "2026-11-21"
+        }
+      ],
+      "cases": [],
+      "status": "BASELINE_SRS",
+      "version": "Final PDF page 94 / printed 92",
+      "notes": [
+        "Bản PDF cuối người dùng chỉ định; các quyết định bổ sung đã chốt áp dụng phần tương ứng, không tự thêm yêu cầu đã bị PDF mới bỏ."
+      ],
+      "previousVersion": "final_2:1212"
+    },
+    {
+      "id": "DEC-SCORE-DISPLAY-TEN",
+      "title": "Điểm thang 10 là chính, điểm thô là phụ",
+      "uc": [
+        "UC020",
+        "UC028",
+        "UC029",
+        "UC031",
+        "UC035"
+      ],
+      "rule": "Sổ điểm giáo viên, bảng điểm học viên, báo cáo admin và kết quả bài nộp: điểm chính thức thang 10.0 nổi bật nhất. Điểm thô chỉ phụ: dòng nhỏ màu mờ, tooltip hoặc trang/modal chi tiết; không bắt xóa toàn bộ điểm thô.",
+      "examples": [],
+      "sources": [
+        {
+          "id": "pm:issue-360:2026-11-21",
+          "title": "Điểm thang 10 là chính, điểm thô là phụ",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/360#issuecomment-7056380201",
+          "date": "2026-11-21T03:06:58Z"
+        }
+      ],
+      "cases": [],
+      "status": "DECIDED",
+      "version": "PM comment 21/11/2026; không suy ra staging đã triển khai",
+      "supersedes": [],
+      "notes": [
+        "Phân biệt chốt yêu cầu với hoàn tất triển khai; FE-106/BE-84 còn có thể đang làm."
+      ],
+      "manualCases": [
+        "PM_MAN_012",
+        "PM_MAN_013",
+        "PM_MAN_014",
+        "PM_MAN_015"
+      ]
+    },
+    {
+      "id": "DEC-GRADEBOOK-DATE-RANGE",
+      "title": "Sổ điểm lớp có lọc từ ngày/đến ngày và reset",
+      "uc": [
+        "UC029"
+      ],
+      "rule": "Sổ điểm lớp giáo viên có lọc khoảng thời gian để lọc bài/điểm. Mặc định toàn bộ hoặc 30 ngày gần nhất khi lớp nhiều bài; Reset xem toàn bộ.",
+      "examples": [],
+      "sources": [
+        {
+          "id": "pm:issue-372:2026-11-21",
+          "title": "Sổ điểm lớp có lọc từ ngày/đến ngày và reset",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/372#issuecomment-7056380413",
+          "date": "2026-11-21T03:06:59Z"
+        }
+      ],
+      "cases": [
+        "SCR_002"
+      ],
+      "status": "DECIDED",
+      "version": "PM comment 21/11/2026; không suy ra staging đã triển khai",
+      "supersedes": [],
+      "notes": [
+        "Phân biệt chốt yêu cầu với hoàn tất triển khai; FE-106/BE-84 còn có thể đang làm."
+      ],
+      "manualCases": [
+        "PM_MAN_016"
+      ]
+    }
+  ]
+}

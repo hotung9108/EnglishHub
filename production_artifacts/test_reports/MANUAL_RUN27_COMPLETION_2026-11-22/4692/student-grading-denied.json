@@ -1,0 +1,38 @@
+{
+  "response": {
+    "status": 403,
+    "data": {
+      "error": "Bạn không có quyền thực hiện thao tác này."
+    }
+  },
+  "before": {
+    "id": 1149,
+    "submissionModuleId": 1149,
+    "method": "TEACHER_MANUAL",
+    "status": "COMPLETED",
+    "aiFeedback": null,
+    "aiTranscript": null,
+    "finalScore": 7.5,
+    "finalFeedback": "Manual Run27 verified fixture feedback",
+    "maxScoreSnapshot": 10,
+    "reviewedBy": 4228,
+    "reviewedAt": "2026-11-22T05:20:47.224962Z",
+    "gradedAt": "2026-11-22T05:20:47.224962Z",
+    "aiInstructionSnapshot": null
+  },
+  "after": {
+    "id": 1149,
+    "submissionModuleId": 1149,
+    "method": "TEACHER_MANUAL",
+    "status": "COMPLETED",
+    "aiFeedback": null,
+    "aiTranscript": null,
+    "finalScore": 7.5,
+    "finalFeedback": "Manual Run27 verified fixture feedback",
+    "maxScoreSnapshot": 10,
+    "reviewedBy": 4228,
+    "reviewedAt": "2026-11-22T05:20:47.224962Z",
+    "gradedAt": "2026-11-22T05:20:47.224962Z",
+    "aiInstructionSnapshot": null
+  }
+}

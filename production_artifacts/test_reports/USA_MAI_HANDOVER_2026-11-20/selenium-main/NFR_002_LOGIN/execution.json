@@ -1,0 +1,121 @@
+{
+  "row": 164,
+  "id": "NFR_002_LOGIN",
+  "group": "Phi chức năng",
+  "requirement": "USA02",
+  "technique": "Kiểm thử phi chức năng",
+  "title": "Loading và chống lặp: login",
+  "precondition": "Đăng nhập Quản lý",
+  "steps": "1. Chuẩn bị dữ liệu và phiên riêng.\n2. Loading và chống lặp: login.\n3. Kiểm tra kết quả, lưu bằng chứng và cleanup.",
+  "testData": "{\"action\":\"login\",\"skipInitialLogin\":true}",
+  "expected": "Thao tác login thành công với dữ liệu đúng và có trạng thái loading/disabled thực tế; nhánh đăng nhập kiểm tra chống gửi lặp.",
+  "priority": "Cao",
+  "sourceReferences": {
+    "USA02": {
+      "pdfPages": [
+        114,
+        115
+      ],
+      "section": "4.1 Usability"
+    }
+  },
+  "parentId": "NFR_002",
+  "variant": {
+    "action": "login",
+    "skipInitialLogin": true
+  },
+  "originalSteps": "Thực hiện đăng nhập, tạo bài tập, nộp bài, lưu điểm",
+  "originalExpected": "Có chỉ báo đang xử lý; thành công/lỗi hiển thị đúng",
+  "qaseSyncStatus": "SEE_QASE_MAPPING",
+  "startedAt": "2026-11-20T15:20:47.490Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:20:47.491Z",
+      "status": "PASSED",
+      "durationMs": 453
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:20:47.945Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Đăng nhập: disabled, loading và chống gửi lặp bằng request thật",
+      "at": "2026-11-20T15:20:47.946Z",
+      "status": "PASSED",
+      "durationMs": 3613
+    },
+    {
+      "phase": "Execution",
+      "description": "Mở /login trong phiên trình duyệt mới",
+      "at": "2026-11-20T15:20:48.481Z",
+      "status": "PASSED",
+      "durationMs": 139
+    },
+    {
+      "phase": "Execution",
+      "description": "Quan sát request XHR thật; tăng độ trễ mạng để đo trạng thái đang xử lý",
+      "at": "2026-11-20T15:20:48.732Z",
+      "status": "PASSED",
+      "durationMs": 8
+    },
+    {
+      "phase": "Execution",
+      "description": "Nhập dữ liệu vào hai trường đăng nhập",
+      "at": "2026-11-20T15:20:48.824Z",
+      "status": "PASSED",
+      "durationMs": 135
+    },
+    {
+      "phase": "Execution",
+      "description": "Nhấn Đăng nhập",
+      "at": "2026-11-20T15:20:49.050Z",
+      "status": "PASSED",
+      "durationMs": 41
+    },
+    {
+      "phase": "Execution",
+      "description": "Bấm lặp khi đang xử lý; kiểm tra disabled và chỉ một request",
+      "at": "2026-11-20T15:20:49.185Z",
+      "status": "PASSED",
+      "durationMs": 45
+    },
+    {
+      "phase": "Execution",
+      "description": "Xác nhận dashboard và phiên admin",
+      "at": "2026-11-20T15:20:49.316Z",
+      "status": "PASSED",
+      "durationMs": 2173
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:20:51.694Z",
+      "status": "PASSED",
+      "durationMs": 39
+    }
+  ],
+  "screenshots": [
+    "NFR_002_LOGIN/001-step.png",
+    "NFR_002_LOGIN/002-step.png",
+    "NFR_002_LOGIN/003-step.png",
+    "NFR_002_LOGIN/004-step.png",
+    "NFR_002_LOGIN/005-step.png",
+    "NFR_002_LOGIN/006-step.png",
+    "NFR_002_LOGIN/007-step.png",
+    "NFR_002_LOGIN/008-final.png"
+  ],
+  "evidence": [
+    "NFR_002_LOGIN/loading-login.json",
+    "NFR_002_LOGIN/browser-network-and-loading.json"
+  ],
+  "actualData": {},
+  "status": "PASSED",
+  "durationMs": 4244,
+  "finishedAt": "2026-11-20T15:20:51.734Z"
+}

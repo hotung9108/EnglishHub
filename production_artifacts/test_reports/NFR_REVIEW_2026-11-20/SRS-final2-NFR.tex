@@ -1,0 +1,136 @@
+% Noi dung thay the cho file YeuCauPhiChucNang.tex cu.
+% Ma hoa UTF-8; dung trong tai lieu chinh da ho tro tieng Viet.
+% Giu cap section/subsection/subsubsection nhu file cu.
+% Preamble cua tai lieu chinh can: \usepackage{array,xltabular}
+% Chen bang \input{YeuCauPhiChucNang}; khong bien dich rieng file nay.
+% Nguon: CHUONG_4_YEU_CAU_PHI_CHUC_NANG.md
+
+\section{YÊU CẦU PHI CHỨC NĂNG}
+
+\hspace*{2em}Chương này quy định các yêu cầu về khả năng sử dụng và khả năng bảo trì của hệ thống EnglishHub. Mỗi yêu cầu được đánh giá theo phạm vi và tiêu chí chấp nhận riêng. Kết quả đáp ứng được ghi nhận trong báo cáo kiểm thử của phiên bản nghiệm thu; việc đưa yêu cầu vào tài liệu không đồng nghĩa yêu cầu đã được xác nhận đạt.
+
+\subsection{Usability – Khả năng sử dụng}
+
+\subsubsection{Mục đích}
+
+\hspace*{2em}Hệ thống phải cung cấp giao diện có nhãn rõ ràng, phản hồi trạng thái xử lý và hỗ trợ người dùng điều hướng trong phạm vi nghiệp vụ của từng vai trò. Các đối tượng sử dụng gồm Quản lý trung tâm (Admin), Giáo viên (Teacher) và Học viên (Student).
+
+\hspace*{2em}Việc đánh giá tập trung vào các màn hình phục vụ đăng nhập, quản lý tài khoản, quản lý lớp học, tạo bài tập, làm bài, nộp bài và xem kết quả. Danh sách màn hình, biểu mẫu và đường đi cụ thể phải được xác định trong kế hoạch kiểm thử trước khi thực hiện đánh giá.
+
+\hspace*{2em}Phạm vi trình duyệt nghiệm thu gồm \textbf{Google Chrome và Microsoft Edge trên máy tính}. Kiểm tra bằng phiên bản ổn định tại thời điểm nghiệm thu, cửa sổ tối đa và mức thu phóng 100\%. Phiên bản trình duyệt, độ phân giải màn hình và kích thước vùng hiển thị trang (viewport) thực tế phải được ghi trong biên bản. Phiên bản này chưa đặt tiêu chí nghiệm thu cho thiết bị di động và máy tính bảng.
+
+\subsubsection{Danh sách yêu cầu}
+
+
+\begingroup
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{xltabular}{\textwidth}{|>{\centering\arraybackslash}p{1.25cm}|>{\hsize=.65\hsize\linewidth=\hsize\raggedright\arraybackslash}X|>{\hsize=1.30\hsize\linewidth=\hsize\raggedright\arraybackslash}X|>{\hsize=1.05\hsize\linewidth=\hsize\raggedright\arraybackslash}X|}
+\hline
+\textbf{Mã} & \textbf{Yêu cầu phi chức năng} & \textbf{Tiêu chí chấp nhận} & \textbf{Công cụ và phương pháp kiểm tra} \\ \hline
+\endfirsthead
+\hline
+\textbf{Mã} & \textbf{Yêu cầu phi chức năng} & \textbf{Tiêu chí chấp nhận} & \textbf{Công cụ và phương pháp kiểm tra} \\ \hline
+\endhead
+\hline
+\multicolumn{4}{r}{\textit{(Xem tiếp trang sau)}} \\
+\endfoot
+\hline
+\caption{Danh sách yêu cầu phi chức năng -- Khả năng sử dụng}\label{tab:nfr_usability} \\
+\endlastfoot
+\textbf{USA-01} & Biểu mẫu phải có nhãn và phản hồi khi dữ liệu không hợp lệ. & Trên các form đăng nhập, tạo lớp, tạo bài tập và nhập điểm: trường nhập có nhãn nhìn thấy được; trường bắt buộc có dấu hiệu nhận biết; dữ liệu thiếu hoặc sai quy tắc của UC tương ứng bị từ chối và có thông báo bằng văn bản xác định trường hoặc nguyên nhân cần sửa. Placeholder không thay thế nhãn trường nhập. & Kiểm tra thủ công hoặc Selenium với dữ liệu hợp lệ, bỏ trống và sai quy tắc. Đối chiếu quy tắc đầu vào của UC tương ứng. \\ \hline
+\textbf{USA-02} & Hệ thống phải phản hồi trạng thái của thao tác. & Đối với đăng nhập, tạo bài tập, nộp bài và lưu điểm: giao diện thể hiện đang xử lý; khi hoàn tất có thông báo hoặc thay đổi màn hình/trạng thái để nhận biết kết quả; khi thất bại có thông báo lỗi và không hiển thị thành công. Khi đang đăng nhập hoặc nộp bài, nút gửi tương ứng bị vô hiệu hóa để hạn chế thao tác lặp trên giao diện. & Kiểm tra thủ công hoặc Selenium các tình huống thành công và thất bại; quan sát trạng thái nút và thông báo. Vitest/React Testing Library bổ sung kiểm tra logic giao diện. \\ \hline
+\textbf{USA-03} & Người dùng phải điều hướng được tới các chức năng thuộc vai trò của mình. & Menu mở đúng trang theo tên chức năng. Tại các màn chi tiết lớp, bài tập và kết quả thuộc phạm vi kiểm tra, có thao tác quay lại danh sách hoặc trang liên quan mà không cần tự nhập URL. & Selenium hoặc kiểm tra thủ công danh sách đường đi đã xác định cho từng vai trò; đối chiếu URL và nội dung trang đích. \\ \hline
+\textbf{USA-04} & Các thành phần giao diện dùng cho cùng một hành động phải nhất quán. & Trong các màn thuộc phạm vi kiểm tra: cùng một hành động sử dụng tên gọi và biểu tượng thống nhất; trạng thái nghiệp vụ có cùng ý nghĩa hiển thị; trạng thái có chữ mô tả, không chỉ phân biệt bằng màu sắc. & Đối chiếu checklist giao diện giữa các màn hình. Checklist chỉ rõ hành động, thành phần và trạng thái được so sánh. \\ \hline
+\textbf{USA-05} & Giao diện phải thao tác được trên môi trường desktop thuộc phạm vi nghiệm thu. & Trên Chrome và Edge trong điều kiện nêu tại mục 4.1.1, các màn thuộc phạm vi kiểm tra không che khuất trường nhập hoặc nút thao tác chính. Bảng rộng được phép cuộn ngang để xem đủ dữ liệu và các thao tác. Nội dung dài được phép cuộn dọc. & Kiểm tra trực tiếp từng màn trên cả hai trình duyệt; ghi lại môi trường và ảnh minh chứng. Có thể dùng Selenium để lặp lại kịch bản ở kích thước đã ghi nhận. \\ \hline
+\textbf{USA-06} & Hệ thống phải giải thích rõ khi danh sách không có dữ liệu. & Các danh sách tài khoản, lớp học và bài tập hiển thị thông báo khi không có kết quả. Nếu có tìm kiếm hoặc bộ lọc, người dùng có thể xóa điều kiện để tải lại danh sách không áp dụng các điều kiện đó. & Kiểm tra danh sách rỗng, tìm kiếm không khớp và xóa điều kiện tìm kiếm/bộ lọc; đối chiếu kết quả sau khi tải dữ liệu hoàn tất. \\ \hline
+\end{xltabular}
+\endgroup
+
+
+\subsubsection{Phương pháp đánh giá}
+
+\hspace*{2em}Nhóm kết hợp kiểm tra thủ công với kiểm thử tự động trên ứng dụng:
+
+\begin{itemize}
+    \item \textbf{Kiểm tra thủ công:} đánh giá nhãn trường nhập, bố cục, thông báo, tính nhất quán và khả năng thao tác trên môi trường desktop đã xác định.
+    \item \textbf{Selenium WebDriver:} thực hiện các đường đi, kiểm tra điều hướng, validation và phản hồi giao diện trên ứng dụng thực tế.
+    \item \textbf{Vitest và React Testing Library:} kiểm tra logic component, trạng thái nút và xử lý lỗi ở Frontend. Kết quả sử dụng API giả lập không thay thế kết quả kiểm thử tích hợp với Backend thực tế.
+    \item \textbf{Chrome/Edge DevTools:} hỗ trợ ghi nhận viewport, quan sát trạng thái và xác định vấn đề hiển thị khi cần.
+    \item \textbf{Excel hoặc Qase:} quản lý danh sách tình huống, kết quả và liên kết minh chứng.
+\end{itemize}
+
+\hspace*{2em}Mỗi tình huống kiểm tra phải ghi tối thiểu: mã NFR, màn hình hoặc UC liên quan, điều kiện kiểm tra, dữ liệu đầu vào, bước thực hiện, kết quả mong đợi, kết quả thực tế, trạng thái và minh chứng.
+
+\hspace*{2em}Quy tắc kết luận cho từng yêu cầu:
+
+\begin{itemize}
+    \item \textbf{Đạt:} toàn bộ tình huống bắt buộc đã xác định cho yêu cầu đó được thực hiện và đạt.
+    \item \textbf{Không đạt:} có ít nhất một tình huống bắt buộc không đáp ứng tiêu chí chấp nhận.
+    \item \textbf{Chưa xác minh:} chưa có tình huống bắt buộc nào được xác nhận không đạt, nhưng vẫn còn tình huống chưa chạy hoặc bị chặn.
+\end{itemize}
+
+\hspace*{2em}Trường hợp có cả tình huống không đạt và tình huống chưa chạy, kết luận \textbf{Không đạt}, đồng thời ghi rõ phạm vi còn chưa kiểm tra.
+
+\hspace*{2em}Tỷ lệ test case đạt có thể dùng để tổng hợp tiến độ thực hiện. Không áp dụng một ngưỡng phần trăm chung để thay thế tiêu chí chấp nhận của các yêu cầu khác nhau. Kết quả trên một vai trò, một màn hình hoặc một trình duyệt không tự động đại diện cho các phạm vi còn lại.
+
+\hspace*{2em}Các quy tắc nghiệp vụ như lưu nháp bài Viết, giới hạn lượt nghe, phân quyền, nộp bài và hỗ trợ chấm bằng AI được đặc tả tại các UC tương ứng. Việc giới hạn phạm vi đánh giá Usability không loại bỏ các yêu cầu chức năng này.
+
+
+\subsection{Maintainability – Khả năng bảo trì}
+
+\subsubsection{Mục đích}
+
+\hspace*{2em}Mã nguồn, tài liệu, cấu hình và bộ kiểm thử phải hỗ trợ thành viên xác định vị trí cần thay đổi, chạy lại hệ thống, truy vết lịch sử thay đổi và kiểm tra ảnh hưởng của thay đổi trong phạm vi dự án.
+
+\hspace*{2em}Việc đánh giá dựa trên mã nguồn và lịch sử Git/GitHub, tài liệu hướng dẫn, cấu hình kiểm tra tự động và kết quả thực thi của phiên bản được chọn để nghiệm thu. Các minh chứng phải gắn với nhánh hoặc mã commit cụ thể; không suy ra toàn bộ lịch sử dự án đều tuân thủ chỉ từ một số PR hoặc lượt CI mẫu.
+
+\subsubsection{Danh sách yêu cầu}
+
+
+\begingroup
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{xltabular}{\textwidth}{|>{\centering\arraybackslash}p{1.25cm}|>{\hsize=.65\hsize\linewidth=\hsize\raggedright\arraybackslash}X|>{\hsize=1.30\hsize\linewidth=\hsize\raggedright\arraybackslash}X|>{\hsize=1.05\hsize\linewidth=\hsize\raggedright\arraybackslash}X|}
+\hline
+\textbf{Mã} & \textbf{Yêu cầu phi chức năng} & \textbf{Tiêu chí chấp nhận} & \textbf{Công cụ và phương pháp kiểm tra} \\ \hline
+\endfirsthead
+\hline
+\textbf{Mã} & \textbf{Yêu cầu phi chức năng} & \textbf{Tiêu chí chấp nhận} & \textbf{Công cụ và phương pháp kiểm tra} \\ \hline
+\endhead
+\hline
+\multicolumn{4}{r}{\textit{(Xem tiếp trang sau)}} \\
+\endfoot
+\hline
+\caption{Danh sách yêu cầu phi chức năng -- Khả năng bảo trì}\label{tab:nfr_maintainability} \\
+\endlastfoot
+\textbf{MAI-01} & Mã nguồn phải được phân chia theo trách nhiệm và có mô tả cấu trúc. & Frontend, Backend và AI Service có thư mục riêng. Tài liệu chỉ rõ vị trí giao diện, xử lý nghiệp vụ, truy cập dữ liệu và tích hợp dịch vụ ngoài. Các thay đổi thuộc phiên bản nghiệm thu được đặt đúng vị trí theo quy ước của dự án. & Đối chiếu cấu trúc mã nguồn, tài liệu và checklist review cho phạm vi thay đổi đã chốt. \\ \hline
+\textbf{MAI-02} & Thay đổi cấu trúc cơ sở dữ liệu phải được quản lý bằng migration có phiên bản. & Các thay đổi schema thuộc phiên bản nghiệm thu có file Flyway migration và được quản lý trong Git. Bước kiểm tra migration và kiểm thử Backend của phiên bản được chọn hoàn thành thành công. & Đối chiếu file migration và lịch sử commit; kiểm tra kết quả bước Validate Flyway Migrations \& Run Tests trên GitHub Actions hoặc lệnh kiểm tra tương đương đã được ghi nhận. \\ \hline
+\textbf{MAI-03} & Mã nguồn phải được quản lý phiên bản và truy vết được thay đổi. & Các thay đổi thuộc phiên bản nghiệm thu có commit và PR tương ứng, mô tả mục đích thay đổi và liên kết mã công việc khi có. Báo cáo ghi nhận trạng thái review của các PR trong phạm vi này và các ngoại lệ. Quy định nhánh, review và bảo vệ nhánh được dẫn chiếu tới quy trình phát triển của dự án. & Git/GitHub: đối chiếu commit, PR, liên kết công việc, review và cấu hình ruleset. Không dùng bình luận hoặc yêu cầu review thay cho trạng thái phê duyệt APPROVED. \\ \hline
+\textbf{MAI-04} & Có hướng dẫn thiết lập, cấu hình và chạy hệ thống. & Tài liệu nêu phần mềm cần cài, biến môi trường bắt buộc, cấu hình mẫu, lệnh chạy và cách kiểm tra khởi động thành công. Một thành viên khác có thể làm theo để chạy các thành phần thuộc phạm vi hướng dẫn mà không cần sửa mã nguồn nghiệp vụ. Cách chọn môi trường local/staging được mô tả qua cơ chế cấu hình của dự án. & Thực hiện lại hướng dẫn README và cấu hình mẫu; sử dụng Docker Compose hoặc phương thức chạy được tài liệu chỉ định; ghi nhận kết quả và các điều kiện cần được cấp trước. \\ \hline
+\textbf{MAI-05} & Có bộ kiểm thử để kiểm tra lại các chức năng trọng yếu sau thay đổi. & Danh sách ca hồi quy trọng yếu và lệnh chạy được xác định trước. Toàn bộ các ca trong danh sách phải đạt trên phiên bản nghiệm thu. Các bài kiểm tra component cho bốn trang Login, TeacherCreateAssignment, StudentAssignmentWriting và TeacherSubmissionDetails phải đạt coverage tối thiểu 80\% cho từng file ở cả bốn chỉ số statements, branches, functions và lines theo cấu hình Vitest đã chốt. & Chạy bộ hồi quy đã xác định; dùng JUnit/Mockito, Vitest/React Testing Library, Pytest và Selenium theo tầng kiểm tra tương ứng. Lưu kết quả test, báo cáo coverage, mã commit và môi trường chạy. \\ \hline
+\textbf{MAI-06} & Có kiểm tra tự động để phát hiện lỗi mã nguồn và lỗi đóng gói. & Đối với thành phần có thay đổi trong phiên bản nghiệm thu, phải có kết quả CI thành công trên đúng commit được chọn: Frontend chạy test, ESLint, typecheck và build; Backend chạy test và build; AI Service chạy bộ test và build đã được chốt trong kế hoạch kiểm thử khi thành phần này có thay đổi. & Kiểm tra workflow GitHub Actions, kết quả từng job/step và mã commit. Phân biệt workflow đã được cấu hình với workflow đã thực thi thành công. \\ \hline
+\end{xltabular}
+\endgroup
+
+
+\subsubsection{Phương pháp đánh giá}
+
+\hspace*{2em}Nhóm đánh giá từng yêu cầu bằng loại minh chứng phù hợp:
+
+\begin{itemize}
+    \item \textbf{Cấu trúc mã nguồn và review:} xác định vị trí thành phần, trách nhiệm và sự tuân thủ quy ước trong phạm vi thay đổi (\texttt{MAI-01}). Không dùng tỷ lệ test case đạt để suy ra mức độc lập giữa các module.
+    \item \textbf{Flyway và Git:} đối chiếu thay đổi schema với migration có phiên bản và kết quả kiểm tra Backend (\texttt{MAI-02}).
+    \item \textbf{GitHub:} kiểm tra lịch sử commit, nội dung PR, liên kết công việc và trạng thái review (\texttt{MAI-03}). Cấu hình ruleset được ghi nhận theo trạng thái thực tế; không mặc định mọi CI đều là điều kiện bắt buộc trước merge.
+    \item \textbf{README, cấu hình mẫu và Docker Compose:} kiểm tra khả năng thực hiện lại hướng dẫn thiết lập và chạy hệ thống (\texttt{MAI-04}). Sự tồn tại của tài liệu chưa thay thế việc làm theo tài liệu thành công.
+    \item \textbf{Bộ kiểm thử hồi quy và báo cáo coverage:} kiểm tra kết quả của các ca đã chốt và độ bao phủ mã nguồn trong phạm vi được chỉ định (\texttt{MAI-05}).
+    \item \textbf{GitHub Actions và các công cụ kiểm tra mã nguồn:} đối chiếu kết quả thực thi test, ESLint, typecheck và build trên commit nghiệm thu (\texttt{MAI-06}).
+\end{itemize}
+
+\hspace*{2em}Ngưỡng coverage 80\% tại \texttt{MAI-05} chỉ áp dụng cho bốn trang Frontend được liệt kê. Đây là ngưỡng bao phủ mã nguồn, không phải tỷ lệ test case đạt và không đại diện cho toàn bộ Frontend, Backend hoặc AI Service.
+
+\hspace*{2em}Mỗi minh chứng phải ghi rõ nguồn, phiên bản mã nguồn, phạm vi kiểm tra và kết quả. Minh chứng trên commit khác phải được ghi là kết quả tham khảo, không tự thay thế kết quả của commit nghiệm thu. Một lượt CI từng thành công không chứng minh mọi PR trước đó đều vượt qua CI hoặc đã được phê duyệt.
+
+\hspace*{2em}Các yêu cầu được kết luận \textbf{Đạt}, \textbf{Không đạt} hoặc \textbf{Chưa xác minh} theo quy tắc tại mục 4.1.3. Không áp dụng ngưỡng 80\%/85\% chung cho toàn nhóm Maintainability. Không dùng kết quả thao tác trên giao diện làm bằng chứng về chất lượng cấu trúc mã nguồn hoặc quy trình review.

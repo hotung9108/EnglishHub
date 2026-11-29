@@ -1,0 +1,194 @@
+[
+  {
+    "id": "PM_MAN_001",
+    "requirementDecisionIds": [
+      "DEC-CLASS-CODE-POLICY"
+    ],
+    "title": "Lưu và sửa mã lớp Admin",
+    "precondition": "Admin; lớp riêng chưa có dữ liệu thật",
+    "steps": "Tạo lớp với mã tùy chỉnh riêng; tải lại; sửa sang mã mới; tải lại.",
+    "expected": "Mã đã lưu và mã sửa được đọc lại đúng; không đổi dữ liệu lớp khác.",
+    "status": "NOT_RUN",
+    "evidence": []
+  },
+  {
+    "id": "PM_MAN_002",
+    "requirementDecisionIds": [
+      "DEC-CLASS-CODE-POLICY"
+    ],
+    "title": "Giáo viên tùy chỉnh mã lớp",
+    "precondition": "Giáo viên được cấp quyền quản lý lớp riêng theo contract hiện hành",
+    "steps": "Mở thao tác tạo/sửa mã lớp được phép của giáo viên; lưu và tải lại.",
+    "expected": "Mã được sửa trong đúng phạm vi quyền; không tự mở rộng quyền tạo lớp ngoài contract.",
+    "status": "NOT_RUN",
+    "evidence": []
+  },
+  {
+    "id": "PM_MAN_003",
+    "requirementDecisionIds": [
+      "DEC-CLASS-CODE-POLICY"
+    ],
+    "title": "Chặn mã lớp trùng toàn trường khi tạo",
+    "precondition": "Hai lớp riêng thuộc hai giáo viên; mã đầu đã tồn tại",
+    "steps": "Tạo lớp thứ hai khác tên nhưng cùng mã; ghi request/response; đọc lại danh sách.",
+    "expected": "Báo trùng mã rõ; không tạo lớp trùng mã, không dùng trùng tên thay cho trùng mã.",
+    "status": "NOT_RUN",
+    "evidence": []
+  },
+  {
+    "id": "PM_MAN_004",
+    "requirementDecisionIds": [
+      "DEC-CLASS-CODE-POLICY"
+    ],
+    "title": "Chặn mã lớp trùng khi sửa",
+    "precondition": "Hai lớp riêng có hai mã khác nhau",
+    "steps": "Sửa lớp B thành mã lớp A; lưu; tải lại cả hai.",
+    "expected": "Báo lỗi trùng mã; hai lớp giữ dữ liệu trước thao tác.",
+    "status": "NOT_RUN",
+    "evidence": []
+  },
+  {
+    "id": "PM_MAN_005",
+    "requirementDecisionIds": [
+      "DEC-STUDENT-CODE-AUTO"
+    ],
+    "title": "Bảo vệ mã học viên khỏi sửa payload",
+    "precondition": "Hai học viên riêng đã có mã STU",
+    "steps": "Ghi mã và ID trước; dùng đúng endpoint cập nhật hồ sơ, gửi mã của học viên khác; đọc lại.",
+    "expected": "Không thay đổi mã do người dùng gửi; không gây trùng mã. Không tự bắt một HTTP cụ thể khi PM chưa chốt.",
+    "status": "NOT_RUN",
+    "evidence": []
+  },
+  {
+    "id": "PM_MAN_006",
+    "requirementDecisionIds": [
+      "DEC-STUDENT-PICKER-PM"
+    ],
+    "title": "Tìm học viên ngoài 100 bản ghi theo tên",
+    "precondition": "Tập dữ liệu riêng >100; biết thứ tự API và học viên mục tiêu ngoài trang đầu",
+    "steps": "Mở picker; tìm theo tên; lưu network; chọn đúng mục tiêu và đọc roster.",
+    "expected": "Request tìm server với tên; tìm được đúng ID ngoài trang đầu; thêm đúng người.",
+    "status": "NOT_RUN",
+    "evidence": []
+  },
+  {
+    "id": "PM_MAN_007",
+    "requirementDecisionIds": [
+      "DEC-STUDENT-PICKER-PM"
+    ],
+    "title": "Tìm học viên ngoài 100 bản ghi theo email",
+    "precondition": "Tập dữ liệu riêng >100 và mục tiêu ngoài trang đầu",
+    "steps": "Tìm email đầy đủ; kiểm request server và ID kết quả.",
+    "expected": "Tìm được đúng học viên ngoài 100 bản ghi đầu bằng API server.",
+    "status": "NOT_RUN",
+    "evidence": []
+  },
+  {
+    "id": "PM_MAN_008",
+    "requirementDecisionIds": [
+      "DEC-STUDENT-PICKER-PM"
+    ],
+    "title": "Tìm học viên ngoài 100 bản ghi theo mã STU",
+    "precondition": "Tập dữ liệu riêng >100; có mã thật hệ thống sinh",
+    "steps": "Tìm mã STU; kiểm request server và kết quả đúng ID.",
+    "expected": "Tìm server theo mã, không chỉ lọc danh sách 100 đã tải.",
+    "status": "NOT_RUN",
+    "evidence": []
+  },
+  {
+    "id": "PM_MAN_009",
+    "requirementDecisionIds": [
+      "DEC-STUDENT-PICKER-PM"
+    ],
+    "title": "Debounce 300ms của picker",
+    "precondition": "DevTools network ghi thời điểm gõ và request; giữ nguyên cấu hình client",
+    "steps": "Gõ nhanh nhiều ký tự; dừng; đối chiếu chuỗi nhập và thời điểm request. Lặp vài lần để tách độ trễ mạng.",
+    "expected": "Debounce cấu hình 300ms; không gửi mỗi phím. Không ép thời gian mạng đúng tuyệt đối 300ms.",
+    "status": "NOT_RUN",
+    "evidence": []
+  },
+  {
+    "id": "PM_MAN_010",
+    "requirementDecisionIds": [
+      "DEC-STUDENT-PICKER-PM"
+    ],
+    "title": "Pagination hoặc infinite scroll của picker",
+    "precondition": "Danh sách >100 bản ghi riêng",
+    "steps": "Đi qua trang/cuộn đến các mục sau100; kiểm network, ID và chọn học viên cuối.",
+    "expected": "Có một trong hai cách; không cắt mất dữ liệu hoặc tải payload không giới hạn.",
+    "status": "NOT_RUN",
+    "evidence": []
+  },
+  {
+    "id": "PM_MAN_011",
+    "requirementDecisionIds": [
+      "DEC-ASSIGNMENT-SOFT-DELETE"
+    ],
+    "title": "Lịch sử điểm còn trong sổ điểm sau xóa mềm",
+    "precondition": "Bài riêng đã chấm7/10; lưu ID bài nộp và ảnh điểm trước xóa",
+    "steps": "Xóa mềm; mở sổ điểm giáo viên, lịch sử học viên và báo cáo có hỗ trợ; đối chiếu ID/điểm.",
+    "expected": "Điểm và kết quả cũ được bảo lưu; không chỉ dựa trên GET grading còn200.",
+    "status": "NOT_RUN",
+    "evidence": []
+  },
+  {
+    "id": "PM_MAN_012",
+    "requirementDecisionIds": [
+      "DEC-SCORE-DISPLAY-TEN"
+    ],
+    "title": "Điểm chính thang10 trên sổ điểm giáo viên",
+    "precondition": "Bài Reading thô17/20, điểm chuẩn8.5/10",
+    "steps": "Mở sổ điểm, đối chiếu điểm chính và phần điểm thô; chụp giao diện.",
+    "expected": "8.5/10 là điểm chính nổi bật; điểm thô chỉ phụ theo một cách PM cho phép.",
+    "status": "NOT_RUN",
+    "evidence": []
+  },
+  {
+    "id": "PM_MAN_013",
+    "requirementDecisionIds": [
+      "DEC-SCORE-DISPLAY-TEN"
+    ],
+    "title": "Điểm chính thang10 trên bảng điểm học viên",
+    "precondition": "Cùng bài thô17/20 và chuẩn8.5/10",
+    "steps": "Học viên mở bảng điểm; đối chiếu ID bài, điểm và cách hiển thị.",
+    "expected": "Điểm chính8.5/10, điểm thô phụ hoặc trong chi tiết.",
+    "status": "NOT_RUN",
+    "evidence": []
+  },
+  {
+    "id": "PM_MAN_014",
+    "requirementDecisionIds": [
+      "DEC-SCORE-DISPLAY-TEN"
+    ],
+    "title": "Điểm chính thang10 trên báo cáo Admin",
+    "precondition": "Admin xem báo cáo lớp riêng có bài thô17/20",
+    "steps": "Mở báo cáo; đối chiếu điểm chuẩn và điểm thô.",
+    "expected": "Điểm chính8.5/10; không tự cấm điểm thô trong trang chi tiết.",
+    "status": "NOT_RUN",
+    "evidence": []
+  },
+  {
+    "id": "PM_MAN_015",
+    "requirementDecisionIds": [
+      "DEC-SCORE-DISPLAY-TEN"
+    ],
+    "title": "Điểm chính thang10 trên kết quả bài nộp",
+    "precondition": "Học viên đã có bài thô17/20",
+    "steps": "Mở đúng trang kết quả bài nộp, đối chiếu với phép tính17/20*10.",
+    "expected": "Hiển thị điểm chuẩn8.5/10 nổi bật; raw score chỉ phụ.",
+    "status": "NOT_RUN",
+    "evidence": []
+  },
+  {
+    "id": "PM_MAN_016",
+    "requirementDecisionIds": [
+      "DEC-GRADEBOOK-DATE-RANGE"
+    ],
+    "title": "Lọc ngày thực sự thay đổi đúng tập bài/điểm",
+    "precondition": "Lớp riêng có bài trong và ngoài khoảng; lưu rõ ngày trường API dùng để lọc",
+    "steps": "Mở sổ điểm; ghi mặc định; chọn khoảng; đối chiếu ID hiển thị; Reset.",
+    "expected": "Lọc đúng khoảng và Reset trả toàn bộ. Mặc định toàn bộ hoặc30ngày khi lớp nhiều bài đều được PM cho phép. Nếu chưa rõ dùng ngày giao/nộp/chấm, ghi mapping đã xác minh từ API/UI, không đoán. Không ghi PASS chỉ vì thấy2input.",
+    "status": "NOT_RUN",
+    "evidence": []
+  }
+]

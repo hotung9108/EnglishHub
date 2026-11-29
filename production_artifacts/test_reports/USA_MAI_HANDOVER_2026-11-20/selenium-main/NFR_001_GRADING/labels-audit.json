@@ -1,0 +1,20 @@
+{
+  "grading": [
+    {
+      "label": "Điểm chấm chính thức",
+      "nativeRequiredFeedback": false,
+      "placeholder": "0.0",
+      "required": false,
+      "type": "number",
+      "visible": true
+    },
+    {
+      "label": "Feedback / Nhận xét của Giáo viên",
+      "nativeRequiredFeedback": false,
+      "placeholder": "Nhập nhận xét chi tiết, lời khuyên và hướng khắc phục cho bài viết...",
+      "required": false,
+      "type": "textarea",
+      "visible": true
+    }
+  ]
+}

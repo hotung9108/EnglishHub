@@ -1,0 +1,143 @@
+{
+  "id": "admin-export-semantic",
+  "caseIds": [
+    "RES_010"
+  ],
+  "startedAt": "2026-11-16T13:25:12.005Z",
+  "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-semantic\\admin-export-semantic",
+  "steps": [],
+  "status": "OBSERVED",
+  "actual": {
+    "file": "bao_cao_thong_ke_2026-11-16T13-25-15.csv",
+    "bytes": 880,
+    "bom": "efbbbf",
+    "header": "﻿BÁO CÁO THỐNG KÊ HỆ THỐNG ENGLIS开放",
+    "containsOwnedClass": true,
+    "data": {
+      "data": [
+        {
+          "classId": 159,
+          "className": "SEL179483540013330fc1c-Foreign-c22e3b",
+          "status": "ACTIVE",
+          "assignedAssignmentCount": 0,
+          "averageScorePercent": 0,
+          "completionRatePercent": 0
+        },
+        {
+          "classId": 158,
+          "className": "SEL179483540013330fc1c-Main-db7f2d",
+          "status": "ACTIVE",
+          "assignedAssignmentCount": 5,
+          "averageScorePercent": 61.67,
+          "completionRatePercent": 40
+        },
+        {
+          "classId": 150,
+          "className": "SEL17948349003523fbb03-Main-8d80cf",
+          "status": "COMPLETED",
+          "assignedAssignmentCount": 0,
+          "averageScorePercent": 0,
+          "completionRatePercent": 0
+        },
+        {
+          "classId": 3,
+          "className": "Lớp học Claude Code",
+          "status": "ACTIVE",
+          "assignedAssignmentCount": 0,
+          "averageScorePercent": 0,
+          "completionRatePercent": 0
+        },
+        {
+          "classId": 2,
+          "className": "IELTS Foundation – Lớp kiểm thử 01",
+          "status": "ACTIVE",
+          "assignedAssignmentCount": 8,
+          "averageScorePercent": 88,
+          "completionRatePercent": 43.75
+        },
+        {
+          "classId": 1,
+          "className": "Lớp TS276",
+          "status": "ACTIVE",
+          "assignedAssignmentCount": 5,
+          "averageScorePercent": 89.5,
+          "completionRatePercent": 26.67
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 6
+      }
+    },
+    "csvText": "﻿BÁO CÁO THỐNG KÊ HỆ THỐNG ENGLIS开放\r\nThời gian xuất,20:25:15 16/11/2026\r\nKhoảng thời gian,Tất cả - Hiện tại\r\n\r\nTỔNG QUAN HỆ THỐNG\r\nTổng số lớp,6\r\nTổng bài tập đã giao,18\r\nTỷ lệ hoàn thành trung bình,45.45%\r\nĐiểm trung bình toàn hệ thống,75.08%\r\nBài tập chờ chấm,19\r\n\r\nCHI TIẾT CÁC LỚP HỌC\r\nMã lớp,Tên lớp học,Trạng thái,Bài tập đã giao,Tỷ lệ hoàn thành (%),Điểm trung bình (%)\r\n159,SEL179483540013330fc1c-Foreign-c22e3b,Đang hoạt động,0,0%,0%\r\n158,SEL179483540013330fc1c-Main-db7f2d,Đang hoạt động,5,40%,61.67%\r\n150,SEL17948349003523fbb03-Main-8d80cf,Đã hoàn thành,0,0%,0%\r\n3,Lớp học Claude Code,Đang hoạt động,0,0%,0%\r\n2,IELTS Foundation – Lớp kiểm thử 01,Đang hoạt động,8,87.5%,88%\r\n1,Lớp TS276,Đang hoạt động,5,26.67%,89.5%"
+  },
+  "events": [
+    {
+      "role": "admin",
+      "method": "GET",
+      "path": "/reports/classes?limit=100",
+      "status": 200,
+      "response": {
+        "data": [
+          {
+            "classId": 159,
+            "className": "SEL179483540013330fc1c-Foreign-c22e3b",
+            "status": "ACTIVE",
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "completionRatePercent": 0
+          },
+          {
+            "classId": 158,
+            "className": "SEL179483540013330fc1c-Main-db7f2d",
+            "status": "ACTIVE",
+            "assignedAssignmentCount": 5,
+            "averageScorePercent": 61.67,
+            "completionRatePercent": 40
+          },
+          {
+            "classId": 150,
+            "className": "SEL17948349003523fbb03-Main-8d80cf",
+            "status": "COMPLETED",
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "completionRatePercent": 0
+          },
+          {
+            "classId": 3,
+            "className": "Lớp học Claude Code",
+            "status": "ACTIVE",
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "completionRatePercent": 0
+          },
+          {
+            "classId": 2,
+            "className": "IELTS Foundation – Lớp kiểm thử 01",
+            "status": "ACTIVE",
+            "assignedAssignmentCount": 8,
+            "averageScorePercent": 88,
+            "completionRatePercent": 43.75
+          },
+          {
+            "classId": 1,
+            "className": "Lớp TS276",
+            "status": "ACTIVE",
+            "assignedAssignmentCount": 5,
+            "averageScorePercent": 89.5,
+            "completionRatePercent": 26.67
+          }
+        ],
+        "pagination": {
+          "page": 1,
+          "limit": 100,
+          "total": 6
+        }
+      },
+      "durationMs": 518,
+      "at": "2026-11-16T13:25:16.497Z"
+    }
+  ],
+  "finishedAt": "2026-11-16T13:25:16.564Z"
+}

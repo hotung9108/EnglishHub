@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" tests="53" skipped="0" failures="0" errors="0" timestamp="2026-11-22T10:48:55.181Z" hostname="TUS" time="2.678">
+  <properties/>
+  <testcase name="[1] callerId = &quot;4&quot;, method = &quot;GET&quot;, suffix = null" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.015"/>
+  <testcase name="[2] callerId = &quot;4&quot;, method = &quot;POST&quot;, suffix = null" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.011"/>
+  <testcase name="[3] callerId = &quot;4&quot;, method = &quot;PUT&quot;, suffix = &quot;/12&quot;" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.009"/>
+  <testcase name="[4] callerId = &quot;4&quot;, method = &quot;PATCH&quot;, suffix = &quot;/12/status&quot;" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.009"/>
+  <testcase name="[5] callerId = &quot;4&quot;, method = &quot;DELETE&quot;, suffix = &quot;/12&quot;" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.01"/>
+  <testcase name="[6] callerId = &quot;13&quot;, method = &quot;GET&quot;, suffix = null" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.01"/>
+  <testcase name="[7] callerId = &quot;13&quot;, method = &quot;POST&quot;, suffix = null" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.004"/>
+  <testcase name="[8] callerId = &quot;13&quot;, method = &quot;PUT&quot;, suffix = &quot;/12&quot;" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.01"/>
+  <testcase name="[9] callerId = &quot;13&quot;, method = &quot;PATCH&quot;, suffix = &quot;/12/status&quot;" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.01"/>
+  <testcase name="[10] callerId = &quot;13&quot;, method = &quot;DELETE&quot;, suffix = &quot;/12&quot;" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.007"/>
+  <testcase name="updateUser_whenAdminCallsPut_reachesUpdateHandlerAndReturnsExistingMessage()" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.03"/>
+  <testcase name="getUser_whenTargetIsSoftDeleted_returns404()" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.012"/>
+  <testcase name="deleteUser_whenAdminCallsDelete_reachesDeleteHandlerAndReturnsExistingMessage()" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.01"/>
+  <testcase name="[1] id = 4" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.012"/>
+  <testcase name="[2] id = 12" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.011"/>
+  <testcase name="[1] id = 12" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.012"/>
+  <testcase name="[2] id = 13" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.012"/>
+  <testcase name="[1] callerId = 1" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.01"/>
+  <testcase name="[2] callerId = 4" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.008"/>
+  <testcase name="[3] callerId = 13" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.009"/>
+  <testcase name="getUser_whenOptionalFieldsAreNull_omitsNullFieldsAndEnvelope()" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.007"/>
+  <testcase name="[1] id = 0" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.009"/>
+  <testcase name="[2] id = -1" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.013"/>
+  <testcase name="[1] requestedStatus = &quot;LOCKED&quot;" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.013"/>
+  <testcase name="[2] requestedStatus = &quot;ACTIVE&quot;" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.012"/>
+  <testcase name="getUser_whenTargetIsTeacher_returnsSpecializationWithoutStudentFields()" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.011"/>
+  <testcase name="createUser_whenAdminCallsPost_reachesCreateHandlerAndReturns201()" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.085"/>
+  <testcase name="getUser_whenTwoStudentsAreRequested_returnsDistinctMatchingIdentities()" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.013"/>
+  <testcase name="[1] id = &quot;abc&quot;" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.01"/>
+  <testcase name="[2] id = &quot;12.5&quot;" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.016"/>
+  <testcase name="[3] id = &quot;9223372036854775808&quot;" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.008"/>
+  <testcase name="getUser_whenSignatureIsInvalid_returns401WithoutTargetLookup()" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.009"/>
+  <testcase name="[1] id = 1" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.008"/>
+  <testcase name="[2] id = 4" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.008"/>
+  <testcase name="[3] id = 12" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.014"/>
+  <testcase name="[4] id = 13" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.01"/>
+  <testcase name="[1] callerId = 4" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.008"/>
+  <testcase name="[2] callerId = 13" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.009"/>
+  <testcase name="getUser_whenTargetDoesNotExist_returns404WithExistingErrorFormat()" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.009"/>
+  <testcase name="getUser_whenTargetIsAdmin_returns200WithAdminIdentity()" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.004"/>
+  <testcase name="getUser_whenAdminIsSoftDeleted_returns401WithoutTargetLookup()" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.007"/>
+  <testcase name="listUsers_whenAdminCallsList_reachesListHandlerWithExistingResponse()" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.013"/>
+  <testcase name="getUser_whenTokenIsExpired_returns401WithoutTargetLookup()" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.008"/>
+  <testcase name="getUser_whenTokenIsMissing_returns401WithoutTargetLookup()" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.011"/>
+  <testcase name="[1] path = &quot;/api/v1/admin/users/12/&quot;" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.011"/>
+  <testcase name="[2] path = &quot;/api/v1/admin/users/12/abc&quot;" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.008"/>
+  <testcase name="getUser_whenTokenIsMalformed_returns401WithoutTargetLookup()" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.006"/>
+  <testcase name="getUser_whenAdminNoLongerExists_returns401WithoutTargetLookup()" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.01"/>
+  <testcase name="getUser_whenIdsChangeWithAuthenticationCacheEnabled_doesNotMixIdentities()" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.013"/>
+  <testcase name="getUser_whenReadingDetail_doesNotWriteOrChangeFixtureState()" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.024"/>
+  <testcase name="getUser_whenTargetIsLocked_returns200WithLockedStatus()" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.008"/>
+  <testcase name="getUser_whenAdminIsLocked_returns401WithoutTargetLookup()" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.008"/>
+  <testcase name="getUser_whenCalledTwice_returnsTheSameIdentity()" classname="com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest" time="0.008"/>
+  <system-out><![CDATA[2026-11-22T17:48:55.185+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .s.b.w.t.a.WebMvcTestContextBootstrapper : Using ContextCustomizerFactory implementations for test class [AdminUserDetailWebIntegrationTest]: [MetricsContextCustomizerFactory, WebDriverContextCustomizerFactory, SpringBootTestRandomPortContextCustomizerFactory, OnFailureConditionReportContextCustomizerFactory, OverrideAutoConfigurationContextCustomizerFactory, ImportsContextCustomizerFactory, PropertyMappingContextCustomizerFactory, ExcludeFilterContextCustomizerFactory, TypeExcludeFiltersContextCustomizerFactory, DisableReactorResourceFactoryGlobalResourcesContextCustomizerFactory, DuplicateJsonObjectContextCustomizerFactory, BeanOverrideContextCustomizerFactory, MockServerContainerContextCustomizerFactory, DynamicPropertiesContextCustomizerFactory]
+2026-11-22T17:48:55.211+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .s.b.w.t.a.WebMvcTestContextBootstrapper : Using ContextCustomizers for test class [AdminUserDetailWebIntegrationTest]: [DisableMetricsExportContextCustomizer, WebDriverContextCustomizer, SpringBootTestRandomPortContextCustomizer, OnFailureConditionReportContextCustomizer, DisableAutoConfigurationContextCustomizer, ImportsContextCustomizer, PropertyMappingContextCustomizer, ExcludeFilterContextCustomizer, TypeExcludeFiltersContextCustomizer, DuplicateJsonObjectContextCustomizer, BeanOverrideContextCustomizer, DynamicPropertiesContextCustomizer]
+2026-11-22T17:48:55.212+07:00  INFO 32652 --- [english_hub_backend_core] [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.english_hub.core.BackendCoreApplication for test class com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest
+2026-11-22T17:48:55.219+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .s.b.w.t.a.WebMvcTestContextBootstrapper : Using ContextCustomizerFactory implementations for test class [AdminUserDetailWebIntegrationTest]: [MetricsContextCustomizerFactory, WebDriverContextCustomizerFactory, SpringBootTestRandomPortContextCustomizerFactory, OnFailureConditionReportContextCustomizerFactory, OverrideAutoConfigurationContextCustomizerFactory, ImportsContextCustomizerFactory, PropertyMappingContextCustomizerFactory, ExcludeFilterContextCustomizerFactory, TypeExcludeFiltersContextCustomizerFactory, DisableReactorResourceFactoryGlobalResourcesContextCustomizerFactory, DuplicateJsonObjectContextCustomizerFactory, BeanOverrideContextCustomizerFactory, MockServerContainerContextCustomizerFactory, DynamicPropertiesContextCustomizerFactory]
+2026-11-22T17:48:55.236+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .s.b.w.t.a.WebMvcTestContextBootstrapper : Using ContextCustomizers for test class [AdminUserDetailWebIntegrationTest]: [DisableMetricsExportContextCustomizer, WebDriverContextCustomizer, SpringBootTestRandomPortContextCustomizer, OnFailureConditionReportContextCustomizer, DisableAutoConfigurationContextCustomizer, ImportsContextCustomizer, PropertyMappingContextCustomizer, ExcludeFilterContextCustomizer, TypeExcludeFiltersContextCustomizer, DuplicateJsonObjectContextCustomizer, BeanOverrideContextCustomizer, DynamicPropertiesContextCustomizer]
+2026-11-22T17:48:55.236+07:00  INFO 32652 --- [english_hub_backend_core] [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.english_hub.core.BackendCoreApplication for test class com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest
+2026-11-22T17:48:55.236+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .s.b.w.t.a.WebMvcTestContextBootstrapper : Neither @ContextConfiguration nor @ContextHierarchy found for test class [AdminUserDetailWebIntegrationTest]: using SpringBootContextLoader
+2026-11-22T17:48:55.238+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .s.b.w.t.a.WebMvcTestContextBootstrapper : Using TestExecutionListeners for test class [AdminUserDetailWebIntegrationTest]: [ServletTestExecutionListener, DirtiesContextBeforeModesTestExecutionListener, ApplicationEventsTestExecutionListener, BeanOverrideTestExecutionListener, DependencyInjectionTestExecutionListener, DirtiesContextTestExecutionListener, CommonCachesTestExecutionListener, TransactionalTestExecutionListener, SqlScriptsTestExecutionListener, EventPublishingTestExecutionListener, MockMvcPrintOnlyOnFailureTestExecutionListener, WebDriverTestExecutionListener, MockitoResetTestExecutionListener]
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-11-22T17:48:55.310+07:00  INFO 32652 --- [english_hub_backend_core] [    Test worker] .m.u.i.AdminUserDetailWebIntegrationTest : Starting AdminUserDetailWebIntegrationTest using Java 21.0.10 with PID 32652 (started by NguyenTu in D:\ki7\prj1\BTL_PRJ1\EnglishHub\backend)
+2026-11-22T17:48:55.310+07:00  INFO 32652 --- [english_hub_backend_core] [    Test worker] .m.u.i.AdminUserDetailWebIntegrationTest : No active profile set, falling back to 1 default profile: "default"
+2026-11-22T17:48:55.310+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.boot.SpringApplication               : Loading source class com.english_hub.core.BackendCoreApplication,class com.english_hub.core.modules.user.integration.AdminUserDetailWebIntegrationTest$JsonConfiguration
+2026-11-22T17:48:55.313+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.c.s.GenericWebApplicationContext   : Refreshing org.springframework.web.context.support.GenericWebApplicationContext@44c30fe3
+2026-11-22T17:48:56.007+07:00  WARN 32652 --- [english_hub_backend_core] [-16:housekeeper] com.zaxxer.hikari.pool.PoolBase          : HikariPool-16 - Failed to validate connection org.postgresql.jdbc.PgConnection@2a0a07a4 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-11-22T17:48:56.568+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.b.a.AutoConfigurationPackages        : @EnableAutoConfiguration was declared on a class in the package 'com.english_hub.core'. Automatic @Repository and @Entity scanning is enabled.
+2026-11-22T17:48:56.839+07:00  WARN 32652 --- [english_hub_backend_core] [    Test worker] c.e.c.i.security.SecurityConfig          : CORS allowed-origins is empty or wildcard (*) - every origin is accepted WITH credentials. Set CORS_ALLOWED_ORIGINS to the real frontend domains for production.
+2026-11-22T17:48:56.866+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : 11 mappings in 'requestMappingHandlerMapping'
+2026-11-22T17:48:56.873+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-11-22T17:48:56.876+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-11-22T17:48:56.879+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-11-22T17:48:56.888+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.b.w.s.ServletContextInitializerBeans : Mapping filters: jwtFilterRegistration urls=[/*] order=2147483647, characterEncodingFilter urls=[/*] order=-2147483648, formContentFilter urls=[/*] order=-9900, requestContextFilter urls=[/*] order=-105, springSecurityFilterChain urls=[/*] order=2147483647
+2026-11-22T17:48:56.888+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.b.w.s.ServletContextInitializerBeans : Mapping servlets: 
+2026-11-22T17:48:56.888+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.b.s.f.OrderedCharacterEncodingFilter : Filter 'characterEncodingFilter' configured for use
+2026-11-22T17:48:56.888+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.b.s.filter.OrderedFormContentFilter  : Filter 'formContentFilter' configured for use
+2026-11-22T17:48:56.888+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.b.s.f.OrderedRequestContextFilter    : Filter 'requestContextFilter' configured for use
+2026-11-22T17:48:56.888+07:00  INFO 32652 --- [english_hub_backend_core] [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-22T17:48:56.888+07:00  INFO 32652 --- [english_hub_backend_core] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-22T17:48:56.889+07:00  INFO 32652 --- [english_hub_backend_core] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-11-22T17:48:56.895+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+
+============================
+CONDITIONS EVALUATION REPORT
+============================
+
+
+Positive matches:
+-----------------
+
+   CacheConfig#cacheManager matched:
+      - @ConditionalOnProperty (app.cache.enabled=true) matched (OnPropertyCondition)
+
+   DataWebAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'org.springframework.data.web.PageableHandlerMethodArgumentResolver', 'org.springframework.web.servlet.config.annotation.WebMvcConfigurer' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.data.web.PageableHandlerMethodArgumentResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataWebAutoConfiguration#pageableCustomizer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.data.web.config.PageableHandlerMethodArgumentResolverCustomizer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataWebAutoConfiguration#sortCustomizer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.data.web.config.SortHandlerMethodArgumentResolverCustomizer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataWebAutoConfiguration#springDataWebSettings matched:
+      - @ConditionalOnMissingBean (types: org.springframework.data.web.config.SpringDataWebSettings; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ErrorMvcAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'jakarta.servlet.Servlet', 'org.springframework.web.servlet.DispatcherServlet' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+
+   ErrorMvcAutoConfiguration#basicErrorController matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.webmvc.error.ErrorController; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   ErrorMvcAutoConfiguration#errorAttributes matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.webmvc.error.ErrorAttributes; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   ErrorMvcAutoConfiguration.WhitelabelErrorViewConfiguration matched:
+      - @ConditionalOnBooleanProperty (spring.web.error.whitelabel.enabled=true) matched (OnPropertyCondition)
+      - ErrorTemplate Missing did not find error template view (ErrorMvcAutoConfiguration.ErrorTemplateMissingCondition)
+
+   ErrorMvcAutoConfiguration.WhitelabelErrorViewConfiguration#beanNameViewResolver matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.servlet.view.BeanNameViewResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ErrorMvcAutoConfiguration.WhitelabelErrorViewConfiguration#defaultErrorView matched:
+      - @ConditionalOnMissingBean (names: error; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   HttpEncodingAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.web.filter.CharacterEncodingFilter' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnBooleanProperty (spring.servlet.encoding.enabled=true) matched (OnPropertyCondition)
+
+   HttpEncodingAutoConfiguration#characterEncodingFilter matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.filter.CharacterEncodingFilter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   HttpMessageConvertersAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.http.converter.HttpMessageConverter' (OnClassCondition)
+      - NoneNestedConditions 0 matched 1 did not; NestedCondition on HttpMessageConvertersAutoConfiguration.NotReactiveWebApplicationCondition.ReactiveWebApplication did not find reactive web application classes (HttpMessageConvertersAutoConfiguration.NotReactiveWebApplicationCondition)
+
+   HttpMessageConvertersAutoConfiguration.StringHttpMessageConverterConfiguration#stringHttpMessageConvertersCustomizer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.http.converter.StringHttpMessageConverter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JacksonAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'tools.jackson.databind.json.JsonMapper' (OnClassCondition)
+
+   JacksonAutoConfiguration#jacksonJsonMapper matched:
+      - @ConditionalOnMissingBean (types: tools.jackson.databind.json.JsonMapper; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JacksonAutoConfiguration#jsonFactory matched:
+      - @ConditionalOnMissingBean (types: tools.jackson.core.json.JsonFactory; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JacksonAutoConfiguration#jsonMapperBuilder matched:
+      - @ConditionalOnMissingBean (types: tools.jackson.databind.json.JsonMapper$Builder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JacksonAutoConfiguration.JsonProblemDetailsConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.http.ProblemDetail' (OnClassCondition)
+
+   JacksonHttpMessageConvertersConfiguration.JacksonJsonHttpMessageConverterConfiguration matched:
+      - @ConditionalOnClass found required class 'tools.jackson.databind.json.JsonMapper' (OnClassCondition)
+      - @ConditionalOnProperty (spring.http.converters.preferred-json-mapper=jackson) matched (OnPropertyCondition)
+      - @ConditionalOnBean (types: tools.jackson.databind.json.JsonMapper; SearchStrategy: all) found bean 'jacksonJsonMapper' (OnBeanCondition)
+
+   JacksonHttpMessageConvertersConfiguration.JacksonJsonHttpMessageConverterConfiguration#jacksonJsonHttpMessageConvertersCustomizer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.http.converter.json.JacksonJsonHttpMessageConverter ignored: org.springframework.hateoas.server.mvc.TypeConstrainedJacksonJsonHttpMessageConverter,org.springframework.data.rest.webmvc.alps.AlpsJacksonJsonHttpMessageConverter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   MockMvcAutoConfiguration matched:
+      - found 'session' scope (OnWebApplicationCondition)
+
+   MockMvcAutoConfiguration#dispatcherServlet matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.servlet.DispatcherServlet; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   MockMvcAutoConfiguration#dispatcherServletPath matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.webmvc.autoconfigure.DispatcherServletPath; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   MockMvcConfiguration#mockMvc matched:
+      - @ConditionalOnMissingBean (types: org.springframework.test.web.servlet.MockMvc; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   MockMvcConfiguration#mockMvcBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.test.web.servlet.MockMvcBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   MockMvcTesterConfiguration matched:
+      - @ConditionalOnClass found required class 'org.assertj.core.api.Assert' (OnClassCondition)
+
+   MockMvcTesterConfiguration#mockMvcTester matched:
+      - @ConditionalOnMissingBean (types: org.springframework.test.web.servlet.assertj.MockMvcTester; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TaskExecutionAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.scheduling.concurrent.ThreadPoolTaskExecutor' (OnClassCondition)
+
+   TaskExecutorConfigurations.AsyncConfigurerConfiguration matched:
+      - @ConditionalOnMissingBean (types: org.springframework.scheduling.annotation.AsyncConfigurer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TaskExecutorConfigurations.SimpleAsyncTaskExecutorBuilderConfiguration#simpleAsyncTaskExecutorBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.task.SimpleAsyncTaskExecutorBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+      - @ConditionalOnThreading found PLATFORM (OnThreadingCondition)
+
+   TaskExecutorConfigurations.TaskExecutorConfiguration matched:
+      - AnyNestedCondition 1 matched 1 did not; NestedCondition on TaskExecutorConfigurations.OnExecutorCondition.ModelCondition @ConditionalOnProperty (spring.task.execution.mode=force) did not find property 'spring.task.execution.mode'; NestedCondition on TaskExecutorConfigurations.OnExecutorCondition.ExecutorBeanCondition @ConditionalOnMissingBean (types: java.util.concurrent.Executor; SearchStrategy: all) did not find any beans (TaskExecutorConfigurations.OnExecutorCondition)
+
+   TaskExecutorConfigurations.TaskExecutorConfiguration#applicationTaskExecutor matched:
+      - @ConditionalOnThreading found PLATFORM (OnThreadingCondition)
+
+   TaskExecutorConfigurations.ThreadPoolTaskExecutorBuilderConfiguration#threadPoolTaskExecutorBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.task.ThreadPoolTaskExecutorBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ValidationAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'jakarta.validation.executable.ExecutableValidator' (OnClassCondition)
+      - @ConditionalOnResource found location classpath:META-INF/services/jakarta.validation.spi.ValidationProvider (OnResourceCondition)
+
+   ValidationAutoConfiguration#defaultValidator matched:
+      - @ConditionalOnMissingBean (types: jakarta.validation.Validator; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ValidationAutoConfiguration#methodValidationPostProcessor matched:
+      - @ConditionalOnMissingBean (types: org.springframework.validation.beanvalidation.MethodValidationPostProcessor; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'jakarta.servlet.Servlet', 'org.springframework.web.servlet.DispatcherServlet', 'org.springframework.web.servlet.config.annotation.WebMvcConfigurer' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.web.servlet.config.annotation.WebMvcConfigurationSupport; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration#formContentFilter matched:
+      - @ConditionalOnBooleanProperty (spring.mvc.formcontent.filter.enabled=true) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.web.filter.FormContentFilter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.EnableWebMvcConfiguration#flashMapManager matched:
+      - @ConditionalOnMissingBean (names: flashMapManager; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.EnableWebMvcConfiguration#localeResolver matched:
+      - @ConditionalOnMissingBean (names: localeResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.EnableWebMvcConfiguration#viewNameTranslator matched:
+      - @ConditionalOnMissingBean (names: viewNameTranslator; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.ResourceChainCustomizerConfiguration matched:
+      - @ConditionalOnEnabledResourceChain found class org.webjars.WebJarVersionLocator (OnEnabledResourceChainCondition)
+
+   WebMvcAutoConfiguration.WebMvcAutoConfigurationAdapter#defaultViewResolver matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.servlet.view.InternalResourceViewResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.WebMvcAutoConfigurationAdapter#requestContextFilter matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.context.request.RequestContextListener,org.springframework.web.filter.RequestContextFilter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.WebMvcAutoConfigurationAdapter#viewResolver matched:
+      - @ConditionalOnBean (types: org.springframework.web.servlet.ViewResolver; SearchStrategy: all) found beans 'defaultViewResolver', 'beanNameViewResolver', 'mvcViewResolver'; @ConditionalOnMissingBean (names: viewResolver types: org.springframework.web.servlet.view.ContentNegotiatingViewResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+
+Negative matches:
+-----------------
+
+   ErrorMvcAutoConfiguration.DefaultErrorViewResolverConfiguration#conventionErrorViewResolver:
+      Did not match:
+         - @ConditionalOnBean (types: org.springframework.web.servlet.DispatcherServlet; SearchStrategy: all) did not find any beans of type org.springframework.web.servlet.DispatcherServlet (OnBeanCondition)
+
+   GsonHttpMessageConvertersConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.google.gson.Gson' (OnClassCondition)
+
+   Jackson2HttpMessageConvertersConfiguration.MappingJackson2HttpMessageConverterConfiguration:
+      Did not match:
+         - AnyNestedCondition 0 matched 2 did not; NestedCondition on Jackson2HttpMessageConvertersConfiguration.PreferJackson2OrJacksonUnavailableCondition.JacksonUnavailable @ConditionalOnMissingBean (types: org.springframework.boot.http.converter.autoconfigure.JacksonHttpMessageConvertersConfiguration$JacksonJsonHttpMessageConvertersCustomizer; SearchStrategy: all) found beans of type 'org.springframework.boot.http.converter.autoconfigure.JacksonHttpMessageConvertersConfiguration$JacksonJsonHttpMessageConvertersCustomizer' jacksonJsonHttpMessageConvertersCustomizer; NestedCondition on Jackson2HttpMessageConvertersConfiguration.PreferJackson2OrJacksonUnavailableCondition.Jackson2Preferred @ConditionalOnProperty (spring.http.converters.preferred-json-mapper=jackson2) did not find property 'spring.http.converters.preferred-json-mapper' (Jackson2HttpMessageConvertersConfiguration.PreferJackson2OrJacksonUnavailableCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'com.fasterxml.jackson.databind.ObjectMapper' (OnClassCondition)
+
+   Jackson2HttpMessageConvertersConfiguration.MappingJackson2XmlHttpMessageConverterConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.fasterxml.jackson.dataformat.xml.XmlMapper' (OnClassCondition)
+
+   JacksonAutoConfiguration.CborConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'tools.jackson.dataformat.cbor.CBORMapper' (OnClassCondition)
+
+   JacksonAutoConfiguration.XmlConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'tools.jackson.dataformat.xml.XmlMapper' (OnClassCondition)
+
+   JacksonHttpMessageConvertersConfiguration.JacksonXmlHttpMessageConverterConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'tools.jackson.dataformat.xml.XmlMapper' (OnClassCondition)
+
+   JsonbHttpMessageConvertersConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'jakarta.json.bind.Jsonb' (OnClassCondition)
+
+   KotlinSerializationHttpMessageConvertersConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required classes 'kotlinx.serialization.Serializable', 'kotlinx.serialization.json.Json' (OnClassCondition)
+
+   MessageSourceAutoConfiguration:
+      Did not match:
+         - ResourceBundle did not find bundle with basename messages (MessageSourceAutoConfiguration.ResourceBundleCondition)
+
+   MockMvcWebClientAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.htmlunit.WebClient' (OnClassCondition)
+
+   MockMvcWebDriverAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.openqa.selenium.htmlunit.HtmlUnitDriver' (OnClassCondition)
+
+   TaskExecutorConfigurations.AsyncConfigurerWrapperConfiguration:
+      Did not match:
+         - @ConditionalOnBean (types: org.springframework.scheduling.annotation.AsyncConfigurer; SearchStrategy: all) did not find any beans of type org.springframework.scheduling.annotation.AsyncConfigurer (OnBeanCondition)
+
+   TaskExecutorConfigurations.SimpleAsyncTaskExecutorBuilderConfiguration#simpleAsyncTaskExecutorBuilderVirtualThreads:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springframework.boot.task.SimpleAsyncTaskExecutorBuilder; SearchStrategy: all) found beans of type 'org.springframework.boot.task.SimpleAsyncTaskExecutorBuilder' simpleAsyncTaskExecutorBuilder (OnBeanCondition)
+
+   TaskExecutorConfigurations.TaskExecutorConfiguration#applicationTaskExecutorVirtualThreads:
+      Did not match:
+         - @ConditionalOnThreading did not find VIRTUAL (OnThreadingCondition)
+
+   TaskExecutorConfigurations.TaskExecutorContextPropagationConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.micrometer.context.ContextSnapshot' (OnClassCondition)
+
+   WebMvcAutoConfiguration#hiddenHttpMethodFilter:
+      Did not match:
+         - @ConditionalOnBooleanProperty (spring.mvc.hiddenmethod.filter.enabled=true) did not find property 'spring.mvc.hiddenmethod.filter.enabled' (OnPropertyCondition)
+
+   WebMvcAutoConfiguration.ProblemDetailsErrorHandlingConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty (spring.mvc.problemdetails.enabled=true) did not find property 'spring.mvc.problemdetails.enabled' (OnPropertyCondition)
+
+   WebMvcAutoConfiguration.WebMvcAutoConfigurationAdapter#beanNameViewResolver:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springframework.web.servlet.view.BeanNameViewResolver; SearchStrategy: all) found beans of type 'org.springframework.web.servlet.view.BeanNameViewResolver' beanNameViewResolver (OnBeanCondition)
+
+
+Exclusions:
+-----------
+
+    None
+
+
+Unconditional classes:
+----------------------
+
+    None
+
+
+
+2026-11-22T17:48:56.895+07:00  INFO 32652 --- [english_hub_backend_core] [    Test worker] .m.u.i.AdminUserDetailWebIntegrationTest : Started AdminUserDetailWebIntegrationTest in 1.652 seconds (process running for 305.808)
+2026-11-22T17:48:57.070+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#updateUser(long, UpdateUserRequest)
+2026-11-22T17:48:57.073+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [UpdateUserRequest[fullName=Lý Đức Việt, phone=null, specialization=null, studentCode=null, dateOfBir (truncated)...]
+2026-11-22T17:48:57.075+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.075+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [MessageResponse[message=Cập nhật người dùng thành công.]]
+2026-11-22T17:48:57.104+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.106+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.english_hub.core.common.GlobalExceptionHandler#handleApiException(ApiException)
+2026-11-22T17:48:57.107+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.107+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [ApiError[error=Không tìm thấy người dùng.]]
+2026-11-22T17:48:57.107+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.english_hub.core.common.ApiException: Không tìm thấy người dùng.]
+2026-11-22T17:48:57.122+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#deleteUser(long)
+2026-11-22T17:48:57.123+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.124+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [MessageResponse[message=Đã xoá người dùng.]]
+2026-11-22T17:48:57.140+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.142+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.142+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.english_hub.core.modules.user.presentation.rest.dto.UserResponse@62ac8f14]
+2026-11-22T17:48:57.162+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.164+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.164+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.english_hub.core.modules.user.presentation.rest.dto.UserResponse@6c5ee60]
+2026-11-22T17:48:57.178+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.180+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.180+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.english_hub.core.modules.user.presentation.rest.dto.UserResponse@a332a4c]
+2026-11-22T17:48:57.201+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.202+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.202+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.english_hub.core.modules.user.presentation.rest.dto.UserResponse@73eaa0ba]
+2026-11-22T17:48:57.221+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.UserController#getMyProfile()
+2026-11-22T17:48:57.221+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.221+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.english_hub.core.modules.user.presentation.rest.dto.UserResponse@a381149]
+2026-11-22T17:48:57.234+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.UserController#getMyProfile()
+2026-11-22T17:48:57.235+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.235+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.english_hub.core.modules.user.presentation.rest.dto.UserResponse@522b3a9a]
+2026-11-22T17:48:57.249+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.UserController#getMyProfile()
+2026-11-22T17:48:57.249+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.249+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.english_hub.core.modules.user.presentation.rest.dto.UserResponse@2c13e3b6]
+2026-11-22T17:48:57.261+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.262+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.262+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.english_hub.core.modules.user.presentation.rest.dto.UserResponse@272f35b1]
+2026-11-22T17:48:57.277+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.278+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.english_hub.core.common.GlobalExceptionHandler#handleApiException(ApiException)
+2026-11-22T17:48:57.278+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.278+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [ApiError[error=Không tìm thấy người dùng.]]
+2026-11-22T17:48:57.278+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.english_hub.core.common.ApiException: Không tìm thấy người dùng.]
+2026-11-22T17:48:57.295+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.296+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.english_hub.core.common.GlobalExceptionHandler#handleApiException(ApiException)
+2026-11-22T17:48:57.296+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.296+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [ApiError[error=Không tìm thấy người dùng.]]
+2026-11-22T17:48:57.297+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.english_hub.core.common.ApiException: Không tìm thấy người dùng.]
+2026-11-22T17:48:57.315+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#updateStatus(long, UpdateUserStatusRequest)
+2026-11-22T17:48:57.316+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [UpdateUserStatusRequest[status=LOCKED]]
+2026-11-22T17:48:57.317+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.317+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [MessageResponse[message=Đã khoá tài khoản.]]
+2026-11-22T17:48:57.335+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#updateStatus(long, UpdateUserStatusRequest)
+2026-11-22T17:48:57.336+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [UpdateUserStatusRequest[status=ACTIVE]]
+2026-11-22T17:48:57.336+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.336+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [MessageResponse[message=Đã mở khoá tài khoản.]]
+2026-11-22T17:48:57.357+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.357+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.358+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.english_hub.core.modules.user.presentation.rest.dto.UserResponse@5dd587c]
+2026-11-22T17:48:57.376+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#createUser(CreateUserRequest)
+2026-11-22T17:48:57.377+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [CreateUserRequest[fullName=Ngô Thị Phương, email=ngo.thi.phuong@gmail.com, password=Password123!, ro (truncated)...]
+2026-11-22T17:48:57.449+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.449+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.english_hub.core.modules.user.presentation.rest.dto.CreatedUserResponse@cb7fb2b4]
+2026-11-22T17:48:57.470+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.471+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.471+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.english_hub.core.modules.user.presentation.rest.dto.UserResponse@5658401]
+2026-11-22T17:48:57.472+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.473+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.473+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.english_hub.core.modules.user.presentation.rest.dto.UserResponse@237ed5ef]
+2026-11-22T17:48:57.490+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.490+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.web.method.HandlerMethod             : Could not resolve parameter [0] in public org.springframework.http.ResponseEntity<com.english_hub.core.modules.user.presentation.rest.dto.UserResponse> com.english_hub.core.modules.user.presentation.rest.AdminUserController.getUser(long): Method parameter 'id': Failed to convert value of type 'java.lang.String' to required type 'long'; For input string: "abc"
+2026-11-22T17:48:57.491+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.english_hub.core.common.GlobalExceptionHandler#handleTypeMismatch()
+2026-11-22T17:48:57.491+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.491+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [ApiError[error=Dữ liệu không hợp lệ.]]
+2026-11-22T17:48:57.491+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'id': Failed to convert value of type 'java.lang.String' to required type 'long'; For input string: "abc"]
+2026-11-22T17:48:57.507+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.508+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.web.method.HandlerMethod             : Could not resolve parameter [0] in public org.springframework.http.ResponseEntity<com.english_hub.core.modules.user.presentation.rest.dto.UserResponse> com.english_hub.core.modules.user.presentation.rest.AdminUserController.getUser(long): Method parameter 'id': Failed to convert value of type 'java.lang.String' to required type 'long'; For input string: "12.5"
+2026-11-22T17:48:57.508+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.english_hub.core.common.GlobalExceptionHandler#handleTypeMismatch()
+2026-11-22T17:48:57.508+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.508+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [ApiError[error=Dữ liệu không hợp lệ.]]
+2026-11-22T17:48:57.514+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'id': Failed to convert value of type 'java.lang.String' to required type 'long'; For input string: "12.5"]
+2026-11-22T17:48:57.526+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.526+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.web.method.HandlerMethod             : Could not resolve parameter [0] in public org.springframework.http.ResponseEntity<com.english_hub.core.modules.user.presentation.rest.dto.UserResponse> com.english_hub.core.modules.user.presentation.rest.AdminUserController.getUser(long): Method parameter 'id': Failed to convert value of type 'java.lang.String' to required type 'long'; For input string: "9223372036854775808"
+2026-11-22T17:48:57.526+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.english_hub.core.common.GlobalExceptionHandler#handleTypeMismatch()
+2026-11-22T17:48:57.526+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.526+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [ApiError[error=Dữ liệu không hợp lệ.]]
+2026-11-22T17:48:57.526+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'id': Failed to convert value of type 'java.lang.String' to required type 'long'; For input string: "9223372036854775808"]
+2026-11-22T17:48:57.552+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.553+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.553+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.english_hub.core.modules.user.presentation.rest.dto.UserResponse@16bb32fb]
+2026-11-22T17:48:57.562+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.563+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.563+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.english_hub.core.modules.user.presentation.rest.dto.UserResponse@13c1f335]
+2026-11-22T17:48:57.583+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.584+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.585+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.english_hub.core.modules.user.presentation.rest.dto.UserResponse@78f21c53]
+2026-11-22T17:48:57.599+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.600+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.600+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.english_hub.core.modules.user.presentation.rest.dto.UserResponse@65751246]
+2026-11-22T17:48:57.644+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.647+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.english_hub.core.common.GlobalExceptionHandler#handleApiException(ApiException)
+2026-11-22T17:48:57.647+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.647+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [ApiError[error=Không tìm thấy người dùng.]]
+2026-11-22T17:48:57.647+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.english_hub.core.common.ApiException: Không tìm thấy người dùng.]
+2026-11-22T17:48:57.656+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.656+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.656+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.english_hub.core.modules.user.presentation.rest.dto.UserResponse@56dd251c]
+2026-11-22T17:48:57.663+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.664+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.english_hub.core.common.GlobalExceptionHandler#handleApiException(ApiException)
+2026-11-22T17:48:57.664+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.664+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [ApiError[error=Chưa đăng nhập hoặc phiên đăng nhập đã hết hạn.]]
+2026-11-22T17:48:57.664+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.english_hub.core.common.ApiException: Chưa đăng nhập hoặc phiên đăng nhập đã hết hạn.]
+2026-11-22T17:48:57.676+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#listUsers(String, String, int, int)
+2026-11-22T17:48:57.678+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.678+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.english_hub.core.modules.user.presentation.rest.dto.AdminUserListResponse@ebe2865e]
+2026-11-22T17:48:57.769+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.771+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.english_hub.core.common.GlobalExceptionHandler#handleApiException(ApiException)
+2026-11-22T17:48:57.771+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.771+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [ApiError[error=Chưa đăng nhập hoặc phiên đăng nhập đã hết hạn.]]
+2026-11-22T17:48:57.771+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.english_hub.core.common.ApiException: Chưa đăng nhập hoặc phiên đăng nhập đã hết hạn.]
+2026-11-22T17:48:57.783+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.784+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.784+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.english_hub.core.modules.user.presentation.rest.dto.UserResponse@5a4cc5f]
+2026-11-22T17:48:57.785+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.785+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.785+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.english_hub.core.modules.user.presentation.rest.dto.UserResponse@51fac944]
+2026-11-22T17:48:57.786+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.787+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.787+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.english_hub.core.modules.user.presentation.rest.dto.UserResponse@25452bf3]
+2026-11-22T17:48:57.800+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.801+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.801+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.english_hub.core.modules.user.presentation.rest.dto.UserResponse@17ca9b54]
+2026-11-22T17:48:57.827+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.828+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.828+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.english_hub.core.modules.user.presentation.rest.dto.UserResponse@47668035]
+2026-11-22T17:48:57.839+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.841+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.english_hub.core.common.GlobalExceptionHandler#handleApiException(ApiException)
+2026-11-22T17:48:57.841+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.841+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [ApiError[error=Chưa đăng nhập hoặc phiên đăng nhập đã hết hạn.]]
+2026-11-22T17:48:57.841+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.english_hub.core.common.ApiException: Chưa đăng nhập hoặc phiên đăng nhập đã hết hạn.]
+2026-11-22T17:48:57.855+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.856+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.856+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.english_hub.core.modules.user.presentation.rest.dto.UserResponse@fb1a597]
+2026-11-22T17:48:57.856+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.user.presentation.rest.AdminUserController#getUser(long)
+2026-11-22T17:48:57.857+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T17:48:57.857+07:00 DEBUG 32652 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.english_hub.core.modules.user.presentation.rest.dto.UserResponse@31fb9004]
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

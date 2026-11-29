@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.question.presentation.rest.QuestionControllerTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-11-22T10:47:28.585Z" hostname="TUS" time="0.19">
+  <properties/>
+  <testcase name="mapsUpdateCorrectAnswerToDomainMapAndKeepsOmittedAnswerNull()" classname="com.english_hub.core.modules.question.presentation.rest.QuestionControllerTest" time="0.149"/>
+  <testcase name="omitsCorrectAnswerForStudentQuestionList()" classname="com.english_hub.core.modules.question.presentation.rest.QuestionControllerTest" time="0.003"/>
+  <testcase name="mapsShortAnswerCreateRequestToDomainMap()" classname="com.english_hub.core.modules.question.presentation.rest.QuestionControllerTest" time="0.002"/>
+  <testcase name="omitsShortAnswerOptionsInListsAndDetailsForBothRoles()" classname="com.english_hub.core.modules.question.presentation.rest.QuestionControllerTest" time="0.005"/>
+  <testcase name="malformedOptionsDoNotPreventReturningOtherQuestionsForEitherRole()" classname="com.english_hub.core.modules.question.presentation.rest.QuestionControllerTest" time="0.01"/>
+  <testcase name="exposesPublicOptionsInListsForBothRoles()" classname="com.english_hub.core.modules.question.presentation.rest.QuestionControllerTest" time="0.008"/>
+  <testcase name="exposesPublicOptionsInDetailsForBothRoles()" classname="com.english_hub.core.modules.question.presentation.rest.QuestionControllerTest" time="0.007"/>
+  <testcase name="mapsDetailUpdateAndDeleteResponses()" classname="com.english_hub.core.modules.question.presentation.rest.QuestionControllerTest" time="0.001"/>
+  <testcase name="mapsCreateResponseAndRequest()" classname="com.english_hub.core.modules.question.presentation.rest.QuestionControllerTest" time="0.002"/>
+  <testcase name="mapsTeacherQuestionListWithCorrectAnswer()" classname="com.english_hub.core.modules.question.presentation.rest.QuestionControllerTest" time="0.001"/>
+  <system-out><![CDATA[2026-11-22T17:47:28.748+07:00  WARN 32652 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=22 optionsError=option_count_less_than_two
+2026-11-22T17:47:28.754+07:00  WARN 32652 --- [english_hub_backend_core] [    Test worker] c.e.c.m.q.p.rest.dto.QuestionResponse    : questionId=22 optionsError=option_count_less_than_two
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

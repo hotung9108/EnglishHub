@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.submission.infrastructure.storage.MinioAudioStorageIntegrationTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-22T11:36:02.302Z" hostname="TUS" time="5.898">
+  <properties/>
+  <testcase name="[OPS-43] Speaking &amp; Listening audio upload persists across MinIO container restart with matching SHA-256 checksums" classname="com.english_hub.core.modules.submission.infrastructure.storage.MinioAudioStorageIntegrationTest" time="5.897"/>
+  <system-out><![CDATA[2026-11-22T18:36:02.322+07:00  INFO 9840 --- [english_hub_backend_core] [    Test worker] tc.cgr.dev/chainguard/minio:latest       : Creating container for image: cgr.dev/chainguard/minio:latest
+2026-11-22T18:36:02.493+07:00  INFO 9840 --- [english_hub_backend_core] [    Test worker] o.t.utility.RegistryAuthLocator          : Credential helper/store (docker-credential-desktop) does not have credentials for cgr.dev
+2026-11-22T18:36:03.636+07:00  INFO 9840 --- [english_hub_backend_core] [    Test worker] tc.cgr.dev/chainguard/minio:latest       : Container cgr.dev/chainguard/minio:latest is starting: 999ece293a8b618684ce8848139db4678bbed740b8bc3858f5bcb6c588c08f34
+2026-11-22T18:36:04.039+07:00  INFO 9840 --- [english_hub_backend_core] [    Test worker] o.t.c.wait.strategy.HttpWaitStrategy     : /intelligent_burnell: Waiting for 120 seconds for URL: http://localhost:57499/minio/health/ready (where port 57499 maps to container port 9000)
+2026-11-22T18:36:05.058+07:00  INFO 9840 --- [english_hub_backend_core] [    Test worker] tc.cgr.dev/chainguard/minio:latest       : Container cgr.dev/chainguard/minio:latest started in PT2.7354952S
+2026-11-22T18:36:05.755+07:00  INFO 9840 --- [english_hub_backend_core] [    Test worker] tc.cgr.dev/chainguard/minio:latest       : Creating container for image: cgr.dev/chainguard/minio:latest
+2026-11-22T18:36:05.861+07:00  INFO 9840 --- [english_hub_backend_core] [    Test worker] tc.cgr.dev/chainguard/minio:latest       : Container cgr.dev/chainguard/minio:latest is starting: afebf595df3436859f509d94011d933b511f95007ffa22d4bbbcb18abf44570e
+2026-11-22T18:36:06.205+07:00  INFO 9840 --- [english_hub_backend_core] [    Test worker] o.t.c.wait.strategy.HttpWaitStrategy     : /beautiful_mestorf: Waiting for 120 seconds for URL: http://localhost:49914/minio/health/ready (where port 49914 maps to container port 9000)
+2026-11-22T18:36:07.215+07:00  INFO 9840 --- [english_hub_backend_core] [    Test worker] tc.cgr.dev/chainguard/minio:latest       : Container cgr.dev/chainguard/minio:latest started in PT1.4598771S
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

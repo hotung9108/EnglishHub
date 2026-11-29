@@ -1,0 +1,75 @@
+{
+  "id": "USA05_edge_360_assignment",
+  "parentId": "NFR_008",
+  "title": "Layout assignment",
+  "requirement": "USA05",
+  "requirementDecisionIds": [
+    "SRS-USA-05"
+  ],
+  "variant": {
+    "browser": "edge",
+    "width": 360,
+    "height": 800,
+    "form": "assignment",
+    "skipInitialLogin": false
+  },
+  "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+  "startedAt": "2026-11-20T15:34:50.573Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:34:50.573Z",
+      "status": "PASSED",
+      "durationMs": 480
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:34:51.054Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-20T15:34:51.056Z",
+      "status": "PASSED",
+      "durationMs": 1860
+    },
+    {
+      "phase": "Execution",
+      "description": "Bố cục edge 360x800: assignment, zoom 100%",
+      "at": "2026-11-20T15:34:52.967Z",
+      "status": "FAILED",
+      "error": "TimeoutError: Missing visible control aside a[href=\"/teacher/classes\"]\nWait timed out after 10031ms",
+      "stack": "TimeoutError: Missing visible control aside a[href=\"/teacher/classes\"]\nWait timed out after 10031ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)",
+      "durationMs": 11222
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:35:04.368Z",
+      "status": "PASSED",
+      "durationMs": 72
+    }
+  ],
+  "screenshots": [
+    "USA05_edge_360_assignment/001-step.png",
+    "USA05_edge_360_assignment/002-failure.png",
+    "USA05_edge_360_assignment/003-final.png"
+  ],
+  "evidence": [
+    "USA05_edge_360_assignment/actual-viewport.json",
+    "USA05_edge_360_assignment/browser-network-and-loading.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "FAILED",
+  "reason": "TimeoutError: Missing visible control aside a[href=\"/teacher/classes\"]\nWait timed out after 10031ms",
+  "failureType": "UI_WAIT_MISMATCH",
+  "durationMs": 13868,
+  "finishedAt": "2026-11-20T15:35:04.441Z"
+}

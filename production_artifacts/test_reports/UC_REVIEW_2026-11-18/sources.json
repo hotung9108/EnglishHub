@@ -1,0 +1,20 @@
+[
+  {
+    "path": "D:\\ki7\\prj1\\outputs\\OVERLEAF_SRS_PP_TP_2026-11-13\\SRS\\FINAL_2\\final_2\\reports\\Chapter\\YeuCauChucNang.tex",
+    "available": true,
+    "sha256": "d745490c64e70373cc3fe6260784423ef3d2bd22ec614556fa3633b2c724f62d",
+    "snapshot": "sources/final_2-YeuCauChucNang.tex"
+  },
+  {
+    "path": "D:\\tmp\\đặc tả đã chốt.md",
+    "available": true,
+    "sha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c",
+    "snapshot": "sources/đặc tả đã chốt.md"
+  },
+  {
+    "path": "D:\\tmp\\01. SRS - Đặc tả yêu cầu - Group-04.pdf",
+    "available": true,
+    "sha256": "959de04b0ccdfbe89e946c1909dea8d5bab0ee5e346464dd2ec193de2a98b7ff",
+    "snapshot": "sources/Group-04.pdf"
+  }
+]

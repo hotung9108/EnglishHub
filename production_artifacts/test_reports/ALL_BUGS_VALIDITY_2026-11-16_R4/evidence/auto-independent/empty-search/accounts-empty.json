@@ -1,0 +1,195 @@
+{
+  "controls": [
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Thêm tài khoản mới",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Tất cả\n0",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Student\n0",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Teacher\n0",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Admin\n0",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Trạng thái",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Hoạt động",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Khóa",
+      "title": ""
+    }
+  ],
+  "fields": [
+    {
+      "disabled": false,
+      "placeholder": "Tìm tên, email, SĐT...",
+      "readOnly": false,
+      "required": false,
+      "tag": "INPUT",
+      "type": "text",
+      "valid": true,
+      "validationMessage": "",
+      "value": "zzzzz"
+    }
+  ],
+  "network": [
+    {
+      "at": "2026-11-16T13:18:39.457Z",
+      "durationMs": 131,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel179483509561254d3c6-uiadmin-62c399f222@example.invalid",
+        "fullName": "Selenium UiAdmin gccdjjfccc",
+        "id": 1262,
+        "role": "ADMIN",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:18:40.058Z",
+      "durationMs": 297,
+      "method": "GET",
+      "path": "/api/v1/admin/users",
+      "query": "?page=1&limit=10",
+      "response": {
+        "data": [
+          {
+            "email": "user-63b1f8aeeb@redacted.invalid",
+            "fullName": "Hoàng Thanh Ngân",
+            "id": 1,
+            "role": "ADMIN",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-94b65ba3f2@redacted.invalid",
+            "fullName": "Trần Anh Thắng",
+            "id": 2,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-bae1efd1f6@redacted.invalid",
+            "fullName": "Nguyễn Diệu Mai",
+            "id": 3,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-f40da9508a@redacted.invalid",
+            "fullName": "Nguyen Van Test",
+            "id": 4,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-eab85c9a9d@redacted.invalid",
+            "fullName": "Nguyễn Văn Tú",
+            "id": 5,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-a78b814f7c@redacted.invalid",
+            "fullName": "Ho Viet Tung",
+            "id": 6,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-f067b82eca@redacted.invalid",
+            "fullName": "Giáo viên Test Automation",
+            "id": 7,
+            "role": "TEACHER",
+            "status": "LOCKED"
+          },
+          {
+            "email": "user-0de1a66a6c@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 8,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-e5ddf3ef04@redacted.invalid",
+            "fullName": "Giáo viên Test Automation",
+            "id": 9,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "user-1ea168c9cf@redacted.invalid",
+            "fullName": "Học viên Test Automation",
+            "id": 10,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 10,
+          "page": 1,
+          "total": 132
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:18:41.248Z",
+      "durationMs": 353,
+      "method": "GET",
+      "path": "/api/v1/admin/users",
+      "query": "?page=1&limit=10&q=zzzzz",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 10,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    }
+  ],
+  "text": "EnglishHub\nQuản trị viên\nTỔNG QUAN\nTổng quan\nQUẢN TRỊ HỆ THỐNG\nQuản lý tài khoản\nQuản lý Lớp học\nGiáo viên\nHọc viên\nKẾT QUẢ & TIẾN ĐỘ\nBáo cáo & Thống kê\nLịch Sử Chấm Điểm\nCài đặt hệ thống\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSG\nSelenium UiAdmin gccdjjfccc\nQuản trị viên\nQuản lý tài khoản\nThêm tài khoản mới\nTất cả\n0\nStudent\n0\nTeacher\n0\nAdmin\n0\nTrạng thái\nHoạt động\nKhóa\nKhông tìm thấy tài khoản nào\n\nThử thay đổi từ khóa tìm kiếm hoặc bộ lọc",
+  "url": "https://staging.hotung9108.me/admin/accounts"
+}

@@ -1,0 +1,1536 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><title>EnglishHub Selenium SRS</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <style>body{font:15px system-ui;margin:32px;max-width:1300px;background:#f5f7fa;color:#132238}details{background:white;padding:16px;margin:12px 0;border-radius:8px}summary{cursor:pointer;font-weight:bold}.FAILED{color:#b91c1c}.PASSED{color:#047857}.BLOCKED,.SKIPPED{color:#92400e}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}img{max-width:600px;width:100%;margin:8px;border:1px solid #ccc}
+  .evidence-image{display:inline-block;max-width:600px;width:100%;cursor:zoom-in}
+  .evidence-image img{margin:8px 0;display:block}
+  #evidence-viewer{width:95vw;max-width:none;height:92vh;max-height:95vh;padding:0;border:0;border-radius:10px;background:#101827;color:#fff}
+  #evidence-viewer::backdrop{background:#000b}
+  .viewer-toolbar{display:flex;align-items:center;gap:12px;padding:12px;flex-wrap:wrap}
+  #viewer-caption{flex:1;overflow-wrap:anywhere}
+  .viewer-toolbar button,.viewer-toolbar a{font:inherit;color:#fff;background:#24344d;border:1px solid #64748b;border-radius:6px;padding:8px;cursor:pointer}
+  .viewer-toolbar button:disabled{opacity:.4;cursor:default}
+  #viewer-stage{height:calc(100% - 90px);overflow:auto;text-align:center}
+  #viewer-image{width:auto;height:auto;max-width:100%;max-height:100%;margin:0;border:0;cursor:zoom-in}
+  #viewer-image.zoomed{max-width:none;max-height:none;cursor:zoom-out}
+</style>
+    <h1>EnglishHub — Selenium / SRS</h1><p>Run usa-layout-supplement-2026-11-20T15:35:14.891Z · https://staging.hotung9108.me · 28/28</p>
+    <p><strong class="PASSED">PASSED: 28</strong> · <strong class="FAILED">FAILED: 0</strong> · <strong class="BLOCKED">BLOCKED: 0</strong> · <strong class="SKIPPED">SKIPPED: 0</strong></p>
+    
+    <p>Run status: RUNNING · Cleanup errors: 0 · Archived fixture classes retained by API: 0. <a href="cleanup.json">Cleanup details</a> · <a href="fixture-journal.json">Fixture journal</a></p>
+    <p>FAILED: assertion or execution mismatch, requires triage. BLOCKED: prerequisite/spec/evidence unavailable. SKIPPED: excluded or not implemented. No failure is converted into a pass.</p>
+    <p>Bấm ảnh để xem ngay tại đây; Esc để đóng, ← → để chuyển ảnh trong ca, bấm ảnh lớn để phóng to. Log và ảnh gốc mở ở tab riêng.</p><details data-case-id="USA05_chrome_360_login"><summary class="PASSED">USA05_chrome_360_login — PASSED — Layout login (2514 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:360,&quot;height&quot;:800,&quot;form&quot;:&quot;login&quot;,&quot;skipInitialLogin&quot;:true}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:35:24.041Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:24.043Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 694
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:24.737Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 360x800: login, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:24.739Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1624
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:26.508Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 46
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_360_login/001-login-form.png" aria-label="Xem ảnh USA05_chrome_360_login"><img loading="lazy" src="USA05_chrome_360_login/001-login-form.png" alt="USA05_chrome_360_login evidence"></a><a class="evidence-image" href="USA05_chrome_360_login/002-step.png" aria-label="Xem ảnh USA05_chrome_360_login"><img loading="lazy" src="USA05_chrome_360_login/002-step.png" alt="USA05_chrome_360_login evidence"></a><a class="evidence-image" href="USA05_chrome_360_login/003-final.png" aria-label="Xem ảnh USA05_chrome_360_login"><img loading="lazy" src="USA05_chrome_360_login/003-final.png" alt="USA05_chrome_360_login evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_360_login/actual-viewport.json">USA05_chrome_360_login/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_360_login/desktop-layout.json">USA05_chrome_360_login/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_360_login/browser-network-and-loading.json">USA05_chrome_360_login/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_chrome_360_class-step1"><summary class="PASSED">USA05_chrome_360_class-step1 — PASSED — Layout class-step1 (7756 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:360,&quot;height&quot;:800,&quot;form&quot;:&quot;class-step1&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:35:26.561Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:26.562Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1268
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:27.831Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:27.832Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 2125
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 360x800: class-step1, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:30.057Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 4102
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:34.257Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 60
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_360_class-step1/001-step.png" aria-label="Xem ảnh USA05_chrome_360_class-step1"><img loading="lazy" src="USA05_chrome_360_class-step1/001-step.png" alt="USA05_chrome_360_class-step1 evidence"></a><a class="evidence-image" href="USA05_chrome_360_class-step1/002-class-form.png" aria-label="Xem ảnh USA05_chrome_360_class-step1"><img loading="lazy" src="USA05_chrome_360_class-step1/002-class-form.png" alt="USA05_chrome_360_class-step1 evidence"></a><a class="evidence-image" href="USA05_chrome_360_class-step1/003-step.png" aria-label="Xem ảnh USA05_chrome_360_class-step1"><img loading="lazy" src="USA05_chrome_360_class-step1/003-step.png" alt="USA05_chrome_360_class-step1 evidence"></a><a class="evidence-image" href="USA05_chrome_360_class-step1/004-final.png" aria-label="Xem ảnh USA05_chrome_360_class-step1"><img loading="lazy" src="USA05_chrome_360_class-step1/004-final.png" alt="USA05_chrome_360_class-step1 evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_360_class-step1/actual-viewport.json">USA05_chrome_360_class-step1/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_360_class-step1/desktop-layout.json">USA05_chrome_360_class-step1/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_360_class-step1/browser-network-and-loading.json">USA05_chrome_360_class-step1/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_chrome_360_class-step2"><summary class="PASSED">USA05_chrome_360_class-step2 — PASSED — Layout class-step2 (8618 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:360,&quot;height&quot;:800,&quot;form&quot;:&quot;class-step2&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:35:34.322Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:34.322Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1215
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:35.538Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:35.539Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 2960
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 360x800: class-step2, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:38.581Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 4169
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:42.854Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 84
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_360_class-step2/001-step.png" aria-label="Xem ảnh USA05_chrome_360_class-step2"><img loading="lazy" src="USA05_chrome_360_class-step2/001-step.png" alt="USA05_chrome_360_class-step2 evidence"></a><a class="evidence-image" href="USA05_chrome_360_class-step2/002-class-step2.png" aria-label="Xem ảnh USA05_chrome_360_class-step2"><img loading="lazy" src="USA05_chrome_360_class-step2/002-class-step2.png" alt="USA05_chrome_360_class-step2 evidence"></a><a class="evidence-image" href="USA05_chrome_360_class-step2/003-step.png" aria-label="Xem ảnh USA05_chrome_360_class-step2"><img loading="lazy" src="USA05_chrome_360_class-step2/003-step.png" alt="USA05_chrome_360_class-step2 evidence"></a><a class="evidence-image" href="USA05_chrome_360_class-step2/004-final.png" aria-label="Xem ảnh USA05_chrome_360_class-step2"><img loading="lazy" src="USA05_chrome_360_class-step2/004-final.png" alt="USA05_chrome_360_class-step2 evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_360_class-step2/actual-viewport.json">USA05_chrome_360_class-step2/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_360_class-step2/desktop-layout.json">USA05_chrome_360_class-step2/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_360_class-step2/browser-network-and-loading.json">USA05_chrome_360_class-step2/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_chrome_360_class"><summary class="PASSED">USA05_chrome_360_class — PASSED — Layout class (6517 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:360,&quot;height&quot;:800,&quot;form&quot;:&quot;class&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:35:42.943Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:42.944Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 410
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:43.355Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:43.356Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1597
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 360x800: class, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:45.125Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 4145
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:49.388Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 71
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_360_class/001-step.png" aria-label="Xem ảnh USA05_chrome_360_class"><img loading="lazy" src="USA05_chrome_360_class/001-step.png" alt="USA05_chrome_360_class evidence"></a><a class="evidence-image" href="USA05_chrome_360_class/002-class-step3.png" aria-label="Xem ảnh USA05_chrome_360_class"><img loading="lazy" src="USA05_chrome_360_class/002-class-step3.png" alt="USA05_chrome_360_class evidence"></a><a class="evidence-image" href="USA05_chrome_360_class/003-step.png" aria-label="Xem ảnh USA05_chrome_360_class"><img loading="lazy" src="USA05_chrome_360_class/003-step.png" alt="USA05_chrome_360_class evidence"></a><a class="evidence-image" href="USA05_chrome_360_class/004-final.png" aria-label="Xem ảnh USA05_chrome_360_class"><img loading="lazy" src="USA05_chrome_360_class/004-final.png" alt="USA05_chrome_360_class evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_360_class/actual-viewport.json">USA05_chrome_360_class/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_360_class/desktop-layout.json">USA05_chrome_360_class/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_360_class/browser-network-and-loading.json">USA05_chrome_360_class/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_chrome_360_assignment"><summary class="PASSED">USA05_chrome_360_assignment — PASSED — Layout assignment (5273 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:360,&quot;height&quot;:800,&quot;form&quot;:&quot;assignment&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:35:49.463Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:49.464Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 445
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:49.910Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:49.912Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1516
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 360x800: assignment, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:51.540Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 3053
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:54.669Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 66
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_360_assignment/001-step.png" aria-label="Xem ảnh USA05_chrome_360_assignment"><img loading="lazy" src="USA05_chrome_360_assignment/001-step.png" alt="USA05_chrome_360_assignment evidence"></a><a class="evidence-image" href="USA05_chrome_360_assignment/002-assignment-form.png" aria-label="Xem ảnh USA05_chrome_360_assignment"><img loading="lazy" src="USA05_chrome_360_assignment/002-assignment-form.png" alt="USA05_chrome_360_assignment evidence"></a><a class="evidence-image" href="USA05_chrome_360_assignment/003-step.png" aria-label="Xem ảnh USA05_chrome_360_assignment"><img loading="lazy" src="USA05_chrome_360_assignment/003-step.png" alt="USA05_chrome_360_assignment evidence"></a><a class="evidence-image" href="USA05_chrome_360_assignment/004-final.png" aria-label="Xem ảnh USA05_chrome_360_assignment"><img loading="lazy" src="USA05_chrome_360_assignment/004-final.png" alt="USA05_chrome_360_assignment evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_360_assignment/actual-viewport.json">USA05_chrome_360_assignment/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_360_assignment/desktop-layout.json">USA05_chrome_360_assignment/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_360_assignment/browser-network-and-loading.json">USA05_chrome_360_assignment/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_chrome_360_grading"><summary class="PASSED">USA05_chrome_360_grading — PASSED — Layout grading (21204 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:360,&quot;height&quot;:800,&quot;form&quot;:&quot;grading&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:35:54.741Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;assignmentId&quot;: 1282,
+  &quot;title&quot;: &quot;SEL1795188914784194e2e-WRITING-e55b4267ce&quot;,
+  &quot;submissionId&quot;: 905,
+  &quot;skill&quot;: &quot;WRITING&quot;,
+  &quot;maxScore&quot;: 10
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:54.741Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 529
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:55.271Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 4719
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:59.990Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 2494
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 360x800: grading, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:02.614Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 13197
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:15.900Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 44
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_360_grading/001-step.png" aria-label="Xem ảnh USA05_chrome_360_grading"><img loading="lazy" src="USA05_chrome_360_grading/001-step.png" alt="USA05_chrome_360_grading evidence"></a><a class="evidence-image" href="USA05_chrome_360_grading/002-grading-form.png" aria-label="Xem ảnh USA05_chrome_360_grading"><img loading="lazy" src="USA05_chrome_360_grading/002-grading-form.png" alt="USA05_chrome_360_grading evidence"></a><a class="evidence-image" href="USA05_chrome_360_grading/003-step.png" aria-label="Xem ảnh USA05_chrome_360_grading"><img loading="lazy" src="USA05_chrome_360_grading/003-step.png" alt="USA05_chrome_360_grading evidence"></a><a class="evidence-image" href="USA05_chrome_360_grading/004-final.png" aria-label="Xem ảnh USA05_chrome_360_grading"><img loading="lazy" src="USA05_chrome_360_grading/004-final.png" alt="USA05_chrome_360_grading evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_360_grading/actual-viewport.json">USA05_chrome_360_grading/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_360_grading/desktop-layout.json">USA05_chrome_360_grading/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_360_grading/browser-network-and-loading.json">USA05_chrome_360_grading/browser-network-and-loading.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_360_grading/api-responses.json">USA05_chrome_360_grading/api-responses.json</a></p></details>
+<details data-case-id="USA05_chrome_390_login"><summary class="PASSED">USA05_chrome_390_login — PASSED — Layout login (1318 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:390,&quot;height&quot;:844,&quot;form&quot;:&quot;login&quot;,&quot;skipInitialLogin&quot;:true}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:36:15.949Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:15.950Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 503
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:16.454Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 390x844: login, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:16.455Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 622
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:17.214Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 52
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_390_login/001-login-form.png" aria-label="Xem ảnh USA05_chrome_390_login"><img loading="lazy" src="USA05_chrome_390_login/001-login-form.png" alt="USA05_chrome_390_login evidence"></a><a class="evidence-image" href="USA05_chrome_390_login/002-step.png" aria-label="Xem ảnh USA05_chrome_390_login"><img loading="lazy" src="USA05_chrome_390_login/002-step.png" alt="USA05_chrome_390_login evidence"></a><a class="evidence-image" href="USA05_chrome_390_login/003-final.png" aria-label="Xem ảnh USA05_chrome_390_login"><img loading="lazy" src="USA05_chrome_390_login/003-final.png" alt="USA05_chrome_390_login evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_390_login/actual-viewport.json">USA05_chrome_390_login/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_390_login/desktop-layout.json">USA05_chrome_390_login/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_390_login/browser-network-and-loading.json">USA05_chrome_390_login/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_chrome_390_class-step1"><summary class="PASSED">USA05_chrome_390_class-step1 — PASSED — Layout class-step1 (6930 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:390,&quot;height&quot;:844,&quot;form&quot;:&quot;class-step1&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:36:17.271Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:17.272Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 519
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:17.792Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:17.793Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1651
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 390x844: class-step1, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:19.495Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 4516
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:24.137Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 64
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_390_class-step1/001-step.png" aria-label="Xem ảnh USA05_chrome_390_class-step1"><img loading="lazy" src="USA05_chrome_390_class-step1/001-step.png" alt="USA05_chrome_390_class-step1 evidence"></a><a class="evidence-image" href="USA05_chrome_390_class-step1/002-class-form.png" aria-label="Xem ảnh USA05_chrome_390_class-step1"><img loading="lazy" src="USA05_chrome_390_class-step1/002-class-form.png" alt="USA05_chrome_390_class-step1 evidence"></a><a class="evidence-image" href="USA05_chrome_390_class-step1/003-step.png" aria-label="Xem ảnh USA05_chrome_390_class-step1"><img loading="lazy" src="USA05_chrome_390_class-step1/003-step.png" alt="USA05_chrome_390_class-step1 evidence"></a><a class="evidence-image" href="USA05_chrome_390_class-step1/004-final.png" aria-label="Xem ảnh USA05_chrome_390_class-step1"><img loading="lazy" src="USA05_chrome_390_class-step1/004-final.png" alt="USA05_chrome_390_class-step1 evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_390_class-step1/actual-viewport.json">USA05_chrome_390_class-step1/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_390_class-step1/desktop-layout.json">USA05_chrome_390_class-step1/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_390_class-step1/browser-network-and-loading.json">USA05_chrome_390_class-step1/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_chrome_390_class-step2"><summary class="PASSED">USA05_chrome_390_class-step2 — PASSED — Layout class-step2 (6196 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:390,&quot;height&quot;:844,&quot;form&quot;:&quot;class-step2&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:36:24.205Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:24.206Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 566
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:24.773Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:24.774Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1747
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 390x844: class-step2, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:26.630Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 3590
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:30.338Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 62
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_390_class-step2/001-step.png" aria-label="Xem ảnh USA05_chrome_390_class-step2"><img loading="lazy" src="USA05_chrome_390_class-step2/001-step.png" alt="USA05_chrome_390_class-step2 evidence"></a><a class="evidence-image" href="USA05_chrome_390_class-step2/002-class-step2.png" aria-label="Xem ảnh USA05_chrome_390_class-step2"><img loading="lazy" src="USA05_chrome_390_class-step2/002-class-step2.png" alt="USA05_chrome_390_class-step2 evidence"></a><a class="evidence-image" href="USA05_chrome_390_class-step2/003-step.png" aria-label="Xem ảnh USA05_chrome_390_class-step2"><img loading="lazy" src="USA05_chrome_390_class-step2/003-step.png" alt="USA05_chrome_390_class-step2 evidence"></a><a class="evidence-image" href="USA05_chrome_390_class-step2/004-final.png" aria-label="Xem ảnh USA05_chrome_390_class-step2"><img loading="lazy" src="USA05_chrome_390_class-step2/004-final.png" alt="USA05_chrome_390_class-step2 evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_390_class-step2/actual-viewport.json">USA05_chrome_390_class-step2/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_390_class-step2/desktop-layout.json">USA05_chrome_390_class-step2/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_390_class-step2/browser-network-and-loading.json">USA05_chrome_390_class-step2/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_chrome_390_class"><summary class="PASSED">USA05_chrome_390_class — PASSED — Layout class (6090 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:390,&quot;height&quot;:844,&quot;form&quot;:&quot;class&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:36:30.403Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:30.404Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 409
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:30.814Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:30.815Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1578
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 390x844: class, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:32.505Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 3796
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:36.426Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 66
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_390_class/001-step.png" aria-label="Xem ảnh USA05_chrome_390_class"><img loading="lazy" src="USA05_chrome_390_class/001-step.png" alt="USA05_chrome_390_class evidence"></a><a class="evidence-image" href="USA05_chrome_390_class/002-class-step3.png" aria-label="Xem ảnh USA05_chrome_390_class"><img loading="lazy" src="USA05_chrome_390_class/002-class-step3.png" alt="USA05_chrome_390_class evidence"></a><a class="evidence-image" href="USA05_chrome_390_class/003-step.png" aria-label="Xem ảnh USA05_chrome_390_class"><img loading="lazy" src="USA05_chrome_390_class/003-step.png" alt="USA05_chrome_390_class evidence"></a><a class="evidence-image" href="USA05_chrome_390_class/004-final.png" aria-label="Xem ảnh USA05_chrome_390_class"><img loading="lazy" src="USA05_chrome_390_class/004-final.png" alt="USA05_chrome_390_class evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_390_class/actual-viewport.json">USA05_chrome_390_class/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_390_class/desktop-layout.json">USA05_chrome_390_class/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_390_class/browser-network-and-loading.json">USA05_chrome_390_class/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_chrome_390_assignment"><summary class="PASSED">USA05_chrome_390_assignment — PASSED — Layout assignment (6239 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:390,&quot;height&quot;:844,&quot;form&quot;:&quot;assignment&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:36:36.496Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:36.497Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 418
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:36.916Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:36.917Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1768
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 390x844: assignment, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:38.874Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 3578
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:42.609Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 125
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_390_assignment/001-step.png" aria-label="Xem ảnh USA05_chrome_390_assignment"><img loading="lazy" src="USA05_chrome_390_assignment/001-step.png" alt="USA05_chrome_390_assignment evidence"></a><a class="evidence-image" href="USA05_chrome_390_assignment/002-assignment-form.png" aria-label="Xem ảnh USA05_chrome_390_assignment"><img loading="lazy" src="USA05_chrome_390_assignment/002-assignment-form.png" alt="USA05_chrome_390_assignment evidence"></a><a class="evidence-image" href="USA05_chrome_390_assignment/003-step.png" aria-label="Xem ảnh USA05_chrome_390_assignment"><img loading="lazy" src="USA05_chrome_390_assignment/003-step.png" alt="USA05_chrome_390_assignment evidence"></a><a class="evidence-image" href="USA05_chrome_390_assignment/004-final.png" aria-label="Xem ảnh USA05_chrome_390_assignment"><img loading="lazy" src="USA05_chrome_390_assignment/004-final.png" alt="USA05_chrome_390_assignment evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_390_assignment/actual-viewport.json">USA05_chrome_390_assignment/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_390_assignment/desktop-layout.json">USA05_chrome_390_assignment/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_390_assignment/browser-network-and-loading.json">USA05_chrome_390_assignment/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_chrome_390_grading"><summary class="PASSED">USA05_chrome_390_grading — PASSED — Layout grading (17052 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:390,&quot;height&quot;:844,&quot;form&quot;:&quot;grading&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:36:42.739Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;assignmentId&quot;: 1284,
+  &quot;title&quot;: &quot;SEL1795188914784194e2e-WRITING-b226505f39&quot;,
+  &quot;submissionId&quot;: 907,
+  &quot;skill&quot;: &quot;WRITING&quot;,
+  &quot;maxScore&quot;: 10
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:42.739Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 681
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:43.422Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 4859
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:48.281Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1234
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 390x844: grading, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:49.647Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 10021
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:59.743Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 47
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_390_grading/001-step.png" aria-label="Xem ảnh USA05_chrome_390_grading"><img loading="lazy" src="USA05_chrome_390_grading/001-step.png" alt="USA05_chrome_390_grading evidence"></a><a class="evidence-image" href="USA05_chrome_390_grading/002-grading-form.png" aria-label="Xem ảnh USA05_chrome_390_grading"><img loading="lazy" src="USA05_chrome_390_grading/002-grading-form.png" alt="USA05_chrome_390_grading evidence"></a><a class="evidence-image" href="USA05_chrome_390_grading/003-step.png" aria-label="Xem ảnh USA05_chrome_390_grading"><img loading="lazy" src="USA05_chrome_390_grading/003-step.png" alt="USA05_chrome_390_grading evidence"></a><a class="evidence-image" href="USA05_chrome_390_grading/004-final.png" aria-label="Xem ảnh USA05_chrome_390_grading"><img loading="lazy" src="USA05_chrome_390_grading/004-final.png" alt="USA05_chrome_390_grading evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_390_grading/actual-viewport.json">USA05_chrome_390_grading/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_390_grading/desktop-layout.json">USA05_chrome_390_grading/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_390_grading/browser-network-and-loading.json">USA05_chrome_390_grading/browser-network-and-loading.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_390_grading/api-responses.json">USA05_chrome_390_grading/api-responses.json</a></p></details>
+<details data-case-id="USA05_edge_360_login"><summary class="PASSED">USA05_edge_360_login — PASSED — Layout login (2244 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:360,&quot;height&quot;:800,&quot;form&quot;:&quot;login&quot;,&quot;skipInitialLogin&quot;:true}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:36:59.797Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:59.797Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 562
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:00.360Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 360x800: login, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:00.361Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1505
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:01.984Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 55
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_360_login/001-login-form.png" aria-label="Xem ảnh USA05_edge_360_login"><img loading="lazy" src="USA05_edge_360_login/001-login-form.png" alt="USA05_edge_360_login evidence"></a><a class="evidence-image" href="USA05_edge_360_login/002-step.png" aria-label="Xem ảnh USA05_edge_360_login"><img loading="lazy" src="USA05_edge_360_login/002-step.png" alt="USA05_edge_360_login evidence"></a><a class="evidence-image" href="USA05_edge_360_login/003-final.png" aria-label="Xem ảnh USA05_edge_360_login"><img loading="lazy" src="USA05_edge_360_login/003-final.png" alt="USA05_edge_360_login evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_360_login/actual-viewport.json">USA05_edge_360_login/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_360_login/desktop-layout.json">USA05_edge_360_login/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_360_login/browser-network-and-loading.json">USA05_edge_360_login/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_360_class-step1"><summary class="PASSED">USA05_edge_360_class-step1 — PASSED — Layout class-step1 (5327 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:360,&quot;height&quot;:800,&quot;form&quot;:&quot;class-step1&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:37:02.045Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:02.046Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 601
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:02.648Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:02.649Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1456
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 360x800: class-step1, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:04.184Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 3052
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:07.325Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 46
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_360_class-step1/001-step.png" aria-label="Xem ảnh USA05_edge_360_class-step1"><img loading="lazy" src="USA05_edge_360_class-step1/001-step.png" alt="USA05_edge_360_class-step1 evidence"></a><a class="evidence-image" href="USA05_edge_360_class-step1/002-class-form.png" aria-label="Xem ảnh USA05_edge_360_class-step1"><img loading="lazy" src="USA05_edge_360_class-step1/002-class-form.png" alt="USA05_edge_360_class-step1 evidence"></a><a class="evidence-image" href="USA05_edge_360_class-step1/003-step.png" aria-label="Xem ảnh USA05_edge_360_class-step1"><img loading="lazy" src="USA05_edge_360_class-step1/003-step.png" alt="USA05_edge_360_class-step1 evidence"></a><a class="evidence-image" href="USA05_edge_360_class-step1/004-final.png" aria-label="Xem ảnh USA05_edge_360_class-step1"><img loading="lazy" src="USA05_edge_360_class-step1/004-final.png" alt="USA05_edge_360_class-step1 evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_360_class-step1/actual-viewport.json">USA05_edge_360_class-step1/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_360_class-step1/desktop-layout.json">USA05_edge_360_class-step1/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_360_class-step1/browser-network-and-loading.json">USA05_edge_360_class-step1/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_360_class-step2"><summary class="PASSED">USA05_edge_360_class-step2 — PASSED — Layout class-step2 (6025 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:360,&quot;height&quot;:800,&quot;form&quot;:&quot;class-step2&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:37:07.377Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:07.377Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 522
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:07.900Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:07.901Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1667
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 360x800: class-step2, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:09.665Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 3487
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:13.270Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 130
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_360_class-step2/001-step.png" aria-label="Xem ảnh USA05_edge_360_class-step2"><img loading="lazy" src="USA05_edge_360_class-step2/001-step.png" alt="USA05_edge_360_class-step2 evidence"></a><a class="evidence-image" href="USA05_edge_360_class-step2/002-class-step2.png" aria-label="Xem ảnh USA05_edge_360_class-step2"><img loading="lazy" src="USA05_edge_360_class-step2/002-class-step2.png" alt="USA05_edge_360_class-step2 evidence"></a><a class="evidence-image" href="USA05_edge_360_class-step2/003-step.png" aria-label="Xem ảnh USA05_edge_360_class-step2"><img loading="lazy" src="USA05_edge_360_class-step2/003-step.png" alt="USA05_edge_360_class-step2 evidence"></a><a class="evidence-image" href="USA05_edge_360_class-step2/004-final.png" aria-label="Xem ảnh USA05_edge_360_class-step2"><img loading="lazy" src="USA05_edge_360_class-step2/004-final.png" alt="USA05_edge_360_class-step2 evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_360_class-step2/actual-viewport.json">USA05_edge_360_class-step2/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_360_class-step2/desktop-layout.json">USA05_edge_360_class-step2/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_360_class-step2/browser-network-and-loading.json">USA05_edge_360_class-step2/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_360_class"><summary class="PASSED">USA05_edge_360_class — PASSED — Layout class (5903 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:360,&quot;height&quot;:800,&quot;form&quot;:&quot;class&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:37:13.408Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:13.409Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 531
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:13.941Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:13.942Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1521
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 360x800: class, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:15.560Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 3575
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:19.248Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 61
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_360_class/001-step.png" aria-label="Xem ảnh USA05_edge_360_class"><img loading="lazy" src="USA05_edge_360_class/001-step.png" alt="USA05_edge_360_class evidence"></a><a class="evidence-image" href="USA05_edge_360_class/002-class-step3.png" aria-label="Xem ảnh USA05_edge_360_class"><img loading="lazy" src="USA05_edge_360_class/002-class-step3.png" alt="USA05_edge_360_class evidence"></a><a class="evidence-image" href="USA05_edge_360_class/003-step.png" aria-label="Xem ảnh USA05_edge_360_class"><img loading="lazy" src="USA05_edge_360_class/003-step.png" alt="USA05_edge_360_class evidence"></a><a class="evidence-image" href="USA05_edge_360_class/004-final.png" aria-label="Xem ảnh USA05_edge_360_class"><img loading="lazy" src="USA05_edge_360_class/004-final.png" alt="USA05_edge_360_class evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_360_class/actual-viewport.json">USA05_edge_360_class/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_360_class/desktop-layout.json">USA05_edge_360_class/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_360_class/browser-network-and-loading.json">USA05_edge_360_class/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_360_assignment"><summary class="PASSED">USA05_edge_360_assignment — PASSED — Layout assignment (6143 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:360,&quot;height&quot;:800,&quot;form&quot;:&quot;assignment&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:37:19.316Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:19.316Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 530
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:19.847Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:19.848Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1746
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 360x800: assignment, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:21.678Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 3635
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:25.399Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 58
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_360_assignment/001-step.png" aria-label="Xem ảnh USA05_edge_360_assignment"><img loading="lazy" src="USA05_edge_360_assignment/001-step.png" alt="USA05_edge_360_assignment evidence"></a><a class="evidence-image" href="USA05_edge_360_assignment/002-assignment-form.png" aria-label="Xem ảnh USA05_edge_360_assignment"><img loading="lazy" src="USA05_edge_360_assignment/002-assignment-form.png" alt="USA05_edge_360_assignment evidence"></a><a class="evidence-image" href="USA05_edge_360_assignment/003-step.png" aria-label="Xem ảnh USA05_edge_360_assignment"><img loading="lazy" src="USA05_edge_360_assignment/003-step.png" alt="USA05_edge_360_assignment evidence"></a><a class="evidence-image" href="USA05_edge_360_assignment/004-final.png" aria-label="Xem ảnh USA05_edge_360_assignment"><img loading="lazy" src="USA05_edge_360_assignment/004-final.png" alt="USA05_edge_360_assignment evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_360_assignment/actual-viewport.json">USA05_edge_360_assignment/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_360_assignment/desktop-layout.json">USA05_edge_360_assignment/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_360_assignment/browser-network-and-loading.json">USA05_edge_360_assignment/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_360_grading"><summary class="PASSED">USA05_edge_360_grading — PASSED — Layout grading (37852 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:360,&quot;height&quot;:800,&quot;form&quot;:&quot;grading&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:37:25.464Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;assignmentId&quot;: 1285,
+  &quot;title&quot;: &quot;SEL1795188914784194e2e-WRITING-7f5bd24d7e&quot;,
+  &quot;submissionId&quot;: 908,
+  &quot;skill&quot;: &quot;WRITING&quot;,
+  &quot;maxScore&quot;: 10
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:25.465Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 493
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:25.959Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 3981
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:29.941Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1501
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 360x800: grading, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:37:31.513Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 31621
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:03.246Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 70
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_360_grading/001-step.png" aria-label="Xem ảnh USA05_edge_360_grading"><img loading="lazy" src="USA05_edge_360_grading/001-step.png" alt="USA05_edge_360_grading evidence"></a><a class="evidence-image" href="USA05_edge_360_grading/002-grading-form.png" aria-label="Xem ảnh USA05_edge_360_grading"><img loading="lazy" src="USA05_edge_360_grading/002-grading-form.png" alt="USA05_edge_360_grading evidence"></a><a class="evidence-image" href="USA05_edge_360_grading/003-step.png" aria-label="Xem ảnh USA05_edge_360_grading"><img loading="lazy" src="USA05_edge_360_grading/003-step.png" alt="USA05_edge_360_grading evidence"></a><a class="evidence-image" href="USA05_edge_360_grading/004-final.png" aria-label="Xem ảnh USA05_edge_360_grading"><img loading="lazy" src="USA05_edge_360_grading/004-final.png" alt="USA05_edge_360_grading evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_360_grading/actual-viewport.json">USA05_edge_360_grading/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_360_grading/desktop-layout.json">USA05_edge_360_grading/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_360_grading/browser-network-and-loading.json">USA05_edge_360_grading/browser-network-and-loading.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_360_grading/api-responses.json">USA05_edge_360_grading/api-responses.json</a></p></details>
+<details data-case-id="USA05_edge_390_login"><summary class="PASSED">USA05_edge_390_login — PASSED — Layout login (1787 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:390,&quot;height&quot;:844,&quot;form&quot;:&quot;login&quot;,&quot;skipInitialLogin&quot;:true}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:38:03.321Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:03.322Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 447
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:03.770Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 390x844: login, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:03.771Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1094
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:05.027Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 81
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_390_login/001-login-form.png" aria-label="Xem ảnh USA05_edge_390_login"><img loading="lazy" src="USA05_edge_390_login/001-login-form.png" alt="USA05_edge_390_login evidence"></a><a class="evidence-image" href="USA05_edge_390_login/002-step.png" aria-label="Xem ảnh USA05_edge_390_login"><img loading="lazy" src="USA05_edge_390_login/002-step.png" alt="USA05_edge_390_login evidence"></a><a class="evidence-image" href="USA05_edge_390_login/003-final.png" aria-label="Xem ảnh USA05_edge_390_login"><img loading="lazy" src="USA05_edge_390_login/003-final.png" alt="USA05_edge_390_login evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_390_login/actual-viewport.json">USA05_edge_390_login/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_390_login/desktop-layout.json">USA05_edge_390_login/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_390_login/browser-network-and-loading.json">USA05_edge_390_login/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_390_class-step1"><summary class="PASSED">USA05_edge_390_class-step1 — PASSED — Layout class-step1 (5849 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:390,&quot;height&quot;:844,&quot;form&quot;:&quot;class-step1&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:38:05.114Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:05.114Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 485
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:05.601Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:05.603Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1684
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 390x844: class-step1, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:07.402Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 3361
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:10.891Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 71
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_390_class-step1/001-step.png" aria-label="Xem ảnh USA05_edge_390_class-step1"><img loading="lazy" src="USA05_edge_390_class-step1/001-step.png" alt="USA05_edge_390_class-step1 evidence"></a><a class="evidence-image" href="USA05_edge_390_class-step1/002-class-form.png" aria-label="Xem ảnh USA05_edge_390_class-step1"><img loading="lazy" src="USA05_edge_390_class-step1/002-class-form.png" alt="USA05_edge_390_class-step1 evidence"></a><a class="evidence-image" href="USA05_edge_390_class-step1/003-step.png" aria-label="Xem ảnh USA05_edge_390_class-step1"><img loading="lazy" src="USA05_edge_390_class-step1/003-step.png" alt="USA05_edge_390_class-step1 evidence"></a><a class="evidence-image" href="USA05_edge_390_class-step1/004-final.png" aria-label="Xem ảnh USA05_edge_390_class-step1"><img loading="lazy" src="USA05_edge_390_class-step1/004-final.png" alt="USA05_edge_390_class-step1 evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_390_class-step1/actual-viewport.json">USA05_edge_390_class-step1/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_390_class-step1/desktop-layout.json">USA05_edge_390_class-step1/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_390_class-step1/browser-network-and-loading.json">USA05_edge_390_class-step1/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_390_class-step2"><summary class="PASSED">USA05_edge_390_class-step2 — PASSED — Layout class-step2 (5637 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:390,&quot;height&quot;:844,&quot;form&quot;:&quot;class-step2&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:38:10.966Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:10.966Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 554
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:11.522Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:11.523Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1838
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 390x844: class-step2, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:13.407Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 3016
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:16.527Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 75
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_390_class-step2/001-step.png" aria-label="Xem ảnh USA05_edge_390_class-step2"><img loading="lazy" src="USA05_edge_390_class-step2/001-step.png" alt="USA05_edge_390_class-step2 evidence"></a><a class="evidence-image" href="USA05_edge_390_class-step2/002-class-step2.png" aria-label="Xem ảnh USA05_edge_390_class-step2"><img loading="lazy" src="USA05_edge_390_class-step2/002-class-step2.png" alt="USA05_edge_390_class-step2 evidence"></a><a class="evidence-image" href="USA05_edge_390_class-step2/003-step.png" aria-label="Xem ảnh USA05_edge_390_class-step2"><img loading="lazy" src="USA05_edge_390_class-step2/003-step.png" alt="USA05_edge_390_class-step2 evidence"></a><a class="evidence-image" href="USA05_edge_390_class-step2/004-final.png" aria-label="Xem ảnh USA05_edge_390_class-step2"><img loading="lazy" src="USA05_edge_390_class-step2/004-final.png" alt="USA05_edge_390_class-step2 evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_390_class-step2/actual-viewport.json">USA05_edge_390_class-step2/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_390_class-step2/desktop-layout.json">USA05_edge_390_class-step2/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_390_class-step2/browser-network-and-loading.json">USA05_edge_390_class-step2/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_390_class"><summary class="PASSED">USA05_edge_390_class — PASSED — Layout class (6514 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:390,&quot;height&quot;:844,&quot;form&quot;:&quot;class&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:38:16.609Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:16.609Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 594
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:17.205Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:17.206Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1839
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 390x844: class, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:19.123Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 3834
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:23.069Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 52
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_390_class/001-step.png" aria-label="Xem ảnh USA05_edge_390_class"><img loading="lazy" src="USA05_edge_390_class/001-step.png" alt="USA05_edge_390_class evidence"></a><a class="evidence-image" href="USA05_edge_390_class/002-class-step3.png" aria-label="Xem ảnh USA05_edge_390_class"><img loading="lazy" src="USA05_edge_390_class/002-class-step3.png" alt="USA05_edge_390_class evidence"></a><a class="evidence-image" href="USA05_edge_390_class/003-step.png" aria-label="Xem ảnh USA05_edge_390_class"><img loading="lazy" src="USA05_edge_390_class/003-step.png" alt="USA05_edge_390_class evidence"></a><a class="evidence-image" href="USA05_edge_390_class/004-final.png" aria-label="Xem ảnh USA05_edge_390_class"><img loading="lazy" src="USA05_edge_390_class/004-final.png" alt="USA05_edge_390_class evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_390_class/actual-viewport.json">USA05_edge_390_class/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_390_class/desktop-layout.json">USA05_edge_390_class/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_390_class/browser-network-and-loading.json">USA05_edge_390_class/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_390_assignment"><summary class="PASSED">USA05_edge_390_assignment — PASSED — Layout assignment (6417 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:390,&quot;height&quot;:844,&quot;form&quot;:&quot;assignment&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:38:23.127Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:23.128Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 491
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:23.621Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:23.623Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 2386
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 390x844: assignment, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:26.132Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 3245
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:29.478Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 66
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_390_assignment/001-step.png" aria-label="Xem ảnh USA05_edge_390_assignment"><img loading="lazy" src="USA05_edge_390_assignment/001-step.png" alt="USA05_edge_390_assignment evidence"></a><a class="evidence-image" href="USA05_edge_390_assignment/002-assignment-form.png" aria-label="Xem ảnh USA05_edge_390_assignment"><img loading="lazy" src="USA05_edge_390_assignment/002-assignment-form.png" alt="USA05_edge_390_assignment evidence"></a><a class="evidence-image" href="USA05_edge_390_assignment/003-step.png" aria-label="Xem ảnh USA05_edge_390_assignment"><img loading="lazy" src="USA05_edge_390_assignment/003-step.png" alt="USA05_edge_390_assignment evidence"></a><a class="evidence-image" href="USA05_edge_390_assignment/004-final.png" aria-label="Xem ảnh USA05_edge_390_assignment"><img loading="lazy" src="USA05_edge_390_assignment/004-final.png" alt="USA05_edge_390_assignment evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_390_assignment/actual-viewport.json">USA05_edge_390_assignment/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_390_assignment/desktop-layout.json">USA05_edge_390_assignment/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_390_assignment/browser-network-and-loading.json">USA05_edge_390_assignment/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_390_grading"><summary class="PASSED">USA05_edge_390_grading — PASSED — Layout grading (18570 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:390,&quot;height&quot;:844,&quot;form&quot;:&quot;grading&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:38:29.547Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;assignmentId&quot;: 1286,
+  &quot;title&quot;: &quot;SEL1795188914784194e2e-WRITING-795e2d5a7d&quot;,
+  &quot;submissionId&quot;: 909,
+  &quot;skill&quot;: &quot;WRITING&quot;,
+  &quot;maxScore&quot;: 10
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:29.547Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 546
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:30.094Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 5127
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:35.223Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1422
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 390x844: grading, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:36.723Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 10711
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:47.551Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 565
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_390_grading/001-step.png" aria-label="Xem ảnh USA05_edge_390_grading"><img loading="lazy" src="USA05_edge_390_grading/001-step.png" alt="USA05_edge_390_grading evidence"></a><a class="evidence-image" href="USA05_edge_390_grading/002-grading-form.png" aria-label="Xem ảnh USA05_edge_390_grading"><img loading="lazy" src="USA05_edge_390_grading/002-grading-form.png" alt="USA05_edge_390_grading evidence"></a><a class="evidence-image" href="USA05_edge_390_grading/003-step.png" aria-label="Xem ảnh USA05_edge_390_grading"><img loading="lazy" src="USA05_edge_390_grading/003-step.png" alt="USA05_edge_390_grading evidence"></a><a class="evidence-image" href="USA05_edge_390_grading/004-final.png" aria-label="Xem ảnh USA05_edge_390_grading"><img loading="lazy" src="USA05_edge_390_grading/004-final.png" alt="USA05_edge_390_grading evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_390_grading/actual-viewport.json">USA05_edge_390_grading/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_390_grading/desktop-layout.json">USA05_edge_390_grading/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_390_grading/browser-network-and-loading.json">USA05_edge_390_grading/browser-network-and-loading.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_390_grading/api-responses.json">USA05_edge_390_grading/api-responses.json</a></p></details>
+<details data-case-id="USA05_chrome_1366_login"><summary class="PASSED">USA05_chrome_1366_login — PASSED — Login desktop viewport recheck (1816 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:1366,&quot;height&quot;:768,&quot;form&quot;:&quot;login&quot;,&quot;skipInitialLogin&quot;:true}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:38:48.126Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre></pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:48.126Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 638
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:48.767Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 1366x768: login, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:48.768Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 964
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:49.897Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 43
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_1366_login/001-login-form.png" aria-label="Xem ảnh USA05_chrome_1366_login"><img loading="lazy" src="USA05_chrome_1366_login/001-login-form.png" alt="USA05_chrome_1366_login evidence"></a><a class="evidence-image" href="USA05_chrome_1366_login/002-step.png" aria-label="Xem ảnh USA05_chrome_1366_login"><img loading="lazy" src="USA05_chrome_1366_login/002-step.png" alt="USA05_chrome_1366_login evidence"></a><a class="evidence-image" href="USA05_chrome_1366_login/003-final.png" aria-label="Xem ảnh USA05_chrome_1366_login"><img loading="lazy" src="USA05_chrome_1366_login/003-final.png" alt="USA05_chrome_1366_login evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_1366_login/actual-viewport.json">USA05_chrome_1366_login/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_1366_login/desktop-layout.json">USA05_chrome_1366_login/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_1366_login/browser-network-and-loading.json">USA05_chrome_1366_login/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_chrome_1920_login"><summary class="PASSED">USA05_chrome_1920_login — PASSED — Login desktop viewport recheck (2056 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:1920,&quot;height&quot;:1080,&quot;form&quot;:&quot;login&quot;,&quot;skipInitialLogin&quot;:true}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:38:49.948Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre></pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:49.948Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 561
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:50.511Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 1920x1080: login, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:50.512Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1229
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:51.950Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 52
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_1920_login/001-login-form.png" aria-label="Xem ảnh USA05_chrome_1920_login"><img loading="lazy" src="USA05_chrome_1920_login/001-login-form.png" alt="USA05_chrome_1920_login evidence"></a><a class="evidence-image" href="USA05_chrome_1920_login/002-step.png" aria-label="Xem ảnh USA05_chrome_1920_login"><img loading="lazy" src="USA05_chrome_1920_login/002-step.png" alt="USA05_chrome_1920_login evidence"></a><a class="evidence-image" href="USA05_chrome_1920_login/003-final.png" aria-label="Xem ảnh USA05_chrome_1920_login"><img loading="lazy" src="USA05_chrome_1920_login/003-final.png" alt="USA05_chrome_1920_login evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_1920_login/actual-viewport.json">USA05_chrome_1920_login/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_1920_login/desktop-layout.json">USA05_chrome_1920_login/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_1920_login/browser-network-and-loading.json">USA05_chrome_1920_login/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_1366_login"><summary class="PASSED">USA05_edge_1366_login — PASSED — Login desktop viewport recheck (2349 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:1366,&quot;height&quot;:768,&quot;form&quot;:&quot;login&quot;,&quot;skipInitialLogin&quot;:true}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:38:52.009Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre></pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:52.010Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 644
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:52.655Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 1366x768: login, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:52.657Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1249
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:54.151Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 206
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_1366_login/001-login-form.png" aria-label="Xem ảnh USA05_edge_1366_login"><img loading="lazy" src="USA05_edge_1366_login/001-login-form.png" alt="USA05_edge_1366_login evidence"></a><a class="evidence-image" href="USA05_edge_1366_login/002-step.png" aria-label="Xem ảnh USA05_edge_1366_login"><img loading="lazy" src="USA05_edge_1366_login/002-step.png" alt="USA05_edge_1366_login evidence"></a><a class="evidence-image" href="USA05_edge_1366_login/003-final.png" aria-label="Xem ảnh USA05_edge_1366_login"><img loading="lazy" src="USA05_edge_1366_login/003-final.png" alt="USA05_edge_1366_login evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_1366_login/actual-viewport.json">USA05_edge_1366_login/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1366_login/desktop-layout.json">USA05_edge_1366_login/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1366_login/browser-network-and-loading.json">USA05_edge_1366_login/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_1920_login"><summary class="PASSED">USA05_edge_1920_login — PASSED — Login desktop viewport recheck (2236 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:1920,&quot;height&quot;:1080,&quot;form&quot;:&quot;login&quot;,&quot;skipInitialLogin&quot;:true}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:38:54.364Z · Nguồn: usa-layout-supplement-2026-11-20T15:35:14.891Z · Code: ed4bb0da2df3</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre></pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:54.365Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 666
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:55.032Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 1920x1080: login, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:55.033Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1209
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:38:56.537Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 63
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_1920_login/001-login-form.png" aria-label="Xem ảnh USA05_edge_1920_login"><img loading="lazy" src="USA05_edge_1920_login/001-login-form.png" alt="USA05_edge_1920_login evidence"></a><a class="evidence-image" href="USA05_edge_1920_login/002-step.png" aria-label="Xem ảnh USA05_edge_1920_login"><img loading="lazy" src="USA05_edge_1920_login/002-step.png" alt="USA05_edge_1920_login evidence"></a><a class="evidence-image" href="USA05_edge_1920_login/003-final.png" aria-label="Xem ảnh USA05_edge_1920_login"><img loading="lazy" src="USA05_edge_1920_login/003-final.png" alt="USA05_edge_1920_login evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_1920_login/actual-viewport.json">USA05_edge_1920_login/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1920_login/desktop-layout.json">USA05_edge_1920_login/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1920_login/browser-network-and-loading.json">USA05_edge_1920_login/browser-network-and-loading.json</a></p></details>
+<dialog id="evidence-viewer" aria-label="Ảnh minh chứng">
+  <div class="viewer-toolbar">
+    <button id="viewer-prev" type="button" aria-label="Ảnh trước">←</button>
+    <button id="viewer-next" type="button" aria-label="Ảnh tiếp">→</button>
+    <span id="viewer-caption" aria-live="polite"></span>
+    <a id="viewer-original" target="_blank" rel="noopener">Mở ảnh gốc ↗</a>
+    <button id="viewer-close" type="button">Đóng (Esc)</button>
+  </div>
+  <div id="viewer-stage"><img id="viewer-image" alt=""></div>
+</dialog>
+<script>
+(() => {
+  const dialog = document.getElementById('evidence-viewer');
+  const image = document.getElementById('viewer-image');
+  const caption = document.getElementById('viewer-caption');
+  const previous = document.getElementById('viewer-prev');
+  const next = document.getElementById('viewer-next');
+  const sections = [...document.querySelectorAll('details[data-case-id]')];
+  const key = 'englishhub-report:' + location.pathname;
+  let links = [], index = 0, opener, position = 0, restoring = true;
+  function save() {
+    if (restoring) return;
+    const state = {open: sections.filter(s => s.open).map(s => s.dataset.caseId), y: dialog.open ? position : scrollY};
+    try { sessionStorage.setItem(key, JSON.stringify(state)); } catch {}
+  }
+  try {
+    const saved = JSON.parse(sessionStorage.getItem(key) || 'null');
+    if (saved) {
+      sections.forEach(s => { s.open = saved.open.includes(s.dataset.caseId); });
+      requestAnimationFrame(() => requestAnimationFrame(() => { scrollTo(0, saved.y); restoring = false; }));
+    } else restoring = false;
+  } catch { restoring = false; }
+  sections.forEach(s => s.addEventListener('toggle', save));
+  let timer;
+  addEventListener('scroll', () => { clearTimeout(timer); timer = setTimeout(save, 150); }, {passive:true});
+  addEventListener('pagehide', save);
+  function show() {
+    const link = links[index];
+    image.classList.remove('zoomed');
+    image.src = link.href;
+    image.alt = link.querySelector('img').alt;
+    caption.textContent = opener.closest('details').dataset.caseId + ' · ' + (index + 1) + '/' + links.length + ' · ' + link.getAttribute('href').split('/').pop();
+    document.getElementById('viewer-original').href = link.href;
+    previous.disabled = index === 0;
+    next.disabled = index === links.length - 1;
+    document.getElementById('viewer-stage').scrollTo(0, 0);
+  }
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a.evidence-image');
+    if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+    event.preventDefault();
+    opener = link;
+    position = scrollY;
+    save();
+    links = [...link.closest('details').querySelectorAll('a.evidence-image')];
+    index = links.indexOf(link);
+    show();
+    dialog.showModal();
+    document.getElementById('viewer-close').focus({preventScroll:true});
+  });
+  previous.onclick = () => { if (index > 0) { index--; show(); } };
+  next.onclick = () => { if (index < links.length - 1) { index++; show(); } };
+  image.onclick = () => image.classList.toggle('zoomed');
+  document.getElementById('viewer-close').onclick = () => dialog.close();
+  dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft') { event.preventDefault(); previous.click(); }
+    if (event.key === 'ArrowRight') { event.preventDefault(); next.click(); }
+  });
+  dialog.addEventListener('close', () => {
+    opener?.focus({preventScroll:true});
+    scrollTo(0, position);
+    save();
+  });
+})();
+</script></html>

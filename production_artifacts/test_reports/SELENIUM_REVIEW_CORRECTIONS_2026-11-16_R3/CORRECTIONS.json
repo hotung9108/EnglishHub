@@ -1,0 +1,864 @@
+{
+  "latestRun": "review-corrections-20261116-r3-confirmed",
+  "counts": {
+    "PASSED": 6,
+    "FAILED": 3,
+    "BLOCKED": 5,
+    "SKIPPED": 0
+  },
+  "scope": 14,
+  "historicalAcceptancePassesWithdrawn": [
+    "ASG_005",
+    "ASG_006",
+    "ASG_007",
+    "ASG_008",
+    "ASG_010",
+    "CLS_003",
+    "TCHR_003",
+    "DO_023"
+  ],
+  "notAReplacement170CaseRun": true,
+  "historicalRawAutoCounts": {
+    "PASSED": 115,
+    "FAILED": 38,
+    "BLOCKED": 15,
+    "SKIPPED": 2
+  },
+  "rows": [
+    {
+      "id": "TCHR_003",
+      "oldStatus": "PASSED",
+      "newStatus": "FAILED",
+      "correction": "Rút kết luận bao phủ đầy đủ từ PASS cũ: trước chỉ thử email trùng. Mới tách thiếu tên, thiếu email (hai trường bắt buộc có dấu*) và trùng email; ghi mọi nhánh rồi tổng hợp, không dừng bỏ các nhánh sau khi một nhánh lỗi.",
+      "reason": "AssertionError: Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ [\n+   {\n+     message: 'Expected visible text /Vui lòng nhập.*email|email.*bắt buộc|email.*required|email.*hợp lệ|valid.*email/i\\n' +\n+       'Wait timed out after 10062ms',\n+     scope: 'missing-email'\n+   }\n+ ]\n- []\n",
+      "steps": [
+        {
+          "description": "Login as dedicated admin fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Thêm giáo viên thiếu trường bắt buộc name; phải đánh dấu lỗi và không tạo tài khoản",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Thêm giáo viên thiếu trường bắt buộc email; phải đánh dấu lỗi và không tạo tài khoản",
+          "status": "FAILED",
+          "error": "TimeoutError: Expected visible text /Vui lòng nhập.*email|email.*bắt buộc|email.*required|email.*hợp lệ|valid.*email/i\nWait timed out after 10062ms"
+        },
+        {
+          "description": "Thêm giáo viên trùng email khác với thiếu dữ liệu; phải báo lỗi",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Tất cả nhánh thiếu dữ liệu và trùng email phải đạt; không bỏ qua nhánh lỗi",
+          "status": "FAILED",
+          "error": "AssertionError: Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ [\n+   {\n+     message: 'Expected visible text /Vui lòng nhập.*email|email.*bắt buộc|email.*required|email.*hợp lệ|valid.*email/i\\n' +\n+       'Wait timed out after 10062ms',\n+     scope: 'missing-email'\n+   }\n+ ]\n- []\n"
+        }
+      ],
+      "evidence": [
+        "TCHR_003/teacher-missing-name.json",
+        "TCHR_003/teacher-missing-email.json",
+        "TCHR_003/teacher-validation-coverage.json",
+        "TCHR_003/browser-network-and-loading.json",
+        "TCHR_003/api-responses.json"
+      ],
+      "screenshots": [
+        "TCHR_003/001-step.png",
+        "TCHR_003/002-step.png",
+        "TCHR_003/003-failure.png",
+        "TCHR_003/004-step.png",
+        "TCHR_003/005-failure.png",
+        "TCHR_003/006-final.png"
+      ]
+    },
+    {
+      "id": "CLS_003",
+      "oldStatus": "PASSED",
+      "newStatus": "BLOCKED",
+      "correction": "Rút PASS nghiệm thu cũ. UC008 PDF38 và file đã chốt chưa nêu rõ quy tắc ngày kết thúc≥bắt đầu. Expected còn ghi giả định/cần xác nhận; chặn PASS cho đến khi có nguồn yêu cầu.",
+      "reason": "Blocked: Expected result còn ghi giả định/cần xác nhận; chưa được phép dùng hành vi hiện tại làm PASS nghiệm thu. Cần nguồn yêu cầu đã được duyệt.",
+      "steps": [
+        {
+          "description": "Expected result still contains an unconfirmed assumption; acceptance PASS is not permitted",
+          "status": "BLOCKED",
+          "error": null
+        }
+      ],
+      "evidence": [],
+      "screenshots": []
+    },
+    {
+      "id": "ASG_003",
+      "oldStatus": "FAILED",
+      "newStatus": "FAILED",
+      "correction": "Phản biện code đúng: trước chỉ kiểm Hủy. Đã bổ sung Xác nhận rồi đọc404/danh sách. Khi thực thi vẫn không tìm thấy nút Xóa; nhánh xác nhận chưa tới được, không tuyên bố đã kiểm xóa thành công.",
+      "reason": "TimeoutError: Missing action /^(Xóa bài tập|Delete Assignment)$/i\nWait timed out after 10273ms",
+      "steps": [
+        {
+          "description": "Login as dedicated teacher fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Bấm Xóa bài có bài nộp, kiểm cảnh báo; Hủy phải giữ bài",
+          "status": "FAILED",
+          "error": "TimeoutError: Missing action /^(Xóa bài tập|Delete Assignment)$/i\nWait timed out after 10273ms"
+        }
+      ],
+      "evidence": [
+        "ASG_003/browser-network-and-loading.json",
+        "ASG_003/api-responses.json"
+      ],
+      "screenshots": [
+        "ASG_003/001-step.png",
+        "ASG_003/002-failure.png",
+        "ASG_003/003-final.png"
+      ]
+    },
+    {
+      "id": "ASG_004",
+      "oldStatus": "PASSED",
+      "newStatus": "PASSED",
+      "correction": "Ca đối chứng: Writing lưu nháp, mục tiêu không thay đổi.",
+      "reason": "",
+      "steps": [
+        {
+          "description": "Login as dedicated teacher fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Mở form, nhập dữ liệu WRITING",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Lưu nháp, kiểm tra danh sách và API",
+          "status": "PASSED",
+          "error": null
+        }
+      ],
+      "evidence": [
+        "ASG_004/assignment-readback.json",
+        "ASG_004/module-readback.json",
+        "ASG_004/browser-network-and-loading.json",
+        "ASG_004/api-responses.json"
+      ],
+      "screenshots": [
+        "ASG_004/001-step.png",
+        "ASG_004/002-step.png",
+        "ASG_004/003-step.png",
+        "ASG_004/004-final.png"
+      ]
+    },
+    {
+      "id": "ASG_005",
+      "oldStatus": "PASSED",
+      "newStatus": "FAILED",
+      "correction": "Rút PASS cũ: cũ tạo Speaking nháp. Mới phải tạo Reading trắc nghiệm4 lựa chọn, chọn đáp án apple, thang10, xuất bản và đối chiếu học viên thấy bài.",
+      "reason": "AssertionError: The expression evaluated to a falsy value:\n\n  assert.ok(questions.data[0].correctAnswer?.options?.some(o=>o.content==='apple'&&o.isCorrect))\n",
+      "steps": [
+        {
+          "description": "Login as dedicated teacher fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Mở form, nhập dữ liệu READING",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Xuất bản, kiểm tra danh sách và API",
+          "status": "FAILED",
+          "error": "AssertionError: The expression evaluated to a falsy value:\n\n  assert.ok(questions.data[0].correctAnswer?.options?.some(o=>o.content==='apple'&&o.isCorrect))\n"
+        }
+      ],
+      "evidence": [
+        "ASG_005/assignment-readback.json",
+        "ASG_005/module-readback.json",
+        "ASG_005/questions-readback.json",
+        "ASG_005/browser-network-and-loading.json",
+        "ASG_005/api-responses.json"
+      ],
+      "screenshots": [
+        "ASG_005/001-step.png",
+        "ASG_005/002-step.png",
+        "ASG_005/003-failure.png",
+        "ASG_005/004-final.png"
+      ]
+    },
+    {
+      "id": "ASG_006",
+      "oldStatus": "PASSED",
+      "newStatus": "PASSED",
+      "correction": "Rút PASS cũ: cũ tạo Reading nháp. Mới upload MP3 thật, kiểm audio duration và currentTime tăng, lưu Listening và đọc lại audio READY.",
+      "reason": "",
+      "steps": [
+        {
+          "description": "Login as dedicated teacher fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Mở form, nhập dữ liệu LISTENING",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Lưu nháp, kiểm tra danh sách và API",
+          "status": "PASSED",
+          "error": null
+        }
+      ],
+      "evidence": [
+        "ASG_006/mp3-playback.json",
+        "ASG_006/assignment-readback.json",
+        "ASG_006/module-readback.json",
+        "ASG_006/questions-readback.json",
+        "ASG_006/browser-network-and-loading.json",
+        "ASG_006/api-responses.json"
+      ],
+      "screenshots": [
+        "ASG_006/001-step.png",
+        "ASG_006/002-step.png",
+        "ASG_006/003-step.png",
+        "ASG_006/004-final.png"
+      ]
+    },
+    {
+      "id": "ASG_007",
+      "oldStatus": "PASSED",
+      "newStatus": "PASSED",
+      "correction": "Rút PASS cũ: cũ tạo Listening hợp lệ. Mới thực sự upload file .exe chỉ chứa văn bản vô hại; kiểm thông báo từ chối và không có request audio-upload.",
+      "reason": "",
+      "steps": [
+        {
+          "description": "Login as dedicated teacher fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Chọn bài Nghe, upload file .exe vô hại; phải từ chối và không gửi audio-upload",
+          "status": "PASSED",
+          "error": null
+        }
+      ],
+      "evidence": [
+        "ASG_007/rejected-exe-audio.json",
+        "ASG_007/browser-network-and-loading.json"
+      ],
+      "screenshots": [
+        "ASG_007/001-step.png",
+        "ASG_007/002-step.png",
+        "ASG_007/003-final.png"
+      ]
+    },
+    {
+      "id": "ASG_008",
+      "oldStatus": "PASSED",
+      "newStatus": "BLOCKED",
+      "correction": "Rút PASS cũ: cũ kiểm tiêu đề trống. Mục tiêu đúng là biên dung lượng audio; BLOCKED vì chưa có ngưỡng byte được phê duyệt, không lấy50MB trong UI/code làm yêu cầu đã chốt.",
+      "reason": "Blocked: UC012 yêu cầu chặn file quá dung lượng nhưng PDF Group-04 và file đã chốt không nêu ngưỡng byte tối đa cho audio. Chưa đủ dữ liệu chạy biên limit-1/limit/limit+1; không tự lấy ngưỡng từ code làm đặc tả.",
+      "steps": [
+        {
+          "description": "Login as dedicated teacher fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Đối chiếu ngưỡng byte được phê duyệt để upload limit-1, limit, limit+1",
+          "status": "BLOCKED",
+          "error": "Blocked: UC012 yêu cầu chặn file quá dung lượng nhưng PDF Group-04 và file đã chốt không nêu ngưỡng byte tối đa cho audio. Chưa đủ dữ liệu chạy biên limit-1/limit/limit+1; không tự lấy ngưỡng từ code làm đặc tả."
+        }
+      ],
+      "evidence": [
+        "ASG_008/browser-network-and-loading.json"
+      ],
+      "screenshots": [
+        "ASG_008/001-step.png",
+        "ASG_008/002-failure.png",
+        "ASG_008/003-final.png"
+      ]
+    },
+    {
+      "id": "ASG_009",
+      "oldStatus": "BLOCKED",
+      "newStatus": "PASSED",
+      "correction": "BLOCKED cũ sai nguyên nhân: tiêu đề trống khác tiêu đề quá dài. Mới bỏ trống rồi Lưu; kiểm lỗi trường bắt buộc và không tạo bài. Giới hạn tiêu đề200 không phải điều kiện chặn ca trống.",
+      "reason": "",
+      "steps": [
+        {
+          "description": "Login as dedicated teacher fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Bỏ trống tiêu đề, bấm Lưu bản nháp; kiểm lỗi bắt buộc và không có bài được tạo",
+          "status": "PASSED",
+          "error": null
+        }
+      ],
+      "evidence": [
+        "ASG_009/required-title-validation.json",
+        "ASG_009/browser-network-and-loading.json",
+        "ASG_009/api-responses.json"
+      ],
+      "screenshots": [
+        "ASG_009/001-step.png",
+        "ASG_009/002-step.png",
+        "ASG_009/003-final.png"
+      ]
+    },
+    {
+      "id": "ASG_010",
+      "oldStatus": "PASSED",
+      "newStatus": "BLOCKED",
+      "correction": "Rút PASS cũ: cũ xóa đề Writing. Mới nhập maxSubmissions=-1 thật; ghi giá trị thực tế. Nếu UI chuẩn hóa thành1, không giả vờ đã gửi-1 qua bước lưu hoặc kết luận sản phẩm sai.",
+      "reason": "Blocked: Ô nhập chuẩn hóa -1 thành 1; chưa đưa được giá trị âm/0 qua bước Lưu. Không dùng một giá trị khác để kết luận ca này đạt hoặc sản phẩm có lỗi.",
+      "steps": [
+        {
+          "description": "Login as dedicated teacher fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Nhập số lần làm tối đa -1, bấm Lưu và kiểm lỗi số nguyên ≥1",
+          "status": "BLOCKED",
+          "error": "Blocked: Ô nhập chuẩn hóa -1 thành 1; chưa đưa được giá trị âm/0 qua bước Lưu. Không dùng một giá trị khác để kết luận ca này đạt hoặc sản phẩm có lỗi."
+        }
+      ],
+      "evidence": [
+        "ASG_010/attempt-input.json",
+        "ASG_010/browser-network-and-loading.json"
+      ],
+      "screenshots": [
+        "ASG_010/001-step.png",
+        "ASG_010/002-failure.png",
+        "ASG_010/003-final.png"
+      ]
+    },
+    {
+      "id": "ASG_011",
+      "oldStatus": "FAILED",
+      "newStatus": "BLOCKED",
+      "correction": "Sửa helper nhập số và ghi rõ chuẩn hóa0→1. Bỏ assertion tự đặt rằng UI bắt buộc giữ nguyên0; ca chưa đạt điều kiện dữ liệu đầu vào thì BLOCKED.",
+      "reason": "Blocked: Ô nhập chuẩn hóa 0 thành 1; chưa đưa được giá trị âm/0 qua bước Lưu. Không dùng một giá trị khác để kết luận ca này đạt hoặc sản phẩm có lỗi.",
+      "steps": [
+        {
+          "description": "Login as dedicated teacher fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Nhập số lần làm tối đa 0, bấm Lưu và kiểm lỗi số nguyên ≥1",
+          "status": "BLOCKED",
+          "error": "Blocked: Ô nhập chuẩn hóa 0 thành 1; chưa đưa được giá trị âm/0 qua bước Lưu. Không dùng một giá trị khác để kết luận ca này đạt hoặc sản phẩm có lỗi."
+        }
+      ],
+      "evidence": [
+        "ASG_011/attempt-input.json",
+        "ASG_011/browser-network-and-loading.json"
+      ],
+      "screenshots": [
+        "ASG_011/001-step.png",
+        "ASG_011/002-failure.png",
+        "ASG_011/003-final.png"
+      ]
+    },
+    {
+      "id": "ASG_012",
+      "oldStatus": "PASSED",
+      "newStatus": "PASSED",
+      "correction": "Đối chứng helper số: cấu hình đúng1 rồi đọc dữ liệu lưu.",
+      "reason": "",
+      "steps": [
+        {
+          "description": "Login as dedicated teacher fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Tạo nháp với số lần tối đa 1; đọc lại đúng số",
+          "status": "PASSED",
+          "error": null
+        }
+      ],
+      "evidence": [
+        "ASG_012/assignment-readback.json",
+        "ASG_012/module-readback.json",
+        "ASG_012/browser-network-and-loading.json",
+        "ASG_012/api-responses.json"
+      ],
+      "screenshots": [
+        "ASG_012/001-step.png",
+        "ASG_012/002-step.png",
+        "ASG_012/003-final.png"
+      ]
+    },
+    {
+      "id": "ASG_013",
+      "oldStatus": "PASSED",
+      "newStatus": "PASSED",
+      "correction": "Đối chứng helper số: cấu hình đúng2 rồi đọc dữ liệu lưu.",
+      "reason": "",
+      "steps": [
+        {
+          "description": "Login as dedicated teacher fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Tạo nháp với số lần tối đa 2; đọc lại đúng số",
+          "status": "PASSED",
+          "error": null
+        }
+      ],
+      "evidence": [
+        "ASG_013/assignment-readback.json",
+        "ASG_013/module-readback.json",
+        "ASG_013/browser-network-and-loading.json",
+        "ASG_013/api-responses.json"
+      ],
+      "screenshots": [
+        "ASG_013/001-step.png",
+        "ASG_013/002-step.png",
+        "ASG_013/003-final.png"
+      ]
+    },
+    {
+      "id": "DO_023",
+      "oldStatus": "PASSED",
+      "newStatus": "BLOCKED",
+      "correction": "Rút kết luận bao phủ đủ chuỗi trạng thái từ PASS cũ. Mới dùng Writing để giữ quyền chấm của giáo viên; nộp thật, mở màn chấm, lưu điểm7/10 và xác nhận COMPLETED/Đã có điểm. Chưa thiết lập được trigger riêng cho Đang chấm thì BLOCKED toàn ca, không dùng nhãn cuối để PASS mọi giai đoạn.",
+      "reason": "Blocked: Đã nộp và giáo viên chấm thật, API COMPLETED; chưa xác lập được tiền điều kiện riêng cho nhãn SUBMITTED, GRADING. UI hiện Chờ chấm trong khi API PENDING; mở màn chấm chưa chứng minh đã chuyển sang trạng thái Đang chấm. Cần chốt ánh xạ trạng thái/trigger; không dùng nhãn cuối để cho toàn bộ ca PASS.",
+      "steps": [
+        {
+          "description": "Login as dedicated student fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Ghi nhãn Chưa làm trước khi bắt đầu",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Bắt đầu Writing rồi kiểm nhãn Đang làm",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Nộp Writing chưa chấm; ghi riêng nhãn Đã nộp",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Giáo viên mở màn chấm; kiểm riêng giai đoạn Đang chấm",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Giáo viên lưu điểm7/10 thật; học viên phải thấy Đã chấm và API COMPLETED",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Đối chiếu đủ5 giai đoạn, không chấp nhận một nhóm nhãn thay cho mọi trạng thái",
+          "status": "BLOCKED",
+          "error": "Blocked: Đã nộp và giáo viên chấm thật, API COMPLETED; chưa xác lập được tiền điều kiện riêng cho nhãn SUBMITTED, GRADING. UI hiện Chờ chấm trong khi API PENDING; mở màn chấm chưa chứng minh đã chuyển sang trạng thái Đang chấm. Cần chốt ánh xạ trạng thái/trigger; không dùng nhãn cuối để cho toàn bộ ca PASS."
+        }
+      ],
+      "evidence": [
+        "DO_023/status-transitions.json",
+        "DO_023/status-transitions.json",
+        "DO_023/submitted-readback.json",
+        "DO_023/status-transitions.json",
+        "DO_023/before-teacher-grade.json",
+        "DO_023/status-transitions.json",
+        "DO_023/final-grade.json",
+        "DO_023/status-transitions.json",
+        "DO_023/browser-network-and-loading.json",
+        "DO_023/api-responses.json"
+      ],
+      "screenshots": [
+        "DO_023/001-step.png",
+        "DO_023/002-step.png",
+        "DO_023/003-step.png",
+        "DO_023/004-step.png",
+        "DO_023/005-step.png",
+        "DO_023/006-step.png",
+        "DO_023/007-failure.png",
+        "DO_023/008-final.png"
+      ]
+    }
+  ],
+  "cleanupRuns": [
+    {
+      "run": "full-recheck-20261116-r2",
+      "counts": {
+        "DELETED": 130,
+        "ARCHIVED": 1
+      },
+      "errors": [],
+      "allFixturesDeleted": false
+    },
+    {
+      "run": "manual-all-recheck-20261116-r2",
+      "counts": {
+        "DELETED": 91,
+        "ARCHIVED": 1
+      },
+      "errors": [],
+      "allFixturesDeleted": false
+    },
+    {
+      "run": "agreed-extra-recheck-20261116-r2",
+      "counts": {
+        "DELETED": 316
+      },
+      "errors": [],
+      "allFixturesDeleted": true
+    },
+    {
+      "run": "review-corrections-20261116-r3",
+      "counts": {
+        "DELETED": 24,
+        "ARCHIVED": 1
+      },
+      "errors": [],
+      "allFixturesDeleted": false
+    },
+    {
+      "run": "review-corrections-20261116-r3-teacher",
+      "counts": {
+        "DELETED": 14
+      },
+      "errors": [],
+      "allFixturesDeleted": true
+    },
+    {
+      "run": "review-corrections-20261116-r3-final",
+      "counts": {
+        "DELETED": 25,
+        "ARCHIVED": 1
+      },
+      "errors": [],
+      "allFixturesDeleted": false
+    },
+    {
+      "run": "review-corrections-20261116-r3-verified",
+      "counts": {
+        "DELETED": 25,
+        "ARCHIVED": 1
+      },
+      "errors": [],
+      "allFixturesDeleted": false
+    },
+    {
+      "run": "review-corrections-20261116-r3-confirmed",
+      "counts": {
+        "DELETED": 25,
+        "ARCHIVED": 1
+      },
+      "errors": [],
+      "allFixturesDeleted": false
+    },
+    {
+      "run": "review-corrections-20261116-r3-mcq-evidence",
+      "counts": {
+        "DELETED": 13,
+        "ARCHIVED": 1
+      },
+      "errors": [],
+      "allFixturesDeleted": false
+    }
+  ],
+  "retainedClassLedger": [
+    {
+      "run": "full-recheck-20261116-r2",
+      "resource": {
+        "type": "class",
+        "name": "SEL179482222116487f8a3-Main-2bce58",
+        "teacherId": 752,
+        "state": "ARCHIVED",
+        "id": 101,
+        "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+      },
+      "recordedAt": "2026-11-16T10:13:47.403Z",
+      "meaning": "Class retained in database after API409; closed, not deleted. No automatic purge policy has been approved."
+    },
+    {
+      "run": "manual-all-recheck-20261116-r2",
+      "resource": {
+        "type": "class",
+        "name": "SEL17948222549150562fb-Main-5d87fd",
+        "teacherId": 760,
+        "state": "ARCHIVED",
+        "id": 103,
+        "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+      },
+      "recordedAt": "2026-11-16T09:49:16.011Z",
+      "meaning": "Class retained in database after API409; closed, not deleted. No automatic purge policy has been approved."
+    },
+    {
+      "run": "review-corrections-20261116-r3",
+      "resource": {
+        "type": "class",
+        "name": "SEL1794832134104b88e75-Main-24e932",
+        "teacherId": 1042,
+        "state": "ARCHIVED",
+        "id": 118,
+        "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+      },
+      "recordedAt": "2026-11-16T12:32:20.616Z",
+      "meaning": "Class retained in database after API409; closed, not deleted. No automatic purge policy has been approved."
+    },
+    {
+      "run": "review-corrections-20261116-r3-final",
+      "resource": {
+        "type": "class",
+        "name": "SEL1794832347506ec8f0e-Main-2923d4",
+        "teacherId": 1058,
+        "state": "ARCHIVED",
+        "id": 122,
+        "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+      },
+      "recordedAt": "2026-11-16T12:35:25.785Z",
+      "meaning": "Class retained in database after API409; closed, not deleted. No automatic purge policy has been approved."
+    },
+    {
+      "run": "review-corrections-20261116-r3-verified",
+      "resource": {
+        "type": "class",
+        "name": "SEL17948325529412c8059-Main-9515bd",
+        "teacherId": 1066,
+        "state": "ARCHIVED",
+        "id": 124,
+        "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+      },
+      "recordedAt": "2026-11-16T12:39:27.585Z",
+      "meaning": "Class retained in database after API409; closed, not deleted. No automatic purge policy has been approved."
+    },
+    {
+      "run": "review-corrections-20261116-r3-confirmed",
+      "resource": {
+        "type": "class",
+        "name": "SEL179483277069890b884-Main-858a83",
+        "teacherId": 1082,
+        "state": "ARCHIVED",
+        "id": 128,
+        "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+      },
+      "recordedAt": "2026-11-16T12:43:14.840Z",
+      "meaning": "Class retained in database after API409; closed, not deleted. No automatic purge policy has been approved."
+    },
+    {
+      "run": "review-corrections-20261116-r3-mcq-evidence",
+      "resource": {
+        "type": "class",
+        "name": "SEL17948329962060462b8-Main-d7475b",
+        "teacherId": 1098,
+        "state": "ARCHIVED",
+        "id": 132,
+        "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+      },
+      "recordedAt": "2026-11-16T12:43:48.435Z",
+      "meaning": "Class retained in database after API409; closed, not deleted. No automatic purge policy has been approved."
+    }
+  ],
+  "retentionFollowup": "Inventory owner reviews these retained classes; define retention period and approved deletion procedure. No database force-delete, no invented TTL, and no scheduled purge performed. Archival records are evidence as of each run, not a fresh read of current database.",
+  "codeValidation": "20 offline framework/mapping tests passed. Mapping metadata guards wiring; live UI/API evidence remains required.",
+  "mcqSupplementaryRun": {
+    "runId": "2026-11-16T12-43-16-205Z",
+    "baseUrl": "https://staging.hotung9108.me",
+    "apiBase": "https://api-staging.hotung9108.me/api/v1",
+    "total": 1,
+    "source": {
+      "srs": {
+        "name": "01. SRS - Đặc tả yêu cầu - Group-04.pdf",
+        "sha256": "959de04b0ccdfbe89e946c1909dea8d5bab0ee5e346464dd2ec193de2a98b7ff"
+      },
+      "workbook": {
+        "name": "TestCases_EnglishHub_Selenium (1).xlsx",
+        "sha256": "6ccc7325ba842e30164c3124ffc15dfd8ed67ea9ee348614578faad7badd3a40"
+      }
+    },
+    "results": [
+      {
+        "row": 91,
+        "id": "ASG_005",
+        "group": "Bài tập",
+        "requirement": "UC012",
+        "technique": "Phân vùng tương đương",
+        "title": "Tạo bài tập Đọc trắc nghiệm có đáp án + thang điểm",
+        "precondition": "Đăng nhập Giáo viên; vào lớp phụ trách",
+        "steps": "Soạn đoạn văn + câu hỏi + đáp án; lưu & xuất bản",
+        "testData": "-",
+        "expected": "Tạo thành công; hiển thị đúng với HV",
+        "priority": "Cao",
+        "sourceReferences": {
+          "UC012": {
+            "pdfPage": 50,
+            "printedPage": 48
+          }
+        },
+        "startedAt": "2026-11-16T12:43:25.093Z",
+        "log": [
+          {
+            "phase": "Setup",
+            "description": "Start isolated WebDriver session",
+            "at": "2026-11-16T12:43:25.094Z",
+            "status": "PASSED",
+            "durationMs": 573
+          },
+          {
+            "phase": "Setup",
+            "description": "Prepare prerequisites and isolated fixture",
+            "at": "2026-11-16T12:43:25.668Z",
+            "status": "PASSED",
+            "durationMs": 0
+          },
+          {
+            "phase": "Execution",
+            "description": "Login as dedicated teacher fixture",
+            "at": "2026-11-16T12:43:25.670Z",
+            "status": "PASSED",
+            "durationMs": 2167
+          },
+          {
+            "phase": "Execution",
+            "description": "Mở form, nhập dữ liệu READING",
+            "at": "2026-11-16T12:43:27.919Z",
+            "status": "PASSED",
+            "durationMs": 3702
+          },
+          {
+            "phase": "Execution",
+            "description": "Xuất bản, kiểm tra danh sách và API",
+            "at": "2026-11-16T12:43:31.706Z",
+            "status": "FAILED",
+            "error": "AssertionError: The expression evaluated to a falsy value:\n\n  assert.ok(questions.data[0].correctAnswer?.options?.some(o=>o.content==='apple'&&o.isCorrect))\n",
+            "stack": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok(questions.data[0].correctAnswer?.options?.some(o=>o.content==='apple'&&o.isCorrect))\n\n    at created (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/remake/assignments.js:37:83)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/remake/assignments.js:90:5\n    at async Object.step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/remake/core.js:75:25)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/remake/assignments.js:88:3\n    at async Object.run (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/remake/ui.js:98:7)\n    at async executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/remake/core.js:102:5)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/remake/cli.js:72:22",
+            "durationMs": 5393
+          },
+          {
+            "phase": "Cleanup",
+            "description": "Close WebDriver session",
+            "at": "2026-11-16T12:43:37.260Z",
+            "status": "PASSED",
+            "durationMs": 41
+          }
+        ],
+        "screenshots": [
+          "ASG_005/001-step.png",
+          "ASG_005/002-step.png",
+          "ASG_005/003-failure.png",
+          "ASG_005/004-final.png"
+        ],
+        "evidence": [
+          "ASG_005/mcq-input-observations.json",
+          "ASG_005/assignment-readback.json",
+          "ASG_005/module-readback.json",
+          "ASG_005/questions-readback.json",
+          "ASG_005/browser-network-and-loading.json",
+          "ASG_005/api-responses.json"
+        ],
+        "actualData": {
+          "role": "teacher",
+          "isolation": "unique fixture per run/case"
+        },
+        "status": "FAILED",
+        "reason": "AssertionError: The expression evaluated to a falsy value:\n\n  assert.ok(questions.data[0].correctAnswer?.options?.some(o=>o.content==='apple'&&o.isCorrect))\n",
+        "failureType": "ASSERTION_MISMATCH",
+        "durationMs": 12210,
+        "finishedAt": "2026-11-16T12:43:37.303Z"
+      }
+    ],
+    "procedureSha256": "adfc56573a7ef64332c61626b8f84182a5ee2eded6bb0e487684a60d95642e88",
+    "procedureFiles": {
+      "accounts.js": "6d7bfffb9b20e1ded51238c8e3a8ddf78484f329e4c7168342873542d12fed16",
+      "admin.js": "5cdfd2fe610d8cd2e00dea5903e7b9d71e979f8a40064a4533caee07be4a1f66",
+      "assignments.js": "1b513a53f286893f878bfcf5a94ed8c5e693e8b9a4882092d9538b634a3b8c56",
+      "browser-observer.js": "8d58fe9d2a6767fd1916a51d637cad42282555f8fe9d9a438296a61a4b8020e3",
+      "build-traceability.py": "577e9f77552cc03b9ff2432bfefcfffedb53a99389a5e7a2a90b131816060642",
+      "catalog.json": "6894f5360b2ffe9bc32d7c7511c38e609f5e6acedc2063cb0943226d9db9fc3a",
+      "cli.js": "bf9a2355fa53c3379f596e958f2d44bb22ab4f81a3bcfd1780d9a93ad9f27e90",
+      "consolidate.js": "67aa430169ee4d180f014f758a0b8609ff2665e916d71de35fd29974e4d22849",
+      "core.js": "e767202ea7709af92bf206af0d7d1d0efdab94b4f844e207ffc287ee4af7e564",
+      "core.test.js": "22003b3db18d2638a66c0acf7c9d2ff68f43349c16aeba817e64bf373e7dec16",
+      "fixtures.js": "2a98a9063f05aa6b4c75da217660b6a85054fcfb6bc033c1c18700dc29caac0e",
+      "grading.js": "be7db6b7c26e876ab5e8a4dbd0615846b9dd19a3f4eddd7ce49480bdc4f5956e",
+      "learning.js": "87b7feb6a3eba462b4494c71f3c4a8c7a9c0a2908e83c404cfe86bbdea7b0e63",
+      "login.js": "9a81490c956360122f88fe1ee19d8614ba02748d8a43f171ffe8cd84ce64a2b2",
+      "management.js": "0ff97825f03a8a7572babe5db7eaa7770de1620e059b1791d88c00accccbe80d",
+      "mapping-review.test.js": "8bdd71c76223ece6bd0b7a244a1c41fb75e8ba63b470460454147e9e22a8fb0a",
+      "nfr.js": "43c89c730d172ea7dfbdf819a07e68fe274d7598074895ec6e7534476e3b895d",
+      "personal.js": "27f8f5a623ae75452345c6ef3e3b4186a687df3a137aa25451541c43c8eedeec",
+      "profile.js": "eed1e56276f624cad4c7c7d423c307252ab18012f5803ae6f104d335f49309c4",
+      "provenance.js": "45ee3f541ef35cf0591d475d15a1e5a67a0ad71767057dab9381d7d0a0c28886",
+      "read-cases.py": "95841796500c94a97337a9f1694a5c3e8c05d5784e10832c5479216366d65c82",
+      "recover-cleanup.js": "aa380d027a84a33fa0a18ab8cacc9cc516af32a07dec1fabd0035f7d0a4c3d94",
+      "report-viewer.js": "30dfd0dca668bdad680f8baddcce3f3f390f7d4a3d7d7b79afc098edd198feb7",
+      "run-batches.js": "b4dc13d0df1808ef1374f44e57dfb45c220f23f92e8b5d98803a2e5fa09905fb",
+      "run.js": "ab9ad1b6dc5bc55f309a2468a579c6df19479837bb36182035fb2244c2a785da",
+      "time.js": "927b186edbdf96ba6769de0e40c1e1c04072b939b7772a782e3cf325d6e4bbbb",
+      "ui.js": "111e056ad1490d7d9c262bdfda123cc97f3f3271b4020def48cfd6b9584b78c7"
+    },
+    "cleanupErrors": [],
+    "retainedFixtures": [
+      {
+        "type": "class",
+        "name": "SEL17948329962060462b8-Main-d7475b",
+        "teacherId": 1098,
+        "state": "ARCHIVED",
+        "id": 132,
+        "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+      }
+    ],
+    "finishedAt": "2026-11-16T12:43:48.435Z",
+    "cleanupDisposition": {
+      "deleted": 13,
+      "retained": 1,
+      "remaining": 0,
+      "allFixturesDeleted": false,
+      "status": "RETAINED_DATA_REQUIRES_FOLLOWUP",
+      "retentionPolicy": "ARCHIVED classes still exist. No automatic purge or database deletion is performed. The environment owner must approve a long-term retention/purge policy."
+    },
+    "status": "FAILED",
+    "counts": {
+      "PASSED": 0,
+      "FAILED": 1,
+      "BLOCKED": 0,
+      "SKIPPED": 0
+    },
+    "executed": 1,
+    "complete": true
+  },
+  "mcqInputObservations": [
+    {
+      "letter": "A",
+      "requested": "apple",
+      "actualAfterChange": ""
+    },
+    {
+      "letter": "B",
+      "requested": "banana",
+      "actualAfterChange": "banana"
+    },
+    {
+      "letter": "C",
+      "requested": "orange",
+      "actualAfterChange": "orange"
+    },
+    {
+      "letter": "D",
+      "requested": "pear",
+      "actualAfterChange": "pear"
+    }
+  ],
+  "sourceNotes": "Catalog blocker annotations were corrected after the14-case run (ASG_009 removed wrong max-length blocker; ASG_008/CLS_003 added correct requirement blockers). ASG_005 was rerun once more after adding input observations. Sources and fingerprints of each run remain separate; no new170-case acceptance run is claimed."
+}

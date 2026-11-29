@@ -1,0 +1,19 @@
+{
+  "skill": "LISTENING",
+  "grade": {
+    "id": 1675,
+    "submissionModuleId": 1675,
+    "method": "TEACHER_MANUAL",
+    "status": "COMPLETED",
+    "aiFeedback": null,
+    "aiTranscript": null,
+    "finalScore": 10,
+    "finalFeedback": "QA normalized 10 of 20 = 5 of 10",
+    "maxScoreSnapshot": 20,
+    "reviewedBy": 6557,
+    "reviewedAt": "2026-11-28T16:26:17.158215Z",
+    "gradedAt": "2026-11-28T16:26:17.158215Z",
+    "aiInstructionSnapshot": null
+  },
+  "text": "Quay lại danh sách bài tập\n/\nSEL179588311375374ff4b-LISTENING-2b754ca6fe\n/\nKết quả & Bài chữa chi tiết\nĐÃ CHẤM ĐIỂM\nLẦN NỘP 1\nSEL179588311375374ff4b-LISTENING-2b754ca6fe\nNộp ngày: 28/11/2026\n•\nKỹ năng: LISTENING\n5.0\n/ 10.0\n(Điểm thô: 10/20)\nLàm lại bài\nKỹ năng:\nListening\nBài làm & Chữa chi tiết\nDanh sách câu hỏi & Đối chiếu đáp án (1 câu)\nTất cả (1)\nCâu đúng (1)\nCâu sai (0)\nCâu 1: SRS question 1: type apple\nĐÚNG\nĐáp án của bạn: apple\nĐáp án chính xác: apple\nNhận xét của giáo viên\nQA normalized 10 of 20 = 5 of 10"
+}

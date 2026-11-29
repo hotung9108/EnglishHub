@@ -1,0 +1,40 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.replay
+#1 transferring dockerfile: 356B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/englishhub-backend:latest
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 DONE 0.0s
+
+#5 [1/2] FROM docker.io/library/englishhub-backend:latest@sha256:a03c79daaa5aedfc037e9da6c81d541ab8fc511ff8c28764529404794906500f
+#5 resolve docker.io/library/englishhub-backend:latest@sha256:a03c79daaa5aedfc037e9da6c81d541ab8fc511ff8c28764529404794906500f 0.0s done
+#5 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 81.59MB 3.3s done
+#4 DONE 3.3s
+
+#6 [2/2] COPY backend/build/libs/backend-0.0.1-SNAPSHOT.jar /app/app.jar
+#6 DONE 0.2s
+
+#7 exporting to image
+#7 exporting layers
+#7 exporting layers 1.9s done
+#7 exporting manifest sha256:9418980c9c34d94ee2c3c3bd3460f14a89e3592f9a822ed645b06d759d0077cf 0.0s done
+#7 exporting config sha256:c4b7dd28f8d394be59e582c8a87cd5a5bdb66108aeebe855e21f23f17cd5ea72 0.0s done
+#7 exporting attestation manifest sha256:e3bcc2bd0deee5263f9d336f3a38084e9d0eccc0b5aab1207b7db110654c01c7 0.0s done
+#7 exporting manifest list sha256:aa92dde04b58d1e56750322983ed9175c09f2a0db62dc43a12e5099e5ecae678 0.0s done
+#7 naming to docker.io/library/englishhub-history:230a50b done
+#7 unpacking to docker.io/library/englishhub-history:230a50b
+#7 unpacking to docker.io/library/englishhub-history:230a50b 0.4s done
+#7 DONE 2.4s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/lgms6jwy4xwcp0pzgoo1kjuyq

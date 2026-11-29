@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.user.infrastructure.persistence.AdminUserDetailRepositoryTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-11-22T10:48:21.093Z" hostname="TUS" time="0.547">
+  <properties/>
+  <testcase name="findById_whenTargetDoesNotExist_returnsEmptyWithoutProfileReads()" classname="com.english_hub.core.modules.user.infrastructure.persistence.AdminUserDetailRepositoryTest" time="0.532"/>
+  <testcase name="[1] id = 12" classname="com.english_hub.core.modules.user.infrastructure.persistence.AdminUserDetailRepositoryTest" time="0.002"/>
+  <testcase name="[2] id = 13" classname="com.english_hub.core.modules.user.infrastructure.persistence.AdminUserDetailRepositoryTest" time="0.002"/>
+  <testcase name="findById_whenReadingUserAndProfile_doesNotWriteFlushOrChangeSourceState()" classname="com.english_hub.core.modules.user.infrastructure.persistence.AdminUserDetailRepositoryTest" time="0.002"/>
+  <testcase name="[1] id = 4" classname="com.english_hub.core.modules.user.infrastructure.persistence.AdminUserDetailRepositoryTest" time="0.001"/>
+  <testcase name="[2] id = 12" classname="com.english_hub.core.modules.user.infrastructure.persistence.AdminUserDetailRepositoryTest" time="0.001"/>
+  <testcase name="findById_whenTeacherExists_loadsOnlyTheTeacherProfile()" classname="com.english_hub.core.modules.user.infrastructure.persistence.AdminUserDetailRepositoryTest" time="0.001"/>
+  <testcase name="findById_whenAdminExists_doesNotReadEitherProfileRepository()" classname="com.english_hub.core.modules.user.infrastructure.persistence.AdminUserDetailRepositoryTest" time="0.001"/>
+  <testcase name="findById_whenDeletedTargetIsFilteredOut_returnsEmptyWithoutProfileReads()" classname="com.english_hub.core.modules.user.infrastructure.persistence.AdminUserDetailRepositoryTest" time="0.001"/>
+  <system-out><![CDATA[2026-11-22T17:48:21.236+07:00  WARN 32652 --- [english_hub_backend_core] [-12:housekeeper] com.zaxxer.hikari.pool.PoolBase          : HikariPool-12 - Failed to validate connection org.postgresql.jdbc.PgConnection@7f4015f6 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-11-22T17:48:21.335+07:00  WARN 32652 --- [english_hub_backend_core] [-13:housekeeper] com.zaxxer.hikari.pool.PoolBase          : HikariPool-13 - Failed to validate connection org.postgresql.jdbc.PgConnection@585c6672 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

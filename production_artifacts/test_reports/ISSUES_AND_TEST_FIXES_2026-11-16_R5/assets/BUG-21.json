@@ -1,0 +1,546 @@
+{
+  "key": "BUG-21",
+  "caseIds": [],
+  "records": [
+    {
+      "id": "unanswered-waited",
+      "caseIds": [
+        "DO_010"
+      ],
+      "startedAt": "2026-11-16T13:24:12.196Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-semantic\\unanswered-waited",
+      "steps": [],
+      "status": "OBSERVED",
+      "actual": {
+        "detail": {
+          "id": 340,
+          "assignmentId": 492,
+          "studentId": 1424,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-16T13:24:24.41434Z",
+          "createdAt": "2026-11-16T13:24:21.066677Z",
+          "modules": [
+            {
+              "id": 373,
+              "moduleId": 521,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "id": 373,
+                "method": "AUTO",
+                "status": "COMPLETED",
+                "finalScore": 2.5,
+                "maxScoreSnapshot": 10,
+                "aiFeedback": null,
+                "finalFeedback": null
+              }
+            }
+          ]
+        },
+        "module": {
+          "id": 373,
+          "moduleId": 521,
+          "skill": "READING",
+          "taskType": "QUIZ",
+          "status": "GRADED",
+          "grading": {
+            "id": 373,
+            "method": "AUTO",
+            "status": "COMPLETED",
+            "finalScore": 2.5,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": null
+          },
+          "questions": [
+            {
+              "id": 229,
+              "content": "SRS question 1: type apple",
+              "questionType": "SHORT_ANSWER",
+              "score": 2.5,
+              "orderIndex": 1,
+              "correctAnswer": {
+                "correctAnswer": "apple"
+              }
+            },
+            {
+              "id": 230,
+              "content": "SRS question 2: type apple",
+              "questionType": "SHORT_ANSWER",
+              "score": 2.5,
+              "orderIndex": 2,
+              "correctAnswer": {
+                "correctAnswer": "apple"
+              }
+            },
+            {
+              "id": 231,
+              "content": "SRS question 3: type apple",
+              "questionType": "SHORT_ANSWER",
+              "score": 2.5,
+              "orderIndex": 3,
+              "correctAnswer": {
+                "correctAnswer": "apple"
+              }
+            },
+            {
+              "id": 232,
+              "content": "SRS question 4: type apple",
+              "questionType": "SHORT_ANSWER",
+              "score": 2.5,
+              "orderIndex": 4,
+              "correctAnswer": {
+                "correctAnswer": "apple"
+              }
+            }
+          ],
+          "answers": [
+            {
+              "id": 315,
+              "questionId": 229,
+              "content": {
+                "text": "apple",
+                "score": 2.5,
+                "isCorrect": true
+              },
+              "docStorageKey": null,
+              "docMimeType": null,
+              "docUploadStatus": null,
+              "audioStorageKey": null,
+              "audioMimeType": null,
+              "audioUploadStatus": null,
+              "audioDownloadUrl": "[REDACTED]",
+              "docDownloadUrl": "[REDACTED]"
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/classes/158/assignments",
+          "request": {
+            "title": "SEL179483540013330fc1c-READING-ff09fde6e1",
+            "description": "Isolated SRS Selenium fixture",
+            "maxSubmissions": 2,
+            "openAt": "2026-11-15T13:24:12.197Z",
+            "closeAt": "2026-11-23T13:24:12.197Z"
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo bài tập thành công.",
+            "id": 492
+          },
+          "durationMs": 228,
+          "at": "2026-11-16T13:24:12.425Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/assignments/492/modules",
+          "request": {
+            "skill": "READING",
+            "taskType": "QUIZ",
+            "orderIndex": 1,
+            "instructions": "SRS READING: describe daily practice in English.",
+            "maxScore": 10
+          },
+          "status": 201,
+          "response": {
+            "message": "Thêm module thành công.",
+            "id": 521
+          },
+          "durationMs": 481,
+          "at": "2026-11-16T13:24:12.908Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/modules/521/questions",
+          "request": {
+            "content": "SRS question 1: type apple",
+            "questionType": "SHORT_ANSWER",
+            "correctAnswer": {
+              "correctAnswer": "apple"
+            },
+            "score": 2.5,
+            "orderIndex": 1
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo câu hỏi thành công.",
+            "id": 229
+          },
+          "durationMs": 528,
+          "at": "2026-11-16T13:24:13.437Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/modules/521/questions",
+          "request": {
+            "content": "SRS question 2: type apple",
+            "questionType": "SHORT_ANSWER",
+            "correctAnswer": {
+              "correctAnswer": "apple"
+            },
+            "score": 2.5,
+            "orderIndex": 2
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo câu hỏi thành công.",
+            "id": 230
+          },
+          "durationMs": 537,
+          "at": "2026-11-16T13:24:13.975Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/modules/521/questions",
+          "request": {
+            "content": "SRS question 3: type apple",
+            "questionType": "SHORT_ANSWER",
+            "correctAnswer": {
+              "correctAnswer": "apple"
+            },
+            "score": 2.5,
+            "orderIndex": 3
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo câu hỏi thành công.",
+            "id": 231
+          },
+          "durationMs": 505,
+          "at": "2026-11-16T13:24:14.480Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/modules/521/questions",
+          "request": {
+            "content": "SRS question 4: type apple",
+            "questionType": "SHORT_ANSWER",
+            "correctAnswer": {
+              "correctAnswer": "apple"
+            },
+            "score": 2.5,
+            "orderIndex": 4
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo câu hỏi thành công.",
+            "id": 232
+          },
+          "durationMs": 568,
+          "at": "2026-11-16T13:24:15.049Z"
+        },
+        {
+          "role": "teacher",
+          "method": "PATCH",
+          "path": "/assignments/492/status",
+          "request": {
+            "status": "PUBLISHED"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đã công bố bài tập."
+          },
+          "durationMs": 231,
+          "at": "2026-11-16T13:24:15.281Z"
+        },
+        {
+          "role": "student",
+          "method": "GET",
+          "path": "/submissions?assignmentId=492&limit=100",
+          "status": 200,
+          "response": {
+            "data": [],
+            "pagination": {
+              "page": 1,
+              "limit": 100,
+              "total": 0
+            }
+          },
+          "durationMs": 228,
+          "at": "2026-11-16T13:24:17.136Z"
+        },
+        {
+          "role": "student",
+          "method": "GET",
+          "path": "/submissions?assignmentId=492&limit=100",
+          "status": 200,
+          "response": {
+            "data": [
+              {
+                "id": 340,
+                "assignmentId": 492,
+                "studentId": 1424,
+                "attemptNumber": 1,
+                "status": "IN_PROGRESS",
+                "submittedAt": null,
+                "modules": [
+                  {
+                    "id": 373,
+                    "moduleId": 521,
+                    "skill": "READING",
+                    "taskType": "QUIZ",
+                    "status": "IN_PROGRESS",
+                    "grading": {
+                      "finalScore": null,
+                      "maxScoreSnapshot": 10,
+                      "status": "PENDING"
+                    }
+                  }
+                ]
+              }
+            ],
+            "pagination": {
+              "page": 1,
+              "limit": 100,
+              "total": 1
+            }
+          },
+          "durationMs": 328,
+          "at": "2026-11-16T13:24:21.451Z"
+        },
+        {
+          "role": "student",
+          "method": "GET",
+          "path": "/submissions/340",
+          "status": 200,
+          "response": {
+            "id": 340,
+            "assignmentId": 492,
+            "studentId": 1424,
+            "attemptNumber": 1,
+            "status": "IN_PROGRESS",
+            "submittedAt": null,
+            "createdAt": "2026-11-16T13:24:21.066677Z",
+            "modules": [
+              {
+                "id": 373,
+                "moduleId": 521,
+                "skill": "READING",
+                "taskType": "QUIZ",
+                "status": "IN_PROGRESS",
+                "grading": {
+                  "id": 373,
+                  "method": "AUTO",
+                  "status": "PENDING",
+                  "finalScore": null,
+                  "maxScoreSnapshot": 10,
+                  "aiFeedback": null,
+                  "finalFeedback": null
+                }
+              }
+            ]
+          },
+          "durationMs": 304,
+          "at": "2026-11-16T13:24:21.977Z"
+        },
+        {
+          "role": "student",
+          "method": "GET",
+          "path": "/submissions/340",
+          "status": 200,
+          "response": {
+            "id": 340,
+            "assignmentId": 492,
+            "studentId": 1424,
+            "attemptNumber": 1,
+            "status": "IN_PROGRESS",
+            "submittedAt": null,
+            "createdAt": "2026-11-16T13:24:21.066677Z",
+            "modules": [
+              {
+                "id": 373,
+                "moduleId": 521,
+                "skill": "READING",
+                "taskType": "QUIZ",
+                "status": "SUBMITTED",
+                "grading": {
+                  "id": 373,
+                  "method": "AUTO",
+                  "status": "PENDING",
+                  "finalScore": null,
+                  "maxScoreSnapshot": 10,
+                  "aiFeedback": null,
+                  "finalFeedback": null
+                }
+              }
+            ]
+          },
+          "durationMs": 354,
+          "at": "2026-11-16T13:24:22.539Z"
+        },
+        {
+          "role": "student",
+          "method": "GET",
+          "path": "/submissions/340",
+          "status": 200,
+          "response": {
+            "id": 340,
+            "assignmentId": 492,
+            "studentId": 1424,
+            "attemptNumber": 1,
+            "status": "SUBMITTED",
+            "submittedAt": "2026-11-16T13:24:24.41434Z",
+            "createdAt": "2026-11-16T13:24:21.066677Z",
+            "modules": [
+              {
+                "id": 373,
+                "moduleId": 521,
+                "skill": "READING",
+                "taskType": "QUIZ",
+                "status": "SUBMITTED",
+                "grading": {
+                  "id": 373,
+                  "method": "AUTO",
+                  "status": "COMPLETED",
+                  "finalScore": 2.5,
+                  "maxScoreSnapshot": 10,
+                  "aiFeedback": null,
+                  "finalFeedback": null
+                }
+              }
+            ]
+          },
+          "durationMs": 461,
+          "at": "2026-11-16T13:24:23.209Z"
+        },
+        {
+          "role": "student",
+          "method": "GET",
+          "path": "/submissions/340",
+          "status": 200,
+          "response": {
+            "id": 340,
+            "assignmentId": 492,
+            "studentId": 1424,
+            "attemptNumber": 1,
+            "status": "SUBMITTED",
+            "submittedAt": "2026-11-16T13:24:24.41434Z",
+            "createdAt": "2026-11-16T13:24:21.066677Z",
+            "modules": [
+              {
+                "id": 373,
+                "moduleId": 521,
+                "skill": "READING",
+                "taskType": "QUIZ",
+                "status": "GRADED",
+                "grading": {
+                  "id": 373,
+                  "method": "AUTO",
+                  "status": "COMPLETED",
+                  "finalScore": 2.5,
+                  "maxScoreSnapshot": 10,
+                  "aiFeedback": null,
+                  "finalFeedback": null
+                }
+              }
+            ]
+          },
+          "durationMs": 403,
+          "at": "2026-11-16T13:24:25.279Z"
+        },
+        {
+          "role": "student",
+          "method": "GET",
+          "path": "/submission-modules/373",
+          "status": 200,
+          "response": {
+            "id": 373,
+            "moduleId": 521,
+            "skill": "READING",
+            "taskType": "QUIZ",
+            "status": "GRADED",
+            "grading": {
+              "id": 373,
+              "method": "AUTO",
+              "status": "COMPLETED",
+              "finalScore": 2.5,
+              "maxScoreSnapshot": 10,
+              "aiFeedback": null,
+              "finalFeedback": null
+            },
+            "questions": [
+              {
+                "id": 229,
+                "content": "SRS question 1: type apple",
+                "questionType": "SHORT_ANSWER",
+                "score": 2.5,
+                "orderIndex": 1,
+                "correctAnswer": {
+                  "correctAnswer": "apple"
+                }
+              },
+              {
+                "id": 230,
+                "content": "SRS question 2: type apple",
+                "questionType": "SHORT_ANSWER",
+                "score": 2.5,
+                "orderIndex": 2,
+                "correctAnswer": {
+                  "correctAnswer": "apple"
+                }
+              },
+              {
+                "id": 231,
+                "content": "SRS question 3: type apple",
+                "questionType": "SHORT_ANSWER",
+                "score": 2.5,
+                "orderIndex": 3,
+                "correctAnswer": {
+                  "correctAnswer": "apple"
+                }
+              },
+              {
+                "id": 232,
+                "content": "SRS question 4: type apple",
+                "questionType": "SHORT_ANSWER",
+                "score": 2.5,
+                "orderIndex": 4,
+                "correctAnswer": {
+                  "correctAnswer": "apple"
+                }
+              }
+            ],
+            "answers": [
+              {
+                "id": 315,
+                "questionId": 229,
+                "content": {
+                  "text": "apple",
+                  "score": 2.5,
+                  "isCorrect": true
+                },
+                "docStorageKey": null,
+                "docMimeType": null,
+                "docUploadStatus": null,
+                "audioStorageKey": null,
+                "audioMimeType": null,
+                "audioUploadStatus": null,
+                "audioDownloadUrl": "[REDACTED]",
+                "docDownloadUrl": "[REDACTED]"
+              }
+            ]
+          },
+          "durationMs": 460,
+          "at": "2026-11-16T13:24:25.740Z"
+        }
+      ],
+      "finishedAt": "2026-11-16T13:24:25.794Z"
+    }
+  ],
+  "sourcePdfSha256": "959de04b0ccdfbe89e946c1909dea8d5bab0ee5e346464dd2ec193de2a98b7ff",
+  "pdfPages": [
+    65
+  ],
+  "approvedClarificationsSha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c"
+}

@@ -1,0 +1,19 @@
+{
+  "skill": "SPEAKING",
+  "grade": {
+    "id": 1679,
+    "submissionModuleId": 1679,
+    "method": "TEACHER_MANUAL",
+    "status": "COMPLETED",
+    "aiFeedback": null,
+    "aiTranscript": null,
+    "finalScore": 10,
+    "finalFeedback": "QA normalized 10 of 20 = 5 of 10",
+    "maxScoreSnapshot": 20,
+    "reviewedBy": 6557,
+    "reviewedAt": "2026-11-28T16:26:37.620012Z",
+    "gradedAt": "2026-11-28T16:26:37.620012Z",
+    "aiInstructionSnapshot": null
+  },
+  "text": "Quay lại danh sách bài tập\n/\nSEL179588311375374ff4b-SPEAKING-f6eec04ad4\n/\nKết quả & Bài chữa chi tiết\nĐÃ CHẤM ĐIỂM\nLẦN NỘP 1\nSEL179588311375374ff4b-SPEAKING-f6eec04ad4\nNộp ngày: 28/11/2026\n•\nKỹ năng: SPEAKING\n5.0\n/ 10.0\n(Điểm thô: 10/20)\nLàm lại bài\nKỹ năng:\nSpeaking\nBài làm & Chữa chi tiết\nBài nói của bạn\nTải bản ghi âm\nTrình duyệt của bạn không hỗ trợ phát âm thanh.\nChưa có điểm sửa lỗi nào được ghi nhận từ AI hoặc giáo viên.\nNhận xét của giáo viên\nQA normalized 10 of 20 = 5 of 10"
+}

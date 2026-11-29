@@ -1,0 +1,8 @@
+{
+  "project": "eh-bug-history-targeted-v3-0b08836",
+  "containers": "STOPPED_RETAINED",
+  "databaseDumpPrivatePath": "D:\\ki7\\prj1-archive\\historical-bug-replay-20261117\\0b08836\\targeted-v3\\database.dump",
+  "dumpSha256": "a098820f2e87f1eccb2090ea959ef62e19673a42df00c813baa906fca0e99ec0",
+  "pgRestoreListVerified": true,
+  "sharedResourcesTouched": false
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.features.user.application.service.AdminUserDetailServiceTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-22T10:50:52.710Z" hostname="TUS" time="1.458">
+  <properties/>
+  <testcase name="getUser_whenTargetIsMissing_returns404()" classname="com.english_hub.core.features.user.application.service.AdminUserDetailServiceTest" time="1.322"/>
+  <testcase name="[1] id = 12" classname="com.english_hub.core.features.user.application.service.AdminUserDetailServiceTest" time="0.062"/>
+  <testcase name="[2] id = 13" classname="com.english_hub.core.features.user.application.service.AdminUserDetailServiceTest" time="0.005"/>
+  <testcase name="[1] id = 0" classname="com.english_hub.core.features.user.application.service.AdminUserDetailServiceTest" time="0.016"/>
+  <testcase name="[2] id = -1" classname="com.english_hub.core.features.user.application.service.AdminUserDetailServiceTest" time="0.003"/>
+  <testcase name="[3] id = -9223372036854775808" classname="com.english_hub.core.features.user.application.service.AdminUserDetailServiceTest" time="0.005"/>
+  <testcase name="[1] status = 401 UNAUTHORIZED" classname="com.english_hub.core.features.user.application.service.AdminUserDetailServiceTest" time="0.021"/>
+  <testcase name="[2] status = 403 FORBIDDEN" classname="com.english_hub.core.features.user.application.service.AdminUserDetailServiceTest" time="0.006"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

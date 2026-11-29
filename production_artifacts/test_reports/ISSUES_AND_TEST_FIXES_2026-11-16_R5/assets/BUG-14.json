@@ -1,0 +1,211 @@
+{
+  "key": "BUG-14",
+  "caseIds": [],
+  "records": [
+    {
+      "id": "publish-expired-direct",
+      "caseIds": [
+        "ASG_017",
+        "ASG_018",
+        "ASG_021"
+      ],
+      "startedAt": "2026-11-16T13:24:25.797Z",
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-semantic\\publish-expired-direct",
+      "steps": [],
+      "status": "OBSERVED",
+      "actual": {
+        "item": {
+          "message": "Tạo bài tập thành công.",
+          "id": 493,
+          "moduleId": 522,
+          "title": "SEL179483540013330fc1c-WRITING-5de3c7ecf0",
+          "skill": "WRITING",
+          "instructions": "SRS WRITING: describe daily practice in English.",
+          "questions": [],
+          "classId": 158,
+          "owner": "teacher",
+          "maxSubmissions": 2
+        },
+        "after": {
+          "id": 493,
+          "title": "SEL179483540013330fc1c-WRITING-5de3c7ecf0",
+          "status": "CLOSED",
+          "maxSubmissions": 2,
+          "modules": [
+            {
+              "id": 522,
+              "skill": "WRITING"
+            }
+          ]
+        },
+        "reopen": {
+          "status": 400,
+          "data": {
+            "error": "Không thể chuyển sang trạng thái này."
+          }
+        }
+      },
+      "events": [
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/classes/158/assignments",
+          "request": {
+            "title": "SEL179483540013330fc1c-WRITING-5de3c7ecf0",
+            "description": "Isolated SRS Selenium fixture",
+            "maxSubmissions": 2,
+            "openAt": "2026-11-15T13:24:25.798Z",
+            "closeAt": "2026-11-16T12:24:25.798Z"
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo bài tập thành công.",
+            "id": 493
+          },
+          "durationMs": 204,
+          "at": "2026-11-16T13:24:26.002Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/assignments/493/modules",
+          "request": {
+            "skill": "WRITING",
+            "taskType": "ESSAY",
+            "orderIndex": 1,
+            "instructions": "SRS WRITING: describe daily practice in English.",
+            "maxScore": 10
+          },
+          "status": 201,
+          "response": {
+            "message": "Thêm module thành công.",
+            "id": 522
+          },
+          "durationMs": 502,
+          "at": "2026-11-16T13:24:26.505Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/assignments/493",
+          "status": 200,
+          "response": {
+            "id": 493,
+            "title": "SEL179483540013330fc1c-WRITING-5de3c7ecf0",
+            "status": "DRAFT",
+            "maxSubmissions": 2,
+            "modules": [
+              {
+                "id": 522,
+                "skill": "WRITING"
+              }
+            ]
+          },
+          "durationMs": 591,
+          "at": "2026-11-16T13:24:31.781Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/assignments/493",
+          "status": 200,
+          "response": {
+            "id": 493,
+            "title": "SEL179483540013330fc1c-WRITING-5de3c7ecf0",
+            "status": "PUBLISHED",
+            "maxSubmissions": 2,
+            "modules": [
+              {
+                "id": 522,
+                "skill": "WRITING"
+              }
+            ]
+          },
+          "durationMs": 217,
+          "at": "2026-11-16T13:24:32.199Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/assignments/493",
+          "status": 200,
+          "response": {
+            "id": 493,
+            "title": "SEL179483540013330fc1c-WRITING-5de3c7ecf0",
+            "status": "PUBLISHED",
+            "maxSubmissions": 2,
+            "modules": [
+              {
+                "id": 522,
+                "skill": "WRITING"
+              }
+            ]
+          },
+          "durationMs": 294,
+          "at": "2026-11-16T13:24:34.750Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/assignments/493",
+          "status": 200,
+          "response": {
+            "id": 493,
+            "title": "SEL179483540013330fc1c-WRITING-5de3c7ecf0",
+            "status": "CLOSED",
+            "maxSubmissions": 2,
+            "modules": [
+              {
+                "id": 522,
+                "skill": "WRITING"
+              }
+            ]
+          },
+          "durationMs": 242,
+          "at": "2026-11-16T13:24:35.204Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/assignments/493",
+          "status": 200,
+          "response": {
+            "id": 493,
+            "title": "SEL179483540013330fc1c-WRITING-5de3c7ecf0",
+            "status": "CLOSED",
+            "maxSubmissions": 2,
+            "modules": [
+              {
+                "id": 522,
+                "skill": "WRITING"
+              }
+            ]
+          },
+          "durationMs": 228,
+          "at": "2026-11-16T13:24:35.483Z"
+        },
+        {
+          "role": "teacher",
+          "method": "PATCH",
+          "path": "/assignments/493/status",
+          "request": {
+            "status": "PUBLISHED"
+          },
+          "status": 400,
+          "response": {
+            "error": "Không thể chuyển sang trạng thái này."
+          },
+          "durationMs": 228,
+          "at": "2026-11-16T13:24:35.713Z"
+        }
+      ],
+      "finishedAt": "2026-11-16T13:24:35.765Z"
+    }
+  ],
+  "sourcePdfSha256": "959de04b0ccdfbe89e946c1909dea8d5bab0ee5e346464dd2ec193de2a98b7ff",
+  "pdfPages": [
+    53,
+    55
+  ],
+  "approvedClarificationsSha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c"
+}

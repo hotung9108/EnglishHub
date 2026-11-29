@@ -1,0 +1,73 @@
+{
+  "id": "USA05_edge_360_class",
+  "parentId": "NFR_008",
+  "title": "Layout class",
+  "requirement": "USA05",
+  "requirementDecisionIds": [
+    "SRS-USA-05"
+  ],
+  "variant": {
+    "browser": "edge",
+    "width": 360,
+    "height": 800,
+    "form": "class",
+    "skipInitialLogin": false
+  },
+  "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+  "startedAt": "2026-11-20T15:37:13.408Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:37:13.409Z",
+      "status": "PASSED",
+      "durationMs": 531
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:37:13.941Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-20T15:37:13.942Z",
+      "status": "PASSED",
+      "durationMs": 1521
+    },
+    {
+      "phase": "Execution",
+      "description": "Bố cục edge 360x800: class, zoom 100%",
+      "at": "2026-11-20T15:37:15.560Z",
+      "status": "PASSED",
+      "durationMs": 3575
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:37:19.248Z",
+      "status": "PASSED",
+      "durationMs": 61
+    }
+  ],
+  "screenshots": [
+    "USA05_edge_360_class/001-step.png",
+    "USA05_edge_360_class/002-class-step3.png",
+    "USA05_edge_360_class/003-step.png",
+    "USA05_edge_360_class/004-final.png"
+  ],
+  "evidence": [
+    "USA05_edge_360_class/actual-viewport.json",
+    "USA05_edge_360_class/desktop-layout.json",
+    "USA05_edge_360_class/browser-network-and-loading.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "PASSED",
+  "durationMs": 5903,
+  "finishedAt": "2026-11-20T15:37:19.310Z"
+}

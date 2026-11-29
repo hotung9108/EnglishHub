@@ -1,0 +1,71 @@
+{
+  "id": "USA05_edge_1920_class-step2",
+  "parentId": "NFR_008",
+  "title": "Edge desktop layout recheck class-step2",
+  "requirement": "USA05",
+  "requirementDecisionIds": [
+    "SRS-USA-05"
+  ],
+  "variant": {
+    "browser": "edge",
+    "width": 1920,
+    "height": 1080,
+    "form": "class-step2"
+  },
+  "startedAt": "2026-11-20T15:39:36.279Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:39:36.279Z",
+      "status": "PASSED",
+      "durationMs": 586
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:39:36.866Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-20T15:39:36.868Z",
+      "status": "PASSED",
+      "durationMs": 1850
+    },
+    {
+      "phase": "Execution",
+      "description": "Bố cục edge 1920x1080: class-step2, zoom 100%",
+      "at": "2026-11-20T15:39:38.803Z",
+      "status": "PASSED",
+      "durationMs": 3093
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:39:42.152Z",
+      "status": "PASSED",
+      "durationMs": 58
+    }
+  ],
+  "screenshots": [
+    "USA05_edge_1920_class-step2/001-step.png",
+    "USA05_edge_1920_class-step2/002-class-step2.png",
+    "USA05_edge_1920_class-step2/003-step.png",
+    "USA05_edge_1920_class-step2/004-final.png"
+  ],
+  "evidence": [
+    "USA05_edge_1920_class-step2/actual-viewport.json",
+    "USA05_edge_1920_class-step2/desktop-layout.json",
+    "USA05_edge_1920_class-step2/browser-network-and-loading.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "PASSED",
+  "durationMs": 5932,
+  "finishedAt": "2026-11-20T15:39:42.211Z"
+}

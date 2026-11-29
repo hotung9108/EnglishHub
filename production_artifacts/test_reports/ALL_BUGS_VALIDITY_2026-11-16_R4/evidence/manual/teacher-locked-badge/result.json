@@ -1,0 +1,72 @@
+{
+  "id": "teacher-locked-badge",
+  "bugs": [
+    "BUG-06"
+  ],
+  "startedAt": "2026-11-16T13:15:43.889Z",
+  "steps": [
+    "Admin khóa giáo viên fixture; xác nhận status LOCKED bằng API.",
+    "Tìm đúng email tại danh sách giáo viên, ghi nhãn trạng thái.",
+    "Mở khóa fixture sau khi kiểm tra."
+  ],
+  "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-manual\\teacher-locked-badge",
+  "status": "REPRODUCED",
+  "url": "https://staging.hotung9108.me/admin/teachers",
+  "actual": {
+    "id": 1172,
+    "api": {
+      "email": "sel17948349003523fbb03-outsider-b1deff4559@example.invalid",
+      "fullName": "Selenium outsider bbdeffeffj",
+      "id": 1172,
+      "role": "TEACHER",
+      "status": "LOCKED"
+    },
+    "text": "Quản Lý Giáo Viên\nThêm giáo viên\nTỔNG ĐỘI NGŨ GIẢNG VIÊN\n19\n17 đang hoạt động\nLỚP ĐANG GIẢNG DẠY\n51\n2.7 lớp/GV\nQUY CHUẨN ĐÀO TẠO\n100%\nĐạt chuẩn đào tạo\nTất cả chuyên môn\nTESOL\nWriting\nSpeaking\nOB\nSelenium outsider bbdeffeffj\nGV-1172\nNghỉ phép\nsel17948349003523fbb03-outsider-b1deff4559@example.invalid\nLớp phụ trách: 1 lớp\nXem chi tiết\nHiển thị 1 - 1 trên tổng số 1 giảng viên\nSố dòng:\n9\n18\n27\n45\n1"
+  },
+  "conclusion": "API LOCKED nhưng danh sách ghi Nghỉ phép/On Leave.",
+  "apiEvents": [
+    {
+      "role": "admin",
+      "method": "PATCH",
+      "path": "/admin/users/1172/status",
+      "request": {
+        "status": "LOCKED"
+      },
+      "status": 200,
+      "response": {
+        "message": "Đã khoá tài khoản."
+      },
+      "durationMs": 399,
+      "at": "2026-11-16T13:15:44.289Z"
+    },
+    {
+      "role": "admin",
+      "method": "GET",
+      "path": "/admin/users/1172",
+      "status": 200,
+      "response": {
+        "email": "sel17948349003523fbb03-outsider-b1deff4559@example.invalid",
+        "fullName": "Selenium outsider bbdeffeffj",
+        "id": 1172,
+        "role": "TEACHER",
+        "status": "LOCKED"
+      },
+      "durationMs": 486,
+      "at": "2026-11-16T13:15:44.775Z"
+    },
+    {
+      "role": "admin",
+      "method": "PATCH",
+      "path": "/admin/users/1172/status",
+      "request": {
+        "status": "ACTIVE"
+      },
+      "status": 200,
+      "response": {
+        "message": "Đã mở khoá tài khoản."
+      },
+      "durationMs": 436,
+      "at": "2026-11-16T13:15:48.747Z"
+    }
+  ]
+}

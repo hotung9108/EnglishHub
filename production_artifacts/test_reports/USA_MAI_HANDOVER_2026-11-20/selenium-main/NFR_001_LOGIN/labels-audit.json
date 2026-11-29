@@ -1,0 +1,20 @@
+{
+  "login": [
+    {
+      "label": "Email",
+      "nativeRequiredFeedback": true,
+      "placeholder": "name@eh.com",
+      "required": true,
+      "type": "email",
+      "visible": true
+    },
+    {
+      "label": "Mật khẩu",
+      "nativeRequiredFeedback": true,
+      "placeholder": "••••••••",
+      "required": true,
+      "type": "password",
+      "visible": true
+    }
+  ]
+}

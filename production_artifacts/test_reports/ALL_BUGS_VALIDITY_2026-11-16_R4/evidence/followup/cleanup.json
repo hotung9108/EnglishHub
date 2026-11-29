@@ -1,0 +1,109 @@
+{
+  "at": "2026-11-16T13:21:56.110Z",
+  "errors": [],
+  "resources": [
+    {
+      "type": "user",
+      "email": "sel179483527565247a9fa-teacher-a6f0b117f9@example.invalid",
+      "fullName": "Selenium teacher agfabbbhfj",
+      "role": "TEACHER",
+      "state": "DELETED",
+      "id": 1382
+    },
+    {
+      "type": "user",
+      "email": "sel179483527565247a9fa-student-f8ec62a472@example.invalid",
+      "fullName": "Selenium student fiecgcaehc",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 1384
+    },
+    {
+      "type": "user",
+      "email": "sel179483527565247a9fa-outsider-c710879c33@example.invalid",
+      "fullName": "Selenium outsider chbaihjcdd",
+      "role": "TEACHER",
+      "state": "DELETED",
+      "id": 1386
+    },
+    {
+      "type": "user",
+      "email": "sel179483527565247a9fa-other-fcf1a083eb@example.invalid",
+      "fullName": "Selenium other fcfbaaideb",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 1388
+    },
+    {
+      "type": "user",
+      "email": "sel179483527565247a9fa-locked-bdf1408258@example.invalid",
+      "fullName": "Selenium locked bdfbeaicfi",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 1390
+    },
+    {
+      "type": "user",
+      "email": "sel179483527565247a9fa-profile-a505be69fa@example.invalid",
+      "fullName": "Selenium profile afafbegjfa",
+      "role": "ADMIN",
+      "state": "DELETED",
+      "id": 1392
+    },
+    {
+      "type": "user",
+      "email": "sel179483527565247a9fa-empty-0c4367fbe7@example.invalid",
+      "fullName": "Selenium empty acedghfbeh",
+      "role": "STUDENT",
+      "state": "DELETED",
+      "id": 1394
+    },
+    {
+      "type": "class",
+      "name": "SEL179483527565247a9fa-Main-05adbb",
+      "teacherId": 1382,
+      "state": "DELETED",
+      "id": 156
+    },
+    {
+      "type": "class",
+      "name": "SEL179483527565247a9fa-Foreign-c2b514",
+      "teacherId": 1386,
+      "state": "DELETED",
+      "id": 157
+    },
+    {
+      "type": "member",
+      "id": 483,
+      "classId": 156,
+      "studentId": 1384,
+      "state": "DELETED"
+    },
+    {
+      "type": "member",
+      "id": 485,
+      "classId": 156,
+      "studentId": 1388,
+      "state": "DELETED"
+    },
+    {
+      "type": "member",
+      "id": 486,
+      "classId": 157,
+      "studentId": 1388,
+      "state": "DELETED"
+    },
+    {
+      "type": "user",
+      "email": "sel179483527565247a9fa-uiadmin-ff5919ed95@example.invalid",
+      "fullName": "Selenium UiAdmin fffjbjedjf",
+      "role": "ADMIN",
+      "state": "DELETED",
+      "id": 1398
+    }
+  ],
+  "deletedCount": 13,
+  "retainedCount": 0,
+  "allFixturesDeleted": true,
+  "retentionPolicy": "ARCHIVED is retained data, not deleted. No approved automatic purge policy; environment owner follow-up required."
+}

@@ -1,0 +1,70 @@
+{
+  "id": "USA05_edge_390_grading",
+  "parentId": "NFR_008",
+  "title": "Layout grading",
+  "requirement": "USA05",
+  "requirementDecisionIds": [
+    "SRS-USA-05"
+  ],
+  "variant": {
+    "browser": "edge",
+    "width": 390,
+    "height": 844,
+    "form": "grading",
+    "skipInitialLogin": false
+  },
+  "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+  "startedAt": "2026-11-20T15:36:24.779Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:36:24.779Z",
+      "status": "PASSED",
+      "durationMs": 647
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:36:25.428Z",
+      "status": "PASSED",
+      "durationMs": 3987
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-20T15:36:29.416Z",
+      "status": "FAILED",
+      "error": "TimeoutError: Missing visible control #login-email\nWait timed out after 10005ms",
+      "stack": "TimeoutError: Missing visible control #login-email\nWait timed out after 10005ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)",
+      "durationMs": 10888
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:36:40.635Z",
+      "status": "PASSED",
+      "durationMs": 74
+    }
+  ],
+  "screenshots": [
+    "USA05_edge_390_grading/001-failure.png",
+    "USA05_edge_390_grading/002-final.png"
+  ],
+  "evidence": [
+    "USA05_edge_390_grading/browser-network-and-loading.json",
+    "USA05_edge_390_grading/api-responses.json"
+  ],
+  "actualData": {
+    "assignmentId": 1283,
+    "title": "SEL17951886778592c04d7-WRITING-4221769b46",
+    "submissionId": 906,
+    "skill": "WRITING",
+    "maxScore": 10
+  },
+  "status": "FAILED",
+  "reason": "TimeoutError: Missing visible control #login-email\nWait timed out after 10005ms",
+  "failureType": "UI_WAIT_MISMATCH",
+  "durationMs": 15931,
+  "finishedAt": "2026-11-20T15:36:40.710Z"
+}

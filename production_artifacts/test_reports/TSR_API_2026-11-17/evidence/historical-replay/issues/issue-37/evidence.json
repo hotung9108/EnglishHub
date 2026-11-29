@@ -1,0 +1,422 @@
+{
+  "issue": 37,
+  "sourceUrl": "https://github.com/hotung9108/EnglishHub/issues/37",
+  "originalCreatedAt": "2026-09-21T15:31:30Z",
+  "replayedOn": "2026-11-17",
+  "status": "NOT_REPRODUCED",
+  "note": "Đã thử hai commit ứng viên, đổi mật khẩu trả 200. Chưa tái hiện lỗi 500 cũ.",
+  "runs": [
+    {
+      "issue": 37,
+      "caseId": "672",
+      "label": "Change password with valid current password",
+      "eventIndex": 7,
+      "expectedSatisfied": true,
+      "replayStatus": "EXPECTATION_PASSED",
+      "actualHttpStatus": 200,
+      "artifact": "cfc8d3f/issue-reproductions.json",
+      "commit": "cfc8d3f0d27bbb8c863b20d854cbfb2143a1a501",
+      "event": {
+        "at": "2026-11-17T08:05:37.006661+00:00",
+        "method": "PATCH",
+        "path": "/users/me/password",
+        "role": "teacher",
+        "request": {
+          "currentPassword": "[REDACTED]",
+          "newPassword": "[REDACTED]"
+        },
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "[REDACTED]"
+        },
+        "status": 200,
+        "response": {
+          "message": "Đổi mật khẩu thành công."
+        },
+        "elapsedMs": 187
+      },
+      "setupEvents": [
+        {
+          "at": "2026-11-17T08:05:35.952690+00:00",
+          "method": "POST",
+          "path": "/auth/login",
+          "role": null,
+          "request": {
+            "email": "admin-cfc8d3f@example.invalid",
+            "password": "[REDACTED]"
+          },
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đăng nhập thành công.",
+            "accessToken": "[REDACTED]",
+            "refreshToken": "[REDACTED]",
+            "user": {
+              "id": 1,
+              "fullName": "Replay admin",
+              "email": "admin-cfc8d3f@example.invalid",
+              "role": "ADMIN"
+            }
+          },
+          "elapsedMs": 141
+        },
+        {
+          "at": "2026-11-17T08:05:36.020053+00:00",
+          "method": "POST",
+          "path": "/auth/login",
+          "role": null,
+          "request": {
+            "email": "teacher-cfc8d3f@example.invalid",
+            "password": "[REDACTED]"
+          },
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đăng nhập thành công.",
+            "accessToken": "[REDACTED]",
+            "refreshToken": "[REDACTED]",
+            "user": {
+              "id": 2,
+              "fullName": "Replay teacher",
+              "email": "teacher-cfc8d3f@example.invalid",
+              "role": "TEACHER"
+            }
+          },
+          "elapsedMs": 62
+        },
+        {
+          "at": "2026-11-17T08:05:36.087199+00:00",
+          "method": "POST",
+          "path": "/auth/login",
+          "role": null,
+          "request": {
+            "email": "otherteacher-cfc8d3f@example.invalid",
+            "password": "[REDACTED]"
+          },
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đăng nhập thành công.",
+            "accessToken": "[REDACTED]",
+            "refreshToken": "[REDACTED]",
+            "user": {
+              "id": 3,
+              "fullName": "Replay otherTeacher",
+              "email": "otherteacher-cfc8d3f@example.invalid",
+              "role": "TEACHER"
+            }
+          },
+          "elapsedMs": 78
+        },
+        {
+          "at": "2026-11-17T08:05:36.156554+00:00",
+          "method": "POST",
+          "path": "/auth/login",
+          "role": null,
+          "request": {
+            "email": "member-cfc8d3f@example.invalid",
+            "password": "[REDACTED]"
+          },
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đăng nhập thành công.",
+            "accessToken": "[REDACTED]",
+            "refreshToken": "[REDACTED]",
+            "user": {
+              "id": 4,
+              "fullName": "Replay member",
+              "email": "member-cfc8d3f@example.invalid",
+              "role": "STUDENT"
+            }
+          },
+          "elapsedMs": 63
+        },
+        {
+          "at": "2026-11-17T08:05:36.236901+00:00",
+          "method": "POST",
+          "path": "/auth/login",
+          "role": null,
+          "request": {
+            "email": "nonmember-cfc8d3f@example.invalid",
+            "password": "[REDACTED]"
+          },
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đăng nhập thành công.",
+            "accessToken": "[REDACTED]",
+            "refreshToken": "[REDACTED]",
+            "user": {
+              "id": 5,
+              "fullName": "Replay nonMember",
+              "email": "nonmember-cfc8d3f@example.invalid",
+              "role": "STUDENT"
+            }
+          },
+          "elapsedMs": 78
+        },
+        {
+          "at": "2026-11-17T08:05:36.306040+00:00",
+          "method": "POST",
+          "path": "/auth/login",
+          "role": null,
+          "request": {
+            "email": "available-cfc8d3f@example.invalid",
+            "password": "[REDACTED]"
+          },
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đăng nhập thành công.",
+            "accessToken": "[REDACTED]",
+            "refreshToken": "[REDACTED]",
+            "user": {
+              "id": 6,
+              "fullName": "Replay available",
+              "email": "available-cfc8d3f@example.invalid",
+              "role": "STUDENT"
+            }
+          },
+          "elapsedMs": 78
+        },
+        {
+          "at": "2026-11-17T08:05:36.831572+00:00",
+          "method": "PUT",
+          "path": "/users/me",
+          "role": "teacher",
+          "request": {
+            "fullName": "Replay Updated Teacher"
+          },
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "[REDACTED]"
+          },
+          "status": 200,
+          "response": {
+            "message": "Cập nhật thông tin thành công."
+          },
+          "elapsedMs": 516
+        }
+      ]
+    },
+    {
+      "issue": 37,
+      "caseId": "672",
+      "label": "Valid own password change expected200, historical500",
+      "eventIndex": 7,
+      "expectedSatisfied": true,
+      "replayStatus": "EXPECTATION_PASSED",
+      "actualHttpStatus": 200,
+      "artifact": "b3ad99a/targeted-v3/issue-reproductions.json",
+      "commit": "b3ad99a556be97f2f4c0760c42a1399dd1a179a9",
+      "event": {
+        "at": "2026-11-17T08:13:09.971743+00:00",
+        "method": "PATCH",
+        "path": "/users/me/password",
+        "role": "teacher",
+        "request": {
+          "currentPassword": "[REDACTED]",
+          "newPassword": "[REDACTED]"
+        },
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "[REDACTED]"
+        },
+        "status": 200,
+        "response": {
+          "message": "Đổi mật khẩu thành công."
+        },
+        "elapsedMs": 156
+      },
+      "setupEvents": [
+        {
+          "at": "2026-11-17T08:13:09.346860+00:00",
+          "method": "POST",
+          "path": "/auth/login",
+          "role": null,
+          "request": {
+            "email": "admin-b3ad99a@example.invalid",
+            "password": "[REDACTED]"
+          },
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đăng nhập thành công.",
+            "accessToken": "[REDACTED]",
+            "refreshToken": "[REDACTED]",
+            "user": {
+              "id": 1,
+              "fullName": "Replay admin",
+              "email": "admin-b3ad99a@example.invalid",
+              "role": "ADMIN"
+            }
+          },
+          "elapsedMs": 312
+        },
+        {
+          "at": "2026-11-17T08:13:09.428972+00:00",
+          "method": "POST",
+          "path": "/auth/login",
+          "role": null,
+          "request": {
+            "email": "teacher-b3ad99a@example.invalid",
+            "password": "[REDACTED]"
+          },
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đăng nhập thành công.",
+            "accessToken": "[REDACTED]",
+            "refreshToken": "[REDACTED]",
+            "user": {
+              "id": 2,
+              "fullName": "Replay teacher",
+              "email": "teacher-b3ad99a@example.invalid",
+              "role": "TEACHER"
+            }
+          },
+          "elapsedMs": 94
+        },
+        {
+          "at": "2026-11-17T08:13:09.499908+00:00",
+          "method": "POST",
+          "path": "/auth/login",
+          "role": null,
+          "request": {
+            "email": "otherteacher-b3ad99a@example.invalid",
+            "password": "[REDACTED]"
+          },
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đăng nhập thành công.",
+            "accessToken": "[REDACTED]",
+            "refreshToken": "[REDACTED]",
+            "user": {
+              "id": 3,
+              "fullName": "Replay otherTeacher",
+              "email": "otherteacher-b3ad99a@example.invalid",
+              "role": "TEACHER"
+            }
+          },
+          "elapsedMs": 63
+        },
+        {
+          "at": "2026-11-17T08:13:09.574671+00:00",
+          "method": "POST",
+          "path": "/auth/login",
+          "role": null,
+          "request": {
+            "email": "member-b3ad99a@example.invalid",
+            "password": "[REDACTED]"
+          },
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đăng nhập thành công.",
+            "accessToken": "[REDACTED]",
+            "refreshToken": "[REDACTED]",
+            "user": {
+              "id": 4,
+              "fullName": "Replay member",
+              "email": "member-b3ad99a@example.invalid",
+              "role": "STUDENT"
+            }
+          },
+          "elapsedMs": 78
+        },
+        {
+          "at": "2026-11-17T08:13:09.666442+00:00",
+          "method": "POST",
+          "path": "/auth/login",
+          "role": null,
+          "request": {
+            "email": "nonmember-b3ad99a@example.invalid",
+            "password": "[REDACTED]"
+          },
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đăng nhập thành công.",
+            "accessToken": "[REDACTED]",
+            "refreshToken": "[REDACTED]",
+            "user": {
+              "id": 5,
+              "fullName": "Replay nonMember",
+              "email": "nonmember-b3ad99a@example.invalid",
+              "role": "STUDENT"
+            }
+          },
+          "elapsedMs": 94
+        },
+        {
+          "at": "2026-11-17T08:13:09.747766+00:00",
+          "method": "POST",
+          "path": "/auth/login",
+          "role": null,
+          "request": {
+            "email": "available-b3ad99a@example.invalid",
+            "password": "[REDACTED]"
+          },
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đăng nhập thành công.",
+            "accessToken": "[REDACTED]",
+            "refreshToken": "[REDACTED]",
+            "user": {
+              "id": 6,
+              "fullName": "Replay available",
+              "email": "available-b3ad99a@example.invalid",
+              "role": "STUDENT"
+            }
+          },
+          "elapsedMs": 78
+        },
+        {
+          "at": "2026-11-17T08:13:09.817919+00:00",
+          "method": "PUT",
+          "path": "/users/me",
+          "role": "teacher",
+          "request": {
+            "fullName": "Replay Updated Teacher"
+          },
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "[REDACTED]"
+          },
+          "status": 200,
+          "response": {
+            "message": "Cập nhật thông tin thành công."
+          },
+          "elapsedMs": 62
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "scope": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium",
+  "excludedDirectories": [
+    ".cache",
+    ".git",
+    ".venv",
+    "__pycache__",
+    "node_modules",
+    "venv"
+  ],
+  "directoryStats": {
+    "(root)": {
+      "files": 20,
+      "bytes": 216459
+    },
+    "admin": {
+      "files": 1428,
+      "bytes": 54840684
+    },
+    "batch1": {
+      "files": 456,
+      "bytes": 57656050
+    },
+    "batch2": {
+      "files": 2,
+      "bytes": 38897
+    },
+    "batch3": {
+      "files": 2,
+      "bytes": 38714
+    },
+    "batch4": {
+      "files": 2,
+      "bytes": 38171
+    },
+    "batch5": {
+      "files": 2,
+      "bytes": 25046
+    },
+    "common": {
+      "files": 1,
+      "bytes": 4701
+    },
+    "config": {
+      "files": 1,
+      "bytes": 2007
+    },
+    "fixtures": {
+      "files": 7,
+      "bytes": 32668
+    },
+    "legacy": {
+      "files": 16,
+      "bytes": 10766
+    },
+    "pages": {
+      "files": 9,
+      "bytes": 79863
+    },
+    "postman": {
+      "files": 3,
+      "bytes": 5689
+    },
+    "remake": {
+      "files": 30,
+      "bytes": 425675
+    },
+    "reports": {
+      "files": 48104,
+      "bytes": 5859256879
+    },
+    "student": {
+      "files": 2,
+      "bytes": 1366
+    },
+    "support": {
+      "files": 25,
+      "bytes": 103945
+    },
+    "teacher": {
+      "files": 4,
+      "bytes": 2575
+    },
+    "tests": {
+      "files": 26,
+      "bytes": 208500
+    },
+    "tmp": {
+      "files": 39,
+      "bytes": 372270
+    },
+    "tools": {
+      "files": 38,
+      "bytes": 292545
+    },
+    "utils": {
+      "files": 3,
+      "bytes": 11298
+    }
+  },
+  "packageScriptCount": 31,
+  "missingLauncherTargets": [],
+  "exactCodeDuplicates": [
+    {
+      "sha256": "2064db8db7c927fe5780591382e1ea9b7aa8973b17573ff7bbb06fada1e4f846",
+      "paths": [
+        "support/admin/network.js",
+        "support/student/network.js"
+      ]
+    }
+  ],
+  "rootFiles": [
+    ".env",
+    ".env.example",
+    ".gitignore",
+    "QA29-README.md",
+    "QA29-TEST-CASES.md",
+    "QA30-README.md",
+    "QA30-TEST-CASES.md",
+    "QA30-UI-MAP.md",
+    "QA31-README.md",
+    "QA31-TEST-CASES.md",
+    "README.md",
+    "build-master-dashboard.mjs",
+    "package-lock.json",
+    "package.json",
+    "run-admin.js",
+    "run-all-batches.js",
+    "run-pilot.js",
+    "run-student.js",
+    "run-teacher.js",
+    "run.js"
+  ],
+  "workspaceRootFiles": [
+    "EnglishHub_113_Test_Audit.md",
+    "EnglishHub_113_Test_Execution_Report.md",
+    "EnglishHub_113_Test_Fix_Report.md",
+    "EnglishHub_113_Test_Matrix.csv",
+    "EnglishHub_113_Test_Remaining_Issues.md",
+    "EnglishHub_Selenium_Automation_Suite_113_Cases.zip",
+    "EnglishHub_Selenium_Automation_Suite_113_Cases_Lean.zip",
+    "EnglishHub_Selenium_Suite_Clean.zip",
+    "KE_HOACH_MANUAL_TEST_ENGLISHHUB.csv",
+    "KE_HOACH_MANUAL_TEST_ENGLISHHUB.xlsx",
+    "KE_HOACH_MANUAL_TEST_ENGLISHHUB_STAGING.xlsx",
+    "README.md",
+    "all_card_checklists.json",
+    "execute_retest_actions.js",
+    "manual_ui_qase_cases.json",
+    "pr_analysis.json",
+    "record_qase_results.js",
+    "staging_api_full_retest_report.json",
+    "staging_api_retest_results.json",
+    "staging_ui_full_retest_report.json",
+    "testing_cards_full.json",
+    "testing_cards_summary.txt",
+    "trello_testing_cards_analyzed.json",
+    "trello_testing_cards_raw.json"
+  ],
+  "gitBoundary": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub",
+  "missingNavigationDocument": true,
+  "notes": [
+    "Inventory does not read credentials or execute launchers.",
+    "Counts exclude installed dependencies, Git metadata and cache directories.",
+    "Duplicate content does not establish that any copy can be deleted."
+  ]
+}

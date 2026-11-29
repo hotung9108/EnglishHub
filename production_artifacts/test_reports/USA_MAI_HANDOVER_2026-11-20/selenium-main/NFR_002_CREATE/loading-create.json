@@ -1,0 +1,29 @@
+[
+  {
+    "at": "2026-11-20T15:20:54.187Z",
+    "buttons": [
+      {
+        "disabled": true,
+        "spinner": false,
+        "text": "Đang xác thực..."
+      }
+    ],
+    "route": "/login"
+  },
+  {
+    "at": "2026-11-20T15:20:57.300Z",
+    "buttons": [
+      {
+        "disabled": true,
+        "spinner": true,
+        "text": "Đang lưu..."
+      },
+      {
+        "disabled": true,
+        "spinner": true,
+        "text": "Đang giao bài..."
+      }
+    ],
+    "route": "/teacher/assignments/create"
+  }
+]

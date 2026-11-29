@@ -1,0 +1,10 @@
+// Test-only override: preserve source annotations and the original full-suite report.
+// https://docs.junit.org/6.1.0-RC1/extensions/conditional-test-execution.html
+allprojects {
+    layout.buildDirectory = file('build-handover-20261122')
+    tasks.withType(Test).configureEach {
+        systemProperty 'junit.jupiter.conditions.deactivate', 'org.junit.*DisabledCondition'
+        reports.junitXml.outputLocation = file('../production_artifacts/test_reports/HANDOVER_RETEST_2026-11-22/backend-storage-results')
+        reports.html.outputLocation = file('../production_artifacts/test_reports/HANDOVER_RETEST_2026-11-22/backend-storage-html')
+    }
+}

@@ -1,0 +1,18 @@
+{
+  "code": "EAM",
+  "newRunCreated": false,
+  "error": "Plan restriction: You have reached a limit of active runs. Complete/Abort your active test runs or upgrade to a paid plan.",
+  "existingActiveRuns": [
+    {
+      "id": 27,
+      "title": "Manual UI Testing Run",
+      "untested": 8
+    },
+    {
+      "id": 29,
+      "title": "QA-30 UI coverage revalidation",
+      "untested": 4
+    }
+  ],
+  "action": "Awaiting user choice; no old run has been completed or aborted. Selenium continues locally."
+}

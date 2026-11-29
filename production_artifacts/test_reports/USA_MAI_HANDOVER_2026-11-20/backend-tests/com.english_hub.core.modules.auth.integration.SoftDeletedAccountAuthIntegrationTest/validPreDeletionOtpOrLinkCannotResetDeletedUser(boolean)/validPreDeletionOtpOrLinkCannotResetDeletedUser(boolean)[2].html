@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - validPreDeletionOtpOrLinkCannotResetDeletedUser(boolean)[2]</title>
+<link href="../../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<div class="breadcrumbs">
+<a class="breadcrumb" href="../../index.html">all</a> &gt; 
+<a class="breadcrumb" href="../index.html">com.english_hub.core.modules.auth.integration.SoftDeletedAccountAuthIntegrationTest</a> &gt; 
+<a class="breadcrumb" href="index.html">validPreDeletionOtpOrLinkCannotResetDeletedUser(boolean)</a> &gt; 
+<span class="breadcrumb">validPreDeletionOtpOrLinkCannotResetDeletedUser(boolean)[2]</span>
+</div>
+<div class="tab-container">
+<ul class="tabLinks">
+<li>
+<a class="successGroup" href="#">Gradle Test Run :test</a>
+</li>
+</ul>
+<div class="tab">
+<h2>Gradle Test Run :test</h2>
+<h1>[2] useOtp = false</h1>
+<div class="tab-container">
+<ul class="tabLinks">
+<li>
+<a class="" href="#">summary</a>
+</li>
+<li>
+<a class="" href="#">standard output</a>
+</li>
+</ul>
+<div class="tab">
+<h2>summary</h2>
+<div>
+<div class="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox">
+<div class="counter">1</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox">
+<div class="counter">0</div>
+<p>skipped</p>
+</div>
+</td>
+<td>
+<div class="infoBox duration">
+<div class="counter">0.271s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+</div>
+<div class="tab">
+<h2>standard output</h2>
+<span class="code">
+<pre id="root-0-test-stdout-validPreDeletionOtpOrLinkCannotResetDeletedUser(boolean)[2]">2026-11-20T22:23:58.827+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:23:58.830+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        refresh_tokens
+        (created_at, expires_at, ip_address, revoked_at, token_hash, user_agent, user_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        refresh_tokens
+        (created_at, expires_at, ip_address, revoked_at, token_hash, user_agent, user_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:23:58.903+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:23:58.907+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        refresh_tokens
+        (created_at, expires_at, ip_address, revoked_at, token_hash, user_agent, user_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        refresh_tokens
+        (created_at, expires_at, ip_address, revoked_at, token_hash, user_agent, user_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-11-20T22:23:58.911+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    select
+        rtje1_0.id,
+        rtje1_0.created_at,
+        rtje1_0.expires_at,
+        rtje1_0.ip_address,
+        rtje1_0.revoked_at,
+        rtje1_0.token_hash,
+        rtje1_0.user_agent,
+        rtje1_0.user_id 
+    from
+        refresh_tokens rtje1_0
+Hibernate: 
+    select
+        rtje1_0.id,
+        rtje1_0.created_at,
+        rtje1_0.expires_at,
+        rtje1_0.ip_address,
+        rtje1_0.revoked_at,
+        rtje1_0.token_hash,
+        rtje1_0.user_agent,
+        rtje1_0.user_id 
+    from
+        refresh_tokens rtje1_0
+2026-11-20T22:23:58.916+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.is_deleted,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.is_deleted,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-11-20T22:23:58.919+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    update
+        users 
+    set
+        avatar_url=?,
+        is_deleted=?,
+        email=?,
+        full_name=?,
+        password_hash=?,
+        phone=?,
+        role=?,
+        status=?,
+        updated_at=? 
+    where
+        id=?
+Hibernate: 
+    update
+        users 
+    set
+        avatar_url=?,
+        is_deleted=?,
+        email=?,
+        full_name=?,
+        password_hash=?,
+        phone=?,
+        role=?,
+        status=?,
+        updated_at=? 
+    where
+        id=?
+2026-11-20T22:23:58.923+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    select
+        rtje1_0.id,
+        rtje1_0.created_at,
+        rtje1_0.expires_at,
+        rtje1_0.ip_address,
+        rtje1_0.revoked_at,
+        rtje1_0.token_hash,
+        rtje1_0.user_agent,
+        rtje1_0.user_id 
+    from
+        refresh_tokens rtje1_0
+Hibernate: 
+    select
+        rtje1_0.id,
+        rtje1_0.created_at,
+        rtje1_0.expires_at,
+        rtje1_0.ip_address,
+        rtje1_0.revoked_at,
+        rtje1_0.token_hash,
+        rtje1_0.user_agent,
+        rtje1_0.user_id 
+    from
+        refresh_tokens rtje1_0
+2026-11-20T22:23:58.927+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.auth.presentation.rest.AuthController#resetPassword(ResetPasswordRequest)
+2026-11-20T22:23:58.928+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] m.m.a.RequestResponseBodyMethodProcessor : Read &quot;application/json;charset=UTF-8&quot; to [ResetPasswordRequest[email=ngo.thi.phuong+be64-2171ba8a-872d-46a9-a359-5b945812b250@gmail.com, otp=n (truncated)...]
+2026-11-20T22:23:58.929+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    select
+        auje1_0.id,
+        auje1_0.created_at,
+        auje1_0.is_deleted,
+        auje1_0.email,
+        auje1_0.full_name,
+        auje1_0.password_hash,
+        auje1_0.role,
+        auje1_0.status,
+        auje1_0.updated_at 
+    from
+        users auje1_0 
+    where
+        auje1_0.email=? 
+        and auje1_0.is_deleted=false
+Hibernate: 
+    select
+        auje1_0.id,
+        auje1_0.created_at,
+        auje1_0.is_deleted,
+        auje1_0.email,
+        auje1_0.full_name,
+        auje1_0.password_hash,
+        auje1_0.role,
+        auje1_0.status,
+        auje1_0.updated_at 
+    from
+        users auje1_0 
+    where
+        auje1_0.email=? 
+        and auje1_0.is_deleted=false
+2026-11-20T22:23:58.932+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.english_hub.core.common.GlobalExceptionHandler#handleApiException(ApiException)
+2026-11-20T22:23:58.932+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-20T22:23:58.932+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [ApiError[error=Tài khoản không tồn tại.]]
+2026-11-20T22:23:58.932+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.english_hub.core.common.ApiException: Tài khoản không tồn tại.]
+2026-11-20T22:23:58.933+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.auth.presentation.rest.AuthController#resetPassword(ResetPasswordRequest)
+2026-11-20T22:23:58.934+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] m.m.a.RequestResponseBodyMethodProcessor : Read &quot;application/json;charset=UTF-8&quot; to [ResetPasswordRequest[email=absent-0de9d847-104a-45fd-8341-2495c302a93b@example.invalid, otp=null, to (truncated)...]
+2026-11-20T22:23:58.935+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    select
+        auje1_0.id,
+        auje1_0.created_at,
+        auje1_0.is_deleted,
+        auje1_0.email,
+        auje1_0.full_name,
+        auje1_0.password_hash,
+        auje1_0.role,
+        auje1_0.status,
+        auje1_0.updated_at 
+    from
+        users auje1_0 
+    where
+        auje1_0.email=? 
+        and auje1_0.is_deleted=false
+Hibernate: 
+    select
+        auje1_0.id,
+        auje1_0.created_at,
+        auje1_0.is_deleted,
+        auje1_0.email,
+        auje1_0.full_name,
+        auje1_0.password_hash,
+        auje1_0.role,
+        auje1_0.status,
+        auje1_0.updated_at 
+    from
+        users auje1_0 
+    where
+        auje1_0.email=? 
+        and auje1_0.is_deleted=false
+2026-11-20T22:23:58.938+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.english_hub.core.common.GlobalExceptionHandler#handleApiException(ApiException)
+2026-11-20T22:23:58.938+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-20T22:23:58.938+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [ApiError[error=Tài khoản không tồn tại.]]
+2026-11-20T22:23:58.938+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.english_hub.core.common.ApiException: Tài khoản không tồn tại.]
+2026-11-20T22:23:58.939+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.is_deleted,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.is_deleted,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-11-20T22:23:59.016+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    select
+        rtje1_0.id,
+        rtje1_0.created_at,
+        rtje1_0.expires_at,
+        rtje1_0.ip_address,
+        rtje1_0.revoked_at,
+        rtje1_0.token_hash,
+        rtje1_0.user_agent,
+        rtje1_0.user_id 
+    from
+        refresh_tokens rtje1_0
+Hibernate: 
+    select
+        rtje1_0.id,
+        rtje1_0.created_at,
+        rtje1_0.expires_at,
+        rtje1_0.ip_address,
+        rtje1_0.revoked_at,
+        rtje1_0.token_hash,
+        rtje1_0.user_agent,
+        rtje1_0.user_id 
+    from
+        refresh_tokens rtje1_0
+2026-11-20T22:23:59.021+07:00 DEBUG 30016 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    select
+        rtje1_0.id,
+        rtje1_0.created_at,
+        rtje1_0.expires_at,
+        rtje1_0.ip_address,
+        rtje1_0.revoked_at,
+        rtje1_0.token_hash,
+        rtje1_0.user_agent,
+        rtje1_0.user_id 
+    from
+        refresh_tokens rtje1_0
+Hibernate: 
+    select
+        rtje1_0.id,
+        rtje1_0.created_at,
+        rtje1_0.expires_at,
+        rtje1_0.ip_address,
+        rtje1_0.revoked_at,
+        rtje1_0.token_hash,
+        rtje1_0.user_agent,
+        rtje1_0.user_id 
+    from
+        refresh_tokens rtje1_0
+</pre>
+<button class="clipboard-copy-btn" aria-label="Copy to clipboard" data-copy-element-id="root-0-test-stdout-validPreDeletionOtpOrLinkCannotResetDeletedUser(boolean)[2]">Copy</button>
+</span>
+</div>
+</div>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="https://www.gradle.org">Gradle 9.7.1</a> at 22:32:18, 20 thg 11, 2026</p>
+</div>
+</div>
+</body>
+</html>

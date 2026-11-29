@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" tests="81" skipped="0" failures="0" errors="0" timestamp="2026-11-22T10:41:16.752Z" hostname="TUS" time="0.528">
+  <properties/>
+  <testcase name="emptyPageDoesNotLoadSkills()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.19"/>
+  <testcase name="[1] status = null" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.007"/>
+  <testcase name="[2] status = &quot;&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="[3] status = &quot; &quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="[4] status = &quot;   &quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="rejectsInvalidAssignmentWindowAndSubmissionLimit()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.006"/>
+  <testcase name="teacherCanPublishThenCloseAssignment()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.007"/>
+  <testcase name="teacherCanUpdateAssignmentOwnedByTheirClass()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.026"/>
+  <testcase name="teacherCannotCreateAssignmentForUnassignedClass()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="teacherCanFilterDraftAssignments()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="teacherCanUpdateMaxSubmissionsAndReturnsSavedValue()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="[1] status = PUBLISHED" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="[2] status = CLOSED" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.004"/>
+  <testcase name="adminGetsNotFoundForAnAbsentClass()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="listAssignmentsPreservesPageMetadata()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="listAssignmentsLoadsSkillsInOneBatchForCurrentPage()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="studentCannotCreateAssignment()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="studentCannotReadDraftAssignmentDetail()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.004"/>
+  <testcase name="teacherCannotUpdateAssignmentOwnedByAnotherTeacher()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="assignmentWithoutModulesHasEmptySkills()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="[1] classExists = &quot;true&quot;, status = &quot;DRAFT&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.01"/>
+  <testcase name="[2] classExists = &quot;true&quot;, status = &quot;OPEN&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="[3] classExists = &quot;false&quot;, status = &quot;DRAFT&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="[4] classExists = &quot;false&quot;, status = &quot;OPEN&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="adminCannotReadAssignmentDetail()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="teacherSoftDeletesAssignmentOwnedByTheirClass()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="[1] scenario = &quot;MISSING&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="[2] scenario = &quot;DELETED&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="[3] scenario = &quot;OUTSIDE_CLASS&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.001"/>
+  <testcase name="adminCanListAnEmptyClass()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.001"/>
+  <testcase name="teacherCannotListAnotherTeachersClass()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="[1] status = DRAFT" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.001"/>
+  <testcase name="[2] status = PUBLISHED" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="[3] status = CLOSED" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="studentCannotDeleteAssignment()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="adminCanListClassAssignmentsWithAllStatuses()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.009"/>
+  <testcase name="[1] status = DRAFT" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.007"/>
+  <testcase name="[2] status = PUBLISHED" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.001"/>
+  <testcase name="[3] status = CLOSED" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.001"/>
+  <testcase name="studentCannotUpdateAssignment()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="rejectsUnknownAssignmentStatusFilter()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.004"/>
+  <testcase name="studentCannotListAClassTheyDoNotAttend()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="adminCannotCreateAssignment()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="adminCannotChangeAssignmentStatus()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="teacherCreatesDraftAssignmentForOwnedClass()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="studentCannotChangeAssignmentStatus()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="[1] role = STUDENT, status = &quot;DRAFT&quot;, page = 0, limit = 20, message = &quot;Dữ liệu không hợp lệ.&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.014"/>
+  <testcase name="[2] role = STUDENT, status = &quot;DRAFT&quot;, page = 1, limit = 0, message = &quot;Dữ liệu không hợp lệ.&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="[3] role = STUDENT, status = &quot;DRAFT&quot;, page = 1, limit = 101, message = &quot;Dữ liệu không hợp lệ.&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="[4] role = STUDENT, status = &quot;OPEN&quot;, page = 1, limit = 20, message = &quot;status không hợp lệ.&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="[5] role = STUDENT, status = &quot;OPEN&quot;, page = 0, limit = 20, message = &quot;status không hợp lệ.&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="[6] role = STUDENT, status = &quot;OPEN&quot;, page = 1, limit = 0, message = &quot;status không hợp lệ.&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="[7] role = STUDENT, status = &quot;OPEN&quot;, page = 0, limit = 0, message = &quot;status không hợp lệ.&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="[8] role = TEACHER, status = &quot;OPEN&quot;, page = 0, limit = 0, message = &quot;status không hợp lệ.&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="[9] role = ADMIN, status = &quot;OPEN&quot;, page = 0, limit = 0, message = &quot;status không hợp lệ.&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="[10] role = STUDENT, status = null, page = 0, limit = 20, message = &quot;Dữ liệu không hợp lệ.&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="[11] role = STUDENT, status = null, page = 1, limit = 0, message = &quot;Dữ liệu không hợp lệ.&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="[12] role = STUDENT, status = &quot;&quot;, page = 0, limit = 20, message = &quot;Dữ liệu không hợp lệ.&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="[13] role = STUDENT, status = &quot;&quot;, page = 1, limit = 0, message = &quot;Dữ liệu không hợp lệ.&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="[14] role = STUDENT, status = &quot;   &quot;, page = 0, limit = 20, message = &quot;Dữ liệu không hợp lệ.&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.001"/>
+  <testcase name="[15] role = STUDENT, status = &quot;   &quot;, page = 1, limit = 0, message = &quot;Dữ liệu không hợp lệ.&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="[1] status = &quot;DRAFT&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="[2] status = &quot;draft&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.001"/>
+  <testcase name="[3] status = &quot; Draft &quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="[4] status = &quot; draft &quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.001"/>
+  <testcase name="teacherCannotMoveAssignmentBackwards()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="admin account &quot;LOCKED&quot; is rejected before class access" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.004"/>
+  <testcase name="admin account &quot;SOFT_DELETED&quot; is rejected before class access" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="adminCannotDeleteAssignment()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="teacherCanListAssignmentsForOwnedClassWithStatusFilter()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="closedAssignmentCannotBeUpdated()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="invalidStatusReturnsTheContractMessage()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="adminCannotUpdateAssignment()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.004"/>
+  <testcase name="[1] status = PUBLISHED" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.001"/>
+  <testcase name="[2] status = CLOSED" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.002"/>
+  <testcase name="admin reads &quot;ACTIVE&quot; class with teacher &quot;10&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.005"/>
+  <testcase name="admin reads &quot;COMPLETED&quot; class with teacher &quot;10&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.001"/>
+  <testcase name="admin reads &quot;CANCELLED&quot; class with teacher &quot;10&quot;" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.001"/>
+  <testcase name="admin reads &quot;ACTIVE&quot; class with teacher null" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.001"/>
+  <testcase name="emptyStudentPageDoesNotLoadSkills()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <testcase name="returnsMaxSubmissionsFromSavedAssignment()" classname="com.english_hub.core.modules.assignment.application.service.AssignmentServiceTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

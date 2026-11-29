@@ -1,0 +1,186 @@
+﻿{
+  "updatedAt": "2026-11-21",
+  "refs": {
+    "HEAD": "ec5f9caed7c86cdba93fd2f7e8e31c2ebace2e3a",
+    "origin/develop": "c959bdc9bfefd08823098d90227f073c2acbbd2e",
+    "origin/staging": "8252cd6f5f5e85c1847d21a3cc6c4e66200eb33c"
+  },
+  "totalMatches": 5,
+  "rules": [
+    {
+      "id": "DEC-STUDENT-GRADE-IDENTITY",
+      "title": "Điểm/kết quả dùng đúng bài nộp và trạng thái",
+      "uc": [
+        "UC023",
+        "UC029",
+        "UC031",
+        "UC032"
+      ],
+      "rule": "Không nhầm submissionId với assignmentId; bài đã chấm xuất hiện đúng tab/trạng thái/điểm chính thức.",
+      "examples": [
+        "Cùng assignment nhiềuattempt → mở đúng submission đã chọn."
+      ],
+      "sources": [
+        {
+          "id": "issue:178",
+          "title": "[FE/API][Student Grades] Bảng điểm không hiển thị đúng bài đã chấm do nhầm submissionId với assignmentId",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/178",
+          "state": "CLOSED",
+          "date": "2026-11-13T15:50:01Z"
+        },
+        {
+          "id": "issue:185",
+          "title": "[FE][Student Overview] Lịch sử hiện Chờ chấm điểm dù cùng lượt đã có điểm chính thức 7.5/10",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/185",
+          "state": "CLOSED",
+          "date": "2026-11-05T14:19:19Z"
+        },
+        {
+          "id": "issue:186",
+          "title": "[FE][Student Assignments] Bài đã có điểm chính thức không xuất hiện ở tab Đã có kết quả",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/186",
+          "state": "CLOSED",
+          "date": "2026-11-05T14:19:23Z"
+        }
+      ],
+      "cases": [
+        "DO_023"
+      ],
+      "status": "DECIDED",
+      "version": "Theo nguồn và phiên bản liên kết",
+      "notes": []
+    },
+    {
+      "id": "DEC-STUDENT-ANALYTICS",
+      "title": "Student xem analytics của chính mình",
+      "uc": [
+        "UC031"
+      ],
+      "rule": "Học viên xem dữ liệu chính mình; không có bài chấm thì empty/giới hạn dữ liệu, không bị từ chối quyền một cách sai.",
+      "examples": [
+        "Student có điểm→ xem skill/timeline; chưa có điểm→ hướng dẫn thiếu dữ liệu."
+      ],
+      "sources": [
+        {
+          "id": "issue:373",
+          "title": "[FE/BE][Student Analytics] Học viên bị từ chối quyền xem kết quả học tập cá nhân",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/373",
+          "state": "OPEN",
+          "date": "2026-11-19T15:43:47Z"
+        },
+        {
+          "id": "pr:395",
+          "title": "fix(BE-88): fix issues #365, #373",
+          "url": "https://github.com/hotung9108/EnglishHub/pull/395",
+          "state": "MERGED",
+          "reviewDecision": "APPROVED",
+          "date": "2026-11-20T02:07:15Z",
+          "mergeCommit": "be212ac0705716c2af27fd01926ef35b6f26f4f4"
+        }
+      ],
+      "cases": [],
+      "status": "DECIDED",
+      "version": "Theo nguồn và phiên bản liên kết",
+      "notes": []
+    },
+    {
+      "id": "DEC-OVERALL-EQUAL-WEIGHT",
+      "title": "Điểm tổng hợp trung bình đều tỷ lệ kỹ năng",
+      "uc": [
+        "UC031",
+        "UC033"
+      ],
+      "rule": "Mỗi kỹ năng quy về cùng thang rồi lấy trung bình đều. Overallthang 10 làm tròn 1 sốHALF_UP ở cuối; thiếu kỹ năng dùng số kỹ năng có dữ liệu và limitedData/missingSkills. Timeline giữ tỷ lệ% cùng phương pháp, không cộng điểm thô rồi chia tổngmax nếu trọng số các kỹ năng khác nhau.",
+      "examples": [
+        "W 18/20,S 8/10,R 6/10,L 4/10 → tỷ lệ 90,80,60,40; trung bình 67.50%; overall 6.8/10, không 72%."
+      ],
+      "sources": [
+        {
+          "id": "issue:362",
+          "title": "[BE][Overall Score][BUG-27] Kiểm tra công thức tính điểm trung bình 4 kỹ năng",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/362",
+          "state": "OPEN",
+          "date": "2026-11-17T14:38:32Z"
+        },
+        {
+          "id": "pr:391",
+          "title": "fix(BE-85): standardize four-skill overall score",
+          "url": "https://github.com/hotung9108/EnglishHub/pull/391",
+          "state": "MERGED",
+          "reviewDecision": "APPROVED",
+          "date": "2026-11-19T15:29:18Z",
+          "mergeCommit": "53f895a0fb4f643ca64591c743bf53bef6ffab53"
+        },
+        {
+          "id": "card:zzgibM4d",
+          "title": "[BE-85][ISSUE #362] Chuẩn hóa công thức tính điểm trung bình 4 kỹ năng hệ 10.0 (UC030)",
+          "url": "https://trello.com/c/zzgibM4d",
+          "state": "Testing",
+          "date": "2026-11-20T08:21:22.618Z"
+        }
+      ],
+      "cases": [],
+      "status": "DECIDED",
+      "version": "Merge 53 f 895 a; task Testing; không đồng nghĩa kết quả staging lần cũ đã đúng",
+      "notes": []
+    },
+    {
+      "id": "SRS-UC031",
+      "title": "Xem kết quả học tập",
+      "uc": [
+        "UC031"
+      ],
+      "rule": "Mã Use case\nUC031\nTên Use case\nXem kết quảhọc tập\nTác nhân\nHọc viên.\nMục tiêu\nTheo dõi quá trình tiến bộcủa bản thân qua các bài tập và mức độhoàn thiện\ncác kỹnăng ngôn ngữ.\nMô tảtổng quan\nHọc viên theo dõi tổng quan năng lực cá nhân, điểm trung bình các kỹnăng\nvà mức độchuyên cần trong suốt quá trình theo học.\nYêu cầu tham\nkhảo\nBảng tổng kết năng lực người học.\nTiền điều kiện\nHọc viên đã tham gia lớp học và đã hoàn thành ít nhất một bài kiểm tra.\nDòng sựkiện\nchính\n1. Học viên vào mục Kết quảhọc tập cá nhân.\n2. Hệthống tổng hợp toàn bộkết quảlàm bài của học viên trong lớp hoặc\nkhóa học.\n3. Hệthống hiển thịbảng điểm tổng quan: điểm trung bình từng kỹnăng, tỷ\nlệhoàn thành bài tập, các nhận xét của giáo viên.\n4. Học viên theo dõi bảng điểm.\nCác dòng sựkiện\nphụ\n- Chưa có bài tập nào được chấm: Hệthống hiển thịthông báo chưa đủdữ\nliệu đểthống kê kết quảhọc tập.\nHậu điều kiện\nHọc viên nắm rõ bức tranh học tập của chính mình đểcải thiện kết quả.\nBảng 34: Đặc tảca sửdụng UC031: Xem kết quảhọc tập\n98",
+      "examples": [],
+      "sources": [
+        {
+          "id": "srs:final-pdf-2026-11-21",
+          "title": "01.-SRS-Đặc-tả-yêu-cầu-Group-04 (1).pdf",
+          "path": "D:\\tmp\\01.-SRS-Đặc-tả-yêu-cầu-Group-04 (1).pdf",
+          "date": "2026-11-21"
+        }
+      ],
+      "cases": [],
+      "status": "BASELINE_SRS",
+      "version": "Final PDF page 100 / printed 98",
+      "notes": [
+        "Bản PDF cuối người dùng chỉ định; các quyết định bổ sung đã chốt áp dụng phần tương ứng, không tự thêm yêu cầu đã bị PDF mới bỏ."
+      ],
+      "previousVersion": "final_2:1291"
+    },
+    {
+      "id": "DEC-SCORE-DISPLAY-TEN",
+      "title": "Điểm thang 10 là chính, điểm thô là phụ",
+      "uc": [
+        "UC020",
+        "UC028",
+        "UC029",
+        "UC031",
+        "UC035"
+      ],
+      "rule": "Sổ điểm giáo viên, bảng điểm học viên, báo cáo admin và kết quả bài nộp: điểm chính thức thang 10.0 nổi bật nhất. Điểm thô chỉ phụ: dòng nhỏ màu mờ, tooltip hoặc trang/modal chi tiết; không bắt xóa toàn bộ điểm thô.",
+      "examples": [],
+      "sources": [
+        {
+          "id": "pm:issue-360:2026-11-21",
+          "title": "Điểm thang 10 là chính, điểm thô là phụ",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/360#issuecomment-7056380201",
+          "date": "2026-11-21T03:06:58Z"
+        }
+      ],
+      "cases": [],
+      "status": "DECIDED",
+      "version": "PM comment 21/11/2026; không suy ra staging đã triển khai",
+      "supersedes": [],
+      "notes": [
+        "Phân biệt chốt yêu cầu với hoàn tất triển khai; FE-106/BE-84 còn có thể đang làm."
+      ],
+      "manualCases": [
+        "PM_MAN_012",
+        "PM_MAN_013",
+        "PM_MAN_014",
+        "PM_MAN_015"
+      ]
+    }
+  ]
+}

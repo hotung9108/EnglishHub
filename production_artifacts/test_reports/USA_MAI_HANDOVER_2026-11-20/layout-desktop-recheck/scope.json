@@ -1,0 +1,8 @@
+{
+  "requirement": "USA-05",
+  "reference": "RV-USA05-01",
+  "limitations": [
+    "No completed task validation on all required screens.",
+    "No writing/speaking/reading/listening workspaces in this form probe."
+  ]
+}

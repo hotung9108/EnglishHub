@@ -1,0 +1,27 @@
+{
+  "actions": [
+    {
+      "href": null,
+      "text": "Tiếng Việt",
+      "title": "Switch to English"
+    },
+    {
+      "href": "/forgot-password",
+      "text": "Quên mật khẩu?",
+      "title": ""
+    },
+    {
+      "href": null,
+      "text": "",
+      "title": "Hiện mật khẩu"
+    },
+    {
+      "href": null,
+      "text": "Đăng nhập",
+      "title": ""
+    }
+  ],
+  "network": [],
+  "text": "Tiếng Việt\nEnglishHub\n\nĐăng nhập vào tài khoản của bạn\n\nEmail\nMật khẩu\nQuên mật khẩu?\nGhi nhớ đăng nhập\nĐăng nhập\n© 2026 EnglishHub",
+  "url": "https://staging.hotung9108.me/login"
+}

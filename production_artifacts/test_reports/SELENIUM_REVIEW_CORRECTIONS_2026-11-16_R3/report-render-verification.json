@@ -1,0 +1,7 @@
+{
+  "cases": 14,
+  "replacement": false,
+  "text": "Đính chính sau phản biện Selenium\n\nRút giá trị nghiệm thu của8 PASS cũ: ASG_005, ASG_006, ASG_007, ASG_008, ASG_010, CLS_003, TCHR_003, DO_023. Giữ nguyên báo cáo gốc như lịch sử.\n\nLượt mới chỉ gồm 14 ca: {\"PASSED\": 6, \"FAILED\": 3, \"BLOCKED\": 5, \"SKIPPED\": 0}. Không phải kiểm lại toàn bộ170 ca.\n\nASG_009 cũ BLOCKED sai nguyên nhân: thiếu tiêu đề không phải biên độ dài.\n\nTCHR_003 · PASSED → FAILED\n\nRút kết luận bao phủ đầy đủ từ PASS cũ: trước chỉ thử email trùng. Mới tách thiếu tên, thiếu email (hai trường bắt buộc có dấu*) và trùng email; ghi mọi nhánh rồi tổng hợp, không dừng bỏ các nhánh sau khi một nhánh lỗi.\n\nAssertionError: Expected values to be strictly deep-equal: + actual - expected ",
+  "viewport": 1422,
+  "width": 1407
+}

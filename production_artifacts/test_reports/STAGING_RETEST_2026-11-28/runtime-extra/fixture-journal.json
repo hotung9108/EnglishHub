@@ -1,0 +1,222 @@
+[
+  {
+    "type": "user",
+    "email": "sel1795880621294396635-teacher-a760684f0b@example.invalid",
+    "fullName": "Selenium teacher ahgagiefab",
+    "role": "TEACHER",
+    "state": "DELETED",
+    "id": 6454
+  },
+  {
+    "type": "user",
+    "email": "sel1795880621294396635-student-a52cf09d65@example.invalid",
+    "fullName": "Selenium student afccfajdgf",
+    "role": "STUDENT",
+    "state": "DELETED",
+    "id": 6455
+  },
+  {
+    "type": "user",
+    "email": "sel1795880621294396635-outsider-9723e9149f@example.invalid",
+    "fullName": "Selenium outsider jhcdejbejf",
+    "role": "TEACHER",
+    "state": "DELETED",
+    "id": 6456
+  },
+  {
+    "type": "user",
+    "email": "sel1795880621294396635-other-f1a7d6719a@example.invalid",
+    "fullName": "Selenium other fbahdghbja",
+    "role": "STUDENT",
+    "state": "DELETED",
+    "id": 6457
+  },
+  {
+    "type": "user",
+    "email": "sel1795880621294396635-locked-3bd29237e7@example.invalid",
+    "fullName": "Selenium locked dbdcjcdheh",
+    "role": "STUDENT",
+    "state": "DELETED",
+    "id": 6458
+  },
+  {
+    "type": "user",
+    "email": "sel1795880621294396635-profile-2f6e86c7e1@example.invalid",
+    "fullName": "Selenium profile cfgeigcheb",
+    "role": "ADMIN",
+    "state": "DELETED",
+    "id": 6459
+  },
+  {
+    "type": "user",
+    "email": "sel1795880621294396635-empty-7b02fecb7b@example.invalid",
+    "fullName": "Selenium empty hbacfecbhb",
+    "role": "STUDENT",
+    "state": "DELETED",
+    "id": 6460
+  },
+  {
+    "type": "class",
+    "name": "SEL1795880621294396635-Main-c8980c",
+    "teacherId": 6454,
+    "state": "ARCHIVED",
+    "id": 711,
+    "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+  },
+  {
+    "type": "class",
+    "name": "SEL1795880621294396635-Foreign-6d7664",
+    "teacherId": 6456,
+    "state": "DELETED",
+    "id": 712
+  },
+  {
+    "type": "member",
+    "id": 3032,
+    "classId": 711,
+    "studentId": 6455,
+    "state": "DELETED"
+  },
+  {
+    "type": "member",
+    "id": 3033,
+    "classId": 711,
+    "studentId": 6457,
+    "state": "DELETED"
+  },
+  {
+    "type": "member",
+    "id": 3034,
+    "classId": 712,
+    "studentId": 6457,
+    "state": "DELETED"
+  },
+  {
+    "type": "user",
+    "email": "sel1795880621294396635-uiadmin-b6cf009e49@example.invalid",
+    "fullName": "Selenium UiAdmin bgcfaajeej",
+    "role": "ADMIN",
+    "state": "DELETED",
+    "id": 6461
+  },
+  {
+    "type": "assignment",
+    "title": "SEL1795880621294396635-READING-2f127d8438",
+    "classId": 711,
+    "owner": "teacher",
+    "state": "DELETED",
+    "id": 2134
+  },
+  {
+    "type": "assignment",
+    "title": "SEL1795880621294396635-UI-1795880643595",
+    "classId": 711,
+    "owner": "teacher",
+    "state": "DELETED",
+    "id": 2135
+  },
+  {
+    "type": "assignment",
+    "title": "SEL1795880621294396635-WRITING-726b539885",
+    "classId": 711,
+    "owner": "teacher",
+    "state": "DELETED",
+    "id": 2136
+  },
+  {
+    "type": "assignment",
+    "title": "SEL1795880621294396635-WRITING-b5a5c0630a",
+    "classId": 711,
+    "owner": "teacher",
+    "state": "DELETED",
+    "id": 2137
+  },
+  {
+    "type": "assignment",
+    "title": "SEL1795880621294396635-READING-3d624ae5f4",
+    "classId": 711,
+    "owner": "teacher",
+    "state": "DELETED",
+    "id": 2138
+  },
+  {
+    "type": "assignment",
+    "title": "SEL1795880621294396635-WRITING-c3f04e8e44",
+    "classId": 711,
+    "owner": "teacher",
+    "state": "DELETED",
+    "id": 2139
+  },
+  {
+    "type": "assignment",
+    "title": "SEL1795880621294396635-WRITING-458167d73d",
+    "classId": 711,
+    "owner": "teacher",
+    "state": "DELETED",
+    "id": 2140
+  },
+  {
+    "type": "assignment",
+    "title": "SEL1795880621294396635-WRITING-e358ad333e",
+    "classId": 711,
+    "owner": "teacher",
+    "state": "DELETED",
+    "id": 2141
+  },
+  {
+    "type": "assignment",
+    "title": "SEL1795880621294396635-WRITING-626821eb52",
+    "classId": 711,
+    "owner": "teacher",
+    "state": "DELETED",
+    "id": 2142
+  },
+  {
+    "type": "assignment",
+    "title": "SEL1795880621294396635-WRITING-e8a7b71287",
+    "classId": 711,
+    "owner": "teacher",
+    "state": "DELETED",
+    "id": 2143
+  },
+  {
+    "type": "assignment",
+    "title": "SEL1795880621294396635-WRITING-28461b4e4e",
+    "classId": 711,
+    "owner": "teacher",
+    "state": "DELETED",
+    "id": 2144
+  },
+  {
+    "type": "assignment",
+    "title": "SEL1795880621294396635-WRITING-5a577d3a0d",
+    "classId": 711,
+    "owner": "teacher",
+    "state": "DELETED",
+    "id": 2145
+  },
+  {
+    "type": "assignment",
+    "title": "SEL1795880621294396635-READING-cf375ab25c",
+    "classId": 711,
+    "owner": "teacher",
+    "state": "DELETED",
+    "id": 2146
+  },
+  {
+    "type": "assignment",
+    "title": "SEL1795880621294396635-READING-159cff57e7",
+    "classId": 711,
+    "owner": "teacher",
+    "state": "DELETED",
+    "id": 2147
+  },
+  {
+    "type": "assignment",
+    "title": "SEL1795880621294396635-READING-63ed062116",
+    "classId": 711,
+    "owner": "teacher",
+    "state": "DELETED",
+    "id": 2148
+  }
+]

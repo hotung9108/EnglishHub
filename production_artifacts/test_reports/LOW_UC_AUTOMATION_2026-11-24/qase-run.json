@@ -1,0 +1,42 @@
+{
+  "reported": {
+    "run_id": 32,
+    "run_status": "complete",
+    "results_recorded": 28
+  },
+  "readback": {
+    "status": true,
+    "result": {
+      "id": 32,
+      "title": "Selenium — 28 ca bổ sung cho 12 UC ít ca — 24/11/2026",
+      "status": 3,
+      "status_text": "failed",
+      "start_time": "2026-11-24T09:20:17+00:00",
+      "end_time": "2026-11-24T09:20:18+00:00",
+      "public": false,
+      "stats": {
+        "total": 28,
+        "statuses": {
+          "blocked": 28
+        },
+        "untested": 0,
+        "passed": 0,
+        "failed": 0,
+        "blocked": 28,
+        "skipped": 0,
+        "retest": 0,
+        "in_progress": 0,
+        "invalid": 0
+      },
+      "time_spent": 22020,
+      "elapsed_time": 856,
+      "user_id": 1,
+      "environment": {
+        "title": "Staging Cloud Stack",
+        "description": "Môi trường tiền sản phẩm trên Cloud Server (staging.hotung9108.me), phục vụ kiểm thử tích hợp, demo và nghiệm thu.",
+        "slug": "staging-cloud",
+        "host": "https://staging.hotung9108.me"
+      }
+    }
+  }
+}

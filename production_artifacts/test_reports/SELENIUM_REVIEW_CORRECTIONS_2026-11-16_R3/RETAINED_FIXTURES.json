@@ -1,0 +1,177 @@
+{
+  "runs": [
+    {
+      "run": "full-recheck-20261116-r2",
+      "counts": {
+        "DELETED": 130,
+        "ARCHIVED": 1
+      },
+      "errors": [],
+      "allFixturesDeleted": false
+    },
+    {
+      "run": "manual-all-recheck-20261116-r2",
+      "counts": {
+        "DELETED": 91,
+        "ARCHIVED": 1
+      },
+      "errors": [],
+      "allFixturesDeleted": false
+    },
+    {
+      "run": "agreed-extra-recheck-20261116-r2",
+      "counts": {
+        "DELETED": 316
+      },
+      "errors": [],
+      "allFixturesDeleted": true
+    },
+    {
+      "run": "review-corrections-20261116-r3",
+      "counts": {
+        "DELETED": 24,
+        "ARCHIVED": 1
+      },
+      "errors": [],
+      "allFixturesDeleted": false
+    },
+    {
+      "run": "review-corrections-20261116-r3-teacher",
+      "counts": {
+        "DELETED": 14
+      },
+      "errors": [],
+      "allFixturesDeleted": true
+    },
+    {
+      "run": "review-corrections-20261116-r3-final",
+      "counts": {
+        "DELETED": 25,
+        "ARCHIVED": 1
+      },
+      "errors": [],
+      "allFixturesDeleted": false
+    },
+    {
+      "run": "review-corrections-20261116-r3-verified",
+      "counts": {
+        "DELETED": 25,
+        "ARCHIVED": 1
+      },
+      "errors": [],
+      "allFixturesDeleted": false
+    },
+    {
+      "run": "review-corrections-20261116-r3-confirmed",
+      "counts": {
+        "DELETED": 25,
+        "ARCHIVED": 1
+      },
+      "errors": [],
+      "allFixturesDeleted": false
+    },
+    {
+      "run": "review-corrections-20261116-r3-mcq-evidence",
+      "counts": {
+        "DELETED": 13,
+        "ARCHIVED": 1
+      },
+      "errors": [],
+      "allFixturesDeleted": false
+    }
+  ],
+  "retained": [
+    {
+      "run": "full-recheck-20261116-r2",
+      "resource": {
+        "type": "class",
+        "name": "SEL179482222116487f8a3-Main-2bce58",
+        "teacherId": 752,
+        "state": "ARCHIVED",
+        "id": 101,
+        "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+      },
+      "recordedAt": "2026-11-16T10:13:47.403Z",
+      "meaning": "Class retained in database after API409; closed, not deleted. No automatic purge policy has been approved."
+    },
+    {
+      "run": "manual-all-recheck-20261116-r2",
+      "resource": {
+        "type": "class",
+        "name": "SEL17948222549150562fb-Main-5d87fd",
+        "teacherId": 760,
+        "state": "ARCHIVED",
+        "id": 103,
+        "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+      },
+      "recordedAt": "2026-11-16T09:49:16.011Z",
+      "meaning": "Class retained in database after API409; closed, not deleted. No automatic purge policy has been approved."
+    },
+    {
+      "run": "review-corrections-20261116-r3",
+      "resource": {
+        "type": "class",
+        "name": "SEL1794832134104b88e75-Main-24e932",
+        "teacherId": 1042,
+        "state": "ARCHIVED",
+        "id": 118,
+        "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+      },
+      "recordedAt": "2026-11-16T12:32:20.616Z",
+      "meaning": "Class retained in database after API409; closed, not deleted. No automatic purge policy has been approved."
+    },
+    {
+      "run": "review-corrections-20261116-r3-final",
+      "resource": {
+        "type": "class",
+        "name": "SEL1794832347506ec8f0e-Main-2923d4",
+        "teacherId": 1058,
+        "state": "ARCHIVED",
+        "id": 122,
+        "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+      },
+      "recordedAt": "2026-11-16T12:35:25.785Z",
+      "meaning": "Class retained in database after API409; closed, not deleted. No automatic purge policy has been approved."
+    },
+    {
+      "run": "review-corrections-20261116-r3-verified",
+      "resource": {
+        "type": "class",
+        "name": "SEL17948325529412c8059-Main-9515bd",
+        "teacherId": 1066,
+        "state": "ARCHIVED",
+        "id": 124,
+        "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+      },
+      "recordedAt": "2026-11-16T12:39:27.585Z",
+      "meaning": "Class retained in database after API409; closed, not deleted. No automatic purge policy has been approved."
+    },
+    {
+      "run": "review-corrections-20261116-r3-confirmed",
+      "resource": {
+        "type": "class",
+        "name": "SEL179483277069890b884-Main-858a83",
+        "teacherId": 1082,
+        "state": "ARCHIVED",
+        "id": 128,
+        "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+      },
+      "recordedAt": "2026-11-16T12:43:14.840Z",
+      "meaning": "Class retained in database after API409; closed, not deleted. No automatic purge policy has been approved."
+    },
+    {
+      "run": "review-corrections-20261116-r3-mcq-evidence",
+      "resource": {
+        "type": "class",
+        "name": "SEL17948329962060462b8-Main-d7475b",
+        "teacherId": 1098,
+        "state": "ARCHIVED",
+        "id": 132,
+        "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+      },
+      "recordedAt": "2026-11-16T12:43:48.435Z",
+      "meaning": "Class retained in database after API409; closed, not deleted. No automatic purge policy has been approved."
+    }
+  ],
+  "followup": "Inventory owner reviews these retained classes; define retention period and approved deletion procedure. No database force-delete, no invented TTL, and no scheduled purge performed. Archival records are evidence as of each run, not a fresh read of current database."
+}

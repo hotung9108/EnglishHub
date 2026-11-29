@@ -1,0 +1,218 @@
+﻿{
+  "updatedAt": "2026-11-21",
+  "refs": {
+    "HEAD": "ec5f9caed7c86cdba93fd2f7e8e31c2ebace2e3a",
+    "origin/develop": "c959bdc9bfefd08823098d90227f073c2acbbd2e",
+    "origin/staging": "8252cd6f5f5e85c1847d21a3cc6c4e66200eb33c"
+  },
+  "totalMatches": 6,
+  "rules": [
+    {
+      "id": "DEC-CLASS-CAPACITY",
+      "title": "Sĩ số lớp tối đa 150",
+      "uc": [
+        "UC009"
+      ],
+      "rule": "Tối đa 150 học viên/lớp.",
+      "examples": [
+        "148→149 và 149→150 hợp lệ;150→151 bị chặn, đọc lại vẫn 150."
+      ],
+      "sources": [
+        {
+          "id": "user:confirmed",
+          "title": "đặc tả đã chốt.md",
+          "path": "D:\\tmp\\đặc tả đã chốt.md",
+          "date": "User supplied 2026-11-16"
+        },
+        {
+          "id": "issue:348",
+          "title": "[Spec/FE][Student Transfer][BUG-13] Xác định phạm vi và cải thiện luồng chuyển lớp học viên",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/348",
+          "state": "CLOSED",
+          "date": "2026-11-16T14:57:49Z"
+        }
+      ],
+      "cases": [
+        "MEM_004_BELOW",
+        "MEM_004_AT",
+        "MEM_004_ABOVE"
+      ],
+      "status": "DECIDED",
+      "version": "Theo nguồn và phiên bản liên kết",
+      "notes": []
+    },
+    {
+      "id": "DEC-ENROLL-PERMISSIONS",
+      "title": "Phân quyền quản lý thành viên lớp",
+      "uc": [
+        "UC009"
+      ],
+      "rule": "Giữ quyết định API lịch sử: quyền đọc/ghi danh theo vai trò và quan hệ với lớp; không coi mọi 403 là lỗi. Teacher không được thao tác quản trị thêm/xóa thành viên nếu contract route không cho phép.",
+      "examples": [
+        "Học viên ngoài lớp xem thành viên →403; thao tác thêm/xóa trái quyền →403."
+      ],
+      "sources": [
+        {
+          "id": "issue:63",
+          "title": "[Bug API] EAM-1306: Sai phân quyền, học viên ngoài lớp vẫn xem được danh sách thành viên (Expect 403, Got 200)",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/63",
+          "state": "CLOSED",
+          "date": "2026-10-14T13:41:52Z"
+        },
+        {
+          "id": "issue:64",
+          "title": "[Bug API] EAM-1313: Sai phân quyền, giáo viên thêm được thành viên vào lớp (Expect 403, Got 201)",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/64",
+          "state": "CLOSED",
+          "date": "2026-10-14T13:42:22Z"
+        },
+        {
+          "id": "issue:66",
+          "title": "[Bug API] EAM-1318: Sai phân quyền, giáo viên xóa được thành viên khỏi lớp (Expect 403, Got 200)",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/66",
+          "state": "CLOSED",
+          "date": "2026-10-14T13:43:14Z"
+        },
+        {
+          "id": "pr:380",
+          "title": "fix(BE-86): fix issues 346, 347",
+          "url": "https://github.com/hotung9108/EnglishHub/pull/380",
+          "state": "MERGED",
+          "reviewDecision": "APPROVED",
+          "date": "2026-11-17T16:37:38Z",
+          "mergeCommit": "ccddd8b05479c1af9f8168b7061b0010ea679172"
+        }
+      ],
+      "cases": [],
+      "status": "DECIDED",
+      "version": "Theo nguồn và phiên bản liên kết",
+      "notes": []
+    },
+    {
+      "id": "DEC-STUDENT-PICKER-PAGING",
+      "title": "Tra cứu học viên không giới hạn 100 đầu",
+      "uc": [
+        "UC007",
+        "UC009"
+      ],
+      "rule": "Picker/search phải tìm được học viên hợp lệ ngoài 100 bản ghi đầu; có phân trang hoặc tìm đúng qua backend.",
+      "examples": [
+        "Fixture ở sau trang đầu vẫn tìm và chọn đúng được."
+      ],
+      "sources": [
+        {
+          "id": "issue:347",
+          "title": "[FE/BE][Student Picker][BUG-12] Hoàn thiện tìm kiếm/phân trang học viên ngoài 100 bản ghi đầu",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/347",
+          "state": "OPEN",
+          "date": "2026-11-17T01:33:12Z"
+        },
+        {
+          "id": "pr:380",
+          "title": "fix(BE-86): fix issues 346, 347",
+          "url": "https://github.com/hotung9108/EnglishHub/pull/380",
+          "state": "MERGED",
+          "reviewDecision": "APPROVED",
+          "date": "2026-11-17T16:37:38Z",
+          "mergeCommit": "ccddd8b05479c1af9f8168b7061b0010ea679172"
+        }
+      ],
+      "cases": [],
+      "status": "DECIDED",
+      "version": "Theo nguồn và phiên bản liên kết",
+      "notes": []
+    },
+    {
+      "id": "DEC-STUDENT-TRANSFER",
+      "title": "Điều chuyển lớp là luồng đã có",
+      "uc": [
+        "UC009"
+      ],
+      "rule": "Admin chọn lớp đích hợp lệ và chuyển học viên; cập nhật sĩ số/danh sách hai lớp. Phân biệt việc luồng chuyển hoạt động với giới hạn 150 chưa được retest trong cùng lần.",
+      "examples": [
+        "Chuyển A→B: A giảm 1, B tăng 1; không chọn lại lớp hiện tại."
+      ],
+      "sources": [
+        {
+          "id": "issue:348",
+          "title": "[Spec/FE][Student Transfer][BUG-13] Xác định phạm vi và cải thiện luồng chuyển lớp học viên",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/348",
+          "state": "CLOSED",
+          "date": "2026-11-16T14:57:49Z"
+        },
+        {
+          "id": "pr:325",
+          "title": "feat(FE-88): add student class transfer modal and integration for admin",
+          "url": "https://github.com/hotung9108/EnglishHub/pull/325",
+          "state": "MERGED",
+          "reviewDecision": "APPROVED",
+          "date": "2026-11-14T03:54:12Z",
+          "mergeCommit": "8c0e3d0223bedb510033ec207b04c9023895f68f"
+        }
+      ],
+      "cases": [],
+      "status": "DECIDED",
+      "version": "Theo nguồn và phiên bản liên kết",
+      "notes": []
+    },
+    {
+      "id": "SRS-UC009",
+      "title": "Quản lý thành viên lớp học",
+      "uc": [
+        "UC009"
+      ],
+      "rule": "Mã Use case\nUC009\nTên Use case\nQuản lý thành viên lớp học\nTác nhân\nQuản lý, Giáo viên.\nMục tiêu\nThêm, xóa học viên trong danh sách của một lớp học cụthể.\nMô tảtổng quan\nCho phép người phụtrách lớp hoặc Quản lý quản lý danh sách học viên thuộc\nlớp, phục vụgiao bài tập.\nYêu cầu tham\nkhảo\nQuy định biên chếlớp học.\nTiền điều kiện\nLớp học đã được tạo và tác nhân có quyền quản lý lớp học đó.\nDòng sựkiện\nchính\n1. Tác nhân truy cập vào chi tiết một lớp học và chọn mục Thành viên lớp.\n2. Hệthống hiển thịdanh sách học viên hiện đang tham gia lớp.\n3. Tác nhân thực hiện thao tác thêm học viên mới vào lớp hoặc xóa học viên\nkhỏi lớp.\n4. Tác nhân xác nhận hành động thay đổi danh sách thành viên.\n5. Hệthống kiểm tra sĩ số, tính hợp lệcủa tài khoản học viên và cập nhật\ndanh sách.\n6. Hệthống thông báo kết quảcập nhật thành viên thành công.\nCác dòng sựkiện\nphụ\n- Học viên đã có sẵn trong lớp: Hệthống thông báo học viên đã tham gia và\nbỏqua lượt thêm.\n- Xóa thành viên khỏi lớp: Hệthống yêu cầu xác nhận trước khi xóa nhằm\ntránh thao tác nhầm lẫn.\nHậu điều kiện\nDanh sách thành viên của lớp học được cập nhật chính xác.\nBảng 12: Đặc tảca sửdụng UC009: Quản lý thành viên lớp học\n39",
+      "examples": [],
+      "sources": [
+        {
+          "id": "srs:final-pdf-2026-11-21",
+          "title": "01.-SRS-Đặc-tả-yêu-cầu-Group-04 (1).pdf",
+          "path": "D:\\tmp\\01.-SRS-Đặc-tả-yêu-cầu-Group-04 (1).pdf",
+          "date": "2026-11-21"
+        }
+      ],
+      "cases": [],
+      "status": "BASELINE_SRS",
+      "version": "Final PDF page 41 / printed 39",
+      "notes": [
+        "Bản PDF cuối người dùng chỉ định; các quyết định bổ sung đã chốt áp dụng phần tương ứng, không tự thêm yêu cầu đã bị PDF mới bỏ."
+      ],
+      "previousVersion": "final_2:414"
+    },
+    {
+      "id": "DEC-STUDENT-PICKER-PM",
+      "title": "Picker tìm server, debounce 300ms và phân trang",
+      "uc": [
+        "UC009"
+      ],
+      "rule": "Khi >100 học viên, tìm kiếm theo tên/email/mã STU gọi API server với debounce 300ms; phải có pagination hoặc infinite scroll, không cắt dữ liệu ở 100 bản ghi.",
+      "examples": [],
+      "sources": [
+        {
+          "id": "pm:issue-347:2026-11-21",
+          "title": "Picker tìm server, debounce 300ms và phân trang",
+          "url": "https://github.com/hotung9108/EnglishHub/issues/347#issuecomment-7056380843",
+          "date": "2026-11-21T03:07:01Z"
+        }
+      ],
+      "cases": [
+        "MEM_001"
+      ],
+      "status": "DECIDED",
+      "version": "PM comment 21/11/2026; không suy ra staging đã triển khai",
+      "supersedes": [
+        "DEC-STUDENT-PICKER-PAGING"
+      ],
+      "notes": [
+        "Phân biệt chốt yêu cầu với hoàn tất triển khai; FE-106/BE-84 còn có thể đang làm."
+      ],
+      "manualCases": [
+        "PM_MAN_006",
+        "PM_MAN_007",
+        "PM_MAN_008",
+        "PM_MAN_009",
+        "PM_MAN_010"
+      ]
+    }
+  ]
+}

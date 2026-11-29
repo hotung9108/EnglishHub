@@ -1,0 +1,36 @@
+[
+  {
+    "cls": "select-input font-semibold text-sm",
+    "options": [
+      {
+        "text": "Tất cả các lớp",
+        "value": "all"
+      },
+      {
+        "text": "SEL1795880868722cf1f7c-Main-f0f867",
+        "value": "713"
+      }
+    ]
+  },
+  {
+    "cls": "select-input font-semibold text-sm",
+    "options": [
+      {
+        "text": "Tất cả",
+        "value": "all"
+      },
+      {
+        "text": "Đang mở",
+        "value": "PUBLISHED"
+      },
+      {
+        "text": "Bản nháp",
+        "value": "DRAFT"
+      },
+      {
+        "text": "Đã đóng",
+        "value": "CLOSED"
+      }
+    ]
+  }
+]

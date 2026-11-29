@@ -1,0 +1,82 @@
+{
+  "suite": 15,
+  "group": "Grading",
+  "date": "2026-10-07",
+  "kind": "RECOVERED_ORIGINAL",
+  "report": "suite-15-grading/2026-10-07-original/report.html",
+  "originalAttachment": "https://trello.com/1/cards/6ab79377d750fbfb82630312/attachments/6ac666b4f5cb404fcf828dbd/download/report_suite_15_20261007_220354.html",
+  "trelloCard": "https://trello.com/c/6ZQkkifD",
+  "trelloCardId": "6ab79377d750fbfb82630312",
+  "trelloCurrentName": "[QA-21] API Grading chạy test case",
+  "originalSha256": "180298152687ad812244c7450738c7d73eabd548319afe1270537a8bc74194cf",
+  "matchesOldTsrManifest": true,
+  "matchedSourceName": "report suite 15_20261007_220354 API Grading chạy test case.html",
+  "localOriginal": "D:\\ki7\\prj1-archive\\suite-history-recovery-20261117\\originals\\6ac666b4f5cb404fcf828dbd.html",
+  "displayTimeInReport": "Wednesday, 07 October 2026 22:18:18",
+  "assessmentCaseCountsFromTsr": {
+    "Passed": 74,
+    "Blocked": 38,
+    "Skipped": 9
+  },
+  "supportCaseCountsFromTsr": {},
+  "newmanSummaryFromOriginal": {
+    "Requests": {
+      "total": 1807,
+      "failed": 0
+    },
+    "Prerequest Scripts": {
+      "total": 123,
+      "failed": 0
+    },
+    "Test Scripts": {
+      "total": 168,
+      "failed": 0
+    },
+    "Assertions": {
+      "total": 428,
+      "failed": 16
+    },
+    "Skipped Tests": {
+      "total": 0,
+      "failed": null
+    }
+  },
+  "candidateLocalCommit": null,
+  "verifiedApplicationBuild": null,
+  "commitConfidence": "UNKNOWN_DEPLOYED_BUILD",
+  "notes": "HTML có 16 lỗi assertion/fixture; export 74 PASS, 38 BLOCKED, 9 SKIPPED. #115 khiến fixture chấm điểm bị chặn; không thay 38 BLOCKED bằng 16 FAIL. Build staging gốc chưa xác minh.",
+  "trelloComments": [
+    {
+      "at": "2026-10-07T23:48:59.976Z",
+      "text": "Đã hoàn thành nhiệm vụ",
+      "url": "https://trello.com/c/6ZQkkifD#comment-6ac6da6b869a905e8f26515e"
+    },
+    {
+      "at": "2026-10-07T15:35:59.480Z",
+      "text": "[https://app.qase.io/run/EAM/dashboard/18](https://app.qase.io/run/EAM/dashboard/18 \"‌\") link test run Qase",
+      "url": "https://trello.com/c/6ZQkkifD#comment-6ac666df72dac177491cafb6"
+    },
+    {
+      "at": "2026-10-07T15:35:47.866Z",
+      "text": "[report suite 15\\_20261007\\_220354.html](https://trello.com/1/cards/6ab79377d750fbfb82630312/attachments/6ac666b4f5cb404fcf828dbd/download/report_suite_15_20261007_220354.html \"‌\") báo cáo test run Suite 15",
+      "url": "https://trello.com/c/6ZQkkifD#comment-6ac666d34bebef07fc128371"
+    }
+  ],
+  "issueLinks": [
+    {
+      "number": 115,
+      "url": "https://github.com/hotung9108/EnglishHub/issues/115",
+      "title": "# [BE19][Staging] Grading thiếu maxScoreSnapshot khiến giáo viên không lưu được điểm hợp lệ",
+      "stateNowInSnapshot": "CLOSED",
+      "createdAt": "2026-10-07T14:45:48Z",
+      "closedAt": "2026-10-14T13:38:28Z",
+      "comments": [
+        {
+          "url": "https://github.com/hotung9108/EnglishHub/issues/115#issuecomment-6169683510",
+          "text": "Retest issue #115 trên staging ngày 12/10/2026: **PASS**.\n\n- maxScoreSnapshot được lưu bằng 10 ngay khi khởi tạo lượt làm bài cho cả Reading, Listening, Writing và Speaking.\n- Sau khi nộp bài, giáo viên lưu điểm hợp lệ lần đầu (6/10) → HTTP 200.\n- GET lại bản ghi chấm điểm: finalScore = 6, maxScoreSnapshot = 10.\n\nLỗi gốc không còn tái hiện trong lượt retest này.\n\n[BANG-CHUNG.html](https://github.com/user-attachments/files/33438056/BANG-CHUNG.html)"
+        }
+      ]
+    }
+  ],
+  "exportSource": "TSR_case_results.csv (recovered 08/10); not independently claiming same execution as HTML"
+}

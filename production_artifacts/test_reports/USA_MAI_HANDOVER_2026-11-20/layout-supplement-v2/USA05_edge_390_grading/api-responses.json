@@ -1,0 +1,150 @@
+[
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/classes/421/assignments",
+    "request": {
+      "title": "SEL17951886778592c04d7-WRITING-4221769b46",
+      "description": "Isolated SRS Selenium fixture",
+      "maxSubmissions": 2,
+      "openAt": "2026-11-19T15:36:25.429Z",
+      "closeAt": "2026-11-27T15:36:25.428Z"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo bài tập thành công.",
+      "id": 1283
+    },
+    "durationMs": 284,
+    "at": "2026-11-20T15:36:25.713Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/assignments/1283/modules",
+    "request": {
+      "skill": "WRITING",
+      "taskType": "ESSAY",
+      "orderIndex": 1,
+      "instructions": "SRS WRITING: describe daily practice in English.",
+      "maxScore": 10
+    },
+    "status": 201,
+    "response": {
+      "message": "Thêm module thành công.",
+      "id": 1324
+    },
+    "durationMs": 565,
+    "at": "2026-11-20T15:36:26.280Z"
+  },
+  {
+    "role": "teacher",
+    "method": "PATCH",
+    "path": "/assignments/1283/status",
+    "request": {
+      "status": "PUBLISHED"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã công bố bài tập."
+    },
+    "durationMs": 380,
+    "at": "2026-11-20T15:36:26.661Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/assignments/1283/submissions",
+    "status": 201,
+    "response": {
+      "id": 906,
+      "assignmentId": 1283,
+      "attemptNumber": 1,
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-11-20T15:36:30.612227361Z",
+      "modules": [
+        {
+          "id": 951,
+          "moduleId": 1324,
+          "skill": "WRITING",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    "durationMs": 568,
+    "at": "2026-11-20T15:36:27.231Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submission-modules/951/document-upload-url",
+    "request": {
+      "mimeType": "text/plain"
+    },
+    "status": 200,
+    "response": {
+      "uploadUrl": "[REDACTED]",
+      "storageKey": "submissions/906/module-951/essay.txt",
+      "expiresAt": "2026-11-20T15:51:31.106667583Z"
+    },
+    "durationMs": 315,
+    "at": "2026-11-20T15:36:27.547Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submission-modules/951/submit",
+    "request": {
+      "answers": [],
+      "storageKey": "submissions/906/module-951/essay.txt"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã nộp phần làm bài.",
+      "submissionModuleId": 951,
+      "status": "SUBMITTED",
+      "answers": [
+        {
+          "id": 854,
+          "questionId": null,
+          "content": null,
+          "docStorageKey": "submissions/906/module-951/essay.txt",
+          "docMimeType": "text/plain",
+          "docUploadStatus": "READY",
+          "audioStorageKey": null,
+          "audioMimeType": null,
+          "audioUploadStatus": null
+        }
+      ]
+    },
+    "durationMs": 695,
+    "at": "2026-11-20T15:36:28.534Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submissions/906/submit",
+    "status": 200,
+    "response": {
+      "message": "Nộp bài thành công.",
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-20T15:36:32.374436564Z"
+    },
+    "durationMs": 366,
+    "at": "2026-11-20T15:36:28.902Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/951/grading",
+    "status": 200,
+    "response": {
+      "id": 951,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "finalScore": null
+    },
+    "durationMs": 510,
+    "at": "2026-11-20T15:36:29.414Z"
+  }
+]

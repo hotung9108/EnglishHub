@@ -1,0 +1,290 @@
+{
+  "request": [
+    {
+      "title": "[RETEST-TASK] FE-95 — đối chiếu chức năng bàn giao trên Staging",
+      "suite_id": 306,
+      "automation": "0",
+      "type": "acceptance",
+      "priority": "medium",
+      "description": "Ca tổng hợp nghiệm thu thẻ https://trello.com/c/XpC4pr1t, PR #411. Tách khỏi catalog 406 procedure Selenium: đây là kết luận QA từ nhiều phép kiểm đã chạy, không phải thêm procedure tự động. Không dùng số ca thu thập PASSED làm kết luận nghiệp vụ.",
+      "preconditions": "Có tài khoản fixture riêng đúng vai trò và dữ liệu bài/lớp tương đương. Áp dụng chốt PM mới nhất cho phiên bản kiểm.",
+      "steps": [
+        {
+          "action": "Thực hiện các luồng bàn giao, đọc API và đối chiếu ảnh/quan sát theo gói minh chứng của thẻ.",
+          "expected_result": "Các luồng chức năng ghi trong phạm vi kiểm hoạt động và dữ liệu đọc lại nhất quán."
+        }
+      ],
+      "tags": [
+        "testing-deep-retest-20261124",
+        "task-acceptance",
+        "FE-95"
+      ]
+    },
+    {
+      "title": "[RETEST-TASK] BE-84 — đối chiếu chức năng bàn giao trên Staging",
+      "suite_id": 296,
+      "automation": "0",
+      "type": "acceptance",
+      "priority": "medium",
+      "description": "Ca tổng hợp nghiệm thu thẻ https://trello.com/c/fkBfHScD, PR #417. Tách khỏi catalog 406 procedure Selenium: đây là kết luận QA từ nhiều phép kiểm đã chạy, không phải thêm procedure tự động. Không dùng số ca thu thập PASSED làm kết luận nghiệp vụ.",
+      "preconditions": "Có tài khoản fixture riêng đúng vai trò và dữ liệu bài/lớp tương đương. Áp dụng chốt PM mới nhất cho phiên bản kiểm.",
+      "steps": [
+        {
+          "action": "Thực hiện các luồng bàn giao, đọc API và đối chiếu ảnh/quan sát theo gói minh chứng của thẻ.",
+          "expected_result": "Các luồng chức năng ghi trong phạm vi kiểm hoạt động và dữ liệu đọc lại nhất quán."
+        }
+      ],
+      "tags": [
+        "testing-deep-retest-20261124",
+        "task-acceptance",
+        "BE-84"
+      ]
+    },
+    {
+      "title": "[RETEST-TASK] FE-94 — đối chiếu chức năng bàn giao trên Staging",
+      "suite_id": 290,
+      "automation": "0",
+      "type": "acceptance",
+      "priority": "medium",
+      "description": "Ca tổng hợp nghiệm thu thẻ https://trello.com/c/CC5Hu08D, PR #409. Tách khỏi catalog 406 procedure Selenium: đây là kết luận QA từ nhiều phép kiểm đã chạy, không phải thêm procedure tự động. Không dùng số ca thu thập PASSED làm kết luận nghiệp vụ.",
+      "preconditions": "Có tài khoản fixture riêng đúng vai trò và dữ liệu bài/lớp tương đương. Áp dụng chốt PM mới nhất cho phiên bản kiểm.",
+      "steps": [
+        {
+          "action": "Thực hiện các luồng bàn giao, đọc API và đối chiếu ảnh/quan sát theo gói minh chứng của thẻ.",
+          "expected_result": "Giáo viên xem bài Writing có định dạng hiển thị đúng như nội dung Học viên đã nộp."
+        }
+      ],
+      "tags": [
+        "testing-deep-retest-20261124",
+        "task-acceptance",
+        "FE-94"
+      ]
+    },
+    {
+      "title": "[RETEST-TASK] FE-92 — đối chiếu chức năng bàn giao trên Staging",
+      "suite_id": 278,
+      "automation": "0",
+      "type": "acceptance",
+      "priority": "medium",
+      "description": "Ca tổng hợp nghiệm thu thẻ https://trello.com/c/pKohMgMB, PR #401. Tách khỏi catalog 406 procedure Selenium: đây là kết luận QA từ nhiều phép kiểm đã chạy, không phải thêm procedure tự động. Không dùng số ca thu thập PASSED làm kết luận nghiệp vụ.",
+      "preconditions": "Có tài khoản fixture riêng đúng vai trò và dữ liệu bài/lớp tương đương. Áp dụng chốt PM mới nhất cho phiên bản kiểm.",
+      "steps": [
+        {
+          "action": "Thực hiện các luồng bàn giao, đọc API và đối chiếu ảnh/quan sát theo gói minh chứng của thẻ.",
+          "expected_result": "Các luồng chức năng ghi trong phạm vi kiểm hoạt động và dữ liệu đọc lại nhất quán."
+        }
+      ],
+      "tags": [
+        "testing-deep-retest-20261124",
+        "task-acceptance",
+        "FE-92"
+      ]
+    },
+    {
+      "title": "[RETEST-TASK] FE-98 — đối chiếu chức năng bàn giao trên Staging",
+      "suite_id": 287,
+      "automation": "0",
+      "type": "acceptance",
+      "priority": "medium",
+      "description": "Ca tổng hợp nghiệm thu thẻ https://trello.com/c/kHwBxdCK, PR #398. Tách khỏi catalog 406 procedure Selenium: đây là kết luận QA từ nhiều phép kiểm đã chạy, không phải thêm procedure tự động. Không dùng số ca thu thập PASSED làm kết luận nghiệp vụ.",
+      "preconditions": "Có tài khoản fixture riêng đúng vai trò và dữ liệu bài/lớp tương đương. Áp dụng chốt PM mới nhất cho phiên bản kiểm.",
+      "steps": [
+        {
+          "action": "Thực hiện các luồng bàn giao, đọc API và đối chiếu ảnh/quan sát theo gói minh chứng của thẻ.",
+          "expected_result": "Các luồng chức năng ghi trong phạm vi kiểm hoạt động và dữ liệu đọc lại nhất quán."
+        }
+      ],
+      "tags": [
+        "testing-deep-retest-20261124",
+        "task-acceptance",
+        "FE-98"
+      ]
+    },
+    {
+      "title": "[RETEST-TASK] FE-99 — đối chiếu chức năng bàn giao trên Staging",
+      "suite_id": 280,
+      "automation": "0",
+      "type": "acceptance",
+      "priority": "medium",
+      "description": "Ca tổng hợp nghiệm thu thẻ https://trello.com/c/8ayt4tUB, PR #404. Tách khỏi catalog 406 procedure Selenium: đây là kết luận QA từ nhiều phép kiểm đã chạy, không phải thêm procedure tự động. Không dùng số ca thu thập PASSED làm kết luận nghiệp vụ.",
+      "preconditions": "Có tài khoản fixture riêng đúng vai trò và dữ liệu bài/lớp tương đương. Áp dụng chốt PM mới nhất cho phiên bản kiểm.",
+      "steps": [
+        {
+          "action": "Thực hiện các luồng bàn giao, đọc API và đối chiếu ảnh/quan sát theo gói minh chứng của thẻ.",
+          "expected_result": "Các luồng chức năng ghi trong phạm vi kiểm hoạt động và dữ liệu đọc lại nhất quán."
+        }
+      ],
+      "tags": [
+        "testing-deep-retest-20261124",
+        "task-acceptance",
+        "FE-99"
+      ]
+    },
+    {
+      "title": "[RETEST-TASK] FE-101 — đối chiếu chức năng bàn giao trên Staging",
+      "suite_id": 285,
+      "automation": "0",
+      "type": "acceptance",
+      "priority": "medium",
+      "description": "Ca tổng hợp nghiệm thu thẻ https://trello.com/c/IM6nUskC, PR #388. Tách khỏi catalog 406 procedure Selenium: đây là kết luận QA từ nhiều phép kiểm đã chạy, không phải thêm procedure tự động. Không dùng số ca thu thập PASSED làm kết luận nghiệp vụ.",
+      "preconditions": "Có tài khoản fixture riêng đúng vai trò và dữ liệu bài/lớp tương đương. Áp dụng chốt PM mới nhất cho phiên bản kiểm.",
+      "steps": [
+        {
+          "action": "Thực hiện các luồng bàn giao, đọc API và đối chiếu ảnh/quan sát theo gói minh chứng của thẻ.",
+          "expected_result": "Xóa mềm bảo lưu điểm/báo cáo và cảnh báo rõ ảnh hưởng dữ liệu theo PM."
+        }
+      ],
+      "tags": [
+        "testing-deep-retest-20261124",
+        "task-acceptance",
+        "FE-101"
+      ]
+    },
+    {
+      "title": "[RETEST-TASK] BE-89 — đối chiếu chức năng bàn giao trên Staging",
+      "suite_id": 309,
+      "automation": "0",
+      "type": "acceptance",
+      "priority": "medium",
+      "description": "Ca tổng hợp nghiệm thu thẻ https://trello.com/c/MFIbL4Z1, PR #397. Tách khỏi catalog 406 procedure Selenium: đây là kết luận QA từ nhiều phép kiểm đã chạy, không phải thêm procedure tự động. Không dùng số ca thu thập PASSED làm kết luận nghiệp vụ.",
+      "preconditions": "Có tài khoản fixture riêng đúng vai trò và dữ liệu bài/lớp tương đương. Áp dụng chốt PM mới nhất cho phiên bản kiểm.",
+      "steps": [
+        {
+          "action": "Thực hiện các luồng bàn giao, đọc API và đối chiếu ảnh/quan sát theo gói minh chứng của thẻ.",
+          "expected_result": "Các luồng chức năng ghi trong phạm vi kiểm hoạt động và dữ liệu đọc lại nhất quán."
+        }
+      ],
+      "tags": [
+        "testing-deep-retest-20261124",
+        "task-acceptance",
+        "BE-89"
+      ]
+    },
+    {
+      "title": "[RETEST-TASK] BE-90 — đối chiếu chức năng bàn giao trên Staging",
+      "suite_id": 291,
+      "automation": "0",
+      "type": "acceptance",
+      "priority": "medium",
+      "description": "Ca tổng hợp nghiệm thu thẻ https://trello.com/c/dFQtgh3Y, PR #399. Tách khỏi catalog 406 procedure Selenium: đây là kết luận QA từ nhiều phép kiểm đã chạy, không phải thêm procedure tự động. Không dùng số ca thu thập PASSED làm kết luận nghiệp vụ.",
+      "preconditions": "Có tài khoản fixture riêng đúng vai trò và dữ liệu bài/lớp tương đương. Áp dụng chốt PM mới nhất cho phiên bản kiểm.",
+      "steps": [
+        {
+          "action": "Thực hiện các luồng bàn giao, đọc API và đối chiếu ảnh/quan sát theo gói minh chứng của thẻ.",
+          "expected_result": "Hoàn tất phạm vi thẻ theo tiêu chí đã thống nhất và có bằng chứng runtime đầy đủ."
+        }
+      ],
+      "tags": [
+        "testing-deep-retest-20261124",
+        "task-acceptance",
+        "BE-90"
+      ]
+    },
+    {
+      "title": "[RETEST-TASK] FE-106 — đối chiếu chức năng bàn giao trên Staging",
+      "suite_id": 309,
+      "automation": "0",
+      "type": "acceptance",
+      "priority": "medium",
+      "description": "Ca tổng hợp nghiệm thu thẻ https://trello.com/c/DRDZd30S, PR #412. Tách khỏi catalog 406 procedure Selenium: đây là kết luận QA từ nhiều phép kiểm đã chạy, không phải thêm procedure tự động. Không dùng số ca thu thập PASSED làm kết luận nghiệp vụ.",
+      "preconditions": "Có tài khoản fixture riêng đúng vai trò và dữ liệu bài/lớp tương đương. Áp dụng chốt PM mới nhất cho phiên bản kiểm.",
+      "steps": [
+        {
+          "action": "Thực hiện các luồng bàn giao, đọc API và đối chiếu ảnh/quan sát theo gói minh chứng của thẻ.",
+          "expected_result": "Báo cáo không tràn container ngoài ở CSS viewport 390/414/768/1440px; các nhóm yêu cầu PM được nghiệm thu riêng."
+        }
+      ],
+      "tags": [
+        "testing-deep-retest-20261124",
+        "task-acceptance",
+        "FE-106"
+      ]
+    },
+    {
+      "title": "[RETEST-TASK] FE-83 — đối chiếu chức năng bàn giao trên Staging",
+      "suite_id": 307,
+      "automation": "0",
+      "type": "acceptance",
+      "priority": "medium",
+      "description": "Ca tổng hợp nghiệm thu thẻ https://trello.com/c/5lLwWPCV, PR #418. Tách khỏi catalog 406 procedure Selenium: đây là kết luận QA từ nhiều phép kiểm đã chạy, không phải thêm procedure tự động. Không dùng số ca thu thập PASSED làm kết luận nghiệp vụ.",
+      "preconditions": "Có tài khoản fixture riêng đúng vai trò và dữ liệu bài/lớp tương đương. Áp dụng chốt PM mới nhất cho phiên bản kiểm.",
+      "steps": [
+        {
+          "action": "Thực hiện các luồng bàn giao, đọc API và đối chiếu ảnh/quan sát theo gói minh chứng của thẻ.",
+          "expected_result": "Hoàn tất phạm vi thẻ theo tiêu chí đã thống nhất và có bằng chứng runtime đầy đủ."
+        }
+      ],
+      "tags": [
+        "testing-deep-retest-20261124",
+        "task-acceptance",
+        "FE-83"
+      ]
+    },
+    {
+      "title": "[RETEST-TASK] FE-107 — đối chiếu chức năng bàn giao trên Staging",
+      "suite_id": 310,
+      "automation": "0",
+      "type": "acceptance",
+      "priority": "medium",
+      "description": "Ca tổng hợp nghiệm thu thẻ https://trello.com/c/iEk3fEQu, PR #419. Tách khỏi catalog 406 procedure Selenium: đây là kết luận QA từ nhiều phép kiểm đã chạy, không phải thêm procedure tự động. Không dùng số ca thu thập PASSED làm kết luận nghiệp vụ.",
+      "preconditions": "Có tài khoản fixture riêng đúng vai trò và dữ liệu bài/lớp tương đương. Áp dụng chốt PM mới nhất cho phiên bản kiểm.",
+      "steps": [
+        {
+          "action": "Thực hiện các luồng bàn giao, đọc API và đối chiếu ảnh/quan sát theo gói minh chứng của thẻ.",
+          "expected_result": "Có hướng dẫn liên hệ khi Giáo viên chưa có lớp; lỗi thiếu email hiện bằng chữ tại thời điểm submit."
+        }
+      ],
+      "tags": [
+        "testing-deep-retest-20261124",
+        "task-acceptance",
+        "FE-107"
+      ]
+    },
+    {
+      "title": "[RETEST-TASK] FE-108 — đối chiếu chức năng bàn giao trên Staging",
+      "suite_id": 299,
+      "automation": "0",
+      "type": "acceptance",
+      "priority": "medium",
+      "description": "Ca tổng hợp nghiệm thu thẻ https://trello.com/c/9b6DEtvD, PR #420. Tách khỏi catalog 406 procedure Selenium: đây là kết luận QA từ nhiều phép kiểm đã chạy, không phải thêm procedure tự động. Không dùng số ca thu thập PASSED làm kết luận nghiệp vụ.",
+      "preconditions": "Có tài khoản fixture riêng đúng vai trò và dữ liệu bài/lớp tương đương. Áp dụng chốt PM mới nhất cho phiên bản kiểm.",
+      "steps": [
+        {
+          "action": "Thực hiện các luồng bàn giao, đọc API và đối chiếu ảnh/quan sát theo gói minh chứng của thẻ.",
+          "expected_result": "Hoàn tất phạm vi thẻ theo tiêu chí đã thống nhất và có bằng chứng runtime đầy đủ."
+        }
+      ],
+      "tags": [
+        "testing-deep-retest-20261124",
+        "task-acceptance",
+        "FE-108"
+      ]
+    }
+  ],
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"created\":13,\"ids\":[5504,5505,5506,5507,5508,5509,5510,5511,5512,5513,5514,5515,5516]}"
+      }
+    ],
+    "structuredContent": {
+      "created": 13,
+      "ids": [
+        5504,
+        5505,
+        5506,
+        5507,
+        5508,
+        5509,
+        5510,
+        5511,
+        5512,
+        5513,
+        5514,
+        5515,
+        5516
+      ]
+    }
+  }
+}

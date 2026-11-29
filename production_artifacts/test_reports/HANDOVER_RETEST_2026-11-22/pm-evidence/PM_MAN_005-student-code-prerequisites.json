@@ -1,0 +1,16 @@
+{
+  "before": {
+    "email": "sel1795345985349697688-student-dd07627a62@example.invalid",
+    "fullName": "Selenium student ddahgchagc",
+    "id": 4902,
+    "role": "STUDENT",
+    "status": "ACTIVE"
+  },
+  "other": {
+    "email": "sel1795345985349697688-other-9d223e7707@example.invalid",
+    "fullName": "Selenium other jdccdehhah",
+    "id": 4905,
+    "role": "STUDENT",
+    "status": "ACTIVE"
+  }
+}

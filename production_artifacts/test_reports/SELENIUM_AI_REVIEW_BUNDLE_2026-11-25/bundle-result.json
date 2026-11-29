@@ -1,0 +1,25 @@
+{
+  "zip": "D:\\ki7\\prj1\\exports\\EnglishHub-Selenium-AI-Review-20261125-000412.zip",
+  "folder": "D:\\ki7\\prj1\\exports\\EnglishHub-Selenium-AI-Review-20261125-000412",
+  "zipBytes": 193246629,
+  "zipMiB": 184.29,
+  "files": 4579,
+  "sha256": "f129693337a95f895419e825e52a8f32ac8b4b708473fabc878efb70a1737220",
+  "catalog": 406,
+  "procedures": 402,
+  "excluded": 4,
+  "internalChecksPassed": 49,
+  "sanitizedFiles": 80,
+  "verification": "CRC all ZIP entries, staged-file SHA256 manifest, known environment-value scan, source/registry inventory verified",
+  "codeOnly": {
+    "zip": "D:\\ki7\\prj1\\exports\\EnglishHub-Selenium-AI-Review-20261125-000412-Code-Only.zip",
+    "zipMiB": 16.01,
+    "sha256": "597dbf68a9fceb8dac302b687ff8716bd1698a078b35591e7e2aef7e04b6db22",
+    "includesAllSeleniumSource": true,
+    "includesRuntimeScreenshots": false
+  },
+  "sanitizedSourceInternalChecks": {
+    "passed": 49,
+    "failed": 0
+  }
+}

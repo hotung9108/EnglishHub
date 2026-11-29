@@ -1,0 +1,464 @@
+{
+  "controls": [
+    {
+      "disabled": null,
+      "href": "/teacher/classes",
+      "label": null,
+      "text": "Lớp học của tôi",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Xuất CSV",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Giao bài tập",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Sổ điểm & Học viên\n2",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Danh sách Bài tập\n6",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Đánh giá 4 kỹ năng",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Quản lý thành viên\n2",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Tất cả (2)",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Vượt trội (0)",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Đạt chuẩn (1)",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Cần hỗ trợ (1)",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "",
+      "title": "Điều chỉnh điểm (Kèm lý do kiểm toán UC031)"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "",
+      "title": "Xem chi tiết học viên"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "",
+      "title": "Điều chỉnh điểm (Kèm lý do kiểm toán UC031)"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "",
+      "title": "Xem chi tiết học viên"
+    },
+    {
+      "disabled": true,
+      "href": null,
+      "label": "Trang đầu",
+      "text": "",
+      "title": "Trang đầu"
+    },
+    {
+      "disabled": true,
+      "href": null,
+      "label": "Trang trước",
+      "text": "",
+      "title": "Trang trước"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": "Trang 1",
+      "text": "1",
+      "title": ""
+    },
+    {
+      "disabled": true,
+      "href": null,
+      "label": "Trang sau",
+      "text": "",
+      "title": "Trang sau"
+    },
+    {
+      "disabled": true,
+      "href": null,
+      "label": "Trang cuối",
+      "text": "",
+      "title": "Trang cuối"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Đóng",
+      "title": ""
+    },
+    {
+      "disabled": true,
+      "href": null,
+      "label": null,
+      "text": "Lưu đánh giá",
+      "title": ""
+    }
+  ],
+  "fields": [
+    {
+      "disabled": false,
+      "placeholder": "Tìm kiếm theo tên hoặc mã HV...",
+      "readOnly": false,
+      "required": false,
+      "tag": "INPUT",
+      "type": "text",
+      "valid": true,
+      "validationMessage": "",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "required": false,
+      "tag": "SELECT",
+      "type": "select-one",
+      "valid": true,
+      "validationMessage": "",
+      "value": "10"
+    },
+    {
+      "disabled": false,
+      "placeholder": "Nhập nhận xét hoặc hướng dẫn ôn tập cho học viên này...",
+      "readOnly": false,
+      "required": false,
+      "tag": "TEXTAREA",
+      "type": "textarea",
+      "valid": true,
+      "validationMessage": "",
+      "value": ""
+    }
+  ],
+  "network": [
+    {
+      "at": "2026-11-16T13:25:20.634Z",
+      "durationMs": 98,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel179483540013330fc1c-teacher-2c16a6b4db@example.invalid",
+        "fullName": "Selenium teacher ccbgagbedb",
+        "id": 1423,
+        "role": "TEACHER",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:25:21.193Z",
+      "durationMs": 250,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "id": 158,
+            "name": "SEL179483540013330fc1c-Main-db7f2d",
+            "status": "ACTIVE",
+            "teacherId": 1423
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:25:21.402Z",
+      "durationMs": 210,
+      "method": "GET",
+      "path": "/api/v1/classes/158/assignments",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-11-23T13:25:16.569Z",
+            "id": 495,
+            "skills": [
+              "READING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL179483540013330fc1c-READING-c1cfe3384d"
+          },
+          {
+            "closeAt": "2026-11-23T13:24:35.77Z",
+            "id": 494,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL179483540013330fc1c-WRITING-8a07e1860a"
+          },
+          {
+            "closeAt": "2026-11-23T13:24:00Z",
+            "id": 493,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "CLOSED",
+            "title": "SEL179483540013330fc1c-WRITING-5de3c7ecf0"
+          },
+          {
+            "closeAt": "2026-11-23T13:24:12.197Z",
+            "id": 492,
+            "skills": [
+              "READING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL179483540013330fc1c-READING-ff09fde6e1"
+          },
+          {
+            "closeAt": "2026-11-23T13:23:59.676Z",
+            "id": 491,
+            "skills": [
+              "READING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL179483540013330fc1c-READING-c20c1d9258"
+          },
+          {
+            "closeAt": "2026-11-23T13:23:31Z",
+            "id": 490,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL179483540013330fc1c-WRITING-07fdeb0fc4"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 6
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:25:21.482Z",
+      "durationMs": 290,
+      "method": "GET",
+      "path": "/api/v1/classes/158",
+      "query": "",
+      "response": {
+        "description": null,
+        "endDate": "2027-11-16",
+        "id": 158,
+        "level": "B1",
+        "memberCount": 2,
+        "name": "SEL179483540013330fc1c-Main-db7f2d",
+        "startDate": "2026-11-09",
+        "status": "ACTIVE",
+        "teacher": {
+          "fullName": "Selenium teacher ccbgagbedb",
+          "id": 1423
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:25:21.502Z",
+      "durationMs": 309,
+      "method": "GET",
+      "path": "/api/v1/classes/158/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student eeidjcbefe",
+            "memberId": 512,
+            "studentCode": null,
+            "studentId": 1424
+          },
+          {
+            "fullName": "Selenium other agjbeifaca",
+            "memberId": 513,
+            "studentCode": null,
+            "studentId": 1426
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:25:21.618Z",
+      "durationMs": 426,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?classId=158&page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "assignmentId": 494,
+            "attemptNumber": 1,
+            "id": 341,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": null,
+                  "maxScoreSnapshot": 10,
+                  "status": "AI_GRADED"
+                },
+                "id": 374,
+                "moduleId": 523,
+                "skill": "WRITING",
+                "status": "SUBMITTED",
+                "taskType": "ESSAY"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 1424,
+            "submittedAt": "2026-11-16T13:24:40.388131Z"
+          },
+          {
+            "assignmentId": 492,
+            "attemptNumber": 1,
+            "id": 340,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 2.5,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                },
+                "id": 373,
+                "moduleId": 521,
+                "skill": "READING",
+                "status": "GRADED",
+                "taskType": "QUIZ"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 1424,
+            "submittedAt": "2026-11-16T13:24:24.41434Z"
+          },
+          {
+            "assignmentId": 491,
+            "attemptNumber": 1,
+            "id": 339,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 10,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                },
+                "id": 372,
+                "moduleId": 520,
+                "skill": "READING",
+                "status": "GRADED",
+                "taskType": "QUIZ"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 1424,
+            "submittedAt": "2026-11-16T13:24:10.31319Z"
+          },
+          {
+            "assignmentId": 490,
+            "attemptNumber": 1,
+            "id": 338,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 6,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                },
+                "id": 371,
+                "moduleId": 519,
+                "skill": "WRITING",
+                "status": "SUBMITTED",
+                "taskType": "ESSAY"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 1424,
+            "submittedAt": "2026-11-16T13:23:35.821099Z"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 4
+        }
+      },
+      "status": 200
+    }
+  ],
+  "text": "EnglishHub\nGiáo viên\nTỔNG QUAN\nTổng quan\nGIẢNG DẠY\nLớp học của tôi\nQuản lý bài tập\nKẾT QUẢ & TIẾN ĐỘ\nTiến độ học tập lớp\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSC\nSelenium teacher ccbgagbedb\nGiáo viên\nLớp học của tôi\nSEL179483540013330fc1c-Main-db7f2d\nTiến độ học tập\nĐang hoạt động\nSEL179483540013330fc1c-Main-db7f2d\n2 học viên\nB1\n9/11/2026 - 16/11/2027\nSelenium teacher ccbgagbedb\nXuất CSV\nGiao bài tập\nTổng số học viên\n2\nhọc viên\n6 bài tập đã giao\nTỷ lệ hoàn thành\n33%\n4 / 12 lượt nộp bài\nĐiểm trung bình lớp\n6.2\n/ 10\n0 bài đã chấm điểm\nCần theo dõi & hỗ trợ\n1\nhọc viên\nĐiểm TB < 6.0 hoặc nộp < 60%\nSổ điểm & Học viên\n2\nDanh sách Bài tập\n6\nĐánh giá 4 kỹ năng\nQuản lý thành viên\n2\nTất cả (2)\nVượt trội (0)\nĐạt chuẩn (1)\nCần hỗ trợ (1)\nHỌC VIÊN\tTIẾN ĐỘ NỘP\tWRITING\tSPEAKING\tREADING\tLISTENING\tĐIỂM TB\tTRẠNG THÁI\tCHI TIẾT\n\nSelenium student eeidjcbefe\nHV-1424\n\t\n4/6\n67%\n\t6\t—\t6.3\t—\t6.2\tĐạt chuẩn\t\n\n\nSelenium other agjbeifaca\nHV-1426\n\t\n0/6\n0%\n\t—\t—\t—\t—\t—\tCần hỗ trợ\t\nHiển thị 1 - 2 trên tổng số 2 học viên\nSố dòng:\n5\n10\n20\n1\nSelenium other agjbeifaca\nHV-1426\nĐiểm trung bình (Overall)\n—\nCần hỗ trợ\nChi tiết 4 Kỹ năng\nWriting\n—\nSpeaking\n—\nReading\n—\nListening\n—\nTiến độ làm bài\nBài tập hoàn thành:\n0 / 6\nHoạt động gần nhất:\n—\nLịch sử đánh giá & nhận xét\nĐang tải lịch sử nhận xét...\nNhận xét mới cho học viên\nĐóng\nLưu đánh giá",
+  "url": "https://staging.hotung9108.me/teacher/classes/158"
+}

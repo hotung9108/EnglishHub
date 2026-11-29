@@ -1,0 +1,36 @@
+{
+  "wordCount": 19,
+  "submissionId": 325,
+  "submissionModuleId": 355,
+  "triggerStatus": 202,
+  "trigger": {
+    "message": "Đã gửi yêu cầu phân tích, vui lòng chờ."
+  },
+  "grading": {
+    "id": 355,
+    "method": "TEACHER_MANUAL",
+    "status": "FAILED",
+    "finalScore": null
+  },
+  "suggestion": {
+    "status": 200,
+    "data": {
+      "submissionModuleId": 355,
+      "gradingId": 355,
+      "skill": "WRITING",
+      "status": "FAILED",
+      "suggestedScore": null,
+      "maxScore": 10,
+      "aiFeedback": null,
+      "criteriaScores": null,
+      "metrics": null,
+      "annotations": [],
+      "transcript": null,
+      "modelUsed": null,
+      "providerUsed": null,
+      "canTriggerAi": true,
+      "fallbackManualGradingAvailable": true,
+      "fallbackMessage": "AI phân tích gặp lỗi hoặc quá thời gian chờ (timeout). Giáo viên có thể thử lại bằng nút 'Phân tích lại' hoặc thực hiện chấm thủ công theo cơ chế dự phòng PP R6 (gọi PUT /api/v1/gradings/355)."
+    }
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "warning": "Xóa bài tập\nBạn có chắc chắn muốn xóa bài tập \"SEL1795880482070f2fabf-READING-c87fee0f4b\" không? Bài tập này có thể đã có bài nộp của học viên. Thao tác xóa mềm sẽ ẩn bài tập khỏi danh sách làm bài, nhưng toàn bộ kết quả điểm số và lịch sử bài nộp của học viên trước đó vẫn được bảo lưu an toàn trong báo cáo và sổ điểm.\nHủy\nXác nhận",
+  "cancelPreserved": true,
+  "hiddenAfterConfirm": true,
+  "access": [
+    {
+      "role": "admin",
+      "path": "/gradings/1626",
+      "status": 200,
+      "data": {
+        "id": 1626,
+        "submissionModuleId": 1626,
+        "method": "TEACHER_MANUAL",
+        "status": "COMPLETED",
+        "aiFeedback": null,
+        "aiTranscript": null,
+        "finalScore": 7,
+        "finalFeedback": "Giữ nguyên điểm sau xóa mềm",
+        "maxScoreSnapshot": 10,
+        "reviewedBy": 6446,
+        "reviewedAt": "2026-11-28T15:41:45.381777Z",
+        "gradedAt": "2026-11-28T15:41:45.381777Z",
+        "aiInstructionSnapshot": null
+      }
+    },
+    {
+      "role": "admin",
+      "path": "/gradings/1626/change-logs",
+      "status": 200,
+      "data": {
+        "data": [
+          {
+            "changedBy": "Selenium teacher bchfiaaihb",
+            "oldScore": 10,
+            "newScore": 7,
+            "note": "Independent QA delete retest",
+            "changedAt": "2026-11-28T15:41:45.381777Z"
+          }
+        ]
+      }
+    },
+    {
+      "role": "admin",
+      "path": "/submissions/1555",
+      "status": 200,
+      "data": {
+        "id": 1555,
+        "assignmentId": 2133,
+        "studentId": 6447,
+        "attemptNumber": 1,
+        "status": "SUBMITTED",
+        "submittedAt": "2026-11-28T15:41:44.470996Z",
+        "createdAt": "2026-11-28T15:41:43.449862Z",
+        "modules": [
+          {
+            "id": 1626,
+            "moduleId": 2196,
+            "skill": "READING",
+            "taskType": "QUIZ",
+            "status": "GRADED",
+            "grading": {
+              "id": 1626,
+              "method": "TEACHER_MANUAL",
+              "status": "COMPLETED",
+              "finalScore": 7,
+              "maxScoreSnapshot": 10,
+              "aiFeedback": null,
+              "finalFeedback": "Giữ nguyên điểm sau xóa mềm"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "role": "teacher",
+      "path": "/gradings/1626",
+      "status": 404,
+      "data": {
+        "error": "Không tìm thấy bản chấm điểm."
+      }
+    },
+    {
+      "role": "teacher",
+      "path": "/gradings/1626/change-logs",
+      "status": 404,
+      "data": {
+        "error": "Không tìm thấy bản chấm điểm."
+      }
+    },
+    {
+      "role": "teacher",
+      "path": "/submissions/1555",
+      "status": 200,
+      "data": {
+        "id": 1555,
+        "assignmentId": 2133,
+        "studentId": 6447,
+        "attemptNumber": 1,
+        "status": "SUBMITTED",
+        "submittedAt": "2026-11-28T15:41:44.470996Z",
+        "createdAt": "2026-11-28T15:41:43.449862Z",
+        "modules": [
+          {
+            "id": 1626,
+            "moduleId": 2196,
+            "skill": "READING",
+            "taskType": "QUIZ",
+            "status": "GRADED",
+            "grading": {
+              "id": 1626,
+              "method": "TEACHER_MANUAL",
+              "status": "COMPLETED",
+              "finalScore": 7,
+              "maxScoreSnapshot": 10,
+              "aiFeedback": null,
+              "finalFeedback": "Giữ nguyên điểm sau xóa mềm"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "role": "student",
+      "path": "/gradings/1626",
+      "status": 404,
+      "data": {
+        "error": "Không tìm thấy bản chấm điểm."
+      }
+    },
+    {
+      "role": "student",
+      "path": "/gradings/1626/change-logs",
+      "status": 403,
+      "data": {
+        "error": "Bạn không có quyền thực hiện thao tác này."
+      }
+    },
+    {
+      "role": "student",
+      "path": "/submissions/1555",
+      "status": 200,
+      "data": {
+        "id": 1555,
+        "assignmentId": 2133,
+        "studentId": 6447,
+        "attemptNumber": 1,
+        "status": "SUBMITTED",
+        "submittedAt": "2026-11-28T15:41:44.470996Z",
+        "createdAt": "2026-11-28T15:41:43.449862Z",
+        "modules": [
+          {
+            "id": 1626,
+            "moduleId": 2196,
+            "skill": "READING",
+            "taskType": "QUIZ",
+            "status": "GRADED",
+            "grading": {
+              "id": 1626,
+              "method": "TEACHER_MANUAL",
+              "status": "COMPLETED",
+              "finalScore": 7,
+              "maxScoreSnapshot": 10,
+              "aiFeedback": null,
+              "finalFeedback": "Giữ nguyên điểm sau xóa mềm"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "reports": [
+    {
+      "role": "admin",
+      "status": 200,
+      "data": {
+        "studentId": 6447,
+        "studentName": "Selenium student gacecefffe",
+        "classId": 709,
+        "skillAverages": [],
+        "scoreTimeline": []
+      }
+    },
+    {
+      "role": "teacher",
+      "status": 200,
+      "data": {
+        "studentId": 6447,
+        "studentName": "Selenium student gacecefffe",
+        "classId": 709,
+        "skillAverages": [],
+        "scoreTimeline": []
+      }
+    },
+    {
+      "role": "student",
+      "status": 200,
+      "data": {
+        "studentId": 6447,
+        "studentName": "Selenium student gacecefffe",
+        "classId": 709,
+        "skillAverages": [],
+        "scoreTimeline": []
+      }
+    }
+  ],
+  "warningMentionsPreservation": true
+}

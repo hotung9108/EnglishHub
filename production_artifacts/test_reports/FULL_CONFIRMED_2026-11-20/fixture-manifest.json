@@ -1,0 +1,62 @@
+[
+  {
+    "path": "test/selenium/fixtures/requirements/writing-0.docx",
+    "bytes": 36567,
+    "sha256": "2624c6478320831293b58ef836b21130cc44b69ddca20bc7622ffbb8937472af"
+  },
+  {
+    "path": "test/selenium/fixtures/requirements/writing-0.pdf",
+    "bytes": 1331,
+    "sha256": "9cb5f8178f9da13eeea2d3664659b7f4c6565c0174e97627f69e3e57d85a5be1"
+  },
+  {
+    "path": "test/selenium/fixtures/requirements/writing-19.docx",
+    "bytes": 36589,
+    "sha256": "c5fa58079a783db2f005d8cb8d433215b842e91233c2ea17cb8897a21d982d4d"
+  },
+  {
+    "path": "test/selenium/fixtures/requirements/writing-19.pdf",
+    "bytes": 1354,
+    "sha256": "f886495162e80b9b393d5df8b10cf69c131749ac2b748f30d320adf8e6add3d1"
+  },
+  {
+    "path": "test/selenium/fixtures/requirements/writing-20.docx",
+    "bytes": 36589,
+    "sha256": "d34b87440d87794099292da10fcf8dfe888b90516a9db2bc3e1c2164aa4a69e4"
+  },
+  {
+    "path": "test/selenium/fixtures/requirements/writing-20.pdf",
+    "bytes": 1354,
+    "sha256": "ca73e81d13f3a574829e1d38ee250a6faf05ecdfad845470efa885cbf9102657"
+  },
+  {
+    "path": "test/selenium/fixtures/requirements/writing-21.docx",
+    "bytes": 36588,
+    "sha256": "af43d3515abd94e2d15673b8e3adf804a310f4a32b5da69d007ebdafa6f12d4f"
+  },
+  {
+    "path": "test/selenium/fixtures/requirements/writing-21.pdf",
+    "bytes": 1354,
+    "sha256": "62bfe5ae470dada604a76b61a494a8eb2805a7c9e76b964d65fc507a72c5f823"
+  },
+  {
+    "path": "test/selenium/fixtures/requirements/writing-30.doc",
+    "bytes": 83968,
+    "sha256": "f234f8fe0d04a62f25a16e109ebc3bc58e01753a34dba79a721b858f94962414"
+  },
+  {
+    "path": "test/selenium/fixtures/requirements/writing-30.docx",
+    "bytes": 36589,
+    "sha256": "5f1a868ab6cabe730cd7410c7fda8e8a992a44c63a7d5d995f93748aca95f543"
+  },
+  {
+    "path": "test/selenium/fixtures/requirements/writing-30.pdf",
+    "bytes": 1356,
+    "sha256": "854ff4e55a95abf286778c7581d5290ef2c2296aabab675f8601433477751b26"
+  },
+  {
+    "path": "test/selenium/fixtures/requirements/writing-30.txt",
+    "bytes": 269,
+    "sha256": "2cd91cdb429a3ff0ecb87f78769e84ba3c70e0f91363878aeda904b9c4366e20"
+  }
+]

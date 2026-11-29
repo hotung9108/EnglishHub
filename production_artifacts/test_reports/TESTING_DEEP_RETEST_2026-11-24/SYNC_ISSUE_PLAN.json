@@ -1,0 +1,134 @@
+[
+  {
+    "number": 350,
+    "task": "BE-84",
+    "close": true,
+    "note": "Đã mở lại bài CLOSED với hạn tương lai thành PUBLISHED qua API và thao tác danh sách; đọc lại đúng trạng thái. Luồng từng trả 400 đã đạt trên bản kiểm."
+  },
+  {
+    "number": 352,
+    "task": "BE-84",
+    "close": false,
+    "note": "Giảm cap dưới số lượt đã dùng trả 200, chặn lượt mới 400, lượt đang làm vẫn nộp được và điểm cũ giữ nguyên; phù hợp chốt PM. Chưa kiểm đủ thao tác sửa cap qua UI theo toàn bộ issue, giữ mở phần này."
+  },
+  {
+    "number": 358,
+    "task": "BE-84",
+    "close": false,
+    "note": "Phần cap/lượt đang làm/bảo lưu điểm đã đạt theo chốt PM. Chưa kiểm thay cấu trúc module sau khi có lượt nộp; không lấy kết quả cap để đóng cả phạm vi issue."
+  },
+  {
+    "number": 349,
+    "task": "FE-98",
+    "close": true,
+    "note": "Đã kiểm từ danh sách: hủy mở giữ DRAFT, xác nhận mở PUBLISHED; hủy khóa giữ PUBLISHED, khóa CLOSED, mở lại với hạn tương lai PUBLISHED. API đọc lại sau từng thao tác khớp."
+  },
+  {
+    "number": 337,
+    "task": "FE-99",
+    "close": true,
+    "note": "Admin sửa chuyên môn và API đọc lại đúng; Giáo viên chỉ xem, readOnly. Gọi PUT hồ sơ Giáo viên kèm specialization khác cũng không đổi chuyên môn do Admin đặt. Đạt theo chốt PM trên thẻ."
+  },
+  {
+    "number": 341,
+    "task": "FE-99",
+    "close": true,
+    "note": "Tài khoản Giáo viên fixture LOCKED hiển thị nhãn Đã khóa trên danh sách/chi tiết, chuyên môn vẫn lấy dữ liệu thật. Không còn hiển thị Nghỉ phép trong ca đã kiểm."
+  },
+  {
+    "number": 338,
+    "task": "FE-99",
+    "close": false,
+    "note": "Đã xác nhận Admin sửa chuyên môn Giáo viên. Issue còn đường sửa hồ sơ Học viên và các thao tác lưu/hủy khác; lượt này chưa phủ đủ để đóng toàn bộ #338."
+  },
+  {
+    "number": 351,
+    "task": "FE-101",
+    "close": false,
+    "note": "Chưa đạt theo chốt PM: modal không nói rõ bảo lưu kết quả. Trước xóa có điểm 7/10 và timeline 70%; sau xóa timeline/skillAverages rỗng. Admin vẫn GET bản chấm 200, Giáo viên/Học viên GET 404. Không kết luận DB xóa điểm. @Maloque18705 nhờ phối hợp Backend xử lý quyền/lịch sử báo cáo; phần modal có thể làm cùng FE-106 theo PM."
+  },
+  {
+    "number": 356,
+    "task": "FE-101",
+    "close": false,
+    "note": "Kiểm lại phần cảnh báo câu chưa làm và các thao tác rà soát đạt. Issue đã đóng nên giữ nguyên; FE-101 về Ongoing do lỗi riêng #351, không phải vì cảnh báo bài trống."
+  },
+  {
+    "number": 154,
+    "task": "FE-83",
+    "close": false,
+    "note": "Đã có file tải: CSV 439 bytes trong 372ms, BOM efbbbf, đúng dữ liệu đã nộp/chưa nộp và điểm fixture. Nhưng thẻ yêu cầu .xlsx, file hiện tại .csv; chưa có chốt PM thay định dạng. @tuanpham21105 @hotung9108 nhờ đối chiếu tiêu chí. Giữ mở, không còn ghi triệu chứng thiếu nút/không tải file."
+  },
+  {
+    "number": 376,
+    "task": "FE-107",
+    "close": true,
+    "note": "Email và Mật khẩu trên login đều có dấu sao nhìn thấy cạnh nhãn. Không chỉ dựa vào thuộc tính HTML required; đã có ảnh đối chiếu."
+  },
+  {
+    "number": 377,
+    "task": "FE-107",
+    "close": false,
+    "note": "Email trống bị native required chặn khi submit nhưng chưa hiện lỗi chữ đỏ ngay; sau blur mới thấy lỗi inline. @Maloque18705 nhờ xử lý đúng thời điểm submit và kiểm lại, không ghi nhầm thành hoàn toàn không có lỗi chữ."
+  },
+  {
+    "number": 366,
+    "task": "FE-107",
+    "close": true,
+    "note": "Tên lớp để trống có dòng lỗi 'Vui lòng nhập tên lớp học.' sau rời ô; nút bước tiếp bị chặn, không có request tạo lớp. Đã có phản hồi bằng chữ theo phạm vi issue."
+  },
+  {
+    "number": 368,
+    "task": "FE-107",
+    "close": false,
+    "note": "Học viên chưa có lớp đã có hướng dẫn. Giáo viên chưa có lớp vẫn chỉ thấy gợi ý đổi từ khóa/bộ lọc, chưa có hướng dẫn liên hệ. Phần Giáo viên đã được bổ sung vào phạm vi thẻ/bình luận trước, chưa thấy PM loại bỏ. @Maloque18705 nhờ hoàn thiện nhánh này."
+  },
+  {
+    "number": 378,
+    "task": "FE-107",
+    "close": true,
+    "note": "Mở đúng hồ sơ Học viên fixture chưa có bài, chờ tải xong: có lời nhắc dữ liệu đánh giá còn hạn chế. Đã đối chiếu ảnh và JSON quan sát."
+  },
+  {
+    "number": 408,
+    "task": "FE-107",
+    "close": true,
+    "note": "Tiêu đề bài và tên module có nhãn riêng nhìn thấy, liên kết đúng trường nhập; không còn chỉ dựa vào placeholder. Đã kiểm trực tiếp màn tạo bài và dữ liệu nhãn."
+  },
+  {
+    "number": 406,
+    "task": "FE-107",
+    "close": false,
+    "note": "Guard giao diện chặn mật khẩu mới trùng đã đạt trong luồng đã kiểm. Chưa kiểm đủ API trực tiếp và 3 vai trò theo chốt PM/BE-91, nên chưa đóng #406. @Maloque18705 @doanthaison2706 phần FE và BE cần nghiệm thu riêng, không dùng PASS UI thay cho Backend 400."
+  },
+  {
+    "number": 209,
+    "task": "FE-108",
+    "close": true,
+    "note": "Chủ động chặn POST tạo module: có cảnh báo không phát hành, bài giữ DRAFT và không gọi PATCH publish. Đây là kiểm lỗi mạng có kiểm soát; không gọi lỗi do QA tạo là lỗi dịch vụ thật."
+  },
+  {
+    "number": 369,
+    "task": "FE-108",
+    "close": true,
+    "note": "Danh sách đã có bộ lọc Mở/Đóng/Nháp. Với lớp fixture, từng lựa chọn trả đúng bài PUBLISHED/CLOSED/DRAFT; có API/dữ liệu đối chiếu."
+  },
+  {
+    "number": 379,
+    "task": "FE-108",
+    "close": false,
+    "note": "Trên đúng màn Giáo viên, Writing có lượt AI_GRADED: điểm 3,5 tự hiện trước F5 và giữ sau F5. Speaking phía Giáo viên trả FAILED, các lượt Học viên cuối cũng FAILED từ Backend nên chưa nghiệm thu đủ Writing/Speaking. @Maloque18705 @tuanpham21105 nhờ kiểm dịch vụ AI và bàn giao luồng thành công để retest. Không dùng route cũ /student/submissions/{id}/result (404), không coi 202 là AI hoàn tất."
+  },
+  {
+    "number": 374,
+    "task": "FE-106",
+    "close": false,
+    "note": "Bản kiểm đã có 7 thẻ chỉ số, 5 KPI chính khớp overview. Issue còn phổ điểm và đối chiếu số liệu tổng người dùng/tổng bài nộp; lượt này chưa đủ bằng chứng phủ hết để đóng. Không lấy lỗi responsive để thay cho lỗi thiếu chỉ số cũ."
+  },
+  {
+    "number": 375,
+    "task": "FE-106",
+    "close": false,
+    "note": "Lượt kiểm sâu đã kiểm KPI/CSV/route/responsive, chưa chạy riêng khoảng ngày không có dữ liệu theo toàn bộ bước của #375. Giữ mở vì chưa đủ kiểm, không kết luận lỗi cũ còn tái hiện chỉ từ ảnh responsive."
+  }
+]

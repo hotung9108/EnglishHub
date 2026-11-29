@@ -1,0 +1,249 @@
+[
+  {
+    "old": "remake/admin.js",
+    "new": "admin/accounts.cases.js",
+    "oldSha256": "b74c42c93996b049d279a22b2c84c61ae501334a14902ddcdf16df047a39db68"
+  },
+  {
+    "old": "remake/assignments.js",
+    "new": "teacher/assignments.cases.js",
+    "oldSha256": "1b513a53f286893f878bfcf5a94ed8c5e693e8b9a4882092d9538b634a3b8c56"
+  },
+  {
+    "old": "remake/learning.js",
+    "new": "student/attempts.cases.js",
+    "oldSha256": "a733b1953af56a71d37617dd3cb8584ee4c9b21def6d9202445dd40d3089fcd1"
+  },
+  {
+    "old": "remake/login.js",
+    "new": "common/auth.cases.js",
+    "oldSha256": "f19cf2a2e6c531f76c49f0496e6c56ee294345055584c978298f647350fb9699"
+  },
+  {
+    "old": "remake/personal.js",
+    "new": "common/profile.cases.js",
+    "oldSha256": "27f8f5a623ae75452345c6ef3e3b4186a687df3a137aa25451541c43c8eedeec"
+  },
+  {
+    "old": "remake/nfr.js",
+    "new": "common/nfr.cases.js",
+    "oldSha256": "b0df60562c4f683ef66a17a6fd50ec95b5f099657e835a7a057b7a62a4c7dc69"
+  },
+  {
+    "old": "remake/ui.js",
+    "new": "common/ui/ui.js",
+    "oldSha256": "5a57f300e6f24a92ca8e0f44f96ca0a1ebb02e6efbeed5524eeb90248644adb9"
+  },
+  {
+    "old": "remake/core.js",
+    "new": "common/runner/core.js",
+    "oldSha256": "e767202ea7709af92bf206af0d7d1d0efdab94b4f844e207ffc287ee4af7e564"
+  },
+  {
+    "old": "remake/fixtures.js",
+    "new": "common/fixtures/pool.js",
+    "oldSha256": "2a98a9063f05aa6b4c75da217660b6a85054fcfb6bc033c1c18700dc29caac0e"
+  },
+  {
+    "old": "remake/browser-observer.js",
+    "new": "common/runner/browser-observer.js",
+    "oldSha256": "8d58fe9d2a6767fd1916a51d637cad42282555f8fe9d9a438296a61a4b8020e3"
+  },
+  {
+    "old": "remake/report-viewer.js",
+    "new": "common/runner/report-viewer.js",
+    "oldSha256": "30dfd0dca668bdad680f8baddcce3f3f390f7d4a3d7d7b79afc098edd198feb7"
+  },
+  {
+    "old": "remake/time.js",
+    "new": "common/time.js",
+    "oldSha256": "927b186edbdf96ba6769de0e40c1e1c04072b939b7772a782e3cf325d6e4bbbb"
+  },
+  {
+    "old": "remake/csv-evidence.js",
+    "new": "common/csv-evidence.js",
+    "oldSha256": "fe153afbd947ae7a251c5dbd292429a2805aff033a603dc46b76d5684c82607a"
+  },
+  {
+    "old": "remake/provenance.js",
+    "new": "common/runner/provenance.js",
+    "oldSha256": "45ee3f541ef35cf0591d475d15a1e5a67a0ad71767057dab9381d7d0a0c28886"
+  },
+  {
+    "old": "remake/cli.js",
+    "new": "common/runner/cli.js",
+    "oldSha256": "bf9a2355fa53c3379f596e958f2d44bb22ab4f81a3bcfd1780d9a93ad9f27e90"
+  },
+  {
+    "old": "remake/run.js",
+    "new": "common/runner/run.js",
+    "oldSha256": "ab9ad1b6dc5bc55f309a2468a579c6df19479837bb36182035fb2244c2a785da"
+  },
+  {
+    "old": "remake/run-batches.js",
+    "new": "common/runner/run-batches.js",
+    "oldSha256": "b4dc13d0df1808ef1374f44e57dfb45c220f23f92e8b5d98803a2e5fa09905fb"
+  },
+  {
+    "old": "remake/consolidate.js",
+    "new": "common/runner/consolidate.js",
+    "oldSha256": "67aa430169ee4d180f014f758a0b8609ff2665e916d71de35fd29974e4d22849"
+  },
+  {
+    "old": "remake/recover-cleanup.js",
+    "new": "common/runner/recover-cleanup.js",
+    "oldSha256": "aa380d027a84a33fa0a18ab8cacc9cc516af32a07dec1fabd0035f7d0a4c3d94"
+  },
+  {
+    "old": "remake/read-cases.py",
+    "new": "catalog/read-cases.py",
+    "oldSha256": "95841796500c94a97337a9f1694a5c3e8c05d5784e10832c5479216366d65c82"
+  },
+  {
+    "old": "remake/build-traceability.py",
+    "new": "catalog/build-traceability.py",
+    "oldSha256": "577e9f77552cc03b9ff2432bfefcfffedb53a99389a5e7a2a90b131816060642"
+  },
+  {
+    "old": "remake/catalog.json",
+    "new": "catalog/cases.json",
+    "oldSha256": "6e5582b725ea22a540baa9945087d583dbbcd036999ad7a2a76b72c3aef4523b"
+  },
+  {
+    "old": "remake/core.test.js",
+    "new": "tests/core.test.js",
+    "oldSha256": "22003b3db18d2638a66c0acf7c9d2ff68f43349c16aeba817e64bf373e7dec16"
+  },
+  {
+    "old": "remake/mapping-review.test.js",
+    "new": "tests/mapping-review.test.js",
+    "oldSha256": "8bdd71c76223ece6bd0b7a244a1c41fb75e8ba63b470460454147e9e22a8fb0a"
+  },
+  {
+    "old": "remake/csv-evidence.test.js",
+    "new": "tests/csv-evidence.test.js",
+    "oldSha256": "86a8017d56437135d61f3fe90c8b665cdc829d40fcef3124a0eb85c43d32d3f7"
+  },
+  {
+    "old": "remake/management.js",
+    "new": "admin/teachers.cases.js",
+    "caseIds": [
+      "TCHR_001",
+      "TCHR_002",
+      "TCHR_003",
+      "TCHR_004"
+    ]
+  },
+  {
+    "old": "remake/management.js",
+    "new": "admin/students.cases.js",
+    "caseIds": [
+      "STDT_001",
+      "STDT_002",
+      "STDT_003",
+      "STDT_004"
+    ]
+  },
+  {
+    "old": "remake/management.js",
+    "new": "admin/classes.cases.js",
+    "caseIds": [
+      "CLS_001",
+      "CLS_003",
+      "CLS_004",
+      "CLS_005",
+      "CLS_002",
+      "CLS_006",
+      "CLS_007",
+      "CLS_008"
+    ]
+  },
+  {
+    "old": "remake/management.js",
+    "new": "admin/members.cases.js",
+    "caseIds": [
+      "MEM_001",
+      "MEM_002",
+      "MEM_003",
+      "MEM_004"
+    ]
+  },
+  {
+    "old": "remake/management.js",
+    "new": "teacher/members.cases.js",
+    "caseIds": [
+      "MEM_005"
+    ]
+  },
+  {
+    "old": "remake/management.js",
+    "new": "student/classes.cases.js",
+    "caseIds": [
+      "CLV_001",
+      "CLV_003"
+    ]
+  },
+  {
+    "old": "remake/management.js",
+    "new": "teacher/classes.cases.js",
+    "caseIds": [
+      "CLV_002"
+    ]
+  },
+  {
+    "old": "remake/grading.js",
+    "new": "teacher/grading.cases.js",
+    "caseIds": [
+      "GRD_001",
+      "GRD_006",
+      "GRD_007",
+      "GRD_008",
+      "GRD_009",
+      "GRD_010",
+      "GRD_011"
+    ]
+  },
+  {
+    "old": "remake/grading.js",
+    "new": "student/grading.cases.js",
+    "caseIds": [
+      "GRD_013",
+      "GRD_014",
+      "GRD_015",
+      "GRD_016"
+    ]
+  },
+  {
+    "old": "remake/grading.js",
+    "new": "student/results.cases.js",
+    "caseIds": [
+      "SCR_001",
+      "SCR_003",
+      "RES_001",
+      "RES_002",
+      "RES_003",
+      "RES_004"
+    ]
+  },
+  {
+    "old": "remake/grading.js",
+    "new": "teacher/progress.cases.js",
+    "caseIds": [
+      "SCR_002",
+      "SCR_004",
+      "SCR_005",
+      "RES_005",
+      "RES_006",
+      "RES_007"
+    ]
+  },
+  {
+    "old": "remake/grading.js",
+    "new": "admin/reports.cases.js",
+    "caseIds": [
+      "RES_008",
+      "RES_009",
+      "RES_010"
+    ]
+  }
+]

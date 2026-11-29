@@ -1,0 +1,86 @@
+{
+  "row": 165,
+  "id": "NFR_003_MENU_ADMIN_REPORTS",
+  "group": "Phi chức năng",
+  "requirement": "USA03",
+  "technique": "Kiểm thử phi chức năng",
+  "title": "Menu admin: reports",
+  "precondition": "Đăng nhập Quản lý",
+  "steps": "1. Chuẩn bị dữ liệu và phiên riêng.\n2. Menu admin: reports.\n3. Kiểm tra kết quả, lưu bằng chứng và cleanup.",
+  "testData": "{\"kind\":\"menu\",\"role\":\"admin\",\"route\":\"/admin/reports\",\"loginRole\":\"admin\"}",
+  "expected": "Menu có nhãn, mở đúng URL và trang không báo 404.",
+  "priority": "Trung bình",
+  "sourceReferences": {
+    "USA03": {
+      "pdfPages": [
+        114,
+        115
+      ],
+      "section": "4.1 Usability"
+    }
+  },
+  "parentId": "NFR_003",
+  "variant": {
+    "kind": "menu",
+    "role": "admin",
+    "route": "/admin/reports",
+    "loginRole": "admin"
+  },
+  "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
+  "originalExpected": "Không cần nhập URL; quay lại đúng trang",
+  "qaseSyncStatus": "SEE_QASE_MAPPING",
+  "startedAt": "2026-11-20T15:22:35.505Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:22:35.505Z",
+      "status": "PASSED",
+      "durationMs": 1531
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:22:46.538Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-20T15:22:56.808Z",
+      "status": "PASSED",
+      "durationMs": 7008
+    },
+    {
+      "phase": "Execution",
+      "description": "Điều hướng menu admin; từng nhãn phải mở đúng URL",
+      "at": "2026-11-20T15:23:04.057Z",
+      "status": "PASSED",
+      "durationMs": 2940
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:23:07.197Z",
+      "status": "PASSED",
+      "durationMs": 106
+    }
+  ],
+  "screenshots": [
+    "NFR_003_MENU_ADMIN_REPORTS/001-step.png",
+    "NFR_003_MENU_ADMIN_REPORTS/002-admin-menu.png",
+    "NFR_003_MENU_ADMIN_REPORTS/003-step.png",
+    "NFR_003_MENU_ADMIN_REPORTS/004-final.png"
+  ],
+  "evidence": [
+    "NFR_003_MENU_ADMIN_REPORTS/browser-network-and-loading.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "PASSED",
+  "durationMs": 31799,
+  "finishedAt": "2026-11-20T15:23:07.304Z"
+}

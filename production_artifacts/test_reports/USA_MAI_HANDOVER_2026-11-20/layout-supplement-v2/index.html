@@ -1,0 +1,1589 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><title>EnglishHub Selenium SRS</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <style>body{font:15px system-ui;margin:32px;max-width:1300px;background:#f5f7fa;color:#132238}details{background:white;padding:16px;margin:12px 0;border-radius:8px}summary{cursor:pointer;font-weight:bold}.FAILED{color:#b91c1c}.PASSED{color:#047857}.BLOCKED,.SKIPPED{color:#92400e}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}img{max-width:600px;width:100%;margin:8px;border:1px solid #ccc}
+  .evidence-image{display:inline-block;max-width:600px;width:100%;cursor:zoom-in}
+  .evidence-image img{margin:8px 0;display:block}
+  #evidence-viewer{width:95vw;max-width:none;height:92vh;max-height:95vh;padding:0;border:0;border-radius:10px;background:#101827;color:#fff}
+  #evidence-viewer::backdrop{background:#000b}
+  .viewer-toolbar{display:flex;align-items:center;gap:12px;padding:12px;flex-wrap:wrap}
+  #viewer-caption{flex:1;overflow-wrap:anywhere}
+  .viewer-toolbar button,.viewer-toolbar a{font:inherit;color:#fff;background:#24344d;border:1px solid #64748b;border-radius:6px;padding:8px;cursor:pointer}
+  .viewer-toolbar button:disabled{opacity:.4;cursor:default}
+  #viewer-stage{height:calc(100% - 90px);overflow:auto;text-align:center}
+  #viewer-image{width:auto;height:auto;max-width:100%;max-height:100%;margin:0;border:0;cursor:zoom-in}
+  #viewer-image.zoomed{max-width:none;max-height:none;cursor:zoom-out}
+</style>
+    <h1>EnglishHub — Selenium / SRS</h1><p>Run usa-layout-supplement-2026-11-20T15:31:17.936Z · https://staging.hotung9108.me · 28/28</p>
+    <p><strong class="PASSED">PASSED: 8</strong> · <strong class="FAILED">FAILED: 20</strong> · <strong class="BLOCKED">BLOCKED: 0</strong> · <strong class="SKIPPED">SKIPPED: 0</strong></p>
+    
+    <p>Run status: RUNNING · Cleanup errors: 0 · Archived fixture classes retained by API: 0. <a href="cleanup.json">Cleanup details</a> · <a href="fixture-journal.json">Fixture journal</a></p>
+    <p>FAILED: assertion or execution mismatch, requires triage. BLOCKED: prerequisite/spec/evidence unavailable. SKIPPED: excluded or not implemented. No failure is converted into a pass.</p>
+    <p>Bấm ảnh để xem ngay tại đây; Esc để đóng, ← → để chuyển ảnh trong ca, bấm ảnh lớn để phóng to. Log và ảnh gốc mở ở tab riêng.</p><details data-case-id="USA05_chrome_360_login"><summary class="PASSED">USA05_chrome_360_login — PASSED — Layout login (2672 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:360,&quot;height&quot;:800,&quot;form&quot;:&quot;login&quot;,&quot;skipInitialLogin&quot;:true}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:31:27.296Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:31:27.304Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 953
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:31:28.263Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 360x800: login, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:31:28.268Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1475
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:31:29.905Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 61
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_360_login/001-login-form.png" aria-label="Xem ảnh USA05_chrome_360_login"><img loading="lazy" src="USA05_chrome_360_login/001-login-form.png" alt="USA05_chrome_360_login evidence"></a><a class="evidence-image" href="USA05_chrome_360_login/002-step.png" aria-label="Xem ảnh USA05_chrome_360_login"><img loading="lazy" src="USA05_chrome_360_login/002-step.png" alt="USA05_chrome_360_login evidence"></a><a class="evidence-image" href="USA05_chrome_360_login/003-final.png" aria-label="Xem ảnh USA05_chrome_360_login"><img loading="lazy" src="USA05_chrome_360_login/003-final.png" alt="USA05_chrome_360_login evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_360_login/actual-viewport.json">USA05_chrome_360_login/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_360_login/desktop-layout.json">USA05_chrome_360_login/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_360_login/browser-network-and-loading.json">USA05_chrome_360_login/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_chrome_360_class-step1"><summary class="FAILED">USA05_chrome_360_class-step1 — FAILED — Layout class-step1 (15849 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:360,&quot;height&quot;:800,&quot;form&quot;:&quot;class-step1&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:31:29.973Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>TimeoutError: Missing visible control aside a[href=&quot;/admin/classes&quot;]
+Wait timed out after 10180ms</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:31:29.974Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1623
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:31:31.599Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:31:31.600Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1914
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 360x800: class-step1, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:31:33.752Z&quot;,
+    &quot;status&quot;: &quot;FAILED&quot;,
+    &quot;error&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/admin/classes\&quot;]\nWait timed out after 10180ms&quot;,
+    &quot;stack&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/admin/classes\&quot;]\nWait timed out after 10180ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)&quot;,
+    &quot;durationMs&quot;: 11884
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:31:45.736Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 85
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_360_class-step1/001-step.png" aria-label="Xem ảnh USA05_chrome_360_class-step1"><img loading="lazy" src="USA05_chrome_360_class-step1/001-step.png" alt="USA05_chrome_360_class-step1 evidence"></a><a class="evidence-image" href="USA05_chrome_360_class-step1/002-failure.png" aria-label="Xem ảnh USA05_chrome_360_class-step1"><img loading="lazy" src="USA05_chrome_360_class-step1/002-failure.png" alt="USA05_chrome_360_class-step1 evidence"></a><a class="evidence-image" href="USA05_chrome_360_class-step1/003-final.png" aria-label="Xem ảnh USA05_chrome_360_class-step1"><img loading="lazy" src="USA05_chrome_360_class-step1/003-final.png" alt="USA05_chrome_360_class-step1 evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_360_class-step1/actual-viewport.json">USA05_chrome_360_class-step1/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_360_class-step1/browser-network-and-loading.json">USA05_chrome_360_class-step1/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_chrome_360_class-step2"><summary class="FAILED">USA05_chrome_360_class-step2 — FAILED — Layout class-step2 (14054 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:360,&quot;height&quot;:800,&quot;form&quot;:&quot;class-step2&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:31:45.826Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>TimeoutError: Missing visible control aside a[href=&quot;/admin/classes&quot;]
+Wait timed out after 10116ms</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:31:45.827Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 722
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:31:46.550Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:31:46.551Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1799
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 360x800: class-step2, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:31:48.502Z&quot;,
+    &quot;status&quot;: &quot;FAILED&quot;,
+    &quot;error&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/admin/classes\&quot;]\nWait timed out after 10116ms&quot;,
+    &quot;stack&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/admin/classes\&quot;]\nWait timed out after 10116ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)&quot;,
+    &quot;durationMs&quot;: 11231
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:31:59.824Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 55
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_360_class-step2/001-step.png" aria-label="Xem ảnh USA05_chrome_360_class-step2"><img loading="lazy" src="USA05_chrome_360_class-step2/001-step.png" alt="USA05_chrome_360_class-step2 evidence"></a><a class="evidence-image" href="USA05_chrome_360_class-step2/002-failure.png" aria-label="Xem ảnh USA05_chrome_360_class-step2"><img loading="lazy" src="USA05_chrome_360_class-step2/002-failure.png" alt="USA05_chrome_360_class-step2 evidence"></a><a class="evidence-image" href="USA05_chrome_360_class-step2/003-final.png" aria-label="Xem ảnh USA05_chrome_360_class-step2"><img loading="lazy" src="USA05_chrome_360_class-step2/003-final.png" alt="USA05_chrome_360_class-step2 evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_360_class-step2/actual-viewport.json">USA05_chrome_360_class-step2/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_360_class-step2/browser-network-and-loading.json">USA05_chrome_360_class-step2/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_chrome_360_class"><summary class="FAILED">USA05_chrome_360_class — FAILED — Layout class (16544 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:360,&quot;height&quot;:800,&quot;form&quot;:&quot;class&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:31:59.884Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>TimeoutError: Missing visible control aside a[href=&quot;/admin/classes&quot;]
+Wait timed out after 10080ms</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:31:59.884Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 499
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:32:00.384Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:32:00.386Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 3881
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 360x800: class, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:32:04.543Z&quot;,
+    &quot;status&quot;: &quot;FAILED&quot;,
+    &quot;error&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/admin/classes\&quot;]\nWait timed out after 10080ms&quot;,
+    &quot;stack&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/admin/classes\&quot;]\nWait timed out after 10080ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)&quot;,
+    &quot;durationMs&quot;: 11393
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:32:16.042Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 384
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_360_class/001-step.png" aria-label="Xem ảnh USA05_chrome_360_class"><img loading="lazy" src="USA05_chrome_360_class/001-step.png" alt="USA05_chrome_360_class evidence"></a><a class="evidence-image" href="USA05_chrome_360_class/002-failure.png" aria-label="Xem ảnh USA05_chrome_360_class"><img loading="lazy" src="USA05_chrome_360_class/002-failure.png" alt="USA05_chrome_360_class evidence"></a><a class="evidence-image" href="USA05_chrome_360_class/003-final.png" aria-label="Xem ảnh USA05_chrome_360_class"><img loading="lazy" src="USA05_chrome_360_class/003-final.png" alt="USA05_chrome_360_class evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_360_class/actual-viewport.json">USA05_chrome_360_class/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_360_class/browser-network-and-loading.json">USA05_chrome_360_class/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_chrome_360_assignment"><summary class="FAILED">USA05_chrome_360_assignment — FAILED — Layout assignment (15464 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:360,&quot;height&quot;:800,&quot;form&quot;:&quot;assignment&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:32:16.430Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>TimeoutError: Missing visible control aside a[href=&quot;/teacher/classes&quot;]
+Wait timed out after 10069ms</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:32:16.431Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1027
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:32:17.459Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:32:17.460Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 2618
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 360x800: assignment, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:32:20.187Z&quot;,
+    &quot;status&quot;: &quot;FAILED&quot;,
+    &quot;error&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/teacher/classes\&quot;]\nWait timed out after 10069ms&quot;,
+    &quot;stack&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/teacher/classes\&quot;]\nWait timed out after 10069ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)&quot;,
+    &quot;durationMs&quot;: 11572
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:32:31.849Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 42
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_360_assignment/001-step.png" aria-label="Xem ảnh USA05_chrome_360_assignment"><img loading="lazy" src="USA05_chrome_360_assignment/001-step.png" alt="USA05_chrome_360_assignment evidence"></a><a class="evidence-image" href="USA05_chrome_360_assignment/002-failure.png" aria-label="Xem ảnh USA05_chrome_360_assignment"><img loading="lazy" src="USA05_chrome_360_assignment/002-failure.png" alt="USA05_chrome_360_assignment evidence"></a><a class="evidence-image" href="USA05_chrome_360_assignment/003-final.png" aria-label="Xem ảnh USA05_chrome_360_assignment"><img loading="lazy" src="USA05_chrome_360_assignment/003-final.png" alt="USA05_chrome_360_assignment evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_360_assignment/actual-viewport.json">USA05_chrome_360_assignment/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_360_assignment/browser-network-and-loading.json">USA05_chrome_360_assignment/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_chrome_360_grading"><summary class="FAILED">USA05_chrome_360_grading — FAILED — Layout grading (18608 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:360,&quot;height&quot;:800,&quot;form&quot;:&quot;grading&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:32:31.897Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;assignmentId&quot;: 1279,
+  &quot;title&quot;: &quot;SEL17951886778592c04d7-WRITING-3dbb90140e&quot;,
+  &quot;submissionId&quot;: 902,
+  &quot;skill&quot;: &quot;WRITING&quot;,
+  &quot;maxScore&quot;: 10
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>TimeoutError: Missing visible control aside a[href=&quot;/teacher/assignments&quot;]
+Wait timed out after 10131ms</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:32:31.897Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 815
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:32:32.714Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 4856
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:32:37.570Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1430
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 360x800: grading, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:32:39.220Z&quot;,
+    &quot;status&quot;: &quot;FAILED&quot;,
+    &quot;error&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/teacher/assignments\&quot;]\nWait timed out after 10131ms&quot;,
+    &quot;stack&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/teacher/assignments\&quot;]\nWait timed out after 10131ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)&quot;,
+    &quot;durationMs&quot;: 11147
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:32:50.454Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 50
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_360_grading/001-step.png" aria-label="Xem ảnh USA05_chrome_360_grading"><img loading="lazy" src="USA05_chrome_360_grading/001-step.png" alt="USA05_chrome_360_grading evidence"></a><a class="evidence-image" href="USA05_chrome_360_grading/002-failure.png" aria-label="Xem ảnh USA05_chrome_360_grading"><img loading="lazy" src="USA05_chrome_360_grading/002-failure.png" alt="USA05_chrome_360_grading evidence"></a><a class="evidence-image" href="USA05_chrome_360_grading/003-final.png" aria-label="Xem ảnh USA05_chrome_360_grading"><img loading="lazy" src="USA05_chrome_360_grading/003-final.png" alt="USA05_chrome_360_grading evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_360_grading/actual-viewport.json">USA05_chrome_360_grading/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_360_grading/browser-network-and-loading.json">USA05_chrome_360_grading/browser-network-and-loading.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_360_grading/api-responses.json">USA05_chrome_360_grading/api-responses.json</a></p></details>
+<details data-case-id="USA05_chrome_390_login"><summary class="PASSED">USA05_chrome_390_login — PASSED — Layout login (2107 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:390,&quot;height&quot;:844,&quot;form&quot;:&quot;login&quot;,&quot;skipInitialLogin&quot;:true}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:32:50.512Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:32:50.512Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 558
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:32:51.073Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 390x844: login, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:32:51.074Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1339
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:32:52.546Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 71
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_390_login/001-login-form.png" aria-label="Xem ảnh USA05_chrome_390_login"><img loading="lazy" src="USA05_chrome_390_login/001-login-form.png" alt="USA05_chrome_390_login evidence"></a><a class="evidence-image" href="USA05_chrome_390_login/002-step.png" aria-label="Xem ảnh USA05_chrome_390_login"><img loading="lazy" src="USA05_chrome_390_login/002-step.png" alt="USA05_chrome_390_login evidence"></a><a class="evidence-image" href="USA05_chrome_390_login/003-final.png" aria-label="Xem ảnh USA05_chrome_390_login"><img loading="lazy" src="USA05_chrome_390_login/003-final.png" alt="USA05_chrome_390_login evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_390_login/actual-viewport.json">USA05_chrome_390_login/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_390_login/desktop-layout.json">USA05_chrome_390_login/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_390_login/browser-network-and-loading.json">USA05_chrome_390_login/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_chrome_390_class-step1"><summary class="FAILED">USA05_chrome_390_class-step1 — FAILED — Layout class-step1 (14751 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:390,&quot;height&quot;:844,&quot;form&quot;:&quot;class-step1&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:32:52.623Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>TimeoutError: Missing visible control aside a[href=&quot;/admin/classes&quot;]
+Wait timed out after 10081ms</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:32:52.624Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 847
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:32:53.472Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:32:53.474Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 2593
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 390x844: class-step1, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:32:56.235Z&quot;,
+    &quot;status&quot;: &quot;FAILED&quot;,
+    &quot;error&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/admin/classes\&quot;]\nWait timed out after 10081ms&quot;,
+    &quot;stack&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/admin/classes\&quot;]\nWait timed out after 10081ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)&quot;,
+    &quot;durationMs&quot;: 10965
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:33:07.299Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 74
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_390_class-step1/001-step.png" aria-label="Xem ảnh USA05_chrome_390_class-step1"><img loading="lazy" src="USA05_chrome_390_class-step1/001-step.png" alt="USA05_chrome_390_class-step1 evidence"></a><a class="evidence-image" href="USA05_chrome_390_class-step1/002-failure.png" aria-label="Xem ảnh USA05_chrome_390_class-step1"><img loading="lazy" src="USA05_chrome_390_class-step1/002-failure.png" alt="USA05_chrome_390_class-step1 evidence"></a><a class="evidence-image" href="USA05_chrome_390_class-step1/003-final.png" aria-label="Xem ảnh USA05_chrome_390_class-step1"><img loading="lazy" src="USA05_chrome_390_class-step1/003-final.png" alt="USA05_chrome_390_class-step1 evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_390_class-step1/actual-viewport.json">USA05_chrome_390_class-step1/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_390_class-step1/browser-network-and-loading.json">USA05_chrome_390_class-step1/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_chrome_390_class-step2"><summary class="FAILED">USA05_chrome_390_class-step2 — FAILED — Layout class-step2 (13757 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:390,&quot;height&quot;:844,&quot;form&quot;:&quot;class-step2&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:33:07.379Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>TimeoutError: Missing visible control aside a[href=&quot;/admin/classes&quot;]
+Wait timed out after 10195ms</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:33:07.379Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 416
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:33:07.797Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:33:07.798Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1774
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 390x844: class-step2, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:33:09.698Z&quot;,
+    &quot;status&quot;: &quot;FAILED&quot;,
+    &quot;error&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/admin/classes\&quot;]\nWait timed out after 10195ms&quot;,
+    &quot;stack&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/admin/classes\&quot;]\nWait timed out after 10195ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)&quot;,
+    &quot;durationMs&quot;: 11099
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:33:20.937Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 197
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_390_class-step2/001-step.png" aria-label="Xem ảnh USA05_chrome_390_class-step2"><img loading="lazy" src="USA05_chrome_390_class-step2/001-step.png" alt="USA05_chrome_390_class-step2 evidence"></a><a class="evidence-image" href="USA05_chrome_390_class-step2/002-failure.png" aria-label="Xem ảnh USA05_chrome_390_class-step2"><img loading="lazy" src="USA05_chrome_390_class-step2/002-failure.png" alt="USA05_chrome_390_class-step2 evidence"></a><a class="evidence-image" href="USA05_chrome_390_class-step2/003-final.png" aria-label="Xem ảnh USA05_chrome_390_class-step2"><img loading="lazy" src="USA05_chrome_390_class-step2/003-final.png" alt="USA05_chrome_390_class-step2 evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_390_class-step2/actual-viewport.json">USA05_chrome_390_class-step2/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_390_class-step2/browser-network-and-loading.json">USA05_chrome_390_class-step2/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_chrome_390_class"><summary class="FAILED">USA05_chrome_390_class — FAILED — Layout class (14048 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:390,&quot;height&quot;:844,&quot;form&quot;:&quot;class&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:33:21.143Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>TimeoutError: Missing visible control aside a[href=&quot;/admin/classes&quot;]
+Wait timed out after 10165ms</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:33:21.144Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 543
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:33:21.688Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:33:21.689Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1668
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 390x844: class, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:33:23.580Z&quot;,
+    &quot;status&quot;: &quot;FAILED&quot;,
+    &quot;error&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/admin/classes\&quot;]\nWait timed out after 10165ms&quot;,
+    &quot;stack&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/admin/classes\&quot;]\nWait timed out after 10165ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)&quot;,
+    &quot;durationMs&quot;: 11074
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:33:34.852Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 337
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_390_class/001-step.png" aria-label="Xem ảnh USA05_chrome_390_class"><img loading="lazy" src="USA05_chrome_390_class/001-step.png" alt="USA05_chrome_390_class evidence"></a><a class="evidence-image" href="USA05_chrome_390_class/002-failure.png" aria-label="Xem ảnh USA05_chrome_390_class"><img loading="lazy" src="USA05_chrome_390_class/002-failure.png" alt="USA05_chrome_390_class evidence"></a><a class="evidence-image" href="USA05_chrome_390_class/003-final.png" aria-label="Xem ảnh USA05_chrome_390_class"><img loading="lazy" src="USA05_chrome_390_class/003-final.png" alt="USA05_chrome_390_class evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_390_class/actual-viewport.json">USA05_chrome_390_class/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_390_class/browser-network-and-loading.json">USA05_chrome_390_class/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_chrome_390_assignment"><summary class="FAILED">USA05_chrome_390_assignment — FAILED — Layout assignment (14587 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:390,&quot;height&quot;:844,&quot;form&quot;:&quot;assignment&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:33:35.197Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>TimeoutError: Missing visible control aside a[href=&quot;/teacher/classes&quot;]
+Wait timed out after 10181ms</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:33:35.198Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 847
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:33:36.047Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:33:36.048Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1925
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 390x844: assignment, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:33:38.148Z&quot;,
+    &quot;status&quot;: &quot;FAILED&quot;,
+    &quot;error&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/teacher/classes\&quot;]\nWait timed out after 10181ms&quot;,
+    &quot;stack&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/teacher/classes\&quot;]\nWait timed out after 10181ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)&quot;,
+    &quot;durationMs&quot;: 11448
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:33:49.713Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 70
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_390_assignment/001-step.png" aria-label="Xem ảnh USA05_chrome_390_assignment"><img loading="lazy" src="USA05_chrome_390_assignment/001-step.png" alt="USA05_chrome_390_assignment evidence"></a><a class="evidence-image" href="USA05_chrome_390_assignment/002-failure.png" aria-label="Xem ảnh USA05_chrome_390_assignment"><img loading="lazy" src="USA05_chrome_390_assignment/002-failure.png" alt="USA05_chrome_390_assignment evidence"></a><a class="evidence-image" href="USA05_chrome_390_assignment/003-final.png" aria-label="Xem ảnh USA05_chrome_390_assignment"><img loading="lazy" src="USA05_chrome_390_assignment/003-final.png" alt="USA05_chrome_390_assignment evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_390_assignment/actual-viewport.json">USA05_chrome_390_assignment/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_390_assignment/browser-network-and-loading.json">USA05_chrome_390_assignment/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_chrome_390_grading"><summary class="FAILED">USA05_chrome_390_grading — FAILED — Layout grading (18242 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:390,&quot;height&quot;:844,&quot;form&quot;:&quot;grading&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:33:49.789Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;assignmentId&quot;: 1280,
+  &quot;title&quot;: &quot;SEL17951886778592c04d7-WRITING-0ec0ad5ac2&quot;,
+  &quot;submissionId&quot;: 903,
+  &quot;skill&quot;: &quot;WRITING&quot;,
+  &quot;maxScore&quot;: 10
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>TimeoutError: Missing visible control aside a[href=&quot;/teacher/assignments&quot;]
+Wait timed out after 10005ms</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:33:49.789Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 500
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:33:50.290Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 4553
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:33:54.845Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1719
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 390x844: grading, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:33:56.695Z&quot;,
+    &quot;status&quot;: &quot;FAILED&quot;,
+    &quot;error&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/teacher/assignments\&quot;]\nWait timed out after 10005ms&quot;,
+    &quot;stack&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/teacher/assignments\&quot;]\nWait timed out after 10005ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)&quot;,
+    &quot;durationMs&quot;: 11191
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:34:07.982Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 47
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_390_grading/001-step.png" aria-label="Xem ảnh USA05_chrome_390_grading"><img loading="lazy" src="USA05_chrome_390_grading/001-step.png" alt="USA05_chrome_390_grading evidence"></a><a class="evidence-image" href="USA05_chrome_390_grading/002-failure.png" aria-label="Xem ảnh USA05_chrome_390_grading"><img loading="lazy" src="USA05_chrome_390_grading/002-failure.png" alt="USA05_chrome_390_grading evidence"></a><a class="evidence-image" href="USA05_chrome_390_grading/003-final.png" aria-label="Xem ảnh USA05_chrome_390_grading"><img loading="lazy" src="USA05_chrome_390_grading/003-final.png" alt="USA05_chrome_390_grading evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_390_grading/actual-viewport.json">USA05_chrome_390_grading/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_390_grading/browser-network-and-loading.json">USA05_chrome_390_grading/browser-network-and-loading.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_390_grading/api-responses.json">USA05_chrome_390_grading/api-responses.json</a></p></details>
+<details data-case-id="USA05_edge_360_login"><summary class="PASSED">USA05_edge_360_login — PASSED — Layout login (1428 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:360,&quot;height&quot;:800,&quot;form&quot;:&quot;login&quot;,&quot;skipInitialLogin&quot;:true}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:34:08.036Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:34:08.037Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 447
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:34:08.484Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 360x800: login, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:34:08.485Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 821
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:34:09.426Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 36
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_360_login/001-login-form.png" aria-label="Xem ảnh USA05_edge_360_login"><img loading="lazy" src="USA05_edge_360_login/001-login-form.png" alt="USA05_edge_360_login evidence"></a><a class="evidence-image" href="USA05_edge_360_login/002-step.png" aria-label="Xem ảnh USA05_edge_360_login"><img loading="lazy" src="USA05_edge_360_login/002-step.png" alt="USA05_edge_360_login evidence"></a><a class="evidence-image" href="USA05_edge_360_login/003-final.png" aria-label="Xem ảnh USA05_edge_360_login"><img loading="lazy" src="USA05_edge_360_login/003-final.png" alt="USA05_edge_360_login evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_360_login/actual-viewport.json">USA05_edge_360_login/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_360_login/desktop-layout.json">USA05_edge_360_login/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_360_login/browser-network-and-loading.json">USA05_edge_360_login/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_360_class-step1"><summary class="FAILED">USA05_edge_360_class-step1 — FAILED — Layout class-step1 (13354 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:360,&quot;height&quot;:800,&quot;form&quot;:&quot;class-step1&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:34:09.469Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>TimeoutError: Missing visible control aside a[href=&quot;/admin/classes&quot;]
+Wait timed out after 10121ms</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:34:09.470Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 423
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:34:09.894Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:34:09.896Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1514
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 360x800: class-step1, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:34:11.496Z&quot;,
+    &quot;status&quot;: &quot;FAILED&quot;,
+    &quot;error&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/admin/classes\&quot;]\nWait timed out after 10121ms&quot;,
+    &quot;stack&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/admin/classes\&quot;]\nWait timed out after 10121ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)&quot;,
+    &quot;durationMs&quot;: 11103
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:34:22.777Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 46
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_360_class-step1/001-step.png" aria-label="Xem ảnh USA05_edge_360_class-step1"><img loading="lazy" src="USA05_edge_360_class-step1/001-step.png" alt="USA05_edge_360_class-step1 evidence"></a><a class="evidence-image" href="USA05_edge_360_class-step1/002-failure.png" aria-label="Xem ảnh USA05_edge_360_class-step1"><img loading="lazy" src="USA05_edge_360_class-step1/002-failure.png" alt="USA05_edge_360_class-step1 evidence"></a><a class="evidence-image" href="USA05_edge_360_class-step1/003-final.png" aria-label="Xem ảnh USA05_edge_360_class-step1"><img loading="lazy" src="USA05_edge_360_class-step1/003-final.png" alt="USA05_edge_360_class-step1 evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_360_class-step1/actual-viewport.json">USA05_edge_360_class-step1/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_360_class-step1/browser-network-and-loading.json">USA05_edge_360_class-step1/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_360_class-step2"><summary class="FAILED">USA05_edge_360_class-step2 — FAILED — Layout class-step2 (14020 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:360,&quot;height&quot;:800,&quot;form&quot;:&quot;class-step2&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:34:22.827Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>TimeoutError: Missing visible control aside a[href=&quot;/admin/classes&quot;]
+Wait timed out after 10045ms</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:34:22.827Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 516
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:34:23.344Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:34:23.345Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1861
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 360x800: class-step2, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:34:25.387Z&quot;,
+    &quot;status&quot;: &quot;FAILED&quot;,
+    &quot;error&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/admin/classes\&quot;]\nWait timed out after 10045ms&quot;,
+    &quot;stack&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/admin/classes\&quot;]\nWait timed out after 10045ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)&quot;,
+    &quot;durationMs&quot;: 11192
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:34:36.797Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 49
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_360_class-step2/001-step.png" aria-label="Xem ảnh USA05_edge_360_class-step2"><img loading="lazy" src="USA05_edge_360_class-step2/001-step.png" alt="USA05_edge_360_class-step2 evidence"></a><a class="evidence-image" href="USA05_edge_360_class-step2/002-failure.png" aria-label="Xem ảnh USA05_edge_360_class-step2"><img loading="lazy" src="USA05_edge_360_class-step2/002-failure.png" alt="USA05_edge_360_class-step2 evidence"></a><a class="evidence-image" href="USA05_edge_360_class-step2/003-final.png" aria-label="Xem ảnh USA05_edge_360_class-step2"><img loading="lazy" src="USA05_edge_360_class-step2/003-final.png" alt="USA05_edge_360_class-step2 evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_360_class-step2/actual-viewport.json">USA05_edge_360_class-step2/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_360_class-step2/browser-network-and-loading.json">USA05_edge_360_class-step2/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_360_class"><summary class="FAILED">USA05_edge_360_class — FAILED — Layout class (13718 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:360,&quot;height&quot;:800,&quot;form&quot;:&quot;class&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:34:36.851Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>TimeoutError: Missing visible control aside a[href=&quot;/admin/classes&quot;]
+Wait timed out after 10073ms</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:34:36.851Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 556
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:34:37.408Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:34:37.409Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1847
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 360x800: class, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:34:39.372Z&quot;,
+    &quot;status&quot;: &quot;FAILED&quot;,
+    &quot;error&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/admin/classes\&quot;]\nWait timed out after 10073ms&quot;,
+    &quot;stack&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/admin/classes\&quot;]\nWait timed out after 10073ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)&quot;,
+    &quot;durationMs&quot;: 10954
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:34:50.499Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 68
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_360_class/001-step.png" aria-label="Xem ảnh USA05_edge_360_class"><img loading="lazy" src="USA05_edge_360_class/001-step.png" alt="USA05_edge_360_class evidence"></a><a class="evidence-image" href="USA05_edge_360_class/002-failure.png" aria-label="Xem ảnh USA05_edge_360_class"><img loading="lazy" src="USA05_edge_360_class/002-failure.png" alt="USA05_edge_360_class evidence"></a><a class="evidence-image" href="USA05_edge_360_class/003-final.png" aria-label="Xem ảnh USA05_edge_360_class"><img loading="lazy" src="USA05_edge_360_class/003-final.png" alt="USA05_edge_360_class evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_360_class/actual-viewport.json">USA05_edge_360_class/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_360_class/browser-network-and-loading.json">USA05_edge_360_class/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_360_assignment"><summary class="FAILED">USA05_edge_360_assignment — FAILED — Layout assignment (13868 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:360,&quot;height&quot;:800,&quot;form&quot;:&quot;assignment&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:34:50.573Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>TimeoutError: Missing visible control aside a[href=&quot;/teacher/classes&quot;]
+Wait timed out after 10031ms</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:34:50.573Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 480
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:34:51.054Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:34:51.056Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1860
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 360x800: assignment, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:34:52.967Z&quot;,
+    &quot;status&quot;: &quot;FAILED&quot;,
+    &quot;error&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/teacher/classes\&quot;]\nWait timed out after 10031ms&quot;,
+    &quot;stack&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/teacher/classes\&quot;]\nWait timed out after 10031ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)&quot;,
+    &quot;durationMs&quot;: 11222
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:04.368Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 72
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_360_assignment/001-step.png" aria-label="Xem ảnh USA05_edge_360_assignment"><img loading="lazy" src="USA05_edge_360_assignment/001-step.png" alt="USA05_edge_360_assignment evidence"></a><a class="evidence-image" href="USA05_edge_360_assignment/002-failure.png" aria-label="Xem ảnh USA05_edge_360_assignment"><img loading="lazy" src="USA05_edge_360_assignment/002-failure.png" alt="USA05_edge_360_assignment evidence"></a><a class="evidence-image" href="USA05_edge_360_assignment/003-final.png" aria-label="Xem ảnh USA05_edge_360_assignment"><img loading="lazy" src="USA05_edge_360_assignment/003-final.png" alt="USA05_edge_360_assignment evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_360_assignment/actual-viewport.json">USA05_edge_360_assignment/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_360_assignment/browser-network-and-loading.json">USA05_edge_360_assignment/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_360_grading"><summary class="FAILED">USA05_edge_360_grading — FAILED — Layout grading (17940 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:360,&quot;height&quot;:800,&quot;form&quot;:&quot;grading&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:35:04.443Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;assignmentId&quot;: 1281,
+  &quot;title&quot;: &quot;SEL17951886778592c04d7-WRITING-b8bdbff38e&quot;,
+  &quot;submissionId&quot;: 904,
+  &quot;skill&quot;: &quot;WRITING&quot;,
+  &quot;maxScore&quot;: 10
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>TimeoutError: Missing visible control aside a[href=&quot;/teacher/assignments&quot;]
+Wait timed out after 10070ms</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:04.444Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 495
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:04.941Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 4224
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:09.166Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1555
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 360x800: grading, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:10.815Z&quot;,
+    &quot;status&quot;: &quot;FAILED&quot;,
+    &quot;error&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/teacher/assignments\&quot;]\nWait timed out after 10070ms&quot;,
+    &quot;stack&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/teacher/assignments\&quot;]\nWait timed out after 10070ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)&quot;,
+    &quot;durationMs&quot;: 10971
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:22.288Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 94
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_360_grading/001-step.png" aria-label="Xem ảnh USA05_edge_360_grading"><img loading="lazy" src="USA05_edge_360_grading/001-step.png" alt="USA05_edge_360_grading evidence"></a><a class="evidence-image" href="USA05_edge_360_grading/002-failure.png" aria-label="Xem ảnh USA05_edge_360_grading"><img loading="lazy" src="USA05_edge_360_grading/002-failure.png" alt="USA05_edge_360_grading evidence"></a><a class="evidence-image" href="USA05_edge_360_grading/003-final.png" aria-label="Xem ảnh USA05_edge_360_grading"><img loading="lazy" src="USA05_edge_360_grading/003-final.png" alt="USA05_edge_360_grading evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_360_grading/actual-viewport.json">USA05_edge_360_grading/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_360_grading/browser-network-and-loading.json">USA05_edge_360_grading/browser-network-and-loading.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_360_grading/api-responses.json">USA05_edge_360_grading/api-responses.json</a></p></details>
+<details data-case-id="USA05_edge_390_login"><summary class="PASSED">USA05_edge_390_login — PASSED — Layout login (2059 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:390,&quot;height&quot;:844,&quot;form&quot;:&quot;login&quot;,&quot;skipInitialLogin&quot;:true}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:35:22.390Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:22.391Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 578
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:22.970Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 390x844: login, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:22.972Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1199
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:24.364Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 84
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_390_login/001-login-form.png" aria-label="Xem ảnh USA05_edge_390_login"><img loading="lazy" src="USA05_edge_390_login/001-login-form.png" alt="USA05_edge_390_login evidence"></a><a class="evidence-image" href="USA05_edge_390_login/002-step.png" aria-label="Xem ảnh USA05_edge_390_login"><img loading="lazy" src="USA05_edge_390_login/002-step.png" alt="USA05_edge_390_login evidence"></a><a class="evidence-image" href="USA05_edge_390_login/003-final.png" aria-label="Xem ảnh USA05_edge_390_login"><img loading="lazy" src="USA05_edge_390_login/003-final.png" alt="USA05_edge_390_login evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_390_login/actual-viewport.json">USA05_edge_390_login/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_390_login/desktop-layout.json">USA05_edge_390_login/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_390_login/browser-network-and-loading.json">USA05_edge_390_login/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_390_class-step1"><summary class="FAILED">USA05_edge_390_class-step1 — FAILED — Layout class-step1 (16797 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:390,&quot;height&quot;:844,&quot;form&quot;:&quot;class-step1&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:35:24.454Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>TimeoutError: Missing visible control aside a[href=&quot;/admin/classes&quot;]
+Wait timed out after 10133ms</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:24.455Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 934
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:25.391Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:25.392Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 3354
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 390x844: class-step1, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:29.006Z&quot;,
+    &quot;status&quot;: &quot;FAILED&quot;,
+    &quot;error&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/admin/classes\&quot;]\nWait timed out after 10133ms&quot;,
+    &quot;stack&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/admin/classes\&quot;]\nWait timed out after 10133ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)&quot;,
+    &quot;durationMs&quot;: 11918
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:41.151Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 99
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_390_class-step1/001-step.png" aria-label="Xem ảnh USA05_edge_390_class-step1"><img loading="lazy" src="USA05_edge_390_class-step1/001-step.png" alt="USA05_edge_390_class-step1 evidence"></a><a class="evidence-image" href="USA05_edge_390_class-step1/002-failure.png" aria-label="Xem ảnh USA05_edge_390_class-step1"><img loading="lazy" src="USA05_edge_390_class-step1/002-failure.png" alt="USA05_edge_390_class-step1 evidence"></a><a class="evidence-image" href="USA05_edge_390_class-step1/003-final.png" aria-label="Xem ảnh USA05_edge_390_class-step1"><img loading="lazy" src="USA05_edge_390_class-step1/003-final.png" alt="USA05_edge_390_class-step1 evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_390_class-step1/actual-viewport.json">USA05_edge_390_class-step1/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_390_class-step1/browser-network-and-loading.json">USA05_edge_390_class-step1/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_390_class-step2"><summary class="FAILED">USA05_edge_390_class-step2 — FAILED — Layout class-step2 (13804 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:390,&quot;height&quot;:844,&quot;form&quot;:&quot;class-step2&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:35:41.257Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>TimeoutError: Missing visible control aside a[href=&quot;/admin/classes&quot;]
+Wait timed out after 10072ms</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:41.258Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 529
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:41.789Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:41.790Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1649
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 390x844: class-step2, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:43.579Z&quot;,
+    &quot;status&quot;: &quot;FAILED&quot;,
+    &quot;error&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/admin/classes\&quot;]\nWait timed out after 10072ms&quot;,
+    &quot;stack&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/admin/classes\&quot;]\nWait timed out after 10072ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)&quot;,
+    &quot;durationMs&quot;: 11168
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:54.964Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 96
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_390_class-step2/001-step.png" aria-label="Xem ảnh USA05_edge_390_class-step2"><img loading="lazy" src="USA05_edge_390_class-step2/001-step.png" alt="USA05_edge_390_class-step2 evidence"></a><a class="evidence-image" href="USA05_edge_390_class-step2/002-failure.png" aria-label="Xem ảnh USA05_edge_390_class-step2"><img loading="lazy" src="USA05_edge_390_class-step2/002-failure.png" alt="USA05_edge_390_class-step2 evidence"></a><a class="evidence-image" href="USA05_edge_390_class-step2/003-final.png" aria-label="Xem ảnh USA05_edge_390_class-step2"><img loading="lazy" src="USA05_edge_390_class-step2/003-final.png" alt="USA05_edge_390_class-step2 evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_390_class-step2/actual-viewport.json">USA05_edge_390_class-step2/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_390_class-step2/browser-network-and-loading.json">USA05_edge_390_class-step2/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_390_class"><summary class="FAILED">USA05_edge_390_class — FAILED — Layout class (14194 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:390,&quot;height&quot;:844,&quot;form&quot;:&quot;class&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:35:55.067Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>TimeoutError: Missing visible control aside a[href=&quot;/admin/classes&quot;]
+Wait timed out after 10069ms</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:55.067Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 728
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:55.796Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:55.797Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1978
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 390x844: class, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:35:57.924Z&quot;,
+    &quot;status&quot;: &quot;FAILED&quot;,
+    &quot;error&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/admin/classes\&quot;]\nWait timed out after 10069ms&quot;,
+    &quot;stack&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/admin/classes\&quot;]\nWait timed out after 10069ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)&quot;,
+    &quot;durationMs&quot;: 11056
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:09.186Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 73
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_390_class/001-step.png" aria-label="Xem ảnh USA05_edge_390_class"><img loading="lazy" src="USA05_edge_390_class/001-step.png" alt="USA05_edge_390_class evidence"></a><a class="evidence-image" href="USA05_edge_390_class/002-failure.png" aria-label="Xem ảnh USA05_edge_390_class"><img loading="lazy" src="USA05_edge_390_class/002-failure.png" alt="USA05_edge_390_class evidence"></a><a class="evidence-image" href="USA05_edge_390_class/003-final.png" aria-label="Xem ảnh USA05_edge_390_class"><img loading="lazy" src="USA05_edge_390_class/003-final.png" alt="USA05_edge_390_class evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_390_class/actual-viewport.json">USA05_edge_390_class/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_390_class/browser-network-and-loading.json">USA05_edge_390_class/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_390_assignment"><summary class="FAILED">USA05_edge_390_assignment — FAILED — Layout assignment (15507 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:390,&quot;height&quot;:844,&quot;form&quot;:&quot;assignment&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:36:09.267Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>TimeoutError: Missing visible control aside a[href=&quot;/teacher/classes&quot;]
+Wait timed out after 10034ms</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:09.268Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 585
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:09.854Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:09.855Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 3229
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 390x844: assignment, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:13.199Z&quot;,
+    &quot;status&quot;: &quot;FAILED&quot;,
+    &quot;error&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/teacher/classes\&quot;]\nWait timed out after 10034ms&quot;,
+    &quot;stack&quot;: &quot;TimeoutError: Missing visible control aside a[href=\&quot;/teacher/classes\&quot;]\nWait timed out after 10034ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)&quot;,
+    &quot;durationMs&quot;: 11207
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:24.570Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 200
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_390_assignment/001-step.png" aria-label="Xem ảnh USA05_edge_390_assignment"><img loading="lazy" src="USA05_edge_390_assignment/001-step.png" alt="USA05_edge_390_assignment evidence"></a><a class="evidence-image" href="USA05_edge_390_assignment/002-failure.png" aria-label="Xem ảnh USA05_edge_390_assignment"><img loading="lazy" src="USA05_edge_390_assignment/002-failure.png" alt="USA05_edge_390_assignment evidence"></a><a class="evidence-image" href="USA05_edge_390_assignment/003-final.png" aria-label="Xem ảnh USA05_edge_390_assignment"><img loading="lazy" src="USA05_edge_390_assignment/003-final.png" alt="USA05_edge_390_assignment evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_390_assignment/actual-viewport.json">USA05_edge_390_assignment/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_390_assignment/browser-network-and-loading.json">USA05_edge_390_assignment/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_390_grading"><summary class="FAILED">USA05_edge_390_grading — FAILED — Layout grading (15931 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:390,&quot;height&quot;:844,&quot;form&quot;:&quot;grading&quot;,&quot;skipInitialLogin&quot;:false}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:36:24.779Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;assignmentId&quot;: 1283,
+  &quot;title&quot;: &quot;SEL17951886778592c04d7-WRITING-4221769b46&quot;,
+  &quot;submissionId&quot;: 906,
+  &quot;skill&quot;: &quot;WRITING&quot;,
+  &quot;maxScore&quot;: 10
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre>Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.</pre>
+    <b>Actual / reason</b><pre>TimeoutError: Missing visible control #login-email
+Wait timed out after 10005ms</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:24.779Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 647
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:25.428Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 3987
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:29.416Z&quot;,
+    &quot;status&quot;: &quot;FAILED&quot;,
+    &quot;error&quot;: &quot;TimeoutError: Missing visible control #login-email\nWait timed out after 10005ms&quot;,
+    &quot;stack&quot;: &quot;TimeoutError: Missing visible control #login-email\nWait timed out after 10005ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)&quot;,
+    &quot;durationMs&quot;: 10888
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:40.635Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 74
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_390_grading/001-failure.png" aria-label="Xem ảnh USA05_edge_390_grading"><img loading="lazy" src="USA05_edge_390_grading/001-failure.png" alt="USA05_edge_390_grading evidence"></a><a class="evidence-image" href="USA05_edge_390_grading/002-final.png" aria-label="Xem ảnh USA05_edge_390_grading"><img loading="lazy" src="USA05_edge_390_grading/002-final.png" alt="USA05_edge_390_grading evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_390_grading/browser-network-and-loading.json">USA05_edge_390_grading/browser-network-and-loading.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_390_grading/api-responses.json">USA05_edge_390_grading/api-responses.json</a></p></details>
+<details data-case-id="USA05_chrome_1366_login"><summary class="PASSED">USA05_chrome_1366_login — PASSED — Login desktop viewport recheck (1577 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:1366,&quot;height&quot;:768,&quot;form&quot;:&quot;login&quot;,&quot;skipInitialLogin&quot;:true}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:36:40.718Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre></pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:40.719Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 560
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:41.282Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 1366x768: login, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:41.283Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 760
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:42.233Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 61
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_1366_login/001-login-form.png" aria-label="Xem ảnh USA05_chrome_1366_login"><img loading="lazy" src="USA05_chrome_1366_login/001-login-form.png" alt="USA05_chrome_1366_login evidence"></a><a class="evidence-image" href="USA05_chrome_1366_login/002-step.png" aria-label="Xem ảnh USA05_chrome_1366_login"><img loading="lazy" src="USA05_chrome_1366_login/002-step.png" alt="USA05_chrome_1366_login evidence"></a><a class="evidence-image" href="USA05_chrome_1366_login/003-final.png" aria-label="Xem ảnh USA05_chrome_1366_login"><img loading="lazy" src="USA05_chrome_1366_login/003-final.png" alt="USA05_chrome_1366_login evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_1366_login/actual-viewport.json">USA05_chrome_1366_login/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_1366_login/desktop-layout.json">USA05_chrome_1366_login/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_1366_login/browser-network-and-loading.json">USA05_chrome_1366_login/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_chrome_1920_login"><summary class="PASSED">USA05_chrome_1920_login — PASSED — Login desktop viewport recheck (1807 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;chrome&quot;,&quot;width&quot;:1920,&quot;height&quot;:1080,&quot;form&quot;:&quot;login&quot;,&quot;skipInitialLogin&quot;:true}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:36:42.302Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre></pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:42.302Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 540
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:42.843Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục chrome 1920x1080: login, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:42.844Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 976
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:44.050Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 57
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_chrome_1920_login/001-login-form.png" aria-label="Xem ảnh USA05_chrome_1920_login"><img loading="lazy" src="USA05_chrome_1920_login/001-login-form.png" alt="USA05_chrome_1920_login evidence"></a><a class="evidence-image" href="USA05_chrome_1920_login/002-step.png" aria-label="Xem ảnh USA05_chrome_1920_login"><img loading="lazy" src="USA05_chrome_1920_login/002-step.png" alt="USA05_chrome_1920_login evidence"></a><a class="evidence-image" href="USA05_chrome_1920_login/003-final.png" aria-label="Xem ảnh USA05_chrome_1920_login"><img loading="lazy" src="USA05_chrome_1920_login/003-final.png" alt="USA05_chrome_1920_login evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_chrome_1920_login/actual-viewport.json">USA05_chrome_1920_login/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_1920_login/desktop-layout.json">USA05_chrome_1920_login/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_chrome_1920_login/browser-network-and-loading.json">USA05_chrome_1920_login/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_1366_login"><summary class="PASSED">USA05_edge_1366_login — PASSED — Login desktop viewport recheck (1920 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:1366,&quot;height&quot;:768,&quot;form&quot;:&quot;login&quot;,&quot;skipInitialLogin&quot;:true}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:36:44.114Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre></pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:44.114Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 649
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:44.765Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 1366x768: login, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:44.765Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 952
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:45.956Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 76
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_1366_login/001-login-form.png" aria-label="Xem ảnh USA05_edge_1366_login"><img loading="lazy" src="USA05_edge_1366_login/001-login-form.png" alt="USA05_edge_1366_login evidence"></a><a class="evidence-image" href="USA05_edge_1366_login/002-step.png" aria-label="Xem ảnh USA05_edge_1366_login"><img loading="lazy" src="USA05_edge_1366_login/002-step.png" alt="USA05_edge_1366_login evidence"></a><a class="evidence-image" href="USA05_edge_1366_login/003-final.png" aria-label="Xem ảnh USA05_edge_1366_login"><img loading="lazy" src="USA05_edge_1366_login/003-final.png" alt="USA05_edge_1366_login evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_1366_login/actual-viewport.json">USA05_edge_1366_login/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1366_login/desktop-layout.json">USA05_edge_1366_login/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1366_login/browser-network-and-loading.json">USA05_edge_1366_login/browser-network-and-loading.json</a></p></details>
+<details data-case-id="USA05_edge_1920_login"><summary class="PASSED">USA05_edge_1920_login — PASSED — Login desktop viewport recheck (1646 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:1920,&quot;height&quot;:1080,&quot;form&quot;:&quot;login&quot;,&quot;skipInitialLogin&quot;:true}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:36:46.039Z · Nguồn: usa-layout-supplement-2026-11-20T15:31:17.936Z · Code: 65fd4330b89f</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;isolation&quot;: &quot;unique fixture per run/case&quot;
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre></pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:46.040Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 484
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:46.525Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 0
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 1920x1080: login, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:46.526Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 886
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:36:47.630Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 54
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_1920_login/001-login-form.png" aria-label="Xem ảnh USA05_edge_1920_login"><img loading="lazy" src="USA05_edge_1920_login/001-login-form.png" alt="USA05_edge_1920_login evidence"></a><a class="evidence-image" href="USA05_edge_1920_login/002-step.png" aria-label="Xem ảnh USA05_edge_1920_login"><img loading="lazy" src="USA05_edge_1920_login/002-step.png" alt="USA05_edge_1920_login evidence"></a><a class="evidence-image" href="USA05_edge_1920_login/003-final.png" aria-label="Xem ảnh USA05_edge_1920_login"><img loading="lazy" src="USA05_edge_1920_login/003-final.png" alt="USA05_edge_1920_login evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_1920_login/actual-viewport.json">USA05_edge_1920_login/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1920_login/desktop-layout.json">USA05_edge_1920_login/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1920_login/browser-network-and-loading.json">USA05_edge_1920_login/browser-network-and-loading.json</a></p></details>
+<dialog id="evidence-viewer" aria-label="Ảnh minh chứng">
+  <div class="viewer-toolbar">
+    <button id="viewer-prev" type="button" aria-label="Ảnh trước">←</button>
+    <button id="viewer-next" type="button" aria-label="Ảnh tiếp">→</button>
+    <span id="viewer-caption" aria-live="polite"></span>
+    <a id="viewer-original" target="_blank" rel="noopener">Mở ảnh gốc ↗</a>
+    <button id="viewer-close" type="button">Đóng (Esc)</button>
+  </div>
+  <div id="viewer-stage"><img id="viewer-image" alt=""></div>
+</dialog>
+<script>
+(() => {
+  const dialog = document.getElementById('evidence-viewer');
+  const image = document.getElementById('viewer-image');
+  const caption = document.getElementById('viewer-caption');
+  const previous = document.getElementById('viewer-prev');
+  const next = document.getElementById('viewer-next');
+  const sections = [...document.querySelectorAll('details[data-case-id]')];
+  const key = 'englishhub-report:' + location.pathname;
+  let links = [], index = 0, opener, position = 0, restoring = true;
+  function save() {
+    if (restoring) return;
+    const state = {open: sections.filter(s => s.open).map(s => s.dataset.caseId), y: dialog.open ? position : scrollY};
+    try { sessionStorage.setItem(key, JSON.stringify(state)); } catch {}
+  }
+  try {
+    const saved = JSON.parse(sessionStorage.getItem(key) || 'null');
+    if (saved) {
+      sections.forEach(s => { s.open = saved.open.includes(s.dataset.caseId); });
+      requestAnimationFrame(() => requestAnimationFrame(() => { scrollTo(0, saved.y); restoring = false; }));
+    } else restoring = false;
+  } catch { restoring = false; }
+  sections.forEach(s => s.addEventListener('toggle', save));
+  let timer;
+  addEventListener('scroll', () => { clearTimeout(timer); timer = setTimeout(save, 150); }, {passive:true});
+  addEventListener('pagehide', save);
+  function show() {
+    const link = links[index];
+    image.classList.remove('zoomed');
+    image.src = link.href;
+    image.alt = link.querySelector('img').alt;
+    caption.textContent = opener.closest('details').dataset.caseId + ' · ' + (index + 1) + '/' + links.length + ' · ' + link.getAttribute('href').split('/').pop();
+    document.getElementById('viewer-original').href = link.href;
+    previous.disabled = index === 0;
+    next.disabled = index === links.length - 1;
+    document.getElementById('viewer-stage').scrollTo(0, 0);
+  }
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a.evidence-image');
+    if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+    event.preventDefault();
+    opener = link;
+    position = scrollY;
+    save();
+    links = [...link.closest('details').querySelectorAll('a.evidence-image')];
+    index = links.indexOf(link);
+    show();
+    dialog.showModal();
+    document.getElementById('viewer-close').focus({preventScroll:true});
+  });
+  previous.onclick = () => { if (index > 0) { index--; show(); } };
+  next.onclick = () => { if (index < links.length - 1) { index++; show(); } };
+  image.onclick = () => image.classList.toggle('zoomed');
+  document.getElementById('viewer-close').onclick = () => dialog.close();
+  dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft') { event.preventDefault(); previous.click(); }
+    if (event.key === 'ArrowRight') { event.preventDefault(); next.click(); }
+  });
+  dialog.addEventListener('close', () => {
+    opener?.focus({preventScroll:true});
+    scrollTo(0, position);
+    save();
+  });
+})();
+</script></html>

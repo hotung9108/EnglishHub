@@ -1,0 +1,258 @@
+{
+  "verifiedAt": "2026-11-21T13:29:20.369Z",
+  "localLinks": 31,
+  "runs": [
+    {
+      "run": "testing-api-thorough-20261121",
+      "finishedAt": "2026-11-21T13:11:49.683Z",
+      "cleanupErrors": 0,
+      "retained": [
+        {
+          "id": 469,
+          "type": "class",
+          "state": "ARCHIVED"
+        }
+      ]
+    },
+    {
+      "run": "testing-regression-thorough-20261121",
+      "finishedAt": "2026-11-21T13:18:51.852Z",
+      "cleanupErrors": 0,
+      "retained": [
+        {
+          "id": 471,
+          "type": "class",
+          "state": "ARCHIVED"
+        }
+      ]
+    },
+    {
+      "run": "testing-writing-thorough-20261121",
+      "finishedAt": "2026-11-21T13:15:21.574Z",
+      "cleanupErrors": 0,
+      "retained": [
+        {
+          "id": 477,
+          "type": "class",
+          "state": "ARCHIVED"
+        }
+      ]
+    },
+    {
+      "run": "testing-extended-20261121",
+      "finishedAt": "2026-11-21T13:19:01.200Z",
+      "cleanupErrors": 0,
+      "retained": [
+        {
+          "id": 481,
+          "type": "class",
+          "state": "ARCHIVED"
+        },
+        {
+          "id": 483,
+          "type": "class",
+          "state": "ARCHIVED"
+        }
+      ]
+    },
+    {
+      "run": "testing-extended-corrected-20261121",
+      "finishedAt": "2026-11-21T13:17:06.970Z",
+      "cleanupErrors": 0,
+      "retained": [
+        {
+          "id": 486,
+          "type": "class",
+          "state": "ARCHIVED"
+        }
+      ]
+    },
+    {
+      "run": "testing-schedule-final-20261121",
+      "finishedAt": "2026-11-21T13:18:31.542Z",
+      "cleanupErrors": 0,
+      "retained": []
+    },
+    {
+      "run": "testing-ui-baseline-20261121",
+      "finishedAt": "2026-11-21T13:16:35.472Z",
+      "cleanupErrors": 0,
+      "retained": []
+    },
+    {
+      "run": "testing-excel-isolated-20261121",
+      "finishedAt": "2026-11-21T13:17:54.200Z",
+      "cleanupErrors": 0,
+      "retained": [
+        {
+          "id": 489,
+          "type": "class",
+          "state": "ARCHIVED"
+        }
+      ]
+    },
+    {
+      "run": "testing-pagination-final-20261121",
+      "finishedAt": "2026-11-21T13:21:43.524Z",
+      "cleanupErrors": 0,
+      "retained": []
+    },
+    {
+      "run": "testing-pagination-verified-20261121",
+      "finishedAt": "2026-11-21T13:23:16.740Z",
+      "cleanupErrors": 0,
+      "retained": []
+    },
+    {
+      "run": "testing-pagination-enrollment-20261121",
+      "finishedAt": "2026-11-21T13:25:47.728Z",
+      "cleanupErrors": 0,
+      "retained": []
+    },
+    {
+      "run": "testing-file-validation-20261121",
+      "finishedAt": "2026-11-21T13:23:20.444Z",
+      "cleanupErrors": 0,
+      "retained": [
+        {
+          "id": 498,
+          "type": "class",
+          "state": "ARCHIVED"
+        }
+      ]
+    },
+    {
+      "run": "testing-file-validation-final-20261121",
+      "finishedAt": "2026-11-21T13:24:37.527Z",
+      "cleanupErrors": 0,
+      "retained": [
+        {
+          "id": 502,
+          "type": "class",
+          "state": "ARCHIVED"
+        }
+      ]
+    },
+    {
+      "run": "testing-checkbox-repro-20261121",
+      "finishedAt": "2026-11-21T13:26:11.461Z",
+      "cleanupErrors": 0,
+      "retained": []
+    },
+    {
+      "run": "testing-checkbox-confirmed-20261121",
+      "finishedAt": "2026-11-21T13:27:04.577Z",
+      "cleanupErrors": 0,
+      "retained": []
+    }
+  ],
+  "docker": {
+    "startedAt": "2026-11-21T13:20:41.7686891+00:00",
+    "sourceSha": "8252cd6f5f5e85c1847d21a3cc6c4e66200eb33c",
+    "builder": "qa-ops47-20261121-1795267241",
+    "method": "Cold isolated BuildKit builder; warm build after source-only Java comment, identical dependencies",
+    "runs": [
+      {
+        "phase": "cold",
+        "elapsedSeconds": 187.6,
+        "exitCode": 0,
+        "log": "cold.log"
+      },
+      {
+        "phase": "warm-source-change",
+        "elapsedSeconds": 27.61,
+        "exitCode": 0,
+        "log": "warm-source-change.log"
+      }
+    ],
+    "reductionPercent": 85.28,
+    "status": "PASSED_LOCAL_PERFORMANCE",
+    "builderCleanupExitCode": 0,
+    "finishedAt": "2026-11-21T13:24:19.7771619+00:00"
+  },
+  "taskResults": [
+    {
+      "task": "QA-29",
+      "id": "6ad1e89417b93a28a6d5dca4",
+      "url": "https://trello.com/c/Zbv6a6Pw",
+      "verdict": "PARTIAL"
+    },
+    {
+      "task": "FE-83",
+      "id": "6af15efc8df9694e39cd221d",
+      "url": "https://trello.com/c/5lLwWPCV",
+      "verdict": "FAILED"
+    },
+    {
+      "task": "BE-78",
+      "id": "6af7e29f57a83ecd1f240bf8",
+      "url": "https://trello.com/c/KLVLfq2Z",
+      "verdict": "PASSED_FUNCTIONAL"
+    },
+    {
+      "task": "OPS-47",
+      "id": "6af7e2da11e19d7e163cc201",
+      "url": "https://trello.com/c/Q3xhi5nD",
+      "verdict": "PASSED_LOCAL_PERFORMANCE"
+    },
+    {
+      "task": "BE-83",
+      "id": "6afb0ec1a055418645fd5b50",
+      "url": "https://trello.com/c/8STzw9zm",
+      "verdict": "PASSED_FUNCTIONAL"
+    },
+    {
+      "task": "BE-85",
+      "id": "6afb0ec5622e12df42d6d1f7",
+      "url": "https://trello.com/c/zzgibM4d",
+      "verdict": "PASSED_FUNCTIONAL"
+    },
+    {
+      "task": "BE-86",
+      "id": "6afb0ec6593058bc45ccd299",
+      "url": "https://trello.com/c/qfpqQYYu",
+      "verdict": "FAILED_CHECKBOX"
+    },
+    {
+      "task": "FE-102",
+      "id": "6afb0ece6636584c5ce3cb02",
+      "url": "https://trello.com/c/NUwfwIzi",
+      "verdict": "FAILED"
+    },
+    {
+      "task": "FE-97",
+      "id": "6afb0ed1d60351be776e152c",
+      "url": "https://trello.com/c/86BPMipV",
+      "verdict": "FAILED_NAVIGATION_CORE_PASSED"
+    },
+    {
+      "task": "FE-100",
+      "id": "6afb0ed5d1ab6d2c71c36650",
+      "url": "https://trello.com/c/RE3LoJbN",
+      "verdict": "PASSED_FUNCTIONAL"
+    },
+    {
+      "task": "BE-88",
+      "id": "6afb1c4c5390a10e1bee183e",
+      "url": "https://trello.com/c/TEbyGCHi",
+      "verdict": "PASSED_FUNCTIONAL"
+    },
+    {
+      "task": "FE-103",
+      "id": "6afb1c4dc2614f0e45a63af8",
+      "url": "https://trello.com/c/aMoGms4j",
+      "verdict": "FAILED_AI_REFRESH"
+    },
+    {
+      "task": "FE-104",
+      "id": "6afb1c4f0f7b2ac0d7ee8904",
+      "url": "https://trello.com/c/UCl2KYKo",
+      "verdict": "PASSED_FUNCTIONAL"
+    }
+  ],
+  "counts": {
+    "passed": 7,
+    "notPassed": 5,
+    "partial": 1
+  }
+}

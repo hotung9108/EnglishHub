@@ -1,0 +1,2834 @@
+[
+  {
+    "role": "student",
+    "route": "/dashboard",
+    "buttons": [
+      {
+        "h": 32,
+        "label": "Close sidebar",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "VI",
+        "w": 24.75
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "EN",
+        "w": 28.703125
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Sáng",
+        "w": 56.140625
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tối",
+        "w": 44.90625
+      },
+      {
+        "h": 48,
+        "label": null,
+        "text": "SA\nSelenium student afccfajdgf\nHọc viên",
+        "w": 235
+      },
+      {
+        "h": 44,
+        "label": "Toggle navigation menu",
+        "text": "",
+        "w": 44
+      },
+      {
+        "h": 34,
+        "label": null,
+        "text": "Xem tất cả bài tập →",
+        "w": 89.0625
+      },
+      {
+        "h": 34,
+        "label": null,
+        "text": "Tất cả lớp học →",
+        "w": 98.046875
+      }
+    ],
+    "errors": [],
+    "scrollWidth": 360,
+    "width": 375
+  },
+  {
+    "role": "student",
+    "route": "/classes",
+    "buttons": [
+      {
+        "h": 32,
+        "label": "Close sidebar",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "VI",
+        "w": 24.75
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "EN",
+        "w": 28.703125
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Sáng",
+        "w": 56.140625
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tối",
+        "w": 44.90625
+      },
+      {
+        "h": 48,
+        "label": null,
+        "text": "SA\nSelenium student afccfajdgf\nHọc viên",
+        "w": 235
+      },
+      {
+        "h": 44,
+        "label": "Toggle navigation menu",
+        "text": "",
+        "w": 44
+      },
+      {
+        "h": 36,
+        "label": null,
+        "text": "Tất cả (1)",
+        "w": 75.796875
+      },
+      {
+        "h": 36,
+        "label": null,
+        "text": "Đang diễn ra (1)",
+        "w": 114.4375
+      },
+      {
+        "h": 36,
+        "label": null,
+        "text": "Đã hoàn thành (0)",
+        "w": 129.09375
+      },
+      {
+        "h": 37,
+        "label": null,
+        "text": "Xem lớp học",
+        "w": 270
+      },
+      {
+        "h": 34,
+        "label": "Trang đầu",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang trước",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang 1",
+        "text": "1",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang sau",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang cuối",
+        "text": "",
+        "w": 34
+      }
+    ],
+    "errors": [],
+    "scrollWidth": 360,
+    "width": 375
+  },
+  {
+    "role": "student",
+    "route": "/assignments",
+    "buttons": [
+      {
+        "h": 32,
+        "label": "Close sidebar",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "VI",
+        "w": 24.75
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "EN",
+        "w": 28.703125
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Sáng",
+        "w": 56.140625
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tối",
+        "w": 44.90625
+      },
+      {
+        "h": 48,
+        "label": null,
+        "text": "SA\nSelenium student afccfajdgf\nHọc viên",
+        "w": 235
+      },
+      {
+        "h": 44,
+        "label": "Toggle navigation menu",
+        "text": "",
+        "w": 44
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tất cả\n11",
+        "w": 92
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Chưa làm\n1",
+        "w": 108.046875
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Chờ chấm\n9",
+        "w": 115.75
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Đã có điểm\n1",
+        "w": 119.78125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Làm bài ngay",
+        "w": 106.828125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Xem lại bài nộp",
+        "w": 118.015625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Xem lại bài nộp",
+        "w": 118.015625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tiếp tục làm",
+        "w": 100
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tiếp tục làm",
+        "w": 100
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Xem lại bài nộp",
+        "w": 118.015625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Xem lại bài nộp",
+        "w": 118.015625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tiếp tục làm",
+        "w": 100
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Xem Feedback & Bài chữa",
+        "w": 186.140625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tiếp tục làm",
+        "w": 100
+      },
+      {
+        "h": 34,
+        "label": "Trang đầu",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang trước",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang 1",
+        "text": "1",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang 2",
+        "text": "2",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang sau",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang cuối",
+        "text": "",
+        "w": 34
+      }
+    ],
+    "errors": [],
+    "scrollWidth": 360,
+    "width": 375
+  },
+  {
+    "role": "student",
+    "route": "/dashboard",
+    "buttons": [
+      {
+        "h": 32,
+        "label": "Close sidebar",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "VI",
+        "w": 24.75
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "EN",
+        "w": 28.703125
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Sáng",
+        "w": 56.140625
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tối",
+        "w": 44.90625
+      },
+      {
+        "h": 48,
+        "label": null,
+        "text": "SA\nSelenium student afccfajdgf\nHọc viên",
+        "w": 235
+      },
+      {
+        "h": 44,
+        "label": "Toggle navigation menu",
+        "text": "",
+        "w": 44
+      },
+      {
+        "h": 34,
+        "label": null,
+        "text": "Xem tất cả bài tập →",
+        "w": 94.40625
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tất cả lớp học →",
+        "w": 100.859375
+      }
+    ],
+    "errors": [],
+    "scrollWidth": 375,
+    "width": 390
+  },
+  {
+    "role": "student",
+    "route": "/classes",
+    "buttons": [
+      {
+        "h": 32,
+        "label": "Close sidebar",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "VI",
+        "w": 24.75
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "EN",
+        "w": 28.703125
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Sáng",
+        "w": 56.140625
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tối",
+        "w": 44.90625
+      },
+      {
+        "h": 48,
+        "label": null,
+        "text": "SA\nSelenium student afccfajdgf\nHọc viên",
+        "w": 235
+      },
+      {
+        "h": 44,
+        "label": "Toggle navigation menu",
+        "text": "",
+        "w": 44
+      },
+      {
+        "h": 36,
+        "label": null,
+        "text": "Tất cả (1)",
+        "w": 75.796875
+      },
+      {
+        "h": 36,
+        "label": null,
+        "text": "Đang diễn ra (1)",
+        "w": 114.4375
+      },
+      {
+        "h": 36,
+        "label": null,
+        "text": "Đã hoàn thành (0)",
+        "w": 129.09375
+      },
+      {
+        "h": 37,
+        "label": null,
+        "text": "Xem lớp học",
+        "w": 285
+      },
+      {
+        "h": 34,
+        "label": "Trang đầu",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang trước",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang 1",
+        "text": "1",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang sau",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang cuối",
+        "text": "",
+        "w": 34
+      }
+    ],
+    "errors": [],
+    "scrollWidth": 375,
+    "width": 390
+  },
+  {
+    "role": "student",
+    "route": "/assignments",
+    "buttons": [
+      {
+        "h": 32,
+        "label": "Close sidebar",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "VI",
+        "w": 24.75
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "EN",
+        "w": 28.703125
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Sáng",
+        "w": 56.140625
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tối",
+        "w": 44.90625
+      },
+      {
+        "h": 48,
+        "label": null,
+        "text": "SA\nSelenium student afccfajdgf\nHọc viên",
+        "w": 235
+      },
+      {
+        "h": 44,
+        "label": "Toggle navigation menu",
+        "text": "",
+        "w": 44
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tất cả\n11",
+        "w": 92
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Chưa làm\n1",
+        "w": 108.046875
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Chờ chấm\n9",
+        "w": 115.75
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Đã có điểm\n1",
+        "w": 119.78125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Làm bài ngay",
+        "w": 106.828125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Xem lại bài nộp",
+        "w": 118.015625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Xem lại bài nộp",
+        "w": 118.015625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tiếp tục làm",
+        "w": 100
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tiếp tục làm",
+        "w": 100
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Xem lại bài nộp",
+        "w": 118.015625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Xem lại bài nộp",
+        "w": 118.015625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tiếp tục làm",
+        "w": 100
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Xem Feedback & Bài chữa",
+        "w": 186.140625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tiếp tục làm",
+        "w": 100
+      },
+      {
+        "h": 34,
+        "label": "Trang đầu",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang trước",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang 1",
+        "text": "1",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang 2",
+        "text": "2",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang sau",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang cuối",
+        "text": "",
+        "w": 34
+      }
+    ],
+    "errors": [],
+    "scrollWidth": 375,
+    "width": 390
+  },
+  {
+    "role": "student",
+    "route": "/dashboard",
+    "buttons": [
+      {
+        "h": 32,
+        "label": "Close sidebar",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "VI",
+        "w": 24.75
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "EN",
+        "w": 28.703125
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Sáng",
+        "w": 56.140625
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tối",
+        "w": 44.90625
+      },
+      {
+        "h": 48,
+        "label": null,
+        "text": "SA\nSelenium student afccfajdgf\nHọc viên",
+        "w": 235
+      },
+      {
+        "h": 44,
+        "label": "Toggle navigation menu",
+        "text": "",
+        "w": 44
+      },
+      {
+        "h": 34,
+        "label": null,
+        "text": "Xem tất cả bài tập →",
+        "w": 102.25
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tất cả lớp học →",
+        "w": 100.859375
+      }
+    ],
+    "errors": [],
+    "scrollWidth": 397,
+    "width": 412
+  },
+  {
+    "role": "student",
+    "route": "/classes",
+    "buttons": [
+      {
+        "h": 32,
+        "label": "Close sidebar",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "VI",
+        "w": 24.75
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "EN",
+        "w": 28.703125
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Sáng",
+        "w": 56.140625
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tối",
+        "w": 44.90625
+      },
+      {
+        "h": 48,
+        "label": null,
+        "text": "SA\nSelenium student afccfajdgf\nHọc viên",
+        "w": 235
+      },
+      {
+        "h": 44,
+        "label": "Toggle navigation menu",
+        "text": "",
+        "w": 44
+      },
+      {
+        "h": 36,
+        "label": null,
+        "text": "Tất cả (1)",
+        "w": 77.015625
+      },
+      {
+        "h": 36,
+        "label": null,
+        "text": "Đang diễn ra (1)",
+        "w": 115.671875
+      },
+      {
+        "h": 36,
+        "label": null,
+        "text": "Đã hoàn thành (0)",
+        "w": 130.3125
+      },
+      {
+        "h": 37,
+        "label": null,
+        "text": "Xem lớp học",
+        "w": 307
+      },
+      {
+        "h": 34,
+        "label": "Trang đầu",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang trước",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang 1",
+        "text": "1",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang sau",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang cuối",
+        "text": "",
+        "w": 34
+      }
+    ],
+    "errors": [],
+    "scrollWidth": 397,
+    "width": 412
+  },
+  {
+    "role": "student",
+    "route": "/assignments",
+    "buttons": [
+      {
+        "h": 32,
+        "label": "Close sidebar",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "VI",
+        "w": 24.75
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "EN",
+        "w": 28.703125
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Sáng",
+        "w": 56.140625
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tối",
+        "w": 44.90625
+      },
+      {
+        "h": 48,
+        "label": null,
+        "text": "SA\nSelenium student afccfajdgf\nHọc viên",
+        "w": 235
+      },
+      {
+        "h": 44,
+        "label": "Toggle navigation menu",
+        "text": "",
+        "w": 44
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tất cả\n11",
+        "w": 92
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Chưa làm\n1",
+        "w": 108.046875
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Chờ chấm\n9",
+        "w": 115.75
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Đã có điểm\n1",
+        "w": 119.78125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Làm bài ngay",
+        "w": 106.828125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Xem lại bài nộp",
+        "w": 118.015625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Xem lại bài nộp",
+        "w": 118.015625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tiếp tục làm",
+        "w": 100
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tiếp tục làm",
+        "w": 100
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Xem lại bài nộp",
+        "w": 118.015625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Xem lại bài nộp",
+        "w": 118.015625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tiếp tục làm",
+        "w": 100
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Xem Feedback & Bài chữa",
+        "w": 186.140625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tiếp tục làm",
+        "w": 100
+      },
+      {
+        "h": 34,
+        "label": "Trang đầu",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang trước",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang 1",
+        "text": "1",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang 2",
+        "text": "2",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang sau",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang cuối",
+        "text": "",
+        "w": 34
+      }
+    ],
+    "errors": [],
+    "scrollWidth": 397,
+    "width": 412
+  },
+  {
+    "role": "student",
+    "route": "/dashboard",
+    "buttons": [
+      {
+        "h": 32,
+        "label": "Close sidebar",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "VI",
+        "w": 24.75
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "EN",
+        "w": 28.703125
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Sáng",
+        "w": 56.140625
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tối",
+        "w": 44.90625
+      },
+      {
+        "h": 48,
+        "label": null,
+        "text": "SA\nSelenium student afccfajdgf\nHọc viên",
+        "w": 235
+      },
+      {
+        "h": 44,
+        "label": "Toggle navigation menu",
+        "text": "",
+        "w": 44
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Xem tất cả bài tập →",
+        "w": 125.6875
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tất cả lớp học →",
+        "w": 100.859375
+      }
+    ],
+    "errors": [],
+    "scrollWidth": 768,
+    "width": 768
+  },
+  {
+    "role": "student",
+    "route": "/classes",
+    "buttons": [
+      {
+        "h": 32,
+        "label": "Close sidebar",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "VI",
+        "w": 24.75
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "EN",
+        "w": 28.703125
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Sáng",
+        "w": 56.140625
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tối",
+        "w": 44.90625
+      },
+      {
+        "h": 48,
+        "label": null,
+        "text": "SA\nSelenium student afccfajdgf\nHọc viên",
+        "w": 235
+      },
+      {
+        "h": 44,
+        "label": "Toggle navigation menu",
+        "text": "",
+        "w": 44
+      },
+      {
+        "h": 36,
+        "label": null,
+        "text": "Tất cả (1)",
+        "w": 200.6875
+      },
+      {
+        "h": 36,
+        "label": null,
+        "text": "Đang diễn ra (1)",
+        "w": 239.328125
+      },
+      {
+        "h": 36,
+        "label": null,
+        "text": "Đã hoàn thành (0)",
+        "w": 253.984375
+      },
+      {
+        "h": 37,
+        "label": null,
+        "text": "Xem lớp học",
+        "w": 678
+      },
+      {
+        "h": 34,
+        "label": "Trang đầu",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang trước",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang 1",
+        "text": "1",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang sau",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang cuối",
+        "text": "",
+        "w": 34
+      }
+    ],
+    "errors": [],
+    "scrollWidth": 768,
+    "width": 768
+  },
+  {
+    "role": "student",
+    "route": "/assignments",
+    "buttons": [
+      {
+        "h": 32,
+        "label": "Close sidebar",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "VI",
+        "w": 24.75
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "EN",
+        "w": 28.703125
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Sáng",
+        "w": 56.140625
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tối",
+        "w": 44.90625
+      },
+      {
+        "h": 48,
+        "label": null,
+        "text": "SA\nSelenium student afccfajdgf\nHọc viên",
+        "w": 235
+      },
+      {
+        "h": 44,
+        "label": "Toggle navigation menu",
+        "text": "",
+        "w": 44
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tất cả\n11",
+        "w": 92
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Chưa làm\n1",
+        "w": 108.046875
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Chờ chấm\n9",
+        "w": 115.75
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Đã có điểm\n1",
+        "w": 119.78125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Làm bài ngay",
+        "w": 106.828125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Xem lại bài nộp",
+        "w": 118.015625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Xem lại bài nộp",
+        "w": 118.015625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tiếp tục làm",
+        "w": 100
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tiếp tục làm",
+        "w": 100
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Xem lại bài nộp",
+        "w": 118.015625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Xem lại bài nộp",
+        "w": 118.015625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tiếp tục làm",
+        "w": 100
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Xem Feedback & Bài chữa",
+        "w": 186.140625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tiếp tục làm",
+        "w": 100
+      },
+      {
+        "h": 34,
+        "label": "Trang đầu",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang trước",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang 1",
+        "text": "1",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang 2",
+        "text": "2",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang sau",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang cuối",
+        "text": "",
+        "w": 34
+      }
+    ],
+    "errors": [],
+    "scrollWidth": 753,
+    "width": 768
+  },
+  {
+    "role": "teacher",
+    "route": "/dashboard",
+    "buttons": [
+      {
+        "h": 32,
+        "label": "Close sidebar",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "VI",
+        "w": 24.75
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "EN",
+        "w": 28.703125
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Sáng",
+        "w": 56.140625
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tối",
+        "w": 44.90625
+      },
+      {
+        "h": 48,
+        "label": null,
+        "text": "SA\nSelenium teacher ahgagiefab\nGiáo viên",
+        "w": 235
+      },
+      {
+        "h": 44,
+        "label": "Toggle navigation menu",
+        "text": "",
+        "w": 44
+      },
+      {
+        "h": 40,
+        "label": null,
+        "text": "Giao bài tập mới",
+        "w": 169.1875
+      },
+      {
+        "h": 28,
+        "label": null,
+        "text": "Tất cả bài tập",
+        "w": 122.8125
+      },
+      {
+        "h": 21,
+        "label": null,
+        "text": "Tất Cả\n10",
+        "w": 79.171875
+      },
+      {
+        "h": 21,
+        "label": null,
+        "text": "Writing\n9",
+        "w": 95
+      },
+      {
+        "h": 21,
+        "label": null,
+        "text": "Speaking\n0",
+        "w": 107.953125
+      },
+      {
+        "h": 21,
+        "label": null,
+        "text": "Reading\n1",
+        "w": 99.890625
+      },
+      {
+        "h": 21,
+        "label": null,
+        "text": "Listening\n0",
+        "w": 106.140625
+      },
+      {
+        "h": 32,
+        "label": null,
+        "text": "Chấm bài",
+        "w": 238
+      },
+      {
+        "h": 32,
+        "label": null,
+        "text": "Chấm bài",
+        "w": 238
+      },
+      {
+        "h": 32,
+        "label": null,
+        "text": "Chấm bài",
+        "w": 238
+      },
+      {
+        "h": 32,
+        "label": null,
+        "text": "Chấm bài",
+        "w": 238
+      },
+      {
+        "h": 32,
+        "label": "Previous page",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 32,
+        "label": "Next page",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 28,
+        "label": null,
+        "text": "Quản lý danh sách lớp",
+        "w": 175.359375
+      }
+    ],
+    "errors": [],
+    "scrollWidth": 360,
+    "width": 375
+  },
+  {
+    "role": "teacher",
+    "route": "/classes",
+    "buttons": [
+      {
+        "h": 32,
+        "label": "Close sidebar",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "VI",
+        "w": 24.75
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "EN",
+        "w": 28.703125
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Sáng",
+        "w": 56.140625
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tối",
+        "w": 44.90625
+      },
+      {
+        "h": 48,
+        "label": null,
+        "text": "SA\nSelenium teacher ahgagiefab\nGiáo viên",
+        "w": 235
+      },
+      {
+        "h": 44,
+        "label": "Toggle navigation menu",
+        "text": "",
+        "w": 44
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Giao bài tập mới",
+        "w": 146.453125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tất cả lớp học\n1",
+        "w": 136.59375
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Đang diễn ra\n1",
+        "w": 127.25
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Đã kết thúc\n0",
+        "w": 124.03125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tiến độ & Bảng điểm",
+        "w": 151.59375
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Thành viên",
+        "w": 110.671875
+      },
+      {
+        "h": 34,
+        "label": "Trang đầu",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang trước",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang 1",
+        "text": "1",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang sau",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang cuối",
+        "text": "",
+        "w": 34
+      }
+    ],
+    "errors": [],
+    "scrollWidth": 360,
+    "width": 375
+  },
+  {
+    "role": "teacher",
+    "route": "/assignments",
+    "buttons": [
+      {
+        "h": 32,
+        "label": "Close sidebar",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "VI",
+        "w": 24.75
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "EN",
+        "w": 28.703125
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Sáng",
+        "w": 56.140625
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tối",
+        "w": 44.90625
+      },
+      {
+        "h": 48,
+        "label": null,
+        "text": "SA\nSelenium teacher ahgagiefab\nGiáo viên",
+        "w": 235
+      },
+      {
+        "h": 44,
+        "label": "Toggle navigation menu",
+        "text": "",
+        "w": 44
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Giao bài tập mới",
+        "w": 146.453125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tất cả kỹ năng\n0",
+        "w": 141.84375
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Writing",
+        "w": 91.40625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Speaking",
+        "w": 105.90625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Reading",
+        "w": 98.28125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Listening",
+        "w": 103.34375
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tất cả trạng thái",
+        "w": 127.125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Đang mở",
+        "w": 89.84375
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Đã đóng",
+        "w": 86.671875
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Bản nháp",
+        "w": 91.515625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Giao bài tập mới ngay",
+        "w": 179.484375
+      }
+    ],
+    "errors": [],
+    "scrollWidth": 360,
+    "width": 375
+  },
+  {
+    "role": "teacher",
+    "route": "/dashboard",
+    "buttons": [
+      {
+        "h": 32,
+        "label": "Close sidebar",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "VI",
+        "w": 24.75
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "EN",
+        "w": 28.703125
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Sáng",
+        "w": 56.140625
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tối",
+        "w": 44.90625
+      },
+      {
+        "h": 48,
+        "label": null,
+        "text": "SA\nSelenium teacher ahgagiefab\nGiáo viên",
+        "w": 235
+      },
+      {
+        "h": 44,
+        "label": "Toggle navigation menu",
+        "text": "",
+        "w": 44
+      },
+      {
+        "h": 40,
+        "label": null,
+        "text": "Giao bài tập mới",
+        "w": 169.1875
+      },
+      {
+        "h": 28,
+        "label": null,
+        "text": "Tất cả bài tập",
+        "w": 122.8125
+      },
+      {
+        "h": 21,
+        "label": null,
+        "text": "Tất Cả\n10",
+        "w": 79.171875
+      },
+      {
+        "h": 21,
+        "label": null,
+        "text": "Writing\n9",
+        "w": 95
+      },
+      {
+        "h": 21,
+        "label": null,
+        "text": "Speaking\n0",
+        "w": 107.953125
+      },
+      {
+        "h": 21,
+        "label": null,
+        "text": "Reading\n1",
+        "w": 99.890625
+      },
+      {
+        "h": 21,
+        "label": null,
+        "text": "Listening\n0",
+        "w": 106.140625
+      },
+      {
+        "h": 32,
+        "label": null,
+        "text": "Chấm bài",
+        "w": 253
+      },
+      {
+        "h": 32,
+        "label": null,
+        "text": "Chấm bài",
+        "w": 253
+      },
+      {
+        "h": 32,
+        "label": null,
+        "text": "Chấm bài",
+        "w": 253
+      },
+      {
+        "h": 32,
+        "label": null,
+        "text": "Chấm bài",
+        "w": 253
+      },
+      {
+        "h": 32,
+        "label": "Previous page",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 32,
+        "label": "Next page",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 28,
+        "label": null,
+        "text": "Quản lý danh sách lớp",
+        "w": 175.359375
+      }
+    ],
+    "errors": [],
+    "scrollWidth": 375,
+    "width": 390
+  },
+  {
+    "role": "teacher",
+    "route": "/classes",
+    "buttons": [
+      {
+        "h": 32,
+        "label": "Close sidebar",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "VI",
+        "w": 24.75
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "EN",
+        "w": 28.703125
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Sáng",
+        "w": 56.140625
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tối",
+        "w": 44.90625
+      },
+      {
+        "h": 48,
+        "label": null,
+        "text": "SA\nSelenium teacher ahgagiefab\nGiáo viên",
+        "w": 235
+      },
+      {
+        "h": 44,
+        "label": "Toggle navigation menu",
+        "text": "",
+        "w": 44
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Giao bài tập mới",
+        "w": 146.453125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tất cả lớp học\n1",
+        "w": 136.59375
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Đang diễn ra\n1",
+        "w": 127.25
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Đã kết thúc\n0",
+        "w": 124.03125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tiến độ & Bảng điểm",
+        "w": 166.328125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Thành viên",
+        "w": 110.671875
+      },
+      {
+        "h": 34,
+        "label": "Trang đầu",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang trước",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang 1",
+        "text": "1",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang sau",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang cuối",
+        "text": "",
+        "w": 34
+      }
+    ],
+    "errors": [],
+    "scrollWidth": 375,
+    "width": 390
+  },
+  {
+    "role": "teacher",
+    "route": "/assignments",
+    "buttons": [
+      {
+        "h": 32,
+        "label": "Close sidebar",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "VI",
+        "w": 24.75
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "EN",
+        "w": 28.703125
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Sáng",
+        "w": 56.140625
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tối",
+        "w": 44.90625
+      },
+      {
+        "h": 48,
+        "label": null,
+        "text": "SA\nSelenium teacher ahgagiefab\nGiáo viên",
+        "w": 235
+      },
+      {
+        "h": 44,
+        "label": "Toggle navigation menu",
+        "text": "",
+        "w": 44
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Giao bài tập mới",
+        "w": 146.453125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tất cả kỹ năng\n0",
+        "w": 141.84375
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Writing",
+        "w": 91.40625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Speaking",
+        "w": 105.90625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Reading",
+        "w": 98.28125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Listening",
+        "w": 103.34375
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tất cả trạng thái",
+        "w": 127.125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Đang mở",
+        "w": 89.84375
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Đã đóng",
+        "w": 86.671875
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Bản nháp",
+        "w": 91.515625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Giao bài tập mới ngay",
+        "w": 179.484375
+      }
+    ],
+    "errors": [],
+    "scrollWidth": 375,
+    "width": 390
+  },
+  {
+    "role": "teacher",
+    "route": "/dashboard",
+    "buttons": [
+      {
+        "h": 32,
+        "label": "Close sidebar",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "VI",
+        "w": 24.75
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "EN",
+        "w": 28.703125
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Sáng",
+        "w": 56.140625
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tối",
+        "w": 44.90625
+      },
+      {
+        "h": 48,
+        "label": null,
+        "text": "SA\nSelenium teacher ahgagiefab\nGiáo viên",
+        "w": 235
+      },
+      {
+        "h": 44,
+        "label": "Toggle navigation menu",
+        "text": "",
+        "w": 44
+      },
+      {
+        "h": 40,
+        "label": null,
+        "text": "Giao bài tập mới",
+        "w": 169.1875
+      },
+      {
+        "h": 28,
+        "label": null,
+        "text": "Tất cả bài tập",
+        "w": 122.8125
+      },
+      {
+        "h": 21,
+        "label": null,
+        "text": "Tất Cả\n10",
+        "w": 79.171875
+      },
+      {
+        "h": 21,
+        "label": null,
+        "text": "Writing\n9",
+        "w": 95
+      },
+      {
+        "h": 21,
+        "label": null,
+        "text": "Speaking\n0",
+        "w": 107.953125
+      },
+      {
+        "h": 21,
+        "label": null,
+        "text": "Reading\n1",
+        "w": 99.890625
+      },
+      {
+        "h": 21,
+        "label": null,
+        "text": "Listening\n0",
+        "w": 106.140625
+      },
+      {
+        "h": 32,
+        "label": null,
+        "text": "Chấm bài",
+        "w": 275
+      },
+      {
+        "h": 32,
+        "label": null,
+        "text": "Chấm bài",
+        "w": 275
+      },
+      {
+        "h": 32,
+        "label": null,
+        "text": "Chấm bài",
+        "w": 275
+      },
+      {
+        "h": 32,
+        "label": null,
+        "text": "Chấm bài",
+        "w": 275
+      },
+      {
+        "h": 32,
+        "label": "Previous page",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 32,
+        "label": "Next page",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 28,
+        "label": null,
+        "text": "Quản lý danh sách lớp",
+        "w": 175.359375
+      }
+    ],
+    "errors": [],
+    "scrollWidth": 397,
+    "width": 412
+  },
+  {
+    "role": "teacher",
+    "route": "/classes",
+    "buttons": [
+      {
+        "h": 32,
+        "label": "Close sidebar",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "VI",
+        "w": 24.75
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "EN",
+        "w": 28.703125
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Sáng",
+        "w": 56.140625
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tối",
+        "w": 44.90625
+      },
+      {
+        "h": 48,
+        "label": null,
+        "text": "SA\nSelenium teacher ahgagiefab\nGiáo viên",
+        "w": 235
+      },
+      {
+        "h": 44,
+        "label": "Toggle navigation menu",
+        "text": "",
+        "w": 44
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Giao bài tập mới",
+        "w": 146.453125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tất cả lớp học\n1",
+        "w": 136.59375
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Đang diễn ra\n1",
+        "w": 127.25
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Đã kết thúc\n0",
+        "w": 124.03125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tiến độ & Bảng điểm",
+        "w": 188.328125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Thành viên",
+        "w": 110.671875
+      },
+      {
+        "h": 34,
+        "label": "Trang đầu",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang trước",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang 1",
+        "text": "1",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang sau",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang cuối",
+        "text": "",
+        "w": 34
+      }
+    ],
+    "errors": [],
+    "scrollWidth": 397,
+    "width": 412
+  },
+  {
+    "role": "teacher",
+    "route": "/assignments",
+    "buttons": [
+      {
+        "h": 32,
+        "label": "Close sidebar",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "VI",
+        "w": 24.75
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "EN",
+        "w": 28.703125
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Sáng",
+        "w": 56.140625
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tối",
+        "w": 44.90625
+      },
+      {
+        "h": 48,
+        "label": null,
+        "text": "SA\nSelenium teacher ahgagiefab\nGiáo viên",
+        "w": 235
+      },
+      {
+        "h": 44,
+        "label": "Toggle navigation menu",
+        "text": "",
+        "w": 44
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Giao bài tập mới",
+        "w": 146.453125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tất cả kỹ năng\n0",
+        "w": 141.84375
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Writing",
+        "w": 91.40625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Speaking",
+        "w": 105.90625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Reading",
+        "w": 98.28125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Listening",
+        "w": 103.34375
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tất cả trạng thái",
+        "w": 127.125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Đang mở",
+        "w": 89.84375
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Đã đóng",
+        "w": 86.671875
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Bản nháp",
+        "w": 91.515625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Giao bài tập mới ngay",
+        "w": 179.484375
+      }
+    ],
+    "errors": [],
+    "scrollWidth": 397,
+    "width": 412
+  },
+  {
+    "role": "teacher",
+    "route": "/dashboard",
+    "buttons": [
+      {
+        "h": 32,
+        "label": "Close sidebar",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "VI",
+        "w": 24.75
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "EN",
+        "w": 28.703125
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Sáng",
+        "w": 56.140625
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tối",
+        "w": 44.90625
+      },
+      {
+        "h": 48,
+        "label": null,
+        "text": "SA\nSelenium teacher ahgagiefab\nGiáo viên",
+        "w": 235
+      },
+      {
+        "h": 44,
+        "label": "Toggle navigation menu",
+        "text": "",
+        "w": 44
+      },
+      {
+        "h": 40,
+        "label": null,
+        "text": "Giao bài tập mới",
+        "w": 169.1875
+      },
+      {
+        "h": 28,
+        "label": null,
+        "text": "Tất cả bài tập",
+        "w": 122.8125
+      },
+      {
+        "h": 21,
+        "label": null,
+        "text": "Tất Cả\n10",
+        "w": 79.171875
+      },
+      {
+        "h": 21,
+        "label": null,
+        "text": "Writing\n9",
+        "w": 95
+      },
+      {
+        "h": 21,
+        "label": null,
+        "text": "Speaking\n0",
+        "w": 107.953125
+      },
+      {
+        "h": 21,
+        "label": null,
+        "text": "Reading\n1",
+        "w": 99.890625
+      },
+      {
+        "h": 21,
+        "label": null,
+        "text": "Listening\n0",
+        "w": 106.140625
+      },
+      {
+        "h": 32,
+        "label": null,
+        "text": "Chấm bài",
+        "w": 631
+      },
+      {
+        "h": 32,
+        "label": null,
+        "text": "Chấm bài",
+        "w": 631
+      },
+      {
+        "h": 32,
+        "label": null,
+        "text": "Chấm bài",
+        "w": 631
+      },
+      {
+        "h": 32,
+        "label": null,
+        "text": "Chấm bài",
+        "w": 631
+      },
+      {
+        "h": 32,
+        "label": "Previous page",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 32,
+        "label": "Next page",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 28,
+        "label": null,
+        "text": "Quản lý danh sách lớp",
+        "w": 175.359375
+      }
+    ],
+    "errors": [],
+    "scrollWidth": 753,
+    "width": 768
+  },
+  {
+    "role": "teacher",
+    "route": "/classes",
+    "buttons": [
+      {
+        "h": 32,
+        "label": "Close sidebar",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "VI",
+        "w": 24.75
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "EN",
+        "w": 28.703125
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Sáng",
+        "w": 56.140625
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tối",
+        "w": 44.90625
+      },
+      {
+        "h": 48,
+        "label": null,
+        "text": "SA\nSelenium teacher ahgagiefab\nGiáo viên",
+        "w": 235
+      },
+      {
+        "h": 44,
+        "label": "Toggle navigation menu",
+        "text": "",
+        "w": 44
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Giao bài tập mới",
+        "w": 146.453125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tất cả lớp học\n1",
+        "w": 136.59375
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Đang diễn ra\n1",
+        "w": 127.25
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Đã kết thúc\n0",
+        "w": 124.03125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tiến độ & Bảng điểm",
+        "w": 544.328125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Thành viên",
+        "w": 110.671875
+      },
+      {
+        "h": 34,
+        "label": "Trang đầu",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang trước",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang 1",
+        "text": "1",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang sau",
+        "text": "",
+        "w": 34
+      },
+      {
+        "h": 34,
+        "label": "Trang cuối",
+        "text": "",
+        "w": 34
+      }
+    ],
+    "errors": [],
+    "scrollWidth": 753,
+    "width": 768
+  },
+  {
+    "role": "teacher",
+    "route": "/assignments",
+    "buttons": [
+      {
+        "h": 32,
+        "label": "Close sidebar",
+        "text": "",
+        "w": 32
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "VI",
+        "w": 24.75
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "EN",
+        "w": 28.703125
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Sáng",
+        "w": 56.140625
+      },
+      {
+        "h": 17,
+        "label": null,
+        "text": "Tối",
+        "w": 44.90625
+      },
+      {
+        "h": 48,
+        "label": null,
+        "text": "SA\nSelenium teacher ahgagiefab\nGiáo viên",
+        "w": 235
+      },
+      {
+        "h": 44,
+        "label": "Toggle navigation menu",
+        "text": "",
+        "w": 44
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Giao bài tập mới",
+        "w": 146.453125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tất cả kỹ năng\n0",
+        "w": 141.84375
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Writing",
+        "w": 91.40625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Speaking",
+        "w": 105.90625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Reading",
+        "w": 98.28125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Listening",
+        "w": 103.34375
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Tất cả trạng thái",
+        "w": 127.125
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Đang mở",
+        "w": 89.84375
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Đã đóng",
+        "w": 86.671875
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Bản nháp",
+        "w": 91.515625
+      },
+      {
+        "h": 30,
+        "label": null,
+        "text": "Giao bài tập mới ngay",
+        "w": 179.484375
+      }
+    ],
+    "errors": [],
+    "scrollWidth": 753,
+    "width": 768
+  }
+]

@@ -1,0 +1,4039 @@
+[
+  {
+    "sourcePath": "test/api/staging/assignments/reports/report_20261101_140625_462535.json",
+    "sha256": "bed87cd72d5a37662ef149121e1ace85b4b6f8a1dfc629c71ebd489540b18658",
+    "bytes": 343,
+    "suiteOrCollection": "assignments",
+    "status": "runner_error",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {},
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/001/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/assignments/reports/report_20261101_141737_476086.json",
+    "sha256": "e1bd423758a54f917ccb2d55e7d044582be6cba9607ca44c8ad4dba92b33d125",
+    "bytes": 1174,
+    "suiteOrCollection": "assignments",
+    "status": "passed",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 94,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 284,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 94,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 202,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 94,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 119,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 188,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 96,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/002/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/assignments/reports/report_20261101_171148_753235.json",
+    "sha256": "6d118927653938cf0f32b7674d44c33a800544641ab9a01b723942b6440e20e8",
+    "bytes": 1174,
+    "suiteOrCollection": "assignments",
+    "status": "passed",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 94,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 284,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 94,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 202,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 94,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 119,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 188,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 96,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/003/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/assignments/reports/report_20261101_195147_766921.json",
+    "sha256": "5a8e868e3332ad17a08ab32f10330ed5bc87daf8eafdf67de24f5218368c4791",
+    "bytes": 46834,
+    "suiteOrCollection": "assignments",
+    "status": "partial",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-01T19:50:37.380584+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 94,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 284,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 94,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 202,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 94,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 119,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 188,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 96,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/004/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/assignments/reports/report_20261101_220922_187313.json",
+    "sha256": "ffa49d28ff48f9b8e05242d47ee7bba587b8bfe186ab0b004e4c2bebdbc4392b",
+    "bytes": 30627,
+    "suiteOrCollection": "assignments",
+    "status": "partial",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-01T22:08:12.149705+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 94,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 284,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 94,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 202,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 94,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 119,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 188,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 96,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/005/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/assignments/reports/report_20261102_090716_212588.json",
+    "sha256": "7dd04083f44ed5b7fabe2910ed834fd3e79ec9a11a64bcac02c2fa0d47089d1f",
+    "bytes": 60318,
+    "suiteOrCollection": "assignments",
+    "status": "cleanup_error",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-02T09:06:00.868567+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 94,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 284,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 94,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 202,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 94,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 119,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 188,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 96,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/006/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/assignments/reports/report_20261102_105445_649593.json",
+    "sha256": "57d54b1b56955a216a435d8cb78b5c3f1c89806521caba91a89a09ec468a8e73",
+    "bytes": 192,
+    "suiteOrCollection": "assignments",
+    "status": "ready",
+    "executionStarted": false,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {},
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/007/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/assignments/reports/report_20261102_105603_503711.json",
+    "sha256": "1b83f263d505c41518456a9aea56798d7c318699752a7449c9f25f966e2419ac",
+    "bytes": 61209,
+    "suiteOrCollection": "assignments",
+    "status": "cleanup_error",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-02T10:54:56.871760+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 94,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 285,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 94,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 206,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 94,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 138,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 188,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 97,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/008/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/auth/reports/report_20261101_140621_722947.json",
+    "sha256": "460f2b20529aded33cd673a692c324146614296b8e82acf6798e9ba34fb48871",
+    "bytes": 336,
+    "suiteOrCollection": "auth",
+    "status": "runner_error",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {},
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/009/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/auth/reports/report_20261101_141329_749550.json",
+    "sha256": "8cddc8a9169f249cf62628ffa9d26c6a07bc9a1388490413174758a81696e14b",
+    "bytes": 1659,
+    "suiteOrCollection": "auth",
+    "status": "test_failed",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 76,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 82,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 21,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 77,
+        "pending": 0,
+        "failed": 3
+      },
+      "testScripts": {
+        "total": 42,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/010/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/auth/reports/report_20261101_141947_730933.json",
+    "sha256": "14555a4c38f561297689e6ee9b77d3bd9d798822bc91799d8b2dae8813ab2545",
+    "bytes": 1329,
+    "suiteOrCollection": "auth",
+    "status": "test_failed",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 76,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 21,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 45,
+        "pending": 0,
+        "failed": 1
+      },
+      "testScripts": {
+        "total": 42,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/011/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/auth/reports/report_20261101_170621_705718.json",
+    "sha256": "bcbd9d86f31c6a4be2871fc6e89ef1a13a31b75620f859e4ce2d6c1bf467eedb",
+    "bytes": 1659,
+    "suiteOrCollection": "auth",
+    "status": "test_failed",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 76,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 82,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 21,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 77,
+        "pending": 0,
+        "failed": 3
+      },
+      "testScripts": {
+        "total": 42,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/012/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/auth/reports/report_20261101_170703_359752.json",
+    "sha256": "322088a85ac6fc092622d78ab3f394af065400b6c62106e447c117b4420f9f54",
+    "bytes": 1659,
+    "suiteOrCollection": "auth",
+    "status": "test_failed",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 76,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 82,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 21,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 77,
+        "pending": 0,
+        "failed": 3
+      },
+      "testScripts": {
+        "total": 42,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/013/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/auth/reports/report_20261101_194810_063016.json",
+    "sha256": "e961f7bd0d6ba12f69646b7eb482ab9b4a1129977ccbde616ac73198f2171d66",
+    "bytes": 20561,
+    "suiteOrCollection": "auth",
+    "status": "partial",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-01T19:47:31.575712+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 76,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 83,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 21,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 79,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 42,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/014/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/auth/reports/report_20261101_220503_545657.json",
+    "sha256": "3b1e20612a4d2b59618abb227163ad230ad9804c17a908d90b347fe0f1e03bde",
+    "bytes": 10422,
+    "suiteOrCollection": "auth",
+    "status": "partial",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-01T22:04:05.169337+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 90,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 123,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 28,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 103,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 56,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/015/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/auth/reports/report_20261102_015240_449410.json",
+    "sha256": "9e12aaaed9687c718a260ba3444576bae09ef7322c621d50673a45c68ea090c9",
+    "bytes": 820,
+    "suiteOrCollection": "auth",
+    "status": "configuration_error",
+    "executionStarted": false,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {},
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/016/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/auth/reports/report_20261102_073921_146542.json",
+    "sha256": "f0708052dd9f1125879f8e89a257cbb66cde63779bdaaa46af3cbb9251911159",
+    "bytes": 35514,
+    "suiteOrCollection": "auth",
+    "status": "blocked_environment",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-02T07:39:13.695432+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 102,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 35,
+        "pending": 0,
+        "failed": 2
+      },
+      "testScripts": {
+        "total": 68,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/017/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/auth/reports/report_20261102_073932_895785.json",
+    "sha256": "90fd4617cfda2ffa0515a74c3ebc77ba4a4bdebde4672847a1738c7d7b5d371f",
+    "bytes": 35514,
+    "suiteOrCollection": "auth",
+    "status": "blocked_environment",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-02T07:39:24.682500+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 102,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 35,
+        "pending": 0,
+        "failed": 2
+      },
+      "testScripts": {
+        "total": 68,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/018/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/auth/reports/report_20261102_073942_060359.json",
+    "sha256": "9f5dcf9dccab7c33b0978ccb26e464c09056820e6fa09b29a733ddbf499aa16f",
+    "bytes": 35514,
+    "suiteOrCollection": "auth",
+    "status": "blocked_environment",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-02T07:39:34.844256+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 102,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 35,
+        "pending": 0,
+        "failed": 2
+      },
+      "testScripts": {
+        "total": 68,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/019/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/auth/reports/report_20261102_074313_195497.json",
+    "sha256": "2373dc3279fd9646e665e51b7f07ec098e9c94adadd941acef14647ca4d1739b",
+    "bytes": 35514,
+    "suiteOrCollection": "auth",
+    "status": "blocked_environment",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-02T07:43:05.186677+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 102,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 35,
+        "pending": 0,
+        "failed": 2
+      },
+      "testScripts": {
+        "total": 68,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/020/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/auth/reports/report_20261102_080933_946747.json",
+    "sha256": "3979fb8100e6d4ff3ff778b3df00e523a41fe9720fb69e0915db830d252c6ee0",
+    "bytes": 52602,
+    "suiteOrCollection": "auth",
+    "status": "test_failed",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-02T08:07:51.639848+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 102,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 227,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 219,
+        "pending": 0,
+        "failed": 2
+      },
+      "testScripts": {
+        "total": 68,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/021/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/auth/reports/report_20261102_090222_248174.json",
+    "sha256": "041a8c1bb36b65a01ad99eea27ca67448b3f72935d15425f95b57eac54944434",
+    "bytes": 51424,
+    "suiteOrCollection": "auth",
+    "status": "test_failed",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-02T09:00:38.691201+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 102,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 230,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 220,
+        "pending": 0,
+        "failed": 1
+      },
+      "testScripts": {
+        "total": 68,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/022/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/classes/reports/report_20261101_140624_463169.json",
+    "sha256": "7f875fd21f37d95ced69f2879cbac4e4421946bfc546cb18c3a2f41acac842f8",
+    "bytes": 339,
+    "suiteOrCollection": "classes",
+    "status": "runner_error",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {},
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/023/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/classes/reports/report_20261101_141634_938965.json",
+    "sha256": "82e84751632529d36e61850c880f91faf3e640bf2a337d6beded48b39d6b1c68",
+    "bytes": 1508,
+    "suiteOrCollection": "classes",
+    "status": "test_failed",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 70,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 215,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 70,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 152,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 70,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 156,
+        "pending": 0,
+        "failed": 2
+      },
+      "testScripts": {
+        "total": 140,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 75,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/024/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/classes/reports/report_20261101_171031_093438.json",
+    "sha256": "9540830c202e5068d5ea8e7fa250d9cfb3a6c430905e0f915c696c72c77be370",
+    "bytes": 1508,
+    "suiteOrCollection": "classes",
+    "status": "test_failed",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 70,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 215,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 70,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 152,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 70,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 156,
+        "pending": 0,
+        "failed": 2
+      },
+      "testScripts": {
+        "total": 140,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 75,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/025/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/classes/reports/report_20261101_195037_372042.json",
+    "sha256": "a4fb6d1b9f14dcbdc45bdf74e50d0233f5dcadb5e7e2b989f34a5117fe28c11e",
+    "bytes": 61122,
+    "suiteOrCollection": "classes",
+    "status": "test_failed",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-01T19:50:15.149341+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 70,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 209,
+        "pending": 0,
+        "failed": 70
+      },
+      "prerequests": {
+        "total": 70,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 81,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 67,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 88,
+        "pending": 0,
+        "failed": 61
+      },
+      "testScripts": {
+        "total": 134,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 75,
+        "pending": 0,
+        "failed": 70
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/026/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/classes/reports/report_20261101_220812_145542.json",
+    "sha256": "7d1ee9940ec6b7e3d801bfb9c1cd298a62705e56872015f5fa1bfd41051d96df",
+    "bytes": 21087,
+    "suiteOrCollection": "classes",
+    "status": "test_failed",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-01T22:07:13.691407+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 70,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 215,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 70,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 152,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 70,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 156,
+        "pending": 0,
+        "failed": 2
+      },
+      "testScripts": {
+        "total": 140,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 75,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/027/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/classes/reports/report_20261102_090600_863458.json",
+    "sha256": "055ce2ed1898ad2a5955c6c3b1e938b0884c782a40ad0a9229dc00b5115ad89e",
+    "bytes": 43658,
+    "suiteOrCollection": "classes",
+    "status": "test_failed",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-02T09:05:00.312582+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 70,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 215,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 70,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 152,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 70,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 156,
+        "pending": 0,
+        "failed": 2
+      },
+      "testScripts": {
+        "total": 140,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 75,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/028/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/evaluations/reports/report_20261101_140627_274004.json",
+    "sha256": "a9dfa9a056e8f741575c08b4461ca7f75629c41bf8ff252ff429e62a13c01cbf",
+    "bytes": 343,
+    "suiteOrCollection": "evaluations",
+    "status": "runner_error",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {},
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/029/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/evaluations/reports/report_20261101_141929_197407.json",
+    "sha256": "b05541d37bf403ad845451eff0ff64798881ba55db1f2175be3d6aff04b9f0ec",
+    "bytes": 1457,
+    "suiteOrCollection": "evaluations",
+    "status": "test_failed",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 2,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 2,
+        "pending": 0,
+        "failed": 2
+      },
+      "testScripts": {
+        "total": 2,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 0,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/030/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/evaluations/reports/report_20261101_171850_346835.json",
+    "sha256": "acbe1bd0a9202bc1a834188148e40d44a09f4a9430ee0d0500b01d556abe8ba9",
+    "bytes": 3160,
+    "suiteOrCollection": "evaluations",
+    "status": "test_failed",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 137,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 392,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 137,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 161,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 128,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 750,
+        "pending": 0,
+        "failed": 12
+      },
+      "testScripts": {
+        "total": 256,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 136,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/031/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/evaluations/reports/report_20261101_195832_368540.json",
+    "sha256": "d50a3a054902702e2a1b552a31d33c46af992e5894e66a6c20573e44896a9dcc",
+    "bytes": 36354,
+    "suiteOrCollection": "evaluations",
+    "status": "test_failed",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-01T19:57:28.225562+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 137,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 392,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 137,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 161,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 128,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 750,
+        "pending": 0,
+        "failed": 12
+      },
+      "testScripts": {
+        "total": 256,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 136,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/032/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/evaluations/reports/report_20261101_221554_660137.json",
+    "sha256": "9c33ed98e78df658655dfc6a09d2dfb90db8be4841d2e45c2708f9ea39e377c8",
+    "bytes": 36438,
+    "suiteOrCollection": "evaluations",
+    "status": "partial",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-01T22:14:58.623447+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 137,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 400,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 137,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 165,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 132,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 754,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 264,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 136,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/033/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/evaluations/reports/report_20261102_091405_760036.json",
+    "sha256": "7466dd91d477ce4cb9090ce9a59212ec3c7d3bedc45009ad813906fe3cc83152",
+    "bytes": 62397,
+    "suiteOrCollection": "evaluations",
+    "status": "test_failed",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-02T09:13:10.468716+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 137,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 400,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 137,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 165,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 132,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 754,
+        "pending": 0,
+        "failed": 3
+      },
+      "testScripts": {
+        "total": 264,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 136,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/034/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/evaluations/reports/report_20261102_113546_210096.json",
+    "sha256": "5bb9d305ef54f857412b3accbc6a78284d43774f9a85aceb70b8dff4aa85cd04",
+    "bytes": 69080,
+    "suiteOrCollection": "evaluations",
+    "status": "test_failed",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-02T11:34:38.863641+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 142,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 425,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 142,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 200,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 142,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 840,
+        "pending": 0,
+        "failed": 3
+      },
+      "testScripts": {
+        "total": 284,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 141,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/035/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/grading/reports/report_20261101_140628_195173.json",
+    "sha256": "94c506726fecc10774fa913e46be3309bc554ec18161f8dbb80f6bffda084981",
+    "bytes": 339,
+    "suiteOrCollection": "grading",
+    "status": "runner_error",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {},
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/036/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/grading/reports/report_20261101_141930_915237.json",
+    "sha256": "1f51a70f5cad3c673f8990ab39a49ff7159d267531ee8d9ae345124ab733d3a1",
+    "bytes": 1449,
+    "suiteOrCollection": "grading",
+    "status": "test_failed",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 4,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 2,
+        "pending": 0,
+        "failed": 2
+      },
+      "testScripts": {
+        "total": 3,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/037/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/grading/reports/report_20261101_173607_215441.json",
+    "sha256": "4af306fe194c98da4e8087e8538e631bf49829c4491ba296fe6154e968e76d07",
+    "bytes": 1170,
+    "suiteOrCollection": "grading",
+    "status": "passed",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 125,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 299,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 125,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 2059,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 86,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 436,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 174,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 125,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/038/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/grading/reports/report_20261101_201528_241913.json",
+    "sha256": "332bf2280a0072e95e6ecc3b6178aa4e9b67bafbce264b1a50f13c1cf6721808",
+    "bytes": 374099,
+    "suiteOrCollection": "grading",
+    "status": "partial",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-01T19:58:32.375125+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 125,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 299,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 125,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 2061,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 86,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 436,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 174,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 125,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/039/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/grading/reports/report_20261101_223034_477011.json",
+    "sha256": "5b316adbdf485ed7a8496ddad4d86b359a2cb532926539d4fec698e5b195882e",
+    "bytes": 24247,
+    "suiteOrCollection": "grading",
+    "status": "partial",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-01T22:15:54.665979+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 125,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 299,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 125,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 2068,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 86,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 436,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 174,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 125,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/040/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/grading/reports/report_20261102_092940_099345.json",
+    "sha256": "b94994b0afcde26adf38de28bba6abca95b5ca99571db765bec15b2628d3e5cf",
+    "bytes": 340265,
+    "suiteOrCollection": "grading",
+    "status": "cleanup_error",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-02T09:14:05.766964+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 125,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 299,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 125,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 2064,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 86,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 436,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 174,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 125,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/041/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/grading/reports/report_20261102_133018_811262.json",
+    "sha256": "f73c1c1cd588e0f529a47c646070dcb21255a3b3e67bc7e009684906e30607df",
+    "bytes": 440431,
+    "suiteOrCollection": "grading",
+    "status": "test_failed",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-02T13:13:39.229021+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 125,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 335,
+        "pending": 0,
+        "failed": 1
+      },
+      "prerequests": {
+        "total": 125,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 2706,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 104,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 575,
+        "pending": 0,
+        "failed": 21
+      },
+      "testScripts": {
+        "total": 210,
+        "pending": 0,
+        "failed": 1
+      },
+      "prerequestScripts": {
+        "total": 125,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/042/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/profiles/reports/report_20261101_140623_551787.json",
+    "sha256": "51e9aec3117c94188e2ecdcb1aeeee8c9182f2d862a7fa6e2d3a80663d0d4dff",
+    "bytes": 340,
+    "suiteOrCollection": "profiles",
+    "status": "runner_error",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {},
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/043/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/profiles/reports/report_20261101_141546_174265.json",
+    "sha256": "11a82b915d5f01fc38da519edb9c66019b475226432b0eaf9f63544f642bbadb",
+    "bytes": 1167,
+    "suiteOrCollection": "profiles",
+    "status": "passed",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 43,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 111,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 43,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 114,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 40,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 112,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 80,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 31,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/044/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/profiles/reports/report_20261101_170928_110178.json",
+    "sha256": "e6fa9aed6ddc81f54e35f4f2e28f866a100b22aadc0b4a407505321e55cb8932",
+    "bytes": 1167,
+    "suiteOrCollection": "profiles",
+    "status": "passed",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 43,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 111,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 43,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 114,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 40,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 112,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 80,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 31,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/045/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/profiles/reports/report_20261101_195015_144342.json",
+    "sha256": "216f3fb8bb698030e2a5e6618979715602a197bdfcc3b593f6beb32b33a2a950",
+    "bytes": 23836,
+    "suiteOrCollection": "profiles",
+    "status": "partial",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-01T19:49:34.663911+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 43,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 111,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 43,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 114,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 40,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 112,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 80,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 31,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/046/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/profiles/reports/report_20261101_220713_686402.json",
+    "sha256": "8f9a7431d9d281230e6465089b3f9e3700dc5dd51e1cea347cd00e79fd65685f",
+    "bytes": 13169,
+    "suiteOrCollection": "profiles",
+    "status": "partial",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-01T22:06:31.810712+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 43,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 111,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 43,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 114,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 40,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 112,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 80,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 31,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/047/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/profiles/reports/report_20261102_084733_120537.json",
+    "sha256": "3b77141232e7bfc17d05c3ed0ccdfe5d98fe75433d491a773caf352484094111",
+    "bytes": 30158,
+    "suiteOrCollection": "profiles",
+    "status": "partial",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-02T08:46:47.047581+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 43,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 111,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 43,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 114,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 40,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 112,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 80,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 31,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/048/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/profiles/reports/report_20261102_084819_208343.json",
+    "sha256": "1ba8fff02118cb45a3be84cf608d8bd330a77b6714aa2430b138e051004a466b",
+    "bytes": 30158,
+    "suiteOrCollection": "profiles",
+    "status": "partial",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-02T08:47:34.552575+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 43,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 111,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 43,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 114,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 40,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 112,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 80,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 31,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/049/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/profiles/reports/report_20261102_090500_308629.json",
+    "sha256": "e75982a9cbae9bfc98c9b5a8cf3d80c2669d9dfec6ae866ead4f20c9c591beb7",
+    "bytes": 30158,
+    "suiteOrCollection": "profiles",
+    "status": "partial",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-02T09:04:16.859506+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 43,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 111,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 43,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 114,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 40,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 112,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 80,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 31,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/050/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/profiles/reports/report_20261102_100527_474659.json",
+    "sha256": "ebbe0e64c65819ae69f6704fd2f0f0b7b40413aeddcbb4a5370bc2bb1bd254d6",
+    "bytes": 256,
+    "suiteOrCollection": "profiles",
+    "status": "ready",
+    "executionStarted": false,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {},
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/051/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/submissions/reports/report_20261101_140626_374970.json",
+    "sha256": "667995599fb79621fc0bef8bd96160e5d718470385013c11af63372bada100a9",
+    "bytes": 343,
+    "suiteOrCollection": "submissions",
+    "status": "runner_error",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {},
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/052/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/submissions/reports/report_20261101_141927_097349.json",
+    "sha256": "dd43b27765b1db10d9bc72f12beb4212d0a6af66b17fbbdb07ed28ad19c6ddc8",
+    "bytes": 232293,
+    "suiteOrCollection": "submissions",
+    "status": "test_failed",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 92,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 171,
+        "pending": 0,
+        "failed": 5
+      },
+      "prerequests": {
+        "total": 92,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 275,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 39,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 353,
+        "pending": 0,
+        "failed": 128
+      },
+      "testScripts": {
+        "total": 78,
+        "pending": 0,
+        "failed": 5
+      },
+      "prerequestScripts": {
+        "total": 93,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/053/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/submissions/reports/report_20261101_171748_932017.json",
+    "sha256": "b4ed144dc5699803f1c2508c5de040254ba63d7b16cf555d7e43f4dd10149fca",
+    "bytes": 1174,
+    "suiteOrCollection": "submissions",
+    "status": "passed",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 92,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 273,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 92,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 728,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 90,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 818,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 180,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 93,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/054/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/submissions/reports/report_20261101_195728_207579.json",
+    "sha256": "5ef91b3bedb29c90fbd40c01c04757f53bc7ab27ad6750f73e5214a30a93fa05",
+    "bytes": 158590,
+    "suiteOrCollection": "submissions",
+    "status": "partial",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-01T19:51:47.774667+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 92,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 273,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 92,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 728,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 90,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 818,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 180,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 93,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/055/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/submissions/reports/report_20261101_221458_620447.json",
+    "sha256": "3cad1cc2618a47d07795910420a28a63c91f851ebbcfc8042294b7115ff2bc48",
+    "bytes": 28169,
+    "suiteOrCollection": "submissions",
+    "status": "partial",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-01T22:09:22.192480+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 92,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 273,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 92,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 728,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 90,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 818,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 180,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 93,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/056/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/submissions/reports/report_20261102_091310_458733.json",
+    "sha256": "24103999cbb6252e2ebcd59db171569572c683cdee6d160ca6b41b37b37da095",
+    "bytes": 134444,
+    "suiteOrCollection": "submissions",
+    "status": "test_failed",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-02T09:07:16.218564+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 92,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 273,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 92,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 728,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 90,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 818,
+        "pending": 0,
+        "failed": 1
+      },
+      "testScripts": {
+        "total": 180,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 93,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/057/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/submissions/reports/report_20261102_112250_196731.json",
+    "sha256": "3c36cda218c466530f08fd3227ccbb02f343dadbca28c9636ba6866153771ff5",
+    "bytes": 138452,
+    "suiteOrCollection": "submissions",
+    "status": "test_failed",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-02T11:17:21.722014+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 92,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 277,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 92,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 751,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 92,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 846,
+        "pending": 0,
+        "failed": 2
+      },
+      "testScripts": {
+        "total": 184,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 93,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/058/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/users/reports/report_20261101_140622_643796.json",
+    "sha256": "59888c0d09717fd556cf45b992621bf338f64a820e474ad8e0071affe69c8304",
+    "bytes": 337,
+    "suiteOrCollection": "users",
+    "status": "runner_error",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {},
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/059/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/users/reports/report_20261101_141449_973153.json",
+    "sha256": "8a465e9c9a437576f9d33b020b9c4a162000e3177dd8028466730141dfc06e57",
+    "bytes": 1316,
+    "suiteOrCollection": "users",
+    "status": "test_failed",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 36,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 107,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 36,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 251,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 36,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 234,
+        "pending": 0,
+        "failed": 1
+      },
+      "testScripts": {
+        "total": 72,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/060/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/users/reports/report_20261101_170839_235667.json",
+    "sha256": "883d37fe4e72f5761833856f739a2d8666c86c6f2571f0574eaa95eaef6f5096",
+    "bytes": 1316,
+    "suiteOrCollection": "users",
+    "status": "test_failed",
+    "executionStarted": true,
+    "startedAtFromContent": null,
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 36,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 107,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 36,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 251,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 36,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 234,
+        "pending": 0,
+        "failed": 1
+      },
+      "testScripts": {
+        "total": 72,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/061/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/users/reports/report_20261101_194934_654568.json",
+    "sha256": "55851fed6f18f7795c6d76c64e6e50b20bc224a86223c15f75595fb3b9d0c28f",
+    "bytes": 54523,
+    "suiteOrCollection": "users",
+    "status": "test_failed",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-01T19:48:10.068043+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 36,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 107,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 36,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 251,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 36,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 234,
+        "pending": 0,
+        "failed": 1
+      },
+      "testScripts": {
+        "total": 72,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/062/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/users/reports/report_20261101_220631_808705.json",
+    "sha256": "07373a7b7b8f9c3dc34575ab347bc9df544b459b8f0be7913cfcbc2b7f5f1d3b",
+    "bytes": 12130,
+    "suiteOrCollection": "users",
+    "status": "partial",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-01T22:05:03.549894+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 36,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 107,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 36,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 252,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 36,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 238,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 72,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/063/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/users/reports/report_20261102_084645_838430.json",
+    "sha256": "b78b3b8d4ee52fb8f05710b7e03a9b85808fd985ef674a29cfd8a67dcc84da0d",
+    "bytes": 64249,
+    "suiteOrCollection": "users",
+    "status": "partial",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-02T08:44:54.473788+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 36,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 107,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 36,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 327,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 36,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 313,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 72,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/064/report.html"
+  },
+  {
+    "sourcePath": "test/api/staging/users/reports/report_20261102_090416_853316.json",
+    "sha256": "93fb3a6f7dd52d0f46f51ed8c670cce6c9b66786158afc4794cd5d25742fc225",
+    "bytes": 64249,
+    "suiteOrCollection": "users",
+    "status": "partial",
+    "executionStarted": true,
+    "startedAtFromContent": "2026-11-02T09:02:22.254582+07:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 36,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 107,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 36,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 327,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 36,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 313,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 72,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 35,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/065/report.html"
+  },
+  {
+    "sourcePath": "test/api/suites/grading-submission-read/reports/2026-10-29T16-58-02-259Z/summary.json",
+    "sha256": "6e5f119845629ff284302036014d5c3ceda9a2c7e8e01ce5971f197cbba7b2cd",
+    "bytes": 76727,
+    "suiteOrCollection": "",
+    "status": null,
+    "executionStarted": null,
+    "startedAtFromContent": "2026-10-29T16:58:02.261Z",
+    "generatedAt": null,
+    "stats": null,
+    "counts": {
+      "NOT_RUN": 134
+    },
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/066/report.html"
+  },
+  {
+    "sourcePath": "test/api/suites/grading-submission-read/reports/2026-10-29T16-59-04-086Z/summary.json",
+    "sha256": "6c9c6e4e8f4d0c3b777a34e8ebe6cffb718b14c1569aff25f50d34fd1f91251c",
+    "bytes": 232847,
+    "suiteOrCollection": "",
+    "status": null,
+    "executionStarted": null,
+    "startedAtFromContent": "2026-10-29T16:59:04.087Z",
+    "generatedAt": null,
+    "stats": null,
+    "counts": {
+      "PASS": 132,
+      "FAIL": 2
+    },
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/067/report.html"
+  },
+  {
+    "sourcePath": "test/api/suites/grading-submission-read/reports/2026-10-29T17-03-30-422Z/summary.json",
+    "sha256": "bab733f837e1f725a0aa9e7d69456e3a2267b6be1c64fc51192c389606dd4980",
+    "bytes": 232220,
+    "suiteOrCollection": "",
+    "status": null,
+    "executionStarted": null,
+    "startedAtFromContent": "2026-10-29T17:03:30.426Z",
+    "generatedAt": null,
+    "stats": null,
+    "counts": {
+      "PASS": 134
+    },
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/068/report.html"
+  },
+  {
+    "sourcePath": "test/api/suites/grading-update/reports/2026-10-28T08-10-49-283Z/newman-report.json",
+    "sha256": "efc1448f7ac6c31b61e96f09811c84f4939ae141024271515a54e08689312ff1",
+    "bytes": 10204382,
+    "suiteOrCollection": "EnglishHub - PUT grading - kiểm thử chuyên sâu",
+    "status": null,
+    "executionStarted": null,
+    "startedAtFromContent": "2026-10-28T08:10:49.557000+00:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 41,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 72,
+        "pending": 0,
+        "failed": 6
+      },
+      "prerequests": {
+        "total": 41,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 162,
+        "pending": 0,
+        "failed": 162
+      },
+      "tests": {
+        "total": 38,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 131,
+        "pending": 0,
+        "failed": 131
+      },
+      "testScripts": {
+        "total": 38,
+        "pending": 0,
+        "failed": 6
+      },
+      "prerequestScripts": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/069/report.html"
+  },
+  {
+    "sourcePath": "test/api/suites/grading-update/reports/2026-10-28T08-10-49-283Z/summary.json",
+    "sha256": "7162f42117ac5afbea9789567d34ee1ddefa57f2a8cb4fa15877dafba7a6a518",
+    "bytes": 109311,
+    "suiteOrCollection": "EnglishHub-PUT-Grading-Local.postman_collection.json",
+    "status": null,
+    "executionStarted": null,
+    "startedAtFromContent": null,
+    "generatedAt": "2026-10-28T08:10:56.438Z",
+    "stats": null,
+    "counts": {
+      "FAIL": 31,
+      "BLOCKED": 3
+    },
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/070/report.html"
+  },
+  {
+    "sourcePath": "test/api/suites/grading-update/reports/2026-10-28T08-11-52-112Z/newman-report.json",
+    "sha256": "30513097481710379cd83f75a7c5600c0192eb11c099fac271825b60f1c588d6",
+    "bytes": 9929182,
+    "suiteOrCollection": "EnglishHub - PUT grading - kiểm thử chuyên sâu",
+    "status": null,
+    "executionStarted": null,
+    "startedAtFromContent": "2026-10-28T08:11:52.382000+00:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 41,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 72,
+        "pending": 0,
+        "failed": 5
+      },
+      "prerequests": {
+        "total": 41,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 163,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 38,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 162,
+        "pending": 0,
+        "failed": 131
+      },
+      "testScripts": {
+        "total": 38,
+        "pending": 0,
+        "failed": 5
+      },
+      "prerequestScripts": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/071/report.html"
+  },
+  {
+    "sourcePath": "test/api/suites/grading-update/reports/2026-10-28T08-11-52-112Z/summary.json",
+    "sha256": "d513904a96e5206f95a6fddb0af024f829f29b7359948e463826b0d03df5bd7b",
+    "bytes": 102382,
+    "suiteOrCollection": "EnglishHub-PUT-Grading-Local.postman_collection.json",
+    "status": null,
+    "executionStarted": null,
+    "startedAtFromContent": null,
+    "generatedAt": "2026-10-28T08:11:57.661Z",
+    "stats": null,
+    "counts": {
+      "FAIL": 31,
+      "BLOCKED": 3
+    },
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/072/report.html"
+  },
+  {
+    "sourcePath": "test/api/suites/grading-update/reports/2026-10-28T08-18-18-002Z/newman-report.json",
+    "sha256": "a82d35acd1e94175755390730422ce0822eff0f9520f52d6e0e22f3d6eda26c0",
+    "bytes": 9929222,
+    "suiteOrCollection": "EnglishHub - PUT grading - kiểm thử chuyên sâu",
+    "status": null,
+    "executionStarted": null,
+    "startedAtFromContent": "2026-10-28T08:18:18.338000+00:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 41,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 72,
+        "pending": 0,
+        "failed": 5
+      },
+      "prerequests": {
+        "total": 41,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 163,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 38,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 162,
+        "pending": 0,
+        "failed": 131
+      },
+      "testScripts": {
+        "total": 38,
+        "pending": 0,
+        "failed": 5
+      },
+      "prerequestScripts": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/073/report.html"
+  },
+  {
+    "sourcePath": "test/api/suites/grading-update/reports/2026-10-28T08-18-18-002Z/summary.json",
+    "sha256": "48190177673466c4c5be111dd466d8ef2f3b9c5cb2e36c5dfea9697c0a7ca351",
+    "bytes": 102382,
+    "suiteOrCollection": "EnglishHub-PUT-Grading-Local.postman_collection.json",
+    "status": null,
+    "executionStarted": null,
+    "startedAtFromContent": null,
+    "generatedAt": "2026-10-28T08:18:23.830Z",
+    "stats": null,
+    "counts": {
+      "FAIL": 31,
+      "BLOCKED": 3
+    },
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/074/report.html"
+  },
+  {
+    "sourcePath": "test/api/suites/grading-update/reports/2026-10-28T08-37-15-977Z/newman-report.json",
+    "sha256": "9e35406d0e3ba5030a873763573d0d133ba32690154ebec27cf50d3a68ed1cf0",
+    "bytes": 420514,
+    "suiteOrCollection": "EnglishHub - PUT grading - kiểm thử chuyên sâu",
+    "status": null,
+    "executionStarted": null,
+    "startedAtFromContent": "2026-10-28T08:37:16.299000+00:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 5,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 5,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 5,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 5,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 5,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 9,
+        "pending": 0,
+        "failed": 1
+      },
+      "testScripts": {
+        "total": 5,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 0,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/075/report.html"
+  },
+  {
+    "sourcePath": "test/api/suites/grading-update/reports/2026-10-28T08-37-15-977Z/summary.json",
+    "sha256": "9d366d26a11d5eda42a0c84fda2f2d40810763d19f9f3d6398177c583cc3993f",
+    "bytes": 18118,
+    "suiteOrCollection": "EnglishHub-PUT-Grading-Local.postman_collection.json",
+    "status": null,
+    "executionStarted": null,
+    "startedAtFromContent": null,
+    "generatedAt": "2026-10-28T08:37:18.148Z",
+    "stats": null,
+    "counts": {
+      "SETUP_ERROR": 31,
+      "BLOCKED": 3
+    },
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/076/report.html"
+  },
+  {
+    "sourcePath": "test/api/suites/grading-update/reports/2026-10-28T10-05-03-700Z/newman-report.json",
+    "sha256": "3c8d9b8e76ce217a92523545726523272e2be53874047eeb1c3508716db5a953",
+    "bytes": 7641840,
+    "suiteOrCollection": "EnglishHub - PUT grading - kiểm thử chuyên sâu",
+    "status": null,
+    "executionStarted": null,
+    "startedAtFromContent": "2026-10-28T10:05:04.010000+00:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 41,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 72,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 41,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 163,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 38,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 262,
+        "pending": 0,
+        "failed": 4
+      },
+      "testScripts": {
+        "total": 38,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/077/report.html"
+  },
+  {
+    "sourcePath": "test/api/suites/grading-update/reports/2026-10-28T10-05-03-700Z/summary.json",
+    "sha256": "902ce7d231b773dbba83d82a9cf08c6debe8ed9e89ab8c802df2b08c5383a94c",
+    "bytes": 17823,
+    "suiteOrCollection": "EnglishHub-PUT-Grading-Local.postman_collection.json",
+    "status": null,
+    "executionStarted": null,
+    "startedAtFromContent": null,
+    "generatedAt": "2026-10-28T10:05:12.732Z",
+    "stats": null,
+    "counts": {
+      "NOT_RUN": 31,
+      "BLOCKED": 3
+    },
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/078/report.html"
+  },
+  {
+    "sourcePath": "test/api/suites/grading-update/reports/2026-10-28T10-08-26-977Z/newman-report.json",
+    "sha256": "2d9424f1e1443bf4d5ee96771219bf4b8311f244533d4e2d36a2b4c94f4e1375",
+    "bytes": 14427269,
+    "suiteOrCollection": "EnglishHub - PUT grading - kiểm thử chuyên sâu",
+    "status": null,
+    "executionStarted": null,
+    "startedAtFromContent": "2026-10-28T10:08:27.343000+00:00",
+    "generatedAt": null,
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 41,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 72,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 41,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 163,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 38,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 262,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 38,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 34,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "counts": null,
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/079/report.html"
+  },
+  {
+    "sourcePath": "test/api/suites/grading-update/reports/2026-10-28T10-08-26-977Z/summary.json",
+    "sha256": "898308a3584ef0d94094f4ad5a310d0ec27266a0f6523144cb09bf44a0ee7d7c",
+    "bytes": 17696,
+    "suiteOrCollection": "EnglishHub-PUT-Grading-Local.postman_collection.json",
+    "status": null,
+    "executionStarted": null,
+    "startedAtFromContent": null,
+    "generatedAt": "2026-10-28T10:08:35.200Z",
+    "stats": null,
+    "counts": {
+      "PASS": 31,
+      "BLOCKED": 3
+    },
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/080/report.html"
+  },
+  {
+    "sourcePath": "test/api/suites/grading-update/reports/2026-10-28T12-02-35-115Z/summary.json",
+    "sha256": "b9f875969cf6a0a34ef34e27da27cd5a86b49e72bfad8c226dcbd1cb49f4eec9",
+    "bytes": 17992,
+    "suiteOrCollection": "EnglishHub-PUT-Grading-Local.postman_collection.json",
+    "status": null,
+    "executionStarted": null,
+    "startedAtFromContent": null,
+    "generatedAt": "2026-10-28T12:02:48.778Z",
+    "stats": null,
+    "counts": {
+      "PASS": 34
+    },
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/081/report.html"
+  },
+  {
+    "sourcePath": "test/api/suites/grading-update/reports/2026-10-28T12-06-50-106Z/summary.json",
+    "sha256": "61ad08d4b9863a4a28016b65d28027649b7d9f7ef4c106fc9dbb1a7a0955a68b",
+    "bytes": 17992,
+    "suiteOrCollection": "EnglishHub-PUT-Grading-Local.postman_collection.json",
+    "status": null,
+    "executionStarted": null,
+    "startedAtFromContent": null,
+    "generatedAt": "2026-10-28T12:06:59.475Z",
+    "stats": null,
+    "counts": {
+      "PASS": 34
+    },
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/082/report.html"
+  },
+  {
+    "sourcePath": "test/api/suites/grading-update/reports/2026-10-29T16-50-29-355Z/summary.json",
+    "sha256": "6df162244f2f4a8384a54498593b586c85242632cee323b542057d8877199d98",
+    "bytes": 17806,
+    "suiteOrCollection": "EnglishHub-PUT-Grading-Local.postman_collection.json",
+    "status": null,
+    "executionStarted": null,
+    "startedAtFromContent": null,
+    "generatedAt": "2026-10-29T16:53:56.552Z",
+    "stats": null,
+    "counts": {
+      "PASS": 31,
+      "BLOCKED": 3
+    },
+    "verifiedApplicationBuild": null,
+    "note": "Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.",
+    "readerPath": "saved-artifacts/083/report.html"
+  }
+]

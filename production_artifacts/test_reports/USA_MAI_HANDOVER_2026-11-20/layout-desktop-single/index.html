@@ -1,0 +1,152 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><title>EnglishHub Selenium SRS</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <style>body{font:15px system-ui;margin:32px;max-width:1300px;background:#f5f7fa;color:#132238}details{background:white;padding:16px;margin:12px 0;border-radius:8px}summary{cursor:pointer;font-weight:bold}.FAILED{color:#b91c1c}.PASSED{color:#047857}.BLOCKED,.SKIPPED{color:#92400e}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}img{max-width:600px;width:100%;margin:8px;border:1px solid #ccc}
+  .evidence-image{display:inline-block;max-width:600px;width:100%;cursor:zoom-in}
+  .evidence-image img{margin:8px 0;display:block}
+  #evidence-viewer{width:95vw;max-width:none;height:92vh;max-height:95vh;padding:0;border:0;border-radius:10px;background:#101827;color:#fff}
+  #evidence-viewer::backdrop{background:#000b}
+  .viewer-toolbar{display:flex;align-items:center;gap:12px;padding:12px;flex-wrap:wrap}
+  #viewer-caption{flex:1;overflow-wrap:anywhere}
+  .viewer-toolbar button,.viewer-toolbar a{font:inherit;color:#fff;background:#24344d;border:1px solid #64748b;border-radius:6px;padding:8px;cursor:pointer}
+  .viewer-toolbar button:disabled{opacity:.4;cursor:default}
+  #viewer-stage{height:calc(100% - 90px);overflow:auto;text-align:center}
+  #viewer-image{width:auto;height:auto;max-width:100%;max-height:100%;margin:0;border:0;cursor:zoom-in}
+  #viewer-image.zoomed{max-width:none;max-height:none;cursor:zoom-out}
+</style>
+    <h1>EnglishHub — Selenium / SRS</h1><p>Run usa-layout-supplement-2026-11-20T15:40:52.338Z · https://staging.hotung9108.me · 1/1</p>
+    <p><strong class="PASSED">PASSED: 1</strong> · <strong class="FAILED">FAILED: 0</strong> · <strong class="BLOCKED">BLOCKED: 0</strong> · <strong class="SKIPPED">SKIPPED: 0</strong></p>
+    
+    <p>Run status: RUNNING · Cleanup errors: 0 · Archived fixture classes retained by API: 0. <a href="cleanup.json">Cleanup details</a> · <a href="fixture-journal.json">Fixture journal</a></p>
+    <p>FAILED: assertion or execution mismatch, requires triage. BLOCKED: prerequisite/spec/evidence unavailable. SKIPPED: excluded or not implemented. No failure is converted into a pass.</p>
+    <p>Bấm ảnh để xem ngay tại đây; Esc để đóng, ← → để chuyển ảnh trong ca, bấm ảnh lớn để phóng to. Log và ảnh gốc mở ở tab riêng.</p><details data-case-id="USA05_edge_1366_grading"><summary class="PASSED">USA05_edge_1366_grading — PASSED — Edge desktop layout recheck grading (16196 ms)</summary>
+    <p>USA05 · Excel row undefined</p>
+    <p>Ca gốc: <strong>NFR_008</strong> · Tình huống riêng: {&quot;browser&quot;:&quot;edge&quot;,&quot;width&quot;:1366,&quot;height&quot;:768,&quot;form&quot;:&quot;grading&quot;}. Có kết quả, ảnh và cleanup riêng.</p>
+    <p>Thực thi: 2026-11-20T15:41:00.923Z · Nguồn: usa-layout-supplement-2026-11-20T15:40:52.338Z · Code: 7ddfdfa46293</p>
+    
+    
+    <b>Precondition</b><pre></pre>
+    <b>Test data (reference / actual)</b><pre>
+{
+  &quot;assignmentId&quot;: 1290,
+  &quot;title&quot;: &quot;SEL179518925229994726f-WRITING-227cdbaca3&quot;,
+  &quot;submissionId&quot;: 913,
+  &quot;skill&quot;: &quot;WRITING&quot;,
+  &quot;maxScore&quot;: 10
+}</pre>
+    <b>Các bước theo catalog</b><pre></pre><b>Expected</b><pre></pre>
+    <b>Actual / reason</b><pre>All implemented assertions completed.</pre>
+    <b>Execution log</b><pre>[
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Start isolated WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:41:00.926Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 437
+  },
+  {
+    &quot;phase&quot;: &quot;Setup&quot;,
+    &quot;description&quot;: &quot;Prepare prerequisites and isolated fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:41:01.364Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 3996
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Login as dedicated admin fixture&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:41:05.362Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 1630
+  },
+  {
+    &quot;phase&quot;: &quot;Execution&quot;,
+    &quot;description&quot;: &quot;Bố cục edge 1366x768: grading, zoom 100%&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:41:07.106Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 9752
+  },
+  {
+    &quot;phase&quot;: &quot;Cleanup&quot;,
+    &quot;description&quot;: &quot;Close WebDriver session&quot;,
+    &quot;at&quot;: &quot;2026-11-20T15:41:17.061Z&quot;,
+    &quot;status&quot;: &quot;PASSED&quot;,
+    &quot;durationMs&quot;: 56
+  }
+]</pre>
+    <a class="evidence-image" href="USA05_edge_1366_grading/001-step.png" aria-label="Xem ảnh USA05_edge_1366_grading"><img loading="lazy" src="USA05_edge_1366_grading/001-step.png" alt="USA05_edge_1366_grading evidence"></a><a class="evidence-image" href="USA05_edge_1366_grading/002-grading-form.png" aria-label="Xem ảnh USA05_edge_1366_grading"><img loading="lazy" src="USA05_edge_1366_grading/002-grading-form.png" alt="USA05_edge_1366_grading evidence"></a><a class="evidence-image" href="USA05_edge_1366_grading/003-step.png" aria-label="Xem ảnh USA05_edge_1366_grading"><img loading="lazy" src="USA05_edge_1366_grading/003-step.png" alt="USA05_edge_1366_grading evidence"></a><a class="evidence-image" href="USA05_edge_1366_grading/004-final.png" aria-label="Xem ảnh USA05_edge_1366_grading"><img loading="lazy" src="USA05_edge_1366_grading/004-final.png" alt="USA05_edge_1366_grading evidence"></a>
+    <p><a target="_blank" rel="noopener" href="USA05_edge_1366_grading/actual-viewport.json">USA05_edge_1366_grading/actual-viewport.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1366_grading/desktop-layout.json">USA05_edge_1366_grading/desktop-layout.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1366_grading/browser-network-and-loading.json">USA05_edge_1366_grading/browser-network-and-loading.json</a></p><p><a target="_blank" rel="noopener" href="USA05_edge_1366_grading/api-responses.json">USA05_edge_1366_grading/api-responses.json</a></p></details>
+<dialog id="evidence-viewer" aria-label="Ảnh minh chứng">
+  <div class="viewer-toolbar">
+    <button id="viewer-prev" type="button" aria-label="Ảnh trước">←</button>
+    <button id="viewer-next" type="button" aria-label="Ảnh tiếp">→</button>
+    <span id="viewer-caption" aria-live="polite"></span>
+    <a id="viewer-original" target="_blank" rel="noopener">Mở ảnh gốc ↗</a>
+    <button id="viewer-close" type="button">Đóng (Esc)</button>
+  </div>
+  <div id="viewer-stage"><img id="viewer-image" alt=""></div>
+</dialog>
+<script>
+(() => {
+  const dialog = document.getElementById('evidence-viewer');
+  const image = document.getElementById('viewer-image');
+  const caption = document.getElementById('viewer-caption');
+  const previous = document.getElementById('viewer-prev');
+  const next = document.getElementById('viewer-next');
+  const sections = [...document.querySelectorAll('details[data-case-id]')];
+  const key = 'englishhub-report:' + location.pathname;
+  let links = [], index = 0, opener, position = 0, restoring = true;
+  function save() {
+    if (restoring) return;
+    const state = {open: sections.filter(s => s.open).map(s => s.dataset.caseId), y: dialog.open ? position : scrollY};
+    try { sessionStorage.setItem(key, JSON.stringify(state)); } catch {}
+  }
+  try {
+    const saved = JSON.parse(sessionStorage.getItem(key) || 'null');
+    if (saved) {
+      sections.forEach(s => { s.open = saved.open.includes(s.dataset.caseId); });
+      requestAnimationFrame(() => requestAnimationFrame(() => { scrollTo(0, saved.y); restoring = false; }));
+    } else restoring = false;
+  } catch { restoring = false; }
+  sections.forEach(s => s.addEventListener('toggle', save));
+  let timer;
+  addEventListener('scroll', () => { clearTimeout(timer); timer = setTimeout(save, 150); }, {passive:true});
+  addEventListener('pagehide', save);
+  function show() {
+    const link = links[index];
+    image.classList.remove('zoomed');
+    image.src = link.href;
+    image.alt = link.querySelector('img').alt;
+    caption.textContent = opener.closest('details').dataset.caseId + ' · ' + (index + 1) + '/' + links.length + ' · ' + link.getAttribute('href').split('/').pop();
+    document.getElementById('viewer-original').href = link.href;
+    previous.disabled = index === 0;
+    next.disabled = index === links.length - 1;
+    document.getElementById('viewer-stage').scrollTo(0, 0);
+  }
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a.evidence-image');
+    if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+    event.preventDefault();
+    opener = link;
+    position = scrollY;
+    save();
+    links = [...link.closest('details').querySelectorAll('a.evidence-image')];
+    index = links.indexOf(link);
+    show();
+    dialog.showModal();
+    document.getElementById('viewer-close').focus({preventScroll:true});
+  });
+  previous.onclick = () => { if (index > 0) { index--; show(); } };
+  next.onclick = () => { if (index < links.length - 1) { index++; show(); } };
+  image.onclick = () => image.classList.toggle('zoomed');
+  document.getElementById('viewer-close').onclick = () => dialog.close();
+  dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft') { event.preventDefault(); previous.click(); }
+    if (event.key === 'ArrowRight') { event.preventDefault(); next.click(); }
+  });
+  dialog.addEventListener('close', () => {
+    opener?.focus({preventScroll:true});
+    scrollTo(0, position);
+    save();
+  });
+})();
+</script></html>

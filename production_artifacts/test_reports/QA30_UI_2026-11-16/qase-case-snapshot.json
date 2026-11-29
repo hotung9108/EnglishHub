@@ -1,0 +1,366 @@
+[
+  {
+    "id": 4751,
+    "title": "[UC15-STU-001] Học viên xem tổng quan bài tập trước khi bắt đầu làm bài [EP - Valid & API Readback]",
+    "steps": [
+      {
+        "action": "Đăng nhập Học viên (ngo.thi.phuong@gmail.com), truy cập /student/assignments/:id/overview",
+        "expected": "Màn hình tổng quan hiển thị tiêu đề, thời lượng (durationMinutes), hạn chót (dueDate), danh sách các modules và số lần nộp còn lại. Chụp ảnh 01_student_overview.png"
+      },
+      {
+        "action": "Kiểm tra nút 'Bắt đầu làm bài'",
+        "expected": "Nút 'Bắt đầu làm bài' hiển thị rõ ràng và có thể bấm được. Chụp ảnh 02_start_exam_btn.png"
+      },
+      {
+        "action": "Gọi API Readback GET /api/v1/assignments/:id",
+        "expected": "HTTP 200 OK. Thông tin bài tập khớp 100% với dữ liệu hiển thị. Xuất file api_readback.json."
+      }
+    ]
+  },
+  {
+    "id": 4752,
+    "title": "[UC15-STU-002] Học viên xem lịch sử các lần làm bài trước đó và điểm số [EP - Valid & API Readback]",
+    "steps": [
+      {
+        "action": "Tại trang tổng quan bài tập, cuộn xuống bảng 'Lịch sử làm bài'",
+        "expected": "Bảng hiển thị các lần làm bài: Lần 1, Lần 2 kèm điểm số, thời gian nộp và trạng thái. Chụp ảnh 01_attempt_history_table.png"
+      },
+      {
+        "action": "Gọi API Readback GET /api/v1/submissions?assignmentId=:id",
+        "expected": "HTTP 200 OK. Mảng bản ghi submissions trả về khớp với số lượng hiển thị trên bảng. Xuất file api_readback.json."
+      }
+    ]
+  },
+  {
+    "id": 4753,
+    "title": "[UC16-STU-001] Học viên nhập nội dung Essay và kiểm tra đếm từ tự động [EP - Valid]",
+    "steps": [
+      {
+        "action": "Vào phòng thi Viết /student/assignments/:id/writing",
+        "expected": "Hiển thị đề bài Writing Prompt bên trái và khung soạn thảo bài làm bên phải. Chụp ảnh 01_writing_exam_view.png"
+      },
+      {
+        "action": "Nhập đoạn văn 50 từ vào khung soạn thảo",
+        "expected": "Bộ đếm từ hiển thị đúng '50 từ' (Word count: 50). Chụp ảnh 02_word_count_updated.png"
+      }
+    ]
+  },
+  {
+    "id": 4754,
+    "title": "[UC16-STU-002] Học viên lưu nháp bài viết, kiểm tra persistence qua F5 Hard Reload & API Readback [State Transition]",
+    "steps": [
+      {
+        "action": "Nhập nội dung bài luận và bấm 'Lưu bản nháp' (Save Draft)",
+        "expected": "Toast 'Đã lưu bản nháp thành công'. Huy hiệu chuyển sang Đã lưu. Chụp ảnh 01_draft_saved_toast.png"
+      },
+      {
+        "action": "Thực hiện Hard Reload F5 trang /student/assignments/:id/writing",
+        "expected": "Sau khi trang tải lại, toàn bộ nội dung bài luận đã nhập vẫn hiển thị nguyên vẹn trong khung soạn thảo. Chụp ảnh 02_reloaded_essay_persisted.png"
+      },
+      {
+        "action": "Gọi API Readback GET /api/v1/submission-modules/:id",
+        "expected": "HTTP 200 OK. Database trả về studentAnswer / draftText khớp 100% với nội dung vừa nhập. Xuất file api_readback.json."
+      }
+    ]
+  },
+  {
+    "id": 4755,
+    "title": "[UC16-STU-003] Cảnh báo số từ bài viết dưới mức tối thiểu minWords [BVA - Warning]",
+    "steps": [
+      {
+        "action": "Nhập bài viết ngắn 30 từ khi đề bài yêu cầu tối thiểu 150 từ",
+        "expected": "Chỉ báo số từ đổi sang màu vàng/cam cảnh báo 'Chưa đạt độ dài tối thiểu (30/150 từ)'. Chụp ảnh 01_min_words_warning.png"
+      }
+    ]
+  },
+  {
+    "id": 4756,
+    "title": "[UC16-STU-004] Học viên đính kèm tệp PDF/DOCX cho bài viết [EP - Valid & File Upload]",
+    "steps": [
+      {
+        "action": "Tại khung upload file, chọn tệp bài làm essay.pdf",
+        "expected": "File được tải lên, hiển thị tên file và dung lượng hợp lệ. Chụp ảnh 01_file_uploaded.png"
+      }
+    ]
+  },
+  {
+    "id": 4757,
+    "title": "[UC17-STU-001] Học viên xem chủ đề bài nói Speaking Cue Card và thời gian chuẩn bị [EP - Valid]",
+    "steps": [
+      {
+        "action": "Truy cập phòng thi Nói /student/assignments/:id/speaking",
+        "expected": "Hiển thị Cue card topic, các gợi ý câu hỏi (bullet points) và đồng hồ đếm ngược thời gian chuẩn bị 1 phút. Chụp ảnh 01_speaking_cue_card.png"
+      }
+    ]
+  },
+  {
+    "id": 4758,
+    "title": "[UC17-STU-002] Học viên ghi âm bài nói, nghe lại audio và lưu nháp [EP - Valid & Audio Mock]",
+    "steps": [
+      {
+        "action": "Bấm nút 'Bắt đầu ghi âm' (Start Recording)",
+        "expected": "Hệ thống kích hoạt mic ghi âm, timer đếm thời gian thu âm bắt đầu chạy. Chụp ảnh 01_recording_in_progress.png"
+      },
+      {
+        "action": "Bấm nút 'Dừng ghi âm' (Stop Recording)",
+        "expected": "Trình phát Audio Player xuất hiện cho phép nghe lại bản ghi âm vừa thu. Chụp ảnh 02_audio_playback_ready.png"
+      },
+      {
+        "action": "Bấm 'Lưu bản nháp' bài nói",
+        "expected": "Toast 'Đã lưu file ghi âm bài nói'. Chụp ảnh 03_audio_draft_saved.png"
+      }
+    ]
+  },
+  {
+    "id": 4759,
+    "title": "[UC17-STU-003] Học viên upload file audio bài nói (.mp3/.wav) lên hệ thống [EP - Valid & Upload]",
+    "steps": [
+      {
+        "action": "Chọn tệp âm thanh sample_speaking.mp3 và tải lên",
+        "expected": "Hệ thống nhận file, upload qua Presigned S3 URL thành công, audio player hiển thị bản thu. Chụp ảnh 01_audio_file_uploaded.png"
+      }
+    ]
+  },
+  {
+    "id": 4760,
+    "title": "[UC17-STU-004] Từ chối tải lên tệp bài nói sai định dạng âm thanh [EP - Invalid & Security]",
+    "steps": [
+      {
+        "action": "Chọn tệp mã độc hoặc sai đuôi malicious.exe upload vào khung audio",
+        "expected": "Hệ thống lập tức từ chối, hiển thị thông báo lỗi 'Định dạng file không hợp lệ, chỉ chấp nhận file âm thanh (.mp3, .wav, .m4a)'. Chụp ảnh 01_invalid_audio_extension_error.png"
+      }
+    ]
+  },
+  {
+    "id": 4761,
+    "title": "[UC18-STU-001] Học viên xem đoạn văn Reading Passage và làm câu hỏi trắc nghiệm MCQ [EP - Valid]",
+    "steps": [
+      {
+        "action": "Vào phòng thi Đọc /student/assignments/:id/reading",
+        "expected": "Màn hình chia đôi: Khung văn bản Reading Passage bên trái và danh sách câu hỏi MCQ bên phải. Chụp ảnh 01_reading_exam_view.png"
+      },
+      {
+        "action": "Chọn đáp án B cho Câu hỏi 1",
+        "expected": "Radio button đáp án B được kích hoạt (checked), ô số 1 trên thanh điều hướng câu hỏi chuyển màu xanh lá (đã trả lời). Chụp ảnh 02_question_answered.png"
+      }
+    ]
+  },
+  {
+    "id": 4762,
+    "title": "[UC18-STU-002] Học viên lưu nháp đáp án bài Đọc, kiểm tra persistence qua F5 Hard Reload & API Readback [State Transition]",
+    "steps": [
+      {
+        "action": "Chọn đáp án cho các câu hỏi 1, 2, 3 và bấm 'Lưu bản nháp'",
+        "expected": "Toast 'Lưu bản nháp thành công'. Chụp ảnh 01_reading_draft_saved.png"
+      },
+      {
+        "action": "Thực hiện Hard Reload F5 trang /student/assignments/:id/reading",
+        "expected": "Sau khi tải lại trang, các câu hỏi 1, 2, 3 vẫn giữ nguyên lựa chọn A, C, B, không bị reset về rỗng. Chụp ảnh 02_reloaded_reading_persisted.png"
+      },
+      {
+        "action": "Gọi API Readback GET /api/v1/submission-modules/:id",
+        "expected": "HTTP 200 OK. Database xác nhận mảng answers đã lưu đúng các đáp án đã chọn. Xuất file api_readback.json."
+      }
+    ]
+  },
+  {
+    "id": 4763,
+    "title": "[UC18-STU-003] Học viên thay đổi lựa chọn đáp án trắc nghiệm trước khi nộp [State Transition]",
+    "steps": [
+      {
+        "action": "Tại câu hỏi 1 đang chọn A, nhấp chọn đáp án C",
+        "expected": "Radio A bị hủy chọn, Radio C được chọn, hệ thống cập nhật state mới. Chụp ảnh 01_option_changed.png"
+      }
+    ]
+  },
+  {
+    "id": 4764,
+    "title": "[UC19-STU-001] Học viên phát audio bài nghe và trả lời câu hỏi trắc nghiệm [EP - Valid]",
+    "steps": [
+      {
+        "action": "Vào phòng thi Nghe /student/assignments/:id/listening",
+        "expected": "Giao diện hiển thị Trình phát Audio và danh sách câu hỏi nghe. Chụp ảnh 01_listening_exam_view.png"
+      },
+      {
+        "action": "Nhấn nút Play trên Audio Player và chọn đáp án cho câu hỏi",
+        "expected": "Audio phát bình thường, đáp án được ghi nhận. Chụp ảnh 02_listening_answered.png"
+      }
+    ]
+  },
+  {
+    "id": 4765,
+    "title": "[UC19-STU-002] Học viên lưu nháp đáp án bài nghe, kiểm tra persistence qua F5 Hard Reload [State Transition]",
+    "steps": [
+      {
+        "action": "Chọn đáp án bài nghe và bấm 'Lưu bản nháp'",
+        "expected": "Toast thành công. Chụp ảnh 01_listening_draft_toast.png"
+      },
+      {
+        "action": "Hard Reload F5 trang /student/assignments/:id/listening",
+        "expected": "Các đáp án đã chọn vẫn hiển thị nguyên vẹn sau khi reload. Chụp ảnh 02_reloaded_listening_persisted.png"
+      }
+    ]
+  },
+  {
+    "id": 4766,
+    "title": "[UC20-STU-001] Học viên xem bảng tóm tắt tiến độ làm bài trước khi nộp [Decision Table]",
+    "steps": [
+      {
+        "action": "Sau khi làm các module, bấm nút 'Kiểm tra & Nộp bài' (Review Attempt)",
+        "expected": "Màn hình tổng kết hiển thị ma trận trạng thái: Câu đã hoàn thành (màu xanh), Câu chưa làm (màu xám/đỏ). Chụp ảnh 01_review_summary_modal.png"
+      }
+    ]
+  },
+  {
+    "id": 4767,
+    "title": "[UC20-STU-002] Cảnh báo xác nhận khi nộp bài mà vẫn còn câu hỏi chưa trả lời [Decision Table & Warning]",
+    "steps": [
+      {
+        "action": "Tại màn hình Review khi còn 2 câu hỏi chưa làm, bấm nút 'Nộp bài ngay'",
+        "expected": "Modal cảnh báo xuất hiện: 'Bạn vẫn còn 2 câu hỏi chưa trả lời. Bạn có chắc chắn muốn nộp bài?' Chụp ảnh 01_unanswered_warning_modal.png"
+      },
+      {
+        "action": "Bấm nút 'Làm tiếp'",
+        "expected": "Modal đóng lại, quay về đúng câu hỏi chưa làm. Chụp ảnh 02_back_to_question.png"
+      }
+    ]
+  },
+  {
+    "id": 4768,
+    "title": "[UC20-STU-003] Học viên nhấp vào câu hỏi chưa làm để điều hướng nhanh [EP - Valid]",
+    "steps": [
+      {
+        "action": "Trên thanh điều hướng hoặc modal review, bấm vào ô Câu số 5 (chưa làm)",
+        "expected": "Hệ thống tự động cuộn màn hình đến đúng vị trí Câu số 5. Chụp ảnh 01_navigated_to_q5.png"
+      }
+    ]
+  },
+  {
+    "id": 4769,
+    "title": "[UC21-STU-001] Học viên nộp bài thành công, chuyển trạng thái sang SUBMITTED [State Transition & Persistence]",
+    "steps": [
+      {
+        "action": "Tại modal xác nhận nộp bài, bấm 'Xác nhận nộp bài' (Confirm Submit)",
+        "expected": "Toast 'Nộp bài tập thành công'. Hệ thống chuyển hướng sang trang kết quả nộp bài /student/assignments/:id/result. Chụp ảnh 01_submit_success_screen.png"
+      },
+      {
+        "action": "Thực hiện Hard Reload F5 trang kết quả nộp bài",
+        "expected": "Trang kết quả vẫn hiển thị trạng thái 'Đã nộp bài' (SUBMITTED) kèm thời gian nộp chính xác. Chụp ảnh 02_reloaded_submitted_result.png"
+      },
+      {
+        "action": "Gọi API Readback GET /api/v1/submissions/:id",
+        "expected": "HTTP 200 OK. Database xác nhận status == 'SUBMITTED', submittedAt có timestamp hợp lệ. Xuất file api_readback.json."
+      }
+    ]
+  },
+  {
+    "id": 4770,
+    "title": "[UC21-STU-002] Nộp bài tự động khi đồng hồ đếm ngược hết giờ (Timer 00:00) [BVA & Auto Submit]",
+    "steps": [
+      {
+        "action": "Để thời gian làm bài đếm ngược đến 00:00 (hoặc tua thời gian)",
+        "expected": "Hệ thống tự động đóng quyền làm bài, hiển thị thông báo 'Hết giờ làm bài! Hệ thống đang tự động nộp bài làm của bạn.' Chụp ảnh 01_time_up_auto_submit.png"
+      },
+      {
+        "action": "Chờ hệ thống chuyển hướng sang trang kết quả nộp bài",
+        "expected": "Bài làm được lưu ở trạng thái SUBMITTED thành công. Chụp ảnh 02_auto_submitted_result.png"
+      }
+    ]
+  },
+  {
+    "id": 4771,
+    "title": "[UC21-STU-003] Khóa hoàn toàn quyền chỉnh sửa bài làm sau khi đã nộp bài [State Transition & Security]",
+    "steps": [
+      {
+        "action": "Sau khi nộp bài thành công, thử mở lại URL làm bài /student/assignments/:id/writing",
+        "expected": "Hệ thống chuyển hướng về trang Xem kết quả / Tổng quan, không cho phép mở lại form làm bài. Chụp ảnh 01_edit_blocked_after_submit.png"
+      },
+      {
+        "action": "Gửi request API PUT/PATCH /submission-modules/:id",
+        "expected": "Backend từ chối với HTTP 400 hoặc 403: 'Bài nộp đã hoàn thành, không thể sửa đổi'. Chụp ảnh 02_api_tamper_rejected.png"
+      }
+    ]
+  },
+  {
+    "id": 4772,
+    "title": "[UC21-STU-004] Xác thực API Readback GET /submissions/:id sau khi nộp bài [API Readback]",
+    "steps": [
+      {
+        "action": "Gọi API Readback GET /api/v1/submissions/:id sau khi hoàn thành nộp bài",
+        "expected": "HTTP 200 OK. JSON chứa status == 'SUBMITTED', studentId đúng, mảng modules chứa đầy đủ các phần thi. Xuất file api_readback.json."
+      }
+    ]
+  },
+  {
+    "id": 4773,
+    "title": "[UC22-STU-001] Học viên bắt đầu lần làm bài thứ 2 khi còn lượt làm bài [State Transition]",
+    "steps": [
+      {
+        "action": "Tại trang tổng quan bài tập đã làm lần 1, kiểm tra số lượt còn lại (ví dụ Còn 2/3 lượt)",
+        "expected": "Nút 'Làm lại bài' (Retake Exam) hiển thị sẵn sàng. Chụp ảnh 01_retake_button_available.png"
+      },
+      {
+        "action": "Bấm nút 'Làm lại bài'",
+        "expected": "Hệ thống khởi tạo bản ghi submission mới với attemptNumber == 2, form làm bài mở ra từ đầu. Chụp ảnh 02_attempt_2_started.png"
+      }
+    ]
+  },
+  {
+    "id": 4774,
+    "title": "[UC22-STU-002] Học viên bị chặn không cho làm lại khi đã hết số lần nộp cho phép [BVA & Decision Table]",
+    "steps": [
+      {
+        "action": "Sau khi đã nộp đủ số lần quy định (ví dụ 3/3 lần), truy cập trang tổng quan bài tập",
+        "expected": "Nút 'Làm lại bài' bị vô hiệu hóa (Disabled) hoặc ẩn, hiển thị dòng chữ: 'Bạn đã sử dụng hết số lần làm bài cho phép.' Chụp ảnh 01_max_attempts_exceeded.png"
+      }
+    ]
+  },
+  {
+    "id": 4775,
+    "title": "[UC22-STU-003] Hệ thống lưu giữ lịch sử độc lập cho từng lần làm bài [Data Integrity & Persistence]",
+    "steps": [
+      {
+        "action": "Kiểm tra bảng lịch sử nộp bài sau khi hoàn thành 2 lần nộp",
+        "expected": "Bảng hiển thị rõ ràng 2 hàng: Lần 1 (thời gian T1) và Lần 2 (thời gian T2). Chụp ảnh 01_two_separate_attempts.png"
+      },
+      {
+        "action": "Gọi API Readback GET /api/v1/submissions?assignmentId=:id",
+        "expected": "HTTP 200 OK. Database trả về 2 bản ghi submission với 2 ID khác nhau, attemptNumber lần lượt là 1 và 2. Xuất file api_readback.json."
+      }
+    ]
+  },
+  {
+    "id": 4776,
+    "title": "[UC23-STU-001] Học viên theo dõi trạng thái bài làm trên Dashboard [EP - Valid]",
+    "steps": [
+      {
+        "action": "Học viên truy cập /student/assignments hoặc /student/dashboard",
+        "expected": "Danh sách bài tập hiển thị rõ ràng huy hiệu trạng thái của từng bài: 'Đã nộp' (SUBMITTED) hoặc 'Đang chấm' (GRADING). Chụp ảnh 01_student_status_badges.png"
+      }
+    ]
+  },
+  {
+    "id": 4777,
+    "title": "[UC23-TEA-001] Giáo viên giám sát danh sách học viên đã nộp bài trong lớp [Decision Table & API Readback]",
+    "steps": [
+      {
+        "action": "Đăng nhập Giáo viên, truy cập /teacher/assignments/:id/submissions",
+        "expected": "Bảng hiển thị toàn bộ học viên trong lớp kèm trạng thái nộp bài, thời gian nộp và nút 'Chấm bài'. Chụp ảnh 01_teacher_monitor_submissions.png"
+      },
+      {
+        "action": "Gọi API Readback GET /api/v1/assignments/:id/submissions",
+        "expected": "HTTP 200 OK. Dữ liệu bảng khớp 100% với danh sách nộp bài từ Database. Xuất file api_readback.json."
+      }
+    ]
+  },
+  {
+    "id": 4778,
+    "title": "[UC23-TEA-002] Giáo viên lọc danh sách bài nộp theo trạng thái 'Chờ chấm' [EP - Valid]",
+    "steps": [
+      {
+        "action": "Tại trang quản lý bài nộp của lớp, chọn bộ lọc trạng thái: 'Chờ chấm'",
+        "expected": "Bảng lọc chỉ hiển thị các bài nộp chưa được chấm điểm. Chụp ảnh 01_filter_pending_submissions.png"
+      }
+    ]
+  }
+]

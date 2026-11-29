@@ -1,0 +1,118 @@
+[
+  {
+    "type": "user",
+    "email": "sel1795883171798e14003-teacher-caaaaf1e8c@example.invalid",
+    "fullName": "Selenium teacher caaaafbeic",
+    "role": "TEACHER",
+    "state": "DELETED",
+    "id": 6566
+  },
+  {
+    "type": "user",
+    "email": "sel1795883171798e14003-student-dedb6eed51@example.invalid",
+    "fullName": "Selenium student dedbgeedfb",
+    "role": "STUDENT",
+    "state": "DELETED",
+    "id": 6567
+  },
+  {
+    "type": "user",
+    "email": "sel1795883171798e14003-outsider-cd3ef4d443@example.invalid",
+    "fullName": "Selenium outsider cddefedeed",
+    "role": "TEACHER",
+    "state": "DELETED",
+    "id": 6568
+  },
+  {
+    "type": "user",
+    "email": "sel1795883171798e14003-other-465cd7c2a3@example.invalid",
+    "fullName": "Selenium other egfcdhccad",
+    "role": "STUDENT",
+    "state": "DELETED",
+    "id": 6569
+  },
+  {
+    "type": "user",
+    "email": "sel1795883171798e14003-locked-0b10c9e5d6@example.invalid",
+    "fullName": "Selenium locked abbacjefdg",
+    "role": "STUDENT",
+    "state": "DELETED",
+    "id": 6570
+  },
+  {
+    "type": "user",
+    "email": "sel1795883171798e14003-profile-e2883f53d2@example.invalid",
+    "fullName": "Selenium profile eciidffddc",
+    "role": "ADMIN",
+    "state": "DELETED",
+    "id": 6571
+  },
+  {
+    "type": "user",
+    "email": "sel1795883171798e14003-empty-ac1ea5aab6@example.invalid",
+    "fullName": "Selenium empty acbeafaabg",
+    "role": "STUDENT",
+    "state": "DELETED",
+    "id": 6572
+  },
+  {
+    "type": "class",
+    "name": "SEL1795883171798e14003-Main-2927c1",
+    "teacherId": 6566,
+    "state": "ARCHIVED",
+    "id": 740,
+    "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+  },
+  {
+    "type": "class",
+    "name": "SEL1795883171798e14003-Foreign-f3cc72",
+    "teacherId": 6568,
+    "state": "DELETED",
+    "id": 741
+  },
+  {
+    "type": "member",
+    "id": 3071,
+    "classId": 740,
+    "studentId": 6567,
+    "state": "DELETED"
+  },
+  {
+    "type": "member",
+    "id": 3072,
+    "classId": 740,
+    "studentId": 6569,
+    "state": "DELETED"
+  },
+  {
+    "type": "member",
+    "id": 3073,
+    "classId": 741,
+    "studentId": 6569,
+    "state": "DELETED"
+  },
+  {
+    "type": "user",
+    "email": "sel1795883171798e14003-uiadmin-c7af05228e@example.invalid",
+    "fullName": "Selenium UiAdmin chafafccie",
+    "role": "ADMIN",
+    "state": "DELETED",
+    "id": 6573
+  },
+  {
+    "type": "assignment",
+    "title": "SEL1795883171798e14003-READING-e1c6c1d407",
+    "classId": 740,
+    "owner": "teacher",
+    "state": "DELETED",
+    "id": 2191
+  },
+  {
+    "type": "assignment",
+    "title": "SEL1795883171798e14003-READING-f4e9e2ea04",
+    "classId": 740,
+    "owner": "teacher",
+    "state": "DELETED",
+    "id": 2193
+  }
+]

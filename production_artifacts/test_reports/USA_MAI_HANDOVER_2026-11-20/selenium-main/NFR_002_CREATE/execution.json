@@ -1,0 +1,107 @@
+{
+  "row": 164,
+  "id": "NFR_002_CREATE",
+  "group": "Phi chức năng",
+  "requirement": "USA02",
+  "technique": "Kiểm thử phi chức năng",
+  "title": "Loading và chống lặp: create",
+  "precondition": "Đăng nhập Quản lý",
+  "steps": "1. Chuẩn bị dữ liệu và phiên riêng.\n2. Loading và chống lặp: create.\n3. Kiểm tra kết quả, lưu bằng chứng và cleanup.",
+  "testData": "{\"action\":\"create\"}",
+  "expected": "Thao tác create thành công với dữ liệu đúng và có trạng thái loading/disabled thực tế; nhánh đăng nhập kiểm tra chống gửi lặp.",
+  "priority": "Cao",
+  "sourceReferences": {
+    "USA02": {
+      "pdfPages": [
+        114,
+        115
+      ],
+      "section": "4.1 Usability"
+    }
+  },
+  "parentId": "NFR_002",
+  "variant": {
+    "action": "create"
+  },
+  "originalSteps": "Thực hiện đăng nhập, tạo bài tập, nộp bài, lưu điểm",
+  "originalExpected": "Có chỉ báo đang xử lý; thành công/lỗi hiển thị đúng",
+  "qaseSyncStatus": "SEE_QASE_MAPPING",
+  "startedAt": "2026-11-20T15:20:51.738Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:20:51.738Z",
+      "status": "PASSED",
+      "durationMs": 396
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:20:52.135Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-20T15:20:52.136Z",
+      "status": "PASSED",
+      "durationMs": 1612
+    },
+    {
+      "phase": "Execution",
+      "description": "Tạo bài tập qua UI: kết quả đúng và có phản hồi trạng thái",
+      "at": "2026-11-20T15:20:53.860Z",
+      "status": "PASSED",
+      "durationMs": 8024
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated teacher fixture",
+      "at": "2026-11-20T15:20:53.860Z",
+      "status": "PASSED",
+      "durationMs": 775
+    },
+    {
+      "phase": "Execution",
+      "description": "Mở form, nhập dữ liệu WRITING",
+      "at": "2026-11-20T15:20:54.683Z",
+      "status": "PASSED",
+      "durationMs": 2139
+    },
+    {
+      "phase": "Execution",
+      "description": "Lưu nháp, kiểm tra danh sách và API",
+      "at": "2026-11-20T15:20:56.934Z",
+      "status": "PASSED",
+      "durationMs": 4868
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:21:02.053Z",
+      "status": "PASSED",
+      "durationMs": 75
+    }
+  ],
+  "screenshots": [
+    "NFR_002_CREATE/001-step.png",
+    "NFR_002_CREATE/002-step.png",
+    "NFR_002_CREATE/003-step.png",
+    "NFR_002_CREATE/004-step.png",
+    "NFR_002_CREATE/005-step.png",
+    "NFR_002_CREATE/006-final.png"
+  ],
+  "evidence": [
+    "NFR_002_CREATE/assignment-readback.json",
+    "NFR_002_CREATE/module-readback.json",
+    "NFR_002_CREATE/loading-create.json",
+    "NFR_002_CREATE/browser-network-and-loading.json",
+    "NFR_002_CREATE/api-responses.json"
+  ],
+  "actualData": {},
+  "status": "PASSED",
+  "durationMs": 10392,
+  "finishedAt": "2026-11-20T15:21:02.130Z"
+}

@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - audioUploadUrl_isRejectedForUnsupportedMimeType()</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<div class="breadcrumbs">
+<a class="breadcrumb" href="../index.html">all</a> &gt; 
+<a class="breadcrumb" href="index.html">com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest</a> &gt; 
+<span class="breadcrumb">audioUploadUrl_isRejectedForUnsupportedMimeType()</span>
+</div>
+<div class="tab-container">
+<ul class="tabLinks">
+<li>
+<a class="successGroup" href="#">Gradle Test Run :test</a>
+</li>
+</ul>
+<div class="tab">
+<h2>Gradle Test Run :test</h2>
+<h1>audioUploadUrl_isRejectedForUnsupportedMimeType()</h1>
+<div class="tab-container">
+<ul class="tabLinks">
+<li>
+<a class="" href="#">summary</a>
+</li>
+<li>
+<a class="" href="#">standard output</a>
+</li>
+</ul>
+<div class="tab">
+<h2>summary</h2>
+<div>
+<div class="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox">
+<div class="counter">1</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox">
+<div class="counter">0</div>
+<p>skipped</p>
+</div>
+</td>
+<td>
+<div class="infoBox duration">
+<div class="counter">0.080s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+</div>
+<div class="tab">
+<h2>standard output</h2>
+<span class="code">
+<pre id="root-0-test-stdout-audioUploadUrl_isRejectedForUnsupportedMimeType()">2026-11-22T18:36:28.290+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-22T18:36:28.292+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-22T18:36:28.294+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (avatar_url, created_at, is_deleted, email, full_name, password_hash, phone, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-22T18:36:28.297+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        teacher_profiles
+        (specialization, user_id) 
+    values
+        (?, ?)
+2026-11-22T18:36:28.299+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-22T18:36:28.301+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        student_profiles
+        (date_of_birth, parent_phone, student_code, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-11-22T18:36:28.303+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        classes
+        (description, end_date, level, name, start_date, status, teacher_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        classes
+        (description, end_date, level, name, start_date, status, teacher_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-11-22T18:36:28.305+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        class_members
+        (class_id, student_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        class_members
+        (class_id, student_id) 
+    values
+        (?, ?)
+2026-11-22T18:36:28.307+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        assignments
+        (class_id, close_at, created_at, is_deleted, description, max_submissions, open_at, status, title, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        assignments
+        (class_id, close_at, created_at, is_deleted, description, max_submissions, open_at, status, title, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-22T18:36:28.310+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        modules
+        (ai_instruction, assignment_id, instructions, max_score, order_index, skill, source_audio_duration_seconds, source_audio_mime_type, source_audio_storage_key, source_audio_upload_status, task_type) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        modules
+        (ai_instruction, assignment_id, instructions, max_score, order_index, skill, source_audio_duration_seconds, source_audio_mime_type, source_audio_storage_key, source_audio_upload_status, task_type) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-22T18:36:28.312+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        modules
+        (ai_instruction, assignment_id, instructions, max_score, order_index, skill, source_audio_duration_seconds, source_audio_mime_type, source_audio_storage_key, source_audio_upload_status, task_type) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        modules
+        (ai_instruction, assignment_id, instructions, max_score, order_index, skill, source_audio_duration_seconds, source_audio_mime_type, source_audio_storage_key, source_audio_upload_status, task_type) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-22T18:36:28.314+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        modules
+        (ai_instruction, assignment_id, instructions, max_score, order_index, skill, source_audio_duration_seconds, source_audio_mime_type, source_audio_storage_key, source_audio_upload_status, task_type) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        modules
+        (ai_instruction, assignment_id, instructions, max_score, order_index, skill, source_audio_duration_seconds, source_audio_mime_type, source_audio_storage_key, source_audio_upload_status, task_type) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-22T18:36:28.319+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.submission.presentation.rest.SubmissionController#startSubmission(long)
+2026-11-22T18:36:28.321+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.is_deleted,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=? 
+        and u1_0.is_deleted=false
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.is_deleted,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=? 
+        and u1_0.is_deleted=false
+2026-11-22T18:36:28.323+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    select
+        cm1_0.id 
+    from
+        class_members cm1_0 
+    where
+        cm1_0.class_id=? 
+        and cm1_0.student_id=? 
+    fetch
+        first ? rows only
+Hibernate: 
+    select
+        cm1_0.id 
+    from
+        class_members cm1_0 
+    where
+        cm1_0.class_id=? 
+        and cm1_0.student_id=? 
+    fetch
+        first ? rows only
+2026-11-22T18:36:28.326+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    select
+        count(s1_0.id) 
+    from
+        submissions s1_0 
+    where
+        s1_0.assignment_id=? 
+        and s1_0.student_id=?
+Hibernate: 
+    select
+        count(s1_0.id) 
+    from
+        submissions s1_0 
+    where
+        s1_0.assignment_id=? 
+        and s1_0.student_id=?
+2026-11-22T18:36:28.328+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        submissions
+        (assignment_id, attempt_number, created_at, status, student_id, submitted_at, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        submissions
+        (assignment_id, attempt_number, created_at, status, student_id, submitted_at, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-11-22T18:36:28.331+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    select
+        am1_0.id,
+        am1_0.ai_instruction,
+        am1_0.assignment_id,
+        am1_0.instructions,
+        am1_0.max_score,
+        am1_0.order_index,
+        am1_0.skill,
+        am1_0.source_audio_duration_seconds,
+        am1_0.source_audio_mime_type,
+        am1_0.source_audio_storage_key,
+        am1_0.source_audio_upload_status,
+        am1_0.task_type 
+    from
+        modules am1_0 
+    where
+        am1_0.assignment_id=? 
+    order by
+        am1_0.order_index
+Hibernate: 
+    select
+        am1_0.id,
+        am1_0.ai_instruction,
+        am1_0.assignment_id,
+        am1_0.instructions,
+        am1_0.max_score,
+        am1_0.order_index,
+        am1_0.skill,
+        am1_0.source_audio_duration_seconds,
+        am1_0.source_audio_mime_type,
+        am1_0.source_audio_storage_key,
+        am1_0.source_audio_upload_status,
+        am1_0.task_type 
+    from
+        modules am1_0 
+    where
+        am1_0.assignment_id=? 
+    order by
+        am1_0.order_index
+2026-11-22T18:36:28.333+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        submission_modules
+        (module_id, status, submission_id) 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        submission_modules
+        (module_id, status, submission_id) 
+    values
+        (?, ?, ?)
+2026-11-22T18:36:28.334+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        submission_modules
+        (module_id, status, submission_id) 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        submission_modules
+        (module_id, status, submission_id) 
+    values
+        (?, ?, ?)
+2026-11-22T18:36:28.336+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        submission_modules
+        (module_id, status, submission_id) 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        submission_modules
+        (module_id, status, submission_id) 
+    values
+        (?, ?, ?)
+2026-11-22T18:36:28.339+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        gradings
+        (ai_feedback, ai_instruction_snapshot, ai_transcript, final_feedback, final_score, graded_at, max_score_snapshot, method, reviewed_at, reviewed_by, status, submission_module_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        gradings
+        (ai_feedback, ai_instruction_snapshot, ai_transcript, final_feedback, final_score, graded_at, max_score_snapshot, method, reviewed_at, reviewed_by, status, submission_module_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-22T18:36:28.341+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        gradings
+        (ai_feedback, ai_instruction_snapshot, ai_transcript, final_feedback, final_score, graded_at, max_score_snapshot, method, reviewed_at, reviewed_by, status, submission_module_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        gradings
+        (ai_feedback, ai_instruction_snapshot, ai_transcript, final_feedback, final_score, graded_at, max_score_snapshot, method, reviewed_at, reviewed_by, status, submission_module_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-22T18:36:28.343+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        gradings
+        (ai_feedback, ai_instruction_snapshot, ai_transcript, final_feedback, final_score, graded_at, max_score_snapshot, method, reviewed_at, reviewed_by, status, submission_module_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        gradings
+        (ai_feedback, ai_instruction_snapshot, ai_transcript, final_feedback, final_score, graded_at, max_score_snapshot, method, reviewed_at, reviewed_by, status, submission_module_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-22T18:36:28.346+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T18:36:28.346+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [StartSubmissionResponse[id=15, assignmentId=15, attemptNumber=1, status=IN_PROGRESS, createdAt=2026- (truncated)...]
+2026-11-22T18:36:28.348+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    select
+        sm1_0.id,
+        sm1_0.module_id,
+        sm1_0.status,
+        sm1_0.submission_id 
+    from
+        submission_modules sm1_0 
+    where
+        sm1_0.submission_id=?
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.module_id,
+        sm1_0.status,
+        sm1_0.submission_id 
+    from
+        submission_modules sm1_0 
+    where
+        sm1_0.submission_id=?
+2026-11-22T18:36:28.353+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.english_hub.core.modules.submission.presentation.rest.SubmissionController#getAudioUploadUrl(long, UploadUrlRequest)
+2026-11-22T18:36:28.353+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] m.m.a.RequestResponseBodyMethodProcessor : Read &quot;application/json;charset=UTF-8&quot; to [UploadUrlRequest[mimeType=audio/ogg]]
+2026-11-22T18:36:28.355+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.is_deleted,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=? 
+        and u1_0.is_deleted=false
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.is_deleted,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=? 
+        and u1_0.is_deleted=false
+2026-11-22T18:36:28.358+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] org.hibernate.SQL                        : 
+    select
+        am1_0.id,
+        am1_0.ai_instruction,
+        am1_0.assignment_id,
+        am1_0.instructions,
+        am1_0.max_score,
+        am1_0.order_index,
+        am1_0.skill,
+        am1_0.source_audio_duration_seconds,
+        am1_0.source_audio_mime_type,
+        am1_0.source_audio_storage_key,
+        am1_0.source_audio_upload_status,
+        am1_0.task_type 
+    from
+        modules am1_0 
+    where
+        am1_0.assignment_id=? 
+    order by
+        am1_0.order_index
+Hibernate: 
+    select
+        am1_0.id,
+        am1_0.ai_instruction,
+        am1_0.assignment_id,
+        am1_0.instructions,
+        am1_0.max_score,
+        am1_0.order_index,
+        am1_0.skill,
+        am1_0.source_audio_duration_seconds,
+        am1_0.source_audio_mime_type,
+        am1_0.source_audio_storage_key,
+        am1_0.source_audio_upload_status,
+        am1_0.task_type 
+    from
+        modules am1_0 
+    where
+        am1_0.assignment_id=? 
+    order by
+        am1_0.order_index
+2026-11-22T18:36:28.361+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.english_hub.core.common.GlobalExceptionHandler#handleApiException(ApiException)
+2026-11-22T18:36:28.361+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-11-22T18:36:28.361+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [ApiError[error=Định dạng file không được hỗ trợ.]]
+2026-11-22T18:36:28.361+07:00 DEBUG 9840 --- [english_hub_backend_core] [    Test worker] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.english_hub.core.common.ApiException: Định dạng file không được hỗ trợ.]
+</pre>
+<button class="clipboard-copy-btn" aria-label="Copy to clipboard" data-copy-element-id="root-0-test-stdout-audioUploadUrl_isRejectedForUnsupportedMimeType()">Copy</button>
+</span>
+</div>
+</div>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="https://www.gradle.org">Gradle 9.7.1</a> at 18:36:30, 22 thg 11, 2026</p>
+</div>
+</div>
+</body>
+</html>

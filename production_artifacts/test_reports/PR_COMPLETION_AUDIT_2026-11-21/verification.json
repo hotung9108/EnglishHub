@@ -1,0 +1,24 @@
+{
+  "verifiedAt": "2026-11-21T13:44:54.114Z",
+  "prCount": 13,
+  "localLinks": 7,
+  "specificRun": {
+    "finishedAt": "2026-11-21T13:42:07.252Z",
+    "results": [
+      {
+        "id": "pr392-quick-teacher-modal",
+        "status": "PASSED"
+      },
+      {
+        "id": "pr387-review-edit-reading",
+        "status": "PASSED"
+      },
+      {
+        "id": "pr326-teacher-member-workflows",
+        "status": "PASSED"
+      }
+    ],
+    "cleanupErrors": []
+  },
+  "scope": "Review actual PR implementation separately from unrelated pre-existing defects and later requirements"
+}

@@ -1,0 +1,1938 @@
+{
+  "method": "Source/config/docs only; skips secrets, generated reports/evidence, dependencies and backups. Hash comparison normalizes CRLF to LF. Different hash does not prove unique behavior.",
+  "files": [
+    {
+      "path": "test_reborn/package.json",
+      "bytes": 1383,
+      "normalizedSha256": "e77dd460720f2fc11281b5b1202e45b3bc8cda49fd7729fff9d52e815b6cb2b0",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/README.md",
+      "bytes": 5228,
+      "normalizedSha256": "a5db86333060d9fd6c8fdb7bb1d86307d88cf7bd88c3e1b6a3a005d8fddcb6ac",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/catalog.json",
+      "bytes": 4267,
+      "normalizedSha256": "71dd19c36c7d4d8e6bd99f865f71c4edacc33bbb31e13c75052a46380a386619",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/run.cjs",
+      "bytes": 7632,
+      "normalizedSha256": "d102f11e7f5d37ae41aaf700fda75934c553b917832c2373bcc482fecb773062",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/admin/account-management/collection.json",
+      "bytes": 1312165,
+      "normalizedSha256": "544d0336251fab9a9d8eb17a19c4585d748ce4466ffc74d0abf3fe8ffda1ae3b",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/admin/account-management/endpoints.json",
+      "bytes": 7161,
+      "normalizedSha256": "731a0c147fb05e864cd984ac7b476978c8bdf912d7bc287f9d0f4398714d4642",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/admin/account-management/environment.staging.json",
+      "bytes": 2946,
+      "normalizedSha256": "341cd24acc6de5da349d028239327a0f1210a90d5c6d7eecdcfe4ac61d4704a6",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/admin/account-management/README.md",
+      "bytes": 7790,
+      "normalizedSha256": "45bca79d64d4f5320d13f663f3f095faf2f691a1cc224d4047a5ffc162926bf3",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/admin/class-management/collection.json",
+      "bytes": 373794,
+      "normalizedSha256": "365cd19403931cdd39c121ddfaa9bff5f01dda6b6aa51172c38d428b0e9c21ba",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/admin/class-management/endpoints.json",
+      "bytes": 12982,
+      "normalizedSha256": "b335e1fc2b573b8f6bb6d71480dc2387ea89e7a969c91f28e9db6141cbc1bd9b",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/admin/class-management/environment.staging.json",
+      "bytes": 3558,
+      "normalizedSha256": "242859ba812d41477d9d987fad34275adad66e0567c997e9535c515ec4a58a6c",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/admin/class-management/README.md",
+      "bytes": 10279,
+      "normalizedSha256": "2942ab57199e12a94a5950ff2b113fc99cb9f4f483bae4b0c143b3e05d952b8a",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/common/auth/collection.json",
+      "bytes": 1466885,
+      "normalizedSha256": "604d0c7b714c2956300da91b49aba88d2d65a833be81c26404904eb1f6cd40f0",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/common/auth/endpoints.json",
+      "bytes": 7330,
+      "normalizedSha256": "078343a9bacdc714a83fceafd3023a73f008a76b9bbd4975f19a0adc94b17303",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/common/auth/environment.staging.json",
+      "bytes": 2945,
+      "normalizedSha256": "c4e3a7f1bbde1feefb90ef490f1ad854f2366447d5b5e19dcad552a96f07f283",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/common/auth/README.md",
+      "bytes": 7727,
+      "normalizedSha256": "deb4ce6d711548d0fb043770910e4aa9e05bd95f1cf727f0a8cdf45b9d54e843",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/common/profile/collection.json",
+      "bytes": 388475,
+      "normalizedSha256": "3235573bae6285f849eeaba4a93d47efdd125c5e20f65ce823e310b581dfd796",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/common/profile/endpoints.json",
+      "bytes": 7851,
+      "normalizedSha256": "5d9e3f434db9803dd59515e02de1213c2327f97e1e2e779673ae8aabea0824ce",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/common/profile/environment.staging.json",
+      "bytes": 4777,
+      "normalizedSha256": "5915884030ac04fa3435b68e716de1a0b72188927e3896aad11e6730f6d12b34",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/common/profile/README.md",
+      "bytes": 9322,
+      "normalizedSha256": "dc12d06488a5df933fc67c1934004af95bc8db36a4cb610fe3bb4cc079491cbd",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/student/evaluations/collection.json",
+      "bytes": 1381378,
+      "normalizedSha256": "5769830cc4657057f5bbbb0676ac9f4a6f3b044242d27d1ef7e2987f5e81800a",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/student/evaluations/endpoints.json",
+      "bytes": 26557,
+      "normalizedSha256": "7cceec455e7e05cac1ba1a0e8f6b11180a76a5b2f1b39d31b3935b881ac4a226",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/student/evaluations/environment.staging.json",
+      "bytes": 5802,
+      "normalizedSha256": "938d5ee4cc0b6f73529760653c877c4a346d15c981117f59061205403fcddb09",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/student/evaluations/README.md",
+      "bytes": 15254,
+      "normalizedSha256": "73ccc7c526b85f04ac733c35a52118310eaa9059fd8d0a7883b0cb3fe2e414d9",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/student/submissions/collection.json",
+      "bytes": 528529,
+      "normalizedSha256": "4ff0741b3269f238322b17096ac8ed3bb976382430cb6bd32e610a61ac2428f2",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/student/submissions/endpoints.json",
+      "bytes": 21454,
+      "normalizedSha256": "a4729fb8ae2c4c159d53909833eeea8c3c56ae0c815116673a115271823569d6",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/student/submissions/environment.staging.json",
+      "bytes": 4141,
+      "normalizedSha256": "4c5b872a231e92b50a0482cb0bd3a87351eca0450ef12985b4c5d1b8a814ea19",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/student/submissions/README.md",
+      "bytes": 15795,
+      "normalizedSha256": "40121ce4dcba649e3d6ed940bb727a76f06127319250dd1caf42f0753a521cc7",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/teacher/assignment-lifecycle/collection.json",
+      "bytes": 512614,
+      "normalizedSha256": "22d498327ba5b4394907802c98c127432ba43ea46971612c83492512b7601067",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/teacher/assignment-lifecycle/endpoints.json",
+      "bytes": 22955,
+      "normalizedSha256": "47345c834abffe78d49be6a5f17e2ddd846fbaf27e9ef4495f1698340e4c07ea",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/teacher/assignment-lifecycle/environment.staging.json",
+      "bytes": 3932,
+      "normalizedSha256": "d1b5bbe2bb433a0f559bc6bf2dfa3c565f87413f672740e0f5f16d7e3c39e261",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/teacher/assignment-lifecycle/README.md",
+      "bytes": 11840,
+      "normalizedSha256": "cc10cb9fbe7f2424bf549d6fdeb4883ca66e0a25daa6b3f6c54641468daee4e6",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/teacher/grading-ai/collection.json",
+      "bytes": 321594,
+      "normalizedSha256": "ae85f0eafb1bf6c57149a3ecc03f7ded1da61f4893a8429a440bcd935d466501",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/teacher/grading-ai/endpoints.json",
+      "bytes": 24068,
+      "normalizedSha256": "9840b26df2839f311f8e03ede5db4d935bf63bfd576c8ea5e1a7948066deeea4",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/teacher/grading-ai/environment.staging.json",
+      "bytes": 5797,
+      "normalizedSha256": "7eb723045bfaffdea5df7e135ea6a3e4d14df6ca48af0fb7eda33cd929276ea1",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/api/teacher/grading-ai/README.md",
+      "bytes": 14321,
+      "normalizedSha256": "564116ebb15c67c3a5d8ae0c12ff804b63b44b25d8d4aea31abb7612d5c8d529",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/package.json",
+      "bytes": 552,
+      "normalizedSha256": "5638cda50d9cd09b5eb6e781acc4d206bc523ed98f450dcdac404cfb96303489",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/run-parallel.js",
+      "bytes": 12928,
+      "normalizedSha256": "0a7c09524a409baf81aa49b25403dbc984f9df0e9cfb4992f0bb44a5ab5b3609",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/admin/run.js",
+      "bytes": 8753,
+      "normalizedSha256": "b49be85a5e8281540842e25b1cea9c9ba6519e80edaa92c1ffb8e4461ad05d85",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/admin/cases/account-lifecycle.spec.js",
+      "bytes": 33410,
+      "normalizedSha256": "ac584f186e4854e98402b34b56b00f7b6f84f90d25a365309fcb89873abdf227",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/admin/cases/procedures.js",
+      "bytes": 21177,
+      "normalizedSha256": "38b599f1698fa7919f862a0714433a538762607381eef6e43ba5fd0f43826c32",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/admin/pages/AdminPage.js",
+      "bytes": 10000,
+      "normalizedSha256": "ebe27c31b5126a5396c9e573a93f3de200e099f264d7399866a8c378c0507d78",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/admin/support/assertions.js",
+      "bytes": 3200,
+      "normalizedSha256": "1d59babcbb9705172c4cf13abd4126b61e5305fc44863e856d285e4f5e7afbea",
+      "sameContentInTest": [
+        "test/archive/selenium-before-layout-20261116/support/admin/assertions.js"
+      ]
+    },
+    {
+      "path": "test_reborn/black-box/e2e/admin/support/extended-scenarios.js",
+      "bytes": 13051,
+      "normalizedSha256": "745dae19aac3b6c4c7beccbbeda610857358a060af7d3286c961b721140d042b",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/admin/support/fixtures.js",
+      "bytes": 8103,
+      "normalizedSha256": "3023309b5aa204074fc402bd6d54700aba2108bb38a5bf683d86a16dea5c9a99",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/admin/support/issue-registry.js",
+      "bytes": 1073,
+      "normalizedSha256": "f35070dea98fc90469a18c7ff5cedf509064f7591f25474e1da50260d564ba0e",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/admin/support/network.js",
+      "bytes": 1431,
+      "normalizedSha256": "43ba2bc62bc07a4ac114589249a4e8246be436310cd5e52ef9f9faaa487c95cd",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/admin/support/options.js",
+      "bytes": 2265,
+      "normalizedSha256": "ac249669f8a26c987d34d3d102d5def1deb95bb61c22caca9795806e1e67f198",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/admin/support/runtime.js",
+      "bytes": 3216,
+      "normalizedSha256": "79aeb9278221d5a0e3a718ab1acd8b8b90b8809faf2d66e824d48522437fcbd5",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/admin/support/staging-health.js",
+      "bytes": 1979,
+      "normalizedSha256": "e9829f0c988d7a16008ce1f9ae8efcbf0d7eed4a5e2174b6a0958cef2ca9d611",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/common/cases/auth-smoke.spec.js",
+      "bytes": 1436,
+      "normalizedSha256": "dab1a322cef5dcb0c65c5126c444d5e93ca8a7cebe1ab6c95b05441832ec0842",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/common/pages/LoginPage.js",
+      "bytes": 4693,
+      "normalizedSha256": "d10dd229a3708386cf5429bf498ade2427c155f0c3f89722aa505831d0bdb50e",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/common/support/BasePage.js",
+      "bytes": 2207,
+      "normalizedSha256": "d27cbed3091afa97db27a5df3ade4d344df0f70c483d8a1f1ba10a4857d3e7fd",
+      "sameContentInTest": [
+        "test/archive/selenium-before-layout-20261116/pages/BasePage.js"
+      ]
+    },
+    {
+      "path": "test_reborn/black-box/e2e/common/support/browser-factory.js",
+      "bytes": 2915,
+      "normalizedSha256": "654f0502e5efe3810b4f539f0bd265d6df4688972a232c912eebe64630d33eba",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/common/support/reporter.js",
+      "bytes": 1829,
+      "normalizedSha256": "e0d25353142739f49bc8a96722dad7d3cf4756e0bc577cb7cd0dd25e80e997e4",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/common/support/suite-reporter.js",
+      "bytes": 7584,
+      "normalizedSha256": "38adbe5447010064684be59464ecb0e56e73d32eba1a04f40992f1e19e1eb024",
+      "sameContentInTest": [
+        "test/archive/selenium-before-layout-20261116/utils/suite-reporter.js"
+      ]
+    },
+    {
+      "path": "test_reborn/black-box/e2e/config/env.js",
+      "bytes": 48,
+      "normalizedSha256": "d94f72d461482e9db8d27c393eaee0e43fcf6fc9ecee80c0d272e5b516fc2c36",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/framework-tests/admin-extensions.test.js",
+      "bytes": 5412,
+      "normalizedSha256": "6fb484c1ae7d21ef99e4d0b5cd406709a0b2cb09d5e80a86c6ae7aa8ff4237cd",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/framework-tests/admin.test.js",
+      "bytes": 5024,
+      "normalizedSha256": "f211a5b2e987ee0c60ac6b9b6d50d113f0884ecb0db8c276b1977ce06905aac5",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/framework-tests/cleanup.test.js",
+      "bytes": 3470,
+      "normalizedSha256": "3e9c088142462c5c2d9ef5282b8aed5e2f53ed50347aa4764c90f7d991f65b7c",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/framework-tests/config.test.js",
+      "bytes": 1831,
+      "normalizedSha256": "d9435a69b0ca3e7bf4a64e8759781d33c4237c3210a41a3cb37574c3e333147a",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/framework-tests/harness.test.js",
+      "bytes": 2829,
+      "normalizedSha256": "927d0f54860af75fb3e8a4320ecc007161266e8de4d7a7496d229c23c93a7771",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/framework-tests/outside-class.test.js",
+      "bytes": 2719,
+      "normalizedSha256": "e774422b32fbc34048fa600b5521d5b3ebb76c5a28aae9da1b23adfac66dc77b",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/framework-tests/postman-039.test.js",
+      "bytes": 2721,
+      "normalizedSha256": "43f98d81fd472a1f7688437eadd3144880ba6257645afd1f0893c9f915329fc4",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/framework-tests/student-contract.test.js",
+      "bytes": 8530,
+      "normalizedSha256": "eb824b61540a6d2346c575de31b1c0045decd270420f58ee1d2fb83e10aec15a",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/framework-tests/student-health.test.js",
+      "bytes": 2387,
+      "normalizedSha256": "29eef38ba5a80340246efa0747205f7e7e03692c5210d6405d86f2220de33601",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/framework-tests/student-module-contract.test.js",
+      "bytes": 1403,
+      "normalizedSha256": "f1bf3aed94922fa7a0324246cb26f9161e365c2e51a001b0e8393490af1fc034",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/framework-tests/student-quick.test.js",
+      "bytes": 3485,
+      "normalizedSha256": "f8e93c4c6e078d45298d51a80685897c55e64397e431cd6a70fc9a9b65a78ffd",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/framework-tests/student-runtime.test.js",
+      "bytes": 3886,
+      "normalizedSha256": "e4bf401d274dcabe5e2f0adcd8e870b1ec984346be218bc429e69cd3c84cd193",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/framework-tests/student.test.js",
+      "bytes": 8953,
+      "normalizedSha256": "fd14a6991dd9f81be600b4372b15496c110914daf0126e4f6dc4fe7b1d81fdbd",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/framework-tests/teacher.test.js",
+      "bytes": 3590,
+      "normalizedSha256": "f794d56f82cce6f848e8dc4b3652f01121be5cdd9de0f1360bd7a0eed497c96b",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/student/run.js",
+      "bytes": 7739,
+      "normalizedSha256": "25fdca6a8584dc9bdc59a3232b8dffab72f6b49d778b4f0e8d34564c70789920",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/student/cases/exam-taking.spec.js",
+      "bytes": 22889,
+      "normalizedSha256": "78801a8db673251ac99ab2b847b2244af459c98a580a5b8e8f68d4d70d6f99a5",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/student/cases/navigation-flow.spec.js",
+      "bytes": 18403,
+      "normalizedSha256": "66462607ccc9dedc58ce5364f818a62cefb31aaf584903fb2cf83ac97cd98f06",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/student/pages/StudentPage.js",
+      "bytes": 21469,
+      "normalizedSha256": "055f6ef0541498e9fb4a4ed88687a2f52e0201ada05d0ca89fe1de0e05628afb",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/student/support/failure-policy.js",
+      "bytes": 1330,
+      "normalizedSha256": "688967d1a39d0f6978e09f0eff7485f45cf9aab4dfe608346407423b003e3c0d",
+      "sameContentInTest": [
+        "test/archive/selenium-before-layout-20261116/support/student/failure-policy.js"
+      ]
+    },
+    {
+      "path": "test_reborn/black-box/e2e/student/support/fixtures.js",
+      "bytes": 13131,
+      "normalizedSha256": "11b1929e6e3157998c6096343b9698ca8c42e7e811d696eef2c7c70f248cb30f",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/student/support/issue-links.json",
+      "bytes": 5832,
+      "normalizedSha256": "153267dfe008e6222bb5ebba7bec02d848f8feec77c12ee306613d79d3b3d8b5",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/student/support/network.js",
+      "bytes": 1431,
+      "normalizedSha256": "43ba2bc62bc07a4ac114589249a4e8246be436310cd5e52ef9f9faaa487c95cd",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/student/support/quick-fixtures.js",
+      "bytes": 3638,
+      "normalizedSha256": "31efff4ced3ab12c6aedf5a4eed28c64a77ce007cb9954e95badb6ce17061588",
+      "sameContentInTest": [
+        "test/archive/selenium-before-layout-20261116/support/student/quick-fixtures.js"
+      ]
+    },
+    {
+      "path": "test_reborn/black-box/e2e/student/support/runtime.js",
+      "bytes": 3218,
+      "normalizedSha256": "ab78d79e2d6c744d194e1332d87db44263b5d7602bbf159de1899c27783953dc",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/student/support/scenario-plan.js",
+      "bytes": 1339,
+      "normalizedSha256": "85f31a577d12317dc6a5c8c0211e7711b35dea8047cd82dc68947c378440140b",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/student/support/staging-health.js",
+      "bytes": 2143,
+      "normalizedSha256": "1bf703ff75f76db08ad0129fe8b685bfdd4f03014861e56bf43c03e0ae327d8e",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/student/support/ui-contract.js",
+      "bytes": 2544,
+      "normalizedSha256": "e0715b164bad8bf8f28494f88aa188828a77e08a084b837c5d449b3167af23c0",
+      "sameContentInTest": [
+        "test/archive/selenium-before-layout-20261116/support/student/ui-contract.js"
+      ]
+    },
+    {
+      "path": "test_reborn/black-box/e2e/teacher/run.js",
+      "bytes": 7145,
+      "normalizedSha256": "55e42305f716d0cf19083b6edbd29127b6ecce0c3b112c5a054f6203fe04297b",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/teacher/cases/assignment-flow.spec.js",
+      "bytes": 5248,
+      "normalizedSha256": "fccfa5bab89d0cc90a55fd511efe326e66d9b2b5124e786291c3887705f3b6fa",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/teacher/cases/grading-flow.spec.js",
+      "bytes": 12574,
+      "normalizedSha256": "093381d27e6999d1d7d2597578f7544f31a858578c85cc2fa361dfa65bae11d4",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/teacher/pages/TeacherExtendedPage.js",
+      "bytes": 34950,
+      "normalizedSha256": "7ec986789b455753cd132886a13a0db47aac42992c7866eee2bca7500ae6bb82",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/teacher/pages/TeacherPage.js",
+      "bytes": 15182,
+      "normalizedSha256": "cf88c14e358b6e0f220ecb253b00042161c0b6bf7e332355ab7ffa77a33c1ee5",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/teacher/support/classification.js",
+      "bytes": 768,
+      "normalizedSha256": "af9f2a8cd776cc4bc9a9af2154f36a5866efce487395d9e1d8a0941769009999",
+      "sameContentInTest": [
+        "test/archive/selenium-before-layout-20261116/support/teacher/classification.js"
+      ]
+    },
+    {
+      "path": "test_reborn/black-box/e2e/teacher/support/cleanup-fixtures.js",
+      "bytes": 901,
+      "normalizedSha256": "fa3c26ca24ee9befa8c336aa4c2c12d51fd57287ada5bd67579eea9cd4ce95ab",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/teacher/support/cleanup.js",
+      "bytes": 8888,
+      "normalizedSha256": "ff51362efb28020900c0db0764e359e3f4f601b258bab20ff117a810166edbf2",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/teacher/support/config.js",
+      "bytes": 2597,
+      "normalizedSha256": "bc3fa835ddfc73ff415369613ef8e431a64043832fa305d1c3894938cd0529f5",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/teacher/support/expanded-api.js",
+      "bytes": 12883,
+      "normalizedSha256": "3c71fd443003caa203af469d149031dbd88b538a23a7521a1aea68e24acf64ba",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/teacher/support/prepare-fixtures.js",
+      "bytes": 12822,
+      "normalizedSha256": "785e1cbdbbc08354f13ee843a5dceb99874bef72dbdda50015e839c28fe3332b",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/teacher/support/report.js",
+      "bytes": 98,
+      "normalizedSha256": "84d3fdcf045547855d0c136644de2dd8d1d09c2d7375d637c9a0708f6f13e091",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/teacher/support/run-lock.js",
+      "bytes": 1529,
+      "normalizedSha256": "d5015ff89d36bece8bb0cb3744a2abd11a1470e06dc47992e34fe198a37cdb92",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/black-box/e2e/teacher/support/TEA-039.postman_collection.json",
+      "bytes": 4694,
+      "normalizedSha256": "26ae3ef37d087031efde78914f4e24ba71b154cb205718ab9c01e7cca14c1ef7",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/README.md",
+      "bytes": 2388,
+      "normalizedSha256": "f8242950a315737402718cf0f81f4d1533f7458512734c125fd13fd49eb7e750",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-205-docx-mime-overflow/README.md",
+      "bytes": 13592,
+      "normalizedSha256": "0cdd57da67ee959792034029be8824e320a125426b8d8d7b47bc7da6098bcfb8",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-205-docx-mime-overflow/reproduce.js",
+      "bytes": 9410,
+      "normalizedSha256": "349059a80ad20942e9d60927b7e06daa67e6e11c2d2a96ba2c05b58280a1bb3d",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-210-teacher-date-order/README.md",
+      "bytes": 1759,
+      "normalizedSha256": "9096b41d1028cf81e946a5138213067f44a17b081d47902b9b15c097a0c97c31",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-003-accounts-t-m-t-i-kho-n-qa-v-a-t-o/README.md",
+      "bytes": 1671,
+      "normalizedSha256": "6526c63df6efdcf5efe4b892d9b9c0587fbe40d4bdb119de86195c35e1f7f13c",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-008-accounts-kh-a-r-i-m-l-i-t-i-kho-n-qa/README.md",
+      "bytes": 1849,
+      "normalizedSha256": "71baeffc07b49e1dfaa7e2ba949eded875ec2b356f1a3d0d48012e3d65b5a7b8",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-011-teachers-t-m-v-m-h-s-qa/README.md",
+      "bytes": 1478,
+      "normalizedSha256": "0306329dce6761d296ca3a477f486c6581209b8d1c751bb570a574ac2dd0da22",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-014-students-t-m-h-c-vi-n-qa-m-i/README.md",
+      "bytes": 1600,
+      "normalizedSha256": "b2b576ab33ddf1fedff32d39390560e79c984b78f63c773265a7d084fb00f5eb",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-015-classes-t-m-v-m-ng-l-p-qa/README.md",
+      "bytes": 1595,
+      "normalizedSha256": "7f4e82e6c1528f3b4e19fc4a220e294f918c28975b4981314c0665a3b2597538",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-017-t-o-l-p-ch-n-thi-u-t-n/README.md",
+      "bytes": 1638,
+      "normalizedSha256": "02789b771b2bbc5162634c290262111fedbe83ceb9f24cdd947635b33af2ff51",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-018-t-o-l-p-qua-c-c-b-c/README.md",
+      "bytes": 1839,
+      "normalizedSha256": "223aa812e33f701e9dc2e1e2958b6ebeacfbdbcb5d842884cbefedf64486a714",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-019-danh-s-ch-h-c-vi-n-trong-l-p-i-chi-u-api/README.md",
+      "bytes": 1560,
+      "normalizedSha256": "b4ed6cd8c9c3fc68a4563c5a355b701dfaaceae44e26fe8536458db627138370",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-020-m-h-s-t-h-c-vi-n-trong-l-p/README.md",
+      "bytes": 1775,
+      "normalizedSha256": "d1cc99c04ee0a2d12b8f35fe33a26692159a760ba4244931e6285a0814c599a7",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-021-admin-xem-n-i-dung-b-i-t-p-trong-l-p/README.md",
+      "bytes": 1786,
+      "normalizedSha256": "b447a1674bab5792acb78104b42ba5558b09af15267ffc8c59dfc0422dac7c84",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-022-l-u-c-i-t-l-p-v-ki-m-tra-b-n-v-ng/README.md",
+      "bytes": 1688,
+      "normalizedSha256": "7df458956e00b601b1eab9417def6dd136523bfe7cb903487b60f9459ec6d1d8",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-024-m-l-i-l-p-ho-n-th-nh-qua-ui/README.md",
+      "bytes": 1603,
+      "normalizedSha256": "afd09b9221f8a1ac8989fab4b0adbeb1e7d32c0b23a66e0b4fdec9591226720f",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-026-reports-l-c-gi-o-vi-n-qa/README.md",
+      "bytes": 1695,
+      "normalizedSha256": "62040a2d46558597d02f6467c200ecdb56b35ee4d3338705963cabd6609915e5",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-028-reports-x-a-b-l-c/README.md",
+      "bytes": 1489,
+      "normalizedSha256": "72b42326ced11297b2b505f68c72b55641f87ae6d5d634883911daa8f0cf53ed",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-032-settings-h-s-admin-ch-c/README.md",
+      "bytes": 1517,
+      "normalizedSha256": "26c661bd2596bd3dbcbe3c7e4aebc54a184726c29d6f330c56e05e45095d0ccf",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-033-settings-b-o-m-t-c-tr-ng-m-t-kh-u/README.md",
+      "bytes": 1572,
+      "normalizedSha256": "6c01a3d8da853016c76b4c895d058321e0b03f0331f93c2a31f1e1d04b614de5",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-036-accounts-t-o-admin-ph-i-l-u-ng-vai-tr-ad/README.md",
+      "bytes": 2180,
+      "normalizedSha256": "6af8b988a46471e01e14a0a1dcd3b7483e99842e4ad5d454aea034cd3af56678",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-037-accounts-t-o-teacher-ph-i-l-u-ng-vai-tr/README.md",
+      "bytes": 1846,
+      "normalizedSha256": "2eeeda14eee75adbb0114a659bfb5b89ffd48e9a3b361ddb6c84e268f9579505",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-038-accounts-t-o-student-ph-i-l-u-ng-vai-tr/README.md",
+      "bytes": 1846,
+      "normalizedSha256": "33b5467916cb1de559a6a9885027910c46571a9e2ae9308d03f63f3f3f4302a4",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-039-accounts-t-m-t-i-kho-n-c-s-n-c-l-p-b-c-t/README.md",
+      "bytes": 2000,
+      "normalizedSha256": "dfefa656db87ea8cafaca6418e60d02b6cf2139b52f479188b99372fc1fa5f1f",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-041-students-kh-a-r-i-m-kh-a-qa-t-danh-s-ch/README.md",
+      "bytes": 1934,
+      "normalizedSha256": "761ea2f8d412a082229f78a824c5b8d9aba25bb11cc08a0e39abe1979a3a62dd",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-042-student-profile-kh-a-r-i-m-kh-a-ng-danh/README.md",
+      "bytes": 1942,
+      "normalizedSha256": "faa25c7f85059d821a2aa4575f13b8ef823368a30de8e693c3cdacc15e0c5889",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-043-reports-l-c-ng-y-c-ch-a-b-i-qa-ch-m/README.md",
+      "bytes": 1938,
+      "normalizedSha256": "e336644a424382cf64da61cb1e4f81a251318db78dba1f80eb099d9a24f9dee0",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-044-reports-l-c-ng-y-t-ng-lai-lo-i-b-i-qa-hi/README.md",
+      "bytes": 1800,
+      "normalizedSha256": "e5b4bcd9416f055a566ed54cc2ebc48e69b722e8951d9e64b2714db0f7d719e2",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-045-reports-reset-c-ng-y-teacher-v-l-p/README.md",
+      "bytes": 1587,
+      "normalizedSha256": "17c0c47874dfe21a3132adfd7a161a68d5a5481e258c991c4f6e9d481c974d52",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-ADM-048-admin-truy-c-p-c-c-u-h-nh-h-th-ng-fe23/README.md",
+      "bytes": 1843,
+      "normalizedSha256": "322fc98a7608fdb6afc039d83fb5ab2e93adde8223d494a4a94745490d72032d",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-005-t-m-b-i-t-p-theo-ti-u/README.md",
+      "bytes": 1234,
+      "normalizedSha256": "d7dde594ccb5aa8386497681f7363b4ef7efc69d777fea006d5c86f17ed6d4c8",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-006-t-m-b-i-kh-ng-t-n-t-i/README.md",
+      "bytes": 1237,
+      "normalizedSha256": "b30dda29b3cda32890fa419b6e9c33d15e474ba386485f9c01944e89e32f6137",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-007-t-ng-quan-b-i-v-s-l-t/README.md",
+      "bytes": 1389,
+      "normalizedSha256": "60e407218131b37cff370977b31e5765de77f8aa2239e31464ba5593d5a39780",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-008-b-t-u-l-t-writing/README.md",
+      "bytes": 1223,
+      "normalizedSha256": "088012ec8b84578efdbc1d3b24f7ceb9f7f77b1ea5ebf6527cf1e9f8088975ff",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-009-validation-writing-tr-ng/README.md",
+      "bytes": 1259,
+      "normalizedSha256": "9c7597e24a9de310c1dd1147e9743bcc265cdd68316412311a180aadf95feac0",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-010-l-u-nh-p-writing-v-m-l-i/README.md",
+      "bytes": 1254,
+      "normalizedSha256": "b974be1d29141100031f7786794744380ede329c4a89fae5f18a564833c4a081",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-011-writing-v-n-b-n-i-chi-u-kh-n-ng-l-u-n-i/README.md",
+      "bytes": 1584,
+      "normalizedSha256": "25708e746f19bda7ab67c70227a36a1d382f986ccb85f1ee94dc1db5d9150483",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-012-n-p-writing-nh-k-m-pdf/README.md",
+      "bytes": 1347,
+      "normalizedSha256": "7ed6fcec692ec250cc1eab4f7b5ca51a3a135c423ff7e3136eb36b51e1864186",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-013-n-p-reading-p-n-ng/README.md",
+      "bytes": 1291,
+      "normalizedSha256": "c418b7c81cd7a881b6440e534fde5ab24f970c0ebbeb567eb60756c1ed8a39f9",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-014-n-p-reading-p-n-sai/README.md",
+      "bytes": 1291,
+      "normalizedSha256": "6cbb9d9170426f22ec94bb15998ed3ab9105015713d74e5a8efa4f2724f2e1a0",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-015-n-p-listening-c-u-tr-l-i-ng-n/README.md",
+      "bytes": 1335,
+      "normalizedSha256": "a5456f46d60dca50e901330a092d377b71ce28c42dc85617b1a210e28caf9c46",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-016-speaking-ghi-m-v-n-p-b-n-ghi-th-t/README.md",
+      "bytes": 1393,
+      "normalizedSha256": "566ff8d8f099e3c69e956cb62f17b2761e272526fec569c05445bbaae33ca7e1",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-017-m-k-t-qu-b-i-ch-m/README.md",
+      "bytes": 1278,
+      "normalizedSha256": "991ca7fe4ed473d9e728a24f89dcc3e9e2825ac6b4d108de7644d3fe63e7f047",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-018-i-m-th-kh-p-thang-i-m-api/README.md",
+      "bytes": 1338,
+      "normalizedSha256": "06c0491c49b04531fdbeee8a7cacbebc9f93d16f6c0e5c0b0a1b6c197b811d12",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-019-l-c-b-ng-i-m-theo-k-n-ng-reading/README.md",
+      "bytes": 1430,
+      "normalizedSha256": "6009beb78a67ee15264ebc940a43f099b324eb3d915a0928dccfdb5213488008",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-020-xem-nh-gi-nh-k-ng-n-i-dung/README.md",
+      "bytes": 1285,
+      "normalizedSha256": "28940512a27b001f2da5e42d68934cdfbfc00cef872633e203c913cc6b7b7ecb",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-021-nh-gi-nh-k-l-c-gi-o-vi-n-v-m-l-p/README.md",
+      "bytes": 1435,
+      "normalizedSha256": "cac2009ca79e0b163f119c7fa740033026e80e68ca8c3911ed6f88a765e10967",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-022-nh-n-x-t-ch-m-b-i-ch-nh-th-c/README.md",
+      "bytes": 1284,
+      "normalizedSha256": "bea72fc33d5da9179a1b3572fb55d090c845415e15baed886a614068569c6cbc",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-024-l-ch-s-l-t-n-p-b-i-ch-m/README.md",
+      "bytes": 1348,
+      "normalizedSha256": "be8cad5a36072fda30252d004f5e9c25a707bc6d7fe6f98ead90a6c6248aca73",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-025-reading-mcq-p-n-ng-i-m-10/README.md",
+      "bytes": 1350,
+      "normalizedSha256": "a5f0477b0c64701cc1fd66231fddd19e569187b4d214f686e0eaba5c8378c14d",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-026-reading-mcq-p-n-sai-i-m-0/README.md",
+      "bytes": 1341,
+      "normalizedSha256": "29bb1aeb46e0fe15ff135f0aeefa8a38aec5168deddab796ef8ccffe5a9ffd3d",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-027-listening-mcq-p-n-ng-i-m-10/README.md",
+      "bytes": 1354,
+      "normalizedSha256": "0bb8bb021753f9e42f6f255febb525f388c4d4fa3efdf792d33b482b1a4e3edd",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-030-l-c-b-i-theo-l-p-v-tr-ng-th-i-ch-m/README.md",
+      "bytes": 1452,
+      "normalizedSha256": "b543ca8a922857d33dbde395e0072aa8485d6595b5dd31beb5d4677562e434fd",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-035-l-ch-s-m-k-t-qu-ng-l-t/README.md",
+      "bytes": 1324,
+      "normalizedSha256": "ad4d981b043b899d55a26d7b1b1f9673b10615672c6424fdf1ac1a263b919ab8",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-036-k-t-qu-tab-nh-n-x-t-c-a-gi-o-vi-n/README.md",
+      "bytes": 1285,
+      "normalizedSha256": "25cd72ff0aa0bfc7ade5f809c06fbc56fad938bd150139e6dc976026da1c5b8f",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-037-k-t-qu-chuy-n-v-b-ng-i-m/README.md",
+      "bytes": 1319,
+      "normalizedSha256": "ae21d81f1a26736e43cd461a4b5a6c34d1b2a82a8205189327849ab7228973cf",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-038-writing-t-ch-i-file-sai-nh-d-ng/README.md",
+      "bytes": 1426,
+      "normalizedSha256": "872a73c18f64c528d39572a55ad01a4ab3010abba602b625dbc8c58ec64cabe0",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-039-speaking-ch-a-ghi-m-kh-ng-c-n-p/README.md",
+      "bytes": 1279,
+      "normalizedSha256": "701858df44efb6b85cd7a72e6bde2d083a518362c609da2dfdeff60aea47fbd1",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-040-writing-m-t-v-x-a-n-i-dung/README.md",
+      "bytes": 1269,
+      "normalizedSha256": "3d97b51131d6461ce6952d7250624d69295f6511485555c9ffdc71d0e40fae61",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-041-t-ng-quan-n-t-quay-v-danh-s-ch-b-i/README.md",
+      "bytes": 1311,
+      "normalizedSha256": "39b344b58161f8c0cc76a64a94b1960ca7dab10602ff2959bd6695b4881398f5",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-044-reading-h-y-x-c-nh-n-n-p-b-i-tr-ng/README.md",
+      "bytes": 1412,
+      "normalizedSha256": "db10c14f90899eed4a03277199b9423d2081a7f2cd717039641f6a89904fd705",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-STU-045-h-t-l-t-kh-ng-c-b-t-u-l-n-m-i/README.md",
+      "bytes": 1369,
+      "normalizedSha256": "1c69023625c0f1247db1380e34a86c2f7e65858cc5bdf8b6085bce224db3188a",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-002-danh-s-ch-l-p-t-m-ki-m-ng-l-p-v-kh-ng-c/README.md",
+      "bytes": 1390,
+      "normalizedSha256": "7825bbd253c90d8c415c3ade9ed3f48ac3d85c167acca7f6c8feef500aaae9bf",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-003-s-i-m-v-b-o-c-o-chi-ti-t-h-c-vi-n/README.md",
+      "bytes": 1343,
+      "normalizedSha256": "7f29d29c7a3969673075ac18486b71bc96f213263f5fdde379c3490777b632be",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-004-m-b-o-c-o-ph-n-t-ch-b-n-k-n-ng-c-a-l-p/README.md",
+      "bytes": 1486,
+      "normalizedSha256": "075c0d2f22ac59c73107eee0da8837f89f535f7dda33e949c16dfae2e5ed5b22",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-005-t-m-b-i-t-p-v-m-chi-ti-t/README.md",
+      "bytes": 1317,
+      "normalizedSha256": "d84940635b487f8183536b4dddeec0e48393190b100f9d7ddbc76848c5f9b9d0",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-006-giao-b-i-t-ch-i-ti-u-tr-ng/README.md",
+      "bytes": 1264,
+      "normalizedSha256": "c97cbaa6158e9fb6c46cb23c2c366d48ceff4d1b9d8d55dc63e1d050fe557298",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-007-giao-b-i-writing-l-u-nh-p-v-ki-m-tra-d-l/README.md",
+      "bytes": 1438,
+      "normalizedSha256": "315dea1bb9e0ea000909b0113cedf0cafb4b3aa9355e39a477f0b3c732d9a19a",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-008-giao-b-i-writing-xu-t-b-n-v-ki-m-tra-d-l/README.md",
+      "bytes": 1441,
+      "normalizedSha256": "23022c0f5552fc424775a369dc7b03f1cd2762447aa7641ffa4b279b51d5c798",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-009-ch-m-b-i-t-ch-i-i-m-ngo-i-thang/README.md",
+      "bytes": 1273,
+      "normalizedSha256": "301dae5587988d86fad058ef640d95b65ce3e3954c93d71aa303f7a5cb161575",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-010-l-u-v-tr-i-m-nh-n-x-t-m-l-i-ki-m-tra/README.md",
+      "bytes": 1405,
+      "normalizedSha256": "ddd1bd09f17aebaeb77eba83925e1582de42a8b1eaa3b5d5f2cb04f6dd1550c8",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-011-giao-b-i-speaking-v-c-l-i-n-i-dung-k-n-n/README.md",
+      "bytes": 1377,
+      "normalizedSha256": "cbd190a515b756b52fcf9987d5ca8f2c9a6c964f84ae0115081dc9ec64c0c0a6",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-012-giao-b-i-reading-v-c-l-i-n-i-dung-k-n-ng/README.md",
+      "bytes": 1530,
+      "normalizedSha256": "fc5354df699c1cc77a3f078c65865a709a2f3965495c638568d9364527bcb121",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-013-giao-b-i-listening-v-c-l-i-n-i-dung-k-n/README.md",
+      "bytes": 1488,
+      "normalizedSha256": "afc3ed027bf612128bb700fce84dd60e376c9c91d66d711234d2adcf2355620d",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-014-xem-th-writing-ng-v-gi-n-i-dung-editor/README.md",
+      "bytes": 1388,
+      "normalizedSha256": "68017e5948e6a69249c8dc9b443212ff8dd26e4851a7baca4e43997374945546",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-015-xem-th-speaking-ng-v-gi-n-i-dung-editor/README.md",
+      "bytes": 1360,
+      "normalizedSha256": "95ad2fa3e0a4af2acf1d7f9ba7f66e0786c279ea6c340f42d716b4d63b88daf7",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-016-xem-th-reading-ng-v-gi-n-i-dung-editor/README.md",
+      "bytes": 1356,
+      "normalizedSha256": "05b483d3ef9190e32d3ea259ac66fc535bafea68d6bb020edd5e0be6c7b0d568",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-017-xem-th-listening-ng-v-gi-n-i-dung-editor/README.md",
+      "bytes": 1540,
+      "normalizedSha256": "a8ac2367fa3dacebe980d478351f3ec99b9fc9713e970a4b829f80d9cfc43177",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-018-s-a-ti-u-n-i-dung-writing-v-xu-t-b-n/README.md",
+      "bytes": 1353,
+      "normalizedSha256": "b2cfa76f458551cf3ba23b87d766873a2b70136b9270675f4da23c7536d325f4",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-019-s-a-h-n-n-p-v-i-chi-u-api/README.md",
+      "bytes": 1272,
+      "normalizedSha256": "9b50f55fbc2a662fc0cdc515df4189aba6fa386fe6fcf2585b61b2674ac76df9",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-020-kh-ng-t-o-b-i-khi-h-n-n-p-tr-c-th-i-gian/README.md",
+      "bytes": 1358,
+      "normalizedSha256": "aff7bac57ce1d3284e3be5ec82486e329202be3b2d9be27b7123e82bc4d62c69",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-021-ng-b-i-t-p-t-ui/README.md",
+      "bytes": 1237,
+      "normalizedSha256": "96172828d4b25c84010321c48ecf556d3baf9dd7c721aee4972c536e68b15aca",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-022-l-c-danh-s-ch-b-i-theo-k-n-ng-writing/README.md",
+      "bytes": 1297,
+      "normalizedSha256": "4c19be759ba7fece66853146cbc5304c55f1fe1d3e468ff7adf0ad44af9de83f",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-023-l-c-roster-n-p-ch-a-n-p/README.md",
+      "bytes": 1320,
+      "normalizedSha256": "16caf03a11959a667827cddff70abe063aa00ac6c59feb3ca5816d7aeeb4c1ea",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-024-ch-m-i-m-bi-n-th-p-0-v-c-l-i/README.md",
+      "bytes": 1321,
+      "normalizedSha256": "f4617e174ba885ea2a4493686d621f77f7c56c87afbe00625d81e7e0834e0f62",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-025-ch-m-i-m-bi-n-cao-10-v-c-l-i/README.md",
+      "bytes": 1319,
+      "normalizedSha256": "808ba1ab34d9c091a1dafdc1ff397bbe204ac802aa7d4539ae80279575266705",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-026-t-ch-i-i-m-m-v-gi-d-li-u-api/README.md",
+      "bytes": 1361,
+      "normalizedSha256": "a1d649e4cd44c97e1c9f095b64e798d31c307baee51301ac95eefd73fa7d56ed",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-027-t-ch-i-i-m-tr-ng-v-gi-d-li-u-api/README.md",
+      "bytes": 1354,
+      "normalizedSha256": "b735c91f5d9bedb097613d9c9f52078bf8d69471445a182b8c754ce3e2b595b5",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-028-s-a-i-m-ch-m-th-nh-4-5/README.md",
+      "bytes": 1315,
+      "normalizedSha256": "34963c8593654d61e9ec0d1e2a46b04d827bd520d8d483de9642966293bf1342",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-029-ch-m-b-i-reading-n-p/README.md",
+      "bytes": 1277,
+      "normalizedSha256": "9b021539d28da6cd4ea77ff5036cc63eff23fd963a0f9b14c6e50f68f6bf6979",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-030-ch-m-b-i-listening-n-p/README.md",
+      "bytes": 1285,
+      "normalizedSha256": "b80c2942857982bc0332a25931bcfb31c7e950abdf95123dd65537921db1b777",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-031-ch-m-b-i-speaking-c-file-wav-qa/README.md",
+      "bytes": 1337,
+      "normalizedSha256": "2b7be379fd9b407a64f4b4a099ca58ec407913558b989cf4f7aae7f6e0566cfe",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-032-k-ch-ho-t-ai-writing-v-ch-g-i/README.md",
+      "bytes": 1317,
+      "normalizedSha256": "d53f9a897d094b4728900dffa807da03b9d991f06b1e737d8c498b715021026b",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-033-ai-kh-ng-h-p-l-cho-reading-v-n-ch-m-th-c/README.md",
+      "bytes": 1422,
+      "normalizedSha256": "1655c27c6cc327323384cbf054ce468b3b5c2ab4dc2645e9aa3ea3a41c39f359",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-034-i-chi-u-s-i-m-b-n-k-n-ng-v-i-api/README.md",
+      "bytes": 1400,
+      "normalizedSha256": "899ccedb5a509dff49e3b5f6ed01b6b4aca2700b83984f1a8de4d8cced8c2870",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-035-i-chi-u-s-h-c-vi-n-v-i-api/README.md",
+      "bytes": 1267,
+      "normalizedSha256": "8126b58ff537c3182907ce1473da004b19da100dffc675ce7add96706097a652",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-036-t-m-h-c-vi-n-kh-ng-t-n-t-i-v-kh-i-ph-c/README.md",
+      "bytes": 1350,
+      "normalizedSha256": "e329866be35b74a71de6ac40594f99ca40369b35d9dd7de787b3e685d4f9b41f",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-037-xu-t-b-o-c-o-l-p-th-nh-file/README.md",
+      "bytes": 1428,
+      "normalizedSha256": "f69b6461028852f106f6f2b461aaad0726f832636ef7d72b8884254eb3fb1886",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-038-xu-t-danh-s-ch-b-i-n-p-th-nh-file/README.md",
+      "bytes": 1327,
+      "normalizedSha256": "90b0941371aad49b81155d0358810f95bf1d5356480d08e1a57562be6f5f5ba2",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-039-teacher-kh-ng-ph-tr-ch-kh-ng-c-c-l-p-qa/README.md",
+      "bytes": 1729,
+      "normalizedSha256": "83a8ffaad1c53c274b01d857f423b9915198b4492e626bb82ef97e6e890aae50",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-040-teacher-kh-ng-ph-tr-ch-kh-ng-c-c-assignm/README.md",
+      "bytes": 1481,
+      "normalizedSha256": "dbb3eda1c8c0d9ba0c9503289795003079aca27ddbcbee437ed119332567aa9b",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-041-h-s-ng-t-i-kho-n-qa-v-email-ch-c/README.md",
+      "bytes": 1301,
+      "normalizedSha256": "4bfca5a257e95e47476ba2809be42d2dcfccac2c84442f24cce0e29fec3b2e04",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-042-s-a-s-i-n-tho-i-h-s-m-l-i-qua-menu-v-kh/README.md",
+      "bytes": 1462,
+      "normalizedSha256": "43b05fdf6f29dc3e95fe09924fcc324d4e7688089869c367450bb596fbbcec2d",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-043-t-ch-i-x-c-nh-n-m-t-kh-u-kh-ng-kh-p/README.md",
+      "bytes": 1356,
+      "normalizedSha256": "97d2c406587602107b8356d045ce707e495c2c3f41b875cb1068dba295c94c4e",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-044-i-m-t-kh-u-t-i-kho-n-qa-ri-ng-v-ng-nh-p/README.md",
+      "bytes": 1474,
+      "normalizedSha256": "0c0f563d9d2f7b71792a1fe388ace1169b642c662b988232b82de90ff1a95ad1",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-045-t-y-ch-n-th-ng-b-o-l-u-qua-reload/README.md",
+      "bytes": 1366,
+      "normalizedSha256": "35fe259c7ec0a22ae297b1f2b32b3bd7df01170a4691647ad8ea2cd885112cef",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-046-t-y-ch-n-giao-di-n-l-u-qua-reload/README.md",
+      "bytes": 1360,
+      "normalizedSha256": "4c0e83c1722f9450157753d8687ef831350eb3a158cc9a2fea8118b4cd30b253",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-047-ng-xu-t-v-login-v-x-a-token-frontend/README.md",
+      "bytes": 1459,
+      "normalizedSha256": "e680b546a529651920ff97e78695afc073968c1afcf8cf08d418e2aca77f0378",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-048-ng-n-h-ng-modal-giao-nhanh/README.md",
+      "bytes": 1325,
+      "normalizedSha256": "2de2b0a30168c4c4718afc9daeb8a60724ce4c39500f0aeae38c35c2f40b8dae",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-049-h-y-t-o-b-i-kh-ng-sinh-assignment/README.md",
+      "bytes": 1310,
+      "normalizedSha256": "75277c57af168a91f95c9be498d598d7f06544baa1942c9802857be3e1d7f306",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-050-m-l-tr-nh-bu-i-h-c-c-a-l-p/README.md",
+      "bytes": 1381,
+      "normalizedSha256": "cf7d85f7650dff0b76089816839162fc775e113827e986a317b30978ac25e0b7",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/active/BUG-TEA-051-s-a-i-n-tho-i-c-i-t-m-l-i-qua-menu-v-kh/README.md",
+      "bytes": 1468,
+      "normalizedSha256": "b6acdc65a7905e2b2558d740eec7a2feae3893f10cb80c688139e1e0921ee1a6",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/bugs/templates/BUG_REPORT_TEMPLATE.md",
+      "bytes": 1569,
+      "normalizedSha256": "f5343455fa6f7a49676cb57af862482405d0b7dd6638873bde40353800d798f6",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/common/config/env.js",
+      "bytes": 6863,
+      "normalizedSha256": "e9fe484e9c54dd2c2b1baf6e5fe1bc492c386947bc7751dd8bf2b892f272f202",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/common/constants/roles.js",
+      "bytes": 95,
+      "normalizedSha256": "99a29dfb7c0eabfd82a519b70c86ec5c55cba59081cc2060ef242efe35be7c56",
+      "sameContentInTest": [
+        "test/common/constants/roles.ts"
+      ]
+    },
+    {
+      "path": "test_reborn/common/constants/routes.js",
+      "bytes": 374,
+      "normalizedSha256": "570a27d869d220ede32d1f9ef562288da18d57bbbf2560f82c4a6458a40ce63e",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/common/fixtures/build-sample.py",
+      "bytes": 4036,
+      "normalizedSha256": "d5af01a0990cf6baaafba080907c7cabff94a0b66f4e57b9f7aa4ca032953416",
+      "sameContentInTest": [
+        "test/selenium/fixtures/build-sample.py"
+      ]
+    },
+    {
+      "path": "test_reborn/common/fixtures/testdata/users.dev.json",
+      "bytes": 275,
+      "normalizedSha256": "24e739cecf98ab6cc5868e7b359ca6217a75f6693d000c02bab7f400042adcb7",
+      "sameContentInTest": [
+        "test/fixtures/testdata/users.dev.json",
+        "test/fixtures/testdata/users.staging.json"
+      ]
+    },
+    {
+      "path": "test_reborn/common/fixtures/testdata/users.staging.json",
+      "bytes": 275,
+      "normalizedSha256": "24e739cecf98ab6cc5868e7b359ca6217a75f6693d000c02bab7f400042adcb7",
+      "sameContentInTest": [
+        "test/fixtures/testdata/users.dev.json",
+        "test/fixtures/testdata/users.staging.json"
+      ]
+    },
+    {
+      "path": "test_reborn/common/support/qase-adapter.js",
+      "bytes": 7392,
+      "normalizedSha256": "71fc6230de3c4297938ad479a74d9be0fe5fcde970143810bc0fc1351307e231",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/common/support/qase-mapping.json",
+      "bytes": 3514,
+      "normalizedSha256": "d3498846ec135c8ac83f791653522a02f01ccc234b1a09c384b09a735ea5cfa3",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/common/support/sync-qase-mapping.js",
+      "bytes": 3590,
+      "normalizedSha256": "bf96856b53adb2196e7cdc110bbee08615f27c999189b0c711f6fbac35274e91",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/common/utils/api-client.js",
+      "bytes": 370,
+      "normalizedSha256": "bb70e1518c95b4ac004545dedacca25eba7c49ccfad7619020bb1959c38ffb9b",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/docs/ARCHITECTURE_AND_EXTENDING.md",
+      "bytes": 6785,
+      "normalizedSha256": "01c8e8f51e2fb917d4ccc86e5651473ae5ec769b42d898762f376288982ac1b6",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/docs/CHUONG_4_YEU_CAU_PHI_CHUC_NANG.md",
+      "bytes": 11912,
+      "normalizedSha256": "88f57df46d8dd509f26d06f6c18214afadc764dbefb5240ccfcef1f01ca39559",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/docs/DOI_CHIEU_NFR_TRUOC_NGHIEM_THU_2026-11-10.md",
+      "bytes": 12735,
+      "normalizedSha256": "fece9a9df76d5f96b5e4175c7ce6220702c76a3640d3227ec0191ec2f4efaf62",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/docs/edge-cases-matrix.md",
+      "bytes": 3671,
+      "normalizedSha256": "b9d1aed81141537c4cd24a408a54d0314bebb76065f313e6acd4d90525c9fbf7",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/docs/EXECUTION_GUIDE.md",
+      "bytes": 6880,
+      "normalizedSha256": "07292bfa9093add5e38ab51200a7e7d4c571c0c5f672619fbaad866746c84361",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/docs/GIAI_THICH_CHI_TIET_TEST_REBORN.md",
+      "bytes": 42918,
+      "normalizedSha256": "e783967dd1b6cf5935b98a93ca8258abdc24a18cdd9d53e1009f140f2c12bd3c",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/docs/GIAI_THICH_TASK_SPRINT_8_TRELLO.md",
+      "bytes": 23783,
+      "normalizedSha256": "328c42b4125bcc3fc309bd9d0d43c277f4539630600c35ffffc69110fe823f46",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/docs/KIEM_TRA_NFR_TRUC_TIEP_EDGE_2026-11-10.md",
+      "bytes": 6451,
+      "normalizedSha256": "1d40cbe195ee2775c3af0ec0e633d6e6315746e7e0326fb80d75be16f3e1a189",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/docs/MINH_CHUNG_GIT_CI_CHO_NFR_2026-11-10.md",
+      "bytes": 8818,
+      "normalizedSha256": "908fe3e87efd0e636362459c9f9ac4b53c98014b064e704082436a134930d836",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/docs/MINH_CHUNG_TOAN_BO_SELENIUM.md",
+      "bytes": 15307,
+      "normalizedSha256": "3e2c74baeeb7f89558d9ca766515318dff45b366d34824974178021f46101c41",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/docs/QASE_INTEGRATION_GUIDE.md",
+      "bytes": 5710,
+      "normalizedSha256": "cfaa194db231008e811c2e0417bda2b2ab2dd6f03721190daf866f257e908f9d",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/docs/README.md",
+      "bytes": 3622,
+      "normalizedSha256": "a5c1fb8f8c27dab3ba14de4bd1a8e924a307dd896553cfa40cbbd10b08330b51",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/docs/test-plan.md",
+      "bytes": 5460,
+      "normalizedSha256": "b6fe591ce37f7c0be6556d565d78b19e6167f52adf7c8b27c604445b00356856",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/docs/TEST_CASES_CATALOG.md",
+      "bytes": 58374,
+      "normalizedSha256": "6d54ebd866126c138e1cb15a67c86a620dfb1d4ee4885b9990e311c6b1265b7e",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/docs/THONG_KE_TEST_CASE_SELENIUM.md",
+      "bytes": 25078,
+      "normalizedSha256": "b8189970e24180b652c202e52c4cd5f3ae9c4008905f528ec6951b0abb745ca0",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/docs/TROUBLESHOOTING.md",
+      "bytes": 5361,
+      "normalizedSha256": "2ac8dd5b816fd4b69546a6c02687ded507b267b6e6bd0e2cb600ecfe85eef3af",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/docs/WORKSPACE.md",
+      "bytes": 1658,
+      "normalizedSha256": "a4f6233e8b5c4c05e2d1befa8a4e8c2dd7862b96c4cb5cdebb8c45a64a302985",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/docs/YeuCauPhiChucNang.tex",
+      "bytes": 18122,
+      "normalizedSha256": "82f86510b2c3b17ee80795fb74ba064cf3b47cc2a31d053c7d6e99c2c6c8ba47",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/fixtures/local.json",
+      "bytes": 511,
+      "normalizedSha256": "7fd1e7aef6c5ac31a54ab818f58fcfd67e9d43ecf3358e07a4360bf690b40e4f",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/fixtures/qa30.json",
+      "bytes": 5545,
+      "normalizedSha256": "ce56c1cbdf45527d91f0d8bbc9e25e2c3865c85ccece1f6726d096aeef979ae0",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/fixtures/qa30.local.json",
+      "bytes": 5543,
+      "normalizedSha256": "f589de61aa121a2a198fce2449c6c9419bfd4135ffa8bfcb104adb344b55cdd8",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/fixtures/staging.json",
+      "bytes": 524,
+      "normalizedSha256": "ae68bea7dacc33e0fb3b6169621bbebf28260f19a3065a1ef947b6c5eb4ef105",
+      "sameContentInTest": [
+        "test/selenium/teacher/fixtures/staging.json"
+      ]
+    },
+    {
+      "path": "test_reborn/performance/README.md",
+      "bytes": 1180,
+      "normalizedSha256": "c2c951ee621d78c3496b1dfd920f138ddec0548091eeeaa7bb7ffdff21d6d007",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/performance/scenarios/auth-login-load.js",
+      "bytes": 1327,
+      "normalizedSha256": "ced94f77062b8e18d8c4c925dd3974860fdb3cf2a337c5091b79d79ddfe96f66",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/performance/scenarios/submission-burst-load.js",
+      "bytes": 1423,
+      "normalizedSha256": "8f670ffe2125b91e8c5843373ca2197b7e94ae39b4efab5fe78fd6a0058b0a99",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/scripts/Admin-Run.cmd",
+      "bytes": 170,
+      "normalizedSha256": "94f23fb0424ce1cb5a9275c0aa98833e605ce0654e4c5553ad8451ccc128e604",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/scripts/Admin-Watch.cmd",
+      "bytes": 183,
+      "normalizedSha256": "24ef43b9c34f143a5c13191e104aa47cc1d9294d37ad07398ef11675dd560a08",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/scripts/All-Run.cmd",
+      "bytes": 491,
+      "normalizedSha256": "f78595196f4b028696629f69f8a6c6ab52365847de9b410e881c178121f4d51a",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/scripts/Api-Parallel.cmd",
+      "bytes": 177,
+      "normalizedSha256": "a467ca6dee332ceca776d32242b4fe907febf1ee4122ac7445b21361a9d98620",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/scripts/Api-Run.cmd",
+      "bytes": 155,
+      "normalizedSha256": "cc3b72f6ed7c20c0a2f9d55a504a81b9a642a9eee9ef25b3e9bf5e89085817ad",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/scripts/capture_evidence_and_screenshots.mjs",
+      "bytes": 7020,
+      "normalizedSha256": "4fd8894076d102df4067687e92d54d57800a7c0cdc60a5d0b03b5ee81e64de63",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/scripts/Run-Parallel-Qase.cmd",
+      "bytes": 182,
+      "normalizedSha256": "2718863e40dc8328b7a161809354f402f225c7b5c2cd964bd8ecaf91975f2745",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/scripts/Run-Parallel.cmd",
+      "bytes": 180,
+      "normalizedSha256": "8c55425a6e6033ff5cce2156d5ec62e9f5a495ec6e8e5716f84be587a067b316",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/scripts/staging_ui_retest.mjs",
+      "bytes": 13894,
+      "normalizedSha256": "95d73cf58f7a7d293360961064ce56c6b069010d6baa1952d26c76d4b02eb236",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/scripts/Student-Run.cmd",
+      "bytes": 169,
+      "normalizedSha256": "dbf846a50804706213c938ae61e0d616f330090567f71944689d7fac8593aa35",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/scripts/Student-Watch.cmd",
+      "bytes": 182,
+      "normalizedSha256": "c92a61bcc1e838116d5553a10a4e48955a50bea01191ed96a700ce765afb1696",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/scripts/Teacher-Run.cmd",
+      "bytes": 170,
+      "normalizedSha256": "b0a2892df0b3e91dcc6a41ddf7ac119972f520d75ccd8d7cdf2710c34151a11f",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/scripts/Teacher-Watch.cmd",
+      "bytes": 183,
+      "normalizedSha256": "3a44c2d804d995e5e055db754baa185c4afb05ffdc7a377d57517e59b554dd63",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/tools/build_evidence_report.py",
+      "bytes": 14590,
+      "normalizedSha256": "59a4f45095cf70c3566b64347cfcecaec0dfbb7e6155339d7c48b72981622807",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/tools/document-cases.mjs",
+      "bytes": 4544,
+      "normalizedSha256": "1d477bcd3bde9cf6faf8351f1fea86a5824ea090693b5e31310b112746444497",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/white-box/README.md",
+      "bytes": 2818,
+      "normalizedSha256": "aa912130e68d1c0080134445ad602fbb7a8d1118ca74b2a140baec3df541fc33",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/white-box/traceability-matrix.md",
+      "bytes": 2278,
+      "normalizedSha256": "e8125f04cf7a21ec1e9cb9df1d9bf40538ed99fd09d5aa572b060f388218f76d",
+      "sameContentInTest": []
+    },
+    {
+      "path": "test_reborn/white-box/whitebox-strategy.md",
+      "bytes": 402,
+      "normalizedSha256": "73667af5cbdb7ed2c0bed0979a610d5f5ec1325fed3a61eaa8e48474fb150057",
+      "sameContentInTest": [
+        "test/white-box/whitebox-strategy.md"
+      ]
+    },
+    {
+      "path": "test_reborn/white-box/ai-service/test_whitebox_extensions.py",
+      "bytes": 90,
+      "normalizedSha256": "0cd4c843426fc7fe4d452d934085cf14e04586b96cc27548152a92f11c881bde",
+      "sameContentInTest": [
+        "test/white-box/ai-service/test_whitebox_extensions.py"
+      ]
+    },
+    {
+      "path": "test_reborn/white-box/backend/whitebox-test-cases.md",
+      "bytes": 126,
+      "normalizedSha256": "60841ec890f636e9b9249169884f089a35bcf03a46b5223592a701612c79a396",
+      "sameContentInTest": [
+        "test/white-box/backend/whitebox-test-cases.md"
+      ]
+    },
+    {
+      "path": "test_reborn/white-box/frontend/api/services/auth.service.test.ts",
+      "bytes": 157,
+      "normalizedSha256": "b2e2ef477d05040667cbfbddb2f7522df07bc403492cc8252847009238faa6a5",
+      "sameContentInTest": [
+        "test/white-box/frontend/api/services/auth.service.test.ts"
+      ]
+    },
+    {
+      "path": "test_reborn/white-box/frontend/utils/validators.test.ts",
+      "bytes": 157,
+      "normalizedSha256": "0fe4f59fc7ab1100a9566d48840efd03e5b60531a3ceaf9f3447d3edcbd7b803",
+      "sameContentInTest": [
+        "test/white-box/frontend/utils/validators.test.ts"
+      ]
+    }
+  ],
+  "sections": {
+    "package.json": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "README.md": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "black-box/api": {
+      "files": 34,
+      "sameContent": 0,
+      "differentContent": 34
+    },
+    "black-box/e2e": {
+      "files": 62,
+      "sameContent": 7,
+      "differentContent": 55
+    },
+    "bugs/README.md": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "bugs/active": {
+      "files": 111,
+      "sameContent": 0,
+      "differentContent": 111
+    },
+    "bugs/templates": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "common/config": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "common/constants": {
+      "files": 2,
+      "sameContent": 1,
+      "differentContent": 1
+    },
+    "common/fixtures": {
+      "files": 3,
+      "sameContent": 3,
+      "differentContent": 0
+    },
+    "common/support": {
+      "files": 3,
+      "sameContent": 0,
+      "differentContent": 3
+    },
+    "common/utils": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "docs/ARCHITECTURE_AND_EXTENDING.md": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "docs/CHUONG_4_YEU_CAU_PHI_CHUC_NANG.md": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "docs/DOI_CHIEU_NFR_TRUOC_NGHIEM_THU_2026-11-10.md": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "docs/edge-cases-matrix.md": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "docs/EXECUTION_GUIDE.md": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "docs/GIAI_THICH_CHI_TIET_TEST_REBORN.md": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "docs/GIAI_THICH_TASK_SPRINT_8_TRELLO.md": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "docs/KIEM_TRA_NFR_TRUC_TIEP_EDGE_2026-11-10.md": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "docs/MINH_CHUNG_GIT_CI_CHO_NFR_2026-11-10.md": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "docs/MINH_CHUNG_TOAN_BO_SELENIUM.md": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "docs/QASE_INTEGRATION_GUIDE.md": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "docs/README.md": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "docs/test-plan.md": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "docs/TEST_CASES_CATALOG.md": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "docs/THONG_KE_TEST_CASE_SELENIUM.md": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "docs/TROUBLESHOOTING.md": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "docs/WORKSPACE.md": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "docs/YeuCauPhiChucNang.tex": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "fixtures/local.json": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "fixtures/qa30.json": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "fixtures/qa30.local.json": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "fixtures/staging.json": {
+      "files": 1,
+      "sameContent": 1,
+      "differentContent": 0
+    },
+    "performance/README.md": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "performance/scenarios": {
+      "files": 2,
+      "sameContent": 0,
+      "differentContent": 2
+    },
+    "scripts/Admin-Run.cmd": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "scripts/Admin-Watch.cmd": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "scripts/All-Run.cmd": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "scripts/Api-Parallel.cmd": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "scripts/Api-Run.cmd": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "scripts/capture_evidence_and_screenshots.mjs": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "scripts/Run-Parallel-Qase.cmd": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "scripts/Run-Parallel.cmd": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "scripts/staging_ui_retest.mjs": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "scripts/Student-Run.cmd": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "scripts/Student-Watch.cmd": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "scripts/Teacher-Run.cmd": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "scripts/Teacher-Watch.cmd": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "tools/build_evidence_report.py": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "tools/document-cases.mjs": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "white-box/README.md": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "white-box/traceability-matrix.md": {
+      "files": 1,
+      "sameContent": 0,
+      "differentContent": 1
+    },
+    "white-box/whitebox-strategy.md": {
+      "files": 1,
+      "sameContent": 1,
+      "differentContent": 0
+    },
+    "white-box/ai-service": {
+      "files": 1,
+      "sameContent": 1,
+      "differentContent": 0
+    },
+    "white-box/backend": {
+      "files": 1,
+      "sameContent": 1,
+      "differentContent": 0
+    },
+    "white-box/frontend": {
+      "files": 2,
+      "sameContent": 2,
+      "differentContent": 0
+    }
+  },
+  "total": 268,
+  "sameContent": 17
+}

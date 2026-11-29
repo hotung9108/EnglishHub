@@ -1,0 +1,35 @@
+[
+  {
+    "at": "2026-11-20T15:21:06.948Z",
+    "buttons": [
+      {
+        "disabled": true,
+        "spinner": false,
+        "text": "Đang xác thực..."
+      }
+    ],
+    "route": "/login"
+  },
+  {
+    "at": "2026-11-20T15:21:09.872Z",
+    "buttons": [
+      {
+        "disabled": true,
+        "spinner": false,
+        "text": "Đang khởi tạo bài làm..."
+      }
+    ],
+    "route": "/student/assignments/1251/overview"
+  },
+  {
+    "at": "2026-11-20T15:21:13.306Z",
+    "buttons": [
+      {
+        "disabled": true,
+        "spinner": true,
+        "text": "Hoàn thành & Nộp phần Đọc"
+      }
+    ],
+    "route": "/student/assignments/reading/1251"
+  }
+]

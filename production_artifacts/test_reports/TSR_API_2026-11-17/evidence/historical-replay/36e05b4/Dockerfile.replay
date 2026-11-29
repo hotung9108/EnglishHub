@@ -1,0 +1,4 @@
+FROM englishhub-backend:latest
+COPY backend/build/libs/backend-0.0.1-SNAPSHOT.jar /app/app.jar
+LABEL englishhub.replay.commit="36e05b47587dd5bd7e5b0e32dda7b0f539617dab" englishhub.replay.jarsha256="eec5427694a2e992d4438f804a961ff886058c959af3eed0164526492a47d4e8"
+ENTRYPOINT ["java","-jar","/app/app.jar"]

@@ -1,0 +1,97 @@
+[
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/classes/393/assignments?limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1250,
+          "title": "SEL1795187993418d6c54e-UI-1795188054682",
+          "status": "DRAFT",
+          "closeAt": "2026-11-27T15:20:00Z",
+          "skills": [
+            "WRITING"
+          ]
+        },
+        {
+          "id": 1249,
+          "title": "SEL1795187993418d6c54e-WRITING-5c317dfcc8",
+          "status": "PUBLISHED",
+          "closeAt": "2026-11-27T15:20:31.628Z",
+          "skills": [
+            "WRITING"
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 323,
+    "at": "2026-11-20T15:20:59.580Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/1250",
+    "status": 200,
+    "response": {
+      "id": 1250,
+      "title": "SEL1795187993418d6c54e-UI-1795188054682",
+      "status": "DRAFT",
+      "maxSubmissions": 3,
+      "modules": [
+        {
+          "id": 1284,
+          "skill": "WRITING"
+        }
+      ]
+    },
+    "durationMs": 208,
+    "at": "2026-11-20T15:20:59.791Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/1250/modules",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1284,
+          "skill": "WRITING",
+          "orderIndex": 1,
+          "maxScore": 10
+        }
+      ]
+    },
+    "durationMs": 264,
+    "at": "2026-11-20T15:21:00.057Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/modules/1284",
+    "status": 200,
+    "response": {
+      "id": 1284,
+      "skill": "WRITING",
+      "taskType": "ESSAY",
+      "orderIndex": 1,
+      "maxScore": 10,
+      "instructions": "SRS WRITING content for daily practice",
+      "aiInstruction": null,
+      "sourceAudioStorageKey": null,
+      "sourceAudioDurationSeconds": null,
+      "sourceAudioMimeType": null,
+      "sourceAudioUploadStatus": null,
+      "sourceAudioDownloadUrl": "[REDACTED]"
+    },
+    "durationMs": 259,
+    "at": "2026-11-20T15:21:00.318Z"
+  }
+]

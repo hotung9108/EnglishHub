@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.question.application.service.QuestionServiceTest" tests="55" skipped="0" failures="0" errors="0" timestamp="2026-11-22T10:41:32.669Z" hostname="TUS" time="0.185">
+  <properties/>
+  <testcase name="createRejectsMissingCorrectAnswer()" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.005"/>
+  <testcase name="teacherOwnerCanCreateQuestionWithDefaultScore()" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.003"/>
+  <testcase name="[1] resource = &quot;LIST&quot;, status = DRAFT, role = ADMIN" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.004"/>
+  <testcase name="[2] resource = &quot;LIST&quot;, status = DRAFT, role = TEACHER" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <testcase name="[3] resource = &quot;LIST&quot;, status = PUBLISHED, role = ADMIN" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <testcase name="[4] resource = &quot;LIST&quot;, status = PUBLISHED, role = TEACHER" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <testcase name="[5] resource = &quot;LIST&quot;, status = CLOSED, role = ADMIN" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <testcase name="[6] resource = &quot;LIST&quot;, status = CLOSED, role = TEACHER" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <testcase name="[7] resource = &quot;DETAIL&quot;, status = DRAFT, role = ADMIN" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <testcase name="[8] resource = &quot;DETAIL&quot;, status = DRAFT, role = TEACHER" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.001"/>
+  <testcase name="[9] resource = &quot;DETAIL&quot;, status = PUBLISHED, role = ADMIN" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <testcase name="[10] resource = &quot;DETAIL&quot;, status = PUBLISHED, role = TEACHER" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.001"/>
+  <testcase name="[11] resource = &quot;DETAIL&quot;, status = CLOSED, role = ADMIN" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.001"/>
+  <testcase name="[12] resource = &quot;DETAIL&quot;, status = CLOSED, role = TEACHER" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.001"/>
+  <testcase name="[1] resource = &quot;LIST&quot;, scenario = &quot;MODULE_MISSING&quot;" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <testcase name="[2] resource = &quot;LIST&quot;, scenario = &quot;MODULE_DELETED&quot;" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.001"/>
+  <testcase name="[3] resource = &quot;LIST&quot;, scenario = &quot;ASSIGNMENT_MISSING&quot;" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <testcase name="[4] resource = &quot;LIST&quot;, scenario = &quot;ASSIGNMENT_DELETED&quot;" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.001"/>
+  <testcase name="[5] resource = &quot;DETAIL&quot;, scenario = &quot;QUESTION_MISSING&quot;" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.003"/>
+  <testcase name="[6] resource = &quot;DETAIL&quot;, scenario = &quot;QUESTION_DELETED&quot;" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.001"/>
+  <testcase name="[7] resource = &quot;DETAIL&quot;, scenario = &quot;MODULE_MISSING&quot;" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.0"/>
+  <testcase name="[8] resource = &quot;DETAIL&quot;, scenario = &quot;MODULE_DELETED&quot;" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.001"/>
+  <testcase name="[9] resource = &quot;DETAIL&quot;, scenario = &quot;ASSIGNMENT_MISSING&quot;" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.001"/>
+  <testcase name="[10] resource = &quot;DETAIL&quot;, scenario = &quot;ASSIGNMENT_DELETED&quot;" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.001"/>
+  <testcase name="duplicateOrderIsRejectedOnCreate()" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.001"/>
+  <testcase name="[1] status = PUBLISHED" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.003"/>
+  <testcase name="[2] status = CLOSED" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <testcase name="[1] status = PUBLISHED" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.004"/>
+  <testcase name="[2] status = CLOSED" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <testcase name="emptyDraftQuestionListIsStillForbidden()" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.003"/>
+  <testcase name="updateKeepsQuestionTypeAndAllowsSelfOrder()" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.003"/>
+  <testcase name="createRejectsBlankContent()" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <testcase name="duplicateOrderIsRejectedOnUpdate()" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <testcase name="[1] status = PUBLISHED" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <testcase name="[2] status = CLOSED" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <testcase name="adminCannotReadQuestions()" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <testcase name="createForwardsAnswerShapeWithoutInspectingIt()" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.001"/>
+  <testcase name="[1] status = DRAFT" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <testcase name="[2] status = PUBLISHED" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <testcase name="[3] status = CLOSED" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <testcase name="[1] status = DRAFT" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.006"/>
+  <testcase name="[2] status = PUBLISHED" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.003"/>
+  <testcase name="[3] status = CLOSED" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <testcase name="audit03MismatchedShapeMustNotPersistOnCreate()" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.004"/>
+  <testcase name="teacherOwnerCanListQuestionsInOrderWithCorrectAnswer()" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <testcase name="[1] resource = &quot;LIST&quot;, status = DRAFT" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.003"/>
+  <testcase name="[2] resource = &quot;LIST&quot;, status = PUBLISHED" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <testcase name="[3] resource = &quot;LIST&quot;, status = CLOSED" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <testcase name="[4] resource = &quot;DETAIL&quot;, status = DRAFT" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <testcase name="[5] resource = &quot;DETAIL&quot;, status = PUBLISHED" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <testcase name="[6] resource = &quot;DETAIL&quot;, status = CLOSED" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.017"/>
+  <testcase name="audit03MismatchedShapeMustNotPersistOnUpdate()" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.008"/>
+  <testcase name="[1] resource = &quot;LIST&quot;" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.003"/>
+  <testcase name="[2] resource = &quot;DETAIL&quot;" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.003"/>
+  <testcase name="deleteRejectsQuestionReferencedByAnswer()" classname="com.english_hub.core.modules.question.application.service.QuestionServiceTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

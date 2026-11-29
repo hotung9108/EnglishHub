@@ -1,0 +1,304 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Report API ?? l?u ? grading</title><style>body{font:16px/1.65 Segoe UI,Arial;max-width:1240px;margin:32px auto;padding:0 22px;color:#172b4d}a{color:#0758a6}table{width:100%;border-collapse:collapse}td,th{padding:10px;border:1px solid #d5dfe9;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#edf3fa}.note{padding:16px;background:#fff3d6}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f6f8;padding:14px}details{margin:14px 0}nav a{margin-right:18px}input{padding:10px;width:80%;margin:18px 0}code{overflow-wrap:anywhere}</style><body><h1>Report API ?? l?u ? grading</h1><p><a href="../../index.html#saved">? Danh m?c suite</a></p><p>B?n ??c metadata v? l?i t? t?p c?n l?u; kh?ng ph?i ch?y m?i. Raw v? summary c? th? thu?c c?ng run. Ngu?n tr?n m?y: <code>test/api/staging/grading/reports/report_20261102_133018_811262.json</code>.</p><pre>{
+  &quot;sourcePath&quot;: &quot;test/api/staging/grading/reports/report_20261102_133018_811262.json&quot;,
+  &quot;sha256&quot;: &quot;f73c1c1cd588e0f529a47c646070dcb21255a3b3e67bc7e009684906e30607df&quot;,
+  &quot;bytes&quot;: 440431,
+  &quot;suiteOrCollection&quot;: &quot;grading&quot;,
+  &quot;status&quot;: &quot;test_failed&quot;,
+  &quot;executionStarted&quot;: true,
+  &quot;startedAtFromContent&quot;: &quot;2026-11-02T13:13:39.229021+07:00&quot;,
+  &quot;generatedAt&quot;: null,
+  &quot;stats&quot;: {
+    &quot;iterations&quot;: {
+      &quot;total&quot;: 1,
+      &quot;pending&quot;: 0,
+      &quot;failed&quot;: 0
+    },
+    &quot;items&quot;: {
+      &quot;total&quot;: 125,
+      &quot;pending&quot;: 0,
+      &quot;failed&quot;: 0
+    },
+    &quot;scripts&quot;: {
+      &quot;total&quot;: 335,
+      &quot;pending&quot;: 0,
+      &quot;failed&quot;: 1
+    },
+    &quot;prerequests&quot;: {
+      &quot;total&quot;: 125,
+      &quot;pending&quot;: 0,
+      &quot;failed&quot;: 0
+    },
+    &quot;requests&quot;: {
+      &quot;total&quot;: 2706,
+      &quot;pending&quot;: 0,
+      &quot;failed&quot;: 0
+    },
+    &quot;tests&quot;: {
+      &quot;total&quot;: 104,
+      &quot;pending&quot;: 0,
+      &quot;failed&quot;: 0
+    },
+    &quot;assertions&quot;: {
+      &quot;total&quot;: 575,
+      &quot;pending&quot;: 0,
+      &quot;failed&quot;: 21
+    },
+    &quot;testScripts&quot;: {
+      &quot;total&quot;: 210,
+      &quot;pending&quot;: 0,
+      &quot;failed&quot;: 1
+    },
+    &quot;prerequestScripts&quot;: {
+      &quot;total&quot;: 125,
+      &quot;pending&quot;: 0,
+      &quot;failed&quot;: 0
+    }
+  },
+  &quot;counts&quot;: null,
+  &quot;verifiedApplicationBuild&quot;: null,
+  &quot;note&quot;: &quot;Artifact; may duplicate summary/raw of one run. Missing timestamp/build remains unknown.&quot;,
+  &quot;readerPath&quot;: &quot;saved-artifacts/042/report.html&quot;
+}</pre><h2>Failure entries trong ngu?n</h2><pre>[
+  {
+    &quot;requestName&quot;: &quot;[BE19-REQ-005] Không phân tích AI cho READING&quot;,
+    &quot;assertion&quot;: &quot;BE19-REQ-005: FIXTURE FAILED — PENDING_FIXTURE_UNAVAILABLE: module 4187 grading 3319 already COMPLETED before rejected AI request; do not classify as application failure&quot;,
+    &quot;iteration&quot;: 0,
+    &quot;position&quot;: 4,
+    &quot;httpStatus&quot;: null,
+    &quot;name&quot;: &quot;Error&quot;,
+    &quot;message&quot;: &quot;PENDING_FIXTURE_UNAVAILABLE: module 4187 grading 3319 already COMPLETED before rejected AI request; do not classify as application failure&quot;,
+    &quot;responseContext&quot;: &quot;Multiple HTTP calls share this item; use assertion message for the failing call.&quot;,
+    &quot;error&quot;: {}
+  },
+  {
+    &quot;requestName&quot;: &quot;[BE19-REQ-006] Không phân tích AI cho LISTENING&quot;,
+    &quot;assertion&quot;: &quot;BE19-REQ-006: FIXTURE FAILED — PENDING_FIXTURE_UNAVAILABLE: module 4188 grading 3320 already COMPLETED before rejected AI request; do not classify as application failure&quot;,
+    &quot;iteration&quot;: 0,
+    &quot;position&quot;: 5,
+    &quot;httpStatus&quot;: null,
+    &quot;name&quot;: &quot;Error&quot;,
+    &quot;message&quot;: &quot;PENDING_FIXTURE_UNAVAILABLE: module 4188 grading 3320 already COMPLETED before rejected AI request; do not classify as application failure&quot;,
+    &quot;responseContext&quot;: &quot;Multiple HTTP calls share this item; use assertion message for the failing call.&quot;,
+    &quot;error&quot;: {}
+  },
+  {
+    &quot;requestName&quot;: &quot;[BE19-REQ-028] Duyệt annotation AI thành ACCEPTED&quot;,
+    &quot;assertion&quot;: &quot;BE19-REQ-028: FIXTURE FAILED — Real AI fixture FAILED: module 4274, grading 3406; provider/backend logs required&quot;,
+    &quot;iteration&quot;: 0,
+    &quot;position&quot;: 88,
+    &quot;httpStatus&quot;: null,
+    &quot;name&quot;: &quot;Error&quot;,
+    &quot;message&quot;: &quot;Real AI fixture FAILED: module 4274, grading 3406; provider/backend logs required&quot;,
+    &quot;responseContext&quot;: &quot;Multiple HTTP calls share this item; use assertion message for the failing call.&quot;,
+    &quot;error&quot;: {}
+  },
+  {
+    &quot;requestName&quot;: &quot;[BE19-REQ-029] Duyệt annotation AI thành REJECTED&quot;,
+    &quot;assertion&quot;: &quot;BE19-REQ-029: FIXTURE FAILED — AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;iteration&quot;: 0,
+    &quot;position&quot;: 89,
+    &quot;httpStatus&quot;: null,
+    &quot;name&quot;: &quot;Error&quot;,
+    &quot;message&quot;: &quot;AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;responseContext&quot;: &quot;Multiple HTTP calls share this item; use assertion message for the failing call.&quot;,
+    &quot;error&quot;: {}
+  },
+  {
+    &quot;requestName&quot;: &quot;[BE19-REQ-031] Thiếu reviewStatus&quot;,
+    &quot;assertion&quot;: &quot;BE19-REQ-031: FIXTURE FAILED — AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;iteration&quot;: 0,
+    &quot;position&quot;: 90,
+    &quot;httpStatus&quot;: null,
+    &quot;name&quot;: &quot;Error&quot;,
+    &quot;message&quot;: &quot;AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;responseContext&quot;: &quot;Multiple HTTP calls share this item; use assertion message for the failing call.&quot;,
+    &quot;error&quot;: {}
+  },
+  {
+    &quot;requestName&quot;: &quot;[BE19-REQ-032] reviewStatus null&quot;,
+    &quot;assertion&quot;: &quot;BE19-REQ-032: FIXTURE FAILED — AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;iteration&quot;: 0,
+    &quot;position&quot;: 91,
+    &quot;httpStatus&quot;: null,
+    &quot;name&quot;: &quot;Error&quot;,
+    &quot;message&quot;: &quot;AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;responseContext&quot;: &quot;Multiple HTTP calls share this item; use assertion message for the failing call.&quot;,
+    &quot;error&quot;: {}
+  },
+  {
+    &quot;requestName&quot;: &quot;[BE19-REQ-033] reviewStatus rỗng&quot;,
+    &quot;assertion&quot;: &quot;BE19-REQ-033: FIXTURE FAILED — AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;iteration&quot;: 0,
+    &quot;position&quot;: 92,
+    &quot;httpStatus&quot;: null,
+    &quot;name&quot;: &quot;Error&quot;,
+    &quot;message&quot;: &quot;AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;responseContext&quot;: &quot;Multiple HTTP calls share this item; use assertion message for the failing call.&quot;,
+    &quot;error&quot;: {}
+  },
+  {
+    &quot;requestName&quot;: &quot;[BE19-REQ-034] reviewStatus chỉ khoảng trắng&quot;,
+    &quot;assertion&quot;: &quot;BE19-REQ-034: FIXTURE FAILED — AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;iteration&quot;: 0,
+    &quot;position&quot;: 93,
+    &quot;httpStatus&quot;: null,
+    &quot;name&quot;: &quot;Error&quot;,
+    &quot;message&quot;: &quot;AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;responseContext&quot;: &quot;Multiple HTTP calls share this item; use assertion message for the failing call.&quot;,
+    &quot;error&quot;: {}
+  },
+  {
+    &quot;requestName&quot;: &quot;[BE19-REQ-035] Không cho đưa về PENDING&quot;,
+    &quot;assertion&quot;: &quot;BE19-REQ-035: FIXTURE FAILED — AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;iteration&quot;: 0,
+    &quot;position&quot;: 94,
+    &quot;httpStatus&quot;: null,
+    &quot;name&quot;: &quot;Error&quot;,
+    &quot;message&quot;: &quot;AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;responseContext&quot;: &quot;Multiple HTTP calls share this item; use assertion message for the failing call.&quot;,
+    &quot;error&quot;: {}
+  },
+  {
+    &quot;requestName&quot;: &quot;[BE19-REQ-036] Enum không hợp lệ&quot;,
+    &quot;assertion&quot;: &quot;BE19-REQ-036: FIXTURE FAILED — AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;iteration&quot;: 0,
+    &quot;position&quot;: 95,
+    &quot;httpStatus&quot;: null,
+    &quot;name&quot;: &quot;Error&quot;,
+    &quot;message&quot;: &quot;AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;responseContext&quot;: &quot;Multiple HTTP calls share this item; use assertion message for the failing call.&quot;,
+    &quot;error&quot;: {}
+  },
+  {
+    &quot;requestName&quot;: &quot;[BE19-REQ-037] reviewStatus sai kiểu object&quot;,
+    &quot;assertion&quot;: &quot;BE19-REQ-037: FIXTURE FAILED — AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;iteration&quot;: 0,
+    &quot;position&quot;: 96,
+    &quot;httpStatus&quot;: null,
+    &quot;name&quot;: &quot;Error&quot;,
+    &quot;message&quot;: &quot;AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;responseContext&quot;: &quot;Multiple HTTP calls share this item; use assertion message for the failing call.&quot;,
+    &quot;error&quot;: {}
+  },
+  {
+    &quot;requestName&quot;: &quot;[BE19-REQ-039] Xóa annotation AI&quot;,
+    &quot;assertion&quot;: &quot;BE19-REQ-039: FIXTURE FAILED — AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;iteration&quot;: 0,
+    &quot;position&quot;: 97,
+    &quot;httpStatus&quot;: null,
+    &quot;name&quot;: &quot;Error&quot;,
+    &quot;message&quot;: &quot;AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;responseContext&quot;: &quot;Multiple HTTP calls share this item; use assertion message for the failing call.&quot;,
+    &quot;error&quot;: {}
+  },
+  {
+    &quot;requestName&quot;: &quot;[BE19-REQ-095] JSON hỏng cú pháp&quot;,
+    &quot;assertion&quot;: &quot;BE19-REQ-095: FIXTURE FAILED — AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;iteration&quot;: 0,
+    &quot;position&quot;: 111,
+    &quot;httpStatus&quot;: null,
+    &quot;name&quot;: &quot;Error&quot;,
+    &quot;message&quot;: &quot;AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;responseContext&quot;: &quot;Multiple HTTP calls share this item; use assertion message for the failing call.&quot;,
+    &quot;error&quot;: {}
+  },
+  {
+    &quot;requestName&quot;: &quot;[BE19-REQ-096] Không có request body&quot;,
+    &quot;assertion&quot;: &quot;BE19-REQ-096: FIXTURE FAILED — AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;iteration&quot;: 0,
+    &quot;position&quot;: 112,
+    &quot;httpStatus&quot;: null,
+    &quot;name&quot;: &quot;Error&quot;,
+    &quot;message&quot;: &quot;AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;responseContext&quot;: &quot;Multiple HTTP calls share this item; use assertion message for the failing call.&quot;,
+    &quot;error&quot;: {}
+  },
+  {
+    &quot;requestName&quot;: &quot;[BE19-REQ-099] AI chưa được duyệt không được ghi điểm cuối&quot;,
+    &quot;assertion&quot;: &quot;BE19-REQ-099: FIXTURE FAILED — AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;iteration&quot;: 0,
+    &quot;position&quot;: 113,
+    &quot;httpStatus&quot;: null,
+    &quot;name&quot;: &quot;Error&quot;,
+    &quot;message&quot;: &quot;AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;responseContext&quot;: &quot;Multiple HTTP calls share this item; use assertion message for the failing call.&quot;,
+    &quot;error&quot;: {}
+  },
+  {
+    &quot;requestName&quot;: &quot;[BE19-REQ-100] Học viên xem điểm của mình sau giáo viên duyệt&quot;,
+    &quot;assertion&quot;: &quot;BE19-REQ-100: FIXTURE FAILED — AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;iteration&quot;: 0,
+    &quot;position&quot;: 114,
+    &quot;httpStatus&quot;: null,
+    &quot;name&quot;: &quot;Error&quot;,
+    &quot;message&quot;: &quot;AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;responseContext&quot;: &quot;Multiple HTTP calls share this item; use assertion message for the failing call.&quot;,
+    &quot;error&quot;: {}
+  },
+  {
+    &quot;requestName&quot;: &quot;[BE19-REQ-101] Đổi duyệt annotation AI ACCEPTED sang REJECTED&quot;,
+    &quot;assertion&quot;: &quot;BE19-REQ-101: FIXTURE FAILED — AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;iteration&quot;: 0,
+    &quot;position&quot;: 115,
+    &quot;httpStatus&quot;: null,
+    &quot;name&quot;: &quot;Error&quot;,
+    &quot;message&quot;: &quot;AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;responseContext&quot;: &quot;Multiple HTTP calls share this item; use assertion message for the failing call.&quot;,
+    &quot;error&quot;: {}
+  },
+  {
+    &quot;requestName&quot;: &quot;[BE19-REQ-102] Đổi duyệt annotation AI REJECTED sang ACCEPTED&quot;,
+    &quot;assertion&quot;: &quot;BE19-REQ-102: FIXTURE FAILED — AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;iteration&quot;: 0,
+    &quot;position&quot;: 116,
+    &quot;httpStatus&quot;: null,
+    &quot;name&quot;: &quot;Error&quot;,
+    &quot;message&quot;: &quot;AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;responseContext&quot;: &quot;Multiple HTTP calls share this item; use assertion message for the failing call.&quot;,
+    &quot;error&quot;: {}
+  },
+  {
+    &quot;requestName&quot;: &quot;[BE19-OBS-008] Enum hoa thường và khoảng trắng&quot;,
+    &quot;assertion&quot;: &quot;BE19-OBS-008: FIXTURE FAILED — AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;iteration&quot;: 0,
+    &quot;position&quot;: 117,
+    &quot;httpStatus&quot;: null,
+    &quot;name&quot;: &quot;Error&quot;,
+    &quot;message&quot;: &quot;AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;responseContext&quot;: &quot;Multiple HTTP calls share this item; use assertion message for the failing call.&quot;,
+    &quot;error&quot;: {}
+  },
+  {
+    &quot;requestName&quot;: &quot;[BE19-REQ-104] Học viên chưa được xem điểm/kết quả grading trước giáo viên duyệt&quot;,
+    &quot;assertion&quot;: &quot;BE19-REQ-104: FIXTURE FAILED — AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;iteration&quot;: 0,
+    &quot;position&quot;: 121,
+    &quot;httpStatus&quot;: null,
+    &quot;name&quot;: &quot;Error&quot;,
+    &quot;message&quot;: &quot;AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;responseContext&quot;: &quot;Multiple HTTP calls share this item; use assertion message for the failing call.&quot;,
+    &quot;error&quot;: {}
+  },
+  {
+    &quot;requestName&quot;: &quot;[BE19-REQ-105] Học viên chưa được xem kết quả chữa bài/annotation trước giáo viên duyệt&quot;,
+    &quot;assertion&quot;: &quot;BE19-REQ-105: FIXTURE FAILED — AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;iteration&quot;: 0,
+    &quot;position&quot;: 122,
+    &quot;httpStatus&quot;: null,
+    &quot;name&quot;: &quot;Error&quot;,
+    &quot;message&quot;: &quot;AI_RESULT_UNAVAILABLE: prior module 4274 grading 3406 became FAILED; AI annotation/result fixture cannot be fabricated&quot;,
+    &quot;responseContext&quot;: &quot;Multiple HTTP calls share this item; use assertion message for the failing call.&quot;,
+    &quot;error&quot;: {}
+  },
+  {
+    &quot;requestName&quot;: &quot;SUITE15 DỌN DỮ LIỆU&quot;,
+    &quot;assertion&quot;: &quot;&quot;,
+    &quot;iteration&quot;: 0,
+    &quot;position&quot;: 123,
+    &quot;httpStatus&quot;: null,
+    &quot;name&quot;: &quot;Error&quot;,
+    &quot;message&quot;: &quot;sandbox: asynchronous script execution timeout&quot;,
+    &quot;responseContext&quot;: &quot;Multiple HTTP calls share this item; use assertion message for the failing call.&quot;,
+    &quot;error&quot;: {}
+  }
+]</pre></body></html>

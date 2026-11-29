@@ -1,0 +1,82 @@
+[
+  {
+    "browser": "chrome",
+    "requestedLang": "en-US",
+    "typed": "9.25",
+    "badInput": false,
+    "message": "",
+    "navigatorLanguage": "en-US",
+    "rangeOverflow": false,
+    "value": "9.25"
+  },
+  {
+    "browser": "chrome",
+    "requestedLang": "en-US",
+    "typed": "9,25",
+    "badInput": false,
+    "message": "Value must be less than or equal to 10.",
+    "navigatorLanguage": "en-US",
+    "rangeOverflow": true,
+    "value": "925"
+  },
+  {
+    "browser": "chrome",
+    "requestedLang": "vi-VN",
+    "typed": "9.25",
+    "badInput": false,
+    "message": "",
+    "navigatorLanguage": "vi-VN",
+    "rangeOverflow": false,
+    "value": "9.25"
+  },
+  {
+    "browser": "chrome",
+    "requestedLang": "vi-VN",
+    "typed": "9,25",
+    "badInput": false,
+    "message": "",
+    "navigatorLanguage": "vi-VN",
+    "rangeOverflow": false,
+    "value": "9.25"
+  },
+  {
+    "browser": "edge",
+    "requestedLang": "en-US",
+    "typed": "9.25",
+    "badInput": false,
+    "message": "",
+    "navigatorLanguage": "en-US",
+    "rangeOverflow": false,
+    "value": "9.25"
+  },
+  {
+    "browser": "edge",
+    "requestedLang": "en-US",
+    "typed": "9,25",
+    "badInput": false,
+    "message": "Value must be less than or equal to 10.",
+    "navigatorLanguage": "en-US",
+    "rangeOverflow": true,
+    "value": "925"
+  },
+  {
+    "browser": "edge",
+    "requestedLang": "vi-VN",
+    "typed": "9.25",
+    "badInput": false,
+    "message": "",
+    "navigatorLanguage": "vi",
+    "rangeOverflow": false,
+    "value": "9.25"
+  },
+  {
+    "browser": "edge",
+    "requestedLang": "vi-VN",
+    "typed": "9,25",
+    "badInput": false,
+    "message": "",
+    "navigatorLanguage": "vi",
+    "rangeOverflow": false,
+    "value": "9.25"
+  }
+]

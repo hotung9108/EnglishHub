@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="multiple choice" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-22T10:41:27.394Z" hostname="TUS" time="0.005">
+  <properties/>
+  <testcase name="readsTheLegacySnakeCaseSelectionKeyWrittenBySeeders()" classname="com.english_hub.core.modules.grading.domain.service.AnswerComparatorTest$MultipleChoice" time="0.002"/>
+  <testcase name="rejectsAnExtraSelectionAlongsideTheCorrectOne()" classname="com.english_hub.core.modules.grading.domain.service.AnswerComparatorTest$MultipleChoice" time="0.0"/>
+  <testcase name="rejectsAnyWrongOption()" classname="com.english_hub.core.modules.grading.domain.service.AnswerComparatorTest$MultipleChoice" time="0.0"/>
+  <testcase name="comparesOptionIdsNumericallyAcrossIntegerAndLongWidths()" classname="com.english_hub.core.modules.grading.domain.service.AnswerComparatorTest$MultipleChoice" time="0.0"/>
+  <testcase name="rejectsASelectionWithNoCorrectOptionDeclared()" classname="com.english_hub.core.modules.grading.domain.service.AnswerComparatorTest$MultipleChoice" time="0.0"/>
+  <testcase name="rejectsAnEmptySelection()" classname="com.english_hub.core.modules.grading.domain.service.AnswerComparatorTest$MultipleChoice" time="0.0"/>
+  <testcase name="acceptsTheSingleCorrectOption()" classname="com.english_hub.core.modules.grading.domain.service.AnswerComparatorTest$MultipleChoice" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

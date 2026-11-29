@@ -1,0 +1,29 @@
+{
+  "id": "LOGOUT_004",
+  "requirement": "UC002",
+  "requirementDecisionIds": [
+    "DEC-LOGOUT-REFRESH"
+  ],
+  "startedAt": "2026-11-22T11:42:16.831Z",
+  "status": "PASSED",
+  "procedureSha256": "44e23666b3d1e408916e07df4845ea43c1307623dda47a6be5f1714243dffcb4",
+  "scope": "Actual server-issued access token expires during an inactive browser interval. Refresh is revoked only after natural expiry. No token is forged, replaced, or manually cleared.",
+  "initialTtlSeconds": 899,
+  "expiresAt": "2026-11-22T11:57:18.000Z",
+  "accountId": 5164,
+  "initialProtectedStatus": 200,
+  "waitingUntil": "2026-11-22T11:57:20.000Z",
+  "lastObservedAt": "2026-11-22T11:57:20.013Z",
+  "storageUnchangedBeforeReturn": true,
+  "expiredProtectedStatus": 401,
+  "expiryObservedAt": "2026-11-22T11:57:20.153Z",
+  "refreshRevocationStatus": 200,
+  "revokedRefreshStatus": 401,
+  "finalUrl": "https://staging.hotung9108.me/login",
+  "finalStorage": {
+    "hasAccess": false,
+    "hasRefresh": false
+  },
+  "cleanupErrors": [],
+  "finishedAt": "2026-11-22T11:57:22.720Z"
+}

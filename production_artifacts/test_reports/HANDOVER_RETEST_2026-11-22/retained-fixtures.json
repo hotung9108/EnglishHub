@@ -1,0 +1,156 @@
+{
+  "resources": [
+    {
+      "type": "class",
+      "name": "SEL179534432051540d49a-Main-436663",
+      "teacherId": 4325,
+      "state": "ARCHIVED",
+      "id": 539,
+      "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed",
+      "source": "batch-3"
+    },
+    {
+      "type": "class",
+      "name": "SEL179534472247644504b-Main-5558d7",
+      "teacherId": 4428,
+      "state": "ARCHIVED",
+      "id": 551,
+      "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed",
+      "source": "batch-5"
+    },
+    {
+      "type": "class",
+      "name": "SEL1795345756502ae8533-Main-302091",
+      "teacherId": 4886,
+      "state": "ARCHIVED",
+      "id": 557,
+      "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed",
+      "source": "batch-6"
+    },
+    {
+      "type": "class",
+      "name": "SEL179534597960243079e-Main-4b58f4",
+      "teacherId": 4894,
+      "state": "ARCHIVED",
+      "id": 559,
+      "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed",
+      "source": "batch-7"
+    },
+    {
+      "type": "class",
+      "name": "SEL1795346400759b942d7-Main-c34f3e",
+      "teacherId": 5122,
+      "state": "ARCHIVED",
+      "id": 566,
+      "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed",
+      "source": "batch-8"
+    },
+    {
+      "type": "class",
+      "name": "SEL179534692735481fae6-Main-bc30fe",
+      "teacherId": 5130,
+      "state": "ARCHIVED",
+      "id": 568,
+      "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed",
+      "source": "batch-9"
+    },
+    {
+      "type": "class",
+      "name": "SEL1795347242163403083-Main-4363f3",
+      "teacherId": 5139,
+      "state": "ARCHIVED",
+      "id": 570,
+      "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed",
+      "source": "batch-10"
+    },
+    {
+      "type": "class",
+      "name": "SEL1795347426770620735-Main-34424e",
+      "teacherId": 5147,
+      "state": "ARCHIVED",
+      "id": 572,
+      "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed",
+      "source": "batch-11"
+    },
+    {
+      "type": "class",
+      "name": "SEL1795347622417c9fa6d-Main-2acafc",
+      "teacherId": 5155,
+      "state": "ARCHIVED",
+      "id": 574,
+      "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed",
+      "source": "batch-12"
+    },
+    {
+      "type": "class",
+      "name": "SEL17953479713761627ab-Main-ad4718",
+      "teacherId": 5193,
+      "state": "ARCHIVED",
+      "id": 578,
+      "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed",
+      "source": "batch-14"
+    },
+    {
+      "type": "class",
+      "name": "SEL17953483456885e0706-Main-2eceb8",
+      "teacherId": 5201,
+      "state": "ARCHIVED",
+      "id": 580,
+      "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed",
+      "source": "batch-15"
+    },
+    {
+      "type": "class",
+      "name": "SEL17953441261715a1bfe-Main-198e04",
+      "teacherId": 4283,
+      "state": "ARCHIVED",
+      "id": 531,
+      "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed",
+      "source": "focused-api"
+    },
+    {
+      "type": "class",
+      "name": "SEL17953442252150af008-Main-b9f516",
+      "teacherId": 4307,
+      "state": "ARCHIVED",
+      "id": 535,
+      "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed",
+      "source": "extended"
+    },
+    {
+      "type": "class",
+      "name": "SEL17953442252150af008-ScoreRounding-916b60",
+      "teacherId": 4307,
+      "state": "ARCHIVED",
+      "id": 537,
+      "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed",
+      "source": "extended"
+    },
+    {
+      "type": "class",
+      "name": "SEL1795345985349697688-Main-a74339",
+      "teacherId": 4901,
+      "state": "ARCHIVED",
+      "id": 561,
+      "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed",
+      "source": "pm-checklist"
+    },
+    {
+      "type": "class",
+      "name": "SEL1795348531150eef916-Main-52bc8c",
+      "teacherId": 5212,
+      "state": "ARCHIVED",
+      "id": 582,
+      "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed",
+      "source": "stability-retest"
+    },
+    {
+      "type": "class",
+      "id": 530,
+      "state": "ARCHIVED",
+      "source": "lighthouse"
+    }
+  ],
+  "errors": [],
+  "note": "Archived fixtures still exist. API deletion states do not certify physical database/object-storage purging. No direct database purge was performed."
+}

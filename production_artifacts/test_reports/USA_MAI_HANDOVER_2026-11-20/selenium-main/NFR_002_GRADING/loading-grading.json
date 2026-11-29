@@ -1,0 +1,24 @@
+[
+  {
+    "at": "2026-11-20T15:21:23.210Z",
+    "buttons": [
+      {
+        "disabled": true,
+        "spinner": false,
+        "text": "Đang xác thực..."
+      }
+    ],
+    "route": "/login"
+  },
+  {
+    "at": "2026-11-20T15:21:32.787Z",
+    "buttons": [
+      {
+        "disabled": true,
+        "spinner": false,
+        "text": "Đang lưu..."
+      }
+    ],
+    "route": "/teacher/assignments/1252/submissions/2971"
+  }
+]

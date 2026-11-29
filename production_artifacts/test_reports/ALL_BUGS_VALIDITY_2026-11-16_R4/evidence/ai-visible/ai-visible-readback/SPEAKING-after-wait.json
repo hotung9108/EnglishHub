@@ -1,0 +1,1159 @@
+{
+  "controls": [
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Quay lại danh sách bài nộp",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Trước",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Tiếp",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Tải bản ghi âm",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Chấm bài bằng AI",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Thêm chú thích",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Hướng dẫn nhận xét",
+      "title": "Xem cấu trúc nhận xét gợi ý"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Chèn mẫu",
+      "title": "Chèn mẫu cấu trúc nhận xét chuẩn"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Soạn thảo",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Xem trước (MD)",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Quay lại",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Lưu bản nháp nhận xét",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Lưu & Gửi điểm cho học sinh",
+      "title": ""
+    }
+  ],
+  "fields": [
+    {
+      "disabled": false,
+      "placeholder": "0.0",
+      "readOnly": false,
+      "required": false,
+      "tag": "INPUT",
+      "type": "number",
+      "valid": true,
+      "validationMessage": "",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "Nhập nhận xét chi tiết, lời khuyên và hướng khắc phục cho bài viết...",
+      "readOnly": false,
+      "required": false,
+      "tag": "TEXTAREA",
+      "type": "textarea",
+      "valid": true,
+      "validationMessage": "",
+      "value": ""
+    }
+  ],
+  "network": [
+    {
+      "at": "2026-11-16T13:27:25.972Z",
+      "durationMs": 580,
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "query": "",
+      "response": {
+        "accessToken": "[REDACTED]",
+        "message": "Đăng nhập thành công.",
+        "refreshToken": "[REDACTED]",
+        "user": {
+          "email": "sel17948355829064eb349-teacher-44d1322a22@example.invalid",
+          "fullName": "Selenium teacher eedbdccacc",
+          "id": 1431,
+          "role": "TEACHER"
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:26.071Z",
+      "durationMs": 99,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel17948355829064eb349-teacher-44d1322a22@example.invalid",
+        "fullName": "Selenium teacher eedbdccacc",
+        "id": 1431,
+        "role": "TEACHER",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:26.331Z",
+      "durationMs": 168,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "id": 160,
+            "name": "SEL17948355829064eb349-Main-b55f09",
+            "status": "ACTIVE",
+            "teacherId": 1431
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:26.555Z",
+      "durationMs": 224,
+      "method": "GET",
+      "path": "/api/v1/classes/160/assignments",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-11-23T13:27:20.635Z",
+            "id": 497,
+            "skills": [
+              "SPEAKING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL17948355829064eb349-SPEAKING-2971559e9d"
+          },
+          {
+            "closeAt": "2026-11-23T13:26:33.284Z",
+            "id": 496,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL17948355829064eb349-WRITING-31f912a334"
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 2
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:26.585Z",
+      "durationMs": 255,
+      "method": "GET",
+      "path": "/api/v1/classes/160/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student ghfgaadccc",
+            "memberId": 517,
+            "studentCode": null,
+            "studentId": 1432
+          },
+          {
+            "fullName": "Selenium other eeeacfccdf",
+            "memberId": 518,
+            "studentCode": null,
+            "studentId": 1434
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:26.708Z",
+      "durationMs": 376,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?classId=160&page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "assignmentId": 497,
+            "attemptNumber": 1,
+            "id": 343,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": null,
+                  "maxScoreSnapshot": 10,
+                  "status": "PENDING"
+                },
+                "id": 376,
+                "moduleId": 526,
+                "skill": "SPEAKING",
+                "status": "SUBMITTED",
+                "taskType": "RECORDING"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 1432,
+            "submittedAt": "2026-11-16T13:27:25.682647Z"
+          },
+          {
+            "assignmentId": 496,
+            "attemptNumber": 1,
+            "id": 342,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": null,
+                  "maxScoreSnapshot": 10,
+                  "status": "AI_GRADED"
+                },
+                "id": 375,
+                "moduleId": 525,
+                "skill": "WRITING",
+                "status": "SUBMITTED",
+                "taskType": "ESSAY"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 1432,
+            "submittedAt": "2026-11-16T13:26:39.842958Z"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 2
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:27.321Z",
+      "durationMs": 182,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "id": 160,
+            "name": "SEL17948355829064eb349-Main-b55f09",
+            "status": "ACTIVE",
+            "teacherId": 1431
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:27.578Z",
+      "durationMs": 254,
+      "method": "GET",
+      "path": "/api/v1/classes/160/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student ghfgaadccc",
+            "memberId": 517,
+            "studentCode": null,
+            "studentId": 1432
+          },
+          {
+            "fullName": "Selenium other eeeacfccdf",
+            "memberId": 518,
+            "studentCode": null,
+            "studentId": 1434
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:27.579Z",
+      "durationMs": 255,
+      "method": "GET",
+      "path": "/api/v1/classes/160/assignments",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-11-23T13:27:20.635Z",
+            "id": 497,
+            "skills": [
+              "SPEAKING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL17948355829064eb349-SPEAKING-2971559e9d"
+          },
+          {
+            "closeAt": "2026-11-23T13:26:33.284Z",
+            "id": 496,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL17948355829064eb349-WRITING-31f912a334"
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 2
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:27.931Z",
+      "durationMs": 353,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?assignmentId=496&page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "assignmentId": 496,
+            "attemptNumber": 1,
+            "id": 342,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": null,
+                  "maxScoreSnapshot": 10,
+                  "status": "AI_GRADED"
+                },
+                "id": 375,
+                "moduleId": 525,
+                "skill": "WRITING",
+                "status": "SUBMITTED",
+                "taskType": "ESSAY"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 1432,
+            "submittedAt": "2026-11-16T13:26:39.842958Z"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:27.971Z",
+      "durationMs": 392,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?assignmentId=497&page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "assignmentId": 497,
+            "attemptNumber": 1,
+            "id": 343,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": null,
+                  "maxScoreSnapshot": 10,
+                  "status": "PENDING"
+                },
+                "id": 376,
+                "moduleId": 526,
+                "skill": "SPEAKING",
+                "status": "SUBMITTED",
+                "taskType": "RECORDING"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 1432,
+            "submittedAt": "2026-11-16T13:27:25.682647Z"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:28.809Z",
+      "durationMs": 210,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "id": 160,
+            "name": "SEL17948355829064eb349-Main-b55f09",
+            "status": "ACTIVE",
+            "teacherId": 1431
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:28.970Z",
+      "durationMs": 371,
+      "method": "GET",
+      "path": "/api/v1/assignments/497/modules",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "id": 526,
+            "maxScore": 10,
+            "orderIndex": 1,
+            "skill": "SPEAKING"
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:28.975Z",
+      "durationMs": 375,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?assignmentId=497&page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "assignmentId": 497,
+            "attemptNumber": 1,
+            "id": 343,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": null,
+                  "maxScoreSnapshot": 10,
+                  "status": "PENDING"
+                },
+                "id": 376,
+                "moduleId": 526,
+                "skill": "SPEAKING",
+                "status": "SUBMITTED",
+                "taskType": "RECORDING"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 1432,
+            "submittedAt": "2026-11-16T13:27:25.682647Z"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:29.229Z",
+      "durationMs": 630,
+      "method": "GET",
+      "path": "/api/v1/assignments/497",
+      "query": "",
+      "response": {
+        "id": 497,
+        "maxSubmissions": 2,
+        "modules": [
+          {
+            "id": 526,
+            "skill": "SPEAKING"
+          }
+        ],
+        "status": "PUBLISHED",
+        "title": "SEL17948355829064eb349-SPEAKING-2971559e9d"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:29.405Z",
+      "durationMs": 176,
+      "method": "GET",
+      "path": "/api/v1/classes/160/assignments",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-11-23T13:27:20.635Z",
+            "id": 497,
+            "skills": [
+              "SPEAKING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL17948355829064eb349-SPEAKING-2971559e9d"
+          },
+          {
+            "closeAt": "2026-11-23T13:26:33.284Z",
+            "id": 496,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL17948355829064eb349-WRITING-31f912a334"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 2
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:29.581Z",
+      "durationMs": 352,
+      "method": "GET",
+      "path": "/api/v1/modules/526",
+      "query": "",
+      "response": {
+        "aiInstruction": null,
+        "id": 526,
+        "instructions": "SRS SPEAKING: describe daily practice in English.",
+        "maxScore": 10,
+        "orderIndex": 1,
+        "skill": "SPEAKING",
+        "sourceAudioDownloadUrl": "[REDACTED]",
+        "sourceAudioDurationSeconds": null,
+        "sourceAudioMimeType": null,
+        "sourceAudioStorageKey": null,
+        "sourceAudioUploadStatus": null,
+        "taskType": "RECORDING"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:29.988Z",
+      "durationMs": 407,
+      "method": "GET",
+      "path": "/api/v1/classes/160/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student ghfgaadccc",
+            "memberId": 517,
+            "studentCode": null,
+            "studentId": 1432
+          },
+          {
+            "fullName": "Selenium other eeeacfccdf",
+            "memberId": 518,
+            "studentCode": null,
+            "studentId": 1434
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:30.449Z",
+      "durationMs": 162,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "id": 160,
+            "name": "SEL17948355829064eb349-Main-b55f09",
+            "status": "ACTIVE",
+            "teacherId": 1431
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:30.501Z",
+      "durationMs": 214,
+      "method": "GET",
+      "path": "/api/v1/assignments/497",
+      "query": "",
+      "response": {
+        "id": 497,
+        "maxSubmissions": 2,
+        "modules": [
+          {
+            "id": 526,
+            "skill": "SPEAKING"
+          }
+        ],
+        "status": "PUBLISHED",
+        "title": "SEL17948355829064eb349-SPEAKING-2971559e9d"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:31.003Z",
+      "durationMs": 716,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?assignmentId=497&page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "assignmentId": 497,
+            "attemptNumber": 1,
+            "id": 343,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": null,
+                  "maxScoreSnapshot": 10,
+                  "status": "PENDING"
+                },
+                "id": 376,
+                "moduleId": 526,
+                "skill": "SPEAKING",
+                "status": "SUBMITTED",
+                "taskType": "RECORDING"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 1432,
+            "submittedAt": "2026-11-16T13:27:25.682647Z"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:31.187Z",
+      "durationMs": 184,
+      "method": "GET",
+      "path": "/api/v1/classes/160/assignments",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-11-23T13:27:20.635Z",
+            "id": 497,
+            "skills": [
+              "SPEAKING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL17948355829064eb349-SPEAKING-2971559e9d"
+          },
+          {
+            "closeAt": "2026-11-23T13:26:33.284Z",
+            "id": 496,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL17948355829064eb349-WRITING-31f912a334"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 2
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:31.460Z",
+      "durationMs": 273,
+      "method": "GET",
+      "path": "/api/v1/classes/160/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student ghfgaadccc",
+            "memberId": 517,
+            "studentCode": null,
+            "studentId": 1432
+          },
+          {
+            "fullName": "Selenium other eeeacfccdf",
+            "memberId": 518,
+            "studentCode": null,
+            "studentId": 1434
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:32.249Z",
+      "durationMs": 213,
+      "method": "GET",
+      "path": "/api/v1/assignments/497",
+      "query": "",
+      "response": {
+        "id": 497,
+        "maxSubmissions": 2,
+        "modules": [
+          {
+            "id": 526,
+            "skill": "SPEAKING"
+          }
+        ],
+        "status": "PUBLISHED",
+        "title": "SEL17948355829064eb349-SPEAKING-2971559e9d"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:32.486Z",
+      "durationMs": 450,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?assignmentId=497&page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "assignmentId": 497,
+            "attemptNumber": 1,
+            "id": 343,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": null,
+                  "maxScoreSnapshot": 10,
+                  "status": "PENDING"
+                },
+                "id": 376,
+                "moduleId": 526,
+                "skill": "SPEAKING",
+                "status": "SUBMITTED",
+                "taskType": "RECORDING"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 1432,
+            "submittedAt": "2026-11-16T13:27:25.682647Z"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:32.950Z",
+      "durationMs": 464,
+      "method": "GET",
+      "path": "/api/v1/submissions/343",
+      "query": "",
+      "response": {
+        "assignmentId": 497,
+        "attemptNumber": 1,
+        "createdAt": "2026-11-16T13:27:23.454451Z",
+        "id": 343,
+        "modules": [
+          {
+            "grading": {
+              "aiFeedback": null,
+              "finalFeedback": null,
+              "finalScore": null,
+              "id": 376,
+              "maxScoreSnapshot": 10,
+              "method": "TEACHER_MANUAL",
+              "status": "PENDING"
+            },
+            "id": 376,
+            "moduleId": 526,
+            "skill": "SPEAKING",
+            "status": "SUBMITTED",
+            "taskType": "RECORDING"
+          }
+        ],
+        "status": "SUBMITTED",
+        "studentId": 1432,
+        "submittedAt": "2026-11-16T13:27:25.682647Z"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:33.526Z",
+      "durationMs": 576,
+      "method": "GET",
+      "path": "/api/v1/submission-modules/376",
+      "query": "",
+      "response": {
+        "answers": [
+          {
+            "audioDownloadUrl": "[REDACTED]",
+            "audioMimeType": "audio/wav",
+            "audioStorageKey": "submissions/343/module-376/audio.wav",
+            "audioUploadStatus": "READY",
+            "content": null,
+            "docDownloadUrl": "[REDACTED]",
+            "docMimeType": null,
+            "docStorageKey": null,
+            "docUploadStatus": null,
+            "id": 318,
+            "questionId": null
+          }
+        ],
+        "grading": {
+          "aiFeedback": null,
+          "finalFeedback": null,
+          "finalScore": null,
+          "id": 376,
+          "maxScoreSnapshot": 10,
+          "method": "TEACHER_MANUAL",
+          "status": "PENDING"
+        },
+        "id": 376,
+        "moduleId": 526,
+        "questions": [],
+        "skill": "SPEAKING",
+        "status": "SUBMITTED",
+        "taskType": "RECORDING"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:33.959Z",
+      "durationMs": 434,
+      "method": "GET",
+      "path": "/api/v1/modules/526",
+      "query": "",
+      "response": {
+        "aiInstruction": null,
+        "id": 526,
+        "instructions": "SRS SPEAKING: describe daily practice in English.",
+        "maxScore": 10,
+        "orderIndex": 1,
+        "skill": "SPEAKING",
+        "sourceAudioDownloadUrl": "[REDACTED]",
+        "sourceAudioDurationSeconds": null,
+        "sourceAudioMimeType": null,
+        "sourceAudioStorageKey": null,
+        "sourceAudioUploadStatus": null,
+        "taskType": "RECORDING"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:33.980Z",
+      "durationMs": 455,
+      "method": "GET",
+      "path": "/api/v1/submission-modules/376/grading",
+      "query": "",
+      "response": {
+        "finalScore": null,
+        "id": 376,
+        "method": "TEACHER_MANUAL",
+        "status": "PENDING"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:34.507Z",
+      "durationMs": 527,
+      "method": "GET",
+      "path": "/api/v1/gradings/376",
+      "query": "",
+      "response": {
+        "aiFeedback": null,
+        "aiInstructionSnapshot": null,
+        "aiTranscript": null,
+        "finalFeedback": null,
+        "finalScore": null,
+        "gradedAt": null,
+        "id": 376,
+        "maxScoreSnapshot": 10,
+        "method": "TEACHER_MANUAL",
+        "reviewedAt": null,
+        "reviewedBy": null,
+        "status": "PENDING",
+        "submissionModuleId": 376
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:35.123Z",
+      "durationMs": 616,
+      "method": "GET",
+      "path": "/api/v1/submission-modules/376/grading/ai-suggestion",
+      "query": "",
+      "response": {
+        "aiFeedback": null,
+        "annotations": [],
+        "canTriggerAi": true,
+        "criteriaScores": null,
+        "fallbackManualGradingAvailable": true,
+        "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6.",
+        "gradingId": 376,
+        "maxScore": 10,
+        "metrics": null,
+        "modelUsed": null,
+        "providerUsed": null,
+        "skill": "SPEAKING",
+        "status": "PENDING",
+        "submissionModuleId": 376,
+        "suggestedScore": null,
+        "transcript": null
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:35.615Z",
+      "durationMs": 492,
+      "method": "GET",
+      "path": "/api/v1/answers/318/annotations",
+      "query": "",
+      "response": {
+        "data": []
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:36.450Z",
+      "durationMs": 653,
+      "method": "POST",
+      "path": "/api/v1/submission-modules/376/grading/ai-analyze",
+      "query": "",
+      "response": {
+        "message": "Đã gửi yêu cầu phân tích, vui lòng chờ."
+      },
+      "status": 202
+    },
+    {
+      "at": "2026-11-16T13:27:40.474Z",
+      "durationMs": 510,
+      "method": "GET",
+      "path": "/api/v1/submission-modules/376",
+      "query": "",
+      "response": {
+        "answers": [
+          {
+            "audioDownloadUrl": "[REDACTED]",
+            "audioMimeType": "audio/wav",
+            "audioStorageKey": "submissions/343/module-376/audio.wav",
+            "audioUploadStatus": "READY",
+            "content": null,
+            "docDownloadUrl": "[REDACTED]",
+            "docMimeType": null,
+            "docStorageKey": null,
+            "docUploadStatus": null,
+            "id": 318,
+            "questionId": null
+          }
+        ],
+        "grading": {
+          "aiFeedback": null,
+          "finalFeedback": null,
+          "finalScore": null,
+          "id": 376,
+          "maxScoreSnapshot": 10,
+          "method": "TEACHER_MANUAL",
+          "status": "PENDING"
+        },
+        "id": 376,
+        "moduleId": 526,
+        "questions": [],
+        "skill": "SPEAKING",
+        "status": "SUBMITTED",
+        "taskType": "RECORDING"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:40.770Z",
+      "durationMs": 296,
+      "method": "GET",
+      "path": "/api/v1/modules/526",
+      "query": "",
+      "response": {
+        "aiInstruction": null,
+        "id": 526,
+        "instructions": "SRS SPEAKING: describe daily practice in English.",
+        "maxScore": 10,
+        "orderIndex": 1,
+        "skill": "SPEAKING",
+        "sourceAudioDownloadUrl": "[REDACTED]",
+        "sourceAudioDurationSeconds": null,
+        "sourceAudioMimeType": null,
+        "sourceAudioStorageKey": null,
+        "sourceAudioUploadStatus": null,
+        "taskType": "RECORDING"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:40.921Z",
+      "durationMs": 447,
+      "method": "GET",
+      "path": "/api/v1/submission-modules/376/grading",
+      "query": "",
+      "response": {
+        "finalScore": null,
+        "id": 376,
+        "method": "TEACHER_MANUAL",
+        "status": "PENDING"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:41.317Z",
+      "durationMs": 397,
+      "method": "GET",
+      "path": "/api/v1/gradings/376",
+      "query": "",
+      "response": {
+        "aiFeedback": null,
+        "aiInstructionSnapshot": null,
+        "aiTranscript": null,
+        "finalFeedback": null,
+        "finalScore": null,
+        "gradedAt": null,
+        "id": 376,
+        "maxScoreSnapshot": 10,
+        "method": "TEACHER_MANUAL",
+        "reviewedAt": null,
+        "reviewedBy": null,
+        "status": "PENDING",
+        "submissionModuleId": 376
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:41.844Z",
+      "durationMs": 527,
+      "method": "GET",
+      "path": "/api/v1/submission-modules/376/grading/ai-suggestion",
+      "query": "",
+      "response": {
+        "aiFeedback": null,
+        "annotations": [],
+        "canTriggerAi": true,
+        "criteriaScores": null,
+        "fallbackManualGradingAvailable": true,
+        "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6.",
+        "gradingId": 376,
+        "maxScore": 10,
+        "metrics": null,
+        "modelUsed": null,
+        "providerUsed": null,
+        "skill": "SPEAKING",
+        "status": "PENDING",
+        "submissionModuleId": 376,
+        "suggestedScore": null,
+        "transcript": null
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:27:42.232Z",
+      "durationMs": 389,
+      "method": "GET",
+      "path": "/api/v1/answers/318/annotations",
+      "query": "",
+      "response": {
+        "data": []
+      },
+      "status": 200
+    }
+  ],
+  "text": "EnglishHub\nGiáo viên\nTỔNG QUAN\nTổng quan\nGIẢNG DẠY\nLớp học của tôi\nQuản lý bài tập\nKẾT QUẢ & TIẾN ĐỘ\nTiến độ học tập lớp\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSE\nSelenium teacher eedbdccacc\nGiáo viên\nQuay lại danh sách bài nộp\nTrước\n1 / 1\nTiếp\nSEL17948355829064eb349-SPEAKING-2971559e9d\nSelenium student ghfgaadccc\nĐã nộp bài (On-time)\nHV-1432\nThời gian nộp bài:\n20:27:25 16/11/2026\nBài nói của học viên\nSEL17948355829064EB349-SPEAKING-2971559E9D\nĐề bài / Hướng dẫn:\n\nSRS SPEAKING: describe daily practice in English.\n\nTải bản ghi âm\nChấm bài bằng AI\nBản ghi lời nói của học viên (AI Transcript):\nChưa có bản ghi âm tự động (Bấm \"Chấm bài bằng AI\" để trích xuất transcript lời nói của học viên).\nNhận xét từ AI\nChưa có nhận xét từ AI. Hãy bấm nút \"Chấm bài bằng AI\" để hệ thống phân tích và đề xuất nhận xét.\nGợi ý sửa lỗi theo đoạn\n0\nThêm chú thích\nChưa có gợi ý sửa lỗi từ AI\n\nAI chưa phát hiện lỗi cần chú thích hoặc bài làm chưa được phân tích bằng AI.\n\nĐánh giá của giáo viên\nĐiểm chấm chính thức\n/ 10\nFeedback / Nhận xét của Giáo viên\nHướng dẫn nhận xét\nChèn mẫu\nSoạn thảo\nXem trước (MD)\nQuay lại\nLưu bản nháp nhận xét\nLưu & Gửi điểm cho học sinh",
+  "url": "https://staging.hotung9108.me/teacher/assignments/497/submissions/1432"
+}

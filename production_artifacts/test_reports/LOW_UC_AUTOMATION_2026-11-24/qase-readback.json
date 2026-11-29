@@ -1,0 +1,202 @@
+{
+  "verifiedAt": "2026-11-24T09:20:14.750Z",
+  "verified": 28,
+  "cases": [
+    {
+      "id": "UC014_AUTO_CANCEL_STILL_SUBMIT",
+      "qaseCaseId": 5476,
+      "suiteId": 288,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC014_AUTO_CLOSED_RELOAD",
+      "qaseCaseId": 5477,
+      "suiteId": 288,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC015_AUTO_EXACT_DEADLINE",
+      "qaseCaseId": 5478,
+      "suiteId": 289,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC015_AUTO_REFRESH_NO_ATTEMPT",
+      "qaseCaseId": 5479,
+      "suiteId": 289,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC015_AUTO_FOREIGN_OVERVIEW",
+      "qaseCaseId": 5480,
+      "suiteId": 289,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC017_AUTO_PERMISSION_RECOVERY",
+      "qaseCaseId": 5481,
+      "suiteId": 291,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC017_AUTO_SAVED_PLAYBACK_RELOAD",
+      "qaseCaseId": 5482,
+      "suiteId": 291,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC018_AUTO_DISTINCT_ANSWERS",
+      "qaseCaseId": 5483,
+      "suiteId": 292,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC018_AUTO_EDIT_BEFORE_SUBMIT",
+      "qaseCaseId": 5484,
+      "suiteId": 292,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC018_AUTO_NAVIGATION_RETAINS",
+      "qaseCaseId": 5485,
+      "suiteId": 292,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC019_AUTO_DISTINCT_GAPS",
+      "qaseCaseId": 5486,
+      "suiteId": 293,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC026_AUTO_FULL_TRANSCRIPT",
+      "qaseCaseId": 5487,
+      "suiteId": 300,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC026_AUTO_SUGGESTION_NOT_OFFICIAL",
+      "qaseCaseId": 5488,
+      "suiteId": 300,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC026_AUTO_TEACHER_OVERRIDES_AI",
+      "qaseCaseId": 5489,
+      "suiteId": 300,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC027_AUTO_UNEQUAL_QUESTION_WEIGHTS",
+      "qaseCaseId": 5490,
+      "suiteId": 301,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC029_AUTO_ZERO_VS_PENDING",
+      "qaseCaseId": 5491,
+      "suiteId": 303,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC029_AUTO_DISTINCT_SKILL_SCORES",
+      "qaseCaseId": 5492,
+      "suiteId": 303,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC030_AUTO_ADJUST_TO_ZERO",
+      "qaseCaseId": 5493,
+      "suiteId": 304,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC030_AUTO_MULTIPLE_AUDIT_ENTRIES",
+      "qaseCaseId": 5494,
+      "suiteId": 304,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC031_AUTO_OFFICIAL_ZERO",
+      "qaseCaseId": 5495,
+      "suiteId": 305,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC031_AUTO_DISTINCT_SKILL_AVERAGES",
+      "qaseCaseId": 5496,
+      "suiteId": 305,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC031_AUTO_FOREIGN_REPORT_DENIED",
+      "qaseCaseId": 5497,
+      "suiteId": 305,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC032_AUTO_WRONG_ANSWER_COMPARISON",
+      "qaseCaseId": 5498,
+      "suiteId": 306,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC032_AUTO_ATTEMPT_SPECIFIC_FEEDBACK",
+      "qaseCaseId": 5499,
+      "suiteId": 306,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC032_AUTO_WRITING_UNICODE_FEEDBACK",
+      "qaseCaseId": 5500,
+      "suiteId": 306,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC033_AUTO_STUDENT_ISOLATION",
+      "qaseCaseId": 5501,
+      "suiteId": 307,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC033_AUTO_UNICODE_RELOAD",
+      "qaseCaseId": 5502,
+      "suiteId": 307,
+      "automation": 2,
+      "verified": true
+    },
+    {
+      "id": "UC033_AUTO_FOREIGN_TEACHER_WRITE",
+      "qaseCaseId": 5503,
+      "suiteId": 307,
+      "automation": 2,
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "suite": 8,
+  "date": "2026-10-10",
+  "kind": "RECOVERED_REGRESSION_ORIGINAL",
+  "caseCountsAsReported": {
+    "total": 34,
+    "Passed": 13,
+    "Failed": 4,
+    "Blocked": 17,
+    "Skipped": 0
+  },
+  "httpRequests": 82,
+  "runner": "COMPLETED_WITH_FAILURES",
+  "verifiedApplicationBuild": null,
+  "trello": "https://trello.com/c/vAkapymL",
+  "sourceAttachment": "https://trello.com/1/cards/6ab4bdd95a8ade9c1c0695ae/attachments/6aca615200aab17132dfb07c/download/report-audited.html",
+  "sourceSha256": "a6f4aabc076e20d6eac3bc8ff656344421b48d9e922fa3853b3997e719168f41",
+  "cases": [
+    {
+      "suite": "8",
+      "qaseId": "EAM-278",
+      "title": "Login thành công với tài khoản hợp lệ",
+      "status": "BLOCKED",
+      "evidence": "Qase expects hex refresh token; backend UUID contract needs review; [Qase:278] CONTRACT REVIEW: Qase hex, backend UUID"
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-279",
+      "title": "Đăng nhập thất bại do sai mật khẩu",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-280",
+      "title": "Đăng nhập với email không tồn tại",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-281",
+      "title": "[Bảo mật] Chênh lệch 401 (sai mật khẩu) và 404 (email không tồn tại) có thể lộ thông tin tài khoản",
+      "status": "BLOCKED",
+      "evidence": "PM/Security enumeration policy pending; [Qase:281] BLOCKED: PM/Security enumeration policy pending"
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-282",
+      "title": "Đăng nhập khi bỏ trống email/password",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-283",
+      "title": "Đăng nhập với tài khoản đang bị khóa (LOCKED)",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-284",
+      "title": "Đăng nhập với body JSON bị lỗi cú pháp (malformed JSON)",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-285",
+      "title": "Đăng nhập thiếu header Content-Type: application/json",
+      "status": "FAILED",
+      "evidence": "expected 500 to be one of [ 415 ]; HTTP 415"
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-286",
+      "title": "Đăng nhập với input có ký tự đặc biệt / SQL injection payload",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-287",
+      "title": "Đăng nhập với email có khoảng trắng đầu/cuối hoặc khác hoa-thường",
+      "status": "BLOCKED",
+      "evidence": "Email trim/case policy pending; [Qase:287] BLOCKED: Email trim/case policy pending"
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-288",
+      "title": "Response đăng nhập không chứa dữ liệu nhạy cảm",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-289",
+      "title": "Refresh token hợp lệ trả về access token mới",
+      "status": "FAILED",
+      "evidence": "expected 500 to be one of [ 200 ]; Refresh succeeds"
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-290",
+      "title": "Refresh bằng refresh token đã bị thu hồi (revoked)",
+      "status": "BLOCKED",
+      "evidence": "KNOWN BUG: BUG-AUTH-STAGING-SEED-LOGOUT-500; logout excluded from QA-19 regression scope; BLOCKED: BUG-AUTH-STAGING-SEED-LOGOUT-500 — logout outside regression scope"
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-291",
+      "title": "Refresh bằng refresh token đã hết hạn",
+      "status": "BLOCKED",
+      "evidence": "Provide genuine staging-issued expiredRefreshToken already expired; never edit JWT exp/signature; [Qase:291] BLOCKED: Provide genuine staging-issued expiredRefreshToken already expired; never edit JWT exp/signature"
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-292",
+      "title": "Refresh bằng chuỗi token không hợp lệ / rác",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-293",
+      "title": "Dùng access token (nhầm loại) gọi API refresh",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-294",
+      "title": "[Theo spec] Refresh token có thể tái sử dụng nhiều lần khi còn hạn (không có rotation)",
+      "status": "FAILED",
+      "evidence": "expected 500 to be one of [ 200 ]; Refresh succeeds"
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-295",
+      "title": "Access token mới từ refresh có claims/hạn hợp lệ",
+      "status": "FAILED",
+      "evidence": "expected 500 to be one of [ 200 ]; Exact JWT TTL configuration pending; Refresh succeeds"
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-296",
+      "title": "Đăng xuất thành công khi đã đăng nhập",
+      "status": "BLOCKED",
+      "evidence": "KNOWN BUG: BUG-AUTH-STAGING-SEED-LOGOUT-500; logout excluded from QA-19 regression scope; BLOCKED: BUG-AUTH-STAGING-SEED-LOGOUT-500 — logout outside regression scope"
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-297",
+      "title": "Đăng xuất khi không có access token",
+      "status": "BLOCKED",
+      "evidence": "KNOWN BUG: BUG-AUTH-STAGING-SEED-LOGOUT-500; logout excluded from QA-19 regression scope; BLOCKED: BUG-AUTH-STAGING-SEED-LOGOUT-500 — logout outside regression scope"
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-299",
+      "title": "Đăng xuất với access token đã hết hạn",
+      "status": "BLOCKED",
+      "evidence": "KNOWN BUG: BUG-AUTH-STAGING-SEED-LOGOUT-500; logout excluded from QA-19 regression scope; BLOCKED: BUG-AUTH-STAGING-SEED-LOGOUT-500 — logout outside regression scope"
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-300",
+      "title": "Gọi logout 2 lần liên tiếp với cùng access token",
+      "status": "BLOCKED",
+      "evidence": "KNOWN BUG: BUG-AUTH-STAGING-SEED-LOGOUT-500; logout excluded from QA-19 regression scope; BLOCKED: BUG-AUTH-STAGING-SEED-LOGOUT-500 — logout outside regression scope"
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-301",
+      "title": "Đăng xuất trên 1 thiết bị không ảnh hưởng phiên đăng nhập trên thiết bị khác",
+      "status": "BLOCKED",
+      "evidence": "KNOWN BUG: BUG-AUTH-STAGING-SEED-LOGOUT-500; logout excluded from QA-19 regression scope; BLOCKED: BUG-AUTH-STAGING-SEED-LOGOUT-500 — logout outside regression scope"
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-302",
+      "title": "Access token bị chỉnh sửa (tampered) bị từ chối ở tầng entry point",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-303",
+      "title": "Access token hết hạn bị từ chối",
+      "status": "BLOCKED",
+      "evidence": "Provide genuine staging-issued expiredAccessToken already expired; never edit JWT exp/signature; [Qase:303] BLOCKED: Provide genuine staging-issued expiredAccessToken already expired; never edit JWT exp/signature"
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-306",
+      "title": "Access token với alg=none hoặc thuật toán khác HS256 bị từ chối",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-307",
+      "title": "Truy cập Swagger UI không cần đăng nhập",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-308",
+      "title": "GET /v3/api-docs công khai và khai báo đúng security scheme",
+      "status": "PASSED",
+      "evidence": ""
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-309",
+      "title": "Authorize bằng access token trên Swagger UI và gọi thử API bảo vệ",
+      "status": "BLOCKED",
+      "evidence": "Swagger UI Authorize interaction required; [Qase:309] BLOCKED: Swagger UI Authorize interaction required"
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-304",
+      "title": "refresh_tokens.token_hash không bao giờ trùng với refresh token thô gửi cho client",
+      "status": "BLOCKED",
+      "evidence": "Staging DB token_hash comparison required; [Qase:304] BLOCKED: Staging DB token_hash comparison required"
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-305",
+      "title": "Định dạng token_hash trong DB là SHA-256 hex 64 ký tự",
+      "status": "BLOCKED",
+      "evidence": "Staging DB SHA256 hash evidence required; [Qase:305] BLOCKED: Staging DB SHA256 hash evidence required"
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-311",
+      "title": "[Regression] Không còn lỗi 07006 khi ĐỌC timestamptz (login/refresh/logout)",
+      "status": "BLOCKED",
+      "evidence": "KNOWN BUG: BUG-AUTH-STAGING-SEED-LOGOUT-500; logout excluded from QA-19 regression scope; BLOCKED: BUG-AUTH-STAGING-SEED-LOGOUT-500 — logout outside regression scope"
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-312",
+      "title": "[Regression] Không còn lỗi 07006 khi GHI Instant vào cột timestamptz lúc tạo refresh token",
+      "status": "BLOCKED",
+      "evidence": "Staging DB timestamp UTC evidence required; [Qase:312] BLOCKED: Staging DB timestamp UTC evidence required"
+    },
+    {
+      "suite": "8",
+      "qaseId": "EAM-313",
+      "title": "[Cảnh báo KHÔNG đóng test case] Bug tương tự (07006) có khả năng tồn tại ở features/user (JdbcUserRepository.updatedAt)",
+      "status": "BLOCKED",
+      "evidence": "Warning without verdict: manual review; [Qase:313] BLOCKED: Warning without verdict: manual review"
+    }
+  ]
+}

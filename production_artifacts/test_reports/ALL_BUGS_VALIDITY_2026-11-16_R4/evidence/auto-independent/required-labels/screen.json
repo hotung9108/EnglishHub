@@ -1,0 +1,63 @@
+{
+  "controls": [
+    {
+      "disabled": null,
+      "href": "/forgot-password",
+      "label": null,
+      "text": "Quên mật khẩu?",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": "Show password",
+      "text": "",
+      "title": "Hiện mật khẩu"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Đăng nhập",
+      "title": ""
+    }
+  ],
+  "fields": [
+    {
+      "disabled": false,
+      "placeholder": "user-5035a1e742@redacted.invalid",
+      "readOnly": false,
+      "required": true,
+      "tag": "INPUT",
+      "type": "email",
+      "valid": false,
+      "validationMessage": "Vui lòng điền vào trường này.",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "••••••••",
+      "readOnly": false,
+      "required": true,
+      "tag": "INPUT",
+      "type": "password",
+      "valid": false,
+      "validationMessage": "Vui lòng điền vào trường này.",
+      "value": "[REDACTED]"
+    },
+    {
+      "disabled": false,
+      "placeholder": "",
+      "readOnly": false,
+      "required": false,
+      "tag": "INPUT",
+      "type": "checkbox",
+      "valid": true,
+      "validationMessage": "",
+      "value": "on"
+    }
+  ],
+  "network": [],
+  "text": "Tiếng Việt\nEnglishHub\n\nĐăng nhập vào tài khoản của bạn\n\nEmail\nMật khẩu\nQuên mật khẩu?\nGhi nhớ đăng nhập\nĐăng nhập\n© 2026 EnglishHub",
+  "url": "https://staging.hotung9108.me/login"
+}

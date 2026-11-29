@@ -1,0 +1,755 @@
+diff --git a/frontend/src/__tests__/components/StudentAssignmentWriting.test.tsx b/frontend/src/__tests__/components/StudentAssignmentWriting.test.tsx
+index 1ee11820..7c017a20 100644
+--- a/frontend/src/__tests__/components/StudentAssignmentWriting.test.tsx
++++ b/frontend/src/__tests__/components/StudentAssignmentWriting.test.tsx
+@@ -30,6 +30,8 @@ beforeEach(() => {
+   vi.mocked(submissionService.submitSubmission).mockResolvedValue({ message: 'Submitted', status: 'SUBMITTED', submittedAt: '2026-10-21T10:00:00Z' });
+ });
+ 
++const VALID_ESSAY_TEXT = 'This is an essay written by student containing more than twenty words to satisfy the minimum length requirement for English writing module in EnglishHub.';
++
+ async function setup(entry = '/student/writing/12') {
+   const result = renderPage(<StudentAssignmentWriting />, '/student/writing/:id', entry);
+   await screen.findByText('Describe your city.');
+@@ -67,7 +69,7 @@ describe('StudentAssignmentWriting', () => {
+     expect(screen.getByText('Vui lòng nhập nội dung bài luận hoặc tải lên tệp bài làm trước khi nộp.')).toBeVisible();
+     expect(submissionService.submitModule).not.toHaveBeenCalled();
+     expect(submissionService.submitSubmission).not.toHaveBeenCalled();
+-    await user.click(screen.getByRole('button', { name: 'Thử lại' }));
++    await user.click(screen.getByRole('button', { name: /close notification/i }));
+     await waitFor(() => expect(screen.queryByText('Vui lòng nhập nội dung bài luận hoặc tải lên tệp bài làm trước khi nộp.')).not.toBeInTheDocument());
+   });
+ 
+@@ -109,7 +111,7 @@ describe('StudentAssignmentWriting', () => {
+   it('submits the essay, clears the draft and opens the submission result', async () => {
+     const { editor } = await setup();
+     vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout'] });
+-    fireEvent.change(editor, { target: { value: 'My essay text' } });
++    fireEvent.change(editor, { target: { value: VALID_ESSAY_TEXT } });
+     localStorage.setItem('eh_draft_writing_12', 'Old draft');
+     await act(async () => { fireEvent.click(screen.getByRole('button', { name: /Nộp bài/ })); });
+     expect(screen.getByText(/Nộp bài thành công!/)).toBeVisible();
+@@ -224,7 +226,7 @@ it.each(['IN_PROGRESS', 'SUBMITTED', 'GRADED'] as const)('handles remaining Read
+   const original = await submissionService.getSubmission(40);
+   vi.mocked(submissionService.getSubmission).mockResolvedValue({ ...original, modules: [...original.modules, { id: 51, moduleId: 31, skill: 'READING', taskType: 'QUIZ', status, grading: null }] });
+   const { editor } = await setup();
+-  fireEvent.change(editor, { target: { value: 'Complete essay' } });
++  fireEvent.change(editor, { target: { value: VALID_ESSAY_TEXT } });
+   vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout'] });
+   await act(async () => { fireEvent.click(screen.getByRole('button', { name: /Nộp bài/ })); });
+   if (status === 'IN_PROGRESS') {
+@@ -308,7 +310,7 @@ it('handles storage upload failures and MinIO rewrites', async () => {
+ 
+ it('reports failure when submitModule fails', async () => {
+   const { editor, user } = await setup();
+-  fireEvent.change(editor, { target: { value: 'My good essay' } });
++  fireEvent.change(editor, { target: { value: VALID_ESSAY_TEXT } });
+   vi.mocked(submissionService.submitModule).mockRejectedValueOnce(new Error('Network error on submit'));
+   await user.click(screen.getByRole('button', { name: /Nộp bài/ }));
+   expect(await screen.findByText('Network error on submit')).toBeVisible();
+@@ -346,7 +348,7 @@ it('navigates to assignment result when submission id is missing on final submit
+     id: undefined as unknown as number,
+   });
+   const { editor } = await setup();
+-  fireEvent.change(editor, { target: { value: 'Valid essay content' } });
++  fireEvent.change(editor, { target: { value: VALID_ESSAY_TEXT } });
+   vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout'] });
+   await act(async () => {
+     fireEvent.click(screen.getByRole('button', { name: /Nộp bài/ }));
+@@ -414,7 +416,7 @@ it('warns when subModuleId is missing in submission', async () => {
+     modules: [],
+   });
+   const { editor } = await setup();
+-  fireEvent.change(editor, { target: { value: 'Essay text' } });
++  fireEvent.change(editor, { target: { value: VALID_ESSAY_TEXT } });
+   await userEvent.click(screen.getByRole('button', { name: /Nộp bài/ }));
+   expect(screen.getByText('Không tìm thấy thông tin phần làm bài viết trong bài nộp.')).toBeVisible();
+ });
+@@ -444,7 +446,7 @@ it('supports URL with moduleId query parameter and completes last module to over
+   });
+ 
+   const { editor, user } = await setup('/student/writing/12?moduleId=30&submissionId=40');
+-  fireEvent.change(editor, { target: { value: 'This is the completed essay text for multi exam.' } });
++  fireEvent.change(editor, { target: { value: VALID_ESSAY_TEXT } });
+ 
+   await user.click(screen.getByRole('button', { name: /Nộp bài/ }));
+   expect(await screen.findByText(/Nộp bài thành công! Đang chuyển đến màn hình xem lại bài làm/)).toBeVisible();
+@@ -493,3 +495,18 @@ it('parses custom minWords and diagram from markdown instructions', async () =>
+   expect(screen.getByText(/tối thiểu 350 từ/)).toBeVisible();
+   expect(screen.getByAltText('Writing Task Diagram')).toHaveAttribute('src', 'https://example.com/chart.png');
+ });
++
++it('warns and prevents submission when word count is below minimum 20 words (FE-102)', async () => {
++  const { editor, user } = await setup();
++  fireEvent.change(editor, { target: { value: 'Too short essay with few words.' } });
++  await user.click(screen.getByRole('button', { name: /Nộp bài/ }));
++  expect(screen.getByText(/Bài viết chưa đạt độ dài tối thiểu/)).toBeVisible();
++  expect(submissionService.submitModule).not.toHaveBeenCalled();
++});
++
++it('rejects empty 0-byte file upload (FE-102)', async () => {
++  const { container } = await setup();
++  const emptyFile = new File([], 'empty.pdf', { type: 'application/pdf' });
++  fireEvent.drop(container.querySelector('.writing-dropzone')!, { dataTransfer: { files: [emptyFile] } });
++  expect(screen.getByText(/Tệp tải lên không được rỗng \(0 bytes\)/)).toBeVisible();
++});
+diff --git a/frontend/src/__tests__/components/renderPage.tsx b/frontend/src/__tests__/components/renderPage.tsx
+index dd12d25d..33fc1570 100644
+--- a/frontend/src/__tests__/components/renderPage.tsx
++++ b/frontend/src/__tests__/components/renderPage.tsx
+@@ -3,6 +3,7 @@ import { useEffect, type ReactElement, type ReactNode } from 'react';
+ import { render } from '@testing-library/react';
+ import { MemoryRouter, Route, Routes, useLocation } from 'react-router-dom';
+ import { LanguageProvider, useLanguage } from '../../contexts/LanguageContext';
++import { ToastProvider } from '../../components/common/ToastContext';
+ 
+ function Language({ language, children }: { language: string; children: ReactNode }) {
+   const { language: current, toggleLanguage } = useLanguage();
+@@ -19,16 +20,18 @@ function Location() {
+ 
+ export function renderPage(page: ReactElement, path: string, entry = path, state?: object, language = 'vi') {
+   return render(
+-    <LanguageProvider>
+-      <Language language={language}>
+-        <MemoryRouter initialEntries={[{ pathname: entry.split('?')[0], search: entry.split('?')[1] ? `?${entry.split('?')[1]}` : '', state }]}>
+-          <Location />
+-          <Routes>
+-            <Route path={path} element={page} />
+-            <Route path="*" element={<div>Destination</div>} />
+-          </Routes>
+-        </MemoryRouter>
+-      </Language>
+-    </LanguageProvider>,
++    <ToastProvider>
++      <LanguageProvider>
++        <Language language={language}>
++          <MemoryRouter initialEntries={[{ pathname: entry.split('?')[0], search: entry.split('?')[1] ? `?${entry.split('?')[1]}` : '', state }]}>
++            <Location />
++            <Routes>
++              <Route path={path} element={page} />
++              <Route path="*" element={<div>Destination</div>} />
++            </Routes>
++          </MemoryRouter>
++        </Language>
++      </LanguageProvider>
++    </ToastProvider>,
+   );
+ }
+diff --git a/frontend/src/components/assignments/editor/SkillWritingEditor.tsx b/frontend/src/components/assignments/editor/SkillWritingEditor.tsx
+index dd21c004..eba69a3b 100644
+--- a/frontend/src/components/assignments/editor/SkillWritingEditor.tsx
++++ b/frontend/src/components/assignments/editor/SkillWritingEditor.tsx
+@@ -1,6 +1,7 @@
+ import React, { useRef } from 'react';
+ import type { WritingConfig } from '../../../types/assignment-editor.types';
+ import { useLanguage } from '../../../contexts/LanguageContext';
++import { useToast } from '../../common/ToastContext';
+ import { Image, Upload, X } from 'lucide-react';
+ 
+ interface SkillWritingEditorProps {
+@@ -10,6 +11,7 @@ interface SkillWritingEditorProps {
+ 
+ export const SkillWritingEditor: React.FC<SkillWritingEditorProps> = ({ config, onChange }) => {
+   const { language } = useLanguage();
++  const { error: toastError } = useToast();
+   const isVi = language === 'vi';
+   const fileInputRef = useRef<HTMLInputElement>(null);
+ 
+@@ -21,7 +23,7 @@ export const SkillWritingEditor: React.FC<SkillWritingEditorProps> = ({ config,
+     const file = e.target.files?.[0];
+     if (!file) return;
+     if (!file.type.startsWith('image/')) {
+-      alert(isVi ? 'Vui lòng chọn tệp hình ảnh hợp lệ (PNG, JPG, WebP)!' : 'Please select a valid image file (PNG, JPG, WebP)!');
++      toastError(isVi ? 'Vui lòng chọn tệp hình ảnh hợp lệ (PNG, JPG, WebP)!' : 'Please select a valid image file (PNG, JPG, WebP)!');
+       return;
+     }
+     const reader = new FileReader();
+diff --git a/frontend/src/components/common/ToastContext.tsx b/frontend/src/components/common/ToastContext.tsx
+index 88fe157a..de9439f2 100644
+--- a/frontend/src/components/common/ToastContext.tsx
++++ b/frontend/src/components/common/ToastContext.tsx
+@@ -39,7 +39,7 @@ export const ToastProvider: React.FC<{ children: React.ReactNode }> = ({ childre
+       const id = `${Date.now()}-${Math.random().toString(36).substring(2, 9)}`;
+       const newItem: ToastItem = { id, type, message, title, duration };
+ 
+-      setToasts((prev) => [...prev, newItem]);
++      setToasts((prev) => [newItem, ...prev.slice(0, 4)]);
+ 
+       if (duration > 0) {
+         setTimeout(() => {
+@@ -92,6 +92,18 @@ export const ToastProvider: React.FC<{ children: React.ReactNode }> = ({ childre
+   return (
+     <ToastContext.Provider value={value}>
+       {children}
++      <style>{`
++        @keyframes ehToastSlideIn {
++          from {
++            opacity: 0;
++            transform: translateY(-12px) scale(0.96);
++          }
++          to {
++            opacity: 1;
++            transform: translateY(0) scale(1);
++          }
++        }
++      `}</style>
+       <div
+         className="eh-toast-container"
+         aria-live="polite"
+@@ -158,6 +170,7 @@ export const ToastProvider: React.FC<{ children: React.ReactNode }> = ({ childre
+                 boxShadow: '0 8px 24px -4px rgba(38, 35, 32, 0.12), 0 2px 6px rgba(38, 35, 32, 0.04)',
+                 fontFamily: "var(--eh-font-sans, 'Plus Jakarta Sans', sans-serif)",
+                 animation: 'ehToastSlideIn 250ms cubic-bezier(0.16, 1, 0.3, 1) forwards',
++                transition: 'all 250ms cubic-bezier(0.16, 1, 0.3, 1)',
+               }}
+             >
+               <div style={{ flexShrink: 0, marginTop: '2px' }}>{config.icon}</div>
+diff --git a/frontend/src/pages/StudentAssignmentListening.tsx b/frontend/src/pages/StudentAssignmentListening.tsx
+index f8d1af11..e8313206 100644
+--- a/frontend/src/pages/StudentAssignmentListening.tsx
++++ b/frontend/src/pages/StudentAssignmentListening.tsx
+@@ -12,6 +12,7 @@ import { moduleService, type ModuleDetailResponse } from '../api/services/module
+ import { questionService } from '../api/services/question.service';
+ import { submissionService, type SubmissionDetail } from '../api/services/submission.service';
+ import { useAuth } from '../contexts/AuthContext';
++import { useToast } from '../components/common/ToastContext';
+ import { Button } from '../components/common/Button';
+ import { Skeleton } from '../components/common/Skeleton';
+ import { ExamStepper } from '../components/assignments/ExamStepper';
+@@ -90,6 +91,7 @@ const StudentAssignmentListening: React.FC = () => {
+   const [searchParams] = useSearchParams();
+   const navigate = useNavigate();
+   const { user } = useAuth();
++  const { warning: toastWarning, error: toastError } = useToast();
+   const isReviewMode = searchParams.get('mode') === 'review';
+ 
+   const [isLoading, setIsLoading] = useState(true);
+@@ -552,7 +554,7 @@ const StudentAssignmentListening: React.FC = () => {
+ 
+   const handleSubmit = () => {
+     if (assignment?.status === 'CLOSED') {
+-      setError('Bài tập này đã được giáo viên đóng. Không thể nộp bài.');
++      toastError('Bài tập này đã được giáo viên đóng. Không thể nộp bài.');
+       return;
+     }
+     if (!canSubmitModule) return;
+@@ -561,7 +563,7 @@ const StudentAssignmentListening: React.FC = () => {
+       return;
+     }
+     if (isStudentQuizBlank(questions, selectedAnswers)) {
+-      setError('Vui lòng trả lời ít nhất một câu hỏi trước khi nộp phần thi này.');
++      toastWarning('Vui lòng trả lời ít nhất một câu hỏi trước khi nộp phần thi này.');
+       return;
+     }
+     setError(null);
+diff --git a/frontend/src/pages/StudentAssignmentReading.tsx b/frontend/src/pages/StudentAssignmentReading.tsx
+index 1f105d55..75dbddef 100644
+--- a/frontend/src/pages/StudentAssignmentReading.tsx
++++ b/frontend/src/pages/StudentAssignmentReading.tsx
+@@ -11,6 +11,7 @@ import { moduleService, type ModuleDetailResponse } from '../api/services/module
+ import { questionService } from '../api/services/question.service';
+ import { submissionService, type SubmissionDetail } from '../api/services/submission.service';
+ import { useAuth } from '../contexts/AuthContext';
++import { useToast } from '../components/common/ToastContext';
+ import { Button } from '../components/common/Button';
+ import { Skeleton } from '../components/common/Skeleton';
+ import { ExamStepper } from '../components/assignments/ExamStepper';
+@@ -51,6 +52,7 @@ const StudentAssignmentReading: React.FC = () => {
+   const [searchParams] = useSearchParams();
+   const navigate = useNavigate();
+   const { user } = useAuth();
++  const { warning: toastWarning, error: toastError } = useToast();
+   const isReviewMode = searchParams.get('mode') === 'review';
+ 
+   const [isLoading, setIsLoading] = useState(true);
+@@ -337,7 +339,7 @@ const StudentAssignmentReading: React.FC = () => {
+ 
+   const handleSubmit = () => {
+     if (assignment?.status === 'CLOSED') {
+-      setError('Bài tập này đã được giáo viên đóng. Không thể nộp bài.');
++      toastError('Bài tập này đã được giáo viên đóng. Không thể nộp bài.');
+       return;
+     }
+     if (!canSubmitModule) return;
+@@ -346,7 +348,7 @@ const StudentAssignmentReading: React.FC = () => {
+       return;
+     }
+     if (isStudentQuizBlank(questions, selectedAnswers)) {
+-      setError('Vui lòng trả lời ít nhất một câu hỏi trước khi nộp phần thi này.');
++      toastWarning('Vui lòng trả lời ít nhất một câu hỏi trước khi nộp phần thi này.');
+       return;
+     }
+     setError(null);
+diff --git a/frontend/src/pages/StudentAssignmentSpeaking.tsx b/frontend/src/pages/StudentAssignmentSpeaking.tsx
+index dc6eee85..dafeb733 100644
+--- a/frontend/src/pages/StudentAssignmentSpeaking.tsx
++++ b/frontend/src/pages/StudentAssignmentSpeaking.tsx
+@@ -17,6 +17,7 @@ import {
+   Headphones
+ } from 'lucide-react';
+ import { useAuth } from '../contexts/AuthContext';
++import { useToast } from '../components/common/ToastContext';
+ import { parseApiError } from '../api';
+ import { assignmentService, type AssignmentDetail } from '../api/services/assignment.service';
+ import { moduleService, type ModuleDetailResponse } from '../api/services/module.service';
+@@ -46,12 +47,12 @@ const StudentAssignmentSpeaking: React.FC = () => {
+   const [searchParams] = useSearchParams();
+   const navigate = useNavigate();
+   const { user } = useAuth();
++  const { warning: toastWarning, error: toastError, success: toastSuccess } = useToast();
+   const isReviewMode = searchParams.get('mode') === 'review';
+ 
+   const [isLoading, setIsLoading] = useState(true);
+   const [isSubmitting, setIsSubmitting] = useState(false);
+   const [error, setError] = useState<string | null>(null);
+-  const [successMessage, setSuccessMessage] = useState<string | null>(null);
+   const [showEmptyConfirmModal, setShowEmptyConfirmModal] = useState(false);
+ 
+   const [assignment, setAssignment] = useState<AssignmentDetail | null>(null);
+@@ -96,14 +97,14 @@ const StudentAssignmentSpeaking: React.FC = () => {
+ 
+     const MAX_AUDIO_SIZE = 25 * 1024 * 1024;
+     if (file.size > MAX_AUDIO_SIZE) {
+-      setError('Dung lượng tệp âm thanh không được vượt quá 25MB.');
++      toastError('Dung lượng tệp âm thanh không được vượt quá 25MB.');
+       return;
+     }
+ 
+     const validTypes = ['audio/mpeg', 'audio/mp3', 'audio/wav', 'audio/x-wav', 'audio/webm', 'audio/m4a', 'audio/mp4', 'audio/x-m4a'];
+     const isExtensionValid = /\.(mp3|wav|m4a|webm|mp4)$/i.test(file.name);
+     if (!validTypes.includes(file.type) && !isExtensionValid) {
+-      setError('Định dạng tệp âm thanh không được hỗ trợ. Vui lòng tải lên tệp .mp3, .wav, .m4a hoặc .webm.');
++      toastError('Định dạng tệp âm thanh không được hỗ trợ. Vui lòng tải lên tệp .mp3, .wav, .m4a hoặc .webm.');
+       return;
+     }
+ 
+@@ -388,7 +389,7 @@ const StudentAssignmentSpeaking: React.FC = () => {
+     if (!isRecording) {
+       if (assignment?.status && assignment.status !== 'PUBLISHED') {
+         const statusLabel = assignment.status === 'DRAFT' ? 'Nháp (DRAFT)' : assignment.status;
+-        setError(`Bài tập này đang ở trạng thái ${statusLabel}, chưa thể thực hiện ghi âm làm bài.`);
++        toastWarning(`Bài tập này đang ở trạng thái ${statusLabel}, chưa thể thực hiện ghi âm làm bài.`);
+         return;
+       }
+       if (isPlaying && audioPlayerRef.current) {
+@@ -492,17 +493,17 @@ const StudentAssignmentSpeaking: React.FC = () => {
+   // Submit flow: Upload Blob to Presigned S3 URL -> submitModule with audioStorageKey
+   const handleSubmitAssignment = async () => {
+     if (assignment?.status === 'CLOSED') {
+-      setError('Bài tập này đã được giáo viên đóng. Không thể nộp bài.');
++      toastError('Bài tập này đã được giáo viên đóng. Không thể nộp bài.');
+       return;
+     }
+ 
+     if (isRecording) {
+-      setError('Vui lòng bấm dừng ghi âm và nghe lại bản ghi trước khi nộp bài.');
++      toastWarning('Vui lòng bấm dừng ghi âm và nghe lại bản ghi trước khi nộp bài.');
+       return;
+     }
+ 
+     if (!submission) {
+-      setError('Không tìm thấy phiên làm bài hợp lệ. Vui lòng tải lại trang hoặc liên hệ giáo viên.');
++      toastError('Không tìm thấy phiên làm bài hợp lệ. Vui lòng tải lại trang hoặc liên hệ giáo viên.');
+       return;
+     }
+ 
+@@ -563,11 +564,10 @@ const StudentAssignmentSpeaking: React.FC = () => {
+       const allOthersDone = otherModules.length === 0 || otherModules.every((m) => m.status === 'SUBMITTED' || m.status === 'GRADED');
+ 
+       if (isReviewMode || allOthersDone) {
+-        setSuccessMessage(
+-          isReviewMode
+-            ? 'Cập nhật phần thi Speaking thành công! Đang chuyển đến màn hình xem lại bài làm...'
+-            : 'Nộp bài thành công! Đang chuyển đến màn hình xem lại bài làm...'
+-        );
++        const msg = isReviewMode
++          ? 'Cập nhật phần thi Speaking thành công! Đang chuyển đến màn hình xem lại bài làm...'
++          : 'Nộp bài thành công! Đang chuyển đến màn hình xem lại bài làm...';
++        toastSuccess(msg);
+         setTimeout(() => {
+           navigate(`/student/assignments/${id}/overview`, { replace: true });
+         }, 1200);
+@@ -576,13 +576,15 @@ const StudentAssignmentSpeaking: React.FC = () => {
+         const nextMod = getNextIncompleteModule(resolvedMods, currentSubModules);
+         if (nextMod) {
+           const nextSkillLabel = getSkillLabel(nextMod.skill);
+-          setSuccessMessage(`Đã hoàn thành phần thi Speaking! Đang chuyển tiếp sang ${nextSkillLabel}...`);
++          const msg = `Đã hoàn thành phần thi Speaking! Đang chuyển tiếp sang ${nextSkillLabel}...`;
++          toastSuccess(msg);
+           const nextRoute = getSkillRoute(nextMod.skill, numericId, subId);
+           setTimeout(() => {
+             navigate(nextRoute, { replace: true });
+           }, 1200);
+         } else {
+-          setSuccessMessage('Đã hoàn thành phần thi Speaking! Đang quay lại trang tổng quan bài tập...');
++          const msg = 'Đã hoàn thành phần thi Speaking! Đang quay lại trang tổng quan bài tập...';
++          toastSuccess(msg);
+           setTimeout(() => {
+             navigate(`/student/assignments/${id}/overview`, { replace: true });
+           }, 1200);
+@@ -697,11 +699,6 @@ const StudentAssignmentSpeaking: React.FC = () => {
+         </div>
+       )}
+ 
+-      {successMessage && (
+-        <div className="speaking-success-banner">
+-          <span>{successMessage}</span>
+-        </div>
+-      )}
+ 
+       {/* Main 2-Column Grid */}
+       <div className="speaking-grid">
+diff --git a/frontend/src/pages/StudentAssignmentWriting.tsx b/frontend/src/pages/StudentAssignmentWriting.tsx
+index 3614e798..498e6685 100644
+--- a/frontend/src/pages/StudentAssignmentWriting.tsx
++++ b/frontend/src/pages/StudentAssignmentWriting.tsx
+@@ -17,6 +17,7 @@ import {
+ } from '../api/services/submission.service';
+ import { parseApiError } from '../api';
+ import { useAuth } from '../contexts/AuthContext';
++import { useToast } from '../components/common/ToastContext';
+ import { Button } from '../components/common';
+ import { ExamStepper } from '../components/assignments/ExamStepper';
+ import {
+@@ -30,18 +31,20 @@ import {
+ import '../styles/student-exam.css';
+ import '../styles/student-writing.css';
+ 
++export const MIN_WRITING_WORDS = 20;
++
+ const StudentAssignmentWriting: React.FC = () => {
+   const { id } = useParams<{ id: string }>();
+   const [searchParams] = useSearchParams();
+   const navigate = useNavigate();
+   const { user } = useAuth();
++  const { warning: toastWarning, error: toastError, success: toastSuccess } = useToast();
+   const isReviewMode = searchParams.get('mode') === 'review';
+ 
+   const [isLoading, setIsLoading] = useState(true);
+   const [isSubmitting, setIsSubmitting] = useState(false);
+   const [isDraftSaved, setIsDraftSaved] = useState(false);
+   const [error, setError] = useState<string | null>(null);
+-  const [successMessage, setSuccessMessage] = useState<string | null>(null);
+ 
+   const [assignment, setAssignment] = useState<AssignmentDetail | null>(null);
+   const [moduleDetail, setModuleDetail] = useState<ModuleDetailResponse | null>(null);
+@@ -306,13 +309,18 @@ const StudentAssignmentWriting: React.FC = () => {
+     const hasValidMime = file.type ? validMimes.includes(file.type) : true;
+ 
+     if (!hasValidExt && !hasValidMime) {
+-      setError('Định dạng tệp không được hỗ trợ. Vui lòng tải lên tệp PDF hoặc DOCX.');
++      toastError('Định dạng tệp không được hỗ trợ. Vui lòng tải lên tệp PDF hoặc DOCX.');
++      return;
++    }
++
++    if (file.size === 0) {
++      toastError('Tệp tải lên không được rỗng (0 bytes). Vui lòng chọn tệp bài viết hợp lệ.');
+       return;
+     }
+ 
+     const maxSize = 10 * 1024 * 1024; // 10MB
+     if (file.size > maxSize) {
+-      setError('Kích thước tệp vượt quá giới hạn 10MB. Vui lòng chọn tệp nhỏ hơn.');
++      toastError('Kích thước tệp vượt quá giới hạn 10MB. Vui lòng chọn tệp nhỏ hơn.');
+       return;
+     }
+ 
+@@ -396,17 +404,23 @@ const StudentAssignmentWriting: React.FC = () => {
+       autoSaveTimerRef.current = null;
+     }
+     if (assignment?.status === 'CLOSED') {
+-      setError('Bài tập này đã được giáo viên đóng. Không thể nộp bài.');
++      toastError('Bài tập này đã được giáo viên đóng. Không thể nộp bài.');
+       return;
+     }
+ 
+     const trimmedText = editorText.trim();
+-    if (trimmedText === '' && !uploadedFile) {
+-      setError('Vui lòng nhập nội dung bài luận hoặc tải lên tệp bài làm trước khi nộp.');
+-      return;
++    if (!uploadedFile) {
++      if (trimmedText === '') {
++        toastWarning('Vui lòng nhập nội dung bài luận hoặc tải lên tệp bài làm trước khi nộp.');
++        return;
++      }
++      if (wordCount < MIN_WRITING_WORDS) {
++        toastWarning(`Bài viết chưa đạt độ dài tối thiểu (${wordCount}/${MIN_WRITING_WORDS} từ). Vui lòng viết ít nhất ${MIN_WRITING_WORDS} từ trước khi nộp.`);
++        return;
++      }
+     }
+     if (!submission) {
+-      setError('Không tìm thấy phiên làm bài hợp lệ. Vui lòng tải lại trang hoặc liên hệ giáo viên.');
++      toastError('Không tìm thấy phiên làm bài hợp lệ. Vui lòng tải lại trang hoặc liên hệ giáo viên.');
+       return;
+     }
+ 
+@@ -419,7 +433,7 @@ const StudentAssignmentWriting: React.FC = () => {
+     const subModuleId = writingSubMod?.id || submission.modules?.[0]?.id;
+ 
+     if (!subModuleId) {
+-      setError('Không tìm thấy thông tin phần làm bài viết trong bài nộp.');
++      toastError('Không tìm thấy thông tin phần làm bài viết trong bài nộp.');
+       return;
+     }
+ 
+@@ -486,7 +500,7 @@ const StudentAssignmentWriting: React.FC = () => {
+       localStorage.removeItem(`eh_draft_writing_${id}`);
+ 
+       if (isReviewMode || allOthersDone) {
+-        setSuccessMessage('Nộp bài thành công! Đang chuyển đến màn hình xem lại bài làm...');
++        toastSuccess('Nộp bài thành công! Đang chuyển đến màn hình xem lại bài làm...');
+         setTimeout(() => {
+           navigate(`/student/assignments/${id}/overview`, { replace: true });
+         }, 1200);
+@@ -495,13 +509,13 @@ const StudentAssignmentWriting: React.FC = () => {
+         const nextMod = getNextIncompleteModule(resolvedMods, currentSubModules);
+         if (nextMod) {
+           const nextSkillLabel = getSkillLabel(nextMod.skill);
+-          setSuccessMessage(`Đã hoàn thành phần thi Writing! Đang chuyển tiếp sang ${nextSkillLabel}...`);
++          toastSuccess(`Đã hoàn thành phần thi Writing! Đang chuyển tiếp sang ${nextSkillLabel}...`);
+           const nextRoute = getSkillRoute(nextMod.skill, numericId, subId, nextMod.id);
+           setTimeout(() => {
+             navigate(nextRoute, { replace: true });
+           }, 1200);
+         } else {
+-          setSuccessMessage('Đã hoàn thành phần thi Writing! Đang quay lại trang tổng quan bài tập...');
++          toastSuccess('Đã hoàn thành phần thi Writing! Đang quay lại trang tổng quan bài tập...');
+           setTimeout(() => {
+             navigate(`/student/assignments/${id}/overview`, { replace: true });
+           }, 1200);
+@@ -602,29 +616,22 @@ const StudentAssignmentWriting: React.FC = () => {
+ 
+       <div className="exam-workspace-full">
+         {error && (
+-          <div className="analytics-error-banner">
+-            <div className="flex items-center gap-10">
++          <div className="exam-alert-error mb-4" role="alert">
++            <div className="exam-alert-msg">
+               <AlertCircle size={20} />
+-              <span className="text-sm">{error}</span>
++              <span>{error}</span>
+             </div>
+             <Button
+               variant="danger"
+               size="sm"
++              icon={RefreshCw}
+               onClick={handleRetry}
+-              icon={<RefreshCw size={13} />}
+             >
+               Thử lại
+             </Button>
+           </div>
+         )}
+ 
+-        {successMessage && (
+-          <div className="p-16 mb-20 rounded-lg bg-emerald-50 border border-emerald-200 flex items-center gap-10 text-emerald-800">
+-            <CheckCircle size={20} />
+-            <span className="text-sm font-semibold">{successMessage}</span>
+-          </div>
+-        )}
+-
+         {/* Main Layout - 2 Columns */}
+         <div className="writing-grid">
+         {/* Left Column */}
+@@ -653,12 +660,19 @@ const StudentAssignmentWriting: React.FC = () => {
+           {/* Text Editor */}
+           <div className="writing-card">
+             <div className="writing-editor-header">
+-              <div className="flex items-center gap-16">
+-                <div className="px-12 py-4 bg-slate-100 rounded-md text-xs text-slate-700 font-medium">
+-                  Đếm từ: <span className="text-primary font-bold">{wordCount}</span> / tối thiểu {parsedInstructions.minWords} từ
++              <div className="writing-word-counter-group">
++                <div className={`writing-word-count-badge ${
++                  wordCount >= MIN_WRITING_WORDS ? 'is-valid' : 'is-warning'
++                }`}>
++                  <span>Đếm từ: <span className={wordCount >= MIN_WRITING_WORDS ? 'text-primary font-bold' : 'text-amber-800 font-bold'}>{wordCount}</span> / tối thiểu {parsedInstructions.minWords} từ</span>
+                 </div>
++                {wordCount < MIN_WRITING_WORDS && !uploadedFile && (
++                  <span className="writing-min-pill" title="Yêu cầu tối thiểu để AI có thể chấm điểm bài viết">
++                    (Tối thiểu hệ thống: {MIN_WRITING_WORDS} từ)
++                  </span>
++                )}
+                 {isDraftSaved && (
+-                  <div className="flex items-center gap-6 text-xs text-emerald-600 font-medium">
++                  <div className="flex items-center gap-6 text-xs text-emerald-600 font-medium ml-4">
+                     <CheckCircle size={14} /> Đã lưu bản nháp!
+                   </div>
+                 )}
+@@ -711,7 +725,7 @@ const StudentAssignmentWriting: React.FC = () => {
+               ref={fileInputRef}
+               type="file" 
+               className="hidden"
+-              accept=".pdf,.docx,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document" 
++              accept=".pdf,.docx,.txt,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/msword,text/plain" 
+               onChange={handleFileChange} 
+             />
+ 
+@@ -739,7 +753,7 @@ const StudentAssignmentWriting: React.FC = () => {
+                   <div className="writing-dropzone-title">
+                     Kéo thả tệp hoặc <span className="writing-dropzone-highlight">chọn từ máy tính</span>
+                   </div>
+-                  <div className="writing-dropzone-hint">Hỗ trợ: PDF, DOCX (Tối đa 10MB)</div>
++                  <div className="writing-dropzone-hint">Hỗ trợ: PDF, DOCX, TXT (Tối đa 10MB)</div>
+                 </div>
+               </div>
+             ) : (
+@@ -785,7 +799,7 @@ const StudentAssignmentWriting: React.FC = () => {
+                 className="w-full"
+                 icon={isSubmitting ? <Loader2 size={18} className="animate-spin" /> : <Send size={18} />}
+               >
+-                {isSubmitting ? 'Đang nộp bài...' : 'Nộp bài'}
++                {isSubmitting ? 'Đang nộp bài...' : 'Nộp bài (Submit)'}
+               </Button>
+ 
+               <Button 
+diff --git a/frontend/src/pages/TeacherCreateAssignment.tsx b/frontend/src/pages/TeacherCreateAssignment.tsx
+index 150d2b99..5ecd4e6c 100644
+--- a/frontend/src/pages/TeacherCreateAssignment.tsx
++++ b/frontend/src/pages/TeacherCreateAssignment.tsx
+@@ -31,7 +31,6 @@ import {
+   SkillListeningEditor,
+   AssignmentPreviewModal
+ } from '../components/assignments/editor';
+-import { useToast } from '../components/common/ToastContext';
+ import { StickyActionBar } from '../components/common';
+ import { formatToLocalDateTimeInput, addDays } from '../utils/dateTime.utils';
+ import '../styles/teacher-assignment-edit.css';
+@@ -41,7 +40,6 @@ export const TeacherCreateAssignment: React.FC = () => {
+   const [searchParams] = useSearchParams();
+   const { language } = useLanguage();
+   const isVi = language === 'vi';
+-  const { success: toastSuccess, error: toastError, warning: toastWarning } = useToast();
+ 
+   // Get initial skill from query param ?type=speaking | reading | listening | writing
+   const querySkill = searchParams.get('type') as AssignmentSkill | null;
+@@ -119,7 +117,6 @@ export const TeacherCreateAssignment: React.FC = () => {
+ 
+   const showToast = (msg: string) => {
+     setToastMessage(msg);
+-    toastWarning(msg);
+     setTimeout(() => setToastMessage(null), 3500);
+   };
+ 
+@@ -483,7 +480,6 @@ export const TeacherCreateAssignment: React.FC = () => {
+       const successMsg = isVi 
+         ? (status === 'PUBLISHED' ? 'Giao bài tập mới thành công!' : 'Đã lưu bản nháp bài tập mới!') 
+         : (status === 'PUBLISHED' ? 'Assignment published successfully!' : 'Assignment draft saved!');
+-      toastSuccess(successMsg);
+       setToastMessage(successMsg);
+ 
+       setTimeout(() => {
+@@ -492,7 +488,6 @@ export const TeacherCreateAssignment: React.FC = () => {
+     } catch (err) {
+       console.error('Failed to create assignment:', err);
+       const errMsg = isVi ? 'Có lỗi xảy ra khi tạo bài tập. Vui lòng thử lại!' : 'Failed to create assignment. Please try again!';
+-      toastError(errMsg);
+       showToast(errMsg);
+     } finally {
+       setIsSubmitting(false);
+diff --git a/frontend/src/styles/student-writing.css b/frontend/src/styles/student-writing.css
+index 24d5ce85..20abcea6 100644
+--- a/frontend/src/styles/student-writing.css
++++ b/frontend/src/styles/student-writing.css
+@@ -89,7 +89,48 @@
+   line-height: 1.6;
+ }
+ 
+-/* Editor Toolbar & Textarea */
++/* Floating Toast Notifications at Top-Right Corner */
++.writing-floating-toast {
++  position: fixed;
++  top: 24px;
++  right: 24px;
++  z-index: 99999;
++  max-width: 440px;
++  width: calc(100vw - 48px);
++  padding: 14px 18px;
++  border-radius: 10px;
++  display: flex;
++  align-items: center;
++  justify-content: space-between;
++  gap: 14px;
++  box-shadow: 0 10px 30px -4px rgba(0, 0, 0, 0.12), 0 4px 10px -2px rgba(0, 0, 0, 0.06);
++  animation: writingToastSlideIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
++}
++
++.writing-floating-toast-error {
++  background-color: #faf8f5;
++  border: 1px solid #fecaca;
++  border-left: 4px solid #dc2626;
++  color: #991b1b;
++}
++
++.writing-floating-toast-success {
++  background-color: #faf8f5;
++  border: 1px solid #a7f3d0;
++  border-left: 4px solid #059669;
++  color: #065f46;
++}
++
++@keyframes writingToastSlideIn {
++  from {
++    opacity: 0;
++    transform: translateY(-12px) scale(0.96);
++  }
++  to {
++    opacity: 1;
++    transform: translateY(0) scale(1);
++  }
++}
+ .writing-editor-header {
+   display: flex;
+   justify-content: space-between;
+@@ -99,6 +140,52 @@
+   gap: 12px;
+ }
+ 
++.writing-word-counter-group {
++  display: flex;
++  align-items: center;
++  flex-wrap: wrap;
++  gap: 8px;
++  max-width: 100%;
++}
++
++.writing-word-count-badge {
++  display: inline-flex;
++  align-items: center;
++  gap: 6px;
++  padding: 6px 12px;
++  border-radius: 8px;
++  font-size: 12px;
++  font-weight: 500;
++  background-color: var(--surface-container-low, #f8fafc);
++  color: var(--on-surface-variant, #475569);
++  border: 1px solid var(--outline-variant, #e2e8f0);
++  white-space: nowrap;
++}
++
++.writing-word-count-badge.is-warning {
++  background-color: #fffbeb;
++  color: #92400e;
++  border-color: #fde68a;
++}
++
++.writing-word-count-badge .text-primary {
++  color: var(--primary, #0f766e);
++}
++
++.writing-min-pill {
++  display: inline-flex;
++  align-items: center;
++  padding: 4px 10px;
++  border-radius: 6px;
++  font-size: 11px;
++  font-weight: 600;
++  background-color: #fef3c7;
++  color: #92400e;
++  border: 1px solid #fcd34d;
++  white-space: nowrap;
++  animation: fadeIn 0.2s ease-in-out;
++}
++
+ .writing-toolbar {
+   display: flex;
+   align-items: center;

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "QA-NFR-01",
+    "type": "Defect xác nhận",
+    "nfr": "USA-01",
+    "severity": "Medium",
+    "title": "Tiêu đề bài tập chỉ có placeholder, không có nhãn hiển thị",
+    "steps": "Teacher → tạo bài tập → quan sát ô tiêu đề trước/sau khi nhập nội dung.",
+    "actual": "Ảnh form trống chỉ có “Nhập tiêu đề bài tập mới...”; placeholder biến mất khi nhập. Lighthouse label/select-name cung cấp chi tiết node liên quan.",
+    "expected": "Theo USA-01, placeholder không thay thế nhãn trường nhập.",
+    "owner": "Frontend",
+    "evidence": "lighthouse-v2/create-assignment-1366.png",
+    "retest": "Thêm nhãn rõ ràng, liên kết đúng ô nhập; kiểm lại ở UI-8 và Lighthouse."
+  },
+  {
+    "id": "QA-NFR-02",
+    "type": "Defect xác nhận",
+    "nfr": "USA-04",
+    "severity": "Medium",
+    "title": "Nút quay lại tạo lớp thiếu tên truy cập",
+    "steps": "Admin → tạo lớp → kiểm tra nút icon mũi tên quay lại.",
+    "actual": "Lighthouse button-name thất bại, nút không có tên truy cập phù hợp. Ảnh/DOM xác nhận nút chỉ có biểu tượng.",
+    "expected": "Nút chỉ có biểu tượng phải có tên truy cập theo USA-04.",
+    "owner": "Frontend",
+    "evidence": "lighthouse-v2/create-class-1366.html",
+    "retest": "Đặt accessible name theo ngôn ngữ; audit lại và thử thao tác bàn phím."
+  },
+  {
+    "id": "QA-NFR-03",
+    "type": "Vấn đề tài liệu, chưa đủ kết luận MAI-04 FAIL",
+    "nfr": "MAI-04",
+    "severity": "Medium",
+    "title": "Hướng dẫn tài khoản mẫu không dùng được sau thiết lập",
+    "steps": "Theo README mục 6, thử admin@eh.com và mật khẩu bất kỳ trên DB kiểm thử mới sau migration.",
+    "actual": "API 404 Tài khoản không tồn tại; browser vẫn ở Login với thông báo lỗi.",
+    "expected": "Cập nhật hướng dẫn account cho đúng thực tế. Không dùng lỗi demo-account riêng lẻ để suy ra tiêu chí khởi chạy của MAI-04 thất bại; cần hoàn tất fresh-member setup.",
+    "owner": "Docs/PM + Backend",
+    "evidence": "setup-browser.png",
+    "retest": "Thành viên khác làm lại hướng dẫn đầy đủ trên môi trường sạch."
+  },
+  {
+    "id": "QA-NFR-04",
+    "type": "Lỗi pipeline/test, chưa chứng minh lỗi sản phẩm",
+    "nfr": "MAI-06",
+    "severity": "High",
+    "title": "CI Frontend thất bại trên SHA candidate",
+    "steps": "Mở run 42653370189 và đối chiếu head_sha ec5f9ca.",
+    "actual": "CI lịch sử thất bại là có thật. Test không ổn định và trace xác nhận first có0 request, second có1 request. Mock oldRequest được cấp cho thao tác hiện hành, nên assertion nút Xóa sau resolve không kiểm đúng tình huống request cũ như tên case. Cần sửa precondition/callback của test trước khi đánh giá guard sản phẩm.",
+    "expected": "Các bước CI bắt buộc cho thành phần thay đổi phải thành công trên đúng commit nghiệm thu.",
+    "owner": "Frontend/DevOps",
+    "evidence": "ci-jobs-42653370189.json",
+    "retest": "Bảo đảm thao tác first/second thực sự tạo hai request đúng context; chạy lặp lại và CI đúng SHA release. Giữ nguyên bằng chứng CI thất bại lịch sử."
+  },
+  {
+    "id": "QA-NFR-05",
+    "type": "Thiếu minh chứng",
+    "nfr": "MAI-03",
+    "severity": "Medium",
+    "title": "Chưa có review Tester hoặc ngoại lệ quy trình cho PR323",
+    "steps": "Đối chiếu GitHub reviews với roster và DoD.",
+    "actual": "PR gọi Zawn-Tsu review; review APPROVED trả về chỉ của PM hotung9108.",
+    "expected": "Có bằng chứng review Tester theo quy trình hoặc ngoại lệ được ghi nhận rõ.",
+    "owner": "PM/Tester",
+    "evidence": "git-review.md",
+    "retest": "Bổ sung nguồn review/ngoại lệ thực tế; không dùng bình luận gọi review làm APPROVED."
+  },
+  {
+    "id": "QA-NFR-06",
+    "type": "Khuyến nghị hỗ trợ",
+    "nfr": "USA-04",
+    "severity": "Low",
+    "title": "Tương phản chữ và thứ tự heading",
+    "steps": "Xem audit color-contrast/heading-order trong 14 snapshot.",
+    "actual": "Login subtitle 3.46:1; Lighthouse kỳ vọng 4.5:1. Một số màn có heading-order và các trường có chữ nhãn nhưng chưa liên kết programmatic.",
+    "expected": "Cải thiện khả năng đọc và truy cập; không dùng audit/điểm làm ngưỡng nghiệm thu mới.",
+    "owner": "Frontend",
+    "evidence": "lighthouse-v2/login-1366.html",
+    "retest": "Đối chiếu node sau sửa, chạy lại audit và kiểm tra trực quan."
+  }
+]

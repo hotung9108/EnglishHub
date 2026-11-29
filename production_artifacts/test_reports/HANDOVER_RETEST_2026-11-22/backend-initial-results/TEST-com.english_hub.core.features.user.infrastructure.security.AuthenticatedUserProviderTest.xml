@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.features.user.infrastructure.security.AuthenticatedUserProviderTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-11-22T10:41:14.178Z" hostname="TUS" time="0.131">
+  <properties/>
+  <testcase name="rejectsAnActiveTeacherThroughTheAdminBoundary()" classname="com.english_hub.core.features.user.infrastructure.security.AuthenticatedUserProviderTest" time="0.037"/>
+  <testcase name="rejectsALockedUserEvenWhenTheTokenIsValid()" classname="com.english_hub.core.features.user.infrastructure.security.AuthenticatedUserProviderTest" time="0.002"/>
+  <testcase name="rejectsAnUnknownUser()" classname="com.english_hub.core.features.user.infrastructure.security.AuthenticatedUserProviderTest" time="0.003"/>
+  <testcase name="rejectsIdentityWithANonJwtPrincipalWithoutQueryingTheRepository()" classname="com.english_hub.core.features.user.infrastructure.security.AuthenticatedUserProviderTest" time="0.061"/>
+  <testcase name="returnsAnActiveUserFromTheRepository()" classname="com.english_hub.core.features.user.infrastructure.security.AuthenticatedUserProviderTest" time="0.002"/>
+  <testcase name="allowsOnlyAnActiveAdminThroughTheAdminBoundary()" classname="com.english_hub.core.features.user.infrastructure.security.AuthenticatedUserProviderTest" time="0.002"/>
+  <testcase name="rejectsASoftDeletedUserEvenWhenTheStatusIsActive()" classname="com.english_hub.core.features.user.infrastructure.security.AuthenticatedUserProviderTest" time="0.003"/>
+  <testcase name="rejectsARequestWithoutAuthentication()" classname="com.english_hub.core.features.user.infrastructure.security.AuthenticatedUserProviderTest" time="0.003"/>
+  <testcase name="rejectsAnAuthenticationWithANonJwtPrincipal()" classname="com.english_hub.core.features.user.infrastructure.security.AuthenticatedUserProviderTest" time="0.003"/>
+  <testcase name="returnsTeacherIdentityWithoutQueryingTheRepository()" classname="com.english_hub.core.features.user.infrastructure.security.AuthenticatedUserProviderTest" time="0.003"/>
+  <testcase name="returnsStudentIdentityWithoutQueryingTheRepository()" classname="com.english_hub.core.features.user.infrastructure.security.AuthenticatedUserProviderTest" time="0.001"/>
+  <testcase name="rejectsIdentityWithoutAuthenticationWithoutQueryingTheRepository()" classname="com.english_hub.core.features.user.infrastructure.security.AuthenticatedUserProviderTest" time="0.001"/>
+  <testcase name="returnsAdminIdentityWithoutQueryingTheRepository()" classname="com.english_hub.core.features.user.infrastructure.security.AuthenticatedUserProviderTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

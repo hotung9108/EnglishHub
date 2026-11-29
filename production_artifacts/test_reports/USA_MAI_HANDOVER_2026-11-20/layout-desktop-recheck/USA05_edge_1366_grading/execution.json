@@ -1,0 +1,68 @@
+{
+  "id": "USA05_edge_1366_grading",
+  "parentId": "NFR_008",
+  "title": "Edge desktop layout recheck grading",
+  "requirement": "USA05",
+  "requirementDecisionIds": [
+    "SRS-USA-05"
+  ],
+  "variant": {
+    "browser": "edge",
+    "width": 1366,
+    "height": 768,
+    "form": "grading"
+  },
+  "startedAt": "2026-11-20T15:39:13.505Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:39:13.506Z",
+      "status": "PASSED",
+      "durationMs": 599
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:39:14.107Z",
+      "status": "PASSED",
+      "durationMs": 4245
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-20T15:39:18.353Z",
+      "status": "FAILED",
+      "error": "TimeoutError: Missing visible control #login-email\nWait timed out after 10034ms",
+      "stack": "TimeoutError: Missing visible control #login-email\nWait timed out after 10034ms\n    at D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\node_modules\\selenium-webdriver\\lib\\webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)",
+      "durationMs": 11063
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:39:29.706Z",
+      "status": "PASSED",
+      "durationMs": 126
+    }
+  ],
+  "screenshots": [
+    "USA05_edge_1366_grading/001-failure.png",
+    "USA05_edge_1366_grading/002-final.png"
+  ],
+  "evidence": [
+    "USA05_edge_1366_grading/browser-network-and-loading.json",
+    "USA05_edge_1366_grading/api-responses.json"
+  ],
+  "actualData": {
+    "assignmentId": 1287,
+    "title": "SEL1795189114808c75f6d-WRITING-14cd7524ba",
+    "submissionId": 910,
+    "skill": "WRITING",
+    "maxScore": 10
+  },
+  "status": "FAILED",
+  "reason": "TimeoutError: Missing visible control #login-email\nWait timed out after 10034ms",
+  "failureType": "UI_WAIT_MISMATCH",
+  "durationMs": 16328,
+  "finishedAt": "2026-11-20T15:39:29.833Z"
+}

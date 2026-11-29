@@ -1,0 +1,451 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>[API USER] Lỗi 500 Internal Server Error khi gọi `PUT /api/v1/admin/users/{id}` (EAM-688)</title><style>body{font:16px/1.6 Segoe UI,Arial;max-width:1150px;margin:36px auto;padding:0 24px;color:#172b4d}a{color:#0756a5}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccd6e0;padding:10px;text-align:left;vertical-align:top}th{background:#edf3fa}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f2f5f8;padding:16px} .note{background:#fff4d6;padding:16px}details{margin:12px 0}</style><body><h1>[API USER] Lỗi 500 Internal Server Error khi gọi `PUT /api/v1/admin/users/{id}` (EAM-688)</h1><p><a href="../../index.html">← Tổng hợp</a> · <a href="https://github.com/hotung9108/EnglishHub/issues/38">Issue gốc #38</a> · <a href="evidence.json">Bằng chứng JSON</a></p><p><b>Chưa tái hiện</b></p><p>Đã thử hai commit ứng viên, admin cập nhật trả 200. Chưa tái hiện lỗi 500 cũ.</p><p>Issue tạo: 2026-09-21T16:31:05Z. Tái hiện mới: 17/11/2026. Commit là ứng viên khôi phục từ lịch sử local, chưa xác minh trùng image từng triển khai.</p><h2>Commit cfc8d3f — HTTP 200</h2><p>Admin update student profile</p><p>Thời điểm UTC: 2026-11-17T08:05:37.041733+00:00</p><pre>{
+  &quot;issue&quot;: 38,
+  &quot;caseId&quot;: &quot;688&quot;,
+  &quot;label&quot;: &quot;Admin update student profile&quot;,
+  &quot;eventIndex&quot;: 8,
+  &quot;expectedSatisfied&quot;: true,
+  &quot;replayStatus&quot;: &quot;EXPECTATION_PASSED&quot;,
+  &quot;actualHttpStatus&quot;: 200,
+  &quot;artifact&quot;: &quot;cfc8d3f/issue-reproductions.json&quot;,
+  &quot;commit&quot;: &quot;cfc8d3f0d27bbb8c863b20d854cbfb2143a1a501&quot;
+}</pre><h3>Request / response kiểm chứng</h3><pre>{
+  &quot;at&quot;: &quot;2026-11-17T08:05:37.041733+00:00&quot;,
+  &quot;method&quot;: &quot;PUT&quot;,
+  &quot;path&quot;: &quot;/admin/users/4&quot;,
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;request&quot;: {
+    &quot;fullName&quot;: &quot;Replay Updated Student&quot;,
+    &quot;phone&quot;: &quot;0908888888&quot;,
+    &quot;studentCode&quot;: &quot;REPLAY0001&quot;,
+    &quot;dateOfBirth&quot;: &quot;2005-02-20&quot;,
+    &quot;parentPhone&quot;: &quot;0901111222&quot;
+  },
+  &quot;headers&quot;: {
+    &quot;Content-Type&quot;: &quot;application/json&quot;,
+    &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+  },
+  &quot;status&quot;: 200,
+  &quot;response&quot;: {
+    &quot;message&quot;: &quot;Cập nhật người dùng thành công.&quot;
+  },
+  &quot;elapsedMs&quot;: 32
+}</pre><details><summary>Toàn bộ bước chuẩn bị theo thứ tự (đăng nhập, tạo dữ liệu, thao tác)</summary><pre>[
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:05:35.952690+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/auth/login&quot;,
+    &quot;role&quot;: null,
+    &quot;request&quot;: {
+      &quot;email&quot;: &quot;admin-cfc8d3f@example.invalid&quot;,
+      &quot;password&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đăng nhập thành công.&quot;,
+      &quot;accessToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;refreshToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;user&quot;: {
+        &quot;id&quot;: 1,
+        &quot;fullName&quot;: &quot;Replay admin&quot;,
+        &quot;email&quot;: &quot;admin-cfc8d3f@example.invalid&quot;,
+        &quot;role&quot;: &quot;ADMIN&quot;
+      }
+    },
+    &quot;elapsedMs&quot;: 141
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:05:36.020053+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/auth/login&quot;,
+    &quot;role&quot;: null,
+    &quot;request&quot;: {
+      &quot;email&quot;: &quot;teacher-cfc8d3f@example.invalid&quot;,
+      &quot;password&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đăng nhập thành công.&quot;,
+      &quot;accessToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;refreshToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;user&quot;: {
+        &quot;id&quot;: 2,
+        &quot;fullName&quot;: &quot;Replay teacher&quot;,
+        &quot;email&quot;: &quot;teacher-cfc8d3f@example.invalid&quot;,
+        &quot;role&quot;: &quot;TEACHER&quot;
+      }
+    },
+    &quot;elapsedMs&quot;: 62
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:05:36.087199+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/auth/login&quot;,
+    &quot;role&quot;: null,
+    &quot;request&quot;: {
+      &quot;email&quot;: &quot;otherteacher-cfc8d3f@example.invalid&quot;,
+      &quot;password&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đăng nhập thành công.&quot;,
+      &quot;accessToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;refreshToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;user&quot;: {
+        &quot;id&quot;: 3,
+        &quot;fullName&quot;: &quot;Replay otherTeacher&quot;,
+        &quot;email&quot;: &quot;otherteacher-cfc8d3f@example.invalid&quot;,
+        &quot;role&quot;: &quot;TEACHER&quot;
+      }
+    },
+    &quot;elapsedMs&quot;: 78
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:05:36.156554+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/auth/login&quot;,
+    &quot;role&quot;: null,
+    &quot;request&quot;: {
+      &quot;email&quot;: &quot;member-cfc8d3f@example.invalid&quot;,
+      &quot;password&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đăng nhập thành công.&quot;,
+      &quot;accessToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;refreshToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;user&quot;: {
+        &quot;id&quot;: 4,
+        &quot;fullName&quot;: &quot;Replay member&quot;,
+        &quot;email&quot;: &quot;member-cfc8d3f@example.invalid&quot;,
+        &quot;role&quot;: &quot;STUDENT&quot;
+      }
+    },
+    &quot;elapsedMs&quot;: 63
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:05:36.236901+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/auth/login&quot;,
+    &quot;role&quot;: null,
+    &quot;request&quot;: {
+      &quot;email&quot;: &quot;nonmember-cfc8d3f@example.invalid&quot;,
+      &quot;password&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đăng nhập thành công.&quot;,
+      &quot;accessToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;refreshToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;user&quot;: {
+        &quot;id&quot;: 5,
+        &quot;fullName&quot;: &quot;Replay nonMember&quot;,
+        &quot;email&quot;: &quot;nonmember-cfc8d3f@example.invalid&quot;,
+        &quot;role&quot;: &quot;STUDENT&quot;
+      }
+    },
+    &quot;elapsedMs&quot;: 78
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:05:36.306040+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/auth/login&quot;,
+    &quot;role&quot;: null,
+    &quot;request&quot;: {
+      &quot;email&quot;: &quot;available-cfc8d3f@example.invalid&quot;,
+      &quot;password&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đăng nhập thành công.&quot;,
+      &quot;accessToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;refreshToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;user&quot;: {
+        &quot;id&quot;: 6,
+        &quot;fullName&quot;: &quot;Replay available&quot;,
+        &quot;email&quot;: &quot;available-cfc8d3f@example.invalid&quot;,
+        &quot;role&quot;: &quot;STUDENT&quot;
+      }
+    },
+    &quot;elapsedMs&quot;: 78
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:05:36.831572+00:00&quot;,
+    &quot;method&quot;: &quot;PUT&quot;,
+    &quot;path&quot;: &quot;/users/me&quot;,
+    &quot;role&quot;: &quot;teacher&quot;,
+    &quot;request&quot;: {
+      &quot;fullName&quot;: &quot;Replay Updated Teacher&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Cập nhật thông tin thành công.&quot;
+    },
+    &quot;elapsedMs&quot;: 516
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:05:37.006661+00:00&quot;,
+    &quot;method&quot;: &quot;PATCH&quot;,
+    &quot;path&quot;: &quot;/users/me/password&quot;,
+    &quot;role&quot;: &quot;teacher&quot;,
+    &quot;request&quot;: {
+      &quot;currentPassword&quot;: &quot;[REDACTED]&quot;,
+      &quot;newPassword&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đổi mật khẩu thành công.&quot;
+    },
+    &quot;elapsedMs&quot;: 187
+  }
+]</pre></details><h2>Commit b3ad99a — HTTP 200</h2><p>Admin update student expected200, historical500</p><p>Thời điểm UTC: 2026-11-17T08:13:09.996140+00:00</p><pre>{
+  &quot;issue&quot;: 38,
+  &quot;caseId&quot;: &quot;688&quot;,
+  &quot;label&quot;: &quot;Admin update student expected200, historical500&quot;,
+  &quot;eventIndex&quot;: 8,
+  &quot;expectedSatisfied&quot;: true,
+  &quot;replayStatus&quot;: &quot;EXPECTATION_PASSED&quot;,
+  &quot;actualHttpStatus&quot;: 200,
+  &quot;artifact&quot;: &quot;b3ad99a/targeted-v3/issue-reproductions.json&quot;,
+  &quot;commit&quot;: &quot;b3ad99a556be97f2f4c0760c42a1399dd1a179a9&quot;
+}</pre><h3>Request / response kiểm chứng</h3><pre>{
+  &quot;at&quot;: &quot;2026-11-17T08:13:09.996140+00:00&quot;,
+  &quot;method&quot;: &quot;PUT&quot;,
+  &quot;path&quot;: &quot;/admin/users/4&quot;,
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;request&quot;: {
+    &quot;fullName&quot;: &quot;Replay Updated Student&quot;,
+    &quot;phone&quot;: &quot;0908888888&quot;,
+    &quot;studentCode&quot;: &quot;REPLAY0001&quot;,
+    &quot;dateOfBirth&quot;: &quot;2005-02-20&quot;,
+    &quot;parentPhone&quot;: &quot;0901111222&quot;
+  },
+  &quot;headers&quot;: {
+    &quot;Content-Type&quot;: &quot;application/json&quot;,
+    &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+  },
+  &quot;status&quot;: 200,
+  &quot;response&quot;: {
+    &quot;message&quot;: &quot;Cập nhật người dùng thành công.&quot;
+  },
+  &quot;elapsedMs&quot;: 32
+}</pre><details><summary>Toàn bộ bước chuẩn bị theo thứ tự (đăng nhập, tạo dữ liệu, thao tác)</summary><pre>[
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:13:09.346860+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/auth/login&quot;,
+    &quot;role&quot;: null,
+    &quot;request&quot;: {
+      &quot;email&quot;: &quot;admin-b3ad99a@example.invalid&quot;,
+      &quot;password&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đăng nhập thành công.&quot;,
+      &quot;accessToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;refreshToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;user&quot;: {
+        &quot;id&quot;: 1,
+        &quot;fullName&quot;: &quot;Replay admin&quot;,
+        &quot;email&quot;: &quot;admin-b3ad99a@example.invalid&quot;,
+        &quot;role&quot;: &quot;ADMIN&quot;
+      }
+    },
+    &quot;elapsedMs&quot;: 312
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:13:09.428972+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/auth/login&quot;,
+    &quot;role&quot;: null,
+    &quot;request&quot;: {
+      &quot;email&quot;: &quot;teacher-b3ad99a@example.invalid&quot;,
+      &quot;password&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đăng nhập thành công.&quot;,
+      &quot;accessToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;refreshToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;user&quot;: {
+        &quot;id&quot;: 2,
+        &quot;fullName&quot;: &quot;Replay teacher&quot;,
+        &quot;email&quot;: &quot;teacher-b3ad99a@example.invalid&quot;,
+        &quot;role&quot;: &quot;TEACHER&quot;
+      }
+    },
+    &quot;elapsedMs&quot;: 94
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:13:09.499908+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/auth/login&quot;,
+    &quot;role&quot;: null,
+    &quot;request&quot;: {
+      &quot;email&quot;: &quot;otherteacher-b3ad99a@example.invalid&quot;,
+      &quot;password&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đăng nhập thành công.&quot;,
+      &quot;accessToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;refreshToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;user&quot;: {
+        &quot;id&quot;: 3,
+        &quot;fullName&quot;: &quot;Replay otherTeacher&quot;,
+        &quot;email&quot;: &quot;otherteacher-b3ad99a@example.invalid&quot;,
+        &quot;role&quot;: &quot;TEACHER&quot;
+      }
+    },
+    &quot;elapsedMs&quot;: 63
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:13:09.574671+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/auth/login&quot;,
+    &quot;role&quot;: null,
+    &quot;request&quot;: {
+      &quot;email&quot;: &quot;member-b3ad99a@example.invalid&quot;,
+      &quot;password&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đăng nhập thành công.&quot;,
+      &quot;accessToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;refreshToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;user&quot;: {
+        &quot;id&quot;: 4,
+        &quot;fullName&quot;: &quot;Replay member&quot;,
+        &quot;email&quot;: &quot;member-b3ad99a@example.invalid&quot;,
+        &quot;role&quot;: &quot;STUDENT&quot;
+      }
+    },
+    &quot;elapsedMs&quot;: 78
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:13:09.666442+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/auth/login&quot;,
+    &quot;role&quot;: null,
+    &quot;request&quot;: {
+      &quot;email&quot;: &quot;nonmember-b3ad99a@example.invalid&quot;,
+      &quot;password&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đăng nhập thành công.&quot;,
+      &quot;accessToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;refreshToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;user&quot;: {
+        &quot;id&quot;: 5,
+        &quot;fullName&quot;: &quot;Replay nonMember&quot;,
+        &quot;email&quot;: &quot;nonmember-b3ad99a@example.invalid&quot;,
+        &quot;role&quot;: &quot;STUDENT&quot;
+      }
+    },
+    &quot;elapsedMs&quot;: 94
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:13:09.747766+00:00&quot;,
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/auth/login&quot;,
+    &quot;role&quot;: null,
+    &quot;request&quot;: {
+      &quot;email&quot;: &quot;available-b3ad99a@example.invalid&quot;,
+      &quot;password&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đăng nhập thành công.&quot;,
+      &quot;accessToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;refreshToken&quot;: &quot;[REDACTED]&quot;,
+      &quot;user&quot;: {
+        &quot;id&quot;: 6,
+        &quot;fullName&quot;: &quot;Replay available&quot;,
+        &quot;email&quot;: &quot;available-b3ad99a@example.invalid&quot;,
+        &quot;role&quot;: &quot;STUDENT&quot;
+      }
+    },
+    &quot;elapsedMs&quot;: 78
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:13:09.817919+00:00&quot;,
+    &quot;method&quot;: &quot;PUT&quot;,
+    &quot;path&quot;: &quot;/users/me&quot;,
+    &quot;role&quot;: &quot;teacher&quot;,
+    &quot;request&quot;: {
+      &quot;fullName&quot;: &quot;Replay Updated Teacher&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Cập nhật thông tin thành công.&quot;
+    },
+    &quot;elapsedMs&quot;: 62
+  },
+  {
+    &quot;at&quot;: &quot;2026-11-17T08:13:09.971743+00:00&quot;,
+    &quot;method&quot;: &quot;PATCH&quot;,
+    &quot;path&quot;: &quot;/users/me/password&quot;,
+    &quot;role&quot;: &quot;teacher&quot;,
+    &quot;request&quot;: {
+      &quot;currentPassword&quot;: &quot;[REDACTED]&quot;,
+      &quot;newPassword&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;headers&quot;: {
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;[REDACTED]&quot;
+    },
+    &quot;status&quot;: 200,
+    &quot;response&quot;: {
+      &quot;message&quot;: &quot;Đổi mật khẩu thành công.&quot;
+    },
+    &quot;elapsedMs&quot;: 156
+  }
+]</pre></details><h2>Nguồn đính kèm gốc</h2><p>Tệp từ phần mô tả và bình luận có thể là phát hiện ban đầu hoặc retest sau sửa. Giữ nguồn và hash, không coi mọi tệp là bằng chứng FAIL ban đầu.</p><p><a href="https://github.com/user-attachments/files/33438177/BANG-CHUNG.html">Tệp gốc</a> · nguồn: https://github.com/hotung9108/EnglishHub/issues/38#issuecomment-6169735564 · SHA-256: <code>b404f378d80bad6e7c23d42914605d0a04893b9c2e05a0bb6718ec188974dd55</code></p></body></html>

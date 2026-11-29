@@ -1,0 +1,1011 @@
+[
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "hoang.thanh.ngan@hotung9108.me",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 1,
+        "fullName": "Hoàng Thanh Ngân",
+        "email": "hoang.thanh.ngan@hotung9108.me",
+        "role": "ADMIN"
+      }
+    },
+    "durationMs": 843,
+    "at": "2026-11-20T15:30:02.907Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium teacher aajffcbeje",
+      "email": "sel17951886015483c6b54-teacher-0a95fcbe9e@example.invalid",
+      "password": "[REDACTED]",
+      "role": "TEACHER"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 3079,
+        "email": "sel17951886015483c6b54-teacher-0a95fcbe9e@example.invalid",
+        "role": "TEACHER"
+      }
+    },
+    "durationMs": 591,
+    "at": "2026-11-20T15:30:03.577Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "sel17951886015483c6b54-teacher-0a95fcbe9e@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 3079,
+        "fullName": "Selenium teacher aajffcbeje",
+        "email": "sel17951886015483c6b54-teacher-0a95fcbe9e@example.invalid",
+        "role": "TEACHER"
+      }
+    },
+    "durationMs": 651,
+    "at": "2026-11-20T15:30:04.229Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium student bccccfhebc",
+      "email": "sel17951886015483c6b54-student-1c2ccf7eb2@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 3080,
+        "email": "sel17951886015483c6b54-student-1c2ccf7eb2@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 463,
+    "at": "2026-11-20T15:30:04.698Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "sel17951886015483c6b54-student-1c2ccf7eb2@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 3080,
+        "fullName": "Selenium student bccccfhebc",
+        "email": "sel17951886015483c6b54-student-1c2ccf7eb2@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 634,
+    "at": "2026-11-20T15:30:05.338Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium outsider gbcbabdcbj",
+      "email": "sel17951886015483c6b54-outsider-6b2b01dc19@example.invalid",
+      "password": "[REDACTED]",
+      "role": "TEACHER"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 3081,
+        "email": "sel17951886015483c6b54-outsider-6b2b01dc19@example.invalid",
+        "role": "TEACHER"
+      }
+    },
+    "durationMs": 799,
+    "at": "2026-11-20T15:30:06.140Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "sel17951886015483c6b54-outsider-6b2b01dc19@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 3081,
+        "fullName": "Selenium outsider gbcbabdcbj",
+        "email": "sel17951886015483c6b54-outsider-6b2b01dc19@example.invalid",
+        "role": "TEACHER"
+      }
+    },
+    "durationMs": 342,
+    "at": "2026-11-20T15:30:06.484Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium other hefcbacafc",
+      "email": "sel17951886015483c6b54-other-7e52ba2a52@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 3082,
+        "email": "sel17951886015483c6b54-other-7e52ba2a52@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 516,
+    "at": "2026-11-20T15:30:07.002Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "sel17951886015483c6b54-other-7e52ba2a52@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 3082,
+        "fullName": "Selenium other hefcbacafc",
+        "email": "sel17951886015483c6b54-other-7e52ba2a52@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 387,
+    "at": "2026-11-20T15:30:07.391Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium locked bihidbeiif",
+      "email": "sel17951886015483c6b54-locked-187831e88f@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 3083,
+        "email": "sel17951886015483c6b54-locked-187831e88f@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 548,
+    "at": "2026-11-20T15:30:07.941Z"
+  },
+  {
+    "role": "admin",
+    "method": "PATCH",
+    "path": "/admin/users/3083/status",
+    "request": {
+      "status": "LOCKED"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã khoá tài khoản."
+    },
+    "durationMs": 433,
+    "at": "2026-11-20T15:30:08.377Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel17951886015483c6b54-locked-187831e88f%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 3083,
+          "fullName": "Selenium locked bihidbeiif",
+          "email": "sel17951886015483c6b54-locked-187831e88f@example.invalid",
+          "role": "STUDENT",
+          "status": "LOCKED"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 206,
+    "at": "2026-11-20T15:30:08.586Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium profile befcecbidc",
+      "email": "sel17951886015483c6b54-profile-be5cecb83c@example.invalid",
+      "password": "[REDACTED]",
+      "role": "ADMIN"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 3084,
+        "email": "sel17951886015483c6b54-profile-be5cecb83c@example.invalid",
+        "role": "ADMIN"
+      }
+    },
+    "durationMs": 393,
+    "at": "2026-11-20T15:30:08.984Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "sel17951886015483c6b54-profile-be5cecb83c@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 3084,
+        "fullName": "Selenium profile befcecbidc",
+        "email": "sel17951886015483c6b54-profile-be5cecb83c@example.invalid",
+        "role": "ADMIN"
+      }
+    },
+    "durationMs": 453,
+    "at": "2026-11-20T15:30:09.439Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium empty aebdiefdfb",
+      "email": "sel17951886015483c6b54-empty-0e1384fd51@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 3085,
+        "email": "sel17951886015483c6b54-empty-0e1384fd51@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 575,
+    "at": "2026-11-20T15:30:10.016Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "sel17951886015483c6b54-empty-0e1384fd51@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 3085,
+        "fullName": "Selenium empty aebdiefdfb",
+        "email": "sel17951886015483c6b54-empty-0e1384fd51@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 419,
+    "at": "2026-11-20T15:30:10.438Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/classes",
+    "request": {
+      "name": "SEL17951886015483c6b54-Main-a4d25f",
+      "level": "B1",
+      "teacherId": 3079,
+      "startDate": "2026-11-13",
+      "endDate": "2027-11-20"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo lớp thành công.",
+      "id": 419
+    },
+    "durationMs": 492,
+    "at": "2026-11-20T15:30:11.008Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/classes",
+    "request": {
+      "name": "SEL17951886015483c6b54-Foreign-76affd",
+      "level": "B1",
+      "teacherId": 3081,
+      "startDate": "2026-11-13",
+      "endDate": "2027-11-20"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo lớp thành công.",
+      "id": 420
+    },
+    "durationMs": 344,
+    "at": "2026-11-20T15:30:11.376Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/classes/419/members",
+    "request": {
+      "studentId": 3080
+    },
+    "status": 201,
+    "response": {
+      "message": "Đã thêm học viên vào lớp.",
+      "memberId": 1300
+    },
+    "durationMs": 328,
+    "at": "2026-11-20T15:30:11.710Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/classes/419/members",
+    "request": {
+      "studentId": 3082
+    },
+    "status": 201,
+    "response": {
+      "message": "Đã thêm học viên vào lớp.",
+      "memberId": 1301
+    },
+    "durationMs": 426,
+    "at": "2026-11-20T15:30:12.139Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/classes/420/members",
+    "request": {
+      "studentId": 3082
+    },
+    "status": 201,
+    "response": {
+      "message": "Đã thêm học viên vào lớp.",
+      "memberId": 1302
+    },
+    "durationMs": 382,
+    "at": "2026-11-20T15:30:12.524Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium UiAdmin hfgafehddd",
+      "email": "sel17951886015483c6b54-uiadmin-7f6a5473dd@example.invalid",
+      "password": "[REDACTED]",
+      "role": "ADMIN"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 3086,
+        "email": "sel17951886015483c6b54-uiadmin-7f6a5473dd@example.invalid",
+        "role": "ADMIN"
+      }
+    },
+    "durationMs": 367,
+    "at": "2026-11-20T15:30:12.894Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/classes/420/members/1302",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá học viên khỏi lớp."
+    },
+    "durationMs": 476,
+    "at": "2026-11-20T15:30:55.438Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/classes/419/members/1301",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá học viên khỏi lớp."
+    },
+    "durationMs": 267,
+    "at": "2026-11-20T15:30:55.707Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/classes/419/members/1300",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá học viên khỏi lớp."
+    },
+    "durationMs": 320,
+    "at": "2026-11-20T15:30:56.029Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/420",
+    "status": 200,
+    "response": {
+      "id": 420,
+      "name": "SEL17951886015483c6b54-Foreign-76affd",
+      "level": "B1",
+      "description": null,
+      "startDate": "2026-11-13",
+      "endDate": "2027-11-20",
+      "status": "ACTIVE",
+      "teacher": {
+        "id": 3081,
+        "fullName": "Selenium outsider gbcbabdcbj"
+      },
+      "memberCount": 0
+    },
+    "durationMs": 325,
+    "at": "2026-11-20T15:30:56.356Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/420/members",
+    "status": 200,
+    "response": {
+      "data": []
+    },
+    "durationMs": 350,
+    "at": "2026-11-20T15:30:56.707Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/classes/420",
+    "status": 200,
+    "response": {
+      "message": "Xoá lớp học thành công."
+    },
+    "durationMs": 354,
+    "at": "2026-11-20T15:30:57.062Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/420",
+    "status": 404,
+    "response": {
+      "error": "Không tìm thấy lớp học."
+    },
+    "durationMs": 203,
+    "at": "2026-11-20T15:30:57.266Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/419",
+    "status": 200,
+    "response": {
+      "id": 419,
+      "name": "SEL17951886015483c6b54-Main-a4d25f",
+      "level": "B1",
+      "description": null,
+      "startDate": "2026-11-13",
+      "endDate": "2027-11-20",
+      "status": "ACTIVE",
+      "teacher": {
+        "id": 3079,
+        "fullName": "Selenium teacher aajffcbeje"
+      },
+      "memberCount": 0
+    },
+    "durationMs": 424,
+    "at": "2026-11-20T15:30:57.692Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/419/members",
+    "status": 200,
+    "response": {
+      "data": []
+    },
+    "durationMs": 360,
+    "at": "2026-11-20T15:30:58.053Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/classes/419",
+    "status": 200,
+    "response": {
+      "message": "Xoá lớp học thành công."
+    },
+    "durationMs": 390,
+    "at": "2026-11-20T15:30:58.444Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/419",
+    "status": 404,
+    "response": {
+      "error": "Không tìm thấy lớp học."
+    },
+    "durationMs": 270,
+    "at": "2026-11-20T15:30:58.715Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel17951886015483c6b54-uiadmin-7f6a5473dd%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 3086,
+          "fullName": "Selenium UiAdmin hfgafehddd",
+          "email": "sel17951886015483c6b54-uiadmin-7f6a5473dd@example.invalid",
+          "role": "ADMIN",
+          "status": "ACTIVE"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 220,
+    "at": "2026-11-20T15:30:58.938Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/3086",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 392,
+    "at": "2026-11-20T15:30:59.331Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel17951886015483c6b54-uiadmin-7f6a5473dd%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 228,
+    "at": "2026-11-20T15:30:59.560Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel17951886015483c6b54-empty-0e1384fd51%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 3085,
+          "fullName": "Selenium empty aebdiefdfb",
+          "email": "sel17951886015483c6b54-empty-0e1384fd51@example.invalid",
+          "role": "STUDENT",
+          "status": "ACTIVE"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 166,
+    "at": "2026-11-20T15:30:59.729Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/3085",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 447,
+    "at": "2026-11-20T15:31:00.177Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel17951886015483c6b54-empty-0e1384fd51%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 193,
+    "at": "2026-11-20T15:31:00.371Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel17951886015483c6b54-profile-be5cecb83c%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 3084,
+          "fullName": "Selenium profile befcecbidc",
+          "email": "sel17951886015483c6b54-profile-be5cecb83c@example.invalid",
+          "role": "ADMIN",
+          "status": "ACTIVE"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 251,
+    "at": "2026-11-20T15:31:00.624Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/3084",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 340,
+    "at": "2026-11-20T15:31:00.965Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel17951886015483c6b54-profile-be5cecb83c%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 166,
+    "at": "2026-11-20T15:31:01.133Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel17951886015483c6b54-locked-187831e88f%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 3083,
+          "fullName": "Selenium locked bihidbeiif",
+          "email": "sel17951886015483c6b54-locked-187831e88f@example.invalid",
+          "role": "STUDENT",
+          "status": "LOCKED"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 170,
+    "at": "2026-11-20T15:31:01.305Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/3083",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 333,
+    "at": "2026-11-20T15:31:01.639Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel17951886015483c6b54-locked-187831e88f%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 226,
+    "at": "2026-11-20T15:31:01.867Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel17951886015483c6b54-other-7e52ba2a52%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 3082,
+          "fullName": "Selenium other hefcbacafc",
+          "email": "sel17951886015483c6b54-other-7e52ba2a52@example.invalid",
+          "role": "STUDENT",
+          "status": "ACTIVE"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 453,
+    "at": "2026-11-20T15:31:02.322Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/3082",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 419,
+    "at": "2026-11-20T15:31:02.742Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel17951886015483c6b54-other-7e52ba2a52%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 194,
+    "at": "2026-11-20T15:31:02.937Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel17951886015483c6b54-outsider-6b2b01dc19%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 3081,
+          "fullName": "Selenium outsider gbcbabdcbj",
+          "email": "sel17951886015483c6b54-outsider-6b2b01dc19@example.invalid",
+          "role": "TEACHER",
+          "status": "ACTIVE"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 181,
+    "at": "2026-11-20T15:31:03.121Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/3081",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 392,
+    "at": "2026-11-20T15:31:03.514Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel17951886015483c6b54-outsider-6b2b01dc19%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 218,
+    "at": "2026-11-20T15:31:03.734Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel17951886015483c6b54-student-1c2ccf7eb2%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 3080,
+          "fullName": "Selenium student bccccfhebc",
+          "email": "sel17951886015483c6b54-student-1c2ccf7eb2@example.invalid",
+          "role": "STUDENT",
+          "status": "ACTIVE"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 179,
+    "at": "2026-11-20T15:31:03.915Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/3080",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 384,
+    "at": "2026-11-20T15:31:04.300Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel17951886015483c6b54-student-1c2ccf7eb2%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 220,
+    "at": "2026-11-20T15:31:04.522Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel17951886015483c6b54-teacher-0a95fcbe9e%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 3079,
+          "fullName": "Selenium teacher aajffcbeje",
+          "email": "sel17951886015483c6b54-teacher-0a95fcbe9e@example.invalid",
+          "role": "TEACHER",
+          "status": "ACTIVE"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 221,
+    "at": "2026-11-20T15:31:04.746Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/admin/users/3079",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá người dùng."
+    },
+    "durationMs": 374,
+    "at": "2026-11-20T15:31:05.121Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel17951886015483c6b54-teacher-0a95fcbe9e%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 214,
+    "at": "2026-11-20T15:31:05.336Z"
+  }
+]

@@ -1,0 +1,85 @@
+{
+  "id": "reset-student",
+  "bugs": [
+    "BUG-01"
+  ],
+  "startedAt": "2026-11-17T07:31:24.198Z",
+  "steps": [
+    "Admin mở hồ sơ học viên fixture → Bảo mật → Đặt lại mật khẩu.",
+    "Nhập mật khẩu mới hợp lệ, bấm Xác nhận.",
+    "Đọc request cập nhật; thử đăng nhập API bằng mật khẩu mới và mật khẩu cũ."
+  ],
+  "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\LIVE_REPLAY_2026-11-17_R7\\manual-priority\\reset-student",
+  "status": "REPRODUCED",
+  "url": "https://staging.hotung9108.me/admin/students/1586",
+  "actual": {
+    "targetId": 1586,
+    "email": "sel17949006742526a58d4-resettarget-8c3c4e38fc@example.invalid",
+    "newCredentialStatus": 401,
+    "oldCredentialStatus": 200,
+    "uiText": "Quay lại danh sách\nKhông có dữ liệu để cập nhật.\nRI\nSelenium ResetTarget icdceedifc\nHV-1586\nHoạt động\nKhóa tài khoản\nsel17949006742526a58d4-resettarget-8c3c4e38fc@example.invalid\nBài đã hoàn thành:\n0 bài\nĐiểm TB: 0%\n0 kỹ năng\nThông tin cá nhân & Hồ sơ\nTiến độ học tập\nNhận xét định kỳ\n0\nBảo mật & Tài khoản\nBảo mật & Tài khoản\nQuản trị viên có toàn quyền cấp lại mật khẩu mới hoặc khóa phiên đăng nhập đối với tài khoản học viên này.\nĐặt lại mật khẩu\nĐặt lại mật khẩu\nĐặt lại mật khẩu cho học viên Selenium ResetTarget icdceedifc (HV-1586)\nMật khẩu mới\nHủy\nXác nhận"
+  },
+  "conclusion": "Đã bấm reset và ghi phản hồi UI/API; đăng nhập mật khẩu mới HTTP 401, mật khẩu cũ HTTP 200. Không mặc định UI báo thành công.",
+  "apiEvents": [
+    {
+      "role": "admin",
+      "method": "POST",
+      "path": "/admin/users",
+      "request": {
+        "fullName": "Selenium ResetTarget icdceedifc",
+        "email": "sel17949006742526a58d4-resettarget-8c3c4e38fc@example.invalid",
+        "password": "[REDACTED]",
+        "role": "STUDENT"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo tài khoản thành công.",
+        "user": {
+          "id": 1586,
+          "email": "sel17949006742526a58d4-resettarget-8c3c4e38fc@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 404,
+      "at": "2026-11-17T07:31:24.603Z"
+    },
+    {
+      "role": null,
+      "method": "POST",
+      "path": "/auth/login",
+      "request": {
+        "email": "sel17949006742526a58d4-resettarget-8c3c4e38fc@example.invalid",
+        "password": "[REDACTED]"
+      },
+      "status": 401,
+      "response": {
+        "error": "Email hoặc mật khẩu không chính xác."
+      },
+      "durationMs": 438,
+      "at": "2026-11-17T07:31:29.953Z"
+    },
+    {
+      "role": null,
+      "method": "POST",
+      "path": "/auth/login",
+      "request": {
+        "email": "sel17949006742526a58d4-resettarget-8c3c4e38fc@example.invalid",
+        "password": "[REDACTED]"
+      },
+      "status": 200,
+      "response": {
+        "message": "Đăng nhập thành công.",
+        "accessToken": "[REDACTED]",
+        "refreshToken": "[REDACTED]",
+        "user": {
+          "id": 1586,
+          "fullName": "Selenium ResetTarget icdceedifc",
+          "email": "sel17949006742526a58d4-resettarget-8c3c4e38fc@example.invalid",
+          "role": "STUDENT"
+        }
+      },
+      "durationMs": 376,
+      "at": "2026-11-17T07:31:30.330Z"
+    }
+  ]
+}

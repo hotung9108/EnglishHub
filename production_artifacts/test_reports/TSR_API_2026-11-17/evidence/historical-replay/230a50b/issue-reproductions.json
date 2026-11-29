@@ -1,0 +1,12 @@
+[
+  {
+    "issue": 76,
+    "caseId": "1541",
+    "label": "GET detail must expose maxSubmissions",
+    "eventIndex": 6,
+    "expectedSatisfied": false,
+    "replayStatus": "DIFFERENT_FAILURE",
+    "actualHttpStatus": 404,
+    "databaseReadback": "3"
+  }
+]

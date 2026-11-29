@@ -1,0 +1,44 @@
+{
+  "originalSuiteFilesRecovered": 8,
+  "originalHashesMatchTsrManifest": 8,
+  "regressionSuitesChecked": 8,
+  "regressionCaseRows": 560,
+  "savedApiArtifacts": 83,
+  "brokenInternalLinks": 0,
+  "nonPortableLocalLinks": 0,
+  "jwtPatternMatchesInPublicHtml": 0,
+  "browserChecks": [
+    {
+      "file": "index.html",
+      "loaded": true,
+      "noHorizontalOverflow": true,
+      "noReplacementCharacter": true
+    },
+    {
+      "file": "suite-11-classes/2026-09-26-original/report.html",
+      "loaded": true,
+      "noHorizontalOverflow": true,
+      "noReplacementCharacter": true
+    },
+    {
+      "file": "suite-09-users/2026-09-21-original/original-reader.html",
+      "loaded": true,
+      "noHorizontalOverflow": true,
+      "noReplacementCharacter": true
+    },
+    {
+      "file": "suite-12-assignments/2026-10-10-regression/report.html",
+      "loaded": true,
+      "noHorizontalOverflow": true,
+      "noReplacementCharacter": true
+    },
+    {
+      "file": "saved-artifacts/001/report.html",
+      "loaded": true,
+      "noHorizontalOverflow": true,
+      "noReplacementCharacter": true
+    }
+  ],
+  "newTestExecutionDuringRecovery": false,
+  "verifiedOriginalApplicationBuilds": 0
+}

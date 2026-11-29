@@ -1,0 +1,1473 @@
+\begin{center}
+\section{YÊU CẦU CHỨC NĂNG}
+\end{center}
+
+\subsection{Tác nhân}
+
+\hspace*{2em} Hệ thống gồm có các tác nhân là Học viên, Giáo viên và Quản lý. Quản lý có vai trò quản trị hoạt động của hệ thống, giáo viên có vai trò quản lý lớp học, quản lý học viên trong lớp học, quản lý bài tập của học viên, quản lý bài tập.
+
+\subsection{Xác định các ca sử dụng}
+
+\begin{xltabular}{\textwidth}{|c|p{3.5cm}|X|p{3.5cm}|}
+% --- Tiêu đề và Đầu bảng ở TRANG ĐẦU TIÊN ---
+\hline
+\multicolumn{1}{|c|}{\textbf{STT}} & \multicolumn{1}{|c|}{\textbf{Ca sử dụng}} & \multicolumn{1}{|c|}{\textbf{Mô tả ngắn}} & \multicolumn{1}{|c|}{\textbf{Tác nhân}} \\ \hline
+\endfirsthead
+
+% --- Tiêu đề lặp lại ở CÁC TRANG SAU ---
+\hline
+\multicolumn{1}{|c|}{\textbf{STT}} & \multicolumn{1}{|c|}{\textbf{Ca sử dụng}} & \multicolumn{1}{|c|}{\textbf{Mô tả ngắn}} & \multicolumn{1}{|c|}{\textbf{Tác nhân}} \\ \hline
+\endhead
+
+% --- Chân bảng trang cuối (để trống để không tạo gạch dưới caption) ---
+\endlastfoot
+
+% --- DỮ LIỆU BẢNG ---
+1 & Đăng nhập & Người dùng đăng nhập vào hệ thống bằng tài khoản và mật khẩu; hệ thống xác thực thông tin, kiểm tra trạng thái tài khoản và xác định quyền truy cập. & Quản lý, Giáo viên, Học viên \\ \hline
+2 & Đăng xuất & Người dùng kết thúc phiên đăng nhập hiện tại và đăng xuất khỏi hệ thống. & Quản lý, Giáo viên, Học viên \\ \hline
+3 & Quản lý tài khoản cá nhân & Người dùng xem và cập nhật thông tin cá nhân, mật khẩu và các thông tin liên quan đến tài khoản. & Quản lý, Giáo viên, Học viên \\ \hline
+4 & Quản lý tài khoản người dùng & Quản lý trung tâm tạo, cập nhật, xem, khóa/mở khóa tài khoản người dùng. & Quản lý \\ \hline
+5 & Phân quyền người dùng & Quản lý trung tâm quản lý gán vai trò cho người dùng. & Quản lý \\ \hline
+6 & Quản lý giáo viên & Quản lý trung tâm xem, thêm, cập nhật và quản lý thông tin giáo viên. & Quản lý \\ \hline
+7 & Quản lý học viên & Quản lý trung tâm quản lý hồ sơ, tài khoản, trạng thái và thông tin cơ bản của học viên. & Quản lý \\ \hline
+8 & Quản lý lớp học & Quản lý trung tâm tạo, cập nhật, xem, đóng/mở lớp học và quản lý giáo viên phụ trách lớp. & Quản lý \\ \hline
+9 & Quản lý thành viên lớp học & Quản lý trung tâm hoặc giáo viên thêm, xóa và quản lý danh sách học viên thuộc lớp học. & Quản lý, Giáo viên \\ \hline
+10 & Xem danh sách lớp học & Giáo viên hoặc học viên xem danh sách các lớp học mà mình được phân công hoặc tham gia. & Giáo viên, Học viên \\ \hline
+11 & Quản lý bài tập & Giáo viên xem, tìm kiếm, lọc, chỉnh sửa, sao chép, xóa và quản lý các bài tập theo lớp học và kỹ năng. & Giáo viên \\ \hline
+12 & Tạo bài tập & Giáo viên tạo bài tập, thiết lập nội dung, câu hỏi, đáp án, kỹ năng, điểm số, thời gian, số lần làm và các yêu cầu làm bài. & Giáo viên \\ \hline
+13 & Mở bài tập & Giáo viên mở bài tập để học viên có thể truy cập và thực hiện. & Giáo viên \\ \hline
+14 & Khóa bài tập & Giáo viên khóa bài tập để ngăn học viên tiếp tục làm hoặc nộp bài. & Giáo viên \\ \hline
+15 & Xem bài tập & Học viên xem danh sách, nội dung, đề bài, thời hạn, trạng thái và các yêu cầu của bài tập được giao. & Học viên \\ \hline
+16 & Làm bài tập viết & Học viên đọc đề bài, nhập nội dung bài viết, chỉnh sửa, lưu bài và hoàn thành phần trả lời của kỹ năng Viết. & Học viên \\ \hline
+17 & Làm bài tập nói & Học viên thực hiện bài Nói bằng cách ghi âm, nghe lại, ghi âm lại nếu cần và hoàn thành phần trả lời. & Học viên \\ \hline
+18 & Làm bài tập đọc & Học viên đọc nội dung, thực hiện các dạng câu hỏi và nhập/chọn đáp án cho bài tập Đọc. & Học viên \\ \hline
+19 & Làm bài tập nghe & Học viên nghe nội dung âm thanh, thực hiện các câu hỏi và nhập/chọn đáp án cho bài tập Nghe. & Học viên \\ \hline
+20 & Xem lại bài làm & Học viên xem lại bài làm của bản thân. & Học viên \\ \hline
+21 & Nộp bài tập & Học viên xác nhận và nộp bài làm. & Học viên \\ \hline
+22 & Quản lý lần làm và làm lại bài & Học viên theo dõi số lần làm, lịch sử các lần nộp và làm lại bài. & Học viên \\ \hline
+23 & Xem trạng thái bài làm & Học viên theo dõi trạng thái bài làm như chưa làm, đang làm, đã nộp, đang chấm, đã chấm. & Học viên \\ \hline
+24 & Chấm bài thủ công & Giáo viên xem bài làm, chấm điểm, nhận xét và xác nhận kết quả chấm. & Giáo viên \\ \hline
+25 & Hỗ trợ chấm chữa bài viết bằng AI & AI phân tích, nhận xét, đưa ra điểm và đề xuất sửa lỗi cho bài làm. & Giáo viên \\ \hline
+26 & Hỗ trợ chấm chữa bài nói bằng AI & AI phân tích, nhận xét, đưa ra kết quả đề xuất. & Giáo viên \\ \hline
+27 & Chấm bài đọc & Hệ thống tự động đối chiếu đáp án của bài Đọc, xác định câu đúng/sai và tính điểm; Giáo viên xác nhận kết quả. & Hệ thống, Giáo viên \\ \hline
+28 & Chấm bài nghe & Hệ thống tự động đối chiếu đáp án của bài Nghe, xác định câu đúng/sai và tính điểm; Giáo viên xác nhận kết quả. & Hệ thống, Giáo viên \\ \hline
+29 & Xem điểm số & Giáo viên hoặc học viên xem điểm của các bài tập, điểm theo kỹ năng và kết quả học tập đã được công bố. & Giáo viên, Học viên \\ \hline
+30 & Quản lý điểm số & Giáo viên xem và quản lý điểm số của học viên trong lớp; hệ thống lưu lại lịch sử thay đổi điểm. & Giáo viên \\ \hline
+31 & Xem kết quả học tập & Học viên theo dõi kết quả học tập tổng quan và kết quả theo từng bài tập, kỹ năng hoặc lớp học. & Học viên \\ \hline
+32 & Xem bài chữa & Học viên xem đáp án, câu trả lời của mình, lỗi sai, nhận xét của giáo viên/AI, hướng dẫn sửa và các nội dung chữa bài sau khi được chấm. & Học viên \\ \hline
+33 & Xem và đánh giá kết quả học viên & Giáo viên xem điểm số, bài làm, kết quả theo từng kỹ năng và đưa ra nhận xét, đánh giá về năng lực của học viên. & Giáo viên \\ \hline
+34 & Theo dõi tiến độ học tập & Giáo viên theo dõi tình trạng làm bài, tỷ lệ hoàn thành, bài chưa nộp, điểm số và tiến độ của học viên theo từng kỹ năng. & Giáo viên \\ \hline
+35 & Xem báo cáo và thống kê học tập & Quản trị viên xem Dashboard tổng thể, theo dõi các chỉ số về lớp học, bài nộp và phổ điểm học viên. & Quản lý \\ \hline
+
+% --- CAPTION ĐẶT BÊN DƯỚI BẢNG ---
+\caption{Danh sách Ca sử dụng (Use Cases)} \label{tab:use_cases} \\
+\end{xltabular}
+
+\newpage
+
+\subsection{Sơ đồ ca sử dụng}
+
+\CustomImage{final_2/images/Usecase/Usecase Diagram - Image.png}{Sơ đồ ca sử dụng tổng quan}{fig:demo}
+
+\newpage
+
+\subsection{Biểu đồ hoạt động, đặc tả use case và UI}
+
+% =========================================================
+% CÁC SUBSECTION CHO 35 CA SỬ DỤNG
+% =========================================================
+
+% --- UC001 ---
+\subsubsection{Đăng nhập}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD01_DangNhap.png}{Hoạt động đăng nhập}{fig:ad01}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC001},
+  ten = {Đăng nhập},
+  tacnhan = {Quản lý, Giáo viên, Học viên.},
+  muctieu = {Xác thực danh tính người dùng và điều hướng vào không gian làm việc tương ứng với vai trò.},
+  mota = {Người dùng cung cấp thông tin đăng nhập (tên tài khoản/email và mật khẩu) để truy cập hệ thống.},
+  yeucau = {Quy định về bảo mật xác thực và phân quyền tài khoản người dùng.},
+  tiendk = {Người dùng có tài khoản đang ở trạng thái hoạt động trên hệ thống.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Người dùng truy cập trang đăng nhập và nhập thông tin tài khoản, mật khẩu.
+      \item Người dùng nhấn nút xác nhận đăng nhập.
+      \item Hệ thống kiểm tra tính hợp lệ của định dạng dữ liệu đầu vào.
+      \item Hệ thống xác thực thông tin tài khoản và kiểm tra trạng thái kích hoạt của tài khoản.
+      \item Hệ thống khởi tạo phiên làm việc, cấp quyền truy cập theo vai trò (Quản lý, Giáo viên, hoặc Học viên).
+      \item Hệ thống chuyển hướng người dùng đến trang chủ/bảng điều khiển tương ứng với vai trò.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Dữ liệu không hợp lệ hoặc sai thông tin}: Hệ thống hiển thị thông báo lỗi tài khoản hoặc mật khẩu không chính xác và yêu cầu người dùng nhập lại.
+      \item \textit{Tài khoản bị khóa}: Hệ thống thông báo tài khoản đang bị tạm khóa và từ chối cấp quyền truy cập.
+    \end{itemize}
+  },
+  haudk = {Phiên đăng nhập được thiết lập thành công, người dùng ở trạng thái đã xác thực.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC1 - Đăng nhập.png}{UI đăng nhập}{fig:uc01}
+
+\newpage
+
+% --- UC002 ---
+\subsubsection{Đăng xuất}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD02_DangXuat.png}{Hoạt động đăng xuất}{fig:ad02}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC002},
+  ten = {Đăng xuất},
+  tacnhan = {Quản lý, Giáo viên, Học viên.},
+  muctieu = {Kết thúc phiên làm việc an toàn của người dùng hiện tại trên hệ thống.},
+  mota = {Người dùng yêu cầu hủy phiên đăng nhập, hệ thống thu hồi quyền truy cập và đưa người dùng về trang đăng nhập.},
+  yeucau = {Quy chuẩn an toàn phiên làm việc.},
+  tiendk = {Người dùng đang trong trạng thái đăng nhập hợp lệ.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Người dùng chọn chức năng Đăng xuất trên giao diện cá nhân.
+      \item Hệ thống tiếp nhận yêu cầu và tiến hành hủy phiên làm việc hiện tại.
+      \item Hệ thống xóa thông tin xác thực lưu trữ trên trình duyệt của người dùng.
+      \item Hệ thống điều hướng người dùng về trang đăng nhập và hiển thị thông báo đăng xuất thành công.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Phiên làm việc đã hết hạn trước đó}: Hệ thống tự động chuyển hướng người dùng về trang đăng nhập.
+    \end{itemize}
+  },
+  haudk = {Phiên làm việc bị vô hiệu hóa hoàn toàn, người dùng không thể thực hiện các thao tác yêu cầu xác thực.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC2 - Đăng xuất.png}{UI đăng xuất}{fig:uc02}
+
+\newpage
+
+% --- UC003 ---
+\subsubsection{Quản lý tài khoản cá nhân}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD03_QuanLyTaiKhoanCaNhan.png}{Hoạt động quản lý tài khoản cá nhân}{fig:ad03}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC003},
+  ten = {Quản lý tài khoản cá nhân},
+  tacnhan = {Quản lý, Giáo viên, Học viên.},
+  muctieu = {Xem thông tin tài khoản và cập nhật hồ sơ cá nhân, đổi mật khẩu.},
+  mota = {Cho phép người dùng theo dõi thông tin cá nhân và cập nhật họ tên, liên hệ hoặc thay đổi mật khẩu định kỳ.},
+  yeucau = {Quy định về bảo mật thông tin tài khoản người dùng.},
+  tiendk = {Người dùng đã đăng nhập vào hệ thống.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Người dùng điều hướng đến mục Tài khoản cá nhân / Hồ sơ.
+      \item Hệ thống tải và hiển thị thông tin chi tiết hiện tại của người dùng.
+      \item Người dùng chọn chỉnh sửa thông tin (họ tên, liên hệ) hoặc đổi mật khẩu.
+      \item Người dùng nhập dữ liệu mới và nhấn Lưu thay đổi.
+      \item Hệ thống kiểm tra tính hợp lệ của dữ liệu (và kiểm tra mật khẩu cũ nếu thực hiện đổi mật khẩu).
+      \item Hệ thống cập nhật thông tin tài khoản và thông báo kết quả thành công cho người dùng.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Mật khẩu cũ không chính xác hoặc mật khẩu mới không đạt chuẩn}: Hệ thống báo lỗi và giữ nguyên form nhập.
+      \item \textit{Tệp tải lên không hợp lệ}: Hệ thống báo lỗi định dạng/kích thước ảnh đại diện.
+    \end{itemize}
+  },
+  haudk = {Thông tin hồ sơ cá nhân hoặc mật khẩu mới được cập nhật thành công.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC3 - QL Tài khoản cá nhân.png}{UI quản lý tài khoản cá nhân}{fig:uc03}
+
+\newpage
+
+% --- UC004 ---
+\subsubsection{Quản lý tài khoản người dùng}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD04_QuanLyTaiKhoanNguoiDung.png}{Hoạt động quản lý tài khoản người dùng}{fig:ad04}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC004},
+  ten = {Quản lý tài khoản người dùng},
+  tacnhan = {Quản lý.},
+  muctieu = {Quản lý tập trung danh sách tài khoản toàn hệ thống (tạo mới, cập nhật, khóa/mở khóa).},
+  mota = {Quản lý thực hiện tra cứu danh sách người dùng, thêm tài khoản mới, chỉnh sửa thông tin cơ bản hoặc vô hiệu hóa tài khoản vi phạm.},
+  yeucau = {Chính sách quản trị người dùng trung tâm.},
+  tiendk = {Quản lý đã đăng nhập với vai trò Quản lý.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Quản lý truy cập trang Quản lý tài khoản người dùng.
+      \item Hệ thống hiển thị danh sách người dùng kèm bộ lọc và ô tìm kiếm.
+      \item Quản lý thực hiện một trong các thao tác:
+      \item - Tạo tài khoản mới: Nhập thông tin tài khoản, vai trò ban đầu, xác nhận tạo.
+      \item - Sửa tài khoản: Chọn tài khoản, chỉnh sửa thông tin, xác nhận lưu.
+      \item - Khóa/Mở khóa: Chọn tài khoản và thay đổi trạng thái kích hoạt.
+      \item Hệ thống kiểm tra dữ liệu và cập nhật trạng thái tài khoản vào cơ sở dữ liệu.
+      \item Hệ thống thông báo thao tác thành công và làm mới danh sách hiển thị.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Thông tin tài khoản bị trùng lặp (email/username)}: Hệ thống báo lỗi trùng lặp và yêu cầu đổi thông tin.
+      \item \textit{Quản lý hủy thao tác}: Hệ thống đóng biểu mẫu và giữ nguyên trạng thái ban đầu.
+    \end{itemize}
+  },
+  haudk = {Danh sách tài khoản người dùng được cập nhật tương ứng với thao tác của Quản lý.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC4 - QL Tài khoản người dùng.png}{UI quản lý tài khoản người dùng}{fig:uc04}
+
+\newpage
+
+% --- UC005 ---
+\subsubsection{Phân quyền người dùng}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD05_PhanQuyenNguoiDung.png}{Hoạt động phân quyền người dùng}{fig:ad05}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC005},
+  ten = {Phân quyền người dùng},
+  tacnhan = {Quản lý.},
+  muctieu = {Gán hoặc điều chỉnh vai trò và quyền hạn cho các tài khoản trong hệ thống.},
+  mota = {Quản lý lựa chọn tài khoản và phân quyền tương ứng (Quản lý, Giáo viên, Học viên) để kiểm soát quyền truy cập tài nguyên.},
+  yeucau = {Mô hình kiểm soát truy cập dựa trên vai trò (RBAC).},
+  tiendk = {Quản lý đã đăng nhập và tài khoản cần phân quyền đang tồn tại trên hệ thống.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Quản lý truy cập khu vực Phân quyền / Quản lý vai trò người dùng.
+      \item Quản lý tìm kiếm và chọn người dùng cần thay đổi quyền.
+      \item Hệ thống hiển thị thông tin quyền và vai trò hiện tại của người dùng.
+      \item Quản lý chọn vai trò mới hoặc cập nhật danh sách quyền cho tài khoản.
+      \item Quản lý xác nhận thay đổi phân quyền.
+      \item Hệ thống ghi nhận thay đổi và áp dụng quyền hạn mới cho tài khoản.
+      \item Hệ thống thông báo kết quả phân quyền thành công.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Quản lý tự tước quyền quản trị tối cao của chính mình}: Hệ thống đưa ra cảnh báo ngăn chặn và từ chối thao tác nếu không hợp lệ.
+    \end{itemize}
+  },
+  haudk = {Quyền hạn của tài khoản được cập nhật và có hiệu lực ngay trong các phiên làm việc tiếp theo.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC5 - Phân quyền người dùng.png}{UI phân quyền người dùng}{fig:uc05}
+
+\newpage
+
+% --- UC006 ---
+\subsubsection{Quản lý giáo viên}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD06_QuanLyGiaoVien.png}{Hoạt động quản lý giáo viên}{fig:ad06}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC006},
+  ten = {Quản lý giáo viên},
+  tacnhan = {Quản lý.},
+  muctieu = {Quản lý hồ sơ, chuyên môn và thông tin hoạt động của đội ngũ giáo viên.},
+  mota = {Quản lý xem danh sách giáo viên, thêm mới hồ sơ giáo viên, chỉnh sửa thông tin chuyên môn hoặc cập nhật trạng thái giảng dạy.},
+  yeucau = {Quy trình quản lý nhân sự giảng dạy.},
+  tiendk = {Quản lý đã đăng nhập vào hệ thống.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Quản lý chọn chức năng Quản lý giáo viên.
+      \item Hệ thống hiển thị danh sách giáo viên kèm thông tin tóm tắt và bộ lọc tìm kiếm.
+      \item Quản lý thực hiện thao tác (Thêm giáo viên mới, Cập nhật thông tin giảng dạy, hoặc Khóa/Mở khóa trạng thái hoạt động).
+      \item Hệ thống kiểm tra tính hợp lệ của dữ liệu nhập.
+      \item Hệ thống lưu trữ thông tin giáo viên và thông báo kết quả xử lý thành công.
+      \item Danh sách giáo viên được đồng bộ hiển thị mới.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Thiếu dữ liệu bắt buộc hoặc trùng thông tin liên lạc}: Hệ thống đánh dấu trường lỗi và yêu cầu bổ sung.
+    \end{itemize}
+  },
+  haudk = {Thông tin hồ sơ giáo viên được tạo mới hoặc cập nhật chính xác.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC6 - QL Giáo Viên.png}{UI quản lý giáo viên}{fig:uc06}
+
+\newpage
+
+% --- UC007 ---
+\subsubsection{Quản lý học viên}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD07_QuanLyHocVien.png}{Hoạt động quản lý học viên}{fig:ad07}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC007},
+  ten = {Quản lý học viên},
+  tacnhan = {Quản lý.},
+  muctieu = {Quản lý hồ sơ, thông tin học tập và trạng thái tài khoản của học viên.},
+  mota = {Cho phép Quản lý tìm kiếm học viên, xem chi tiết lý lịch học tập, tạo mới học viên hoặc cập nhật thông tin cá nhân/trạng thái học tập.},
+  yeucau = {Quy trình quản trị học viên của trung tâm.},
+  tiendk = {Quản lý đã đăng nhập với vai trò Quản lý.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Quản lý truy cập giao diện Quản lý học viên.
+      \item Hệ thống hiển thị danh sách học viên cùng các tùy chọn tìm kiếm và lọc.
+      \item Quản lý chọn thêm mới học viên hoặc chọn một học viên để sửa thông tin.
+      \item Quản lý nhập/sửa các thông tin cần thiết và xác nhận lưu.
+      \item Hệ thống xác thực tính hợp lệ của dữ liệu và ghi nhận vào hệ thống.
+      \item Hệ thống hiển thị thông báo hoàn thành và làm mới danh sách học viên.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Dữ liệu mã học viên hoặc email đã tồn tại}: Hệ thống báo lỗi trùng lặp và không lưu thay đổi.
+    \end{itemize}
+  },
+  haudk = {Hồ sơ học viên được cập nhật hoặc khởi tạo thành công trong hệ thống.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC7 - QL Học viên.png}{UI quản lý học viên}{fig:uc07}
+
+\newpage
+
+% --- UC008 ---
+\subsubsection{Quản lý lớp học}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD08_QuanLyLopHoc.png}{Hoạt động quản lý lớp học}{fig:ad08}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC008},
+  ten = {Quản lý lớp học},
+  tacnhan = {Quản lý.},
+  muctieu = {Tạo mới, chỉnh sửa, đóng/mở lớp học và phân công giáo viên phụ trách.},
+  mota = {Quản lý thiết lập các lớp học mới, gán giáo viên đứng lớp, cấu hình thời gian đào tạo và thay đổi trạng thái hoạt động của lớp.},
+  yeucau = {Quy chế tổ chức và vận hành lớp học.},
+  tiendk = {Quản lý đã đăng nhập vào hệ thống.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Quản lý mở trang Quản lý lớp học.
+      \item Hệ thống hiển thị danh sách lớp học hiện có kèm trạng thái (Đang mở, Đã kết thúc).
+      \item Quản lý thực hiện hành động: Tạo lớp mới, Sửa thông tin lớp, Phân công giáo viên phụ trách, hoặc Đóng/Mở lớp.
+      \item Hệ thống kiểm tra thông tin lớp học và giáo viên phụ trách được chỉ định.
+      \item Hệ thống lưu thông tin lớp học và cập nhật trạng thái hoạt động.
+      \item Hệ thống phản hồi kết quả thành công và hiển thị lớp học trên danh sách.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Giáo viên được phân công không hợp lệ hoặc không khả dụng}: Hệ thống đưa ra cảnh báo để Quản lý chọn giáo viên khác.
+    \end{itemize}
+  },
+  haudk = {Lớp học được tạo hoặc cập nhật trạng thái thành công, thông tin liên kết giáo viên được ghi nhận.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC8 - QL Lớp học.png}{UI quản lý lớp học}{fig:uc08}
+
+\newpage
+
+% --- UC009 ---
+\subsubsection{Quản lý thành viên lớp học}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD09_QuanLyThanhVienLopHoc.png}{Hoạt động quản lý thành viên lớp học}{fig:ad09}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC009},
+  ten = {Quản lý thành viên lớp học},
+  tacnhan = {Quản lý, Giáo viên.},
+  muctieu = {Thêm, xóa hoặc điều chuyển học viên trong danh sách của một lớp học cụ thể.},
+  mota = {Cho phép người phụ trách lớp hoặc Quản lý quản lý số lượng và danh sách học viên thuộc lớp, phục vụ điểm danh và giao bài tập.},
+  yeucau = {Quy định biên chế lớp học.},
+  tiendk = {Lớp học đã được tạo và tác nhân có quyền quản lý lớp học đó.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Tác nhân truy cập vào chi tiết một lớp học và chọn mục Thành viên lớp.
+      \item Hệ thống hiển thị danh sách học viên hiện đang tham gia lớp.
+      \item Tác nhân thực hiện thao tác thêm học viên mới vào lớp hoặc xóa học viên khỏi lớp.
+      \item Tác nhân xác nhận hành động thay đổi danh sách thành viên.
+      \item Hệ thống kiểm tra sĩ số, tính hợp lệ của tài khoản học viên và cập nhật danh sách.
+      \item Hệ thống thông báo kết quả cập nhật thành viên thành công.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Học viên đã có sẵn trong lớp}: Hệ thống thông báo học viên đã tham gia và bỏ qua lượt thêm.
+      \item \textit{Xóa thành viên khỏi lớp}: Hệ thống yêu cầu xác nhận trước khi xóa nhằm tránh thao tác nhầm lẫn.
+    \end{itemize}
+  },
+  haudk = {Danh sách thành viên của lớp học được cập nhật chính xác.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC9 - QL Thành viên lớp học.png}{UI quản lý thành viên lớp học}{fig:uc09}
+
+\newpage
+
+% --- UC010 ---
+\subsubsection{Xem danh sách lớp học}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD10_XemDanhSachLopHoc.png}{Hoạt động xem danh sách lớp học}{fig:ad10}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC010},
+  ten = {Xem danh sách lớp học},
+  tacnhan = {Giáo viên, Học viên.},
+  muctieu = {Tra cứu và truy cập nhanh vào các lớp học mà người dùng đang tham gia hoặc phụ trách.},
+  mota = {Giáo viên theo dõi các lớp mình phụ trách giảng dạy; Học viên theo dõi các lớp mình đang theo học kèm thông tin cơ bản của lớp.},
+  yeucau = {Giao diện điều hướng khóa học và lớp học.},
+  tiendk = {Người dùng đã đăng nhập vào hệ thống.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Người dùng chọn mục Danh sách lớp học trên thanh điều hướng.
+      \item Hệ thống truy vấn các lớp học có gắn với tài khoản của người dùng.
+      \item Hệ thống hiển thị danh sách các lớp học kèm tên lớp, giáo viên phụ trách, sĩ số và trạng thái.
+      \item Người dùng có thể lọc hoặc chọn một lớp học để chuyển vào trang chi tiết lớp học đó.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Người dùng chưa thuộc lớp học nào}: Hệ thống hiển thị thông báo chưa có lớp học và gợi ý liên hệ người phụ trách.
+    \end{itemize}
+  },
+  haudk = {Người dùng nắm bắt được danh sách lớp học và có thể tiếp tục chọn lớp để học tập hoặc quản lý.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC10 - Xem danh sách lớp học.png}{UI xem danh sách lớp học}{fig:uc10}
+
+\newpage
+
+% --- UC011 ---
+\subsubsection{Quản lý bài tập}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD11_QuanLyBaiTap.png}{Hoạt động quản lý bài tập}{fig:ad11}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC011},
+  ten = {Quản lý bài tập},
+  tacnhan = {Giáo viên.},
+  muctieu = {Theo dõi, tìm kiếm, phân loại và quản lý toàn bộ bài tập của lớp học theo các kỹ năng.},
+  mota = {Giáo viên xem danh sách các bài tập đã tạo, lọc theo kỹ năng (Nghe, Nói, Đọc, Viết) hoặc trạng thái bài tập, thực hiện sửa/sao chép/xóa bài tập.},
+  yeucau = {Quy trình quản lý học liệu và bài kiểm tra.},
+  tiendk = {Giáo viên đã đăng nhập và được phân công phụ trách lớp học.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Giáo viên mở trang Quản lý bài tập trong lớp học phụ trách.
+      \item Hệ thống tải danh sách các bài tập hiện có cùng thông tin tổng quan (tiêu đề, kỹ năng, hạn nộp, trạng thái).
+      \item Giáo viên áp dụng bộ lọc (kỹ năng, trạng thái mở/đóng) hoặc từ khóa tìm kiếm.
+      \item Hệ thống lọc và hiển thị kết quả tương ứng.
+      \item Giáo viên có thể chọn thao tác quản trị cụ thể (xem chi tiết, chỉnh sửa, nhân bản hoặc xóa bài tập).
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Xóa bài tập đã có học viên nộp}: Hệ thống cảnh báo về việc ảnh hưởng đến dữ liệu bài làm của học viên và yêu cầu xác nhận kỹ.
+    \end{itemize}
+  },
+  haudk = {Trạng thái và danh mục bài tập trong lớp được quản lý đồng bộ.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC11 - QL Bài tập.png}{UI quản lý bài tập}{fig:uc11}
+
+\newpage
+
+% --- UC012 ---
+\subsubsection{Tạo bài tập}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD12_TaoBaiTap.png}{Hoạt động tạo bài tập}{fig:ad12}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC012},
+  ten = {Tạo bài tập},
+  tacnhan = {Giáo viên.},
+  muctieu = {Khởi tạo bài tập mới với đầy đủ đề bài, câu hỏi, tài liệu đính kèm, thang điểm và quy định nộp bài.},
+  mota = {Giáo viên thiết lập bài tập cho một hoặc nhiều kỹ năng tiếng Anh, cài đặt thời hạn nộp, số lần làm bài tối đa và nội dung câu hỏi/đáp án.},
+  yeucau = {Tiêu chuẩn cấu trúc bài kiểm tra đánh giá năng lực ngôn ngữ.},
+  tiendk = {Giáo viên có quyền tạo nội dung trong lớp học.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Giáo viên nhấn nút Tạo bài tập mới tại giao diện quản lý bài tập.
+      \item Giáo viên nhập thông tin chung: tiêu đề, mô tả, lớp học áp dụng, thời hạn hoàn thành, số lần làm bài.
+      \item Giáo viên cấu hình nội dung theo kỹ năng (soạn câu hỏi, tải tệp âm thanh, đoạn văn đọc, hoặc đề bài viết/nói).
+      \item Giáo viên thiết lập thang điểm và đáp án mẫu (nếu có trắc nghiệm).
+      \item Giáo viên nhấn Lưu bài tập (ở dạng bản nháp hoặc xuất bản).
+      \item Hệ thống xác thực tính hợp lệ của nội dung đề bài và lưu vào cơ sở dữ liệu.
+      \item Hệ thống thông báo tạo bài tập thành công và quay lại danh sách bài tập.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Thiếu các trường thông tin bắt buộc hoặc file đính kèm quá dung lượng}: Hệ thống hiển thị cảnh báo lỗi cụ thể để giáo viên khắc phục.
+    \end{itemize}
+  },
+  haudk = {Bài tập mới được ghi nhận vào hệ thống và sẵn sàng để học viên tiếp cận theo thiết lập.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC12 - Tạo bài tập.png}{UI tạo bài tập}{fig:uc12}
+
+\newpage
+
+% --- UC013 ---
+\subsubsection{Mở bài tập}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD13_MoBaiTap.png}{Hoạt động mở bài tập}{fig:ad13}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC013},
+  ten = {Mở bài tập},
+  tacnhan = {Giáo viên.},
+  muctieu = {Chuyển trạng thái bài tập sang Mở để học viên có thể nhìn thấy và bắt đầu làm bài.},
+  mota = {Cho phép giáo viên phát hành bài tập tới học viên trong lớp theo đúng kế hoạch giảng dạy.},
+  yeucau = {Quy chế giao nhận bài tập.},
+  tiendk = {Bài tập đã được tạo thành công và đang ở trạng thái Nháp hoặc Đang đóng.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Giáo viên tìm bài tập cần mở trong danh sách bài tập của lớp.
+      \item Giáo viên chọn chức năng Mở bài tập (hoặc Xuất bản).
+      \item Hệ thống hiển thị hộp thoại xác nhận thời gian mở và hạn nộp bài.
+      \item Giáo viên kiểm tra lại thời hạn và xác nhận mở bài tập.
+      \item Hệ thống cập nhật trạng thái bài tập sang trạng thái Mở/Hoạt động.
+      \item Hệ thống hiển thị thông báo đã mở bài tập thành công.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Hạn nộp bài đã qua so với thời điểm hiện tại}: Hệ thống yêu cầu cập nhật lại hạn nộp mới trước khi cho phép mở.
+    \end{itemize}
+  },
+  haudk = {Học viên trong lớp có thể xem đề và tham gia làm bài tập này.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC13 - Mở bài tập.png}{UI mở bài tập}{fig:uc13}
+
+\newpage
+
+% --- UC014 ---
+\subsubsection{Khóa bài tập}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD14_KhoaBaiTap.png}{Hoạt động khóa bài tập}{fig:ad14}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC014},
+  ten = {Khóa bài tập},
+  tacnhan = {Giáo viên.},
+  muctieu = {Tạm dừng hoặc khóa bài tập để ngăn chặn học viên tiếp tục làm bài hoặc nộp mới.},
+  mota = {Giáo viên chủ động đóng bài tập khi hết hạn hoặc khi cần tạm khóa để điều chỉnh/chấm điểm.},
+  yeucau = {Quy tắc kết thúc thời gian nộp bài.},
+  tiendk = {Bài tập đang ở trạng thái Mở.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Giáo viên chọn bài tập đang mở cần khóa.
+      \item Giáo viên kích hoạt thao tác Khóa bài tập.
+      \item Hệ thống yêu cầu giáo viên xác nhận hành động khóa.
+      \item Giáo viên bấm xác nhận khóa.
+      \item Hệ thống chuyển đổi trạng thái bài tập thành Đã khóa / Đã đóng.
+      \item Hệ thống cập nhật trạng thái trên giao diện và ngừng tiếp nhận bài nộp mới từ học viên.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Giáo viên hủy xác nhận}: Hệ thống giữ nguyên trạng thái mở của bài tập.
+    \end{itemize}
+  },
+  haudk = {Bài tập bị khóa, học viên không thể tiếp tục gửi bài làm mới.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC14 - Khóa bài tập.png}{UI khóa bài tập}{fig:uc14}
+
+\newpage
+
+% --- UC015 ---
+\subsubsection{Xem bài tập}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD15_XemBaiTap.png}{Hoạt động xem bài tập}{fig:ad15}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC015},
+  ten = {Xem bài tập},
+  tacnhan = {Học viên.},
+  muctieu = {Nắm bắt thông tin chi tiết, yêu cầu, thời hạn và nội dung bài tập được giao.},
+  mota = {Học viên duyệt danh sách bài tập của lớp, xem đề bài, thang điểm, thời gian làm bài và số lần làm bài còn lại.},
+  yeucau = {Quy định làm bài kiểm tra trực tuyến.},
+  tiendk = {Học viên đã tham gia lớp học và bài tập đang ở trạng thái cho phép truy cập.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Học viên mở danh sách bài tập của lớp học.
+      \item Học viên chọn bài tập cần theo dõi.
+      \item Hệ thống kiểm tra quyền truy cập và trạng thái của bài tập.
+      \item Hệ thống hiển thị thông tin chi tiết: tên bài, hướng dẫn làm bài, hạn nộp, các kỹ năng cần thực hiện và lịch sử nộp bài trước đó (nếu có).
+      \item Học viên nắm thông tin và sẵn sàng chọn bắt đầu làm bài.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Bài tập đã bị khóa hoặc chưa được mở}: Hệ thống chỉ hiển thị thông tin tổng quan và thông báo không cho phép làm bài.
+    \end{itemize}
+  },
+  haudk = {Học viên nắm rõ yêu cầu bài tập và có thể chuyển tiếp sang thao tác làm bài.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC15 - Xem bài tập.png}{UI xem bài tập}{fig:uc15}
+
+\newpage
+
+% --- UC016 ---
+\subsubsection{Làm bài tập viết}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD16_LamBaiTapViet.png}{Hoạt động làm bài tập viết}{fig:ad16}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC016},
+  ten = {Làm bài tập viết},
+  tacnhan = {Học viên.},
+  muctieu = {Đọc yêu cầu bài viết và thực hiện nội dung câu trả lời kỹ năng Viết.},
+  mota = {Học viên nhập nội dung đoạn văn/bài luận theo chủ đề yêu cầu hoặc đính kèm tài liệu văn bản theo quy định.},
+  yeucau = {Tiêu chuẩn kiểm tra kỹ năng Writing.},
+  tiendk = {Học viên đã mở bài tập có phần kỹ năng Viết và bài tập còn hạn nộp.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Học viên truy cập vào phần bài tập Viết.
+      \item Hệ thống hiển thị đề bài, số từ yêu cầu (word count limit) và khung soạn thảo.
+      \item Học viên nhập nội dung bài viết vào khung văn bản hoặc tải lên tệp tài liệu bài viết.
+      \item Hệ thống hiển thị số lượng từ và tự động lưu bản nháp tạm thời.
+      \item Học viên rà soát nội dung và nhấn Lưu câu trả lời kỹ năng Viết.
+      \item Hệ thống lưu trữ dữ liệu văn bản làm bài và xác nhận lưu thành công.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Nội dung bài viết vượt quá dung lượng quy định hoặc tệp tải lên sai định dạng}: Hệ thống hiển thị thông báo lỗi để học viên chỉnh sửa.
+    \end{itemize}
+  },
+  haudk = {Nội dung bài viết được lưu trữ trong bài làm của học viên.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC16 - Làm bài tập viết.png}{UI làm bài tập viết}{fig:uc16}
+
+\newpage
+
+% --- UC017 ---
+\subsubsection{Làm bài tập nói}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD17_LamBaiTapNoi.png}{Hoạt động làm bài tập nói}{fig:ad17}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC017},
+  ten = {Làm bài tập nói},
+  tacnhan = {Học viên.},
+  muctieu = {Thực hiện phần thi kỹ năng Nói thông qua ghi âm trực tiếp hoặc tải tệp âm thanh.},
+  mota = {Học viên đọc đề bài nói, thực hiện thu âm câu trả lời, nghe lại kiểm tra chất lượng và lưu phần trả lời kỹ năng Nói.},
+  yeucau = {Tiêu chuẩn kiểm tra kỹ năng Speaking.},
+  tiendk = {Thiết bị của học viên có micro hoạt động và được cấp quyền truy cập trình duyệt.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Học viên mở phần bài tập kỹ năng Nói.
+      \item Hệ thống hiển thị chủ đề nói, thời lượng tối đa cho phép và công cụ ghi âm.
+      \item Học viên chọn ghi âm trực tiếp trên trình duyệt hoặc tải tệp âm thanh ghi sẵn.
+      \item Nếu ghi âm trực tiếp: Học viên nhấn Ghi âm, thực hiện bài nói, sau đó bấm Dừng ghi âm.
+      \item Học viên nghe lại bản ghi âm để đánh giá độ rõ ràng của âm thanh.
+      \item Học viên xác nhận lưu bản ghi âm cho câu hỏi.
+      \item Hệ thống tải tệp âm thanh lên hệ thống lưu trữ và liên kết vào bài làm của học viên.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Học viên chưa hài lòng với bản thu}: Chọn hủy bản ghi tạm và thực hiện ghi âm lại từ bước 4.
+      \item \textit{Trình duyệt chưa cấp quyền micro}: Hệ thống nhắc nhở cấp quyền truy cập micro cho trang web.
+    \end{itemize}
+  },
+  haudk = {Tệp ghi âm bài nói được lưu trữ thành công và liên kết vào bài nộp.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC17 -Làm bài tập nói.png}{UI làm bài tập nói}{fig:uc17}
+
+\newpage
+
+% --- UC018 ---
+\subsubsection{Làm bài tập đọc}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD18_LamBaiTapDoc.png}{Hoạt động làm bài tập đọc}{fig:ad18}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC018},
+  ten = {Làm bài tập đọc},
+  tacnhan = {Học viên.},
+  muctieu = {Đọc hiểu đoạn văn bản và chọn/nhập đáp án cho các câu hỏi kỹ năng Đọc.},
+  mota = {Học viên đọc văn bản ngữ liệu và thao tác với các dạng bài trắc nghiệm, điền khuyết hoặc ghép nối đáp án.},
+  yeucau = {Tiêu chuẩn bài kiểm tra kỹ năng Reading.},
+  tiendk = {Bài tập Đọc đang mở và học viên đang trong phiên làm bài.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Học viên mở bài tập kỹ năng Đọc.
+      \item Hệ thống hiển thị văn bản đọc cùng danh sách các câu hỏi liên quan.
+      \item Học viên đọc tài liệu và thao tác chọn/nhập đáp án cho từng câu hỏi.
+      \item Hệ thống ghi nhận các lựa chọn của học viên trong suốt quá trình làm bài.
+      \item Học viên hoàn thành tất cả câu hỏi và nhấn Lưu câu trả lời phần Đọc.
+      \item Hệ thống xác nhận toàn bộ câu trả lời đã được ghi nhận.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Học viên chưa trả lời hết câu hỏi}: Hệ thống hiển thị cảnh báo số lượng câu còn trống để học viên kiểm tra lại.
+    \end{itemize}
+  },
+  haudk = {Đáp án bài đọc được lưu vào trạng thái bài làm của học viên.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC18 - Làm bài tập đọc.png}{UI làm bài tập đọc}{fig:uc18}
+
+\newpage
+
+% --- UC019 ---
+\subsubsection{Làm bài tập nghe}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD19_LamBaiTapNghe.png}{Hoạt động làm bài tập nghe}{fig:ad19}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC019},
+  ten = {Làm bài tập nghe},
+  tacnhan = {Học viên.},
+  muctieu = {Nghe ngữ liệu âm thanh và hoàn thành các câu hỏi kiểm tra kỹ năng Nghe.},
+  mota = {Học viên nghe file audio do bài tập cung cấp theo số lần quy định và chọn đáp án tương ứng.},
+  yeucau = {Tiêu chuẩn bài kiểm tra kỹ năng Listening.},
+  tiendk = {Thiết bị học viên có thiết bị phát âm thanh hoạt động bình thường.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Học viên chọn phần bài tập kỹ năng Nghe.
+      \item Hệ thống hiển thị trình phát âm thanh kèm số lượt nghe cho phép và các câu hỏi.
+      \item Học viên bấm phát audio và tập trung nghe nội dung.
+      \item Học viên chọn đáp án trắc nghiệm hoặc nhập từ còn thiếu vào ô trả lời.
+      \item Học viên hoàn thành phần nghe và chọn Lưu câu trả lời bài Nghe.
+      \item Hệ thống kiểm tra số lần phát audio và lưu trữ đáp án của học viên.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Học viên phát âm thanh vượt quá số lần cho phép}: Hệ thống tự động vô hiệu hóa nút nghe lại theo cấu hình bài tập.
+    \end{itemize}
+  },
+  haudk = {Danh sách câu trả lời của bài Nghe được ghi nhận vào hệ thống.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC19 - Làm bài tập nghe.png}{UI làm bài tập nghe}{fig:uc19}
+
+\newpage
+
+% --- UC020 ---
+\subsubsection{Xem lại bài làm}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD20_XemLaiBaiLam.png}{Hoạt động xem lại bài làm}{fig:ad20}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC020},
+  ten = {Xem lại bài làm},
+  tacnhan = {Học viên.},
+  muctieu = {Rà soát lại toàn bộ câu trả lời của các kỹ năng trước khi quyết định nộp chính thức.},
+  mota = {Cung cấp màn hình tổng hợp để học viên xem lại trạng thái hoàn thành từng câu hỏi, tránh nộp sót bài.},
+  yeucau = {Trải nghiệm người dùng trong hệ thống thi và nộp bài trực tuyến.},
+  tiendk = {Học viên đang thực hiện bài làm và chưa nhấn nộp bài chính thức.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Học viên chọn Xem lại bài làm (Review) trước khi nộp.
+      \item Hệ thống tổng hợp trạng thái các câu hỏi thuộc tất cả kỹ năng trong bài tập (Đã làm, Chưa làm, Đánh dấu xem lại).
+      \item Học viên kiểm tra tổng thể danh sách câu trả lời.
+      \item Nếu cần sửa đổi câu nào, học viên nhấp trực tiếp vào câu hỏi đó để quay lại chỉnh sửa.
+      \item Sau khi hài lòng, học viên chuẩn bị tiến hành bước nộp bài.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Phát hiện còn câu hỏi chưa điền}: Hệ thống cảnh báo rõ ràng các câu hỏi đang bị bỏ trống.
+    \end{itemize}
+  },
+  haudk = {Học viên nắm chắc tình trạng hoàn thiện của bài làm trước khi chuyển sang bước nộp.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC20 - Kiểm tra và xem lại bài làm.png}{UI xem lại bài làm}{fig:uc20}
+
+\newpage
+
+% --- UC021 ---
+\subsubsection{Nộp bài tập}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD21_NopBaiTap.png}{Hoạt động nộp bài tập}{fig:ad21}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC021},
+  ten = {Nộp bài tập},
+  tacnhan = {Học viên.},
+  muctieu = {Gửi toàn bộ nội dung bài làm hoàn chỉnh lên hệ thống để chờ chấm điểm.},
+  mota = {Học viên thực hiện thao tác xác nhận nộp bài cuối cùng, hệ thống chốt bài làm, ghi nhận thời gian nộp và bắt đầu quy trình đánh giá.},
+  yeucau = {Quy chế nộp bài kiểm tra.},
+  tiendk = {Học viên đang có bài làm dở dang trong phiên hợp lệ và chưa vượt quá số lần nộp.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Học viên nhấn nút Nộp bài tập trên màn hình làm bài hoặc màn hình xem lại.
+      \item Hệ thống hiển thị hộp thoại xác nhận nộp bài (thông báo không thể sửa đổi sau khi nộp).
+      \item Học viên chọn Xác nhận nộp bài.
+      \item Hệ thống tiến hành đóng gói toàn bộ câu trả lời, lưu trạng thái bài làm thành "Đã nộp", ghi nhận thời điểm nộp.
+      \item Hệ thống kích hoạt quy trình tự động chấm điểm sơ bộ (với các kỹ năng trắc nghiệm) và đưa bài làm vào hàng đợi chấm.
+      \item Hệ thống hiển thị thông báo nộp bài thành công và chuyển học viên về trang kết quả nộp bài.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Mất kết nối mạng khi đang gửi dữ liệu}: Hệ thống thông báo lỗi đường truyền và cho phép học viên thử gửi lại bài mà không mất nội dung đã làm.
+      \item \textit{Hết giờ làm bài trong lúc đang làm}: Hệ thống tự động thu bài và hoàn tất nộp bài tự động.
+    \end{itemize}
+  },
+  haudk = {Bài làm chuyển sang trạng thái Đã nộp; số lần làm bài của học viên tăng thêm 1.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC21 - Nộp bài tập.png}{UI nộp bài tập}{fig:uc21}
+
+\newpage
+
+% --- UC022 ---
+\subsubsection{Quản lý lần làm và làm lại bài}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD22_QuanLyLanLamVaLamLaiBai.png}{Hoạt động quản lý lần làm và làm lại bài}{fig:ad22}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC022},
+  ten = {Quản lý lần làm và làm lại bài},
+  tacnhan = {Học viên.},
+  muctieu = {Theo dõi số lần làm bài đã sử dụng, lịch sử các lần nộp và tiến hành làm lại bài tập nếu còn lượt cho phép.},
+  mota = {Hệ thống kiểm tra số lần làm bài tối đa do giáo viên quy định; cho phép học viên bắt đầu lượt làm mới khi đủ điều kiện.},
+  yeucau = {Chính sách làm lại bài tập để nâng cao năng lực học tập.},
+  tiendk = {Học viên đã nộp ít nhất một lần làm bài và bài tập cho phép làm nhiều lần.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Học viên mở chi tiết bài tập đã từng làm.
+      \item Hệ thống hiển thị lịch sử các lần nộp (thời gian nộp, điểm số lần đó nếu đã chấm) và số lượt làm bài còn lại.
+      \item Học viên chọn Làm lại bài tập.
+      \item Hệ thống kiểm tra điều kiện: số lần đã làm nhỏ hơn số lần tối đa và bài tập vẫn đang mở.
+      \item Hệ thống khởi tạo một phiên làm bài mới cho học viên.
+      \item Học viên bắt đầu thực hiện bài tập ở lượt mới.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Đã hết lượt làm bài tối đa}: Hệ thống vô hiệu hóa nút làm lại và thông báo đã đạt giới hạn số lần làm.
+      \item \textit{Bài tập đã bị giáo viên khóa}: Hệ thống thông báo bài tập không còn mở để làm lại.
+    \end{itemize}
+  },
+  haudk = {Phiên làm bài mới được khởi tạo và ghi nhận độc lập với các lần làm trước.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC22 - Quản lý lần làm và nộp lại.png}{UI quản lý lần làm và làm lại bài}{fig:uc22}
+
+\newpage
+
+% --- UC023 ---
+\subsubsection{Xem trạng thái bài làm}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD23_XemTrangThaiBaiLam.png}{Hoạt động xem trạng thái bài làm}{fig:ad23}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC023},
+  ten = {Xem trạng thái bài làm},
+  tacnhan = {Học viên.},
+  muctieu = {Theo dõi tiến trình xử lý bài làm của bản thân theo từng mốc trạng thái.},
+  mota = {Học viên nắm được bài làm của mình đang ở giai đoạn nào: Chưa làm, Đang làm dở, Đã nộp, Đang chấm, hay Đã hoàn thành chấm điểm.},
+  yeucau = {Bảng theo dõi tiến độ cá nhân.},
+  tiendk = {Học viên đã đăng nhập và truy cập vào môn học/lớp học.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Học viên vào trang danh sách bài tập hoặc lịch sử nộp bài.
+      \item Hệ thống tải danh mục bài tập và hiển thị nhãn trạng thái cụ thể cho từng bài.
+      \item Học viên có thể xem nhanh trạng thái hiện thời của từng bài làm.
+      \item Nếu bài tập đã chấm xong, hệ thống hiển thị điểm số tóm tắt và nút xem chi tiết bài chữa.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Không có dữ liệu bài làm}: Hệ thống hiển thị trạng thái mặc định là "Chưa làm".
+    \end{itemize}
+  },
+  haudk = {Học viên nắm được chính xác tiến độ và trạng thái bài làm của mình.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC23 - Xem trạng thái bài làm.png}{UI xem trạng thái bài làm}{fig:uc23}
+
+\newpage
+
+% --- UC024 ---
+\subsubsection{Chấm bài thủ công}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD24_ChamBaiThuCong.png}{Hoạt động chấm bài thủ công}{fig:ad24}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC024},
+  ten = {Chấm bài thủ công},
+  tacnhan = {Giáo viên.},
+  muctieu = {Xem xét bài làm của học viên, nhập điểm số và ghi chú nhận xét chi tiết theo năng lực.},
+  mota = {Giáo viên đánh giá các phần tự luận (như bài viết, bài nói), đưa ra điểm số từng tiêu chí và lời khuyên phát triển kỹ năng cho học viên.},
+  yeucau = {Tiêu chí đánh giá và bảng rubric chấm điểm ngoại ngữ.},
+  tiendk = {Học viên đã nộp bài và bài làm đang ở trạng thái chờ chấm hoặc cần giáo viên xác nhận.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Giáo viên mở danh sách bài nộp của lớp và chọn một bài nộp cần chấm.
+      \item Hệ thống hiển thị nội dung bài làm của học viên (văn bản viết, file ghi âm nói) kèm đề bài và khung chấm điểm.
+      \item Giáo viên nghe/đọc nội dung làm bài của học viên.
+      \item Giáo viên nhập điểm số cho từng phần/tiêu chí và điền nhận xét, góp ý.
+      \item Giáo viên nhấn Hoàn thành chấm bài.
+      \item Hệ thống kiểm tra điểm hợp lệ, tính điểm tổng kết và lưu kết quả chấm vào hệ thống.
+      \item Hệ thống cập nhật trạng thái bài làm thành "Đã chấm".
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Điểm nhập vượt quá thang điểm tối đa}: Hệ thống hiển thị cảnh báo lỗi và yêu cầu nhập lại điểm hợp lệ.
+    \end{itemize}
+  },
+  haudk = {Điểm số và nhận xét của giáo viên được ghi nhận chính thức trong hệ thống.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC24 - Chấm bài.png}{UI chấm bài thủ công}{fig:uc24}
+
+\newpage
+
+% --- UC025 ---
+\subsubsection{Hỗ trợ chấm chữa bài viết bằng AI}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD25_HoTroChamChuaBaiVietBangAI.png}{Hoạt động hỗ trợ chấm chữa bài viết bằng ai}{fig:ad25}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC025},
+  ten = {Hỗ trợ chấm chữa bài viết bằng AI},
+  tacnhan = {Giáo viên.},
+  muctieu = {Sử dụng trợ lý AI để phân tích ngữ pháp, từ vựng, tính mạch lạc và đề xuất điểm số cho bài viết của học viên.},
+  mota = {Giáo viên kích hoạt trợ lý AI nhằm phát hiện lỗi sai, đưa ra gợi ý sửa lỗi và gợi ý điểm, giúp giáo viên tiết kiệm thời gian chấm bài.},
+  yeucau = {Tiêu chuẩn hỗ trợ chấm Writing ứng dụng AI.},
+  tiendk = {Bài làm kỹ năng Viết của học viên đã được nộp và giáo viên đang mở bài để chấm.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Tại màn hình chấm bài viết, giáo viên bấm nút "Yêu cầu AI phân tích / Chấm chữa".
+      \item Hệ thống gửi nội dung bài viết và yêu cầu chấm đến mô-đun AI xử lý.
+      \item Trợ lý AI tiến hành phân tích văn bản: tìm kiếm lỗi ngữ pháp, chính tả, cách dùng từ, tính mạch lạc và ước lượng điểm theo tiêu chí.
+      \item Hệ thống hiển thị kết quả phân tích của AI trên giao diện cho giáo viên (đoạn highlight lỗi, giải thích lỗi và điểm đề xuất).
+      \item Giáo viên xem xét các gợi ý của AI, có thể chấp nhận, điều chỉnh hoặc bác bỏ gợi ý.
+      \item Giáo viên hoàn thiện nhận xét và xác nhận điểm cuối cùng.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Dịch vụ AI phản hồi chậm hoặc gián đoạn}: Hệ thống hiển thị thông báo lỗi tạm thời và cho phép giáo viên chấm thủ công thông thường hoặc gửi lại yêu cầu.
+    \end{itemize}
+  },
+  haudk = {Kết quả phân tích của AI hỗ trợ giáo viên đưa ra điểm số và nhận xét nhanh chóng, chính xác.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC25 - Hỗ trợ chấm bài viết bằng AI.png}{UI hỗ trợ chấm chữa bài viết bằng ai}{fig:uc25}
+
+\newpage
+
+% --- UC026 ---
+\subsubsection{Hỗ trợ chấm chữa bài nói bằng AI}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD26_HoTroChamChuaBaiNoiBangAI.png}{Hoạt động hỗ trợ chấm chữa bài nói bằng ai}{fig:ad26}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC026},
+  ten = {Hỗ trợ chấm chữa bài nói bằng AI},
+  tacnhan = {Giáo viên.},
+  muctieu = {Sử dụng AI để chuyển ngữ âm thanh thành văn bản, đánh giá phát âm, độ lưu loát và ngữ điệu bài nói.},
+  mota = {Trợ lý AI phân tích tệp âm thanh bài nói của học viên, phát hiện từ phát âm sai theo chuẩn phiên âm IPA và đề xuất điểm nói sơ bộ.},
+  yeucau = {Tiêu chuẩn kiểm tra và đánh giá phát âm tự động Speaking.},
+  tiendk = {Bản ghi âm bài nói của học viên đã được tải lên hoàn tất và giáo viên đang ở trang chấm bài nói.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Giáo viên mở bài nói của học viên và nhấn "AI hỗ trợ đánh giá phát âm".
+      \item Hệ thống tiếp nhận tệp âm thanh và kích hoạt mô-đun AI phân tích tiếng nói.
+      \item AI chuyển đổi âm thanh thành văn bản (transcript), phân tích các lỗi phát âm, ngữ điệu, độ trôi chảy và đưa ra nhận xét chi tiết.
+      \item Hệ thống trình bày kết quả phân tích: bản gỡ băng lời nói, các từ bị sai kèm phiên âm IPA chuẩn và điểm số đề xuất.
+      \item Giáo viên nghe lại bản ghi, kiểm tra kết quả AI gợi ý và điều chỉnh điểm số/nhận xét theo đánh giá sư phạm của mình.
+      \item Giáo viên lưu kết quả đánh giá cuối cùng.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Tệp âm thanh chất lượng quá kém hoặc lẫn nhiều tạp âm}: Hệ thống đưa ra cảnh báo độ chính xác của AI bị suy giảm để giáo viên tự lắng nghe kỹ hơn.
+    \end{itemize}
+  },
+  haudk = {Nhận xét phát âm chi tiết và điểm bài nói được hoàn tất trên bài làm của học viên.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC26 - Hỗ trợ chấm bài nói bằng AI.png}{UI hỗ trợ chấm chữa bài nói bằng ai}{fig:uc26}
+
+\newpage
+
+% --- UC027 ---
+\subsubsection{Chấm bài đọc}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD27_ChamBaiDoc.png}{Hoạt động chấm bài đọc}{fig:ad27}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC027},
+  ten = {Chấm bài đọc},
+  tacnhan = {Giáo viên (hệ thống xử lý tự động, giáo viên xác nhận).},
+  muctieu = {Tự động đối chiếu câu trả lời trắc nghiệm của kỹ năng Đọc với đáp án đúng để tính điểm ngay sau khi nộp bài.},
+  mota = {Hệ thống tự động so khớp đáp án bài Đọc, tính điểm số tương ứng và cho phép giáo viên theo dõi hoặc điều chỉnh nếu có khiếu nại.},
+  yeucau = {Cơ chế chấm trắc nghiệm tự động khách quan.},
+  tiendk = {Học viên nộp bài làm có chứa phần kỹ năng Đọc và bài tập có sẵn bộ đáp án chuẩn.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Khi học viên nộp bài, hệ thống kích hoạt tiến trình chấm bài Đọc.
+      \item Hệ thống đối chiếu từng câu trả lời của học viên với bảng đáp án chuẩn được cấu hình.
+      \item Hệ thống xác định các câu đúng/sai, áp dụng thang điểm để tính tổng điểm kỹ năng Đọc.
+      \item Hệ thống lưu kết quả chấm vào cơ sở dữ liệu.
+      \item Giáo viên có thể mở xem kết quả chấm tự động của bài đọc và xác nhận hoặc điều chỉnh lại khi cần thiết.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Đề bài có câu hỏi bị cập nhật đáp án chuẩn sau đó}: Hệ thống hỗ trợ giáo viên thực hiện chấm lại tự động cho toàn bộ học viên trong lớp.
+    \end{itemize}
+  },
+  haudk = {Điểm bài đọc được ghi nhận tự động vào bảng điểm của bài làm.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC27 - Chấm bài đọc.png}{UI chấm bài đọc}{fig:uc27}
+
+\newpage
+
+% --- UC028 ---
+\subsubsection{Chấm bài nghe}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD28_ChamBaiNghe.png}{Hoạt động chấm bài nghe}{fig:ad28}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC028},
+  ten = {Chấm bài nghe},
+  tacnhan = {Giáo viên (hệ thống xử lý tự động, giáo viên xác nhận).},
+  muctieu = {Tự động so sánh kết quả làm bài kỹ năng Nghe của học viên với đáp án mẫu để cho ra điểm số chuẩn xác.},
+  mota = {Hệ thống tự động kiểm tra đáp án các câu hỏi trắc nghiệm/điền từ ngắn của bài Nghe và tính điểm tự động.},
+  yeucau = {Cơ chế chấm điểm tự động cho kỹ năng Listening.},
+  tiendk = {Học viên hoàn tất nộp bài thi kỹ năng Nghe.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Ngay khi bài tập được nộp, hệ thống lấy danh sách đáp án kỹ năng Nghe của học viên.
+      \item Hệ thống tự động so khớp các câu trả lời với bộ đáp án đúng của bài nghe.
+      \item Hệ thống tính toán số lượng câu đúng và quy đổi ra điểm số theo cấu hình thang điểm.
+      \item Hệ thống ghi nhận kết quả điểm số vào hồ sơ bài làm.
+      \item Giáo viên kiểm tra lại kết quả chấm tự động và xác nhận hoàn tất.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Đối với câu điền từ có nhiều cách viết đúng}: Hệ thống so khớp theo danh sách các từ đồng nghĩa/chấp nhận được do giáo viên thiết lập trước.
+    \end{itemize}
+  },
+  haudk = {Điểm số phần thi kỹ năng Nghe được lưu trữ đầy đủ trong hệ thống.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC28 - Chấm bài nghe.png}{UI chấm bài nghe}{fig:uc28}
+
+\newpage
+
+% --- UC029 ---
+\subsubsection{Xem điểm số}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD29_XemDiemSo.png}{Hoạt động xem điểm số}{fig:ad29}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC029},
+  ten = {Xem điểm số},
+  tacnhan = {Giáo viên, Học viên.},
+  muctieu = {Xem điểm chi tiết của các bài tập đã hoàn thành theo từng kỹ năng và điểm trung bình chung.},
+  mota = {Giáo viên theo dõi điểm của học sinh trong lớp; Học viên tra cứu điểm các bài thi và xem phân bố điểm theo 4 kỹ năng.},
+  yeucau = {Bảng tra cứu điểm số và xếp hạng học tập.},
+  tiendk = {Bài tập đã được chấm điểm và công bố kết quả.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Người dùng chọn mục Điểm số trên menu quản lý hoặc màn hình học tập.
+      \item Hệ thống tải dữ liệu điểm số tương ứng với quyền của tài khoản (Giáo viên xem cả lớp, Học viên chỉ xem của cá nhân).
+      \item Hệ thống hiển thị danh sách các bài tập kèm theo điểm số từng kỹ năng (Nghe, Nói, Đọc, Viết) và điểm tổng kết.
+      \item Người dùng có thể lọc theo lớp, theo bài tập hoặc theo khoảng thời gian.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Bài tập chưa được chấm xong}: Hệ thống hiển thị trạng thái "Đang chấm" thay cho điểm số.
+    \end{itemize}
+  },
+  haudk = {Người dùng nắm bắt được thông tin điểm số chính xác và minh bạch.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC29 - Xem điểm số .png}{UI xem điểm số}{fig:uc29}
+
+\newpage
+
+% --- UC030 ---
+\subsubsection{Quản lý điểm số}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD30_QuanLyDiemSo.png}{Hoạt động quản lý điểm số}{fig:ad30}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC030},
+  ten = {Quản lý điểm số},
+  tacnhan = {Giáo viên.},
+  muctieu = {Theo dõi toàn bộ sổ điểm của lớp học, chỉnh sửa hoặc phúc khảo điểm số khi cần thiết.},
+  mota = {Giáo viên quản lý bảng điểm chung của lớp học, thực hiện điều chỉnh điểm theo quy định và ghi nhận lịch sử thay đổi điểm.},
+  yeucau = {Quy chế quản lý sổ điểm và đánh giá người học.},
+  tiendk = {Giáo viên có quyền phụ trách lớp học tương ứng.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Giáo viên mở trang Quản lý sổ điểm của lớp học.
+      \item Hệ thống hiển thị bảng điểm tổng hợp gồm danh sách học viên và cột điểm của từng bài tập.
+      \item Giáo viên chọn học viên và bài tập cần xem xét lại điểm.
+      \item Giáo viên nhập điểm số điều chỉnh kèm theo lý do thay đổi điểm.
+      \item Giáo viên bấm Lưu thay đổi bảng điểm.
+      \item Hệ thống kiểm tra tính hợp lệ của điểm mới, lưu lịch sử sửa đổi và cập nhật lại điểm tổng kết.
+      \item Hệ thống thông báo cập nhật điểm thành công.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Điểm mới nhập sai khoảng giá trị quy định}: Hệ thống báo lỗi và không cho phép cập nhật.
+    \end{itemize}
+  },
+  haudk = {Bảng điểm của lớp được cập nhật lại, lịch sử chỉnh sửa điểm được lưu vết đầy đủ.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC30 - Quản lý điểm số.png}{UI quản lý điểm số}{fig:uc30}
+
+\newpage
+
+% --- UC031 ---
+\subsubsection{Xem kết quả học tập}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD31_XemKetQuaHocTap.png}{Hoạt động xem kết quả học tập}{fig:ad31}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC031},
+  ten = {Xem kết quả học tập},
+  tacnhan = {Học viên.},
+  muctieu = {Theo dõi quá trình tiến bộ của bản thân qua các bài tập và mức độ hoàn thiện các kỹ năng ngôn ngữ.},
+  mota = {Học viên theo dõi tổng quan năng lực cá nhân, điểm trung bình các kỹ năng và mức độ chuyên cần trong suốt quá trình theo học.},
+  yeucau = {Bảng tổng kết năng lực người học.},
+  tiendk = {Học viên đã tham gia lớp học và đã hoàn thành ít nhất một bài kiểm tra.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Học viên vào mục Kết quả học tập cá nhân.
+      \item Hệ thống tổng hợp toàn bộ kết quả làm bài của học viên trong lớp hoặc khóa học.
+      \item Hệ thống hiển thị biểu đồ/bảng chỉ số tổng quan: điểm trung bình từng kỹ năng, tỷ lệ hoàn thành bài tập, các điểm mạnh/điểm yếu cần khắc phục.
+      \item Học viên theo dõi các chỉ số và định hướng kế hoạch ôn tập.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Chưa có bài tập nào được chấm}: Hệ thống hiển thị thông báo chưa đủ dữ liệu để thống kê kết quả học tập.
+    \end{itemize}
+  },
+  haudk = {Học viên nắm rõ bức tranh học tập của chính mình để cải thiện kết quả.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC31 - Xem kết quả học tập.png}{UI xem kết quả học tập}{fig:uc31}
+
+\newpage
+
+% --- UC032 ---
+\subsubsection{Xem bài chữa}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD32_XemBaiChua.png}{Hoạt động xem bài chữa}{fig:ad32}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC032},
+  ten = {Xem bài chữa},
+  tacnhan = {Học viên.},
+  muctieu = {Xem lại chi tiết từng câu hỏi, bài làm đã gửi, lời giải đáp án, nhận xét của giáo viên và góp ý từ AI.},
+  mota = {Giúp học viên học hỏi từ các lỗi sai, xem rõ đoạn văn viết được sửa như thế nào hoặc phát âm từ nào chưa chuẩn để tự hoàn thiện.},
+  yeucau = {Tính năng chữa bài và phản hồi học tập (Feedback \& Correction).},
+  tiendk = {Bài làm của học viên đã có kết quả chấm chính thức từ giáo viên hoặc hệ thống.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Học viên mở bài tập đã hoàn thành và nhấn nút "Xem bài chữa / Chi tiết kết quả".
+      \item Hệ thống hiển thị toàn diện bài làm của học viên song song với đáp án đúng hoặc lời giải mẫu.
+      \item Học viên xem nhận xét cụ thể của giáo viên trên từng câu hỏi/đoạn văn.
+      \item Học viên xem các lỗi sai về từ vựng, ngữ pháp (đối với bài Viết) hoặc phát âm IPA (đối với bài Nói) đã được phân tích.
+      \item Học viên ghi nhận các lưu ý để rút kinh nghiệm cho các bài làm tiếp theo.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Bài tập chưa cho phép xem bài chữa (theo cài đặt của giáo viên đến ngày nhất định)}: Hệ thống hiển thị thông báo ngày mở bài chữa.
+    \end{itemize}
+  },
+  haudk = {Học viên tiếp thu đầy đủ nhận xét và hướng dẫn khắc phục sai sót.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC32 - Xem bài chữa.png}{UI xem bài chữa}{fig:uc32}
+
+\newpage
+
+% --- UC033 ---
+\subsubsection{Xem và đánh giá kết quả học viên}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD33_XemVaDanhGiaKetQuaHocVien.png}{Hoạt động xem và đánh giá kết quả học viên}{fig:ad33}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC033},
+  ten = {Xem và đánh giá kết quả học viên},
+  tacnhan = {Giáo viên.},
+  muctieu = {Đánh giá tổng quan năng lực của từng học viên dựa trên điểm số, mức độ tích cực và sự tiến bộ qua các bài làm.},
+  mota = {Giáo viên xem hồ sơ học tập của học viên, đánh giá sự chuyển biến về năng lực tiếng Anh và ghi chú nhận xét định kỳ.},
+  yeucau = {Quy trình đánh giá kết quả đào tạo định kỳ.},
+  tiendk = {Giáo viên đã đăng nhập và đang quản lý lớp học.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Giáo viên truy cập danh sách học viên trong lớp và chọn một học viên cụ thể.
+      \item Hệ thống trình bày biểu đồ phát triển kỹ năng và lịch sử điểm số của học viên.
+      \item Giáo viên xem xét các chỉ số năng lực theo từng kỹ năng và nhận diện các phần học viên còn yếu.
+      \item Giáo viên nhập nhận xét đánh giá tổng kết năng lực học viên.
+      \item Giáo viên xác nhận lưu đánh giá.
+      \item Hệ thống ghi nhận đánh giá vào hồ sơ học tập của học viên.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Học viên mới chưa có đủ dữ liệu bài nộp}: Hệ thống hiển thị nhắc nhở dữ liệu đánh giá còn hạn chế.
+    \end{itemize}
+  },
+  haudk = {Nhận xét đánh giá năng lực của giáo viên được lưu trữ trong hồ sơ của học viên.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC33 - Xem và đánh giá kết quả học tập.png}{UI xem và đánh giá kết quả học viên}{fig:uc33}
+
+\newpage
+
+% --- UC034 ---
+\subsubsection{Theo dõi tiến độ học tập}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD34_TheoDoiTienDoHocTap.png}{Hoạt động theo dõi tiến độ học tập}{fig:ad34}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC034},
+  ten = {Theo dõi tiến độ học tập},
+  tacnhan = {Giáo viên.},
+  muctieu = {Theo dõi tình trạng làm bài, tỷ lệ nộp bài đúng hạn và tiến độ hoàn thành chương trình của học viên trong lớp.},
+  mota = {Cung cấp bức tranh tổng thể cho giáo viên biết bao nhiêu học viên đã nộp, bao nhiêu học viên chưa nộp bài, giúp giáo viên kịp thời đôn đốc học tập.},
+  yeucau = {Bảng quản lý tiến độ học tập (Progress Tracker).},
+  tiendk = {Giáo viên phụ trách ít nhất một lớp học đang hoạt động.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Giáo viên mở trang Theo dõi tiến độ của lớp học.
+      \item Hệ thống tổng hợp dữ liệu làm bài của toàn bộ học viên theo các bài tập đã giao.
+      \item Hệ thống hiển thị tỷ lệ phần trăm hoàn thành, danh sách học viên chưa làm bài, học viên nộp muộn và phân bố điểm số.
+      \item Giáo viên xem chi tiết từng nhóm học viên để có phương án nhắc nhở hoặc hỗ trợ học tập.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Bộ lọc tìm kiếm theo bài tập cụ thể}: Hệ thống lọc dữ liệu tức thì theo bài tập mà giáo viên lựa chọn.
+    \end{itemize}
+  },
+  haudk = {Giáo viên nắm vững tình hình học tập thực tế của lớp để có biện pháp giảng dạy phù hợp.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC34 - Theo dõi tiến độ học tập.png}{UI theo dõi tiến độ học tập}{fig:uc34}
+
+\newpage
+
+% --- UC035 ---
+\subsubsection{Xem báo cáo và thống kê học tập}
+
+% Activity Diagram
+\CustomImage{final_2/images/Activity Diagram/AD35_XemBaoCaoVaThongKeHocTap.png}{Hoạt động xem báo cáo và thống kê học tập}{fig:ad35}
+
+\newpage
+
+% Detailed Usecase
+\UseCaseBox{
+  ma = {UC035},
+  ten = {Xem báo cáo và thống kê học tập},
+  tacnhan = {Quản lý.},
+  muctieu = {Xem báo cáo số liệu tổng quan toàn hệ thống về lớp học, bài tập, chất lượng đào tạo và phổ điểm học viên.},
+  mota = {Quản lý truy cập bảng điều khiển thống kê (Dashboard) để quan sát các chỉ số vận hành tổng thể: số lớp đang mở, số bài tập nộp trong kỳ, tỷ lệ hoàn thành và chất lượng điểm số của các lớp.},
+  yeucau = {Báo cáo thống kê hiệu quả đào tạo dành cho cấp quản trị.},
+  tiendk = {Quản lý đã đăng nhập với vai trò Quản lý hệ thống.},
+  dongchinh = {
+    \begin{enumerate}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item Quản lý điều hướng tới mục Báo cáo \& Thống kê trên bảng điều khiển quản trị.
+      \item Hệ thống truy vấn cơ sở dữ liệu và hiển thị các số liệu thống kê tổng thể (tổng số người dùng, số lớp đang học, tổng số bài nộp, biểu đồ phổ điểm).
+      \item Quản lý lựa chọn bộ lọc thời gian, khóa học, giáo viên hoặc lớp học cần phân tích.
+      \item Hệ thống cập nhật các biểu đồ và bảng chỉ số tương ứng theo tiêu chí đã chọn.
+      \item Quản lý có thể xuất báo cáo thống kê phục vụ công tác báo cáo trung tâm.
+    \end{enumerate}
+  },
+  dongphu = {
+    \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt]
+      \item \textit{Không có dữ liệu trong khoảng thời gian được chọn}: Hệ thống hiển thị thông báo chưa có dữ liệu ghi nhận và hướng dẫn mở rộng phạm vi lọc.
+    \end{itemize}
+  },
+  haudk = {Báo cáo tổng thể được hiển thị phục vụ cho công tác ra quyết định của Quản lý.}
+}
+
+% Wireframe
+\CustomImage{final_2/images/Wireframe/UC35 - Xem báo cáo và thống kê.png}{UI xem báo cáo và thống kê học tập}{fig:uc35}
+
+\newpage

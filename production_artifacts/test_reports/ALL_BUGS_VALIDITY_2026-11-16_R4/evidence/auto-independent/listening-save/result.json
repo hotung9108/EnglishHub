@@ -1,0 +1,345 @@
+{
+  "id": "listening-save",
+  "caseIds": [
+    "DO_011"
+  ],
+  "startedAt": "2026-11-16T13:19:32.325Z",
+  "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-auto-independent\\listening-save",
+  "steps": [],
+  "status": "OBSERVED",
+  "actual": {
+    "audio": [
+      {
+        "currentTime": 0.067829,
+        "duration": 3,
+        "error": null,
+        "paused": false
+      }
+    ],
+    "submission": {
+      "id": 330,
+      "assignmentId": 483,
+      "studentId": 1256,
+      "attemptNumber": 1,
+      "status": "IN_PROGRESS",
+      "submittedAt": null,
+      "createdAt": "2026-11-16T13:19:41.606399Z",
+      "modules": [
+        {
+          "id": 363,
+          "moduleId": 511,
+          "skill": "LISTENING",
+          "taskType": "QUIZ",
+          "status": "SUBMITTED",
+          "grading": {
+            "id": 363,
+            "method": "AUTO",
+            "status": "PENDING",
+            "finalScore": null,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": null
+          }
+        }
+      ]
+    },
+    "module": {
+      "id": 363,
+      "moduleId": 511,
+      "skill": "LISTENING",
+      "taskType": "QUIZ",
+      "status": "SUBMITTED",
+      "grading": {
+        "id": 363,
+        "method": "AUTO",
+        "status": "COMPLETED",
+        "finalScore": 10,
+        "maxScoreSnapshot": 10,
+        "aiFeedback": null,
+        "finalFeedback": null
+      },
+      "questions": [
+        {
+          "id": 224,
+          "content": "SRS question 1: type apple",
+          "questionType": "SHORT_ANSWER",
+          "score": 10,
+          "orderIndex": 1,
+          "correctAnswer": null
+        }
+      ],
+      "answers": [
+        {
+          "id": 305,
+          "questionId": 224,
+          "content": {
+            "text": "apple",
+            "score": 10,
+            "isCorrect": true
+          },
+          "docStorageKey": null,
+          "docMimeType": null,
+          "docUploadStatus": null,
+          "audioStorageKey": null,
+          "audioMimeType": null,
+          "audioUploadStatus": null,
+          "audioDownloadUrl": "[REDACTED]",
+          "docDownloadUrl": "[REDACTED]"
+        }
+      ]
+    }
+  },
+  "events": [
+    {
+      "role": "teacher",
+      "method": "POST",
+      "path": "/classes/153/assignments",
+      "request": {
+        "title": "SEL179483509561254d3c6-LISTENING-22cfa370ba",
+        "description": "Isolated SRS Selenium fixture",
+        "maxSubmissions": 2,
+        "openAt": "2026-11-15T13:19:32.326Z",
+        "closeAt": "2026-11-23T13:19:32.325Z"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo bài tập thành công.",
+        "id": 483
+      },
+      "durationMs": 169,
+      "at": "2026-11-16T13:19:32.495Z"
+    },
+    {
+      "role": "teacher",
+      "method": "POST",
+      "path": "/assignments/483/modules",
+      "request": {
+        "skill": "LISTENING",
+        "taskType": "QUIZ",
+        "orderIndex": 1,
+        "instructions": "SRS LISTENING: describe daily practice in English.",
+        "maxScore": 10
+      },
+      "status": 201,
+      "response": {
+        "message": "Thêm module thành công.",
+        "id": 511
+      },
+      "durationMs": 539,
+      "at": "2026-11-16T13:19:33.035Z"
+    },
+    {
+      "role": "teacher",
+      "method": "POST",
+      "path": "/modules/511/audio",
+      "request": {
+        "mimeType": "audio/wav"
+      },
+      "status": 200,
+      "response": {
+        "message": "Lấy link upload audio thành công.",
+        "uploadUrl": "[REDACTED]",
+        "storageKey": "modules/511/audio/8c93f123-ac3d-40f7-be31-7284bdd518ef.wav",
+        "expiresAt": "2026-11-16T13:34:34.845128764Z",
+        "sourceAudioUploadStatus": "UPLOADING"
+      },
+      "durationMs": 351,
+      "at": "2026-11-16T13:19:33.387Z"
+    },
+    {
+      "role": "teacher",
+      "method": "POST",
+      "path": "/modules/511/audio/confirm",
+      "request": {
+        "storageKey": "modules/511/audio/8c93f123-ac3d-40f7-be31-7284bdd518ef.wav"
+      },
+      "status": 200,
+      "response": {
+        "message": "Xác nhận upload audio thành công.",
+        "sourceAudioStorageKey": "modules/511/audio/8c93f123-ac3d-40f7-be31-7284bdd518ef.wav",
+        "sourceAudioUploadStatus": "READY"
+      },
+      "durationMs": 517,
+      "at": "2026-11-16T13:19:34.452Z"
+    },
+    {
+      "role": "teacher",
+      "method": "POST",
+      "path": "/modules/511/questions",
+      "request": {
+        "content": "SRS question 1: type apple",
+        "questionType": "SHORT_ANSWER",
+        "correctAnswer": {
+          "correctAnswer": "apple"
+        },
+        "score": 10,
+        "orderIndex": 1
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo câu hỏi thành công.",
+        "id": 224
+      },
+      "durationMs": 688,
+      "at": "2026-11-16T13:19:35.141Z"
+    },
+    {
+      "role": "teacher",
+      "method": "PATCH",
+      "path": "/assignments/483/status",
+      "request": {
+        "status": "PUBLISHED"
+      },
+      "status": 200,
+      "response": {
+        "message": "Đã công bố bài tập."
+      },
+      "durationMs": 258,
+      "at": "2026-11-16T13:19:35.399Z"
+    },
+    {
+      "role": "student",
+      "method": "GET",
+      "path": "/submissions?assignmentId=483&limit=100",
+      "status": 200,
+      "response": {
+        "data": [],
+        "pagination": {
+          "page": 1,
+          "limit": 100,
+          "total": 0
+        }
+      },
+      "durationMs": 235,
+      "at": "2026-11-16T13:19:37.162Z"
+    },
+    {
+      "role": "student",
+      "method": "GET",
+      "path": "/submissions?assignmentId=483&limit=100",
+      "status": 200,
+      "response": {
+        "data": [
+          {
+            "id": 330,
+            "assignmentId": 483,
+            "studentId": 1256,
+            "attemptNumber": 1,
+            "status": "IN_PROGRESS",
+            "submittedAt": null,
+            "modules": [
+              {
+                "id": 363,
+                "moduleId": 511,
+                "skill": "LISTENING",
+                "taskType": "QUIZ",
+                "status": "IN_PROGRESS",
+                "grading": {
+                  "finalScore": null,
+                  "maxScoreSnapshot": 10,
+                  "status": "PENDING"
+                }
+              }
+            ]
+          }
+        ],
+        "pagination": {
+          "page": 1,
+          "limit": 100,
+          "total": 1
+        }
+      },
+      "durationMs": 428,
+      "at": "2026-11-16T13:19:42.271Z"
+    },
+    {
+      "role": "student",
+      "method": "GET",
+      "path": "/submissions/330",
+      "status": 200,
+      "response": {
+        "id": 330,
+        "assignmentId": 483,
+        "studentId": 1256,
+        "attemptNumber": 1,
+        "status": "IN_PROGRESS",
+        "submittedAt": null,
+        "createdAt": "2026-11-16T13:19:41.606399Z",
+        "modules": [
+          {
+            "id": 363,
+            "moduleId": 511,
+            "skill": "LISTENING",
+            "taskType": "QUIZ",
+            "status": "SUBMITTED",
+            "grading": {
+              "id": 363,
+              "method": "AUTO",
+              "status": "PENDING",
+              "finalScore": null,
+              "maxScoreSnapshot": 10,
+              "aiFeedback": null,
+              "finalFeedback": null
+            }
+          }
+        ]
+      },
+      "durationMs": 482,
+      "at": "2026-11-16T13:19:44.531Z"
+    },
+    {
+      "role": "student",
+      "method": "GET",
+      "path": "/submission-modules/363",
+      "status": 200,
+      "response": {
+        "id": 363,
+        "moduleId": 511,
+        "skill": "LISTENING",
+        "taskType": "QUIZ",
+        "status": "SUBMITTED",
+        "grading": {
+          "id": 363,
+          "method": "AUTO",
+          "status": "COMPLETED",
+          "finalScore": 10,
+          "maxScoreSnapshot": 10,
+          "aiFeedback": null,
+          "finalFeedback": null
+        },
+        "questions": [
+          {
+            "id": 224,
+            "content": "SRS question 1: type apple",
+            "questionType": "SHORT_ANSWER",
+            "score": 10,
+            "orderIndex": 1,
+            "correctAnswer": null
+          }
+        ],
+        "answers": [
+          {
+            "id": 305,
+            "questionId": 224,
+            "content": {
+              "text": "apple",
+              "score": 10,
+              "isCorrect": true
+            },
+            "docStorageKey": null,
+            "docMimeType": null,
+            "docUploadStatus": null,
+            "audioStorageKey": null,
+            "audioMimeType": null,
+            "audioUploadStatus": null,
+            "audioDownloadUrl": "[REDACTED]",
+            "docDownloadUrl": "[REDACTED]"
+          }
+        ]
+      },
+      "durationMs": 464,
+      "at": "2026-11-16T13:19:44.996Z"
+    }
+  ],
+  "finishedAt": "2026-11-16T13:19:45.078Z"
+}

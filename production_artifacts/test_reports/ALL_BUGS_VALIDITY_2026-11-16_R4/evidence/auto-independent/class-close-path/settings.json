@@ -1,0 +1,224 @@
+{
+  "controls": [
+    {
+      "disabled": null,
+      "href": "/admin/dashboard",
+      "label": null,
+      "text": "Admin",
+      "title": ""
+    },
+    {
+      "disabled": null,
+      "href": "/admin/classes",
+      "label": null,
+      "text": "Quản lý lớp học",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Danh sách học viên\n2",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Bài tập & Điểm số\n0",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Cài đặt lớp học",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Chọn học viên có sẵn",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Thêm mới",
+      "title": "Thêm học viên mới"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Hồ sơ",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Chuyển lớp",
+      "title": "Điều chuyển học viên sang lớp khác"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "",
+      "title": "Xóa khỏi lớp"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Hồ sơ",
+      "title": ""
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "Chuyển lớp",
+      "title": "Điều chuyển học viên sang lớp khác"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": null,
+      "text": "",
+      "title": "Xóa khỏi lớp"
+    },
+    {
+      "disabled": true,
+      "href": null,
+      "label": "Trang đầu",
+      "text": "",
+      "title": "Trang đầu"
+    },
+    {
+      "disabled": true,
+      "href": null,
+      "label": "Trang trước",
+      "text": "",
+      "title": "Trang trước"
+    },
+    {
+      "disabled": false,
+      "href": null,
+      "label": "Trang 1",
+      "text": "1",
+      "title": ""
+    },
+    {
+      "disabled": true,
+      "href": null,
+      "label": "Trang sau",
+      "text": "",
+      "title": "Trang sau"
+    },
+    {
+      "disabled": true,
+      "href": null,
+      "label": "Trang cuối",
+      "text": "",
+      "title": "Trang cuối"
+    }
+  ],
+  "fields": [
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "required": false,
+      "tag": "SELECT",
+      "type": "select-one",
+      "valid": true,
+      "validationMessage": "",
+      "value": "10"
+    }
+  ],
+  "network": [
+    {
+      "at": "2026-11-16T13:18:59.991Z",
+      "durationMs": 116,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel179483509561254d3c6-uiadmin-62c399f222@example.invalid",
+        "fullName": "Selenium UiAdmin gccdjjfccc",
+        "id": 1262,
+        "role": "ADMIN",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:19:00.533Z",
+      "durationMs": 234,
+      "method": "GET",
+      "path": "/api/v1/classes/153/assignments",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:19:00.683Z",
+      "durationMs": 384,
+      "method": "GET",
+      "path": "/api/v1/classes/153/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student ecdaiiijdd",
+            "memberId": 354,
+            "studentCode": null,
+            "studentId": 1256
+          },
+          {
+            "fullName": "Selenium other bcdeeecaeh",
+            "memberId": 355,
+            "studentCode": null,
+            "studentId": 1258
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-16T13:19:00.683Z",
+      "durationMs": 384,
+      "method": "GET",
+      "path": "/api/v1/classes/153",
+      "query": "",
+      "response": {
+        "description": null,
+        "endDate": "2027-11-16",
+        "id": 153,
+        "level": "B1",
+        "memberCount": 2,
+        "name": "SEL179483509561254d3c6-Main-527a20",
+        "startDate": "2026-11-09",
+        "status": "ACTIVE",
+        "teacher": {
+          "fullName": "Selenium teacher chafiahidf",
+          "id": 1255
+        }
+      },
+      "status": 200
+    }
+  ],
+  "text": "EnglishHub\nQuản trị viên\nTỔNG QUAN\nTổng quan\nQUẢN TRỊ HỆ THỐNG\nQuản lý tài khoản\nQuản lý Lớp học\nGiáo viên\nHọc viên\nKẾT QUẢ & TIẾN ĐỘ\nBáo cáo & Thống kê\nLịch Sử Chấm Điểm\nCài đặt hệ thống\nNgôn ngữ\nVI\nEN\nGiao diện\nSáng\nTối\nSG\nSelenium UiAdmin gccdjjfccc\nQuản trị viên\nAdmin\nQuản lý lớp học\nSEL179483509561254d3c6-Main-527a20\nENG-153\nACTIVE\nSEL179483509561254d3c6-Main-527a20\nGIÁO VIÊN PHỤ TRÁCH\nSelenium teacher chafiahidf\nLịch học tiêu chuẩn\nSĨ SỐ HIỆN TẠI\n2/25\n8% lấp đầy\n(23 chỗ trống)\nBÀI TẬP ĐÃ GIAO\n0\n0 đang mở\nDanh sách học viên\n2\nBài tập & Điểm số\n0\nCài đặt lớp học\nDanh Sách Học Viên Đang Theo Học\nChọn học viên có sẵn\nThêm mới\nMÃ HV\tHỌ VÀ TÊN\tTHAO TÁC\nHV-1256\t\nSE\nSelenium student ecdaiiijdd\n\t\nHồ sơ\nChuyển lớp\n\nHV-1258\t\nOB\nSelenium other bcdeeecaeh\n\t\nHồ sơ\nChuyển lớp\nHiển thị 1 - 2 trên tổng số 2 học viên\nSố dòng:\n5\n10\n20\n1",
+  "url": "https://staging.hotung9108.me/admin/classes/153"
+}

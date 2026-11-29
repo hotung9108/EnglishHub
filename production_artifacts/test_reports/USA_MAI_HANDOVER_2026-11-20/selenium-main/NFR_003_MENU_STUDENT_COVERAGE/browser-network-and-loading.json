@@ -1,0 +1,98 @@
+{
+  "controls": [
+    {
+      "ariaLabel": null,
+      "className": "speaking-btn-link",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Xem tất cả bài tập →",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "speaking-btn-link",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Tất cả lớp học →",
+      "title": "",
+      "type": "button"
+    }
+  ],
+  "errors": [],
+  "loading": [
+    {
+      "at": "2026-11-20T15:24:47.392Z",
+      "buttons": [
+        {
+          "disabled": true,
+          "spinner": false,
+          "text": "Đang xác thực..."
+        }
+      ],
+      "route": "/login"
+    }
+  ],
+  "requests": [
+    {
+      "at": "2026-11-20T15:24:47.796Z",
+      "durationMs": 404,
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "query": "",
+      "response": {
+        "accessToken": "[REDACTED]",
+        "message": "Đăng nhập thành công.",
+        "refreshToken": "[REDACTED]",
+        "user": {
+          "email": "sel1795187993418d6c54e-student-7d80299c0a@example.invalid",
+          "fullName": "Selenium student hdiacjjcaa",
+          "id": 2971,
+          "role": "STUDENT"
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-20T15:24:47.863Z",
+      "durationMs": 67,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1795187993418d6c54e-student-7d80299c0a@example.invalid",
+        "fullName": "Selenium student hdiacjjcaa",
+        "id": 2971,
+        "role": "STUDENT",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-20T15:24:48.063Z",
+      "durationMs": 170,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "id": 393,
+            "name": "SEL1795187993418d6c54e-Main-a63424",
+            "status": "ACTIVE",
+            "teacherId": 2970
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    }
+  ],
+  "url": "https://staging.hotung9108.me/student/dashboard"
+}

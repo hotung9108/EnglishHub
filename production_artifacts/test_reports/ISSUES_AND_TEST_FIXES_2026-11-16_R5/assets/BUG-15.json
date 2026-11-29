@@ -1,0 +1,170 @@
+{
+  "key": "BUG-15",
+  "caseIds": [],
+  "records": [
+    {
+      "id": "reopen-assignment-api",
+      "bugs": [
+        "BUG-15"
+      ],
+      "startedAt": "2026-11-16T13:16:18.521Z",
+      "steps": [
+        "Giáo viên tạo và xuất bản bài fixture có hạn ở tương lai.",
+        "PATCH status=CLOSED rồi thử PUT gia hạn và PATCH status=PUBLISHED.",
+        "GET đọc trạng thái/hạn thực tế sau mỗi thao tác."
+      ],
+      "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\reports\\all-bugs-validity-20261116-r4-manual\\reopen-assignment-api",
+      "status": "REPRODUCED",
+      "actual": {
+        "assignmentId": 470,
+        "update": {
+          "status": 400,
+          "data": {
+            "error": "Không thể sửa bài tập đã đóng."
+          }
+        },
+        "reopen": {
+          "status": 400,
+          "data": {
+            "error": "Không thể chuyển sang trạng thái này."
+          }
+        },
+        "read": {
+          "id": 470,
+          "title": "SEL17948349003523fbb03-WRITING-a8961c3b68",
+          "status": "CLOSED",
+          "maxSubmissions": 2,
+          "modules": [
+            {
+              "id": 493,
+              "skill": "WRITING"
+            }
+          ]
+        }
+      },
+      "conclusion": "Bài CLOSED còn hạn: gia hạn HTTP 400; mở lại HTTP 400; trạng thái đọc lại CLOSED.",
+      "url": "https://staging.hotung9108.me/admin/classes/150",
+      "apiEvents": [
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/classes/150/assignments",
+          "request": {
+            "title": "SEL17948349003523fbb03-WRITING-a8961c3b68",
+            "description": "Isolated SRS Selenium fixture",
+            "maxSubmissions": 2,
+            "openAt": "2026-11-15T13:16:18.522Z",
+            "closeAt": "2026-11-23T13:16:18.521Z"
+          },
+          "status": 201,
+          "response": {
+            "message": "Tạo bài tập thành công.",
+            "id": 470
+          },
+          "durationMs": 232,
+          "at": "2026-11-16T13:16:18.754Z"
+        },
+        {
+          "role": "teacher",
+          "method": "POST",
+          "path": "/assignments/470/modules",
+          "request": {
+            "skill": "WRITING",
+            "taskType": "ESSAY",
+            "orderIndex": 1,
+            "instructions": "SRS WRITING: describe daily practice in English.",
+            "maxScore": 10
+          },
+          "status": 201,
+          "response": {
+            "message": "Thêm module thành công.",
+            "id": 493
+          },
+          "durationMs": 577,
+          "at": "2026-11-16T13:16:19.332Z"
+        },
+        {
+          "role": "teacher",
+          "method": "PATCH",
+          "path": "/assignments/470/status",
+          "request": {
+            "status": "PUBLISHED"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đã công bố bài tập."
+          },
+          "durationMs": 247,
+          "at": "2026-11-16T13:16:19.580Z"
+        },
+        {
+          "role": "teacher",
+          "method": "PATCH",
+          "path": "/assignments/470/status",
+          "request": {
+            "status": "CLOSED"
+          },
+          "status": 200,
+          "response": {
+            "message": "Đã đóng bài tập."
+          },
+          "durationMs": 210,
+          "at": "2026-11-16T13:16:19.791Z"
+        },
+        {
+          "role": "teacher",
+          "method": "PUT",
+          "path": "/assignments/470",
+          "request": {
+            "closeAt": "2026-11-26T13:16:19.792Z"
+          },
+          "status": 400,
+          "response": {
+            "error": "Không thể sửa bài tập đã đóng."
+          },
+          "durationMs": 288,
+          "at": "2026-11-16T13:16:20.080Z"
+        },
+        {
+          "role": "teacher",
+          "method": "PATCH",
+          "path": "/assignments/470/status",
+          "request": {
+            "status": "PUBLISHED"
+          },
+          "status": 400,
+          "response": {
+            "error": "Không thể chuyển sang trạng thái này."
+          },
+          "durationMs": 209,
+          "at": "2026-11-16T13:16:20.290Z"
+        },
+        {
+          "role": "teacher",
+          "method": "GET",
+          "path": "/assignments/470",
+          "status": 200,
+          "response": {
+            "id": 470,
+            "title": "SEL17948349003523fbb03-WRITING-a8961c3b68",
+            "status": "CLOSED",
+            "maxSubmissions": 2,
+            "modules": [
+              {
+                "id": 493,
+                "skill": "WRITING"
+              }
+            ]
+          },
+          "durationMs": 446,
+          "at": "2026-11-16T13:16:20.737Z"
+        }
+      ]
+    }
+  ],
+  "sourcePdfSha256": "959de04b0ccdfbe89e946c1909dea8d5bab0ee5e346464dd2ec193de2a98b7ff",
+  "pdfPages": [
+    53
+  ],
+  "approvedClarificationsSha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c"
+}

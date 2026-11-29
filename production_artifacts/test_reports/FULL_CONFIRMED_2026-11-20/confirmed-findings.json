@@ -1,0 +1,65 @@
+{
+  "note": "12 ca bằng chứng thuộc6 nhóm phản ánh; những FAILED khác cần triage, không tự tạo issue. Dung lượng dùng quy ước MB=1.000.000 byte đã ghi.",
+  "cases": [
+    {
+      "id": "WRT_FILE_SIZE_ABOVE",
+      "finding": "Tệp trái tiêu chí được chấp nhận qua xác nhận nộp toàn bộ.",
+      "evidence": "test/selenium/reports/full-confirmed-20261120/retest-awaited-finalization/WRT_FILE_SIZE_ABOVE/writing-invalid-file.json"
+    },
+    {
+      "id": "WRT_PDF_WORDS_0",
+      "finding": "Tệp trái tiêu chí được chấp nhận qua xác nhận nộp toàn bộ.",
+      "evidence": "test/selenium/reports/full-confirmed-20261120/retest-awaited-finalization/WRT_PDF_WORDS_0/writing-invalid-file.json"
+    },
+    {
+      "id": "WRT_PDF_WORDS_19",
+      "finding": "Tệp trái tiêu chí được chấp nhận qua xác nhận nộp toàn bộ.",
+      "evidence": "test/selenium/reports/full-confirmed-20261120/retest-awaited-finalization/WRT_PDF_WORDS_19/writing-invalid-file.json"
+    },
+    {
+      "id": "WRT_PDF_WORDS_20",
+      "finding": "Tệp trái tiêu chí được chấp nhận qua xác nhận nộp toàn bộ.",
+      "evidence": "test/selenium/reports/full-confirmed-20261120/retest-awaited-finalization/WRT_PDF_WORDS_20/writing-invalid-file.json"
+    },
+    {
+      "id": "WRT_DOCX_WORDS_0",
+      "finding": "Tệp trái tiêu chí được chấp nhận qua xác nhận nộp toàn bộ.",
+      "evidence": "test/selenium/reports/full-confirmed-20261120/retest-awaited-finalization/WRT_DOCX_WORDS_0/writing-invalid-file.json"
+    },
+    {
+      "id": "WRT_DOCX_WORDS_19",
+      "finding": "Tệp trái tiêu chí được chấp nhận qua xác nhận nộp toàn bộ.",
+      "evidence": "test/selenium/reports/full-confirmed-20261120/retest-awaited-finalization/WRT_DOCX_WORDS_19/writing-invalid-file.json"
+    },
+    {
+      "id": "WRT_DOCX_WORDS_20",
+      "finding": "Tệp trái tiêu chí được chấp nhận qua xác nhận nộp toàn bộ.",
+      "evidence": "test/selenium/reports/full-confirmed-20261120/retest-awaited-finalization/WRT_DOCX_WORDS_20/writing-invalid-file.json"
+    },
+    {
+      "id": "ASG_015_MAXIMUMSCORE_1000",
+      "finding": "API trả500 khi nhận điểm1000.",
+      "evidence": "test/selenium/reports/full-confirmed-20261120/teacher/ASG_015_MAXIMUMSCORE_1000/score-domain.json"
+    },
+    {
+      "id": "ASG_015_QUESTIONSCORE_1000",
+      "finding": "API trả500 khi nhận điểm1000.",
+      "evidence": "test/selenium/reports/full-confirmed-20261120/teacher/ASG_015_QUESTIONSCORE_1000/score-domain.json"
+    },
+    {
+      "id": "MEM_004_ABOVE",
+      "finding": "API cho thêm thành151 học viên, trái max150.",
+      "evidence": "test/selenium/reports/full-confirmed-20261120/admin/MEM_004_ABOVE/capacity-boundary.json"
+    },
+    {
+      "id": "PROF_012",
+      "finding": "Đổi sang cùng mật khẩu cũ được API chấp nhận.",
+      "evidence": "test/selenium/reports/full-confirmed-20261120/admin/PROF_012/browser-network-and-loading.json"
+    },
+    {
+      "id": "ASG_008_ABOVE",
+      "finding": "Audio50.000.001 byte vẫn lưu được bài tập.",
+      "evidence": "test/selenium/reports/full-confirmed-20261120/retest-audio-save/ASG_008_ABOVE/audio-size-rejected.json"
+    }
+  ]
+}

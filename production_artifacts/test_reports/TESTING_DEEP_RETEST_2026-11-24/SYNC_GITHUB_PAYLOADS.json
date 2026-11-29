@@ -1,0 +1,156 @@
+[
+  {
+    "number": 350,
+    "task": "BE-84",
+    "close": true,
+    "note": "Đã mở lại bài CLOSED với hạn tương lai thành PUBLISHED qua API và thao tác danh sách; đọc lại đúng trạng thái. Luồng từng trả 400 đã đạt trên bản kiểm.",
+    "body": "Test lại trên Staging ngày 24/11 (PR #417, promote #421).\n\nĐã mở lại bài CLOSED với hạn tương lai thành PUBLISHED qua API và thao tác danh sách; đọc lại đúng trạng thái. Luồng từng trả 400 đã đạt trên bản kiểm.\n\nPhần này đã pass, mình đóng issue nhé.\n\n[Ảnh và số liệu kiểm lại](https://trello.com/1/cards/6afb0ec3e0dd76acbfa57d25/attachments/6b05bffdde48ac8a65d05b20/download/BE-84-retest-20261124.zip) · [Bản sao minh chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/c8609a3926886098dfa52224373a5ad45ed0ad2a/BE-84-retest-20261124.zip)\n[Thẻ BE-84](https://trello.com/c/fkBfHScD) · [Qase run 35](https://app.qase.io/run/EAM/dashboard/35), EAM-5505."
+  },
+  {
+    "number": 352,
+    "task": "BE-84",
+    "close": false,
+    "note": "Giảm cap dưới số lượt đã dùng trả 200, chặn lượt mới 400, lượt đang làm vẫn nộp được và điểm cũ giữ nguyên; phù hợp chốt PM. Chưa kiểm đủ thao tác sửa cap qua UI theo toàn bộ issue, giữ mở phần này.",
+    "body": "Test lại trên Staging ngày 24/11 (PR #417, promote #421).\n\nGiảm cap dưới số lượt đã dùng trả 200, chặn lượt mới 400, lượt đang làm vẫn nộp được và điểm cũ giữ nguyên; phù hợp chốt PM. Chưa kiểm đủ thao tác sửa cap qua UI theo toàn bộ issue, giữ mở phần này.\n\nGiữ nguyên trạng thái hiện tại vì còn phần nêu trên.\n\n[Ảnh và số liệu kiểm lại](https://trello.com/1/cards/6afb0ec3e0dd76acbfa57d25/attachments/6b05bffdde48ac8a65d05b20/download/BE-84-retest-20261124.zip) · [Bản sao minh chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/c8609a3926886098dfa52224373a5ad45ed0ad2a/BE-84-retest-20261124.zip)\n[Thẻ BE-84](https://trello.com/c/fkBfHScD) · [Qase run 35](https://app.qase.io/run/EAM/dashboard/35), EAM-5505."
+  },
+  {
+    "number": 358,
+    "task": "BE-84",
+    "close": false,
+    "note": "Phần cap/lượt đang làm/bảo lưu điểm đã đạt theo chốt PM. Chưa kiểm thay cấu trúc module sau khi có lượt nộp; không lấy kết quả cap để đóng cả phạm vi issue.",
+    "body": "Test lại trên Staging ngày 24/11 (PR #417, promote #421).\n\nPhần cap/lượt đang làm/bảo lưu điểm đã đạt theo chốt PM. Chưa kiểm thay cấu trúc module sau khi có lượt nộp; không lấy kết quả cap để đóng cả phạm vi issue.\n\nGiữ nguyên trạng thái hiện tại vì còn phần nêu trên.\n\n[Ảnh và số liệu kiểm lại](https://trello.com/1/cards/6afb0ec3e0dd76acbfa57d25/attachments/6b05bffdde48ac8a65d05b20/download/BE-84-retest-20261124.zip) · [Bản sao minh chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/c8609a3926886098dfa52224373a5ad45ed0ad2a/BE-84-retest-20261124.zip)\n[Thẻ BE-84](https://trello.com/c/fkBfHScD) · [Qase run 35](https://app.qase.io/run/EAM/dashboard/35), EAM-5505."
+  },
+  {
+    "number": 349,
+    "task": "FE-98",
+    "close": true,
+    "note": "Đã kiểm từ danh sách: hủy mở giữ DRAFT, xác nhận mở PUBLISHED; hủy khóa giữ PUBLISHED, khóa CLOSED, mở lại với hạn tương lai PUBLISHED. API đọc lại sau từng thao tác khớp.",
+    "body": "Test lại trên Staging ngày 24/11 (PR #398, promote #421).\n\nĐã kiểm từ danh sách: hủy mở giữ DRAFT, xác nhận mở PUBLISHED; hủy khóa giữ PUBLISHED, khóa CLOSED, mở lại với hạn tương lai PUBLISHED. API đọc lại sau từng thao tác khớp.\n\nPhần này đã pass, mình đóng issue nhé.\n\n[Ảnh và số liệu kiểm lại](https://trello.com/1/cards/6afb0ed2458b4d103dff1d09/attachments/6b05c001d11bfcaed669d036/download/FE-98-retest-20261124.zip) · [Bản sao minh chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/f56245a4472a488730d8aad941f126c218a5aba7/FE-98-retest-20261124.zip)\n[Thẻ FE-98](https://trello.com/c/kHwBxdCK) · [Qase run 35](https://app.qase.io/run/EAM/dashboard/35), EAM-5508."
+  },
+  {
+    "number": 337,
+    "task": "FE-99",
+    "close": true,
+    "note": "Admin sửa chuyên môn và API đọc lại đúng; Giáo viên chỉ xem, readOnly. Gọi PUT hồ sơ Giáo viên kèm specialization khác cũng không đổi chuyên môn do Admin đặt. Đạt theo chốt PM trên thẻ.",
+    "body": "Test lại trên Staging ngày 24/11 (PR #404, promote #421).\n\nAdmin sửa chuyên môn và API đọc lại đúng; Giáo viên chỉ xem, readOnly. Gọi PUT hồ sơ Giáo viên kèm specialization khác cũng không đổi chuyên môn do Admin đặt. Đạt theo chốt PM trên thẻ.\n\nPhần này đã pass, mình đóng issue nhé.\n\n[Ảnh và số liệu kiểm lại](https://trello.com/1/cards/6afb0ed403a86d9d8681a598/attachments/6b05c003538069dc1cf38ae0/download/FE-99-retest-20261124.zip) · [Bản sao minh chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/9b458a94ec029b41bfbd26c37335016e19f9c2fe/FE-99-retest-20261124.zip)\n[Thẻ FE-99](https://trello.com/c/8ayt4tUB) · [Qase run 35](https://app.qase.io/run/EAM/dashboard/35), EAM-5509."
+  },
+  {
+    "number": 341,
+    "task": "FE-99",
+    "close": true,
+    "note": "Tài khoản Giáo viên fixture LOCKED hiển thị nhãn Đã khóa trên danh sách/chi tiết, chuyên môn vẫn lấy dữ liệu thật. Không còn hiển thị Nghỉ phép trong ca đã kiểm.",
+    "body": "Test lại trên Staging ngày 24/11 (PR #404, promote #421).\n\nTài khoản Giáo viên fixture LOCKED hiển thị nhãn Đã khóa trên danh sách/chi tiết, chuyên môn vẫn lấy dữ liệu thật. Không còn hiển thị Nghỉ phép trong ca đã kiểm.\n\nPhần này đã pass, mình đóng issue nhé.\n\n[Ảnh và số liệu kiểm lại](https://trello.com/1/cards/6afb0ed403a86d9d8681a598/attachments/6b05c003538069dc1cf38ae0/download/FE-99-retest-20261124.zip) · [Bản sao minh chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/9b458a94ec029b41bfbd26c37335016e19f9c2fe/FE-99-retest-20261124.zip)\n[Thẻ FE-99](https://trello.com/c/8ayt4tUB) · [Qase run 35](https://app.qase.io/run/EAM/dashboard/35), EAM-5509."
+  },
+  {
+    "number": 338,
+    "task": "FE-99",
+    "close": false,
+    "note": "Đã xác nhận Admin sửa chuyên môn Giáo viên. Issue còn đường sửa hồ sơ Học viên và các thao tác lưu/hủy khác; lượt này chưa phủ đủ để đóng toàn bộ #338.",
+    "body": "Test lại trên Staging ngày 24/11 (PR #404, promote #421).\n\nĐã xác nhận Admin sửa chuyên môn Giáo viên. Issue còn đường sửa hồ sơ Học viên và các thao tác lưu/hủy khác; lượt này chưa phủ đủ để đóng toàn bộ #338.\n\nGiữ nguyên trạng thái hiện tại vì còn phần nêu trên.\n\n[Ảnh và số liệu kiểm lại](https://trello.com/1/cards/6afb0ed403a86d9d8681a598/attachments/6b05c003538069dc1cf38ae0/download/FE-99-retest-20261124.zip) · [Bản sao minh chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/9b458a94ec029b41bfbd26c37335016e19f9c2fe/FE-99-retest-20261124.zip)\n[Thẻ FE-99](https://trello.com/c/8ayt4tUB) · [Qase run 35](https://app.qase.io/run/EAM/dashboard/35), EAM-5509."
+  },
+  {
+    "number": 351,
+    "task": "FE-101",
+    "close": false,
+    "note": "Chưa đạt theo chốt PM: modal không nói rõ bảo lưu kết quả. Trước xóa có điểm 7/10 và timeline 70%; sau xóa timeline/skillAverages rỗng. Admin vẫn GET bản chấm 200, Giáo viên/Học viên GET 404. Không kết luận DB xóa điểm. @Maloque18705 nhờ phối hợp Backend xử lý quyền/lịch sử báo cáo; phần modal có thể làm cùng FE-106 theo PM.",
+    "body": "Test lại trên Staging ngày 24/11 (PR #388, promote #421).\n\nChưa đạt theo chốt PM: modal không nói rõ bảo lưu kết quả. Trước xóa có điểm 7/10 và timeline 70%; sau xóa timeline/skillAverages rỗng. Admin vẫn GET bản chấm 200, Giáo viên/Học viên GET 404. Không kết luận DB xóa điểm. @Maloque18705 nhờ phối hợp Backend xử lý quyền/lịch sử báo cáo; phần modal có thể làm cùng FE-106 theo PM.\n\nGiữ nguyên trạng thái hiện tại vì còn phần nêu trên.\n\n[Ảnh và số liệu kiểm lại](https://trello.com/1/cards/6afb0ed9a71b92a5f51b4c9a/attachments/6b05c0057c921925d10e9a8e/download/FE-101-retest-20261124.zip) · [Bản sao minh chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/69aa12a1b44a7cdcf7b0b0c33de0962392f53c41/FE-101-retest-20261124.zip)\n[Thẻ FE-101](https://trello.com/c/IM6nUskC) · [Qase run 35](https://app.qase.io/run/EAM/dashboard/35), EAM-5510."
+  },
+  {
+    "number": 356,
+    "task": "FE-101",
+    "close": false,
+    "note": "Kiểm lại phần cảnh báo câu chưa làm và các thao tác rà soát đạt. Issue đã đóng nên giữ nguyên; FE-101 về Ongoing do lỗi riêng #351, không phải vì cảnh báo bài trống.",
+    "body": "Test lại trên Staging ngày 24/11 (PR #388, promote #421).\n\nKiểm lại phần cảnh báo câu chưa làm và các thao tác rà soát đạt. Issue đã đóng nên giữ nguyên; FE-101 về Ongoing do lỗi riêng #351, không phải vì cảnh báo bài trống.\n\nGiữ nguyên trạng thái hiện tại vì còn phần nêu trên.\n\n[Ảnh và số liệu kiểm lại](https://trello.com/1/cards/6afb0ed9a71b92a5f51b4c9a/attachments/6b05c0057c921925d10e9a8e/download/FE-101-retest-20261124.zip) · [Bản sao minh chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/69aa12a1b44a7cdcf7b0b0c33de0962392f53c41/FE-101-retest-20261124.zip)\n[Thẻ FE-101](https://trello.com/c/IM6nUskC) · [Qase run 35](https://app.qase.io/run/EAM/dashboard/35), EAM-5510."
+  },
+  {
+    "number": 154,
+    "task": "FE-83",
+    "close": false,
+    "note": "Đã có file tải: CSV 439 bytes trong 372ms, BOM efbbbf, đúng dữ liệu đã nộp/chưa nộp và điểm fixture. Nhưng thẻ yêu cầu .xlsx, file hiện tại .csv; chưa có chốt PM thay định dạng. @tuanpham21105 @hotung9108 nhờ đối chiếu tiêu chí. Giữ mở, không còn ghi triệu chứng thiếu nút/không tải file.",
+    "body": "Test lại trên Staging ngày 24/11 (PR #418, promote #421).\n\nĐã có file tải: CSV 439 bytes trong 372ms, BOM efbbbf, đúng dữ liệu đã nộp/chưa nộp và điểm fixture. Nhưng thẻ yêu cầu .xlsx, file hiện tại .csv; chưa có chốt PM thay định dạng. @tuanpham21105 @hotung9108 nhờ đối chiếu tiêu chí. Giữ mở, không còn ghi triệu chứng thiếu nút/không tải file.\n\nGiữ nguyên trạng thái hiện tại vì còn phần nêu trên.\n\n[Ảnh và số liệu kiểm lại](https://trello.com/1/cards/6af15efc8df9694e39cd221d/attachments/6b05c00b6feb63fcdd6e4b66/download/FE-83-retest-20261124.zip) · [Bản sao minh chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/e1cb89734cc536e75f42a86955224714aa6ba2ab/FE-83-retest-20261124.zip)\n[Thẻ FE-83](https://trello.com/c/5lLwWPCV) · [Qase run 35](https://app.qase.io/run/EAM/dashboard/35), EAM-5514."
+  },
+  {
+    "number": 376,
+    "task": "FE-107",
+    "close": true,
+    "note": "Email và Mật khẩu trên login đều có dấu sao nhìn thấy cạnh nhãn. Không chỉ dựa vào thuộc tính HTML required; đã có ảnh đối chiếu.",
+    "body": "Test lại trên Staging ngày 24/11 (PR #419, promote #421).\n\nEmail và Mật khẩu trên login đều có dấu sao nhìn thấy cạnh nhãn. Không chỉ dựa vào thuộc tính HTML required; đã có ảnh đối chiếu.\n\nPhần này đã pass, mình đóng issue nhé.\n\n[Ảnh và số liệu kiểm lại](https://trello.com/1/cards/6b03bb060bd0873969e4b507/attachments/6b05c00c2aaa5551b6c169a1/download/FE-107-retest-20261124.zip) · [Bản sao minh chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/2357a177d95cfbdef935e0ed4d64ac219da423a2/FE-107-retest-20261124.zip)\n[Thẻ FE-107](https://trello.com/c/iEk3fEQu) · [Qase run 35](https://app.qase.io/run/EAM/dashboard/35), EAM-5515."
+  },
+  {
+    "number": 377,
+    "task": "FE-107",
+    "close": false,
+    "note": "Email trống bị native required chặn khi submit nhưng chưa hiện lỗi chữ đỏ ngay; sau blur mới thấy lỗi inline. @Maloque18705 nhờ xử lý đúng thời điểm submit và kiểm lại, không ghi nhầm thành hoàn toàn không có lỗi chữ.",
+    "body": "Test lại trên Staging ngày 24/11 (PR #419, promote #421).\n\nEmail trống bị native required chặn khi submit nhưng chưa hiện lỗi chữ đỏ ngay; sau blur mới thấy lỗi inline. @Maloque18705 nhờ xử lý đúng thời điểm submit và kiểm lại, không ghi nhầm thành hoàn toàn không có lỗi chữ.\n\nGiữ nguyên trạng thái hiện tại vì còn phần nêu trên.\n\n[Ảnh và số liệu kiểm lại](https://trello.com/1/cards/6b03bb060bd0873969e4b507/attachments/6b05c00c2aaa5551b6c169a1/download/FE-107-retest-20261124.zip) · [Bản sao minh chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/2357a177d95cfbdef935e0ed4d64ac219da423a2/FE-107-retest-20261124.zip)\n[Thẻ FE-107](https://trello.com/c/iEk3fEQu) · [Qase run 35](https://app.qase.io/run/EAM/dashboard/35), EAM-5515."
+  },
+  {
+    "number": 366,
+    "task": "FE-107",
+    "close": true,
+    "note": "Tên lớp để trống có dòng lỗi 'Vui lòng nhập tên lớp học.' sau rời ô; nút bước tiếp bị chặn, không có request tạo lớp. Đã có phản hồi bằng chữ theo phạm vi issue.",
+    "body": "Test lại trên Staging ngày 24/11 (PR #419, promote #421).\n\nTên lớp để trống có dòng lỗi 'Vui lòng nhập tên lớp học.' sau rời ô; nút bước tiếp bị chặn, không có request tạo lớp. Đã có phản hồi bằng chữ theo phạm vi issue.\n\nPhần này đã pass, mình đóng issue nhé.\n\n[Ảnh và số liệu kiểm lại](https://trello.com/1/cards/6b03bb060bd0873969e4b507/attachments/6b05c00c2aaa5551b6c169a1/download/FE-107-retest-20261124.zip) · [Bản sao minh chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/2357a177d95cfbdef935e0ed4d64ac219da423a2/FE-107-retest-20261124.zip)\n[Thẻ FE-107](https://trello.com/c/iEk3fEQu) · [Qase run 35](https://app.qase.io/run/EAM/dashboard/35), EAM-5515."
+  },
+  {
+    "number": 368,
+    "task": "FE-107",
+    "close": false,
+    "note": "Học viên chưa có lớp đã có hướng dẫn. Giáo viên chưa có lớp vẫn chỉ thấy gợi ý đổi từ khóa/bộ lọc, chưa có hướng dẫn liên hệ. Phần Giáo viên đã được bổ sung vào phạm vi thẻ/bình luận trước, chưa thấy PM loại bỏ. @Maloque18705 nhờ hoàn thiện nhánh này.",
+    "body": "Test lại trên Staging ngày 24/11 (PR #419, promote #421).\n\nHọc viên chưa có lớp đã có hướng dẫn. Giáo viên chưa có lớp vẫn chỉ thấy gợi ý đổi từ khóa/bộ lọc, chưa có hướng dẫn liên hệ. Phần Giáo viên đã được bổ sung vào phạm vi thẻ/bình luận trước, chưa thấy PM loại bỏ. @Maloque18705 nhờ hoàn thiện nhánh này.\n\nGiữ nguyên trạng thái hiện tại vì còn phần nêu trên.\n\n[Ảnh và số liệu kiểm lại](https://trello.com/1/cards/6b03bb060bd0873969e4b507/attachments/6b05c00c2aaa5551b6c169a1/download/FE-107-retest-20261124.zip) · [Bản sao minh chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/2357a177d95cfbdef935e0ed4d64ac219da423a2/FE-107-retest-20261124.zip)\n[Thẻ FE-107](https://trello.com/c/iEk3fEQu) · [Qase run 35](https://app.qase.io/run/EAM/dashboard/35), EAM-5515."
+  },
+  {
+    "number": 378,
+    "task": "FE-107",
+    "close": true,
+    "note": "Mở đúng hồ sơ Học viên fixture chưa có bài, chờ tải xong: có lời nhắc dữ liệu đánh giá còn hạn chế. Đã đối chiếu ảnh và JSON quan sát.",
+    "body": "Test lại trên Staging ngày 24/11 (PR #419, promote #421).\n\nMở đúng hồ sơ Học viên fixture chưa có bài, chờ tải xong: có lời nhắc dữ liệu đánh giá còn hạn chế. Đã đối chiếu ảnh và JSON quan sát.\n\nPhần này đã pass, mình đóng issue nhé.\n\n[Ảnh và số liệu kiểm lại](https://trello.com/1/cards/6b03bb060bd0873969e4b507/attachments/6b05c00c2aaa5551b6c169a1/download/FE-107-retest-20261124.zip) · [Bản sao minh chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/2357a177d95cfbdef935e0ed4d64ac219da423a2/FE-107-retest-20261124.zip)\n[Thẻ FE-107](https://trello.com/c/iEk3fEQu) · [Qase run 35](https://app.qase.io/run/EAM/dashboard/35), EAM-5515."
+  },
+  {
+    "number": 408,
+    "task": "FE-107",
+    "close": true,
+    "note": "Tiêu đề bài và tên module có nhãn riêng nhìn thấy, liên kết đúng trường nhập; không còn chỉ dựa vào placeholder. Đã kiểm trực tiếp màn tạo bài và dữ liệu nhãn.",
+    "body": "Test lại trên Staging ngày 24/11 (PR #419, promote #421).\n\nTiêu đề bài và tên module có nhãn riêng nhìn thấy, liên kết đúng trường nhập; không còn chỉ dựa vào placeholder. Đã kiểm trực tiếp màn tạo bài và dữ liệu nhãn.\n\nPhần này đã pass, mình đóng issue nhé.\n\n[Ảnh và số liệu kiểm lại](https://trello.com/1/cards/6b03bb060bd0873969e4b507/attachments/6b05c00c2aaa5551b6c169a1/download/FE-107-retest-20261124.zip) · [Bản sao minh chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/2357a177d95cfbdef935e0ed4d64ac219da423a2/FE-107-retest-20261124.zip)\n[Thẻ FE-107](https://trello.com/c/iEk3fEQu) · [Qase run 35](https://app.qase.io/run/EAM/dashboard/35), EAM-5515."
+  },
+  {
+    "number": 406,
+    "task": "FE-107",
+    "close": false,
+    "note": "Guard giao diện chặn mật khẩu mới trùng đã đạt trong luồng đã kiểm. Chưa kiểm đủ API trực tiếp và 3 vai trò theo chốt PM/BE-91, nên chưa đóng #406. @Maloque18705 @doanthaison2706 phần FE và BE cần nghiệm thu riêng, không dùng PASS UI thay cho Backend 400.",
+    "body": "Test lại trên Staging ngày 24/11 (PR #419, promote #421).\n\nGuard giao diện chặn mật khẩu mới trùng đã đạt trong luồng đã kiểm. Chưa kiểm đủ API trực tiếp và 3 vai trò theo chốt PM/BE-91, nên chưa đóng #406. @Maloque18705 @doanthaison2706 phần FE và BE cần nghiệm thu riêng, không dùng PASS UI thay cho Backend 400.\n\nGiữ nguyên trạng thái hiện tại vì còn phần nêu trên.\n\n[Ảnh và số liệu kiểm lại](https://trello.com/1/cards/6b03bb060bd0873969e4b507/attachments/6b05c00c2aaa5551b6c169a1/download/FE-107-retest-20261124.zip) · [Bản sao minh chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/2357a177d95cfbdef935e0ed4d64ac219da423a2/FE-107-retest-20261124.zip)\n[Thẻ FE-107](https://trello.com/c/iEk3fEQu) · [Qase run 35](https://app.qase.io/run/EAM/dashboard/35), EAM-5515."
+  },
+  {
+    "number": 209,
+    "task": "FE-108",
+    "close": true,
+    "note": "Chủ động chặn POST tạo module: có cảnh báo không phát hành, bài giữ DRAFT và không gọi PATCH publish. Đây là kiểm lỗi mạng có kiểm soát; không gọi lỗi do QA tạo là lỗi dịch vụ thật.",
+    "body": "Test lại trên Staging ngày 24/11 (PR #420, promote #421).\n\nChủ động chặn POST tạo module: có cảnh báo không phát hành, bài giữ DRAFT và không gọi PATCH publish. Đây là kiểm lỗi mạng có kiểm soát; không gọi lỗi do QA tạo là lỗi dịch vụ thật.\n\nPhần này đã pass, mình đóng issue nhé.\n\n[Ảnh và số liệu kiểm lại](https://trello.com/1/cards/6b03bb0d503eb64ab1ffc46b/attachments/6b05c00f2b66fd1e222fabb2/download/FE-108-retest-20261124.zip) · [Bản sao minh chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/9f9adb13ed437e0967ca8da97e5ffc541bfa2738/FE-108-retest-20261124.zip)\n[Thẻ FE-108](https://trello.com/c/9b6DEtvD) · [Qase run 35](https://app.qase.io/run/EAM/dashboard/35), EAM-5516."
+  },
+  {
+    "number": 369,
+    "task": "FE-108",
+    "close": true,
+    "note": "Danh sách đã có bộ lọc Mở/Đóng/Nháp. Với lớp fixture, từng lựa chọn trả đúng bài PUBLISHED/CLOSED/DRAFT; có API/dữ liệu đối chiếu.",
+    "body": "Test lại trên Staging ngày 24/11 (PR #420, promote #421).\n\nDanh sách đã có bộ lọc Mở/Đóng/Nháp. Với lớp fixture, từng lựa chọn trả đúng bài PUBLISHED/CLOSED/DRAFT; có API/dữ liệu đối chiếu.\n\nPhần này đã pass, mình đóng issue nhé.\n\n[Ảnh và số liệu kiểm lại](https://trello.com/1/cards/6b03bb0d503eb64ab1ffc46b/attachments/6b05c00f2b66fd1e222fabb2/download/FE-108-retest-20261124.zip) · [Bản sao minh chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/9f9adb13ed437e0967ca8da97e5ffc541bfa2738/FE-108-retest-20261124.zip)\n[Thẻ FE-108](https://trello.com/c/9b6DEtvD) · [Qase run 35](https://app.qase.io/run/EAM/dashboard/35), EAM-5516."
+  },
+  {
+    "number": 379,
+    "task": "FE-108",
+    "close": false,
+    "note": "Trên đúng màn Giáo viên, Writing có lượt AI_GRADED: điểm 3,5 tự hiện trước F5 và giữ sau F5. Speaking phía Giáo viên trả FAILED, các lượt Học viên cuối cũng FAILED từ Backend nên chưa nghiệm thu đủ Writing/Speaking. @Maloque18705 @tuanpham21105 nhờ kiểm dịch vụ AI và bàn giao luồng thành công để retest. Không dùng route cũ /student/submissions/{id}/result (404), không coi 202 là AI hoàn tất.",
+    "body": "Test lại trên Staging ngày 24/11 (PR #420, promote #421).\n\nTrên đúng màn Giáo viên, Writing có lượt AI_GRADED: điểm 3,5 tự hiện trước F5 và giữ sau F5. Speaking phía Giáo viên trả FAILED, các lượt Học viên cuối cũng FAILED từ Backend nên chưa nghiệm thu đủ Writing/Speaking. @Maloque18705 @tuanpham21105 nhờ kiểm dịch vụ AI và bàn giao luồng thành công để retest. Không dùng route cũ /student/submissions/{id}/result (404), không coi 202 là AI hoàn tất.\n\nGiữ nguyên trạng thái hiện tại vì còn phần nêu trên.\n\n[Ảnh và số liệu kiểm lại](https://trello.com/1/cards/6b03bb0d503eb64ab1ffc46b/attachments/6b05c00f2b66fd1e222fabb2/download/FE-108-retest-20261124.zip) · [Bản sao minh chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/9f9adb13ed437e0967ca8da97e5ffc541bfa2738/FE-108-retest-20261124.zip)\n[Thẻ FE-108](https://trello.com/c/9b6DEtvD) · [Qase run 35](https://app.qase.io/run/EAM/dashboard/35), EAM-5516."
+  },
+  {
+    "number": 374,
+    "task": "FE-106",
+    "close": false,
+    "note": "Bản kiểm đã có 7 thẻ chỉ số, 5 KPI chính khớp overview. Issue còn phổ điểm và đối chiếu số liệu tổng người dùng/tổng bài nộp; lượt này chưa đủ bằng chứng phủ hết để đóng. Không lấy lỗi responsive để thay cho lỗi thiếu chỉ số cũ.",
+    "body": "Test lại trên Staging ngày 24/11 (PR #412, promote #421).\n\nBản kiểm đã có 7 thẻ chỉ số, 5 KPI chính khớp overview. Issue còn phổ điểm và đối chiếu số liệu tổng người dùng/tổng bài nộp; lượt này chưa đủ bằng chứng phủ hết để đóng. Không lấy lỗi responsive để thay cho lỗi thiếu chỉ số cũ.\n\nGiữ nguyên trạng thái hiện tại vì còn phần nêu trên.\n\n[Ảnh và số liệu kiểm lại](https://trello.com/1/cards/6b0056fac346a47f2abadcb0/attachments/6b05c00ae4edfac7f7c3ee95/download/FE-106-retest-20261124.zip) · [Bản sao minh chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/047b21ab5d993dc56135aeff045a9fdfdf6fd38f/FE-106-retest-20261124.zip)\n[Thẻ FE-106](https://trello.com/c/DRDZd30S) · [Qase run 35](https://app.qase.io/run/EAM/dashboard/35), EAM-5513."
+  },
+  {
+    "number": 375,
+    "task": "FE-106",
+    "close": false,
+    "note": "Lượt kiểm sâu đã kiểm KPI/CSV/route/responsive, chưa chạy riêng khoảng ngày không có dữ liệu theo toàn bộ bước của #375. Giữ mở vì chưa đủ kiểm, không kết luận lỗi cũ còn tái hiện chỉ từ ảnh responsive.",
+    "body": "Test lại trên Staging ngày 24/11 (PR #412, promote #421).\n\nLượt kiểm sâu đã kiểm KPI/CSV/route/responsive, chưa chạy riêng khoảng ngày không có dữ liệu theo toàn bộ bước của #375. Giữ mở vì chưa đủ kiểm, không kết luận lỗi cũ còn tái hiện chỉ từ ảnh responsive.\n\nGiữ nguyên trạng thái hiện tại vì còn phần nêu trên.\n\n[Ảnh và số liệu kiểm lại](https://trello.com/1/cards/6b0056fac346a47f2abadcb0/attachments/6b05c00ae4edfac7f7c3ee95/download/FE-106-retest-20261124.zip) · [Bản sao minh chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/047b21ab5d993dc56135aeff045a9fdfdf6fd38f/FE-106-retest-20261124.zip)\n[Thẻ FE-106](https://trello.com/c/DRDZd30S) · [Qase run 35](https://app.qase.io/run/EAM/dashboard/35), EAM-5513."
+  }
+]

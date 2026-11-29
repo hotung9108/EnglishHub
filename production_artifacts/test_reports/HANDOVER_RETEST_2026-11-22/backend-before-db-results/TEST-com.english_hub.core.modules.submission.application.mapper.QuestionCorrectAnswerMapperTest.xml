@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" tests="50" skipped="0" failures="0" errors="0" timestamp="2026-11-22T10:48:07.224Z" hostname="TUS" time="0.038">
+  <properties/>
+  <testcase name="MULTIPLE_CHOICE: &quot;{\&quot;options\&quot;:[{\&quot;is_correct\&quot;:true,\&quot;isCorrect\&quot;:false}]}&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.003"/>
+  <testcase name="MULTIPLE_CHOICE: &quot;{\&quot;options\&quot;:[{\&quot;isCorrect\&quot;:false,\&quot;is_correct\&quot;:true}]}&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.002"/>
+  <testcase name="MULTIPLE_CHOICE: &quot;{\&quot;options\&quot;:[{\&quot;is_correct\&quot;:null,\&quot;isCorrect\&quot;:true}]}&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.001"/>
+  <testcase name="MULTIPLE_CHOICE: &quot;{\&quot;options\&quot;:[{\&quot;isCorrect\&quot;:true,\&quot;is_correct\&quot;:null}]}&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.001"/>
+  <testcase name="MULTIPLE_CHOICE: &quot;{\&quot;options\&quot;:[{\&quot;is_correct\&quot;:true,\&quot;isCorrect\&quot;:null}]}&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="MULTIPLE_CHOICE: &quot;{\&quot;options\&quot;:[{\&quot;isCorrect\&quot;:null,\&quot;is_correct\&quot;:true}]}&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="MULTIPLE_CHOICE: &quot;{\&quot;options\&quot;:[{\&quot;is_correct\&quot;:\&quot;\&quot;,\&quot;isCorrect\&quot;:false}]}&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.001"/>
+  <testcase name="MULTIPLE_CHOICE: &quot;{\&quot;options\&quot;:[{\&quot;isCorrect\&quot;:false,\&quot;is_correct\&quot;:\&quot;\&quot;}]}&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="MULTIPLE_CHOICE: &quot;{\&quot;options\&quot;:[{\&quot;is_correct\&quot;:\&quot;true\&quot;,\&quot;isCorrect\&quot;:\&quot;false\&quot;}]}&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="MULTIPLE_CHOICE: &quot;{\&quot;options\&quot;:[{\&quot;isCorrect\&quot;:\&quot;false\&quot;,\&quot;is_correct\&quot;:\&quot;true\&quot;}]}&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="SHORT_ANSWER: &quot;{\&quot;correct_answer\&quot;:\&quot;legacy\&quot;,\&quot;correctAnswer\&quot;:\&quot;camel\&quot;}&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.001"/>
+  <testcase name="SHORT_ANSWER: &quot;{\&quot;correctAnswer\&quot;:\&quot;camel\&quot;,\&quot;correct_answer\&quot;:\&quot;legacy\&quot;}&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.001"/>
+  <testcase name="SHORT_ANSWER: &quot;{\&quot;correct_answer\&quot;:null,\&quot;correctAnswer\&quot;:\&quot;camel\&quot;}&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.001"/>
+  <testcase name="SHORT_ANSWER: &quot;{\&quot;correctAnswer\&quot;:\&quot;camel\&quot;,\&quot;correct_answer\&quot;:null}&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="SHORT_ANSWER: &quot;{\&quot;correct_answer\&quot;:\&quot;legacy\&quot;,\&quot;correctAnswer\&quot;:null}&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="SHORT_ANSWER: &quot;{\&quot;correctAnswer\&quot;:null,\&quot;correct_answer\&quot;:\&quot;legacy\&quot;}&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="SHORT_ANSWER: &quot;{\&quot;correct_answer\&quot;:\&quot;\&quot;,\&quot;correctAnswer\&quot;:\&quot;camel\&quot;}&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.001"/>
+  <testcase name="SHORT_ANSWER: &quot;{\&quot;correctAnswer\&quot;:\&quot;camel\&quot;,\&quot;correct_answer\&quot;:\&quot;\&quot;}&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="SHORT_ANSWER: &quot;{\&quot;correct_answer\&quot;:true,\&quot;correctAnswer\&quot;:false}&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="SHORT_ANSWER: &quot;{\&quot;correctAnswer\&quot;:false,\&quot;correct_answer\&quot;:true}&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="&quot;legacy options keep ids and order&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.002"/>
+  <testcase name="&quot;camelCase unchanged&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.001"/>
+  <testcase name="&quot;multiple correct options&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="&quot;legacy object&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="&quot;camelCase object&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.001"/>
+  <testcase name="&quot;legacy string&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="&quot;empty string&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.001"/>
+  <testcase name="&quot;Unicode and escapes&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.001"/>
+  <testcase name="&quot;number&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.001"/>
+  <testcase name="&quot;boolean&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="&quot;array&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="&quot;JSON null&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="&quot;Java null&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="&quot;empty object&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="&quot;unrelated nested keys&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.001"/>
+  <testcase name="&quot;array root&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="&quot;string root&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="&quot;number root&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="&quot;boolean root&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="&quot;JSON null&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.001"/>
+  <testcase name="&quot;Java null&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="&quot;missing options&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="&quot;null options&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="&quot;empty options&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.001"/>
+  <testcase name="&quot;object options&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="&quot;scalar options&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="&quot;mixed option types&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="&quot;string verdict stays string&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <testcase name="&quot;canonical string verdict stays string&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.001"/>
+  <testcase name="&quot;unrelated keys stay unchanged&quot;" classname="com.english_hub.core.modules.submission.application.mapper.QuestionCorrectAnswerMapperTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

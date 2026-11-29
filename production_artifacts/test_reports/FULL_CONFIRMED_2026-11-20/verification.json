@@ -1,0 +1,32 @@
+{
+  "complete": true,
+  "uniqueCases": 351,
+  "counts": {
+    "PASSED": 293,
+    "FAILED": 47,
+    "BLOCKED": 5,
+    "SKIPPED": 6
+  },
+  "internalChecks": {
+    "passed": 41,
+    "failed": 0
+  },
+  "historicalBlockedReclassified": {
+    "PASSED": 27,
+    "BLOCKED": 5,
+    "FAILED": 6,
+    "SKIPPED": 4
+  },
+  "pendingBusinessQuestions": 0,
+  "cleanup": {
+    "deleted": 1412,
+    "archivedRetained": 15,
+    "remaining": 0,
+    "errors": 0
+  },
+  "newCasesNotSyncedToQase": 17,
+  "historicalRunsModified": false,
+  "productSourceModified": false,
+  "executionGroups": 15,
+  "targetedReexecutions": 111
+}

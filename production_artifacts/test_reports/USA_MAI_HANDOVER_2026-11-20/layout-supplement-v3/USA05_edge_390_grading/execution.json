@@ -1,0 +1,77 @@
+{
+  "id": "USA05_edge_390_grading",
+  "parentId": "NFR_008",
+  "title": "Layout grading",
+  "requirement": "USA05",
+  "requirementDecisionIds": [
+    "SRS-USA-05"
+  ],
+  "variant": {
+    "browser": "edge",
+    "width": 390,
+    "height": 844,
+    "form": "grading",
+    "skipInitialLogin": false
+  },
+  "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+  "startedAt": "2026-11-20T15:38:29.547Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:38:29.547Z",
+      "status": "PASSED",
+      "durationMs": 546
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:38:30.094Z",
+      "status": "PASSED",
+      "durationMs": 5127
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-20T15:38:35.223Z",
+      "status": "PASSED",
+      "durationMs": 1422
+    },
+    {
+      "phase": "Execution",
+      "description": "Bố cục edge 390x844: grading, zoom 100%",
+      "at": "2026-11-20T15:38:36.723Z",
+      "status": "PASSED",
+      "durationMs": 10711
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:38:47.551Z",
+      "status": "PASSED",
+      "durationMs": 565
+    }
+  ],
+  "screenshots": [
+    "USA05_edge_390_grading/001-step.png",
+    "USA05_edge_390_grading/002-grading-form.png",
+    "USA05_edge_390_grading/003-step.png",
+    "USA05_edge_390_grading/004-final.png"
+  ],
+  "evidence": [
+    "USA05_edge_390_grading/actual-viewport.json",
+    "USA05_edge_390_grading/desktop-layout.json",
+    "USA05_edge_390_grading/browser-network-and-loading.json",
+    "USA05_edge_390_grading/api-responses.json"
+  ],
+  "actualData": {
+    "assignmentId": 1286,
+    "title": "SEL1795188914784194e2e-WRITING-795e2d5a7d",
+    "submissionId": 909,
+    "skill": "WRITING",
+    "maxScore": 10
+  },
+  "status": "PASSED",
+  "durationMs": 18570,
+  "finishedAt": "2026-11-20T15:38:48.117Z"
+}

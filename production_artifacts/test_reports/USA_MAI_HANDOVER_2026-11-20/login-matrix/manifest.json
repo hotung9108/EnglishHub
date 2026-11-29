@@ -1,0 +1,525 @@
+{
+  "requirements": [
+    "USA-01",
+    "USA-05"
+  ],
+  "requirementDecisionIds": [
+    "SRS-USA-01",
+    "SRS-USA-05"
+  ],
+  "scope": "Login only, native validation and layout smoke; not complete USA acceptance",
+  "results": [
+    {
+      "id": "chrome-1366x768",
+      "browser": "chrome",
+      "width": 1366,
+      "height": 768,
+      "startedAt": "2026-11-20T15:27:02.456Z",
+      "viewport": {
+        "dpr": 1,
+        "height": 768,
+        "width": 1366
+      },
+      "browserVersion": "157.0.8103.79",
+      "labels": [
+        {
+          "id": "login-email",
+          "label": "Email",
+          "required": true
+        },
+        {
+          "id": "login-password",
+          "label": "Mật khẩu",
+          "required": true
+        }
+      ],
+      "emptyEmail": {
+        "active": "login-email",
+        "message": "Vui lòng điền vào trường này.",
+        "missing": true
+      },
+      "emptyPassword": {
+        "active": "login-password",
+        "message": "Vui lòng điền vào trường này.",
+        "missing": true
+      },
+      "invalidEmail": {
+        "message": "Vui lòng bao gồm '@' trong địa chỉ email. 'invalid-email' bị thiếu '@'.",
+        "typeMismatch": true
+      },
+      "layout": [
+        {
+          "clipped": false,
+          "covered": false,
+          "id": "login-email",
+          "left": 496,
+          "right": 870
+        },
+        {
+          "clipped": false,
+          "covered": false,
+          "id": "login-password",
+          "left": 496,
+          "right": 870
+        },
+        {
+          "clipped": false,
+          "covered": false,
+          "id": "submit",
+          "left": 496,
+          "right": 870
+        }
+      ],
+      "status": "PASSED",
+      "finishedAt": "2026-11-20T15:27:04.501Z"
+    },
+    {
+      "id": "chrome-1920x1080",
+      "browser": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "startedAt": "2026-11-20T15:27:04.503Z",
+      "viewport": {
+        "dpr": 1,
+        "height": 1080,
+        "width": 1920
+      },
+      "browserVersion": "157.0.8103.79",
+      "labels": [
+        {
+          "id": "login-email",
+          "label": "Email",
+          "required": true
+        },
+        {
+          "id": "login-password",
+          "label": "Mật khẩu",
+          "required": true
+        }
+      ],
+      "emptyEmail": {
+        "active": "login-email",
+        "message": "Vui lòng điền vào trường này.",
+        "missing": true
+      },
+      "emptyPassword": {
+        "active": "login-password",
+        "message": "Vui lòng điền vào trường này.",
+        "missing": true
+      },
+      "invalidEmail": {
+        "message": "Vui lòng bao gồm '@' trong địa chỉ email. 'invalid-email' bị thiếu '@'.",
+        "typeMismatch": true
+      },
+      "layout": [
+        {
+          "clipped": false,
+          "covered": false,
+          "id": "login-email",
+          "left": 773,
+          "right": 1147
+        },
+        {
+          "clipped": false,
+          "covered": false,
+          "id": "login-password",
+          "left": 773,
+          "right": 1147
+        },
+        {
+          "clipped": false,
+          "covered": false,
+          "id": "submit",
+          "left": 773,
+          "right": 1147
+        }
+      ],
+      "status": "PASSED",
+      "finishedAt": "2026-11-20T15:27:07.701Z"
+    },
+    {
+      "id": "chrome-360x800",
+      "browser": "chrome",
+      "width": 360,
+      "height": 800,
+      "startedAt": "2026-11-20T15:27:07.702Z",
+      "viewport": {
+        "dpr": 1,
+        "height": 800,
+        "width": 360
+      },
+      "browserVersion": "157.0.8103.79",
+      "labels": [
+        {
+          "id": "login-email",
+          "label": "Email",
+          "required": true
+        },
+        {
+          "id": "login-password",
+          "label": "Mật khẩu",
+          "required": true
+        }
+      ],
+      "emptyEmail": {
+        "active": "login-email",
+        "message": "Vui lòng điền vào trường này.",
+        "missing": true
+      },
+      "emptyPassword": {
+        "active": "login-password",
+        "message": "Vui lòng điền vào trường này.",
+        "missing": true
+      },
+      "invalidEmail": {
+        "message": "Vui lòng bao gồm '@' trong địa chỉ email. 'invalid-email' bị thiếu '@'.",
+        "typeMismatch": true
+      },
+      "layout": [
+        {
+          "clipped": false,
+          "covered": false,
+          "id": "login-email",
+          "left": 37,
+          "right": 323
+        },
+        {
+          "clipped": false,
+          "covered": false,
+          "id": "login-password",
+          "left": 37,
+          "right": 323
+        },
+        {
+          "clipped": false,
+          "covered": false,
+          "id": "submit",
+          "left": 37,
+          "right": 323
+        }
+      ],
+      "status": "PASSED",
+      "finishedAt": "2026-11-20T15:27:09.764Z"
+    },
+    {
+      "id": "chrome-390x844",
+      "browser": "chrome",
+      "width": 390,
+      "height": 844,
+      "startedAt": "2026-11-20T15:27:09.766Z",
+      "viewport": {
+        "dpr": 1,
+        "height": 844,
+        "width": 390
+      },
+      "browserVersion": "157.0.8103.79",
+      "labels": [
+        {
+          "id": "login-email",
+          "label": "Email",
+          "required": true
+        },
+        {
+          "id": "login-password",
+          "label": "Mật khẩu",
+          "required": true
+        }
+      ],
+      "emptyEmail": {
+        "active": "login-email",
+        "message": "Vui lòng điền vào trường này.",
+        "missing": true
+      },
+      "emptyPassword": {
+        "active": "login-password",
+        "message": "Vui lòng điền vào trường này.",
+        "missing": true
+      },
+      "invalidEmail": {
+        "message": "Vui lòng bao gồm '@' trong địa chỉ email. 'invalid-email' bị thiếu '@'.",
+        "typeMismatch": true
+      },
+      "layout": [
+        {
+          "clipped": false,
+          "covered": false,
+          "id": "login-email",
+          "left": 37,
+          "right": 353
+        },
+        {
+          "clipped": false,
+          "covered": false,
+          "id": "login-password",
+          "left": 37,
+          "right": 353
+        },
+        {
+          "clipped": false,
+          "covered": false,
+          "id": "submit",
+          "left": 37,
+          "right": 353
+        }
+      ],
+      "status": "PASSED",
+      "finishedAt": "2026-11-20T15:27:11.788Z"
+    },
+    {
+      "id": "edge-1366x768",
+      "browser": "edge",
+      "width": 1366,
+      "height": 768,
+      "startedAt": "2026-11-20T15:27:11.790Z",
+      "viewport": {
+        "dpr": 1,
+        "height": 768,
+        "width": 1366
+      },
+      "browserVersion": "157.0.4341.60",
+      "labels": [
+        {
+          "id": "login-email",
+          "label": "Email",
+          "required": true
+        },
+        {
+          "id": "login-password",
+          "label": "Mật khẩu",
+          "required": true
+        }
+      ],
+      "emptyEmail": {
+        "active": "login-email",
+        "message": "Vui lòng điền vào ô này.",
+        "missing": true
+      },
+      "emptyPassword": {
+        "active": "login-password",
+        "message": "Vui lòng điền vào ô này.",
+        "missing": true
+      },
+      "invalidEmail": {
+        "message": "Vui lòng bao gồm '@' trong địa chỉ email. 'invalid-email' đang thiếu một '@'.",
+        "typeMismatch": true
+      },
+      "layout": [
+        {
+          "clipped": false,
+          "covered": false,
+          "id": "login-email",
+          "left": 496,
+          "right": 870
+        },
+        {
+          "clipped": false,
+          "covered": false,
+          "id": "login-password",
+          "left": 496,
+          "right": 870
+        },
+        {
+          "clipped": false,
+          "covered": false,
+          "id": "submit",
+          "left": 496,
+          "right": 870
+        }
+      ],
+      "status": "PASSED",
+      "finishedAt": "2026-11-20T15:27:17.528Z"
+    },
+    {
+      "id": "edge-1920x1080",
+      "browser": "edge",
+      "width": 1920,
+      "height": 1080,
+      "startedAt": "2026-11-20T15:27:17.530Z",
+      "viewport": {
+        "dpr": 1,
+        "height": 1080,
+        "width": 1920
+      },
+      "browserVersion": "157.0.4341.60",
+      "labels": [
+        {
+          "id": "login-email",
+          "label": "Email",
+          "required": true
+        },
+        {
+          "id": "login-password",
+          "label": "Mật khẩu",
+          "required": true
+        }
+      ],
+      "emptyEmail": {
+        "active": "login-email",
+        "message": "Vui lòng điền vào ô này.",
+        "missing": true
+      },
+      "emptyPassword": {
+        "active": "login-password",
+        "message": "Vui lòng điền vào ô này.",
+        "missing": true
+      },
+      "invalidEmail": {
+        "message": "Vui lòng bao gồm '@' trong địa chỉ email. 'invalid-email' đang thiếu một '@'.",
+        "typeMismatch": true
+      },
+      "layout": [
+        {
+          "clipped": false,
+          "covered": false,
+          "id": "login-email",
+          "left": 773,
+          "right": 1147
+        },
+        {
+          "clipped": false,
+          "covered": false,
+          "id": "login-password",
+          "left": 773,
+          "right": 1147
+        },
+        {
+          "clipped": false,
+          "covered": false,
+          "id": "submit",
+          "left": 773,
+          "right": 1147
+        }
+      ],
+      "status": "PASSED",
+      "finishedAt": "2026-11-20T15:27:20.278Z"
+    },
+    {
+      "id": "edge-360x800",
+      "browser": "edge",
+      "width": 360,
+      "height": 800,
+      "startedAt": "2026-11-20T15:27:20.279Z",
+      "viewport": {
+        "dpr": 1,
+        "height": 800,
+        "width": 360
+      },
+      "browserVersion": "157.0.4341.60",
+      "labels": [
+        {
+          "id": "login-email",
+          "label": "Email",
+          "required": true
+        },
+        {
+          "id": "login-password",
+          "label": "Mật khẩu",
+          "required": true
+        }
+      ],
+      "emptyEmail": {
+        "active": "login-email",
+        "message": "Vui lòng điền vào ô này.",
+        "missing": true
+      },
+      "emptyPassword": {
+        "active": "login-password",
+        "message": "Vui lòng điền vào ô này.",
+        "missing": true
+      },
+      "invalidEmail": {
+        "message": "Vui lòng bao gồm '@' trong địa chỉ email. 'invalid-email' đang thiếu một '@'.",
+        "typeMismatch": true
+      },
+      "layout": [
+        {
+          "clipped": false,
+          "covered": false,
+          "id": "login-email",
+          "left": 37,
+          "right": 323
+        },
+        {
+          "clipped": false,
+          "covered": false,
+          "id": "login-password",
+          "left": 37,
+          "right": 323
+        },
+        {
+          "clipped": false,
+          "covered": false,
+          "id": "submit",
+          "left": 37,
+          "right": 323
+        }
+      ],
+      "status": "PASSED",
+      "finishedAt": "2026-11-20T15:27:22.914Z"
+    },
+    {
+      "id": "edge-390x844",
+      "browser": "edge",
+      "width": 390,
+      "height": 844,
+      "startedAt": "2026-11-20T15:27:22.916Z",
+      "viewport": {
+        "dpr": 1,
+        "height": 844,
+        "width": 390
+      },
+      "browserVersion": "157.0.4341.60",
+      "labels": [
+        {
+          "id": "login-email",
+          "label": "Email",
+          "required": true
+        },
+        {
+          "id": "login-password",
+          "label": "Mật khẩu",
+          "required": true
+        }
+      ],
+      "emptyEmail": {
+        "active": "login-email",
+        "message": "Vui lòng điền vào ô này.",
+        "missing": true
+      },
+      "emptyPassword": {
+        "active": "login-password",
+        "message": "Vui lòng điền vào ô này.",
+        "missing": true
+      },
+      "invalidEmail": {
+        "message": "Vui lòng bao gồm '@' trong địa chỉ email. 'invalid-email' đang thiếu một '@'.",
+        "typeMismatch": true
+      },
+      "layout": [
+        {
+          "clipped": false,
+          "covered": false,
+          "id": "login-email",
+          "left": 37,
+          "right": 353
+        },
+        {
+          "clipped": false,
+          "covered": false,
+          "id": "login-password",
+          "left": 37,
+          "right": 353
+        },
+        {
+          "clipped": false,
+          "covered": false,
+          "id": "submit",
+          "left": 37,
+          "right": 353
+        }
+      ],
+      "status": "PASSED",
+      "finishedAt": "2026-11-20T15:27:25.614Z"
+    }
+  ]
+}

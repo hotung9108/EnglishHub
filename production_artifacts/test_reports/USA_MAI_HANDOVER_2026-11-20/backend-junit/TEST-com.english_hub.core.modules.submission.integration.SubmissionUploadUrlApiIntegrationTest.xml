@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest" tests="19" skipped="19" failures="0" errors="0" timestamp="2026-11-20T15:30:46.215Z" hostname="TUS" time="0.002">
+  <properties/>
+  <testcase name="submitsDocxEssayWithUiPayload()" classname="com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="submitModule_marksEssayAnswerUploadingWhenNothingUploaded()" classname="com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest" time="0.001">
+    <skipped/>
+  </testcase>
+  <testcase name="submitModule_marksEssayAnswerReadyWhenTextPlainDocumentUploaded()" classname="com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="documentUploadUrl_pointsToEssayModuleAndAllowsDirectUpload()" classname="com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="submitsDocxEssayWithEmptyBody()" classname="com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="audioUploadUrl_isRejectedWhenModuleAlreadySubmitted()" classname="com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="documentUploadUrl_isRejectedForANonWritingModule()" classname="com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="submitModule_isRejectedWhenTheSubmissionIsAlreadySubmitted()" classname="com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="audioUploadUrl_pointsToSpeakingModuleAndAllowsDirectUpload()" classname="com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="submitModule_allowsRecordingAnswerWhenNoAudioUploaded()" classname="com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="documentUploadUrl_isRejectedWhenTheSubmissionIsAlreadySubmitted()" classname="com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="submittedEssayAnswerExposesDocumentMetadataInModuleDetail()" classname="com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="documentUploadUrl_isRejectedForUnsupportedMimeType()" classname="com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="uploadUrlEndpoints_areRejectedForForeignStudentTeacherAndUnknownIds()" classname="com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="audioUploadUrl_isRejectedForUnsupportedMimeType()" classname="com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="audioUploadUrl_isRejectedWhenTheSubmissionIsAlreadySubmitted()" classname="com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="submitModule_marksRecordingAnswerReadyWhenAudioUploaded()" classname="com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="audioUploadUrl_isRejectedForANonSpeakingModule()" classname="com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="submitModule_marksEssayAnswerReadyWhenDocumentUploaded()" classname="com.english_hub.core.modules.submission.integration.SubmissionUploadUrlApiIntegrationTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

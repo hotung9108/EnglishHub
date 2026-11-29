@@ -1,0 +1,355 @@
+{
+  "id": "assignment-update-attempts",
+  "bugs": [
+    "BUG-17",
+    "BUG-23"
+  ],
+  "startedAt": "2026-11-17T07:31:38.294Z",
+  "steps": [
+    "Tạo bài DRAFT maxSubmissions=3.",
+    "PUT cập nhật thành 4, GET đọc lại; sau xuất bản cập nhật lại 3.",
+    "Cho học viên nộp một lượt rồi giảm max xuống1; đọc số lượt và bài cũ."
+  ],
+  "dir": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\LIVE_REPLAY_2026-11-17_R7\\manual-priority\\assignment-update-attempts",
+  "status": "NOT_REPRODUCED",
+  "actual": {
+    "assignmentId": 624,
+    "draftStatus": 200,
+    "draftRead": {
+      "id": 624,
+      "title": "SEL17949006742526a58d4-READING-7066accc6c",
+      "status": "DRAFT",
+      "maxSubmissions": 4,
+      "modules": [
+        {
+          "id": 654,
+          "skill": "READING"
+        }
+      ]
+    },
+    "publishedStatus": 200,
+    "decreaseStatus": 200,
+    "final": {
+      "id": 624,
+      "title": "SEL17949006742526a58d4-READING-7066accc6c",
+      "status": "PUBLISHED",
+      "maxSubmissions": 1,
+      "modules": [
+        {
+          "id": 654,
+          "skill": "READING"
+        }
+      ]
+    },
+    "history": {
+      "data": [
+        {
+          "id": 426,
+          "assignmentId": 624,
+          "studentId": 1579,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-17T07:31:42.846598Z",
+          "modules": [
+            {
+              "id": 461,
+              "moduleId": 654,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "finalScore": 10,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "submitted": {
+      "submissionId": 426,
+      "submissionModuleId": 461
+    }
+  },
+  "conclusion": "Kiểm chứng riêng khả năng sửa max và tình huống giảm sau một lượt; việc còn0 lượt khi max=1 chưa tự là lỗi.",
+  "url": "https://staging.hotung9108.me/admin/teachers/1587",
+  "apiEvents": [
+    {
+      "role": "teacher",
+      "method": "POST",
+      "path": "/classes/190/assignments",
+      "request": {
+        "title": "SEL17949006742526a58d4-READING-7066accc6c",
+        "description": "Isolated SRS Selenium fixture",
+        "maxSubmissions": 3,
+        "openAt": "2026-11-16T07:31:38.297Z",
+        "closeAt": "2026-11-24T07:31:38.296Z"
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo bài tập thành công.",
+        "id": 624
+      },
+      "durationMs": 300,
+      "at": "2026-11-17T07:31:38.597Z"
+    },
+    {
+      "role": "teacher",
+      "method": "POST",
+      "path": "/assignments/624/modules",
+      "request": {
+        "skill": "READING",
+        "taskType": "QUIZ",
+        "orderIndex": 1,
+        "instructions": "SRS READING: describe daily practice in English.",
+        "maxScore": 10
+      },
+      "status": 201,
+      "response": {
+        "message": "Thêm module thành công.",
+        "id": 654
+      },
+      "durationMs": 832,
+      "at": "2026-11-17T07:31:39.431Z"
+    },
+    {
+      "role": "teacher",
+      "method": "POST",
+      "path": "/modules/654/questions",
+      "request": {
+        "content": "SRS question 1: type apple",
+        "questionType": "SHORT_ANSWER",
+        "correctAnswer": {
+          "correctAnswer": "apple"
+        },
+        "score": 10,
+        "orderIndex": 1
+      },
+      "status": 201,
+      "response": {
+        "message": "Tạo câu hỏi thành công.",
+        "id": 291
+      },
+      "durationMs": 487,
+      "at": "2026-11-17T07:31:39.919Z"
+    },
+    {
+      "role": "teacher",
+      "method": "PUT",
+      "path": "/assignments/624",
+      "request": {
+        "maxSubmissions": 4
+      },
+      "status": 200,
+      "response": {
+        "message": "Cập nhật bài tập thành công.",
+        "maxSubmissions": 4
+      },
+      "durationMs": 268,
+      "at": "2026-11-17T07:31:40.188Z"
+    },
+    {
+      "role": "teacher",
+      "method": "GET",
+      "path": "/assignments/624",
+      "status": 200,
+      "response": {
+        "id": 624,
+        "title": "SEL17949006742526a58d4-READING-7066accc6c",
+        "status": "DRAFT",
+        "maxSubmissions": 4,
+        "modules": [
+          {
+            "id": 654,
+            "skill": "READING"
+          }
+        ]
+      },
+      "durationMs": 190,
+      "at": "2026-11-17T07:31:40.379Z"
+    },
+    {
+      "role": "teacher",
+      "method": "PATCH",
+      "path": "/assignments/624/status",
+      "request": {
+        "status": "PUBLISHED"
+      },
+      "status": 200,
+      "response": {
+        "message": "Đã công bố bài tập."
+      },
+      "durationMs": 247,
+      "at": "2026-11-17T07:31:40.627Z"
+    },
+    {
+      "role": "teacher",
+      "method": "PUT",
+      "path": "/assignments/624",
+      "request": {
+        "maxSubmissions": 3
+      },
+      "status": 200,
+      "response": {
+        "message": "Cập nhật bài tập thành công.",
+        "maxSubmissions": 3
+      },
+      "durationMs": 254,
+      "at": "2026-11-17T07:31:40.882Z"
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "path": "/assignments/624/submissions",
+      "status": 201,
+      "response": {
+        "id": 426,
+        "assignmentId": 624,
+        "attemptNumber": 1,
+        "status": "IN_PROGRESS",
+        "createdAt": "2026-11-17T07:31:41.963901821Z",
+        "modules": [
+          {
+            "id": 461,
+            "moduleId": 654,
+            "skill": "READING",
+            "status": "IN_PROGRESS"
+          }
+        ]
+      },
+      "durationMs": 508,
+      "at": "2026-11-17T07:31:41.391Z"
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "path": "/submission-modules/461/submit",
+      "request": {
+        "answers": [
+          {
+            "questionId": 291,
+            "content": {
+              "text": "apple"
+            }
+          }
+        ]
+      },
+      "status": 200,
+      "response": {
+        "message": "Đã nộp phần làm bài.",
+        "submissionModuleId": 461,
+        "status": "SUBMITTED",
+        "answers": [
+          {
+            "id": 396,
+            "questionId": 291,
+            "content": {
+              "text": "apple"
+            },
+            "docStorageKey": null,
+            "docMimeType": null,
+            "docUploadStatus": null,
+            "audioStorageKey": null,
+            "audioMimeType": null,
+            "audioUploadStatus": null
+          }
+        ]
+      },
+      "durationMs": 428,
+      "at": "2026-11-17T07:31:41.819Z"
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "path": "/submissions/426/submit",
+      "status": 200,
+      "response": {
+        "message": "Nộp bài thành công.",
+        "status": "SUBMITTED",
+        "submittedAt": "2026-11-17T07:31:42.846597774Z"
+      },
+      "durationMs": 348,
+      "at": "2026-11-17T07:31:42.168Z"
+    },
+    {
+      "role": "teacher",
+      "method": "PUT",
+      "path": "/assignments/624",
+      "request": {
+        "maxSubmissions": 1
+      },
+      "status": 200,
+      "response": {
+        "message": "Cập nhật bài tập thành công.",
+        "maxSubmissions": 1
+      },
+      "durationMs": 249,
+      "at": "2026-11-17T07:31:42.418Z"
+    },
+    {
+      "role": "teacher",
+      "method": "GET",
+      "path": "/assignments/624",
+      "status": 200,
+      "response": {
+        "id": 624,
+        "title": "SEL17949006742526a58d4-READING-7066accc6c",
+        "status": "PUBLISHED",
+        "maxSubmissions": 1,
+        "modules": [
+          {
+            "id": 654,
+            "skill": "READING"
+          }
+        ]
+      },
+      "durationMs": 207,
+      "at": "2026-11-17T07:31:42.626Z"
+    },
+    {
+      "role": "student",
+      "method": "GET",
+      "path": "/submissions?assignmentId=624&limit=100",
+      "status": 200,
+      "response": {
+        "data": [
+          {
+            "id": 426,
+            "assignmentId": 624,
+            "studentId": 1579,
+            "attemptNumber": 1,
+            "status": "SUBMITTED",
+            "submittedAt": "2026-11-17T07:31:42.846598Z",
+            "modules": [
+              {
+                "id": 461,
+                "moduleId": 654,
+                "skill": "READING",
+                "taskType": "QUIZ",
+                "status": "GRADED",
+                "grading": {
+                  "finalScore": 10,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                }
+              }
+            ]
+          }
+        ],
+        "pagination": {
+          "page": 1,
+          "limit": 100,
+          "total": 1
+        }
+      },
+      "durationMs": 312,
+      "at": "2026-11-17T07:31:42.939Z"
+    }
+  ]
+}

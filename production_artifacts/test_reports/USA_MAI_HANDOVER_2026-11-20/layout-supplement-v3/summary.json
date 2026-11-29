@@ -1,0 +1,2006 @@
+{
+  "runId": "usa-layout-supplement-2026-11-20T15:35:14.891Z",
+  "baseUrl": "https://staging.hotung9108.me",
+  "total": 28,
+  "results": [
+    {
+      "id": "USA05_chrome_360_login",
+      "parentId": "NFR_008",
+      "title": "Layout login",
+      "requirement": "USA05",
+      "requirementDecisionIds": [
+        "SRS-USA-05"
+      ],
+      "variant": {
+        "browser": "chrome",
+        "width": 360,
+        "height": 800,
+        "form": "login",
+        "skipInitialLogin": true
+      },
+      "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+      "startedAt": "2026-11-20T15:35:24.041Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:35:24.043Z",
+          "status": "PASSED",
+          "durationMs": 694
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:35:24.737Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục chrome 360x800: login, zoom 100%",
+          "at": "2026-11-20T15:35:24.739Z",
+          "status": "PASSED",
+          "durationMs": 1624
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:35:26.508Z",
+          "status": "PASSED",
+          "durationMs": 46
+        }
+      ],
+      "screenshots": [
+        "USA05_chrome_360_login/001-login-form.png",
+        "USA05_chrome_360_login/002-step.png",
+        "USA05_chrome_360_login/003-final.png"
+      ],
+      "evidence": [
+        "USA05_chrome_360_login/actual-viewport.json",
+        "USA05_chrome_360_login/desktop-layout.json",
+        "USA05_chrome_360_login/browser-network-and-loading.json"
+      ],
+      "actualData": {
+        "role": "admin",
+        "isolation": "unique fixture per run/case"
+      },
+      "status": "PASSED",
+      "durationMs": 2514,
+      "finishedAt": "2026-11-20T15:35:26.556Z"
+    },
+    {
+      "id": "USA05_chrome_360_class-step1",
+      "parentId": "NFR_008",
+      "title": "Layout class-step1",
+      "requirement": "USA05",
+      "requirementDecisionIds": [
+        "SRS-USA-05"
+      ],
+      "variant": {
+        "browser": "chrome",
+        "width": 360,
+        "height": 800,
+        "form": "class-step1",
+        "skipInitialLogin": false
+      },
+      "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+      "startedAt": "2026-11-20T15:35:26.561Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:35:26.562Z",
+          "status": "PASSED",
+          "durationMs": 1268
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:35:27.831Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated admin fixture",
+          "at": "2026-11-20T15:35:27.832Z",
+          "status": "PASSED",
+          "durationMs": 2125
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục chrome 360x800: class-step1, zoom 100%",
+          "at": "2026-11-20T15:35:30.057Z",
+          "status": "PASSED",
+          "durationMs": 4102
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:35:34.257Z",
+          "status": "PASSED",
+          "durationMs": 60
+        }
+      ],
+      "screenshots": [
+        "USA05_chrome_360_class-step1/001-step.png",
+        "USA05_chrome_360_class-step1/002-class-form.png",
+        "USA05_chrome_360_class-step1/003-step.png",
+        "USA05_chrome_360_class-step1/004-final.png"
+      ],
+      "evidence": [
+        "USA05_chrome_360_class-step1/actual-viewport.json",
+        "USA05_chrome_360_class-step1/desktop-layout.json",
+        "USA05_chrome_360_class-step1/browser-network-and-loading.json"
+      ],
+      "actualData": {
+        "role": "admin",
+        "isolation": "unique fixture per run/case"
+      },
+      "status": "PASSED",
+      "durationMs": 7756,
+      "finishedAt": "2026-11-20T15:35:34.318Z"
+    },
+    {
+      "id": "USA05_chrome_360_class-step2",
+      "parentId": "NFR_008",
+      "title": "Layout class-step2",
+      "requirement": "USA05",
+      "requirementDecisionIds": [
+        "SRS-USA-05"
+      ],
+      "variant": {
+        "browser": "chrome",
+        "width": 360,
+        "height": 800,
+        "form": "class-step2",
+        "skipInitialLogin": false
+      },
+      "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+      "startedAt": "2026-11-20T15:35:34.322Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:35:34.322Z",
+          "status": "PASSED",
+          "durationMs": 1215
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:35:35.538Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated admin fixture",
+          "at": "2026-11-20T15:35:35.539Z",
+          "status": "PASSED",
+          "durationMs": 2960
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục chrome 360x800: class-step2, zoom 100%",
+          "at": "2026-11-20T15:35:38.581Z",
+          "status": "PASSED",
+          "durationMs": 4169
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:35:42.854Z",
+          "status": "PASSED",
+          "durationMs": 84
+        }
+      ],
+      "screenshots": [
+        "USA05_chrome_360_class-step2/001-step.png",
+        "USA05_chrome_360_class-step2/002-class-step2.png",
+        "USA05_chrome_360_class-step2/003-step.png",
+        "USA05_chrome_360_class-step2/004-final.png"
+      ],
+      "evidence": [
+        "USA05_chrome_360_class-step2/actual-viewport.json",
+        "USA05_chrome_360_class-step2/desktop-layout.json",
+        "USA05_chrome_360_class-step2/browser-network-and-loading.json"
+      ],
+      "actualData": {
+        "role": "admin",
+        "isolation": "unique fixture per run/case"
+      },
+      "status": "PASSED",
+      "durationMs": 8618,
+      "finishedAt": "2026-11-20T15:35:42.939Z"
+    },
+    {
+      "id": "USA05_chrome_360_class",
+      "parentId": "NFR_008",
+      "title": "Layout class",
+      "requirement": "USA05",
+      "requirementDecisionIds": [
+        "SRS-USA-05"
+      ],
+      "variant": {
+        "browser": "chrome",
+        "width": 360,
+        "height": 800,
+        "form": "class",
+        "skipInitialLogin": false
+      },
+      "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+      "startedAt": "2026-11-20T15:35:42.943Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:35:42.944Z",
+          "status": "PASSED",
+          "durationMs": 410
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:35:43.355Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated admin fixture",
+          "at": "2026-11-20T15:35:43.356Z",
+          "status": "PASSED",
+          "durationMs": 1597
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục chrome 360x800: class, zoom 100%",
+          "at": "2026-11-20T15:35:45.125Z",
+          "status": "PASSED",
+          "durationMs": 4145
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:35:49.388Z",
+          "status": "PASSED",
+          "durationMs": 71
+        }
+      ],
+      "screenshots": [
+        "USA05_chrome_360_class/001-step.png",
+        "USA05_chrome_360_class/002-class-step3.png",
+        "USA05_chrome_360_class/003-step.png",
+        "USA05_chrome_360_class/004-final.png"
+      ],
+      "evidence": [
+        "USA05_chrome_360_class/actual-viewport.json",
+        "USA05_chrome_360_class/desktop-layout.json",
+        "USA05_chrome_360_class/browser-network-and-loading.json"
+      ],
+      "actualData": {
+        "role": "admin",
+        "isolation": "unique fixture per run/case"
+      },
+      "status": "PASSED",
+      "durationMs": 6517,
+      "finishedAt": "2026-11-20T15:35:49.460Z"
+    },
+    {
+      "id": "USA05_chrome_360_assignment",
+      "parentId": "NFR_008",
+      "title": "Layout assignment",
+      "requirement": "USA05",
+      "requirementDecisionIds": [
+        "SRS-USA-05"
+      ],
+      "variant": {
+        "browser": "chrome",
+        "width": 360,
+        "height": 800,
+        "form": "assignment",
+        "skipInitialLogin": false
+      },
+      "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+      "startedAt": "2026-11-20T15:35:49.463Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:35:49.464Z",
+          "status": "PASSED",
+          "durationMs": 445
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:35:49.910Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated admin fixture",
+          "at": "2026-11-20T15:35:49.912Z",
+          "status": "PASSED",
+          "durationMs": 1516
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục chrome 360x800: assignment, zoom 100%",
+          "at": "2026-11-20T15:35:51.540Z",
+          "status": "PASSED",
+          "durationMs": 3053
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:35:54.669Z",
+          "status": "PASSED",
+          "durationMs": 66
+        }
+      ],
+      "screenshots": [
+        "USA05_chrome_360_assignment/001-step.png",
+        "USA05_chrome_360_assignment/002-assignment-form.png",
+        "USA05_chrome_360_assignment/003-step.png",
+        "USA05_chrome_360_assignment/004-final.png"
+      ],
+      "evidence": [
+        "USA05_chrome_360_assignment/actual-viewport.json",
+        "USA05_chrome_360_assignment/desktop-layout.json",
+        "USA05_chrome_360_assignment/browser-network-and-loading.json"
+      ],
+      "actualData": {
+        "role": "admin",
+        "isolation": "unique fixture per run/case"
+      },
+      "status": "PASSED",
+      "durationMs": 5273,
+      "finishedAt": "2026-11-20T15:35:54.737Z"
+    },
+    {
+      "id": "USA05_chrome_360_grading",
+      "parentId": "NFR_008",
+      "title": "Layout grading",
+      "requirement": "USA05",
+      "requirementDecisionIds": [
+        "SRS-USA-05"
+      ],
+      "variant": {
+        "browser": "chrome",
+        "width": 360,
+        "height": 800,
+        "form": "grading",
+        "skipInitialLogin": false
+      },
+      "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+      "startedAt": "2026-11-20T15:35:54.741Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:35:54.741Z",
+          "status": "PASSED",
+          "durationMs": 529
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:35:55.271Z",
+          "status": "PASSED",
+          "durationMs": 4719
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated admin fixture",
+          "at": "2026-11-20T15:35:59.990Z",
+          "status": "PASSED",
+          "durationMs": 2494
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục chrome 360x800: grading, zoom 100%",
+          "at": "2026-11-20T15:36:02.614Z",
+          "status": "PASSED",
+          "durationMs": 13197
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:36:15.900Z",
+          "status": "PASSED",
+          "durationMs": 44
+        }
+      ],
+      "screenshots": [
+        "USA05_chrome_360_grading/001-step.png",
+        "USA05_chrome_360_grading/002-grading-form.png",
+        "USA05_chrome_360_grading/003-step.png",
+        "USA05_chrome_360_grading/004-final.png"
+      ],
+      "evidence": [
+        "USA05_chrome_360_grading/actual-viewport.json",
+        "USA05_chrome_360_grading/desktop-layout.json",
+        "USA05_chrome_360_grading/browser-network-and-loading.json",
+        "USA05_chrome_360_grading/api-responses.json"
+      ],
+      "actualData": {
+        "assignmentId": 1282,
+        "title": "SEL1795188914784194e2e-WRITING-e55b4267ce",
+        "submissionId": 905,
+        "skill": "WRITING",
+        "maxScore": 10
+      },
+      "status": "PASSED",
+      "durationMs": 21204,
+      "finishedAt": "2026-11-20T15:36:15.945Z"
+    },
+    {
+      "id": "USA05_chrome_390_login",
+      "parentId": "NFR_008",
+      "title": "Layout login",
+      "requirement": "USA05",
+      "requirementDecisionIds": [
+        "SRS-USA-05"
+      ],
+      "variant": {
+        "browser": "chrome",
+        "width": 390,
+        "height": 844,
+        "form": "login",
+        "skipInitialLogin": true
+      },
+      "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+      "startedAt": "2026-11-20T15:36:15.949Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:36:15.950Z",
+          "status": "PASSED",
+          "durationMs": 503
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:36:16.454Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục chrome 390x844: login, zoom 100%",
+          "at": "2026-11-20T15:36:16.455Z",
+          "status": "PASSED",
+          "durationMs": 622
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:36:17.214Z",
+          "status": "PASSED",
+          "durationMs": 52
+        }
+      ],
+      "screenshots": [
+        "USA05_chrome_390_login/001-login-form.png",
+        "USA05_chrome_390_login/002-step.png",
+        "USA05_chrome_390_login/003-final.png"
+      ],
+      "evidence": [
+        "USA05_chrome_390_login/actual-viewport.json",
+        "USA05_chrome_390_login/desktop-layout.json",
+        "USA05_chrome_390_login/browser-network-and-loading.json"
+      ],
+      "actualData": {
+        "role": "admin",
+        "isolation": "unique fixture per run/case"
+      },
+      "status": "PASSED",
+      "durationMs": 1318,
+      "finishedAt": "2026-11-20T15:36:17.267Z"
+    },
+    {
+      "id": "USA05_chrome_390_class-step1",
+      "parentId": "NFR_008",
+      "title": "Layout class-step1",
+      "requirement": "USA05",
+      "requirementDecisionIds": [
+        "SRS-USA-05"
+      ],
+      "variant": {
+        "browser": "chrome",
+        "width": 390,
+        "height": 844,
+        "form": "class-step1",
+        "skipInitialLogin": false
+      },
+      "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+      "startedAt": "2026-11-20T15:36:17.271Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:36:17.272Z",
+          "status": "PASSED",
+          "durationMs": 519
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:36:17.792Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated admin fixture",
+          "at": "2026-11-20T15:36:17.793Z",
+          "status": "PASSED",
+          "durationMs": 1651
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục chrome 390x844: class-step1, zoom 100%",
+          "at": "2026-11-20T15:36:19.495Z",
+          "status": "PASSED",
+          "durationMs": 4516
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:36:24.137Z",
+          "status": "PASSED",
+          "durationMs": 64
+        }
+      ],
+      "screenshots": [
+        "USA05_chrome_390_class-step1/001-step.png",
+        "USA05_chrome_390_class-step1/002-class-form.png",
+        "USA05_chrome_390_class-step1/003-step.png",
+        "USA05_chrome_390_class-step1/004-final.png"
+      ],
+      "evidence": [
+        "USA05_chrome_390_class-step1/actual-viewport.json",
+        "USA05_chrome_390_class-step1/desktop-layout.json",
+        "USA05_chrome_390_class-step1/browser-network-and-loading.json"
+      ],
+      "actualData": {
+        "role": "admin",
+        "isolation": "unique fixture per run/case"
+      },
+      "status": "PASSED",
+      "durationMs": 6930,
+      "finishedAt": "2026-11-20T15:36:24.201Z"
+    },
+    {
+      "id": "USA05_chrome_390_class-step2",
+      "parentId": "NFR_008",
+      "title": "Layout class-step2",
+      "requirement": "USA05",
+      "requirementDecisionIds": [
+        "SRS-USA-05"
+      ],
+      "variant": {
+        "browser": "chrome",
+        "width": 390,
+        "height": 844,
+        "form": "class-step2",
+        "skipInitialLogin": false
+      },
+      "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+      "startedAt": "2026-11-20T15:36:24.205Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:36:24.206Z",
+          "status": "PASSED",
+          "durationMs": 566
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:36:24.773Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated admin fixture",
+          "at": "2026-11-20T15:36:24.774Z",
+          "status": "PASSED",
+          "durationMs": 1747
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục chrome 390x844: class-step2, zoom 100%",
+          "at": "2026-11-20T15:36:26.630Z",
+          "status": "PASSED",
+          "durationMs": 3590
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:36:30.338Z",
+          "status": "PASSED",
+          "durationMs": 62
+        }
+      ],
+      "screenshots": [
+        "USA05_chrome_390_class-step2/001-step.png",
+        "USA05_chrome_390_class-step2/002-class-step2.png",
+        "USA05_chrome_390_class-step2/003-step.png",
+        "USA05_chrome_390_class-step2/004-final.png"
+      ],
+      "evidence": [
+        "USA05_chrome_390_class-step2/actual-viewport.json",
+        "USA05_chrome_390_class-step2/desktop-layout.json",
+        "USA05_chrome_390_class-step2/browser-network-and-loading.json"
+      ],
+      "actualData": {
+        "role": "admin",
+        "isolation": "unique fixture per run/case"
+      },
+      "status": "PASSED",
+      "durationMs": 6196,
+      "finishedAt": "2026-11-20T15:36:30.401Z"
+    },
+    {
+      "id": "USA05_chrome_390_class",
+      "parentId": "NFR_008",
+      "title": "Layout class",
+      "requirement": "USA05",
+      "requirementDecisionIds": [
+        "SRS-USA-05"
+      ],
+      "variant": {
+        "browser": "chrome",
+        "width": 390,
+        "height": 844,
+        "form": "class",
+        "skipInitialLogin": false
+      },
+      "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+      "startedAt": "2026-11-20T15:36:30.403Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:36:30.404Z",
+          "status": "PASSED",
+          "durationMs": 409
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:36:30.814Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated admin fixture",
+          "at": "2026-11-20T15:36:30.815Z",
+          "status": "PASSED",
+          "durationMs": 1578
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục chrome 390x844: class, zoom 100%",
+          "at": "2026-11-20T15:36:32.505Z",
+          "status": "PASSED",
+          "durationMs": 3796
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:36:36.426Z",
+          "status": "PASSED",
+          "durationMs": 66
+        }
+      ],
+      "screenshots": [
+        "USA05_chrome_390_class/001-step.png",
+        "USA05_chrome_390_class/002-class-step3.png",
+        "USA05_chrome_390_class/003-step.png",
+        "USA05_chrome_390_class/004-final.png"
+      ],
+      "evidence": [
+        "USA05_chrome_390_class/actual-viewport.json",
+        "USA05_chrome_390_class/desktop-layout.json",
+        "USA05_chrome_390_class/browser-network-and-loading.json"
+      ],
+      "actualData": {
+        "role": "admin",
+        "isolation": "unique fixture per run/case"
+      },
+      "status": "PASSED",
+      "durationMs": 6090,
+      "finishedAt": "2026-11-20T15:36:36.493Z"
+    },
+    {
+      "id": "USA05_chrome_390_assignment",
+      "parentId": "NFR_008",
+      "title": "Layout assignment",
+      "requirement": "USA05",
+      "requirementDecisionIds": [
+        "SRS-USA-05"
+      ],
+      "variant": {
+        "browser": "chrome",
+        "width": 390,
+        "height": 844,
+        "form": "assignment",
+        "skipInitialLogin": false
+      },
+      "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+      "startedAt": "2026-11-20T15:36:36.496Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:36:36.497Z",
+          "status": "PASSED",
+          "durationMs": 418
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:36:36.916Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated admin fixture",
+          "at": "2026-11-20T15:36:36.917Z",
+          "status": "PASSED",
+          "durationMs": 1768
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục chrome 390x844: assignment, zoom 100%",
+          "at": "2026-11-20T15:36:38.874Z",
+          "status": "PASSED",
+          "durationMs": 3578
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:36:42.609Z",
+          "status": "PASSED",
+          "durationMs": 125
+        }
+      ],
+      "screenshots": [
+        "USA05_chrome_390_assignment/001-step.png",
+        "USA05_chrome_390_assignment/002-assignment-form.png",
+        "USA05_chrome_390_assignment/003-step.png",
+        "USA05_chrome_390_assignment/004-final.png"
+      ],
+      "evidence": [
+        "USA05_chrome_390_assignment/actual-viewport.json",
+        "USA05_chrome_390_assignment/desktop-layout.json",
+        "USA05_chrome_390_assignment/browser-network-and-loading.json"
+      ],
+      "actualData": {
+        "role": "admin",
+        "isolation": "unique fixture per run/case"
+      },
+      "status": "PASSED",
+      "durationMs": 6239,
+      "finishedAt": "2026-11-20T15:36:42.735Z"
+    },
+    {
+      "id": "USA05_chrome_390_grading",
+      "parentId": "NFR_008",
+      "title": "Layout grading",
+      "requirement": "USA05",
+      "requirementDecisionIds": [
+        "SRS-USA-05"
+      ],
+      "variant": {
+        "browser": "chrome",
+        "width": 390,
+        "height": 844,
+        "form": "grading",
+        "skipInitialLogin": false
+      },
+      "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+      "startedAt": "2026-11-20T15:36:42.739Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:36:42.739Z",
+          "status": "PASSED",
+          "durationMs": 681
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:36:43.422Z",
+          "status": "PASSED",
+          "durationMs": 4859
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated admin fixture",
+          "at": "2026-11-20T15:36:48.281Z",
+          "status": "PASSED",
+          "durationMs": 1234
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục chrome 390x844: grading, zoom 100%",
+          "at": "2026-11-20T15:36:49.647Z",
+          "status": "PASSED",
+          "durationMs": 10021
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:36:59.743Z",
+          "status": "PASSED",
+          "durationMs": 47
+        }
+      ],
+      "screenshots": [
+        "USA05_chrome_390_grading/001-step.png",
+        "USA05_chrome_390_grading/002-grading-form.png",
+        "USA05_chrome_390_grading/003-step.png",
+        "USA05_chrome_390_grading/004-final.png"
+      ],
+      "evidence": [
+        "USA05_chrome_390_grading/actual-viewport.json",
+        "USA05_chrome_390_grading/desktop-layout.json",
+        "USA05_chrome_390_grading/browser-network-and-loading.json",
+        "USA05_chrome_390_grading/api-responses.json"
+      ],
+      "actualData": {
+        "assignmentId": 1284,
+        "title": "SEL1795188914784194e2e-WRITING-b226505f39",
+        "submissionId": 907,
+        "skill": "WRITING",
+        "maxScore": 10
+      },
+      "status": "PASSED",
+      "durationMs": 17052,
+      "finishedAt": "2026-11-20T15:36:59.791Z"
+    },
+    {
+      "id": "USA05_edge_360_login",
+      "parentId": "NFR_008",
+      "title": "Layout login",
+      "requirement": "USA05",
+      "requirementDecisionIds": [
+        "SRS-USA-05"
+      ],
+      "variant": {
+        "browser": "edge",
+        "width": 360,
+        "height": 800,
+        "form": "login",
+        "skipInitialLogin": true
+      },
+      "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+      "startedAt": "2026-11-20T15:36:59.797Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:36:59.797Z",
+          "status": "PASSED",
+          "durationMs": 562
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:37:00.360Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục edge 360x800: login, zoom 100%",
+          "at": "2026-11-20T15:37:00.361Z",
+          "status": "PASSED",
+          "durationMs": 1505
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:37:01.984Z",
+          "status": "PASSED",
+          "durationMs": 55
+        }
+      ],
+      "screenshots": [
+        "USA05_edge_360_login/001-login-form.png",
+        "USA05_edge_360_login/002-step.png",
+        "USA05_edge_360_login/003-final.png"
+      ],
+      "evidence": [
+        "USA05_edge_360_login/actual-viewport.json",
+        "USA05_edge_360_login/desktop-layout.json",
+        "USA05_edge_360_login/browser-network-and-loading.json"
+      ],
+      "actualData": {
+        "role": "admin",
+        "isolation": "unique fixture per run/case"
+      },
+      "status": "PASSED",
+      "durationMs": 2244,
+      "finishedAt": "2026-11-20T15:37:02.040Z"
+    },
+    {
+      "id": "USA05_edge_360_class-step1",
+      "parentId": "NFR_008",
+      "title": "Layout class-step1",
+      "requirement": "USA05",
+      "requirementDecisionIds": [
+        "SRS-USA-05"
+      ],
+      "variant": {
+        "browser": "edge",
+        "width": 360,
+        "height": 800,
+        "form": "class-step1",
+        "skipInitialLogin": false
+      },
+      "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+      "startedAt": "2026-11-20T15:37:02.045Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:37:02.046Z",
+          "status": "PASSED",
+          "durationMs": 601
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:37:02.648Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated admin fixture",
+          "at": "2026-11-20T15:37:02.649Z",
+          "status": "PASSED",
+          "durationMs": 1456
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục edge 360x800: class-step1, zoom 100%",
+          "at": "2026-11-20T15:37:04.184Z",
+          "status": "PASSED",
+          "durationMs": 3052
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:37:07.325Z",
+          "status": "PASSED",
+          "durationMs": 46
+        }
+      ],
+      "screenshots": [
+        "USA05_edge_360_class-step1/001-step.png",
+        "USA05_edge_360_class-step1/002-class-form.png",
+        "USA05_edge_360_class-step1/003-step.png",
+        "USA05_edge_360_class-step1/004-final.png"
+      ],
+      "evidence": [
+        "USA05_edge_360_class-step1/actual-viewport.json",
+        "USA05_edge_360_class-step1/desktop-layout.json",
+        "USA05_edge_360_class-step1/browser-network-and-loading.json"
+      ],
+      "actualData": {
+        "role": "admin",
+        "isolation": "unique fixture per run/case"
+      },
+      "status": "PASSED",
+      "durationMs": 5327,
+      "finishedAt": "2026-11-20T15:37:07.372Z"
+    },
+    {
+      "id": "USA05_edge_360_class-step2",
+      "parentId": "NFR_008",
+      "title": "Layout class-step2",
+      "requirement": "USA05",
+      "requirementDecisionIds": [
+        "SRS-USA-05"
+      ],
+      "variant": {
+        "browser": "edge",
+        "width": 360,
+        "height": 800,
+        "form": "class-step2",
+        "skipInitialLogin": false
+      },
+      "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+      "startedAt": "2026-11-20T15:37:07.377Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:37:07.377Z",
+          "status": "PASSED",
+          "durationMs": 522
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:37:07.900Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated admin fixture",
+          "at": "2026-11-20T15:37:07.901Z",
+          "status": "PASSED",
+          "durationMs": 1667
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục edge 360x800: class-step2, zoom 100%",
+          "at": "2026-11-20T15:37:09.665Z",
+          "status": "PASSED",
+          "durationMs": 3487
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:37:13.270Z",
+          "status": "PASSED",
+          "durationMs": 130
+        }
+      ],
+      "screenshots": [
+        "USA05_edge_360_class-step2/001-step.png",
+        "USA05_edge_360_class-step2/002-class-step2.png",
+        "USA05_edge_360_class-step2/003-step.png",
+        "USA05_edge_360_class-step2/004-final.png"
+      ],
+      "evidence": [
+        "USA05_edge_360_class-step2/actual-viewport.json",
+        "USA05_edge_360_class-step2/desktop-layout.json",
+        "USA05_edge_360_class-step2/browser-network-and-loading.json"
+      ],
+      "actualData": {
+        "role": "admin",
+        "isolation": "unique fixture per run/case"
+      },
+      "status": "PASSED",
+      "durationMs": 6025,
+      "finishedAt": "2026-11-20T15:37:13.402Z"
+    },
+    {
+      "id": "USA05_edge_360_class",
+      "parentId": "NFR_008",
+      "title": "Layout class",
+      "requirement": "USA05",
+      "requirementDecisionIds": [
+        "SRS-USA-05"
+      ],
+      "variant": {
+        "browser": "edge",
+        "width": 360,
+        "height": 800,
+        "form": "class",
+        "skipInitialLogin": false
+      },
+      "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+      "startedAt": "2026-11-20T15:37:13.408Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:37:13.409Z",
+          "status": "PASSED",
+          "durationMs": 531
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:37:13.941Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated admin fixture",
+          "at": "2026-11-20T15:37:13.942Z",
+          "status": "PASSED",
+          "durationMs": 1521
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục edge 360x800: class, zoom 100%",
+          "at": "2026-11-20T15:37:15.560Z",
+          "status": "PASSED",
+          "durationMs": 3575
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:37:19.248Z",
+          "status": "PASSED",
+          "durationMs": 61
+        }
+      ],
+      "screenshots": [
+        "USA05_edge_360_class/001-step.png",
+        "USA05_edge_360_class/002-class-step3.png",
+        "USA05_edge_360_class/003-step.png",
+        "USA05_edge_360_class/004-final.png"
+      ],
+      "evidence": [
+        "USA05_edge_360_class/actual-viewport.json",
+        "USA05_edge_360_class/desktop-layout.json",
+        "USA05_edge_360_class/browser-network-and-loading.json"
+      ],
+      "actualData": {
+        "role": "admin",
+        "isolation": "unique fixture per run/case"
+      },
+      "status": "PASSED",
+      "durationMs": 5903,
+      "finishedAt": "2026-11-20T15:37:19.310Z"
+    },
+    {
+      "id": "USA05_edge_360_assignment",
+      "parentId": "NFR_008",
+      "title": "Layout assignment",
+      "requirement": "USA05",
+      "requirementDecisionIds": [
+        "SRS-USA-05"
+      ],
+      "variant": {
+        "browser": "edge",
+        "width": 360,
+        "height": 800,
+        "form": "assignment",
+        "skipInitialLogin": false
+      },
+      "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+      "startedAt": "2026-11-20T15:37:19.316Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:37:19.316Z",
+          "status": "PASSED",
+          "durationMs": 530
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:37:19.847Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated admin fixture",
+          "at": "2026-11-20T15:37:19.848Z",
+          "status": "PASSED",
+          "durationMs": 1746
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục edge 360x800: assignment, zoom 100%",
+          "at": "2026-11-20T15:37:21.678Z",
+          "status": "PASSED",
+          "durationMs": 3635
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:37:25.399Z",
+          "status": "PASSED",
+          "durationMs": 58
+        }
+      ],
+      "screenshots": [
+        "USA05_edge_360_assignment/001-step.png",
+        "USA05_edge_360_assignment/002-assignment-form.png",
+        "USA05_edge_360_assignment/003-step.png",
+        "USA05_edge_360_assignment/004-final.png"
+      ],
+      "evidence": [
+        "USA05_edge_360_assignment/actual-viewport.json",
+        "USA05_edge_360_assignment/desktop-layout.json",
+        "USA05_edge_360_assignment/browser-network-and-loading.json"
+      ],
+      "actualData": {
+        "role": "admin",
+        "isolation": "unique fixture per run/case"
+      },
+      "status": "PASSED",
+      "durationMs": 6143,
+      "finishedAt": "2026-11-20T15:37:25.459Z"
+    },
+    {
+      "id": "USA05_edge_360_grading",
+      "parentId": "NFR_008",
+      "title": "Layout grading",
+      "requirement": "USA05",
+      "requirementDecisionIds": [
+        "SRS-USA-05"
+      ],
+      "variant": {
+        "browser": "edge",
+        "width": 360,
+        "height": 800,
+        "form": "grading",
+        "skipInitialLogin": false
+      },
+      "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+      "startedAt": "2026-11-20T15:37:25.464Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:37:25.465Z",
+          "status": "PASSED",
+          "durationMs": 493
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:37:25.959Z",
+          "status": "PASSED",
+          "durationMs": 3981
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated admin fixture",
+          "at": "2026-11-20T15:37:29.941Z",
+          "status": "PASSED",
+          "durationMs": 1501
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục edge 360x800: grading, zoom 100%",
+          "at": "2026-11-20T15:37:31.513Z",
+          "status": "PASSED",
+          "durationMs": 31621
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:38:03.246Z",
+          "status": "PASSED",
+          "durationMs": 70
+        }
+      ],
+      "screenshots": [
+        "USA05_edge_360_grading/001-step.png",
+        "USA05_edge_360_grading/002-grading-form.png",
+        "USA05_edge_360_grading/003-step.png",
+        "USA05_edge_360_grading/004-final.png"
+      ],
+      "evidence": [
+        "USA05_edge_360_grading/actual-viewport.json",
+        "USA05_edge_360_grading/desktop-layout.json",
+        "USA05_edge_360_grading/browser-network-and-loading.json",
+        "USA05_edge_360_grading/api-responses.json"
+      ],
+      "actualData": {
+        "assignmentId": 1285,
+        "title": "SEL1795188914784194e2e-WRITING-7f5bd24d7e",
+        "submissionId": 908,
+        "skill": "WRITING",
+        "maxScore": 10
+      },
+      "status": "PASSED",
+      "durationMs": 37852,
+      "finishedAt": "2026-11-20T15:38:03.316Z"
+    },
+    {
+      "id": "USA05_edge_390_login",
+      "parentId": "NFR_008",
+      "title": "Layout login",
+      "requirement": "USA05",
+      "requirementDecisionIds": [
+        "SRS-USA-05"
+      ],
+      "variant": {
+        "browser": "edge",
+        "width": 390,
+        "height": 844,
+        "form": "login",
+        "skipInitialLogin": true
+      },
+      "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+      "startedAt": "2026-11-20T15:38:03.321Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:38:03.322Z",
+          "status": "PASSED",
+          "durationMs": 447
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:38:03.770Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục edge 390x844: login, zoom 100%",
+          "at": "2026-11-20T15:38:03.771Z",
+          "status": "PASSED",
+          "durationMs": 1094
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:38:05.027Z",
+          "status": "PASSED",
+          "durationMs": 81
+        }
+      ],
+      "screenshots": [
+        "USA05_edge_390_login/001-login-form.png",
+        "USA05_edge_390_login/002-step.png",
+        "USA05_edge_390_login/003-final.png"
+      ],
+      "evidence": [
+        "USA05_edge_390_login/actual-viewport.json",
+        "USA05_edge_390_login/desktop-layout.json",
+        "USA05_edge_390_login/browser-network-and-loading.json"
+      ],
+      "actualData": {
+        "role": "admin",
+        "isolation": "unique fixture per run/case"
+      },
+      "status": "PASSED",
+      "durationMs": 1787,
+      "finishedAt": "2026-11-20T15:38:05.109Z"
+    },
+    {
+      "id": "USA05_edge_390_class-step1",
+      "parentId": "NFR_008",
+      "title": "Layout class-step1",
+      "requirement": "USA05",
+      "requirementDecisionIds": [
+        "SRS-USA-05"
+      ],
+      "variant": {
+        "browser": "edge",
+        "width": 390,
+        "height": 844,
+        "form": "class-step1",
+        "skipInitialLogin": false
+      },
+      "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+      "startedAt": "2026-11-20T15:38:05.114Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:38:05.114Z",
+          "status": "PASSED",
+          "durationMs": 485
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:38:05.601Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated admin fixture",
+          "at": "2026-11-20T15:38:05.603Z",
+          "status": "PASSED",
+          "durationMs": 1684
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục edge 390x844: class-step1, zoom 100%",
+          "at": "2026-11-20T15:38:07.402Z",
+          "status": "PASSED",
+          "durationMs": 3361
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:38:10.891Z",
+          "status": "PASSED",
+          "durationMs": 71
+        }
+      ],
+      "screenshots": [
+        "USA05_edge_390_class-step1/001-step.png",
+        "USA05_edge_390_class-step1/002-class-form.png",
+        "USA05_edge_390_class-step1/003-step.png",
+        "USA05_edge_390_class-step1/004-final.png"
+      ],
+      "evidence": [
+        "USA05_edge_390_class-step1/actual-viewport.json",
+        "USA05_edge_390_class-step1/desktop-layout.json",
+        "USA05_edge_390_class-step1/browser-network-and-loading.json"
+      ],
+      "actualData": {
+        "role": "admin",
+        "isolation": "unique fixture per run/case"
+      },
+      "status": "PASSED",
+      "durationMs": 5849,
+      "finishedAt": "2026-11-20T15:38:10.963Z"
+    },
+    {
+      "id": "USA05_edge_390_class-step2",
+      "parentId": "NFR_008",
+      "title": "Layout class-step2",
+      "requirement": "USA05",
+      "requirementDecisionIds": [
+        "SRS-USA-05"
+      ],
+      "variant": {
+        "browser": "edge",
+        "width": 390,
+        "height": 844,
+        "form": "class-step2",
+        "skipInitialLogin": false
+      },
+      "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+      "startedAt": "2026-11-20T15:38:10.966Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:38:10.966Z",
+          "status": "PASSED",
+          "durationMs": 554
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:38:11.522Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated admin fixture",
+          "at": "2026-11-20T15:38:11.523Z",
+          "status": "PASSED",
+          "durationMs": 1838
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục edge 390x844: class-step2, zoom 100%",
+          "at": "2026-11-20T15:38:13.407Z",
+          "status": "PASSED",
+          "durationMs": 3016
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:38:16.527Z",
+          "status": "PASSED",
+          "durationMs": 75
+        }
+      ],
+      "screenshots": [
+        "USA05_edge_390_class-step2/001-step.png",
+        "USA05_edge_390_class-step2/002-class-step2.png",
+        "USA05_edge_390_class-step2/003-step.png",
+        "USA05_edge_390_class-step2/004-final.png"
+      ],
+      "evidence": [
+        "USA05_edge_390_class-step2/actual-viewport.json",
+        "USA05_edge_390_class-step2/desktop-layout.json",
+        "USA05_edge_390_class-step2/browser-network-and-loading.json"
+      ],
+      "actualData": {
+        "role": "admin",
+        "isolation": "unique fixture per run/case"
+      },
+      "status": "PASSED",
+      "durationMs": 5637,
+      "finishedAt": "2026-11-20T15:38:16.603Z"
+    },
+    {
+      "id": "USA05_edge_390_class",
+      "parentId": "NFR_008",
+      "title": "Layout class",
+      "requirement": "USA05",
+      "requirementDecisionIds": [
+        "SRS-USA-05"
+      ],
+      "variant": {
+        "browser": "edge",
+        "width": 390,
+        "height": 844,
+        "form": "class",
+        "skipInitialLogin": false
+      },
+      "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+      "startedAt": "2026-11-20T15:38:16.609Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:38:16.609Z",
+          "status": "PASSED",
+          "durationMs": 594
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:38:17.205Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated admin fixture",
+          "at": "2026-11-20T15:38:17.206Z",
+          "status": "PASSED",
+          "durationMs": 1839
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục edge 390x844: class, zoom 100%",
+          "at": "2026-11-20T15:38:19.123Z",
+          "status": "PASSED",
+          "durationMs": 3834
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:38:23.069Z",
+          "status": "PASSED",
+          "durationMs": 52
+        }
+      ],
+      "screenshots": [
+        "USA05_edge_390_class/001-step.png",
+        "USA05_edge_390_class/002-class-step3.png",
+        "USA05_edge_390_class/003-step.png",
+        "USA05_edge_390_class/004-final.png"
+      ],
+      "evidence": [
+        "USA05_edge_390_class/actual-viewport.json",
+        "USA05_edge_390_class/desktop-layout.json",
+        "USA05_edge_390_class/browser-network-and-loading.json"
+      ],
+      "actualData": {
+        "role": "admin",
+        "isolation": "unique fixture per run/case"
+      },
+      "status": "PASSED",
+      "durationMs": 6514,
+      "finishedAt": "2026-11-20T15:38:23.122Z"
+    },
+    {
+      "id": "USA05_edge_390_assignment",
+      "parentId": "NFR_008",
+      "title": "Layout assignment",
+      "requirement": "USA05",
+      "requirementDecisionIds": [
+        "SRS-USA-05"
+      ],
+      "variant": {
+        "browser": "edge",
+        "width": 390,
+        "height": 844,
+        "form": "assignment",
+        "skipInitialLogin": false
+      },
+      "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+      "startedAt": "2026-11-20T15:38:23.127Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:38:23.128Z",
+          "status": "PASSED",
+          "durationMs": 491
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:38:23.621Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated admin fixture",
+          "at": "2026-11-20T15:38:23.623Z",
+          "status": "PASSED",
+          "durationMs": 2386
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục edge 390x844: assignment, zoom 100%",
+          "at": "2026-11-20T15:38:26.132Z",
+          "status": "PASSED",
+          "durationMs": 3245
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:38:29.478Z",
+          "status": "PASSED",
+          "durationMs": 66
+        }
+      ],
+      "screenshots": [
+        "USA05_edge_390_assignment/001-step.png",
+        "USA05_edge_390_assignment/002-assignment-form.png",
+        "USA05_edge_390_assignment/003-step.png",
+        "USA05_edge_390_assignment/004-final.png"
+      ],
+      "evidence": [
+        "USA05_edge_390_assignment/actual-viewport.json",
+        "USA05_edge_390_assignment/desktop-layout.json",
+        "USA05_edge_390_assignment/browser-network-and-loading.json"
+      ],
+      "actualData": {
+        "role": "admin",
+        "isolation": "unique fixture per run/case"
+      },
+      "status": "PASSED",
+      "durationMs": 6417,
+      "finishedAt": "2026-11-20T15:38:29.544Z"
+    },
+    {
+      "id": "USA05_edge_390_grading",
+      "parentId": "NFR_008",
+      "title": "Layout grading",
+      "requirement": "USA05",
+      "requirementDecisionIds": [
+        "SRS-USA-05"
+      ],
+      "variant": {
+        "browser": "edge",
+        "width": 390,
+        "height": 844,
+        "form": "grading",
+        "skipInitialLogin": false
+      },
+      "expected": "Actual CSS viewport matches; form controls are not clipped or covered; other screens/tasks remain outside this probe.",
+      "startedAt": "2026-11-20T15:38:29.547Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:38:29.547Z",
+          "status": "PASSED",
+          "durationMs": 546
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:38:30.094Z",
+          "status": "PASSED",
+          "durationMs": 5127
+        },
+        {
+          "phase": "Execution",
+          "description": "Login as dedicated admin fixture",
+          "at": "2026-11-20T15:38:35.223Z",
+          "status": "PASSED",
+          "durationMs": 1422
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục edge 390x844: grading, zoom 100%",
+          "at": "2026-11-20T15:38:36.723Z",
+          "status": "PASSED",
+          "durationMs": 10711
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:38:47.551Z",
+          "status": "PASSED",
+          "durationMs": 565
+        }
+      ],
+      "screenshots": [
+        "USA05_edge_390_grading/001-step.png",
+        "USA05_edge_390_grading/002-grading-form.png",
+        "USA05_edge_390_grading/003-step.png",
+        "USA05_edge_390_grading/004-final.png"
+      ],
+      "evidence": [
+        "USA05_edge_390_grading/actual-viewport.json",
+        "USA05_edge_390_grading/desktop-layout.json",
+        "USA05_edge_390_grading/browser-network-and-loading.json",
+        "USA05_edge_390_grading/api-responses.json"
+      ],
+      "actualData": {
+        "assignmentId": 1286,
+        "title": "SEL1795188914784194e2e-WRITING-795e2d5a7d",
+        "submissionId": 909,
+        "skill": "WRITING",
+        "maxScore": 10
+      },
+      "status": "PASSED",
+      "durationMs": 18570,
+      "finishedAt": "2026-11-20T15:38:48.117Z"
+    },
+    {
+      "id": "USA05_chrome_1366_login",
+      "parentId": "NFR_008",
+      "title": "Login desktop viewport recheck",
+      "requirement": "USA05",
+      "variant": {
+        "browser": "chrome",
+        "width": 1366,
+        "height": 768,
+        "form": "login",
+        "skipInitialLogin": true
+      },
+      "startedAt": "2026-11-20T15:38:48.126Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:38:48.126Z",
+          "status": "PASSED",
+          "durationMs": 638
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:38:48.767Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục chrome 1366x768: login, zoom 100%",
+          "at": "2026-11-20T15:38:48.768Z",
+          "status": "PASSED",
+          "durationMs": 964
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:38:49.897Z",
+          "status": "PASSED",
+          "durationMs": 43
+        }
+      ],
+      "screenshots": [
+        "USA05_chrome_1366_login/001-login-form.png",
+        "USA05_chrome_1366_login/002-step.png",
+        "USA05_chrome_1366_login/003-final.png"
+      ],
+      "evidence": [
+        "USA05_chrome_1366_login/actual-viewport.json",
+        "USA05_chrome_1366_login/desktop-layout.json",
+        "USA05_chrome_1366_login/browser-network-and-loading.json"
+      ],
+      "actualData": {
+        "role": "admin",
+        "isolation": "unique fixture per run/case"
+      },
+      "status": "PASSED",
+      "durationMs": 1816,
+      "finishedAt": "2026-11-20T15:38:49.941Z"
+    },
+    {
+      "id": "USA05_chrome_1920_login",
+      "parentId": "NFR_008",
+      "title": "Login desktop viewport recheck",
+      "requirement": "USA05",
+      "variant": {
+        "browser": "chrome",
+        "width": 1920,
+        "height": 1080,
+        "form": "login",
+        "skipInitialLogin": true
+      },
+      "startedAt": "2026-11-20T15:38:49.948Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:38:49.948Z",
+          "status": "PASSED",
+          "durationMs": 561
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:38:50.511Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục chrome 1920x1080: login, zoom 100%",
+          "at": "2026-11-20T15:38:50.512Z",
+          "status": "PASSED",
+          "durationMs": 1229
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:38:51.950Z",
+          "status": "PASSED",
+          "durationMs": 52
+        }
+      ],
+      "screenshots": [
+        "USA05_chrome_1920_login/001-login-form.png",
+        "USA05_chrome_1920_login/002-step.png",
+        "USA05_chrome_1920_login/003-final.png"
+      ],
+      "evidence": [
+        "USA05_chrome_1920_login/actual-viewport.json",
+        "USA05_chrome_1920_login/desktop-layout.json",
+        "USA05_chrome_1920_login/browser-network-and-loading.json"
+      ],
+      "actualData": {
+        "role": "admin",
+        "isolation": "unique fixture per run/case"
+      },
+      "status": "PASSED",
+      "durationMs": 2056,
+      "finishedAt": "2026-11-20T15:38:52.004Z"
+    },
+    {
+      "id": "USA05_edge_1366_login",
+      "parentId": "NFR_008",
+      "title": "Login desktop viewport recheck",
+      "requirement": "USA05",
+      "variant": {
+        "browser": "edge",
+        "width": 1366,
+        "height": 768,
+        "form": "login",
+        "skipInitialLogin": true
+      },
+      "startedAt": "2026-11-20T15:38:52.009Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:38:52.010Z",
+          "status": "PASSED",
+          "durationMs": 644
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:38:52.655Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục edge 1366x768: login, zoom 100%",
+          "at": "2026-11-20T15:38:52.657Z",
+          "status": "PASSED",
+          "durationMs": 1249
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:38:54.151Z",
+          "status": "PASSED",
+          "durationMs": 206
+        }
+      ],
+      "screenshots": [
+        "USA05_edge_1366_login/001-login-form.png",
+        "USA05_edge_1366_login/002-step.png",
+        "USA05_edge_1366_login/003-final.png"
+      ],
+      "evidence": [
+        "USA05_edge_1366_login/actual-viewport.json",
+        "USA05_edge_1366_login/desktop-layout.json",
+        "USA05_edge_1366_login/browser-network-and-loading.json"
+      ],
+      "actualData": {
+        "role": "admin",
+        "isolation": "unique fixture per run/case"
+      },
+      "status": "PASSED",
+      "durationMs": 2349,
+      "finishedAt": "2026-11-20T15:38:54.358Z"
+    },
+    {
+      "id": "USA05_edge_1920_login",
+      "parentId": "NFR_008",
+      "title": "Login desktop viewport recheck",
+      "requirement": "USA05",
+      "variant": {
+        "browser": "edge",
+        "width": 1920,
+        "height": 1080,
+        "form": "login",
+        "skipInitialLogin": true
+      },
+      "startedAt": "2026-11-20T15:38:54.364Z",
+      "log": [
+        {
+          "phase": "Setup",
+          "description": "Start isolated WebDriver session",
+          "at": "2026-11-20T15:38:54.365Z",
+          "status": "PASSED",
+          "durationMs": 666
+        },
+        {
+          "phase": "Setup",
+          "description": "Prepare prerequisites and isolated fixture",
+          "at": "2026-11-20T15:38:55.032Z",
+          "status": "PASSED",
+          "durationMs": 0
+        },
+        {
+          "phase": "Execution",
+          "description": "Bố cục edge 1920x1080: login, zoom 100%",
+          "at": "2026-11-20T15:38:55.033Z",
+          "status": "PASSED",
+          "durationMs": 1209
+        },
+        {
+          "phase": "Cleanup",
+          "description": "Close WebDriver session",
+          "at": "2026-11-20T15:38:56.537Z",
+          "status": "PASSED",
+          "durationMs": 63
+        }
+      ],
+      "screenshots": [
+        "USA05_edge_1920_login/001-login-form.png",
+        "USA05_edge_1920_login/002-step.png",
+        "USA05_edge_1920_login/003-final.png"
+      ],
+      "evidence": [
+        "USA05_edge_1920_login/actual-viewport.json",
+        "USA05_edge_1920_login/desktop-layout.json",
+        "USA05_edge_1920_login/browser-network-and-loading.json"
+      ],
+      "actualData": {
+        "role": "admin",
+        "isolation": "unique fixture per run/case"
+      },
+      "status": "PASSED",
+      "durationMs": 2236,
+      "finishedAt": "2026-11-20T15:38:56.601Z"
+    }
+  ],
+  "procedureSha256": "ed4bb0da2df3a6030c3b791da4d52f6b5d75fd48704579f6b3fac1bf438b3980",
+  "scope": "Supplementary layout probes; not complete task acceptance",
+  "cleanupErrors": [],
+  "remainingResources": [
+    {
+      "type": "class",
+      "id": 423,
+      "state": "ARCHIVED"
+    }
+  ],
+  "finishedAt": "2026-11-20T15:39:08.996Z",
+  "counts": {
+    "PASSED": 28,
+    "FAILED": 0,
+    "BLOCKED": 0,
+    "SKIPPED": 0
+  },
+  "executed": 28,
+  "complete": true
+}

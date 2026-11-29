@@ -1,0 +1,1933 @@
+{
+  "version": 1,
+  "parents": {
+    "USER_004": [
+      {
+        "suffix": "STUDENT",
+        "title": "Lọc tài khoản vai trò Student",
+        "params": {
+          "role": "Student"
+        },
+        "expected": "Danh sách có dữ liệu và mọi dòng đều thuộc vai trò Student."
+      },
+      {
+        "suffix": "TEACHER",
+        "title": "Lọc tài khoản vai trò Teacher",
+        "params": {
+          "role": "Teacher"
+        },
+        "expected": "Danh sách có dữ liệu và mọi dòng đều thuộc vai trò Teacher."
+      },
+      {
+        "suffix": "ADMIN",
+        "title": "Lọc tài khoản vai trò Admin",
+        "params": {
+          "role": "Admin"
+        },
+        "expected": "Danh sách có dữ liệu và mọi dòng đều thuộc vai trò Admin."
+      }
+    ],
+    "USER_007": [
+      {
+        "suffix": "NAME",
+        "title": "Thiếu họ tên",
+        "params": {
+          "field": "name"
+        },
+        "expected": "Trường name bị đánh dấu thiếu dữ liệu và có thông báo bắt buộc."
+      },
+      {
+        "suffix": "EMAIL",
+        "title": "Thiếu email",
+        "params": {
+          "field": "email"
+        },
+        "expected": "Trường email bị đánh dấu thiếu dữ liệu và có thông báo bắt buộc."
+      },
+      {
+        "suffix": "ROLE",
+        "title": "Vai trò mặc định hợp lệ",
+        "params": {
+          "field": "role"
+        },
+        "expected": "Vai trò mặc định hợp lệ, không có lựa chọn rỗng."
+      }
+    ],
+    "USER_010": [
+      {
+        "suffix": "CREATE",
+        "title": "Hủy thao tác create",
+        "params": {
+          "action": "create"
+        },
+        "expected": "Hủy create không tạo tài khoản hoặc thay đổi dữ liệu tài khoản cũ; đối chiếu API."
+      },
+      {
+        "suffix": "EDIT",
+        "title": "Hủy thao tác edit",
+        "params": {
+          "action": "edit"
+        },
+        "expected": "Hủy edit không tạo tài khoản hoặc thay đổi dữ liệu tài khoản cũ; đối chiếu API."
+      }
+    ],
+    "USER_013": [
+      {
+        "suffix": "PAGE",
+        "title": "Phân trang: page",
+        "params": {
+          "mode": "page"
+        },
+        "expected": "Chuyển trang có danh sách khác, email không trùng giữa hai trang."
+      },
+      {
+        "suffix": "SIZE",
+        "title": "Phân trang: size",
+        "params": {
+          "mode": "size"
+        },
+        "expected": "Đổi kích thước trang sang 20: hiển thị đúng 20 email không trùng."
+      }
+    ],
+    "TCHR_003": [
+      {
+        "suffix": "NAME",
+        "title": "Tạo giáo viên: name",
+        "params": {
+          "missing": "name"
+        },
+        "expected": "Thiếu name: hiển thị lỗi trường bắt buộc và không tạo giáo viên."
+      },
+      {
+        "suffix": "EMAIL",
+        "title": "Tạo giáo viên: email",
+        "params": {
+          "missing": "email"
+        },
+        "expected": "Thiếu email: hiển thị lỗi trường bắt buộc và không tạo giáo viên."
+      },
+      {
+        "suffix": "DUPLICATE",
+        "title": "Tạo giáo viên: duplicate",
+        "params": {
+          "missing": "duplicate"
+        },
+        "expected": "Email đã tồn tại bị từ chối và báo trùng."
+      }
+    ],
+    "TCHR_004": [
+      {
+        "suffix": "LOCK",
+        "title": "Giáo viên: lock",
+        "params": {
+          "action": "lock"
+        },
+        "expected": "Trạng thái LOCKED, đăng nhập bị từ chối."
+      },
+      {
+        "suffix": "UNLOCK",
+        "title": "Giáo viên: unlock",
+        "params": {
+          "action": "unlock"
+        },
+        "expected": "Trạng thái ACTIVE, đăng nhập lại thành công đúng tài khoản."
+      }
+    ],
+    "PROF_001": [
+      {
+        "suffix": "NAME",
+        "title": "Đọc đúng thông tin hồ sơ: name",
+        "params": {
+          "field": "name"
+        },
+        "expected": "Giá trị trường name trên giao diện khớp API của đúng chủ hồ sơ."
+      },
+      {
+        "suffix": "EMAIL",
+        "title": "Đọc đúng thông tin hồ sơ: email",
+        "params": {
+          "field": "email"
+        },
+        "expected": "Giá trị trường email trên giao diện khớp API của đúng chủ hồ sơ."
+      },
+      {
+        "suffix": "PHONE",
+        "title": "Đọc đúng thông tin hồ sơ: phone",
+        "params": {
+          "field": "phone"
+        },
+        "expected": "Giá trị trường phone trên giao diện khớp API của đúng chủ hồ sơ."
+      }
+    ],
+    "LOGIN_020": [
+      {
+        "suffix": "EMAIL",
+        "title": "Nhãn và thuộc tính bắt buộc: email",
+        "params": {
+          "field": "email"
+        },
+        "expected": "Nhãn email hiển thị, liên kết đúng input bằng for/id; input có required."
+      },
+      {
+        "suffix": "PASSWORD",
+        "title": "Nhãn và thuộc tính bắt buộc: password",
+        "params": {
+          "field": "password"
+        },
+        "expected": "Nhãn password hiển thị, liên kết đúng input bằng for/id; input có required."
+      }
+    ],
+    "LOGIN_021": [
+      {
+        "suffix": "ADMIN",
+        "title": "Chưa đăng nhập truy cập dashboard admin",
+        "params": {
+          "role": "admin"
+        },
+        "expected": "Chưa đăng nhập phải chuyển về /login khi mở dashboard admin."
+      },
+      {
+        "suffix": "TEACHER",
+        "title": "Chưa đăng nhập truy cập dashboard teacher",
+        "params": {
+          "role": "teacher"
+        },
+        "expected": "Chưa đăng nhập phải chuyển về /login khi mở dashboard teacher."
+      },
+      {
+        "suffix": "STUDENT",
+        "title": "Chưa đăng nhập truy cập dashboard student",
+        "params": {
+          "role": "student"
+        },
+        "expected": "Chưa đăng nhập phải chuyển về /login khi mở dashboard student."
+      }
+    ],
+    "RBAC_006": [
+      {
+        "suffix": "MISSING",
+        "title": "API từ chối token missing",
+        "params": {
+          "mode": "missing"
+        },
+        "expected": "API /users/me trả 401 hoặc 403, không lộ dữ liệu hồ sơ khi token missing."
+      },
+      {
+        "suffix": "INVALID",
+        "title": "API từ chối token invalid",
+        "params": {
+          "mode": "invalid"
+        },
+        "expected": "API /users/me trả 401 hoặc 403, không lộ dữ liệu hồ sơ khi token invalid."
+      }
+    ],
+    "ASG_001": [
+      {
+        "suffix": "WRITING",
+        "title": "Lọc bài theo kỹ năng Writing",
+        "params": {
+          "skill": "Writing"
+        },
+        "expected": "Danh sách có bài tập và mọi thẻ đều thuộc kỹ năng Writing."
+      },
+      {
+        "suffix": "SPEAKING",
+        "title": "Lọc bài theo kỹ năng Speaking",
+        "params": {
+          "skill": "Speaking"
+        },
+        "expected": "Danh sách có bài tập và mọi thẻ đều thuộc kỹ năng Speaking."
+      },
+      {
+        "suffix": "READING",
+        "title": "Lọc bài theo kỹ năng Reading",
+        "params": {
+          "skill": "Reading"
+        },
+        "expected": "Danh sách có bài tập và mọi thẻ đều thuộc kỹ năng Reading."
+      },
+      {
+        "suffix": "LISTENING",
+        "title": "Lọc bài theo kỹ năng Listening",
+        "params": {
+          "skill": "Listening"
+        },
+        "expected": "Danh sách có bài tập và mọi thẻ đều thuộc kỹ năng Listening."
+      }
+    ],
+    "ASG_003": [
+      {
+        "suffix": "CANCEL",
+        "title": "Xóa bài có bài nộp: cancel",
+        "params": {
+          "action": "cancel"
+        },
+        "expected": "Có cảnh báo dữ liệu bài nộp; Hủy giữ nguyên bài."
+      },
+      {
+        "suffix": "CONFIRM",
+        "title": "Xóa bài có bài nộp: confirm",
+        "params": {
+          "action": "confirm"
+        },
+        "expected": "Xác nhận xóa mềm thành công; bài không còn trong danh sách lớp. Không bắt buộc GET chi tiết phải 404; kiểm bảo lưu kết quả riêng trong ASG_027_DELETE_HISTORY."
+      }
+    ],
+    "MEM_003": [
+      {
+        "suffix": "CANCEL",
+        "title": "Xóa thành viên: cancel",
+        "params": {
+          "action": "cancel"
+        },
+        "expected": "Hủy giữ nguyên thành viên của lớp riêng."
+      },
+      {
+        "suffix": "CONFIRM",
+        "title": "Xóa thành viên: confirm",
+        "params": {
+          "action": "confirm"
+        },
+        "expected": "Xác nhận xóa: roster lớp riêng không còn thành viên đó."
+      }
+    ],
+    "CLS_007": [
+      {
+        "suffix": "CLOSE",
+        "title": "Trạng thái lớp: close",
+        "params": {
+          "action": "close"
+        },
+        "expected": "Sau thao tác UI, đọc lại API có trạng thái COMPLETED."
+      },
+      {
+        "suffix": "REOPEN",
+        "title": "Trạng thái lớp: reopen",
+        "params": {
+          "action": "reopen"
+        },
+        "expected": "Sau thao tác UI, đọc lại API có trạng thái ACTIVE."
+      }
+    ],
+    "GRD_013": [
+      {
+        "suffix": "SCORE_0",
+        "title": "Chấm Đọc: 0/10",
+        "params": {
+          "correctCount": 0
+        },
+        "expected": "Hai câu bằng điểm: 0 đáp án đúng phải cho 0/10; đọc lại điểm đã lưu."
+      },
+      {
+        "suffix": "SCORE_5",
+        "title": "Chấm Đọc: 5/10",
+        "params": {
+          "correctCount": 1
+        },
+        "expected": "Hai câu bằng điểm: 1 đáp án đúng phải cho 5/10; đọc lại điểm đã lưu."
+      },
+      {
+        "suffix": "SCORE_10",
+        "title": "Chấm Đọc: 10/10",
+        "params": {
+          "correctCount": 2
+        },
+        "expected": "Hai câu bằng điểm: 2 đáp án đúng phải cho 10/10; đọc lại điểm đã lưu."
+      }
+    ],
+    "PROF_004": [
+      {
+        "suffix": "BELOW",
+        "title": "Họ tên 49 ký tự theo max đã chốt 50",
+        "params": {
+          "offset": -1
+        },
+        "expected": "Tên 49 ký tự lưu đúng, API và F5 khớp."
+      },
+      {
+        "suffix": "AT",
+        "title": "Họ tên 50 ký tự theo max đã chốt 50",
+        "params": {
+          "offset": 0
+        },
+        "expected": "Tên 50 ký tự lưu đúng, API và F5 khớp."
+      },
+      {
+        "suffix": "ABOVE",
+        "title": "Họ tên 51 ký tự theo max đã chốt 50",
+        "params": {
+          "offset": 1
+        },
+        "expected": "Không lưu tên vượt 50; nếu trình duyệt giới hạn nhập, chỉ lưu đúng tiền tố 50 ký tự; nếu nhập đủ 51, báo lỗi và giữ dữ liệu cũ."
+      }
+    ],
+    "ASG_008": [
+      {
+        "suffix": "BELOW",
+        "title": "Biên ASG_008: max-1",
+        "params": {
+          "offset": -1
+        },
+        "expected": "Nhận WAV hợp lệ và tải được metadata audio; giới hạn 50.000.000 byte."
+      },
+      {
+        "suffix": "AT",
+        "title": "Biên ASG_008: max+0",
+        "params": {
+          "offset": 0
+        },
+        "expected": "Nhận WAV hợp lệ và tải được metadata audio; giới hạn 50.000.000 byte."
+      },
+      {
+        "suffix": "ABOVE",
+        "title": "Biên ASG_008: max+1",
+        "params": {
+          "offset": 1
+        },
+        "expected": "Từ chối; không yêu cầu URL upload."
+      }
+    ],
+    "MEM_004": [
+      {
+        "suffix": "BELOW",
+        "title": "Sĩ số 149 theo max đã chốt 150",
+        "params": {
+          "offset": -1
+        },
+        "expected": "Sĩ số tối đa 150. Thêm thành149/150 thành công; thành151 bị từ chối và roster giữ150."
+      },
+      {
+        "suffix": "AT",
+        "title": "Sĩ số 150 theo max đã chốt 150",
+        "params": {
+          "offset": 0
+        },
+        "expected": "Sĩ số tối đa 150. Thêm thành149/150 thành công; thành151 bị từ chối và roster giữ150."
+      },
+      {
+        "suffix": "ABOVE",
+        "title": "Sĩ số 151 theo max đã chốt 150",
+        "params": {
+          "offset": 1
+        },
+        "expected": "Sĩ số tối đa 150. Thêm thành149/150 thành công; thành151 bị từ chối và roster giữ150."
+      }
+    ],
+    "ASG_015": [
+      {
+        "suffix": "MAXIMUMSCORE_NEG_1",
+        "title": "Điểm maximumScore = -1",
+        "params": {
+          "field": "maximumScore",
+          "value": -1
+        },
+        "expected": "maxScore >=0.01; question.score >=0. Giá trị ngoài miền bị từ chối 400; giá trị hợp lệ lưu và đọc lại đúng."
+      },
+      {
+        "suffix": "MAXIMUMSCORE_0",
+        "title": "Điểm maximumScore = 0",
+        "params": {
+          "field": "maximumScore",
+          "value": 0
+        },
+        "expected": "maxScore >=0.01; question.score >=0. Giá trị ngoài miền bị từ chối 400; giá trị hợp lệ lưu và đọc lại đúng."
+      },
+      {
+        "suffix": "MAXIMUMSCORE_0_5",
+        "title": "Điểm maximumScore = 0.5",
+        "params": {
+          "field": "maximumScore",
+          "value": 0.5
+        },
+        "expected": "maxScore >=0.01; question.score >=0. Giá trị ngoài miền bị từ chối 400; giá trị hợp lệ lưu và đọc lại đúng."
+      },
+      {
+        "suffix": "MAXIMUMSCORE_1000",
+        "title": "Điểm maximumScore = 1000",
+        "params": {
+          "field": "maximumScore",
+          "value": 1000
+        },
+        "expected": "Không gây lỗi máy chủ HTTP 500 (#407): nếu vượt thang điểm cho phép thì trả HTTP 400 validation rõ ràng; nếu chấp nhận trong miền số thì lưu và đọc lại đúng giá trị."
+      },
+      {
+        "suffix": "QUESTIONSCORE_NEG_1",
+        "title": "Điểm questionScore = -1",
+        "params": {
+          "field": "questionScore",
+          "value": -1
+        },
+        "expected": "maxScore >=0.01; question.score >=0. Giá trị ngoài miền bị từ chối 400; giá trị hợp lệ lưu và đọc lại đúng."
+      },
+      {
+        "suffix": "QUESTIONSCORE_0",
+        "title": "Điểm questionScore = 0",
+        "params": {
+          "field": "questionScore",
+          "value": 0
+        },
+        "expected": "maxScore >=0.01; question.score >=0. Giá trị ngoài miền bị từ chối 400; giá trị hợp lệ lưu và đọc lại đúng."
+      },
+      {
+        "suffix": "QUESTIONSCORE_0_5",
+        "title": "Điểm questionScore = 0.5",
+        "params": {
+          "field": "questionScore",
+          "value": 0.5
+        },
+        "expected": "maxScore >=0.01; question.score >=0. Giá trị ngoài miền bị từ chối 400; giá trị hợp lệ lưu và đọc lại đúng."
+      },
+      {
+        "suffix": "QUESTIONSCORE_1000",
+        "title": "Điểm questionScore = 1000",
+        "params": {
+          "field": "questionScore",
+          "value": 1000
+        },
+        "expected": "Không gây lỗi máy chủ HTTP 500 (#407): nếu vượt thang điểm cho phép thì trả HTTP 400 validation rõ ràng; nếu chấp nhận trong miền số thì lưu và đọc lại đúng giá trị."
+      }
+    ],
+    "NFR_001": [
+      {
+        "suffix": "LOGIN",
+        "title": "Nhãn form login",
+        "params": {
+          "form": "login",
+          "skipInitialLogin": true
+        },
+        "expected": "Trường trên form login có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc."
+      },
+      {
+        "suffix": "CLASS_STEP1",
+        "title": "Nhãn form class-step1",
+        "params": {
+          "form": "class-step1"
+        },
+        "expected": "Trường trên form class-step1 có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc."
+      },
+      {
+        "suffix": "CLASS_STEP2",
+        "title": "Nhãn form class-step2",
+        "params": {
+          "form": "class-step2"
+        },
+        "expected": "Trường trên form class-step2 có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc."
+      },
+      {
+        "suffix": "CLASS",
+        "title": "Nhãn form class",
+        "params": {
+          "form": "class"
+        },
+        "expected": "Trường trên form class có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc."
+      },
+      {
+        "suffix": "ASSIGNMENT",
+        "title": "Nhãn form assignment",
+        "params": {
+          "form": "assignment"
+        },
+        "expected": "Trường trên form assignment có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc."
+      },
+      {
+        "suffix": "GRADING",
+        "title": "Nhãn form grading",
+        "params": {
+          "form": "grading"
+        },
+        "expected": "Trường trên form grading có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc."
+      }
+    ],
+    "NFR_002": [
+      {
+        "suffix": "LOGIN",
+        "title": "Loading và chống lặp: login",
+        "params": {
+          "action": "login",
+          "skipInitialLogin": true
+        },
+        "expected": "Thao tác login thành công với dữ liệu đúng và có trạng thái loading/disabled thực tế; nhánh đăng nhập kiểm tra chống gửi lặp."
+      },
+      {
+        "suffix": "CREATE",
+        "title": "Loading và chống lặp: create",
+        "params": {
+          "action": "create"
+        },
+        "expected": "Thao tác create thành công với dữ liệu đúng và có trạng thái loading/disabled thực tế; nhánh đăng nhập kiểm tra chống gửi lặp."
+      },
+      {
+        "suffix": "SUBMIT",
+        "title": "Loading và chống lặp: submit",
+        "params": {
+          "action": "submit"
+        },
+        "expected": "Thao tác submit thành công với dữ liệu đúng và có trạng thái loading/disabled thực tế; nhánh đăng nhập kiểm tra chống gửi lặp."
+      },
+      {
+        "suffix": "GRADING",
+        "title": "Loading và chống lặp: grading",
+        "params": {
+          "action": "grading"
+        },
+        "expected": "Thao tác grading thành công với dữ liệu đúng và có trạng thái loading/disabled thực tế; nhánh đăng nhập kiểm tra chống gửi lặp."
+      },
+      {
+        "suffix": "LOGIN_FAIL",
+        "title": "Phản hồi lỗi khi thất bại: login",
+        "params": {
+          "action": "login-fail",
+          "skipInitialLogin": true
+        },
+        "expected": "Đăng nhập sai mật khẩu hiển thị thông báo lỗi rõ ràng, giữ nguyên trang /login và không báo thành công giả.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "CREATE_FAIL",
+        "title": "Phản hồi lỗi khi thất bại: create",
+        "params": {
+          "action": "create-fail"
+        },
+        "expected": "Tạo bài tập thiếu tiêu đề hiển thị phản hồi lỗi/bắt buộc và không hiển thị trạng thái tạo thành công.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "SUBMIT_FAIL",
+        "title": "Phản hồi lỗi khi thất bại: submit",
+        "params": {
+          "action": "submit-fail"
+        },
+        "expected": "Nộp bài Viết không đủ số từ tối thiểu hiển thị thông báo từ chối rõ ràng và không ghi nhận submittedAt.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "GRADING_FAIL",
+        "title": "Phản hồi lỗi khi thất bại: grading",
+        "params": {
+          "action": "grading-fail"
+        },
+        "expected": "Lưu điểm vượt thang tối đa hiển thị phản hồi lỗi và không lưu điểm không hợp lệ.",
+        "qaseSyncStatus": "UNMAPPED"
+      }
+    ],
+    "NFR_003": [
+      {
+        "suffix": "BACK_CLASS",
+        "title": "Nút quay lại class",
+        "params": {
+          "screen": "class",
+          "kind": "back"
+        },
+        "expected": "Nút quay lại class; kết quả đúng yêu cầu của ca gốc và nguồn đặc tả được giữ kèm."
+      },
+      {
+        "suffix": "BACK_GRADING",
+        "title": "Nút quay lại grading",
+        "params": {
+          "screen": "grading",
+          "kind": "back"
+        },
+        "expected": "Nút quay lại grading; kết quả đúng yêu cầu của ca gốc và nguồn đặc tả được giữ kèm."
+      },
+      {
+        "suffix": "BACK_RESULT",
+        "title": "Nút quay lại result",
+        "params": {
+          "screen": "result",
+          "kind": "back"
+        },
+        "expected": "Nút quay lại result; kết quả đúng yêu cầu của ca gốc và nguồn đặc tả được giữ kèm."
+      },
+      {
+        "suffix": "MENU_ADMIN_DASHBOARD",
+        "title": "Menu admin: dashboard",
+        "params": {
+          "kind": "menu",
+          "role": "admin",
+          "route": "/admin/dashboard",
+          "loginRole": "admin"
+        },
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+      },
+      {
+        "suffix": "MENU_ADMIN_ACCOUNTS",
+        "title": "Menu admin: accounts",
+        "params": {
+          "kind": "menu",
+          "role": "admin",
+          "route": "/admin/accounts",
+          "loginRole": "admin"
+        },
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+      },
+      {
+        "suffix": "MENU_ADMIN_CLASSES",
+        "title": "Menu admin: classes",
+        "params": {
+          "kind": "menu",
+          "role": "admin",
+          "route": "/admin/classes",
+          "loginRole": "admin"
+        },
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+      },
+      {
+        "suffix": "MENU_ADMIN_TEACHERS",
+        "title": "Menu admin: teachers",
+        "params": {
+          "kind": "menu",
+          "role": "admin",
+          "route": "/admin/teachers",
+          "loginRole": "admin"
+        },
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+      },
+      {
+        "suffix": "MENU_ADMIN_STUDENTS",
+        "title": "Menu admin: students",
+        "params": {
+          "kind": "menu",
+          "role": "admin",
+          "route": "/admin/students",
+          "loginRole": "admin"
+        },
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+      },
+      {
+        "suffix": "MENU_ADMIN_REPORTS",
+        "title": "Menu admin: reports",
+        "params": {
+          "kind": "menu",
+          "role": "admin",
+          "route": "/admin/reports",
+          "loginRole": "admin"
+        },
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+      },
+      {
+        "suffix": "MENU_ADMIN_AUDIT_GRADINGS",
+        "title": "Menu admin: audit/gradings",
+        "params": {
+          "kind": "menu",
+          "role": "admin",
+          "route": "/admin/audit/gradings",
+          "loginRole": "admin"
+        },
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+      },
+      {
+        "suffix": "MENU_ADMIN_COVERAGE",
+        "title": "Kiểm kê phạm vi menu admin",
+        "params": {
+          "kind": "inventory",
+          "role": "admin",
+          "routes": [
+            "/admin/dashboard",
+            "/admin/accounts",
+            "/admin/classes",
+            "/admin/teachers",
+            "/admin/students",
+            "/admin/reports",
+            "/admin/audit/gradings",
+            "/admin/settings"
+          ],
+          "loginRole": "admin"
+        },
+        "expected": "Các liên kết menu thực tế đều có ca độc lập; menu mới chưa được khai báo phải ghi BLOCKED để rà bổ sung."
+      },
+      {
+        "suffix": "MENU_TEACHER_DASHBOARD",
+        "title": "Menu teacher: dashboard",
+        "params": {
+          "kind": "menu",
+          "role": "teacher",
+          "route": "/teacher/dashboard",
+          "loginRole": "teacher"
+        },
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+      },
+      {
+        "suffix": "MENU_TEACHER_CLASSES",
+        "title": "Menu teacher: classes",
+        "params": {
+          "kind": "menu",
+          "role": "teacher",
+          "route": "/teacher/classes",
+          "loginRole": "teacher"
+        },
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+      },
+      {
+        "suffix": "MENU_TEACHER_ASSIGNMENTS",
+        "title": "Menu teacher: assignments",
+        "params": {
+          "kind": "menu",
+          "role": "teacher",
+          "route": "/teacher/assignments",
+          "loginRole": "teacher"
+        },
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+      },
+      {
+        "suffix": "MENU_TEACHER_PROGRESS",
+        "title": "Menu teacher: progress",
+        "params": {
+          "kind": "menu",
+          "role": "teacher",
+          "route": "/teacher/progress",
+          "loginRole": "teacher"
+        },
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+      },
+      {
+        "suffix": "MENU_TEACHER_COVERAGE",
+        "title": "Kiểm kê phạm vi menu teacher",
+        "params": {
+          "kind": "inventory",
+          "role": "teacher",
+          "routes": [
+            "/teacher/dashboard",
+            "/teacher/classes",
+            "/teacher/assignments",
+            "/teacher/progress"
+          ],
+          "loginRole": "teacher"
+        },
+        "expected": "Các liên kết menu thực tế đều có ca độc lập; menu mới chưa được khai báo phải ghi BLOCKED để rà bổ sung."
+      },
+      {
+        "suffix": "MENU_STUDENT_DASHBOARD",
+        "title": "Menu student: dashboard",
+        "params": {
+          "kind": "menu",
+          "role": "student",
+          "route": "/student/dashboard",
+          "loginRole": "student"
+        },
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+      },
+      {
+        "suffix": "MENU_STUDENT_CLASSES",
+        "title": "Menu student: classes",
+        "params": {
+          "kind": "menu",
+          "role": "student",
+          "route": "/student/classes",
+          "loginRole": "student"
+        },
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+      },
+      {
+        "suffix": "MENU_STUDENT_ASSIGNMENTS",
+        "title": "Menu student: assignments",
+        "params": {
+          "kind": "menu",
+          "role": "student",
+          "route": "/student/assignments",
+          "loginRole": "student"
+        },
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+      },
+      {
+        "suffix": "MENU_STUDENT_GRADES",
+        "title": "Menu student: grades",
+        "params": {
+          "kind": "menu",
+          "role": "student",
+          "route": "/student/grades",
+          "loginRole": "student"
+        },
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+      },
+      {
+        "suffix": "MENU_STUDENT_FEEDBACK",
+        "title": "Menu student: feedback",
+        "params": {
+          "kind": "menu",
+          "role": "student",
+          "route": "/student/feedback",
+          "loginRole": "student"
+        },
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+      },
+      {
+        "suffix": "MENU_STUDENT_COVERAGE",
+        "title": "Kiểm kê phạm vi menu student",
+        "params": {
+          "kind": "inventory",
+          "role": "student",
+          "routes": [
+            "/student/dashboard",
+            "/student/classes",
+            "/student/assignments",
+            "/student/grades",
+            "/student/feedback",
+            "/student/analytics"
+          ],
+          "loginRole": "student"
+        },
+        "expected": "Các liên kết menu thực tế đều có ca độc lập; menu mới chưa được khai báo phải ghi BLOCKED để rà bổ sung."
+      },
+      {
+        "suffix": "MENU_ADMIN_SETTINGS",
+        "title": "Menu /admin/settings",
+        "params": {
+          "kind": "menu",
+          "role": "admin",
+          "route": "/admin/settings",
+          "loginRole": "admin"
+        },
+        "expected": "Menu có nhãn, mở đúng URL và không báo404.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "MENU_STUDENT_ANALYTICS",
+        "title": "Menu /student/analytics",
+        "params": {
+          "kind": "menu",
+          "role": "student",
+          "route": "/student/analytics",
+          "loginRole": "student"
+        },
+        "expected": "Menu có nhãn, mở đúng URL và không báo404.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "BACK_STUDENT_OVERVIEW",
+        "title": "Nút quay lại từ chi tiết tổng quan bài tập học viên",
+        "params": {
+          "screen": "student-overview",
+          "kind": "back"
+        },
+        "expected": "Từ màn tổng quan bài tập của học viên, nhấn nút quay lại đưa về danh sách bài tập mà không cần nhập URL.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "BACK_WRITING",
+        "title": "Điều hướng quay lại từ không gian làm bài Writing",
+        "params": {
+          "screen": "writing",
+          "kind": "back"
+        },
+        "expected": "Từ màn làm bài Writing, học viên điều hướng quay lại danh sách bài tập qua liên kết giao diện.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "BACK_SPEAKING",
+        "title": "Điều hướng quay lại từ không gian làm bài Speaking",
+        "params": {
+          "screen": "speaking",
+          "kind": "back"
+        },
+        "expected": "Từ màn làm bài Speaking, học viên nhấn nút quay lại về danh sách bài tập mà không cần nhập URL.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "BACK_READING",
+        "title": "Điều hướng quay lại từ không gian làm bài Reading",
+        "params": {
+          "screen": "reading",
+          "kind": "back"
+        },
+        "expected": "Từ màn làm bài Reading, học viên nhấn nút quay lại về tổng quan/danh sách bài tập mà không cần nhập URL.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "BACK_LISTENING",
+        "title": "Điều hướng quay lại từ không gian làm bài Listening",
+        "params": {
+          "screen": "listening",
+          "kind": "back"
+        },
+        "expected": "Từ màn làm bài Listening, học viên nhấn nút quay lại về tổng quan/danh sách bài tập mà không cần nhập URL.",
+        "qaseSyncStatus": "UNMAPPED"
+      }
+    ],
+    "NFR_004": [
+      {
+        "suffix": "DRAFT",
+        "title": "Nhãn cùng hành động draft",
+        "params": {
+          "intent": "draft"
+        },
+        "expected": "Hai màn hình cùng hành động draft có nhãn tương đương sau chuẩn hóa từ chỉ đối tượng."
+      },
+      {
+        "suffix": "CANCEL",
+        "title": "Nhãn cùng hành động cancel",
+        "params": {
+          "intent": "cancel"
+        },
+        "expected": "Hai màn hình cùng hành động cancel có nhãn tương đương sau chuẩn hóa từ chỉ đối tượng."
+      }
+    ],
+    "NFR_005": [
+      {
+        "suffix": "EDIT",
+        "title": "Biểu tượng hành động edit",
+        "params": {
+          "action": "edit"
+        },
+        "expected": "Cùng hành động ở các lần xuất hiện có cùng biểu tượng. Màn không cung cấp hành động được ghi không áp dụng; cần ít nhất2 mẫu so sánh."
+      },
+      {
+        "suffix": "DELETE",
+        "title": "Biểu tượng hành động delete",
+        "params": {
+          "action": "delete"
+        },
+        "expected": "Cùng hành động ở các lần xuất hiện có cùng biểu tượng. Màn không cung cấp hành động được ghi không áp dụng; cần ít nhất2 mẫu so sánh."
+      },
+      {
+        "suffix": "LOCK",
+        "title": "Biểu tượng hành động lock",
+        "params": {
+          "action": "lock"
+        },
+        "expected": "Cùng hành động ở các lần xuất hiện có cùng biểu tượng. Màn không cung cấp hành động được ghi không áp dụng; cần ít nhất2 mẫu so sánh."
+      }
+    ],
+    "NFR_007": [
+      {
+        "suffix": "ACCOUNTS_ACTIVE",
+        "title": "Badge accounts ACTIVE",
+        "params": {
+          "role": "admin",
+          "route": "accounts",
+          "status": "ACTIVE",
+          "loginRole": "admin"
+        },
+        "expected": "Badge trạng thái đã chọn vẫn có chữ mô tả khi chuyển thang xám."
+      },
+      {
+        "suffix": "ACCOUNTS_LOCKED",
+        "title": "Badge accounts LOCKED",
+        "params": {
+          "role": "admin",
+          "route": "accounts",
+          "status": "LOCKED",
+          "loginRole": "admin"
+        },
+        "expected": "Badge trạng thái đã chọn vẫn có chữ mô tả khi chuyển thang xám."
+      },
+      {
+        "suffix": "ASSIGNMENTS_DRAFT",
+        "title": "Badge assignments DRAFT",
+        "params": {
+          "role": "teacher",
+          "route": "assignments",
+          "status": "DRAFT",
+          "loginRole": "teacher"
+        },
+        "expected": "Badge trạng thái đã chọn vẫn có chữ mô tả khi chuyển thang xám."
+      },
+      {
+        "suffix": "ASSIGNMENTS_PUBLISHED",
+        "title": "Badge assignments PUBLISHED",
+        "params": {
+          "role": "teacher",
+          "route": "assignments",
+          "status": "PUBLISHED",
+          "loginRole": "teacher"
+        },
+        "expected": "Badge trạng thái đã chọn vẫn có chữ mô tả khi chuyển thang xám."
+      },
+      {
+        "suffix": "ASSIGNMENTS_CLOSED",
+        "title": "Badge assignments CLOSED",
+        "params": {
+          "role": "teacher",
+          "route": "assignments",
+          "status": "CLOSED",
+          "loginRole": "teacher"
+        },
+        "expected": "Badge trạng thái đã chọn vẫn có chữ mô tả khi chuyển thang xám."
+      }
+    ],
+    "NFR_008": [
+      {
+        "suffix": "CHROME_1920_LOGIN",
+        "title": "Bố cục chrome 1920x1080: login",
+        "params": {
+          "browser": "chrome",
+          "width": 1920,
+          "height": 1080,
+          "form": "login",
+          "skipInitialLogin": true
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form login."
+      },
+      {
+        "suffix": "CHROME_1920_CLASS_STEP1",
+        "title": "Bố cục chrome 1920x1080: class-step1",
+        "params": {
+          "browser": "chrome",
+          "width": 1920,
+          "height": 1080,
+          "form": "class-step1"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step1."
+      },
+      {
+        "suffix": "CHROME_1920_CLASS_STEP2",
+        "title": "Bố cục chrome 1920x1080: class-step2",
+        "params": {
+          "browser": "chrome",
+          "width": 1920,
+          "height": 1080,
+          "form": "class-step2"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step2."
+      },
+      {
+        "suffix": "CHROME_1920_CLASS",
+        "title": "Bố cục chrome 1920x1080: class",
+        "params": {
+          "browser": "chrome",
+          "width": 1920,
+          "height": 1080,
+          "form": "class"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class."
+      },
+      {
+        "suffix": "CHROME_1920_ASSIGNMENT",
+        "title": "Bố cục chrome 1920x1080: assignment",
+        "params": {
+          "browser": "chrome",
+          "width": 1920,
+          "height": 1080,
+          "form": "assignment"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form assignment."
+      },
+      {
+        "suffix": "CHROME_1920_GRADING",
+        "title": "Bố cục chrome 1920x1080: grading",
+        "params": {
+          "browser": "chrome",
+          "width": 1920,
+          "height": 1080,
+          "form": "grading"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form grading."
+      },
+      {
+        "suffix": "CHROME_1366_LOGIN",
+        "title": "Bố cục chrome 1366x768: login",
+        "params": {
+          "browser": "chrome",
+          "width": 1366,
+          "height": 768,
+          "form": "login",
+          "skipInitialLogin": true
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form login."
+      },
+      {
+        "suffix": "CHROME_1366_CLASS_STEP1",
+        "title": "Bố cục chrome 1366x768: class-step1",
+        "params": {
+          "browser": "chrome",
+          "width": 1366,
+          "height": 768,
+          "form": "class-step1"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step1."
+      },
+      {
+        "suffix": "CHROME_1366_CLASS_STEP2",
+        "title": "Bố cục chrome 1366x768: class-step2",
+        "params": {
+          "browser": "chrome",
+          "width": 1366,
+          "height": 768,
+          "form": "class-step2"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step2."
+      },
+      {
+        "suffix": "CHROME_1366_CLASS",
+        "title": "Bố cục chrome 1366x768: class",
+        "params": {
+          "browser": "chrome",
+          "width": 1366,
+          "height": 768,
+          "form": "class"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class."
+      },
+      {
+        "suffix": "CHROME_1366_ASSIGNMENT",
+        "title": "Bố cục chrome 1366x768: assignment",
+        "params": {
+          "browser": "chrome",
+          "width": 1366,
+          "height": 768,
+          "form": "assignment"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form assignment."
+      },
+      {
+        "suffix": "CHROME_1366_GRADING",
+        "title": "Bố cục chrome 1366x768: grading",
+        "params": {
+          "browser": "chrome",
+          "width": 1366,
+          "height": 768,
+          "form": "grading"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form grading."
+      },
+      {
+        "suffix": "EDGE_1920_LOGIN",
+        "title": "Bố cục edge 1920x1080: login",
+        "params": {
+          "browser": "edge",
+          "width": 1920,
+          "height": 1080,
+          "form": "login",
+          "skipInitialLogin": true
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form login."
+      },
+      {
+        "suffix": "EDGE_1920_CLASS_STEP1",
+        "title": "Bố cục edge 1920x1080: class-step1",
+        "params": {
+          "browser": "edge",
+          "width": 1920,
+          "height": 1080,
+          "form": "class-step1"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step1."
+      },
+      {
+        "suffix": "EDGE_1920_CLASS_STEP2",
+        "title": "Bố cục edge 1920x1080: class-step2",
+        "params": {
+          "browser": "edge",
+          "width": 1920,
+          "height": 1080,
+          "form": "class-step2"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step2."
+      },
+      {
+        "suffix": "EDGE_1920_CLASS",
+        "title": "Bố cục edge 1920x1080: class",
+        "params": {
+          "browser": "edge",
+          "width": 1920,
+          "height": 1080,
+          "form": "class"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class."
+      },
+      {
+        "suffix": "EDGE_1920_ASSIGNMENT",
+        "title": "Bố cục edge 1920x1080: assignment",
+        "params": {
+          "browser": "edge",
+          "width": 1920,
+          "height": 1080,
+          "form": "assignment"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form assignment."
+      },
+      {
+        "suffix": "EDGE_1920_GRADING",
+        "title": "Bố cục edge 1920x1080: grading",
+        "params": {
+          "browser": "edge",
+          "width": 1920,
+          "height": 1080,
+          "form": "grading"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form grading."
+      },
+      {
+        "suffix": "EDGE_1366_LOGIN",
+        "title": "Bố cục edge 1366x768: login",
+        "params": {
+          "browser": "edge",
+          "width": 1366,
+          "height": 768,
+          "form": "login",
+          "skipInitialLogin": true
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form login."
+      },
+      {
+        "suffix": "EDGE_1366_CLASS_STEP1",
+        "title": "Bố cục edge 1366x768: class-step1",
+        "params": {
+          "browser": "edge",
+          "width": 1366,
+          "height": 768,
+          "form": "class-step1"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step1."
+      },
+      {
+        "suffix": "EDGE_1366_CLASS_STEP2",
+        "title": "Bố cục edge 1366x768: class-step2",
+        "params": {
+          "browser": "edge",
+          "width": 1366,
+          "height": 768,
+          "form": "class-step2"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step2."
+      },
+      {
+        "suffix": "EDGE_1366_CLASS",
+        "title": "Bố cục edge 1366x768: class",
+        "params": {
+          "browser": "edge",
+          "width": 1366,
+          "height": 768,
+          "form": "class"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class."
+      },
+      {
+        "suffix": "EDGE_1366_ASSIGNMENT",
+        "title": "Bố cục edge 1366x768: assignment",
+        "params": {
+          "browser": "edge",
+          "width": 1366,
+          "height": 768,
+          "form": "assignment"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form assignment."
+      },
+      {
+        "suffix": "EDGE_1366_GRADING",
+        "title": "Bố cục edge 1366x768: grading",
+        "params": {
+          "browser": "edge",
+          "width": 1366,
+          "height": 768,
+          "form": "grading"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form grading."
+      },
+      {
+        "suffix": "CHROME_1920_WRITING",
+        "title": "Bố cục chrome 1920x1080: writing",
+        "params": {
+          "browser": "chrome",
+          "width": 1920,
+          "height": 1080,
+          "form": "writing"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1920x1080: không có control chính bị che hoặc tràn khung trên màn writing; bảng rộng/nội dung dài cuộn được.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "CHROME_1920_SPEAKING",
+        "title": "Bố cục chrome 1920x1080: speaking",
+        "params": {
+          "browser": "chrome",
+          "width": 1920,
+          "height": 1080,
+          "form": "speaking"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1920x1080: không có control chính bị che hoặc tràn khung trên màn speaking; bảng rộng/nội dung dài cuộn được.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "CHROME_1920_READING",
+        "title": "Bố cục chrome 1920x1080: reading",
+        "params": {
+          "browser": "chrome",
+          "width": 1920,
+          "height": 1080,
+          "form": "reading"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1920x1080: không có control chính bị che hoặc tràn khung trên màn reading; bảng rộng/nội dung dài cuộn được.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "CHROME_1920_LISTENING",
+        "title": "Bố cục chrome 1920x1080: listening",
+        "params": {
+          "browser": "chrome",
+          "width": 1920,
+          "height": 1080,
+          "form": "listening"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1920x1080: không có control chính bị che hoặc tràn khung trên màn listening; bảng rộng/nội dung dài cuộn được.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "CHROME_1920_RESULT",
+        "title": "Bố cục chrome 1920x1080: result",
+        "params": {
+          "browser": "chrome",
+          "width": 1920,
+          "height": 1080,
+          "form": "result"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1920x1080: không có control chính bị che hoặc tràn khung trên màn result; bảng rộng/nội dung dài cuộn được.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "CHROME_1920_ACCOUNTS_TABLE",
+        "title": "Bố cục chrome 1920x1080: accounts-table",
+        "params": {
+          "browser": "chrome",
+          "width": 1920,
+          "height": 1080,
+          "form": "accounts-table"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1920x1080: không có control chính bị che hoặc tràn khung trên màn accounts-table; bảng rộng/nội dung dài cuộn được.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "CHROME_1366_WRITING",
+        "title": "Bố cục chrome 1366x768: writing",
+        "params": {
+          "browser": "chrome",
+          "width": 1366,
+          "height": 768,
+          "form": "writing"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1366x768: không có control chính bị che hoặc tràn khung trên màn writing; bảng rộng/nội dung dài cuộn được.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "CHROME_1366_SPEAKING",
+        "title": "Bố cục chrome 1366x768: speaking",
+        "params": {
+          "browser": "chrome",
+          "width": 1366,
+          "height": 768,
+          "form": "speaking"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1366x768: không có control chính bị che hoặc tràn khung trên màn speaking; bảng rộng/nội dung dài cuộn được.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "CHROME_1366_READING",
+        "title": "Bố cục chrome 1366x768: reading",
+        "params": {
+          "browser": "chrome",
+          "width": 1366,
+          "height": 768,
+          "form": "reading"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1366x768: không có control chính bị che hoặc tràn khung trên màn reading; bảng rộng/nội dung dài cuộn được.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "CHROME_1366_LISTENING",
+        "title": "Bố cục chrome 1366x768: listening",
+        "params": {
+          "browser": "chrome",
+          "width": 1366,
+          "height": 768,
+          "form": "listening"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1366x768: không có control chính bị che hoặc tràn khung trên màn listening; bảng rộng/nội dung dài cuộn được.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "CHROME_1366_RESULT",
+        "title": "Bố cục chrome 1366x768: result",
+        "params": {
+          "browser": "chrome",
+          "width": 1366,
+          "height": 768,
+          "form": "result"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1366x768: không có control chính bị che hoặc tràn khung trên màn result; bảng rộng/nội dung dài cuộn được.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "CHROME_1366_ACCOUNTS_TABLE",
+        "title": "Bố cục chrome 1366x768: accounts-table",
+        "params": {
+          "browser": "chrome",
+          "width": 1366,
+          "height": 768,
+          "form": "accounts-table"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1366x768: không có control chính bị che hoặc tràn khung trên màn accounts-table; bảng rộng/nội dung dài cuộn được.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "EDGE_1920_WRITING",
+        "title": "Bố cục edge 1920x1080: writing",
+        "params": {
+          "browser": "edge",
+          "width": 1920,
+          "height": 1080,
+          "form": "writing"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1920x1080: không có control chính bị che hoặc tràn khung trên màn writing; bảng rộng/nội dung dài cuộn được.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "EDGE_1920_SPEAKING",
+        "title": "Bố cục edge 1920x1080: speaking",
+        "params": {
+          "browser": "edge",
+          "width": 1920,
+          "height": 1080,
+          "form": "speaking"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1920x1080: không có control chính bị che hoặc tràn khung trên màn speaking; bảng rộng/nội dung dài cuộn được.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "EDGE_1920_READING",
+        "title": "Bố cục edge 1920x1080: reading",
+        "params": {
+          "browser": "edge",
+          "width": 1920,
+          "height": 1080,
+          "form": "reading"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1920x1080: không có control chính bị che hoặc tràn khung trên màn reading; bảng rộng/nội dung dài cuộn được.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "EDGE_1920_LISTENING",
+        "title": "Bố cục edge 1920x1080: listening",
+        "params": {
+          "browser": "edge",
+          "width": 1920,
+          "height": 1080,
+          "form": "listening"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1920x1080: không có control chính bị che hoặc tràn khung trên màn listening; bảng rộng/nội dung dài cuộn được.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "EDGE_1920_RESULT",
+        "title": "Bố cục edge 1920x1080: result",
+        "params": {
+          "browser": "edge",
+          "width": 1920,
+          "height": 1080,
+          "form": "result"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1920x1080: không có control chính bị che hoặc tràn khung trên màn result; bảng rộng/nội dung dài cuộn được.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "EDGE_1920_ACCOUNTS_TABLE",
+        "title": "Bố cục edge 1920x1080: accounts-table",
+        "params": {
+          "browser": "edge",
+          "width": 1920,
+          "height": 1080,
+          "form": "accounts-table"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1920x1080: không có control chính bị che hoặc tràn khung trên màn accounts-table; bảng rộng/nội dung dài cuộn được.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "EDGE_1366_WRITING",
+        "title": "Bố cục edge 1366x768: writing",
+        "params": {
+          "browser": "edge",
+          "width": 1366,
+          "height": 768,
+          "form": "writing"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1366x768: không có control chính bị che hoặc tràn khung trên màn writing; bảng rộng/nội dung dài cuộn được.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "EDGE_1366_SPEAKING",
+        "title": "Bố cục edge 1366x768: speaking",
+        "params": {
+          "browser": "edge",
+          "width": 1366,
+          "height": 768,
+          "form": "speaking"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1366x768: không có control chính bị che hoặc tràn khung trên màn speaking; bảng rộng/nội dung dài cuộn được.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "EDGE_1366_READING",
+        "title": "Bố cục edge 1366x768: reading",
+        "params": {
+          "browser": "edge",
+          "width": 1366,
+          "height": 768,
+          "form": "reading"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1366x768: không có control chính bị che hoặc tràn khung trên màn reading; bảng rộng/nội dung dài cuộn được.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "EDGE_1366_LISTENING",
+        "title": "Bố cục edge 1366x768: listening",
+        "params": {
+          "browser": "edge",
+          "width": 1366,
+          "height": 768,
+          "form": "listening"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1366x768: không có control chính bị che hoặc tràn khung trên màn listening; bảng rộng/nội dung dài cuộn được.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "EDGE_1366_RESULT",
+        "title": "Bố cục edge 1366x768: result",
+        "params": {
+          "browser": "edge",
+          "width": 1366,
+          "height": 768,
+          "form": "result"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1366x768: không có control chính bị che hoặc tràn khung trên màn result; bảng rộng/nội dung dài cuộn được.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "EDGE_1366_ACCOUNTS_TABLE",
+        "title": "Bố cục edge 1366x768: accounts-table",
+        "params": {
+          "browser": "edge",
+          "width": 1366,
+          "height": 768,
+          "form": "accounts-table"
+        },
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1366x768: không có control chính bị che hoặc tràn khung trên màn accounts-table; bảng rộng/nội dung dài cuộn được.",
+        "qaseSyncStatus": "UNMAPPED"
+      }
+    ],
+    "NFR_009": [
+      {
+        "suffix": "ACCOUNTS",
+        "title": "Tìm rỗng và khôi phục: accounts",
+        "params": {
+          "role": "admin",
+          "route": "accounts",
+          "loginRole": "admin"
+        },
+        "expected": "Tìm chuỗi không khớp có thông báo rỗng; xóa tìm kiếm khôi phục danh sách có dữ liệu."
+      },
+      {
+        "suffix": "CLASSES",
+        "title": "Tìm rỗng và khôi phục: classes",
+        "params": {
+          "role": "admin",
+          "route": "classes",
+          "loginRole": "admin"
+        },
+        "expected": "Tìm chuỗi không khớp có thông báo rỗng; xóa tìm kiếm khôi phục danh sách có dữ liệu."
+      },
+      {
+        "suffix": "ASSIGNMENTS",
+        "title": "Tìm rỗng và khôi phục: assignments",
+        "params": {
+          "role": "teacher",
+          "route": "assignments",
+          "loginRole": "teacher"
+        },
+        "expected": "Tìm chuỗi không khớp có thông báo rỗng; xóa tìm kiếm khôi phục danh sách có dữ liệu."
+      },
+      {
+        "suffix": "STUDENT_CLASSES",
+        "title": "Tìm rỗng và khôi phục: student classes",
+        "params": {
+          "role": "student",
+          "route": "classes",
+          "loginRole": "student"
+        },
+        "expected": "Học viên tìm lớp không khớp hiện thông báo rỗng; xóa tìm kiếm khôi phục danh sách lớp ban đầu.",
+        "qaseSyncStatus": "UNMAPPED"
+      },
+      {
+        "suffix": "STUDENT_ASSIGNMENTS",
+        "title": "Tìm rỗng và khôi phục: student assignments",
+        "params": {
+          "role": "student",
+          "route": "assignments",
+          "loginRole": "student"
+        },
+        "expected": "Học viên tìm bài tập không khớp hiện thông báo rỗng; xóa tìm kiếm khôi phục danh sách bài tập ban đầu.",
+        "qaseSyncStatus": "UNMAPPED"
+      }
+    ],
+    "RES_008": [
+      {
+        "suffix": "CLASS_COUNT",
+        "title": "Báo cáo tổng: classCount",
+        "params": {
+          "metric": "classCount"
+        },
+        "expected": "Chỉ số classCount hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng."
+      },
+      {
+        "suffix": "COMPLETION_RATE_PERCENT",
+        "title": "Báo cáo tổng: completionRatePercent",
+        "params": {
+          "metric": "completionRatePercent"
+        },
+        "expected": "Chỉ số completionRatePercent hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng."
+      },
+      {
+        "suffix": "AVERAGE_SCORE_PERCENT",
+        "title": "Báo cáo tổng: averageScorePercent",
+        "params": {
+          "metric": "averageScorePercent"
+        },
+        "expected": "Chỉ số averageScorePercent hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng."
+      },
+      {
+        "suffix": "PENDING_GRADING_COUNT",
+        "title": "Báo cáo tổng: pendingGradingCount",
+        "params": {
+          "metric": "pendingGradingCount"
+        },
+        "expected": "Chỉ số pendingGradingCount hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng."
+      },
+      {
+        "suffix": "USERS",
+        "title": "Báo cáo tổng: users",
+        "params": {
+          "metric": "users"
+        },
+        "expected": "Chỉ số users hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng."
+      },
+      {
+        "suffix": "SUBMISSIONS",
+        "title": "Báo cáo tổng: submissions",
+        "params": {
+          "metric": "submissions"
+        },
+        "expected": "Chỉ số submissions hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng."
+      },
+      {
+        "suffix": "DISTRIBUTION",
+        "title": "Báo cáo tổng: distribution",
+        "params": {
+          "metric": "distribution"
+        },
+        "expected": "Chỉ số distribution hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng."
+      }
+    ],
+    "DO_004": [
+      {
+        "suffix": "MIN_BELOW",
+        "title": "DO_004: MIN_BELOW",
+        "params": {
+          "boundary": "min-1"
+        },
+        "expected": "Text-only 19 từ bị từ chối; 20 từ được nộp. Ngưỡng PDF/DOCX >20 từ được kiểm bằng ca tệp riêng."
+      },
+      {
+        "suffix": "MIN_AT",
+        "title": "DO_004: MIN_AT",
+        "params": {
+          "boundary": "min"
+        },
+        "expected": "Text-only 19 từ bị từ chối; 20 từ được nộp. Ngưỡng PDF/DOCX >20 từ được kiểm bằng ca tệp riêng."
+      },
+      {
+        "suffix": "MAX_AT",
+        "title": "DO_004: MAX_AT",
+        "params": {
+          "boundary": "max"
+        },
+        "expected": "Chưa có quy tắc/dữ liệu được phê duyệt thì ghi BLOCKED riêng cho tình huống; không coi đã chạy thao tác thực tế.",
+        "scopeExclusion": {
+          "reason": "Không có giới hạn số từ tối đa chung đã được yêu cầu; giữ ID lịch sử, không tự đặt ngưỡng.",
+          "source": "test/requirements/blocked-case-review.json"
+        }
+      },
+      {
+        "suffix": "MAX_ABOVE",
+        "title": "DO_004: MAX_ABOVE",
+        "params": {
+          "boundary": "max+1"
+        },
+        "expected": "Chưa có quy tắc/dữ liệu được phê duyệt thì ghi BLOCKED riêng cho tình huống; không coi đã chạy thao tác thực tế.",
+        "scopeExclusion": {
+          "reason": "Không có giới hạn số từ tối đa chung đã được yêu cầu; giữ ID lịch sử, không tự đặt ngưỡng.",
+          "source": "test/requirements/blocked-case-review.json"
+        }
+      }
+    ],
+    "DO_012": [
+      {
+        "suffix": "FIRST",
+        "title": "Phát audio 1 lần, không áp giới hạn lượt nghe",
+        "params": {
+          "boundary": "first",
+          "replays": 1
+        },
+        "expected": "1 lần phát audio thành công, nút phát vẫn bật và không mất thêm lượt làm bài. Chỉ kết luận cho số lần đã lấy mẫu."
+      },
+      {
+        "suffix": "LAST",
+        "title": "Phát audio 3 lần, không áp giới hạn lượt nghe",
+        "params": {
+          "boundary": "last",
+          "replays": 3
+        },
+        "expected": "3 lần phát audio thành công, nút phát vẫn bật và không mất thêm lượt làm bài. Chỉ kết luận cho số lần đã lấy mẫu."
+      },
+      {
+        "suffix": "EXCEEDED",
+        "title": "Phát audio 5 lần, không áp giới hạn lượt nghe",
+        "params": {
+          "boundary": "last+1",
+          "replays": 5
+        },
+        "expected": "5 lần phát audio thành công, nút phát vẫn bật và không mất thêm lượt làm bài. Chỉ kết luận cho số lần đã lấy mẫu."
+      }
+    ],
+    "GRD_010": [
+      {
+        "suffix": "EMPTY",
+        "title": "GRD_010: EMPTY",
+        "params": {
+          "input": ""
+        },
+        "expected": "AI từ chối bài rỗng/quá ngắn, không tự tạo điểm chính thức; đối chứng bài đủ từ phải hoạt động."
+      },
+      {
+        "suffix": "SHORT",
+        "title": "GRD_010: SHORT",
+        "params": {
+          "input": "Hi"
+        },
+        "expected": "AI từ chối bài rỗng/quá ngắn, không tự tạo điểm chính thức; đối chứng bài đủ từ phải hoạt động."
+      },
+      {
+        "suffix": "OTHER_LANGUAGE",
+        "title": "GRD_010: OTHER_LANGUAGE",
+        "params": {
+          "input": "Đây là bài viết tiếng Việt."
+        },
+        "expected": "Chưa có quy tắc/dữ liệu được phê duyệt thì ghi BLOCKED riêng cho tình huống; không coi đã chạy thao tác thực tế.",
+        "scopeExclusion": {
+          "reason": "Không có chính sách từ chối mọi bài khác ngôn ngữ; giữ ca khảo sát, không dùng chất lượng câu trả lời AI làm expected tự đặt.",
+          "source": "test/requirements/blocked-case-review.json"
+        }
+      }
+    ],
+    "GRD_014": [
+      {
+        "suffix": "EXACT",
+        "title": "GRD_014: EXACT",
+        "params": {
+          "comparison": "exact"
+        },
+        "expected": "Chuẩn hóa hoa/thường và khoảng trắng; đáp án apple chuẩn hóa đúng đạt10."
+      },
+      {
+        "suffix": "CASE",
+        "title": "GRD_014: CASE",
+        "params": {
+          "comparison": "case"
+        },
+        "expected": "Chuẩn hóa hoa/thường và khoảng trắng; đáp án apple chuẩn hóa đúng đạt10."
+      },
+      {
+        "suffix": "WHITESPACE",
+        "title": "GRD_014: WHITESPACE",
+        "params": {
+          "comparison": "whitespace"
+        },
+        "expected": "Chuẩn hóa hoa/thường và khoảng trắng; đáp án apple chuẩn hóa đúng đạt10."
+      }
+    ],
+    "GRD_008": [
+      {
+        "suffix": "ACCEPTED",
+        "title": "Duyệt gợi ý AI: ACCEPTED",
+        "params": {
+          "review": "ACCEPTED"
+        },
+        "expected": "Annotation AI được cập nhật đúng trạng thái do giáo viên chọn; AI không tự hoàn tất điểm, giáo viên vẫn lưu được điểm."
+      },
+      {
+        "suffix": "REJECTED",
+        "title": "Duyệt gợi ý AI: REJECTED",
+        "params": {
+          "review": "REJECTED"
+        },
+        "expected": "Annotation AI được cập nhật đúng trạng thái do giáo viên chọn; AI không tự hoàn tất điểm, giáo viên vẫn lưu được điểm."
+      }
+    ],
+    "SCR_005": [
+      {
+        "suffix": "OUT_OF_RANGE",
+        "title": "Điều chỉnh điểm: OUT_OF_RANGE",
+        "params": {
+          "mode": "OUT_OF_RANGE"
+        },
+        "expected": "Từ chối điều chỉnh không hợp lệ và giữ nguyên điểm 5 đã lưu."
+      },
+      {
+        "suffix": "MISSING_REASON",
+        "title": "Điều chỉnh điểm: MISSING_REASON",
+        "params": {
+          "mode": "MISSING_REASON"
+        },
+        "expected": "Từ chối điều chỉnh không hợp lệ và giữ nguyên điểm 5 đã lưu."
+      }
+    ],
+    "DO_019": [
+      {
+        "suffix": "FIRST",
+        "title": "Lượt làm bài: FIRST",
+        "params": {
+          "seed": 0
+        },
+        "expected": "Lượt còn lại được làm/nộp; khi đủ 2 lượt không tạo được lượt mới, vẫn xem được kết quả."
+      },
+      {
+        "suffix": "LAST",
+        "title": "Lượt làm bài: LAST",
+        "params": {
+          "seed": 1
+        },
+        "expected": "Lượt còn lại được làm/nộp; khi đủ 2 lượt không tạo được lượt mới, vẫn xem được kết quả."
+      },
+      {
+        "suffix": "EXHAUSTED",
+        "title": "Lượt làm bài: EXHAUSTED",
+        "params": {
+          "seed": 2
+        },
+        "expected": "Lượt còn lại được làm/nộp; khi đủ 2 lượt không tạo được lượt mới, vẫn xem được kết quả."
+      }
+    ],
+    "LOGIN_010": [
+      {
+        "suffix": "LEADING",
+        "title": "Email có khoảng trắng: LEADING",
+        "params": {
+          "mode": "LEADING"
+        },
+        "expected": "API nhận nguyên email có khoảng trắng đầu/cuối trả400, không cấp token; không dùng hành vi trim của input email làm đáp án."
+      },
+      {
+        "suffix": "TRAILING",
+        "title": "Email có khoảng trắng: TRAILING",
+        "params": {
+          "mode": "TRAILING"
+        },
+        "expected": "API nhận nguyên email có khoảng trắng đầu/cuối trả400, không cấp token; không dùng hành vi trim của input email làm đáp án."
+      },
+      {
+        "suffix": "BOTH",
+        "title": "Email có khoảng trắng: BOTH",
+        "params": {
+          "mode": "BOTH"
+        },
+        "expected": "API nhận nguyên email có khoảng trắng đầu/cuối trả400, không cấp token; không dùng hành vi trim của input email làm đáp án."
+      }
+    ]
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "entries": [
+    {
+      "key": "BUG-01",
+      "number": 336,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 4
+    },
+    {
+      "key": "BUG-02",
+      "number": 337,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 3
+    },
+    {
+      "key": "BUG-03",
+      "number": 338,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 3
+    },
+    {
+      "key": "BUG-06",
+      "number": 341,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 3
+    },
+    {
+      "key": "BUG-07",
+      "number": 342,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 3
+    },
+    {
+      "key": "BUG-09",
+      "number": 344,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 3
+    },
+    {
+      "key": "BUG-11",
+      "number": 346,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 3
+    },
+    {
+      "key": "BUG-12",
+      "number": 347,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 3
+    },
+    {
+      "key": "BUG-13",
+      "number": 348,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 3
+    },
+    {
+      "key": "BUG-14",
+      "number": 349,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 4
+    },
+    {
+      "key": "BUG-15",
+      "number": 350,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 3
+    },
+    {
+      "key": "BUG-16",
+      "number": 351,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 2
+    },
+    {
+      "key": "BUG-21",
+      "number": 356,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 4
+    },
+    {
+      "key": "locked-login",
+      "number": 364,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 3
+    },
+    {
+      "key": "phone-letters",
+      "number": 365,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 3
+    },
+    {
+      "key": "class-required-feedback",
+      "number": 366,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 3
+    },
+    {
+      "key": "class-close-reopen",
+      "number": 367,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 4
+    },
+    {
+      "key": "empty-class-contact",
+      "number": 368,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 3
+    },
+    {
+      "key": "assignment-status-filter",
+      "number": 369,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 3
+    },
+    {
+      "key": "reading-option-loss",
+      "number": 370,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 4
+    },
+    {
+      "key": "final-submit-confirm",
+      "number": 371,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 3
+    },
+    {
+      "key": "gradebook-date-filter",
+      "number": 372,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 3
+    },
+    {
+      "key": "student-analytics-access",
+      "number": 373,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 3
+    },
+    {
+      "key": "admin-missing-metrics",
+      "number": 374,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 2
+    },
+    {
+      "key": "admin-empty-period",
+      "number": 375,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 2
+    },
+    {
+      "key": "login-required-indicator",
+      "number": 376,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 3
+    },
+    {
+      "key": "teacher-required-email",
+      "number": 377,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 3
+    },
+    {
+      "key": "limited-data-feedback",
+      "number": 378,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 3
+    },
+    {
+      "key": "ai-result-refresh",
+      "number": 379,
+      "state": "OPEN",
+      "markerCount": 1,
+      "evidenceLinks": 6
+    }
+  ],
+  "verifiedZipAssets": 64,
+  "downloadedZipMatchesLocal": true,
+  "closedIssuesPreserved": [
+    155,
+    156,
+    363
+  ]
+}

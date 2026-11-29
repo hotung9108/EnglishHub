@@ -1,0 +1,66 @@
+[
+  {
+    "suite": 8,
+    "sourceUrl": "https://trello.com/1/cards/6aaaa1b79c7314410ae4d6a6/attachments/6aad6e060d1cc9350e0552aa/download/EAM-%5BStaging%5D_Ki%E1%BB%83m_th%E1%BB%AD_Manual_API_Auth_-_L%E1%BA%A7n_1_.pdf",
+    "originalPrivatePath": "D:\\ki7\\prj1-archive\\suite-history-recovery-20261117\\originals\\6aad6e060d1cc9350e0552aa.pdf",
+    "sha256": "b8865ec7cf56fbd9bd73825555d91dc2550025bc71ba2c6bdf9ae426bd2828c4",
+    "bytes": 529291,
+    "matchedOldSource": "EAM-[Staging] Kiểm thử Manual API Auth - Lần 1_.pdf"
+  },
+  {
+    "suite": 9,
+    "sourceUrl": "https://trello.com/1/cards/6aafffe4338592de97224f25/attachments/6ab160f3ff5a29d31d327c72/download/EAM-%5BStaging%5D_Ki%E1%BB%83m_th%E1%BB%AD_Manual_API_User_-_L%E1%BA%A7n_1_.pdf",
+    "originalPrivatePath": "D:\\ki7\\prj1-archive\\suite-history-recovery-20261117\\originals\\6ab160f3ff5a29d31d327c72.pdf",
+    "sha256": "d43422c3eb24e0fb1a8e0b41421205d0ad4a183eeeb4937ed19d14f727d13eab",
+    "bytes": 800906,
+    "matchedOldSource": "EAM-[Staging] Kiểm thử Manual API User - Lần 1_.pdf"
+  },
+  {
+    "suite": 10,
+    "sourceUrl": "https://trello.com/1/cards/6ab3fe713fcde4134d0d1a7e/attachments/6ab53bb2a0cd40e016ede5de/download/newman_htmlextra-2026-09-24-14-36-11-084-0.html",
+    "originalPrivatePath": "D:\\ki7\\prj1-archive\\suite-history-recovery-20261117\\originals\\6ab53bb2a0cd40e016ede5de.html",
+    "sha256": "fee129b5fdde9da3ef8766281823150ba423a7eb161b7e04811e179d14195e52",
+    "bytes": 843491,
+    "matchedOldSource": "API User Profile chạy test case.html"
+  },
+  {
+    "suite": 11,
+    "sourceUrl": "https://trello.com/1/cards/6aaaa21332a2beb17423cd7c/attachments/6ab7f587e5d5621100443968/download/Bao_Cao_Classes_API.html",
+    "originalPrivatePath": "D:\\ki7\\prj1-archive\\suite-history-recovery-20261117\\originals\\6ab7f587e5d5621100443968.html",
+    "sha256": "572e5b1468af0d3d0ed070f28f7e7d251d73e859bf401d7a4ee1c8877c01db19",
+    "bytes": 1337381,
+    "matchedOldSource": "Bao_Cao_Classes_API.html"
+  },
+  {
+    "suite": 12,
+    "sourceUrl": "https://trello.com/1/cards/6ab6a9cea22e650799f147d0/attachments/6ab93e2d2379fa20ef47100f/download/BE15-Assignments-Report.html",
+    "originalPrivatePath": "D:\\ki7\\prj1-archive\\suite-history-recovery-20261117\\originals\\6ab93e2d2379fa20ef47100f.html",
+    "sha256": "0e63c93c39d35f669c80408c4acb1878c5c6d46c3afdd05cb634c40e44468bc1",
+    "bytes": 1787469,
+    "matchedOldSource": "BE15-Assignments-Report API Assignments chạy test case.html"
+  },
+  {
+    "suite": 13,
+    "sourceUrl": "https://trello.com/1/cards/6ab7936cf94c710d4c4c2b32/attachments/6ac13400fe48a92e2d61c136/download/BE-18_-_API_L%C6%B0%E1%BB%A3t_n%E1%BB%99p_b%C3%A0i_t%E1%BA%ADp_(Assignments_Submission)_-_COMPLETE-2026-10-03-16-51-56-714-0.html",
+    "originalPrivatePath": "D:\\ki7\\prj1-archive\\suite-history-recovery-20261117\\originals\\6ac13400fe48a92e2d61c136.html",
+    "sha256": "0c6034b09e07d452fc65cdb58c1ccf70015be28324063910e1e13be67ca4b01b",
+    "bytes": 2123451,
+    "matchedOldSource": "BE-18 - API Lượt nộp bài tập (Assignments Submission) - COMPLETE-2026-10-03-16-51-56-714-0 API Assignments submission chạy test case.html"
+  },
+  {
+    "suite": 14,
+    "sourceUrl": "https://trello.com/1/cards/6ab79372d345cf1a4b232cff/attachments/6ac3c7e66e84f48e0b362ebf/download/bao_c%C3%A1o_suite_14_20261005_225154.html",
+    "originalPrivatePath": "D:\\ki7\\prj1-archive\\suite-history-recovery-20261117\\originals\\6ac3c7e66e84f48e0b362ebf.html",
+    "sha256": "3600d1d3f4a589d11d99c707ba3a17a08dca9ced0e5f5a2a53d492cfba6ba0da",
+    "bytes": 3088565,
+    "matchedOldSource": "bao cáo suite 14_20261005_225154  API Student Evaluation chạy test case.html"
+  },
+  {
+    "suite": 15,
+    "sourceUrl": "https://trello.com/1/cards/6ab79377d750fbfb82630312/attachments/6ac666b4f5cb404fcf828dbd/download/report_suite_15_20261007_220354.html",
+    "originalPrivatePath": "D:\\ki7\\prj1-archive\\suite-history-recovery-20261117\\originals\\6ac666b4f5cb404fcf828dbd.html",
+    "sha256": "180298152687ad812244c7450738c7d73eabd548319afe1270537a8bc74194cf",
+    "bytes": 2640121,
+    "matchedOldSource": "report suite 15_20261007_220354 API Grading chạy test case.html"
+  }
+]

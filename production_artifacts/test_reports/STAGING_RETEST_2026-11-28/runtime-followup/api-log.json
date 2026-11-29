@@ -1,0 +1,226 @@
+[
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "hoang.thanh.ngan@hotung9108.me",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 1,
+        "fullName": "Hoàng Thanh Ngân",
+        "email": "hoang.thanh.ngan@hotung9108.me",
+        "role": "ADMIN"
+      }
+    },
+    "durationMs": 775,
+    "at": "2026-11-28T16:06:07.181Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/assignments/2155",
+    "status": 403,
+    "response": {
+      "error": "Bạn không có quyền thực hiện thao tác này."
+    },
+    "durationMs": 88,
+    "at": "2026-11-28T16:06:07.272Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/assignments/2154",
+    "status": 403,
+    "response": {
+      "error": "Bạn không có quyền thực hiện thao tác này."
+    },
+    "durationMs": 71,
+    "at": "2026-11-28T16:06:07.345Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/assignments/2153",
+    "status": 403,
+    "response": {
+      "error": "Bạn không có quyền thực hiện thao tác này."
+    },
+    "durationMs": 79,
+    "at": "2026-11-28T16:06:07.425Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/assignments/2152",
+    "status": 403,
+    "response": {
+      "error": "Bạn không có quyền thực hiện thao tác này."
+    },
+    "durationMs": 98,
+    "at": "2026-11-28T16:06:07.525Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/assignments/2151",
+    "status": 403,
+    "response": {
+      "error": "Bạn không có quyền thực hiện thao tác này."
+    },
+    "durationMs": 92,
+    "at": "2026-11-28T16:06:07.617Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/assignments/2149",
+    "status": 403,
+    "response": {
+      "error": "Bạn không có quyền thực hiện thao tác này."
+    },
+    "durationMs": 89,
+    "at": "2026-11-28T16:06:07.707Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/714",
+    "status": 200,
+    "response": {
+      "id": 714,
+      "name": "SEL1795880868722cf1f7c-Foreign-65d9c5",
+      "level": "B1",
+      "description": null,
+      "startDate": "2026-11-21",
+      "endDate": "2027-11-28",
+      "status": "ACTIVE",
+      "teacher": {
+        "id": 6464,
+        "fullName": "Selenium outsider fadheajheb"
+      },
+      "memberCount": 0
+    },
+    "durationMs": 323,
+    "at": "2026-11-28T16:06:08.031Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/714/members",
+    "status": 200,
+    "response": {
+      "data": []
+    },
+    "durationMs": 317,
+    "at": "2026-11-28T16:06:08.349Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/classes/714",
+    "status": 200,
+    "response": {
+      "message": "Xoá lớp học thành công."
+    },
+    "durationMs": 379,
+    "at": "2026-11-28T16:06:08.729Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/714",
+    "status": 404,
+    "response": {
+      "error": "Không tìm thấy lớp học."
+    },
+    "durationMs": 254,
+    "at": "2026-11-28T16:06:08.984Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/713",
+    "status": 200,
+    "response": {
+      "id": 713,
+      "name": "SEL1795880868722cf1f7c-Main-f0f867",
+      "level": "B1",
+      "description": null,
+      "startDate": "2026-11-21",
+      "endDate": "2027-11-28",
+      "status": "ACTIVE",
+      "teacher": {
+        "id": 6462,
+        "fullName": "Selenium teacher feeahidabf"
+      },
+      "memberCount": 0
+    },
+    "durationMs": 252,
+    "at": "2026-11-28T16:06:09.238Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/713/members",
+    "status": 200,
+    "response": {
+      "data": []
+    },
+    "durationMs": 272,
+    "at": "2026-11-28T16:06:09.512Z"
+  },
+  {
+    "role": "admin",
+    "method": "DELETE",
+    "path": "/classes/713",
+    "status": 409,
+    "response": {
+      "error": "Không thể xoá: lớp học vẫn còn dữ liệu liên quan."
+    },
+    "durationMs": 276,
+    "at": "2026-11-28T16:06:09.789Z"
+  },
+  {
+    "role": "admin",
+    "method": "PUT",
+    "path": "/classes/713",
+    "request": {
+      "status": "COMPLETED"
+    },
+    "status": 200,
+    "response": {
+      "message": "Cập nhật lớp học thành công."
+    },
+    "durationMs": 209,
+    "at": "2026-11-28T16:06:09.999Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/713",
+    "status": 200,
+    "response": {
+      "id": 713,
+      "name": "SEL1795880868722cf1f7c-Main-f0f867",
+      "level": "B1",
+      "description": null,
+      "startDate": "2026-11-21",
+      "endDate": "2027-11-28",
+      "status": "COMPLETED",
+      "teacher": {
+        "id": 6462,
+        "fullName": "Selenium teacher feeahidabf"
+      },
+      "memberCount": 0
+    },
+    "durationMs": 318,
+    "at": "2026-11-28T16:06:10.318Z"
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "row": 170,
+  "id": "NFR_008_CHROME_1366_GRADING",
+  "group": "Phi chức năng",
+  "requirement": "USA05",
+  "technique": "Kiểm thử phi chức năng",
+  "title": "Bố cục chrome 1366x768: grading",
+  "precondition": "Đăng nhập Quản lý",
+  "steps": "1. Chuẩn bị dữ liệu và phiên riêng.\n2. Bố cục chrome 1366x768: grading.\n3. Kiểm tra kết quả, lưu bằng chứng và cleanup.",
+  "testData": "{\"browser\":\"chrome\",\"width\":1366,\"height\":768,\"form\":\"grading\"}",
+  "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form grading.",
+  "priority": "Trung bình",
+  "sourceReferences": {
+    "USA05": {
+      "pdfPages": [
+        114,
+        115
+      ],
+      "section": "4.1 Usability"
+    }
+  },
+  "parentId": "NFR_008",
+  "variant": {
+    "browser": "chrome",
+    "width": 1366,
+    "height": 768,
+    "form": "grading"
+  },
+  "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
+  "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
+  "qaseSyncStatus": "SEE_QASE_MAPPING",
+  "startedAt": "2026-11-20T15:28:45.798Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-20T15:28:45.798Z",
+      "status": "PASSED",
+      "durationMs": 11568
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-20T15:28:57.548Z",
+      "status": "PASSED",
+      "durationMs": 4456
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-20T15:29:02.005Z",
+      "status": "PASSED",
+      "durationMs": 3630
+    },
+    {
+      "phase": "Execution",
+      "description": "Bố cục chrome 1366x768: grading, zoom 100%",
+      "at": "2026-11-20T15:29:05.765Z",
+      "status": "PASSED",
+      "durationMs": 16783
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-20T15:29:22.752Z",
+      "status": "PASSED",
+      "durationMs": 74
+    }
+  ],
+  "screenshots": [
+    "NFR_008_CHROME_1366_GRADING/001-step.png",
+    "NFR_008_CHROME_1366_GRADING/002-grading-form.png",
+    "NFR_008_CHROME_1366_GRADING/003-step.png",
+    "NFR_008_CHROME_1366_GRADING/004-final.png"
+  ],
+  "evidence": [
+    "NFR_008_CHROME_1366_GRADING/actual-viewport.json",
+    "NFR_008_CHROME_1366_GRADING/desktop-layout.json",
+    "NFR_008_CHROME_1366_GRADING/browser-network-and-loading.json",
+    "NFR_008_CHROME_1366_GRADING/api-responses.json"
+  ],
+  "actualData": {
+    "assignmentId": 1276,
+    "title": "SEL1795187993418d6c54e-WRITING-74e9f9343b",
+    "submissionId": 899,
+    "skill": "WRITING",
+    "maxScore": 10
+  },
+  "status": "PASSED",
+  "durationMs": 37030,
+  "finishedAt": "2026-11-20T15:29:22.828Z"
+}

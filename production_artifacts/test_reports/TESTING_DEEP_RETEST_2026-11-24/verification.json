@@ -1,0 +1,370 @@
+{
+  "tasks": 13,
+  "classification": {
+    "functionalPassWithinTestedScope": [
+      "FE-95",
+      "BE-84",
+      "FE-92",
+      "FE-98",
+      "FE-99",
+      "BE-89"
+    ],
+    "confirmedIncomplete": [
+      "FE-94",
+      "FE-101",
+      "FE-106",
+      "FE-107"
+    ],
+    "scopeConflict": [
+      "FE-83",
+      "BE-90"
+    ],
+    "aiPartial": [
+      "FE-108"
+    ]
+  },
+  "runCount": 10,
+  "executionCountIncludingReruns": 41,
+  "allRunsFinished": true,
+  "allCleanupWithoutErrors": true,
+  "note": "Probe PASSED means observations were collected, not blanket acceptance. See README classifications and superseded tests.",
+  "runs": [
+    {
+      "path": "test\\selenium\\reports\\testing-deep-ai-correct-route-20261124\\summary.json",
+      "sha256": "973b75a07043f4c6faa4e1f4f666ff731f284007bb68834a8c73fc385d670696",
+      "startedAt": "2026-11-24T15:55:11.445Z",
+      "finishedAt": "2026-11-24T15:58:16.171Z",
+      "cleanupErrors": [],
+      "results": [
+        {
+          "id": "ai-live-correct-student-route-writing-speaking",
+          "task": "FE-108",
+          "status": "PASSED",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "path": "test\\selenium\\reports\\testing-deep-ai-settled-20261124\\summary.json",
+      "sha256": "2d6456a0941851c9cbaa8bcf96075813e926f91b1ca9506185959c802ea7a26e",
+      "startedAt": "2026-11-24T15:59:45.788Z",
+      "finishedAt": "2026-11-24T16:03:25.252Z",
+      "cleanupErrors": [],
+      "results": [
+        {
+          "id": "ai-live-correct-student-route-writing-speaking",
+          "task": "FE-108",
+          "status": "PASSED",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "path": "test\\selenium\\reports\\testing-deep-exact-css-viewport-20261124\\summary.json",
+      "sha256": "272e65d26658d9692b7779ccc757887f7b0b1ea36d1cbf12bfd22ec2d706be25",
+      "startedAt": "2026-11-24T15:56:58.128Z",
+      "finishedAt": "2026-11-24T15:57:21.394Z",
+      "cleanupErrors": [],
+      "results": [
+        {
+          "id": "admin-reports-kpi-vs-api-and-responsive",
+          "task": "FE-106",
+          "status": "PASSED",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "path": "test\\selenium\\reports\\testing-deep-extra-20261124\\summary.json",
+      "sha256": "18e61120a5a3e705fa4cef8fb8e4b53ce46e1adea7a756c2ba4f410125c2a8bf",
+      "startedAt": "2026-11-24T15:51:21.217Z",
+      "finishedAt": "2026-11-24T15:54:09.845Z",
+      "cleanupErrors": [],
+      "results": [
+        {
+          "id": "reading-review-mode-exact-attempt",
+          "task": "FE-95",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "oversized-storage-actual-object-rejected",
+          "task": "BE-90",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "reset-network-error-no-fake-success",
+          "task": "FE-92",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "list-lifecycle-open-close-reopen",
+          "task": "FE-98",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "lower-cap-retains-progress-grade-and-reopen",
+          "task": "BE-84",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "create-module-failure-blocks-publish",
+          "task": "FE-108",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "writing-teacher-render-and-wordcount",
+          "task": "FE-94",
+          "status": "FAILED",
+          "reason": "Teacher must render bold text, not raw markdown"
+        },
+        {
+          "id": "real-ai-student-auto-refresh",
+          "task": "FE-108",
+          "status": "UNRESOLVED",
+          "reason": "Student must automatically receive AI completion without F5\nWait timed out after 20206ms"
+        }
+      ]
+    },
+    {
+      "path": "test\\selenium\\reports\\testing-deep-independent-20261124\\summary.json",
+      "sha256": "7ff852e2034632534b78e2cee9da9c72568e5e5ed44a36a6320aef127e96ae6b",
+      "startedAt": "2026-11-24T15:52:55.743Z",
+      "finishedAt": "2026-11-24T15:54:11.351Z",
+      "cleanupErrors": [],
+      "results": [
+        {
+          "id": "delete-warning-and-history-rbac",
+          "task": "FE-101",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "email-empty-submit-vs-blur",
+          "task": "FE-107",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "empty-class-name-inline-and-no-create",
+          "task": "FE-107",
+          "status": "UNRESOLVED",
+          "reason": "Waiting until element is enabled\nWait timed out after 10070ms"
+        },
+        {
+          "id": "assignment-title-module-labels-linked",
+          "task": "FE-107",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "no-submissions-student-explanation",
+          "task": "FE-107",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "admin-reports-kpi-vs-api-and-responsive",
+          "task": "FE-106",
+          "status": "UNRESOLVED",
+          "reason": "Wait timed out after 5121ms"
+        },
+        {
+          "id": "locked-teacher-real-specialization-list-detail",
+          "task": "FE-99",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "signed-length-cannot-upload-larger-than-declared",
+          "task": "BE-90",
+          "status": "PASSED",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "path": "test\\selenium\\reports\\testing-deep-loading-rbac-20261124\\summary.json",
+      "sha256": "bec1efa5dfe79ca62fb4d8c5150fdcdebbe6c0de197ccc9a5ebdd698a86a00c0",
+      "startedAt": "2026-11-24T16:00:21.728Z",
+      "finishedAt": "2026-11-24T16:00:48.861Z",
+      "cleanupErrors": [],
+      "results": [
+        {
+          "id": "reset-loading-and-single-request",
+          "task": "FE-92",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "teacher-api-cannot-change-specialization",
+          "task": "FE-99",
+          "status": "PASSED",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "path": "test\\selenium\\reports\\testing-deep-main-20261124\\summary.json",
+      "sha256": "e422c4e62817442fd1646410dde51aabbff5cf6d922f24ded23a7efdb6f2ef9a",
+      "startedAt": "2026-11-24T15:51:21.209Z",
+      "finishedAt": "2026-11-24T15:53:26.298Z",
+      "cleanupErrors": [],
+      "results": [
+        {
+          "id": "reset-real-api",
+          "task": "FE-92",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "reading-highlight-colors-persistence-remove",
+          "task": "FE-95",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "upload-size-boundaries",
+          "task": "BE-90",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "admin-grading-detail-history-soft-deleted",
+          "task": "BE-89",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "audit-ui-search-drawer-csv",
+          "task": "BE-89",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "teacher-export-download",
+          "task": "FE-83",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "specialization-admin-edit-teacher-readonly",
+          "task": "FE-99",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "required-login-labels",
+          "task": "FE-107",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "account-empty-email-red-error",
+          "task": "FE-107",
+          "status": "UNRESOLVED",
+          "reason": "Missing visible control .adm-form-field-error,.adm-field-error,.field-error,.input-error-text,.text-red-500,.text-red-600\nWait timed out after 10072ms"
+        },
+        {
+          "id": "student-teacher-empty-class-guidance",
+          "task": "FE-107",
+          "status": "FAILED",
+          "reason": "The input did not match the regular expression /liên hệ|contact/i. Input:\n\n'Quản lý lớp học\\n' +\n  'Giao bài tập mới\\n' +\n  '0 Lớp\\n' +\n  'Lớp đang dạy\\n' +\n  '0 Học viên\\n' +\n  'Tổng học viên\\n' +\n  '0 Bài nộp\\n' +\n  'Bài chờ chấm\\n' +\n  'Band 0.0\\n' +\n  'Điểm trung bình\\n' +\n  'Tất cả lớp học\\n' +\n  '0\\n' +\n  'Đang diễn ra\\n' +\n  '0\\n' +\n  'Đã kết thúc\\n' +\n  '0\\n' +\n  'Học kỳ hiện tại\\n' +\n  'Học kỳ trước\\n' +\n  'Không tìm thấy lớp học nào\\n' +\n  'Vui lòng thay đổi từ khóa tìm kiếm hoặc chọn bộ lọc khác.'\n"
+        },
+        {
+          "id": "assignment-status-filters",
+          "task": "FE-108",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "admin-pages-smoke-responsive-and-reports-csv",
+          "task": "FE-106",
+          "status": "PASSED",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "path": "test\\selenium\\reports\\testing-deep-mobile-and-validation-20261124\\summary.json",
+      "sha256": "f69df80bbaa90238498430d61c200c847b1357cd3ecf5aa9b7646e3d1884a996",
+      "startedAt": "2026-11-24T15:55:21.597Z",
+      "finishedAt": "2026-11-24T15:55:49.429Z",
+      "cleanupErrors": [],
+      "results": [
+        {
+          "id": "empty-class-name-inline-and-no-create",
+          "task": "FE-107",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "admin-reports-kpi-vs-api-and-responsive",
+          "task": "FE-106",
+          "status": "PASSED",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "path": "test\\selenium\\reports\\testing-deep-regression-20261124\\summary.json",
+      "sha256": "cddf9882362a988d682973a268da5e9a357c656816c2373db83a5ed94083d97a",
+      "startedAt": "2026-11-24T15-58-11-137Z",
+      "finishedAt": "2026-11-24T15:59:21.325Z",
+      "cleanupErrors": [],
+      "results": [
+        {
+          "id": "PROF_012",
+          "task": null,
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "DO_010",
+          "task": null,
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "UC032_AUTO_WRONG_ANSWER_COMPARISON",
+          "task": null,
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "UC032_AUTO_ATTEMPT_SPECIFIC_FEEDBACK",
+          "task": null,
+          "status": "PASSED",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "path": "test\\selenium\\reports\\testing-deep-teacher-ai-and-history-20261124\\summary.json",
+      "sha256": "694870c79b6379a51246ff45ffa168190e24e95df044aa9a62896ff9d667e2e1",
+      "startedAt": "2026-11-24T15:56:26.826Z",
+      "finishedAt": "2026-11-24T15:59:40.318Z",
+      "cleanupErrors": [],
+      "results": [
+        {
+          "id": "ai-teacher-original-issue379",
+          "task": "FE-108",
+          "status": "PASSED",
+          "reason": null
+        },
+        {
+          "id": "report-before-after-soft-delete-control",
+          "task": "FE-101",
+          "status": "PASSED",
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "missingReportLinks": []
+}

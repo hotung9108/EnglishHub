@@ -1,0 +1,58 @@
+{
+  "backupVerified": "268d3a775c74d40330ec4deaffc1061d4d217f1e1c387b5ab30873a55158b970",
+  "sourceArchive": "D:\\ki7\\prj1\\backups\\selenium-before-layout-20261116-232744\\selenium-old-source-private.zip",
+  "historicalEvidenceFilesHashVerified": 50018,
+  "historicalEvidenceChanged": 0,
+  "archiveEntriesHashVerified": 178,
+  "catalogSemanticallyUnchanged": true,
+  "procedureCount": 168,
+  "offlineTests": {
+    "passed": 26,
+    "failed": 0
+  },
+  "sourceVerification": {
+    "procedureCount": 168,
+    "identicalRunAndPrepare": true,
+    "identicalCoverage": true,
+    "splitExpressionsVerified": 50,
+    "checkedModules": 51,
+    "errors": []
+  },
+  "stagingSmoke": {
+    "ids": [
+      "LOGIN_001",
+      "USER_003",
+      "ASG_009",
+      "DO_009",
+      "SCR_004",
+      "RES_010"
+    ],
+    "counts": {
+      "PASSED": 6,
+      "FAILED": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 0
+    },
+    "cleanup": {
+      "deleted": 17,
+      "retained": 1,
+      "remaining": 0,
+      "allFixturesDeleted": false,
+      "status": "RETAINED_DATA_REQUIRES_FOLLOWUP",
+      "retentionPolicy": "ARCHIVED classes still exist. No automatic purge or database deletion is performed. The environment owner must approve a long-term retention/purge policy."
+    },
+    "retainedFixtures": [
+      {
+        "type": "class",
+        "name": "SEL1794847153053467409-Main-35e90e",
+        "teacherId": 1522,
+        "state": "ARCHIVED",
+        "id": 179,
+        "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+      }
+    ],
+    "errors": []
+  },
+  "qaseWrites": false,
+  "full170AfterMigration": false
+}

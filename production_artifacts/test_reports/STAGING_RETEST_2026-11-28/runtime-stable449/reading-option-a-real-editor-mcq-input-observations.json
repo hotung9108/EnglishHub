@@ -1,0 +1,22 @@
+[
+  {
+    "letter": "A",
+    "requested": "apple",
+    "actualAfterChange": "apple"
+  },
+  {
+    "letter": "B",
+    "requested": "banana",
+    "actualAfterChange": "banana"
+  },
+  {
+    "letter": "C",
+    "requested": "orange",
+    "actualAfterChange": "orange"
+  },
+  {
+    "letter": "D",
+    "requested": "pear",
+    "actualAfterChange": "pear"
+  }
+]
