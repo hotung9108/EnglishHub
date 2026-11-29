@@ -541,6 +541,26 @@ it('rejects tiny binary files smaller than 1KB (FE-102)', async () => {
   expect(screen.queryByText('tiny.pdf')).not.toBeInTheDocument();
 });
 
+it('rejects docx file with fewer than 20 words (FE-102)', async () => {
+  const { container } = await setup();
+  const shortDocx = new File(['Only five short words here.'], 'short_essay.docx', {
+    type: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+  });
+  fireEvent.change(container.querySelector('input[type="file"]')!, { target: { files: [shortDocx] } });
+  expect(await screen.findByText(/Tệp bài viết chưa đạt độ dài tối thiểu/)).toBeVisible();
+  expect(screen.queryByText('short_essay.docx')).not.toBeInTheDocument();
+});
+
+it('rejects pdf file with fewer than 20 words (FE-102)', async () => {
+  const { container } = await setup();
+  const shortPdf = new File(['Only four words pdf.'], 'short_submission.pdf', {
+    type: 'application/pdf',
+  });
+  fireEvent.change(container.querySelector('input[type="file"]')!, { target: { files: [shortPdf] } });
+  expect(await screen.findByText(/Tệp bài viết chưa đạt độ dài tối thiểu/)).toBeVisible();
+  expect(screen.queryByText('short_submission.pdf')).not.toBeInTheDocument();
+});
+
 describe('FE-94: Rich Text Toolbar and Editor Formatting', () => {
   it('applies bold formatting via bold button and hotkey (Ctrl+B)', async () => {
     const { editor, user } = await setup();
