@@ -109,7 +109,7 @@ async function extractDocxDocumentXml(bytes: Uint8Array): Promise<string | null>
       if (compressionMethod === 8) {
         if (typeof DecompressionStream !== 'undefined') {
           const ds = new DecompressionStream('deflate-raw');
-          const decompressedStream = new Response(new Blob([compressedData as any]).stream().pipeThrough(ds));
+          const decompressedStream = new Response(new Blob([compressedData as unknown as BlobPart]).stream().pipeThrough(ds));
           return await decompressedStream.text();
         }
       }
