@@ -2214,10 +2214,9 @@ export const TeacherSubmissionDetails: React.FC = () => {
             const norm10 = m.grading?.finalScore != null && maxSc > 0
               ? ((m.grading.finalScore / maxSc) * 10).toFixed(1)
               : null;
-            const scoreDisplay = m.grading?.finalScore != null
-              ? ` (${norm10}/10.0 • ${m.grading.finalScore}/${maxSc})`
-              : '';
             const hasDraft = Boolean(draftModuleIds[m.id]) && !isDone;
+            const isSubmitted = m.status === 'SUBMITTED' || m.status === 'GRADED';
+
             return (
               <button
                 key={m.id}
@@ -2225,8 +2224,23 @@ export const TeacherSubmissionDetails: React.FC = () => {
                 className={`tsd-module-tab ${isSelected ? 'active' : ''} ${isDone ? 'done' : ''} ${hasDraft ? 'has-draft' : ''}`}
                 onClick={() => handleSelectModule(m.id)}
                 title={isDone ? (isVi ? 'Phần này đã có điểm' : 'Module graded') : (isVi ? 'Chưa chấm điểm' : 'Pending grading')}
+                aria-label={label}
               >
-                {label}{scoreDisplay} {isDone ? '✓' : ''}
+                <span className="tsd-module-tab-label">{label}</span>
+                {norm10 != null ? (
+                  <span className="tsd-module-tab-score-chip">
+                    <span className="tsd-module-tab-score-norm">{norm10}/10.0</span>
+                    <span className="tsd-module-tab-score-raw">({m.grading?.finalScore}/{maxSc})</span>
+                  </span>
+                ) : isSubmitted ? (
+                  <span className="tsd-module-tab-pending-chip">
+                    {isVi ? 'Chờ chấm' : 'Pending'}
+                  </span>
+                ) : (
+                  <span className="tsd-module-tab-empty-chip">
+                    {isVi ? 'Chưa có bài nộp' : 'No submission'}
+                  </span>
+                )}
                 {hasDraft && (
                   <span className="tsd-module-tab-draft-badge" aria-hidden="true">
                     {isVi ? 'Nháp' : 'Draft'}
