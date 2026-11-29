@@ -161,6 +161,7 @@ describe('FE-106 / FE-87: SelectExistingStudentsModal (StudentPicker) Comprehens
     });
     vi.mocked(classService.addMember).mockResolvedValue({
       message: 'Added successfully',
+      memberId: 1001,
     });
 
     const onSuccess = vi.fn();
