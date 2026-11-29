@@ -813,7 +813,7 @@ const StudentAssignmentWriting: React.FC = () => {
 
       await submissionService.submitModule(subModuleId, submitPayload);
 
-      const currentSubModules = (submission.modules || []).map((m) =>
+      const currentSubModules = (submission?.modules || []).map((m) =>
         m.id === subModuleId ? { ...m, status: 'SUBMITTED' as const } : m
       );
       setSubmission((prev) => (prev ? { ...prev, modules: currentSubModules } : prev));
