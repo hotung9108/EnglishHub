@@ -741,4 +741,80 @@ describe('FE-94: Rich Text Toolbar and Editor Formatting', () => {
     await user.click(leftBtn);
     expect(editor).toHaveValue('My Whole Essay');
   });
+
+  it('FE-97: auto-recovers in-progress submission when route query parameter fails initial fetch', async () => {
+    vi.mocked(submissionService.getSubmission)
+      .mockRejectedValueOnce(new Error('First fail'))
+      .mockRejectedValueOnce(new Error('Second fail'))
+      .mockResolvedValueOnce({
+        id: 40,
+        studentId: 5,
+        assignmentId: 12,
+        status: 'IN_PROGRESS',
+        submittedAt: null,
+        createdAt: '2026-10-22T00:00:00Z',
+        modules: [{ id: 50, moduleId: 30, skill: 'WRITING', taskType: 'ESSAY', status: 'IN_PROGRESS', grading: null }],
+        attemptNumber: 1,
+      });
+
+    vi.mocked(submissionService.listSubmissions).mockResolvedValueOnce({
+      data: [{ id: 40, assignmentId: 12, studentId: 5, attemptNumber: 1, status: 'IN_PROGRESS', submittedAt: null, modules: [] }],
+      pagination: { page: 1, limit: 1, total: 1 },
+    });
+
+    renderPage(<StudentAssignmentWriting />, '/student/writing/:id', '/student/writing/12?submissionId=999');
+    expect(await screen.findByText('Describe your city.')).toBeVisible();
+    await waitFor(() => {
+      expect(submissionService.listSubmissions).toHaveBeenCalledWith({
+        assignmentId: 12,
+        studentId: 5,
+        status: 'IN_PROGRESS',
+        limit: 1,
+      });
+    });
+  });
+
+  it('FE-97: auto-recovers active submission on submit when submission state is not loaded', async () => {
+    // Initial fetch fails, leaving submission null
+    vi.mocked(submissionService.getSubmission)
+      .mockRejectedValueOnce(new Error('Load failure'))
+      .mockRejectedValueOnce(new Error('Retry load failure'))
+      .mockResolvedValueOnce({
+        id: 40,
+        studentId: 5,
+        assignmentId: 12,
+        status: 'IN_PROGRESS',
+        submittedAt: null,
+        createdAt: '2026-10-22T00:00:00Z',
+        modules: [{ id: 50, moduleId: 30, skill: 'WRITING', taskType: 'ESSAY', status: 'IN_PROGRESS', grading: null }],
+        attemptNumber: 1,
+      });
+
+    vi.mocked(submissionService.listSubmissions).mockRejectedValueOnce(new Error('No in progress list'));
+
+    renderPage(<StudentAssignmentWriting />, '/student/writing/:id', '/student/writing/12?submissionId=40');
+    expect(await screen.findByText('Describe your city.')).toBeVisible();
+
+    const editor = screen.getByRole('textbox');
+    fireEvent.change(editor, { target: { value: VALID_ESSAY_TEXT } });
+
+    // Now when submitting, submission is null so it calls getSubmission(40) to recover!
+    vi.mocked(submissionService.getSubmission).mockResolvedValueOnce({
+      id: 40,
+      studentId: 5,
+      assignmentId: 12,
+      status: 'IN_PROGRESS',
+      submittedAt: null,
+      createdAt: '2026-10-22T00:00:00Z',
+      modules: [{ id: 50, moduleId: 30, skill: 'WRITING', taskType: 'ESSAY', status: 'IN_PROGRESS', grading: null }],
+      attemptNumber: 1,
+    });
+
+    const submitBtn = screen.getByRole('button', { name: /Nộp bài/ });
+    fireEvent.click(submitBtn);
+
+    await waitFor(() => {
+      expect(submissionService.submitModule).toHaveBeenCalled();
+    });
+  });
 });

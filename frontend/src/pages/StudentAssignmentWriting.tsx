@@ -813,13 +813,13 @@ const StudentAssignmentWriting: React.FC = () => {
 
       await submissionService.submitModule(subModuleId, submitPayload);
 
-      const currentSubModules = (submission?.modules || []).map((m) =>
+      const currentSubModules = (activeSub.modules || []).map((m) =>
         m.id === subModuleId ? { ...m, status: 'SUBMITTED' as const } : m
       );
       setSubmission((prev) => (prev ? { ...prev, modules: currentSubModules } : prev));
 
       // 3. Check if all modules in this submission are now completed
-      const otherModules = submission?.modules?.filter((m) => m.id !== subModuleId) || [];
+      const otherModules = activeSub.modules?.filter((m) => m.id !== subModuleId) || [];
       const allOthersDone = otherModules.length === 0 || otherModules.every((m) => m.status === 'SUBMITTED' || m.status === 'GRADED');
 
       // Save submitted text so student can review or edit if returning
