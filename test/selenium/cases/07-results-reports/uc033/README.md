@@ -12,3 +12,5 @@ Suite Qase: 307.
 | UC033_EXT_EMPTY_EVALUATION_REJECTED | Chặn gửi nhận xét đánh giá học viên rỗng hoặc chỉ toàn khoảng trắng trên cả Drawer và API | teacher | [comprehensive.cases.js](comprehensive.cases.js) | EAM-5570 |
 | UC033_EXT_DELETE_OWN_EVALUATION | Giáo viên xóa nhận xét đánh giá đã tạo và xác nhận lịch sử cập nhật sạch khi mở lại | teacher | [comprehensive.cases.js](comprehensive.cases.js) | EAM-5571 |
 | UC033_EXT_MULTIPLE_CHRONOLOGICAL_HISTORY | Lưu liên tiếp nhiều nhận xét cho cùng học viên giữ đầy đủ các mốc lịch sử không ghi đè | teacher | [comprehensive.cases.js](comprehensive.cases.js) | EAM-5572 |
+| UC033_EXT_CREATE_AND_READ_STUDENT_EVALUATION | Giáo viên tạo đánh giá định kỳ cho học viên và đối chiếu danh sách đánh giá | teacher | [expanded10.cases.js](expanded10.cases.js) | EAM-5656 |
+| UC033_EXT_STUDENT_CANNOT_CREATE_EVALUATION | Học viên bị chặn khi gọi API tạo đánh giá của Giáo viên | student | [expanded10.cases.js](expanded10.cases.js) | EAM-5657 |

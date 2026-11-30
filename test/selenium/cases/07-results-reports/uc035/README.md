@@ -13,3 +13,4 @@ Suite Qase: 309.
 | RES_008_DISTRIBUTION | Báo cáo tổng: distribution | admin | [admin-reports.cases.js](admin-reports.cases.js) | EAM-5073 |
 | RES_009 | Lọc theo thời gian không có dữ liệu | admin | [admin-reports.cases.js](admin-reports.cases.js) | EAM-4978 |
 | RES_010 | Xuất báo cáo | admin | [admin-reports.cases.js](admin-reports.cases.js) | EAM-4979 |
+| UC035_EXT_TEACHER_DENIED_ADMIN_REPORTS | Giáo viên và Học viên bị chặn truy cập API báo cáo tổng hợp toàn hệ thống của Admin | teacher | [expanded10.cases.js](expanded10.cases.js) | EAM-5660 |

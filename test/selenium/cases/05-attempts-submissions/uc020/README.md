@@ -12,3 +12,5 @@ Suite Qase: 294.
 | UC020_NEW_EDIT_AND_RETURN | Sửa đáp án và quay lại rà soát không mất dữ liệu | student | [review-additions.cases.js](review-additions.cases.js) | EAM-5365 |
 | UC020_EXT_CONFIRM_PARTIAL_SUBMIT | Xác nhận nộp bài khi vẫn còn câu bỏ trống cho phép chốt nộp và lưu đúng câu đã làm | student | [comprehensive.cases.js](comprehensive.cases.js) | EAM-5537 |
 | UC020_EXT_MULTIMODULE_STEPPER_STATUS | Rà soát tiến độ bài tập đa kỹ năng (Đọc + Viết) khi mới hoàn thành phần Đọc | student | [comprehensive.cases.js](comprehensive.cases.js) | EAM-5538 |
+| UC020_EXT_REVIEW_SCREEN_SHOWS_ANSWERED_STATE | Màn hình tổng quan rà soát trước khi nộp phản ánh đúng trạng thái đã trả lời | student | [expanded10.cases.js](expanded10.cases.js) | EAM-5633 |
+| UC020_EXT_RETURN_FROM_OVERVIEW_TO_WORKSPACE | Từ màn rà soát quay lại bài làm vẫn giữ nguyên đáp án đã nhập | student | [expanded10.cases.js](expanded10.cases.js) | EAM-5634 |

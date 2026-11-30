@@ -12,3 +12,5 @@ Suite Qase: 304.
 | UC030_EXT_DECIMAL_SCORE_ADJUSTMENT | Điều chỉnh điểm sang số thập phân lẻ (7.5) kèm lý do bảo toàn chính xác phần thập phân | teacher | [comprehensive.cases.js](comprehensive.cases.js) | EAM-5561 |
 | UC030_EXT_STUDENT_SEES_UPDATED_SCORE | Điểm số sau khi Giáo viên điều chỉnh được đồng bộ ngay sang trang Kết quả và Bảng điểm Học viên | teacher | [comprehensive.cases.js](comprehensive.cases.js) | EAM-5562 |
 | UC030_EXT_FOREIGN_TEACHER_ADJUST_DENIED | Giáo viên ngoài lớp không thể gửi yêu cầu sửa điểm hoặc ghi thêm lịch sử audit trái phép | student | [comprehensive.cases.js](comprehensive.cases.js) | EAM-5563 |
+| UC030_EXT_AUDIT_LOG_CREATED_ON_SCORE_EDIT | Chỉnh sửa điểm đã chấm tạo đúng lịch sử biến động điểm và lý do | teacher | [expanded10.cases.js](expanded10.cases.js) | EAM-5650 |
+| UC030_EXT_ADMIN_VIEW_AUDIT_GRADINGS_PAGE | Admin truy cập màn hình Lịch sử chỉnh sửa điểm toàn hệ thống | admin | [expanded10.cases.js](expanded10.cases.js) | EAM-5651 |

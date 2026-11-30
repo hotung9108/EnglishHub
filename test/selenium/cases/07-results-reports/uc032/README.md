@@ -12,3 +12,5 @@ Suite Qase: 306.
 | UC032_EXT_DOCUMENT_SUBMISSION_VIEW_DOWNLOAD | Xem bài chữa Writing nộp bằng tệp PDF: hiển thị đủ điểm, nhận xét và cho phép tải lại tệp (#27) | student | [comprehensive.cases.js](comprehensive.cases.js) | EAM-5567 |
 | UC032_EXT_FOREIGN_STUDENT_SUBMISSION_DENIED | Học viên khác bị chặn xem trộm bài chữa và nhận xét riêng tư của bạn cùng lớp | student | [comprehensive.cases.js](comprehensive.cases.js) | EAM-5568 |
 | UC032_EXT_SPEAKING_FEEDBACK_AND_AUDIO | Xem bài chữa Speaking đã chấm hiển thị đúng điểm, nhận xét và trình phát lại bản thu âm (#27) | student | [comprehensive.cases.js](comprehensive.cases.js) | EAM-5569 |
+| UC032_EXT_TEACHER_FEEDBACK_VISIBLE_ON_RESULT | Nhận xét chi tiết của Giáo viên hiển thị đầy đủ trong màn Xem bài chữa | student | [expanded10.cases.js](expanded10.cases.js) | EAM-5654 |
+| UC032_EXT_STUDENT_FEEDBACK_LIST_ACCESSIBLE | Học viên mở danh sách tổng hợp bài chữa (/student/feedback) | student | [expanded10.cases.js](expanded10.cases.js) | EAM-5655 |

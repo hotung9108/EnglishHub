@@ -13,3 +13,4 @@ Suite Qase: 280.
 | TCHR_004_UNLOCK | Giáo viên: unlock | admin | [admin-teachers.cases.js](admin-teachers.cases.js) | EAM-5019 |
 | TCHR_005 | Tìm giáo viên không tồn tại rồi xóa bộ lọc | admin | [admin-teachers.cases.js](admin-teachers.cases.js) | EAM-5171 |
 | TCHR_006 | Xem hồ sơ đúng giáo viên, đối chiếu API | admin | [admin-teachers.cases.js](admin-teachers.cases.js) | EAM-5172 |
+| TCHR_010_SEARCH_NO_RESULT_AND_RESET | Tìm kiếm giáo viên không có kết quả và xóa bộ lọc để khôi phục danh sách | admin | [expanded10.cases.js](expanded10.cases.js) | EAM-5618 |

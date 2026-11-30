@@ -186,4 +186,68 @@ for (const [compGroup, compFile] of [
     caseFiles[id] = compFile;
   }
 }
+
+// EXPANDED_10_CASES_2026-11-29
+import {cases as exp02} from '../../cases/01-auth-profile/uc002/expanded10.cases.js';
+import {cases as exp06} from '../../cases/02-users-permissions/uc006/expanded10.cases.js';
+import {cases as exp09} from '../../cases/03-classes-members/uc009/expanded10.cases.js';
+import {cases as exp10} from '../../cases/03-classes-members/uc010/expanded10.cases.js';
+import {cases as exp13} from '../../cases/04-assignments/uc013/expanded10.cases.js';
+import {cases as exp14} from '../../cases/04-assignments/uc014/expanded10.cases.js';
+import {cases as exp15} from '../../cases/05-attempts-submissions/uc015/expanded10.cases.js';
+import {cases as exp17} from '../../cases/05-attempts-submissions/uc017/expanded10.cases.js';
+import {cases as exp18} from '../../cases/05-attempts-submissions/uc018/expanded10.cases.js';
+import {cases as exp19} from '../../cases/05-attempts-submissions/uc019/expanded10.cases.js';
+import {cases as exp20} from '../../cases/05-attempts-submissions/uc020/expanded10.cases.js';
+import {cases as exp21} from '../../cases/05-attempts-submissions/uc021/expanded10.cases.js';
+import {cases as exp22} from '../../cases/05-attempts-submissions/uc022/expanded10.cases.js';
+import {cases as exp23} from '../../cases/05-attempts-submissions/uc023/expanded10.cases.js';
+import {cases as exp24} from '../../cases/06-grading-scores/uc024/expanded10.cases.js';
+import {cases as exp25} from '../../cases/06-grading-scores/uc025/expanded10.cases.js';
+import {cases as exp26} from '../../cases/06-grading-scores/uc026/expanded10.cases.js';
+import {cases as exp27} from '../../cases/06-grading-scores/uc027/expanded10.cases.js';
+import {cases as exp28} from '../../cases/06-grading-scores/uc028/expanded10.cases.js';
+import {cases as exp29} from '../../cases/06-grading-scores/uc029/expanded10.cases.js';
+import {cases as exp30} from '../../cases/06-grading-scores/uc030/expanded10.cases.js';
+import {cases as exp31} from '../../cases/07-results-reports/uc031/expanded10.cases.js';
+import {cases as exp32} from '../../cases/07-results-reports/uc032/expanded10.cases.js';
+import {cases as exp33} from '../../cases/07-results-reports/uc033/expanded10.cases.js';
+import {cases as exp34} from '../../cases/07-results-reports/uc034/expanded10.cases.js';
+import {cases as exp35} from '../../cases/07-results-reports/uc035/expanded10.cases.js';
+import {cases as nfrExp} from '../../cases/08-nfr/nfr-expanded10.cases.js';
+for (const [expGroup, expFile] of [
+  [exp02, 'cases/01-auth-profile/uc002/expanded10.cases.js'],
+  [exp06, 'cases/02-users-permissions/uc006/expanded10.cases.js'],
+  [exp09, 'cases/03-classes-members/uc009/expanded10.cases.js'],
+  [exp10, 'cases/03-classes-members/uc010/expanded10.cases.js'],
+  [exp13, 'cases/04-assignments/uc013/expanded10.cases.js'],
+  [exp14, 'cases/04-assignments/uc014/expanded10.cases.js'],
+  [exp15, 'cases/05-attempts-submissions/uc015/expanded10.cases.js'],
+  [exp17, 'cases/05-attempts-submissions/uc017/expanded10.cases.js'],
+  [exp18, 'cases/05-attempts-submissions/uc018/expanded10.cases.js'],
+  [exp19, 'cases/05-attempts-submissions/uc019/expanded10.cases.js'],
+  [exp20, 'cases/05-attempts-submissions/uc020/expanded10.cases.js'],
+  [exp21, 'cases/05-attempts-submissions/uc021/expanded10.cases.js'],
+  [exp22, 'cases/05-attempts-submissions/uc022/expanded10.cases.js'],
+  [exp23, 'cases/05-attempts-submissions/uc023/expanded10.cases.js'],
+  [exp24, 'cases/06-grading-scores/uc024/expanded10.cases.js'],
+  [exp25, 'cases/06-grading-scores/uc025/expanded10.cases.js'],
+  [exp26, 'cases/06-grading-scores/uc026/expanded10.cases.js'],
+  [exp27, 'cases/06-grading-scores/uc027/expanded10.cases.js'],
+  [exp28, 'cases/06-grading-scores/uc028/expanded10.cases.js'],
+  [exp29, 'cases/06-grading-scores/uc029/expanded10.cases.js'],
+  [exp30, 'cases/06-grading-scores/uc030/expanded10.cases.js'],
+  [exp31, 'cases/07-results-reports/uc031/expanded10.cases.js'],
+  [exp32, 'cases/07-results-reports/uc032/expanded10.cases.js'],
+  [exp33, 'cases/07-results-reports/uc033/expanded10.cases.js'],
+  [exp34, 'cases/07-results-reports/uc034/expanded10.cases.js'],
+  [exp35, 'cases/07-results-reports/uc035/expanded10.cases.js'],
+  [nfrExp, 'cases/08-nfr/nfr-expanded10.cases.js'],
+]) {
+  for (const [id, value] of Object.entries(expGroup)) {
+    assert.ok(!scenarios[id], `Duplicate case ${id}`);
+    scenarios[id] = value;
+    caseFiles[id] = expFile;
+  }
+}
 for(const c of catalogForScope.cases)if(c.scopeExclusion){delete scenarios[c.id];delete caseFiles[c.id];}

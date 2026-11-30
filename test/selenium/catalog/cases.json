@@ -11,7 +11,7 @@
       "sha256": "6ccc7325ba842e30164c3124ffc15dfd8ed67ea9ee348614578faad7badd3a40"
     }
   },
-  "total": 489,
+  "total": 549,
   "specs": {
     "UC001": {
       "pdfPage": 19,
@@ -445,7 +445,7 @@
       },
       "originalSteps": "Nhập ' email ' (có space) + mật khẩu đúng",
       "originalExpected": "Hệ thống trim và đăng nhập thành công HOẶC báo lỗi rõ ràng; ghi nhận hành vi thực tế",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 11,
@@ -473,7 +473,7 @@
       },
       "originalSteps": "Nhập ' email ' (có space) + mật khẩu đúng",
       "originalExpected": "Hệ thống trim và đăng nhập thành công HOẶC báo lỗi rõ ràng; ghi nhận hành vi thực tế",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 11,
@@ -501,7 +501,7 @@
       },
       "originalSteps": "Nhập ' email ' (có space) + mật khẩu đúng",
       "originalExpected": "Hệ thống trim và đăng nhập thành công HOẶC báo lỗi rõ ràng; ghi nhận hành vi thực tế",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 12,
@@ -744,7 +744,7 @@
       },
       "originalSteps": "Kiểm tra label email/mật khẩu",
       "originalExpected": "Mỗi trường có label nhìn thấy được; trường bắt buộc có dấu hiệu",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 21,
@@ -778,7 +778,7 @@
       },
       "originalSteps": "Kiểm tra label email/mật khẩu",
       "originalExpected": "Mỗi trường có label nhìn thấy được; trường bắt buộc có dấu hiệu",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 22,
@@ -805,7 +805,7 @@
       },
       "originalSteps": "Mở trực tiếp URL dashboard/lớp học",
       "originalExpected": "Chuyển hướng về /login",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 22,
@@ -832,7 +832,7 @@
       },
       "originalSteps": "Mở trực tiếp URL dashboard/lớp học",
       "originalExpected": "Chuyển hướng về /login",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 22,
@@ -859,7 +859,7 @@
       },
       "originalSteps": "Mở trực tiếp URL dashboard/lớp học",
       "originalExpected": "Chuyển hướng về /login",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 23,
@@ -1096,7 +1096,7 @@
       },
       "originalSteps": "Mở trang Hồ sơ",
       "originalExpected": "Hiển thị đúng họ tên, email, liên hệ của người dùng",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 32,
@@ -1123,7 +1123,7 @@
       },
       "originalSteps": "Mở trang Hồ sơ",
       "originalExpected": "Hiển thị đúng họ tên, email, liên hệ của người dùng",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 32,
@@ -1150,7 +1150,7 @@
       },
       "originalSteps": "Mở trang Hồ sơ",
       "originalExpected": "Hiển thị đúng họ tên, email, liên hệ của người dùng",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 33,
@@ -1227,7 +1227,7 @@
       },
       "originalSteps": "Kiểm tra độc lập tên 49/50/51 ký tự bằng bàn phím, lưu và đọc lại; không dùng giả định max 100.",
       "originalExpected": "49/50 hợp lệ; 51 bị từ chối hoặc maxlength giới hạn nhập còn 50; dữ liệu lưu không vượt 50.",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 35,
@@ -1264,7 +1264,7 @@
       },
       "originalSteps": "Kiểm tra độc lập tên 49/50/51 ký tự bằng bàn phím, lưu và đọc lại; không dùng giả định max 100.",
       "originalExpected": "49/50 hợp lệ; 51 bị từ chối hoặc maxlength giới hạn nhập còn 50; dữ liệu lưu không vượt 50.",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 35,
@@ -1301,7 +1301,7 @@
       },
       "originalSteps": "Kiểm tra độc lập tên 49/50/51 ký tự bằng bàn phím, lưu và đọc lại; không dùng giả định max 100.",
       "originalExpected": "49/50 hợp lệ; 51 bị từ chối hoặc maxlength giới hạn nhập còn 50; dữ liệu lưu không vượt 50.",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 36,
@@ -1581,7 +1581,7 @@
       },
       "originalSteps": "Lọc Học viên/Giáo viên/Quản lý",
       "originalExpected": "Chỉ hiện đúng vai trò",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 47,
@@ -1608,7 +1608,7 @@
       },
       "originalSteps": "Lọc Học viên/Giáo viên/Quản lý",
       "originalExpected": "Chỉ hiện đúng vai trò",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 47,
@@ -1635,7 +1635,7 @@
       },
       "originalSteps": "Lọc Học viên/Giáo viên/Quản lý",
       "originalExpected": "Chỉ hiện đúng vai trò",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 48,
@@ -1702,7 +1702,7 @@
       },
       "originalSteps": "Bỏ trống email/họ tên/vai trò lần lượt",
       "originalExpected": "Báo lỗi từng trường bắt buộc",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 50,
@@ -1729,7 +1729,7 @@
       },
       "originalSteps": "Bỏ trống email/họ tên/vai trò lần lượt",
       "originalExpected": "Báo lỗi từng trường bắt buộc",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 50,
@@ -1756,7 +1756,7 @@
       },
       "originalSteps": "Bỏ trống email/họ tên/vai trò lần lượt",
       "originalExpected": "Báo lỗi từng trường bắt buộc",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 51,
@@ -1823,7 +1823,7 @@
       },
       "originalSteps": "Mở form, nhập dữ liệu, bấm Hủy",
       "originalExpected": "Form đóng, dữ liệu không đổi",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 53,
@@ -1850,7 +1850,7 @@
       },
       "originalSteps": "Mở form, nhập dữ liệu, bấm Hủy",
       "originalExpected": "Form đóng, dữ liệu không đổi",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 54,
@@ -1917,7 +1917,7 @@
       },
       "originalSteps": "Chuyển trang, đổi số dòng",
       "originalExpected": "Dữ liệu đúng, không trùng/mất dòng",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 56,
@@ -1944,7 +1944,7 @@
       },
       "originalSteps": "Chuyển trang, đổi số dòng",
       "originalExpected": "Dữ liệu đúng, không trùng/mất dòng",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 57,
@@ -2071,7 +2071,7 @@
       },
       "originalSteps": "Gọi API với token sai",
       "originalExpected": "401/403",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 62,
@@ -2098,7 +2098,7 @@
       },
       "originalSteps": "Gọi API với token sai",
       "originalExpected": "401/403",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 63,
@@ -2165,7 +2165,7 @@
       },
       "originalSteps": "Bỏ trống hoặc dùng email trùng",
       "originalExpected": "Đánh dấu trường lỗi, yêu cầu bổ sung",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 65,
@@ -2192,7 +2192,7 @@
       },
       "originalSteps": "Bỏ trống hoặc dùng email trùng",
       "originalExpected": "Đánh dấu trường lỗi, yêu cầu bổ sung",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 65,
@@ -2219,7 +2219,7 @@
       },
       "originalSteps": "Bỏ trống hoặc dùng email trùng",
       "originalExpected": "Đánh dấu trường lỗi, yêu cầu bổ sung",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 66,
@@ -2246,7 +2246,7 @@
       },
       "originalSteps": "Khóa GV rồi mở khóa",
       "originalExpected": "Trạng thái đổi đúng; GV bị khóa không đăng nhập được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 66,
@@ -2273,7 +2273,7 @@
       },
       "originalSteps": "Khóa GV rồi mở khóa",
       "originalExpected": "Trạng thái đổi đúng; GV bị khóa không đăng nhập được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 67,
@@ -2506,7 +2506,7 @@
       },
       "originalSteps": "Đóng lớp; mở lại",
       "originalExpected": "Trạng thái Đã kết thúc ↔ Đang mở đúng",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 77,
@@ -2533,7 +2533,7 @@
       },
       "originalSteps": "Đóng lớp; mở lại",
       "originalExpected": "Trạng thái Đã kết thúc ↔ Đang mở đúng",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 78,
@@ -2629,7 +2629,7 @@
       },
       "originalSteps": "Bấm xóa; chọn Hủy rồi xóa lại và Xác nhận",
       "originalExpected": "Có hộp xác nhận; Hủy giữ nguyên; Xác nhận xóa",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 81,
@@ -2656,7 +2656,7 @@
       },
       "originalSteps": "Bấm xóa; chọn Hủy rồi xóa lại và Xác nhận",
       "originalExpected": "Có hộp xác nhận; Hủy giữ nguyên; Xác nhận xóa",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 82,
@@ -2694,7 +2694,7 @@
       },
       "originalSteps": "Chuẩn bị lớp riêng và học viên riêng, thử thêm thành149/150/151. Hiện thiếu fixture/procedure cho dữ liệu lớn, dừng BLOCKED.",
       "originalExpected": "149/150 học viên được chấp nhận; không vượt150. Chưa triển khai fixture/procedure nên chưa có kết quả thực thi biên.",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 82,
@@ -2732,7 +2732,7 @@
       },
       "originalSteps": "Chuẩn bị lớp riêng và học viên riêng, thử thêm thành149/150/151. Hiện thiếu fixture/procedure cho dữ liệu lớn, dừng BLOCKED.",
       "originalExpected": "149/150 học viên được chấp nhận; không vượt150. Chưa triển khai fixture/procedure nên chưa có kết quả thực thi biên.",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 82,
@@ -2770,7 +2770,7 @@
       },
       "originalSteps": "Chuẩn bị lớp riêng và học viên riêng, thử thêm thành149/150/151. Hiện thiếu fixture/procedure cho dữ liệu lớn, dừng BLOCKED.",
       "originalExpected": "149/150 học viên được chấp nhận; không vượt150. Chưa triển khai fixture/procedure nên chưa có kết quả thực thi biên.",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 83,
@@ -2877,7 +2877,7 @@
       },
       "originalSteps": "Chọn từng kỹ năng",
       "originalExpected": "Chỉ hiện bài đúng kỹ năng",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 87,
@@ -2904,7 +2904,7 @@
       },
       "originalSteps": "Chọn từng kỹ năng",
       "originalExpected": "Chỉ hiện bài đúng kỹ năng",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 87,
@@ -2931,7 +2931,7 @@
       },
       "originalSteps": "Chọn từng kỹ năng",
       "originalExpected": "Chỉ hiện bài đúng kỹ năng",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 87,
@@ -2958,7 +2958,7 @@
       },
       "originalSteps": "Chọn từng kỹ năng",
       "originalExpected": "Chỉ hiện bài đúng kỹ năng",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 88,
@@ -3008,7 +3008,7 @@
       },
       "originalSteps": "Xóa bài tập có bài nộp",
       "originalExpected": "Cảnh báo ảnh hưởng dữ liệu, yêu cầu xác nhận",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 89,
@@ -3038,7 +3038,7 @@
       },
       "originalSteps": "Xóa bài tập có bài nộp",
       "originalExpected": "Cảnh báo ảnh hưởng dữ liệu, yêu cầu xác nhận",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 90,
@@ -3149,7 +3149,7 @@
       },
       "originalSteps": "Upload file theo biên",
       "originalExpected": "Audio giáo viên <=50.000.000 byte được nhận; >50.000.000 byte bị từ chối.",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 94,
@@ -3180,7 +3180,7 @@
       },
       "originalSteps": "Upload file theo biên",
       "originalExpected": "Audio giáo viên <=50.000.000 byte được nhận; >50.000.000 byte bị từ chối.",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 94,
@@ -3211,7 +3211,7 @@
       },
       "originalSteps": "Upload file theo biên",
       "originalExpected": "Audio giáo viên <=50.000.000 byte được nhận; >50.000.000 byte bị từ chối.",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 95,
@@ -3363,7 +3363,7 @@
       },
       "originalSteps": "Nhập các giá trị điểm",
       "originalExpected": "Chỉ chấp nhận giá trị hợp lệ",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 101,
@@ -3392,7 +3392,7 @@
       },
       "originalSteps": "Nhập các giá trị điểm",
       "originalExpected": "Chỉ chấp nhận giá trị hợp lệ",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 101,
@@ -3421,7 +3421,7 @@
       },
       "originalSteps": "Nhập các giá trị điểm",
       "originalExpected": "Chỉ chấp nhận giá trị hợp lệ",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 101,
@@ -3450,7 +3450,7 @@
       },
       "originalSteps": "Nhập các giá trị điểm",
       "originalExpected": "Chỉ chấp nhận giá trị hợp lệ",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 101,
@@ -3479,7 +3479,7 @@
       },
       "originalSteps": "Nhập các giá trị điểm",
       "originalExpected": "Chỉ chấp nhận giá trị hợp lệ",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 101,
@@ -3508,7 +3508,7 @@
       },
       "originalSteps": "Nhập các giá trị điểm",
       "originalExpected": "Chỉ chấp nhận giá trị hợp lệ",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 101,
@@ -3537,7 +3537,7 @@
       },
       "originalSteps": "Nhập các giá trị điểm",
       "originalExpected": "Chỉ chấp nhận giá trị hợp lệ",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 101,
@@ -3566,7 +3566,7 @@
       },
       "originalSteps": "Nhập các giá trị điểm",
       "originalExpected": "Chỉ chấp nhận giá trị hợp lệ",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 102,
@@ -3798,7 +3798,7 @@
       },
       "originalSteps": "Nhập số từ theo biên",
       "originalExpected": "Báo đúng theo quy định; hiển thị đếm từ",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 112,
@@ -3826,7 +3826,7 @@
       },
       "originalSteps": "Nhập số từ theo biên",
       "originalExpected": "Báo đúng theo quy định; hiển thị đếm từ",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 112,
@@ -3858,7 +3858,7 @@
       },
       "originalSteps": "Nhập số từ theo biên",
       "originalExpected": "Báo đúng theo quy định; hiển thị đếm từ",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 112,
@@ -3890,7 +3890,7 @@
       },
       "originalSteps": "Nhập số từ theo biên",
       "originalExpected": "Báo đúng theo quy định; hiển thị đếm từ",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 113,
@@ -4090,7 +4090,7 @@
       },
       "originalSteps": "Dùng audio fixture 3 giây, phát tới hết và phát lại theo số lần lấy mẫu của ca độc lập; kiểm vẫn nghe lại được và không mất lượt làm bài.",
       "originalExpected": "Các lần phát mẫu thành công; nút phát vẫn dùng được và lượt làm bài không tăng. Không đặt một lượt cuối/vượt giới hạn không tồn tại.",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 120,
@@ -4128,7 +4128,7 @@
       },
       "originalSteps": "Dùng audio fixture 3 giây, phát tới hết và phát lại theo số lần lấy mẫu của ca độc lập; kiểm vẫn nghe lại được và không mất lượt làm bài.",
       "originalExpected": "Các lần phát mẫu thành công; nút phát vẫn dùng được và lượt làm bài không tăng. Không đặt một lượt cuối/vượt giới hạn không tồn tại.",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 120,
@@ -4166,7 +4166,7 @@
       },
       "originalSteps": "Dùng audio fixture 3 giây, phát tới hết và phát lại theo số lần lấy mẫu của ca độc lập; kiểm vẫn nghe lại được và không mất lượt làm bài.",
       "originalExpected": "Các lần phát mẫu thành công; nút phát vẫn dùng được và lượt làm bài không tăng. Không đặt một lượt cuối/vượt giới hạn không tồn tại.",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 121,
@@ -4325,7 +4325,7 @@
       "variant": {
         "seed": 0
       },
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 127,
@@ -4359,7 +4359,7 @@
       "variant": {
         "seed": 1
       },
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 127,
@@ -4393,7 +4393,7 @@
       "variant": {
         "seed": 2
       },
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 128,
@@ -4660,7 +4660,7 @@
       "variant": {
         "review": "ACCEPTED"
       },
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 139,
@@ -4694,7 +4694,7 @@
       "variant": {
         "review": "REJECTED"
       },
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 140,
@@ -4745,7 +4745,7 @@
       },
       "originalSteps": "Gửi bài 1 từ; bài tiếng Việt",
       "originalExpected": "AI từ chối bài rỗng/quá ngắn, không tạo điểm chính thức; có đối chứng bài đủ từ chứng minh AI đang hoạt động.",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 141,
@@ -4776,7 +4776,7 @@
       },
       "originalSteps": "Gửi bài 1 từ; bài tiếng Việt",
       "originalExpected": "AI từ chối bài rỗng/quá ngắn, không tạo điểm chính thức; có đối chứng bài đủ từ chứng minh AI đang hoạt động.",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 141,
@@ -4811,7 +4811,7 @@
       },
       "originalSteps": "Gửi bài 1 từ; bài tiếng Việt",
       "originalExpected": "AI từ chối bài rỗng/quá ngắn, không tạo điểm chính thức; có đối chứng bài đủ từ chứng minh AI đang hoạt động.",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 142,
@@ -4890,7 +4890,7 @@
       },
       "originalSteps": "Nộp 3 bộ đáp án; GV xem điểm",
       "originalExpected": "Điểm = số câu đúng × thang; đúng 0, giữa, max",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 144,
@@ -4917,7 +4917,7 @@
       },
       "originalSteps": "Nộp 3 bộ đáp án; GV xem điểm",
       "originalExpected": "Điểm = số câu đúng × thang; đúng 0, giữa, max",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 144,
@@ -4944,7 +4944,7 @@
       },
       "originalSteps": "Nộp 3 bộ đáp án; GV xem điểm",
       "originalExpected": "Điểm = số câu đúng × thang; đúng 0, giữa, max",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 145,
@@ -4972,7 +4972,7 @@
       },
       "originalSteps": "Nộp đáp án điền từ biến thể",
       "originalExpected": "Hành vi so khớp nhất quán với quy ước",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 145,
@@ -5000,7 +5000,7 @@
       },
       "originalSteps": "Nộp đáp án điền từ biến thể",
       "originalExpected": "Hành vi so khớp nhất quán với quy ước",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 145,
@@ -5028,7 +5028,7 @@
       },
       "originalSteps": "Nộp đáp án điền từ biến thể",
       "originalExpected": "Hành vi so khớp nhất quán với quy ước",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 146,
@@ -5198,7 +5198,7 @@
       "variant": {
         "mode": "OUT_OF_RANGE"
       },
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 152,
@@ -5232,7 +5232,7 @@
       "variant": {
         "mode": "MISSING_REASON"
       },
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 153,
@@ -5399,7 +5399,7 @@
       },
       "originalSteps": "Mở Báo cáo & Thống kê",
       "originalExpected": "Có số user/lớp/bài nộp/phổ điểm",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 160,
@@ -5426,7 +5426,7 @@
       },
       "originalSteps": "Mở Báo cáo & Thống kê",
       "originalExpected": "Có số user/lớp/bài nộp/phổ điểm",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 160,
@@ -5453,7 +5453,7 @@
       },
       "originalSteps": "Mở Báo cáo & Thống kê",
       "originalExpected": "Có số user/lớp/bài nộp/phổ điểm",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 160,
@@ -5480,7 +5480,7 @@
       },
       "originalSteps": "Mở Báo cáo & Thống kê",
       "originalExpected": "Có số user/lớp/bài nộp/phổ điểm",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 160,
@@ -5507,7 +5507,7 @@
       },
       "originalSteps": "Mở Báo cáo & Thống kê",
       "originalExpected": "Có số user/lớp/bài nộp/phổ điểm",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 160,
@@ -5534,7 +5534,7 @@
       },
       "originalSteps": "Mở Báo cáo & Thống kê",
       "originalExpected": "Có số user/lớp/bài nộp/phổ điểm",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 160,
@@ -5561,7 +5561,7 @@
       },
       "originalSteps": "Mở Báo cáo & Thống kê",
       "originalExpected": "Có số user/lớp/bài nộp/phổ điểm",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 161,
@@ -5641,7 +5641,7 @@
       },
       "originalSteps": "Duyệt form đăng nhập, tạo lớp, tạo bài tập, nhập điểm",
       "originalExpected": "Đủ label hiển thị; lỗi chỉ rõ trường/nguyên nhân",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 163,
@@ -5671,7 +5671,7 @@
       },
       "originalSteps": "Duyệt form đăng nhập, tạo lớp, tạo bài tập, nhập điểm",
       "originalExpected": "Đủ label hiển thị; lỗi chỉ rõ trường/nguyên nhân",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 163,
@@ -5701,7 +5701,7 @@
       },
       "originalSteps": "Duyệt form đăng nhập, tạo lớp, tạo bài tập, nhập điểm",
       "originalExpected": "Đủ label hiển thị; lỗi chỉ rõ trường/nguyên nhân",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 163,
@@ -5731,7 +5731,7 @@
       },
       "originalSteps": "Duyệt form đăng nhập, tạo lớp, tạo bài tập, nhập điểm",
       "originalExpected": "Đủ label hiển thị; lỗi chỉ rõ trường/nguyên nhân",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 163,
@@ -5761,7 +5761,7 @@
       },
       "originalSteps": "Duyệt form đăng nhập, tạo lớp, tạo bài tập, nhập điểm",
       "originalExpected": "Đủ label hiển thị; lỗi chỉ rõ trường/nguyên nhân",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 163,
@@ -5791,7 +5791,7 @@
       },
       "originalSteps": "Duyệt form đăng nhập, tạo lớp, tạo bài tập, nhập điểm",
       "originalExpected": "Đủ label hiển thị; lỗi chỉ rõ trường/nguyên nhân",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 164,
@@ -5822,7 +5822,7 @@
       },
       "originalSteps": "Thực hiện đăng nhập, tạo bài tập, nộp bài, lưu điểm",
       "originalExpected": "Có chỉ báo đang xử lý; thành công/lỗi hiển thị đúng",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 164,
@@ -5852,7 +5852,7 @@
       },
       "originalSteps": "Thực hiện đăng nhập, tạo bài tập, nộp bài, lưu điểm",
       "originalExpected": "Có chỉ báo đang xử lý; thành công/lỗi hiển thị đúng",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 164,
@@ -5882,7 +5882,7 @@
       },
       "originalSteps": "Thực hiện đăng nhập, tạo bài tập, nộp bài, lưu điểm",
       "originalExpected": "Có chỉ báo đang xử lý; thành công/lỗi hiển thị đúng",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 164,
@@ -5912,7 +5912,7 @@
       },
       "originalSteps": "Thực hiện đăng nhập, tạo bài tập, nộp bài, lưu điểm",
       "originalExpected": "Có chỉ báo đang xử lý; thành công/lỗi hiển thị đúng",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 164,
@@ -5943,7 +5943,7 @@
       },
       "originalSteps": "Thực hiện đăng nhập, tạo bài tập, nộp bài, lưu điểm",
       "originalExpected": "Có chỉ báo đang xử lý; thành công/lỗi hiển thị đúng",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 164,
@@ -5973,7 +5973,7 @@
       },
       "originalSteps": "Thực hiện đăng nhập, tạo bài tập, nộp bài, lưu điểm",
       "originalExpected": "Có chỉ báo đang xử lý; thành công/lỗi hiển thị đúng",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 164,
@@ -6003,7 +6003,7 @@
       },
       "originalSteps": "Thực hiện đăng nhập, tạo bài tập, nộp bài, lưu điểm",
       "originalExpected": "Có chỉ báo đang xử lý; thành công/lỗi hiển thị đúng",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 164,
@@ -6033,7 +6033,7 @@
       },
       "originalSteps": "Thực hiện đăng nhập, tạo bài tập, nộp bài, lưu điểm",
       "originalExpected": "Có chỉ báo đang xử lý; thành công/lỗi hiển thị đúng",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6064,7 +6064,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6095,7 +6095,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6126,7 +6126,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6159,7 +6159,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6192,7 +6192,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6225,7 +6225,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6258,7 +6258,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6291,7 +6291,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6324,7 +6324,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6357,7 +6357,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6399,7 +6399,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6432,7 +6432,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6465,7 +6465,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6498,7 +6498,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6531,7 +6531,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6569,7 +6569,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6602,7 +6602,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6635,7 +6635,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6668,7 +6668,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6701,7 +6701,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6734,7 +6734,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6774,7 +6774,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6807,7 +6807,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6840,7 +6840,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6871,7 +6871,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6902,7 +6902,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6933,7 +6933,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6964,7 +6964,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 165,
@@ -6995,7 +6995,7 @@
       },
       "originalSteps": "Dùng menu từng vai trò; vào chi tiết lớp/bài rồi quay lại",
       "originalExpected": "Không cần nhập URL; quay lại đúng trang",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 166,
@@ -7032,7 +7032,7 @@
       "variant": {
         "intent": "draft"
       },
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 166,
@@ -7069,7 +7069,7 @@
       "variant": {
         "intent": "cancel"
       },
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 167,
@@ -7099,7 +7099,7 @@
       },
       "originalSteps": "1. Mở danh sách tài khoản, danh sách lớp, danh sách bài tập\n2. Chụp biểu tượng của hành động Sửa, Xóa, Khóa/Mở khóa, Tìm kiếm trên từng danh sách\n3. So sánh các biểu tượng cùng hành động",
       "originalExpected": "Mỗi hành động dùng cùng một biểu tượng ở cả 3 danh sách; không có 2 hành động khác nhau dùng chung 1 biểu tượng",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 167,
@@ -7129,7 +7129,7 @@
       },
       "originalSteps": "1. Mở danh sách tài khoản, danh sách lớp, danh sách bài tập\n2. Chụp biểu tượng của hành động Sửa, Xóa, Khóa/Mở khóa, Tìm kiếm trên từng danh sách\n3. So sánh các biểu tượng cùng hành động",
       "originalExpected": "Mỗi hành động dùng cùng một biểu tượng ở cả 3 danh sách; không có 2 hành động khác nhau dùng chung 1 biểu tượng",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 167,
@@ -7159,7 +7159,7 @@
       },
       "originalSteps": "1. Mở danh sách tài khoản, danh sách lớp, danh sách bài tập\n2. Chụp biểu tượng của hành động Sửa, Xóa, Khóa/Mở khóa, Tìm kiếm trên từng danh sách\n3. So sánh các biểu tượng cùng hành động",
       "originalExpected": "Mỗi hành động dùng cùng một biểu tượng ở cả 3 danh sách; không có 2 hành động khác nhau dùng chung 1 biểu tượng",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 168,
@@ -7215,7 +7215,7 @@
       },
       "originalSteps": "1. Mở danh sách bài tập (Nháp/Mở/Đã khóa) và danh sách tài khoản (Hoạt động/Bị khóa)\n2. Với mỗi badge trạng thái, đọc nội dung chữ bên trong\n3. Bật bộ lọc thang xám (grayscale) của DevTools và kiểm tra vẫn phân biệt được",
       "originalExpected": "Mọi badge trạng thái đều có chữ mô tả; ở chế độ thang xám vẫn phân biệt được các trạng thái",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 169,
@@ -7248,7 +7248,7 @@
       },
       "originalSteps": "1. Mở danh sách bài tập (Nháp/Mở/Đã khóa) và danh sách tài khoản (Hoạt động/Bị khóa)\n2. Với mỗi badge trạng thái, đọc nội dung chữ bên trong\n3. Bật bộ lọc thang xám (grayscale) của DevTools và kiểm tra vẫn phân biệt được",
       "originalExpected": "Mọi badge trạng thái đều có chữ mô tả; ở chế độ thang xám vẫn phân biệt được các trạng thái",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 169,
@@ -7281,7 +7281,7 @@
       },
       "originalSteps": "1. Mở danh sách bài tập (Nháp/Mở/Đã khóa) và danh sách tài khoản (Hoạt động/Bị khóa)\n2. Với mỗi badge trạng thái, đọc nội dung chữ bên trong\n3. Bật bộ lọc thang xám (grayscale) của DevTools và kiểm tra vẫn phân biệt được",
       "originalExpected": "Mọi badge trạng thái đều có chữ mô tả; ở chế độ thang xám vẫn phân biệt được các trạng thái",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 169,
@@ -7314,7 +7314,7 @@
       },
       "originalSteps": "1. Mở danh sách bài tập (Nháp/Mở/Đã khóa) và danh sách tài khoản (Hoạt động/Bị khóa)\n2. Với mỗi badge trạng thái, đọc nội dung chữ bên trong\n3. Bật bộ lọc thang xám (grayscale) của DevTools và kiểm tra vẫn phân biệt được",
       "originalExpected": "Mọi badge trạng thái đều có chữ mô tả; ở chế độ thang xám vẫn phân biệt được các trạng thái",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 169,
@@ -7347,7 +7347,7 @@
       },
       "originalSteps": "1. Mở danh sách bài tập (Nháp/Mở/Đã khóa) và danh sách tài khoản (Hoạt động/Bị khóa)\n2. Với mỗi badge trạng thái, đọc nội dung chữ bên trong\n3. Bật bộ lọc thang xám (grayscale) của DevTools và kiểm tra vẫn phân biệt được",
       "originalExpected": "Mọi badge trạng thái đều có chữ mô tả; ở chế độ thang xám vẫn phân biệt được các trạng thái",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -7381,7 +7381,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -7414,7 +7414,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -7447,7 +7447,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -7480,7 +7480,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -7513,7 +7513,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -7546,7 +7546,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -7580,7 +7580,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -7613,7 +7613,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -7646,7 +7646,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -7679,7 +7679,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -7712,7 +7712,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -7745,7 +7745,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -7779,7 +7779,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -7812,7 +7812,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -7845,7 +7845,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -7878,7 +7878,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -7911,7 +7911,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -7944,7 +7944,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -7978,7 +7978,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8011,7 +8011,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8044,7 +8044,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8077,7 +8077,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8110,7 +8110,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8143,7 +8143,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8176,7 +8176,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8209,7 +8209,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8242,7 +8242,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8275,7 +8275,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8308,7 +8308,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8341,7 +8341,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8374,7 +8374,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8407,7 +8407,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8440,7 +8440,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8473,7 +8473,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8506,7 +8506,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8539,7 +8539,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8572,7 +8572,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8605,7 +8605,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8638,7 +8638,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8671,7 +8671,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8704,7 +8704,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8737,7 +8737,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8770,7 +8770,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8803,7 +8803,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8836,7 +8836,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8869,7 +8869,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8902,7 +8902,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 170,
@@ -8935,7 +8935,7 @@
       },
       "originalSteps": "Chạy bộ test trên Chrome và Edge 1920x1080 và 1366x768",
       "originalExpected": "Không che trường/nút; bảng rộng cuộn ngang được",
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 171,
@@ -8974,7 +8974,7 @@
         "route": "accounts",
         "loginRole": "admin"
       },
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 171,
@@ -9013,7 +9013,7 @@
         "route": "classes",
         "loginRole": "admin"
       },
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 171,
@@ -9052,7 +9052,7 @@
         "route": "assignments",
         "loginRole": "teacher"
       },
-      "qaseSyncStatus": "SEE_QASE_MAPPING"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 171,
@@ -9091,7 +9091,7 @@
         "route": "classes",
         "loginRole": "student"
       },
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "row": 171,
@@ -9130,7 +9130,7 @@
         "route": "assignments",
         "loginRole": "student"
       },
-      "qaseSyncStatus": "UNMAPPED"
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "LOGIN_026_STUDENT",
@@ -9149,7 +9149,8 @@
           "printedPage": 17,
           "latexLines": "99-109"
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "LOGIN_028_LOCKED_TEACHER",
@@ -9168,7 +9169,8 @@
           "printedPage": 17,
           "latexLines": "102,110"
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "LOGIN_028_LOCKED_ADMIN",
@@ -9187,7 +9189,8 @@
           "printedPage": 17,
           "latexLines": "102,110"
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "LOGOUT_006_TEACHER",
@@ -9206,7 +9209,8 @@
           "printedPage": 20,
           "latexLines": "131-155"
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "LOGOUT_006_STUDENT",
@@ -9225,7 +9229,8 @@
           "printedPage": 20,
           "latexLines": "131-155"
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "LOGOUT_007_ADMIN",
@@ -9249,7 +9254,8 @@
         "SRS-UC002",
         "DEC-LOGOUT-REFRESH",
         "DEC-LOGOUT-NO-TOAST"
-      ]
+      ],
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "PROF_013_MIN_BELOW",
@@ -9272,7 +9278,8 @@
           "sha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c",
           "rules": "Họ tên tối thiểu 2 và tối đa 50; mật khẩu tối thiểu 8 có chữ hoa và số khi tạo hoặc đổi lại"
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "PROF_013_MIN_AT",
@@ -9295,7 +9302,8 @@
           "sha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c",
           "rules": "Họ tên tối thiểu 2 và tối đa 50; mật khẩu tối thiểu 8 có chữ hoa và số khi tạo hoặc đổi lại"
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "PROF_013_MIN_ABOVE",
@@ -9318,7 +9326,8 @@
           "sha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c",
           "rules": "Họ tên tối thiểu 2 và tối đa 50; mật khẩu tối thiểu 8 có chữ hoa và số khi tạo hoặc đổi lại"
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "PROF_014_NO_UPPERCASE",
@@ -9341,7 +9350,8 @@
           "sha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c",
           "rules": "Họ tên tối thiểu 2 và tối đa 50; mật khẩu tối thiểu 8 có chữ hoa và số khi tạo hoặc đổi lại"
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "PROF_014_NO_DIGIT",
@@ -9364,7 +9374,8 @@
           "sha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c",
           "rules": "Họ tên tối thiểu 2 và tối đa 50; mật khẩu tối thiểu 8 có chữ hoa và số khi tạo hoặc đổi lại"
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "PROF_015_TEACHER",
@@ -9387,7 +9398,8 @@
           "sha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c",
           "rules": "Họ tên tối thiểu 2 và tối đa 50; mật khẩu tối thiểu 8 có chữ hoa và số khi tạo hoặc đổi lại"
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "PROF_015_STUDENT",
@@ -9410,7 +9422,8 @@
           "sha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c",
           "rules": "Họ tên tối thiểu 2 và tối đa 50; mật khẩu tối thiểu 8 có chữ hoa và số khi tạo hoặc đổi lại"
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "USER_014_TEACHER",
@@ -9429,7 +9442,8 @@
           "printedPage": 25,
           "latexSection": "UC004: tạo tài khoản với vai trò ban đầu; hủy thao tác giữ nguyên trạng thái"
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "USER_014_ADMIN",
@@ -9448,7 +9462,8 @@
           "printedPage": 25,
           "latexSection": "UC004: tạo tài khoản với vai trò ban đầu; hủy thao tác giữ nguyên trạng thái"
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "USER_015_CANCEL_LOCK",
@@ -9467,7 +9482,8 @@
           "printedPage": 25,
           "latexSection": "UC004: tạo tài khoản với vai trò ban đầu; hủy thao tác giữ nguyên trạng thái"
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "USER_015_CANCEL_UNLOCK",
@@ -9486,7 +9502,8 @@
           "printedPage": 25,
           "latexSection": "UC004: tạo tài khoản với vai trò ban đầu; hủy thao tác giữ nguyên trạng thái"
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "RBAC_007_TEACHER_ADMIN",
@@ -9504,7 +9521,8 @@
           "pdfPage": 30,
           "printedPage": 28
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "RBAC_007_ADMIN_STUDENT",
@@ -9522,7 +9540,8 @@
           "pdfPage": 30,
           "printedPage": 28
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "RBAC_008_TEACHER",
@@ -9540,7 +9559,8 @@
           "pdfPage": 30,
           "printedPage": 28
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "RBAC_008_STUDENT",
@@ -9558,7 +9578,8 @@
           "pdfPage": 30,
           "printedPage": 28
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "TCHR_005",
@@ -9576,7 +9597,8 @@
           "pdfPage": 33,
           "printedPage": 31
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "TCHR_006",
@@ -9594,7 +9616,8 @@
           "pdfPage": 33,
           "printedPage": 31
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "STDT_005_NAME",
@@ -9612,7 +9635,8 @@
           "pdfPage": 36,
           "printedPage": 34
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "STDT_005_EMAIL",
@@ -9630,7 +9654,8 @@
           "pdfPage": 36,
           "printedPage": 34
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "STDT_005_INVALID_EMAIL",
@@ -9648,7 +9673,8 @@
           "pdfPage": 36,
           "printedPage": 34
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "CLV_004_EMPTY_TEACHER",
@@ -9666,7 +9692,8 @@
           "pdfPage": 44,
           "printedPage": 42
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "CLV_005_STUDENT",
@@ -9684,7 +9711,8 @@
           "pdfPage": 44,
           "printedPage": 42
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "CLV_005_TEACHER",
@@ -9702,7 +9730,8 @@
           "pdfPage": 44,
           "printedPage": 42
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "ASG_023_SPEAKING",
@@ -9720,7 +9749,8 @@
           "pdfPage": 50,
           "printedPage": 48
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "ASG_024_TITLE_BELOW",
@@ -9743,7 +9773,8 @@
           "sha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c",
           "rule": "tiêu đề max là 200"
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "ASG_024_TITLE_AT",
@@ -9766,7 +9797,8 @@
           "sha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c",
           "rule": "tiêu đề max là 200"
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "ASG_024_TITLE_ABOVE",
@@ -9789,7 +9821,8 @@
           "sha256": "3c58a57f885b27eb5fc40768077f1f01e5e874b455a40b8ac580507377f3ee9c",
           "rule": "tiêu đề max là 200"
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "ASG_025_CANCEL_PUBLISH",
@@ -9807,7 +9840,8 @@
           "pdfPage": 53,
           "printedPage": 51
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "ASG_026_BLOCK_EXISTING_ATTEMPT",
@@ -9825,7 +9859,8 @@
           "pdfPage": 55,
           "printedPage": 53
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "GRD_017_SPEAKING",
@@ -9843,7 +9878,8 @@
           "pdfPage": 79,
           "printedPage": 77
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "GRD_018_LISTENING_ZERO",
@@ -9861,7 +9897,8 @@
           "pdfPage": 91,
           "printedPage": 89
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "GRD_018_LISTENING_HALF",
@@ -9879,7 +9916,8 @@
           "pdfPage": 91,
           "printedPage": 89
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "GRD_018_LISTENING_FULL",
@@ -9897,7 +9935,8 @@
           "pdfPage": 91,
           "printedPage": 89
         }
-      }
+      },
+      "qaseSyncStatus": "SYNCHRONIZED"
     },
     {
       "id": "WRT_FILE_SIZE_BELOW",
@@ -9912,7 +9951,7 @@
         "DEC-WRITING-FILE-FORMATS",
         "DEC-WRITING-DOCUMENT-WORDS"
       ],
-      "qaseSyncStatus": "UNMAPPED",
+      "qaseSyncStatus": "SYNCHRONIZED",
       "addedInCampaign": "requirements-confirmation-20261120",
       "priority": "Trung bình"
     },
@@ -9929,7 +9968,7 @@
         "DEC-WRITING-FILE-FORMATS",
         "DEC-WRITING-DOCUMENT-WORDS"
       ],
-      "qaseSyncStatus": "UNMAPPED",
+      "qaseSyncStatus": "SYNCHRONIZED",
       "addedInCampaign": "requirements-confirmation-20261120",
       "priority": "Cao"
     },
@@ -9946,7 +9985,7 @@
         "DEC-WRITING-FILE-FORMATS",
         "DEC-WRITING-DOCUMENT-WORDS"
       ],
-      "qaseSyncStatus": "UNMAPPED",
+      "qaseSyncStatus": "SYNCHRONIZED",
       "addedInCampaign": "requirements-confirmation-20261120",
       "priority": "Cao"
     },
@@ -9963,7 +10002,7 @@
         "DEC-WRITING-FILE-FORMATS",
         "DEC-WRITING-DOCUMENT-WORDS"
       ],
-      "qaseSyncStatus": "UNMAPPED",
+      "qaseSyncStatus": "SYNCHRONIZED",
       "addedInCampaign": "requirements-confirmation-20261120",
       "priority": "Cao"
     },
@@ -9980,7 +10019,7 @@
         "DEC-WRITING-FILE-FORMATS",
         "DEC-WRITING-DOCUMENT-WORDS"
       ],
-      "qaseSyncStatus": "UNMAPPED",
+      "qaseSyncStatus": "SYNCHRONIZED",
       "addedInCampaign": "requirements-confirmation-20261120",
       "priority": "Trung bình"
     },
@@ -9997,7 +10036,7 @@
         "DEC-WRITING-FILE-FORMATS",
         "DEC-WRITING-DOCUMENT-WORDS"
       ],
-      "qaseSyncStatus": "UNMAPPED",
+      "qaseSyncStatus": "SYNCHRONIZED",
       "addedInCampaign": "requirements-confirmation-20261120",
       "priority": "Cao"
     },
@@ -10014,7 +10053,7 @@
         "DEC-WRITING-FILE-FORMATS",
         "DEC-WRITING-DOCUMENT-WORDS"
       ],
-      "qaseSyncStatus": "UNMAPPED",
+      "qaseSyncStatus": "SYNCHRONIZED",
       "addedInCampaign": "requirements-confirmation-20261120",
       "priority": "Cao"
     },
@@ -10031,7 +10070,7 @@
         "DEC-WRITING-FILE-FORMATS",
         "DEC-WRITING-DOCUMENT-WORDS"
       ],
-      "qaseSyncStatus": "UNMAPPED",
+      "qaseSyncStatus": "SYNCHRONIZED",
       "addedInCampaign": "requirements-confirmation-20261120",
       "priority": "Cao"
     },
@@ -10048,7 +10087,7 @@
         "DEC-WRITING-FILE-FORMATS",
         "DEC-WRITING-DOCUMENT-WORDS"
       ],
-      "qaseSyncStatus": "UNMAPPED",
+      "qaseSyncStatus": "SYNCHRONIZED",
       "addedInCampaign": "requirements-confirmation-20261120",
       "priority": "Cao"
     },
@@ -10065,7 +10104,7 @@
         "DEC-WRITING-FILE-FORMATS",
         "DEC-WRITING-DOCUMENT-WORDS"
       ],
-      "qaseSyncStatus": "UNMAPPED",
+      "qaseSyncStatus": "SYNCHRONIZED",
       "addedInCampaign": "requirements-confirmation-20261120",
       "priority": "Cao"
     },
@@ -10082,7 +10121,7 @@
         "DEC-WRITING-FILE-FORMATS",
         "DEC-WRITING-DOCUMENT-WORDS"
       ],
-      "qaseSyncStatus": "UNMAPPED",
+      "qaseSyncStatus": "SYNCHRONIZED",
       "addedInCampaign": "requirements-confirmation-20261120",
       "priority": "Cao"
     },
@@ -10099,7 +10138,7 @@
         "DEC-WRITING-FILE-FORMATS",
         "DEC-WRITING-DOCUMENT-WORDS"
       ],
-      "qaseSyncStatus": "UNMAPPED",
+      "qaseSyncStatus": "SYNCHRONIZED",
       "addedInCampaign": "requirements-confirmation-20261120",
       "priority": "Cao"
     },
@@ -10116,7 +10155,7 @@
         "DEC-WRITING-FILE-FORMATS",
         "DEC-WRITING-DOCUMENT-WORDS"
       ],
-      "qaseSyncStatus": "UNMAPPED",
+      "qaseSyncStatus": "SYNCHRONIZED",
       "addedInCampaign": "requirements-confirmation-20261120",
       "priority": "Cao"
     },
@@ -10135,7 +10174,7 @@
         "SRS-UC007",
         "DEC-STUDENT-CODE-AUTO"
       ],
-      "qaseSyncStatus": "UNMAPPED",
+      "qaseSyncStatus": "SYNCHRONIZED",
       "sourceReferences": {
         "PM": {
           "decisionId": "DEC-STUDENT-CODE-AUTO"
@@ -10157,7 +10196,7 @@
         "SRS-UC007",
         "DEC-STUDENT-CODE-AUTO"
       ],
-      "qaseSyncStatus": "UNMAPPED",
+      "qaseSyncStatus": "SYNCHRONIZED",
       "sourceReferences": {
         "PM": {
           "decisionId": "DEC-STUDENT-CODE-AUTO"
@@ -10179,7 +10218,7 @@
         "SRS-UC007",
         "DEC-STUDENT-CODE-AUTO"
       ],
-      "qaseSyncStatus": "UNMAPPED",
+      "qaseSyncStatus": "SYNCHRONIZED",
       "sourceReferences": {
         "PM": {
           "decisionId": "DEC-STUDENT-CODE-AUTO"
@@ -10200,7 +10239,7 @@
       "requirementDecisionIds": [
         "DEC-CLASS-CODE-POLICY"
       ],
-      "qaseSyncStatus": "UNMAPPED",
+      "qaseSyncStatus": "SYNCHRONIZED",
       "sourceReferences": {
         "PM": {
           "decisionId": "DEC-CLASS-CODE-POLICY"
@@ -10221,7 +10260,7 @@
       "requirementDecisionIds": [
         "DEC-CLASS-CODE-POLICY"
       ],
-      "qaseSyncStatus": "UNMAPPED",
+      "qaseSyncStatus": "SYNCHRONIZED",
       "sourceReferences": {
         "PM": {
           "decisionId": "DEC-CLASS-CODE-POLICY"
@@ -10242,7 +10281,7 @@
       "requirementDecisionIds": [
         "DEC-ASSIGNMENT-SOFT-DELETE"
       ],
-      "qaseSyncStatus": "UNMAPPED",
+      "qaseSyncStatus": "SYNCHRONIZED",
       "sourceReferences": {
         "PM": {
           "decisionId": "DEC-ASSIGNMENT-SOFT-DELETE"
@@ -10263,7 +10302,7 @@
       "requirementDecisionIds": [
         "DEC-ASSIGNMENT-SOFT-DELETE"
       ],
-      "qaseSyncStatus": "UNMAPPED",
+      "qaseSyncStatus": "SYNCHRONIZED",
       "sourceReferences": {
         "PM": {
           "decisionId": "DEC-ASSIGNMENT-SOFT-DELETE"
@@ -10284,7 +10323,7 @@
       "requirementDecisionIds": [
         "DEC-ATTEMPT-LOWER-AFTER-SUBMIT"
       ],
-      "qaseSyncStatus": "UNMAPPED",
+      "qaseSyncStatus": "SYNCHRONIZED",
       "sourceReferences": {
         "PM": {
           "decisionId": "DEC-ATTEMPT-LOWER-AFTER-SUBMIT"
@@ -10305,7 +10344,7 @@
       "requirementDecisionIds": [
         "DEC-ATTEMPT-LOWER-AFTER-SUBMIT"
       ],
-      "qaseSyncStatus": "UNMAPPED",
+      "qaseSyncStatus": "SYNCHRONIZED",
       "sourceReferences": {
         "PM": {
           "decisionId": "DEC-ATTEMPT-LOWER-AFTER-SUBMIT"
@@ -10326,7 +10365,7 @@
       "requirementDecisionIds": [
         "DEC-ATTEMPT-LOWER-AFTER-SUBMIT"
       ],
-      "qaseSyncStatus": "UNMAPPED",
+      "qaseSyncStatus": "SYNCHRONIZED",
       "sourceReferences": {
         "PM": {
           "decisionId": "DEC-ATTEMPT-LOWER-AFTER-SUBMIT"
@@ -12889,10 +12928,790 @@
       "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
       "executionMode": "selenium",
       "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "LOGOUT_008_STUDENT_MULTI_TAB_GUARD",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Xác thực",
+      "requirement": "UC002",
+      "title": "Đăng xuất Student ở tab 1 vô hiệu hóa phiên trên tab 2",
+      "precondition": "Tài khoản Student đang đăng nhập đồng thời 2 tab trình duyệt",
+      "steps": "1. Đăng nhập Student ở tab 1.\n2. Mở tab 2 vào /student/classes.\n3. Đăng xuất tại tab 1.\n4. Tải lại tab 2 và kiểm tra chuyển hướng về /login.",
+      "testData": "Tài khoản Student thử nghiệm ACTIVE",
+      "expected": "Tab 2 bị xóa token và chuyển hướng về màn hình đăng nhập.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "LOGOUT_009_RELOGIN_DIFFERENT_ROLE",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Xác thực",
+      "requirement": "UC002",
+      "title": "Đăng xuất Teacher và đăng nhập lại bằng vai trò Student không bị lẫn phiên",
+      "precondition": "Tài khoản Teacher và Student thử nghiệm ACTIVE",
+      "steps": "1. Đăng nhập Teacher.\n2. Thực hiện đăng xuất hoàn chỉnh.\n3. Đăng nhập lại bằng tài khoản Student.\n4. Xác minh đường dẫn và thông tin /users/me.",
+      "testData": "Tài khoản Teacher và Student ACTIVE",
+      "expected": "Không lưu vết quyền Teacher; phiên mới thuộc đúng Student.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "TCHR_010_SEARCH_NO_RESULT_AND_RESET",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Quản trị",
+      "requirement": "UC006",
+      "title": "Tìm kiếm giáo viên không có kết quả và xóa bộ lọc để khôi phục danh sách",
+      "precondition": "Admin đã đăng nhập tại /admin/teachers",
+      "steps": "1. Mở trang Quản lý giáo viên.\n2. Nhập từ khóa không tồn tại.\n3. Xác minh trạng thái rỗng.\n4. Xóa bộ lọc và xác minh danh sách khôi phục.",
+      "testData": "Từ khóa không khớp: no_matching_teacher_qa_999",
+      "expected": "Hiển thị giải thích không tìm thấy và khôi phục danh sách giáo viên khi xóa từ khóa.",
+      "priority": "Trung bình",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "MEM_009_DUPLICATE_ADD_GUARD",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Lớp học",
+      "requirement": "UC009",
+      "title": "Ngăn thêm trùng học viên đã thuộc danh sách thành viên lớp",
+      "precondition": "Lớp học đã có sẵn 1 học viên thử nghiệm",
+      "steps": "1. Gửi yêu cầu thêm lại cùng studentId vào lớp.\n2. Xác minh API từ chối 400/409.\n3. Đọc lại danh sách thành viên xác nhận không trùng.",
+      "testData": "Lớp thử nghiệm và studentId đã gán",
+      "expected": "Hệ thống từ chối trùng lặp và chỉ giữ 1 bản ghi thành viên duy nhất.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "MEM_010_STUDENT_CANNOT_MUTATE_MEMBERS",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Lớp học",
+      "requirement": "UC009",
+      "title": "Học viên bị từ chối khi gọi API thêm hoặc xóa thành viên lớp học",
+      "precondition": "Tài khoản Student đã đăng nhập",
+      "steps": "1. Đăng nhập Student.\n2. Gọi POST và DELETE tới endpoint quản lý thành viên lớp.\n3. Xác minh phản hồi 403/404.",
+      "testData": "Student JWT + classId hiện hành",
+      "expected": "Hệ thống chặn toàn bộ thao tác thay đổi thành viên lớp từ Student.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC010_EXT_STUDENT_CLASS_SEARCH_AND_RESET",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Lớp học",
+      "requirement": "UC010",
+      "title": "Học viên tìm kiếm lớp học theo từ khóa, xử lý không kết quả và khôi phục danh sách",
+      "precondition": "Học viên đã tham gia ít nhất 1 lớp học",
+      "steps": "1. Mở /student/classes.\n2. Tìm đúng tên lớp.\n3. Tìm từ khóa rỗng kết quả.\n4. Xóa tìm kiếm xác nhận khôi phục lớp.",
+      "testData": "Từ khóa khớp và không khớp",
+      "expected": "Hiển thị chính xác lớp khớp từ khóa và khôi phục danh sách khi xóa lọc.",
+      "priority": "Trung bình",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC010_EXT_TEACHER_CLASS_VIEW_CONSISTENT",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Lớp học",
+      "requirement": "UC010",
+      "title": "Đối chiếu danh sách lớp của Giáo viên giữa UI và API phân công",
+      "precondition": "Giáo viên đã được phân công lớp thử nghiệm",
+      "steps": "1. Gọi GET /classes với phiên Teacher.\n2. Mở /teacher/classes trên UI.\n3. Đối chiếu sự xuất hiện của lớp được phân công.",
+      "testData": "Teacher token + classId",
+      "expected": "UI /teacher/classes hiển thị nhất quán dữ liệu lớp từ API.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC013_EXT_PUBLISH_EMPTY_DRAFT_REJECTED",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Bài tập",
+      "requirement": "UC013",
+      "title": "Từ chối mở bài tập nháp chưa có module hoặc câu hỏi",
+      "precondition": "Bài tập DRAFT chưa tạo module",
+      "steps": "1. Tạo bài tập DRAFT rỗng.\n2. Gửi yêu cầu chuyển sang PUBLISHED.\n3. Kiểm tra HTTP 400/422 và trạng thái vẫn DRAFT.",
+      "testData": "assignmentId không có module",
+      "expected": "Hệ thống từ chối mở bài rỗng và giữ nguyên trạng thái DRAFT.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC013_EXT_PUBLISHED_VISIBLE_TO_STUDENT",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Bài tập",
+      "requirement": "UC013",
+      "title": "Bài tập sau khi mở (PUBLISHED) hiển thị ngay trong danh sách bài tập của Học viên",
+      "precondition": "Bài tập DRAFT đủ module và câu hỏi",
+      "steps": "1. Giáo viên mở bài tập.\n2. Đăng nhập Student vào /student/assignments.\n3. Xác minh tiêu đề bài tập hiển thị.",
+      "testData": "Bài tập READING DRAFT -> PUBLISHED",
+      "expected": "Học viên thấy bài tập vừa mở và API trả status PUBLISHED.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC014_EXT_CLOSED_ASSIGNMENT_BLOCKS_SUBMIT_API",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Bài tập",
+      "requirement": "UC014",
+      "title": "Bài tập đã khóa chặn Học viên khởi tạo lượt làm mới qua API",
+      "precondition": "Bài tập ở trạng thái CLOSED",
+      "steps": "1. Đăng nhập Student.\n2. Gọi POST /assignments/{id}/submissions.\n3. Kiểm tra mã từ chối 400/403/409.",
+      "testData": "closedItem.id",
+      "expected": "Không cho phép bắt đầu lượt làm bài mới khi bài tập đã khóa.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC015_EXT_FOREIGN_STUDENT_VIEW_DENIED",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Làm bài",
+      "requirement": "UC015",
+      "title": "Học viên ngoài lớp bị chặn xem chi tiết bài tập của lớp khác",
+      "precondition": "Bài tập PUBLISHED thuộc lớp không chứa học viên",
+      "steps": "1. Đăng nhập Student.\n2. Gọi GET chi tiết bài và truy cập overview URL lớp khác.\n3. Xác minh từ chối và không lộ tiêu đề bài.",
+      "testData": "foreignItem.id",
+      "expected": "Chặn 403/404 và không lộ thông tin bài tập lớp ngoài.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC017_EXT_SPEAKING_PROMPT_AND_CONTROLS_VISIBLE",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Làm bài",
+      "requirement": "UC017",
+      "title": "Không gian làm bài Speaking hiển thị đầy đủ đề bài và nút điều khiển ghi âm",
+      "precondition": "Bài tập SPEAKING đã mở",
+      "steps": "1. Student bắt đầu bài Speaking.\n2. Kiểm tra hiển thị hướng dẫn đề bài và nút .speaking-btn-record.",
+      "testData": "Bài tập SPEAKING",
+      "expected": "Đề bài và nút ghi âm hiển thị đầy đủ, sẵn sàng tương tác.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC017_EXT_SPEAKING_RELOAD_KEEPS_IN_PROGRESS",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Làm bài",
+      "requirement": "UC017",
+      "title": "Tải lại trang khi đang làm bài Speaking giữ nguyên trạng thái IN_PROGRESS",
+      "precondition": "Student đã mở phiên làm bài Speaking",
+      "steps": "1. Bắt đầu làm bài Speaking.\n2. Reload trình duyệt.\n3. Kiểm tra nút ghi âm và trạng thái IN_PROGRESS qua API.",
+      "testData": "Phiên Speaking IN_PROGRESS",
+      "expected": "Không mất phiên làm bài đang mở khi tải lại trang.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC018_EXT_PASSAGE_AND_QUESTION_VISIBLE",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Làm bài",
+      "requirement": "UC018",
+      "title": "Giao diện làm bài Reading hiển thị đầy đủ nội dung đọc hiểu và ô trả lời",
+      "precondition": "Bài tập READING có ít nhất 1 câu hỏi",
+      "steps": "1. Bắt đầu làm bài Reading.\n2. Xác minh hiển thị nội dung bài đọc và ô nhập đáp án.",
+      "testData": "Bài tập READING",
+      "expected": "Đoạn văn và câu hỏi hiển thị đầy đủ, rõ ràng.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC018_EXT_DRAFT_SHORT_ANSWER_RELOAD_PERSISTS",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Làm bài",
+      "requirement": "UC018",
+      "title": "Đáp án đang nhập trên bài Reading được bảo toàn sau khi reload trang",
+      "precondition": "Student đang làm bài Reading",
+      "steps": "1. Nhập đáp án vào ô trả lời.\n2. Chờ tự động lưu.\n3. Reload trang và kiểm tra giá trị còn giữ.",
+      "testData": "Chuỗi: persisted-reading-ans",
+      "expected": "Giá trị đã nhập được giữ nguyên sau khi tải lại.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC019_EXT_AUDIO_SOURCE_LOADED",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Làm bài",
+      "requirement": "UC019",
+      "title": "Không gian làm bài Listening nạp hợp lệ nguồn âm thanh cho thẻ Audio",
+      "precondition": "Bài tập LISTENING đã upload file WAV nguồn",
+      "steps": "1. Mở bài Listening.\n2. Kiểm tra thuộc tính src/currentSrc của phần tử audio.",
+      "testData": "File audio WAV gắn module",
+      "expected": "Trình duyệt nhận được đường dẫn HTTPS hợp lệ của tệp nghe.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC019_EXT_LISTENING_ANSWER_PERSISTS_RELOAD",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Làm bài",
+      "requirement": "UC019",
+      "title": "Đáp án bài Listening đang nhập được lưu và khôi phục khi reload trang",
+      "precondition": "Student đang làm bài Listening",
+      "steps": "1. Nhập câu trả lời Listening.\n2. Chờ lưu nháp.\n3. Reload và kiểm tra lại ô nhập.",
+      "testData": "Chuỗi: listening-draft-val",
+      "expected": "Dữ liệu đáp án vẫn tồn tại đúng sau khi reload trang.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC020_EXT_REVIEW_SCREEN_SHOWS_ANSWERED_STATE",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Làm bài",
+      "requirement": "UC020",
+      "title": "Màn hình tổng quan rà soát trước khi nộp phản ánh đúng trạng thái đã trả lời",
+      "precondition": "Student đã trả lời câu hỏi trong bài Reading",
+      "steps": "1. Nhập đáp án bài Reading.\n2. Mở màn tổng quan rà soát.\n3. Xác minh trạng thái hiển thị.",
+      "testData": "Bài Reading đang làm",
+      "expected": "Hiển thị chính xác tiến độ/trạng thái bài đang làm trước khi nộp.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC020_EXT_RETURN_FROM_OVERVIEW_TO_WORKSPACE",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Làm bài",
+      "requirement": "UC020",
+      "title": "Từ màn rà soát quay lại bài làm vẫn giữ nguyên đáp án đã nhập",
+      "precondition": "Student đang có bài làm dở ở màn tổng quan",
+      "steps": "1. Nhập đáp án rồi ra màn tổng quan.\n2. Nhấn Tiếp tục làm bài.\n3. Kiểm tra lại giá trị ô trả lời.",
+      "testData": "Chuỗi: keep-on-return",
+      "expected": "Đáp án cũ được nạp lại nguyên vẹn khi quay vào chỉnh sửa.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC021_EXT_DRAFT_NOT_MARKED_SUBMITTED_BEFORE_CONFIRM",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Làm bài",
+      "requirement": "UC021",
+      "title": "Bản nháp trước khi nhấn xác nhận nộp không được đánh dấu đã nộp chính thức",
+      "precondition": "Bài Reading đang làm chưa bấm nộp",
+      "steps": "1. Làm bài Reading nhưng chưa bấm Nộp bài.\n2. Kiểm tra danh sách lần làm qua API.\n3. Xác nhận submittedAt là null.",
+      "testData": "Bài Reading draft",
+      "expected": "Trạng thái vẫn là IN_PROGRESS và chưa ghi nhận submittedAt.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC022_EXT_MAX_ATTEMPT_LIMIT_BLOCKED",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Làm bài",
+      "requirement": "UC022",
+      "title": "Chặn tạo thêm lượt làm mới khi đã đạt tối đa maxSubmissions",
+      "precondition": "Bài tập giới hạn maxSubmissions = 1",
+      "steps": "1. Student nộp thành công lượt 1.\n2. Thử tạo lượt làm bài thứ 2 qua API.\n3. Kiểm tra bị từ chối 400/403/409.",
+      "testData": "maxSubmissions = 1",
+      "expected": "Hệ thống từ chối lượt vượt giới hạn tối đa.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC022_EXT_SECOND_ATTEMPT_INCREMENTS_COUNT",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Làm bài",
+      "requirement": "UC022",
+      "title": "Cho phép làm lại lượt 2 khi chưa vượt maxSubmissions = 2",
+      "precondition": "Bài tập giới hạn maxSubmissions = 2",
+      "steps": "1. Student nộp lượt 1.\n2. Tạo lượt làm thứ 2.\n3. Xác minh danh sách có 2 lần làm độc lập.",
+      "testData": "maxSubmissions = 2",
+      "expected": "Tạo thành công lượt 2 và tổng số lần làm bằng 2.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC023_EXT_GRADED_STATUS_VISIBLE_ON_STUDENT_LIST",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Làm bài",
+      "requirement": "UC023",
+      "title": "Danh sách bài tập Học viên cập nhật trạng thái Đã chấm sau khi hoàn tất chấm điểm",
+      "precondition": "Bài Writing đã nộp và được Teacher chấm chính thức 9 điểm",
+      "steps": "1. Teacher chấm điểm bài nộp.\n2. Student mở /student/assignments.\n3. Kiểm tra thẻ bài hiển thị trạng thái Đã chấm.",
+      "testData": "Bài Writing đã chấm 9/10",
+      "expected": "Thẻ bài tập phía Học viên hiển thị đúng nhãn Đã chấm.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC023_EXT_TEACHER_SUBMISSIONS_SHOWS_SUBMITTED_COUNT",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Làm bài",
+      "requirement": "UC023",
+      "title": "Giáo viên xem được trạng thái bài nộp của Học viên trong màn quản lý bài nộp",
+      "precondition": "Học viên đã nộp bài Writing",
+      "steps": "1. Teacher mở /teacher/assignments/{id}/submissions.\n2. Xác minh tên học viên và trạng thái bài nộp hiển thị.",
+      "testData": "submissionId đã nộp",
+      "expected": "Hiển thị chính xác bài đã nộp của học viên trên bảng Giáo viên.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC024_EXT_NEGATIVE_SCORE_REJECTED",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Chấm điểm",
+      "requirement": "UC024",
+      "title": "Từ chối điểm âm khi Giáo viên chấm bài thủ công",
+      "precondition": "Giáo viên đang mở màn chấm bài Writing",
+      "steps": "1. Nhập điểm -2 vào ô điểm.\n2. Nhấn Lưu điểm.\n3. Kiểm tra điểm âm không được lưu xuống API.",
+      "testData": "finalScore = -2",
+      "expected": "Hệ thống từ chối điểm nhỏ hơn 0 và không ghi nhận vào CSDL.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC025_EXT_STUDENT_CANNOT_TRIGGER_WRITING_AI",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Chấm điểm AI",
+      "requirement": "UC025",
+      "title": "Học viên bị chặn quyền gọi API kích hoạt AI chấm bài viết",
+      "precondition": "Bài Writing đã nộp của học viên",
+      "steps": "1. Đăng nhập Student.\n2. Gọi POST /submission-modules/{id}/grading/ai-analyze.\n3. Xác minh từ chối 403/404.",
+      "testData": "Student JWT + submissionModuleId",
+      "expected": "Hệ thống từ chối quyền kích hoạt AI từ vai trò Student.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC026_EXT_STUDENT_CANNOT_TRIGGER_SPEAKING_AI",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Chấm điểm AI",
+      "requirement": "UC026",
+      "title": "Học viên bị từ chối quyền gọi API AI đánh giá bài Nói",
+      "precondition": "Bài Speaking đã nộp",
+      "steps": "1. Đăng nhập Student.\n2. Gọi endpoint AI analyze cho module Speaking.\n3. Kiểm tra 403/404.",
+      "testData": "Student JWT",
+      "expected": "Không cho phép Student tự kích hoạt chấm AI bài Nói.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC026_EXT_TEACHER_GRADES_SPEAKING_MANUALLY_BEFORE_AI",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Chấm điểm AI",
+      "requirement": "UC026",
+      "title": "Giáo viên chủ động chấm thủ công bài Speaking độc lập với gợi ý AI",
+      "precondition": "Bài Speaking đang chờ chấm",
+      "steps": "1. Giáo viên mở màn chấm bài Speaking.\n2. Nhập điểm 7.5 và nhận xét thủ công.\n3. Lưu và kiểm tra trạng thái COMPLETED.",
+      "testData": "finalScore = 7.5",
+      "expected": "Chấm thủ công bài Nói thành công ngay cả khi không dùng AI.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC027_EXT_CASE_INSENSITIVE_SHORT_ANSWER",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Chấm điểm",
+      "requirement": "UC027",
+      "title": "Chấm tự động Reading chuẩn hóa khoảng trắng và không phân biệt hoa thường",
+      "precondition": "Câu trả lời đúng: London; Học viên nhập: '  london  '",
+      "steps": "1. Nộp bài Reading với '  london  '.\n2. Chờ hệ thống tự chấm.\n3. Kiểm tra điểm đạt 10.",
+      "testData": "Đáp án: London | Nộp: '  london  '",
+      "expected": "Chấm tự động chấp nhận không phân biệt hoa thường và đạt 10/10.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC027_EXT_ZERO_SCORE_ALL_WRONG",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Chấm điểm",
+      "requirement": "UC027",
+      "title": "Chấm tự động Reading ghi nhận chính xác 0 điểm khi sai toàn bộ câu hỏi",
+      "precondition": "Bài Reading đáp án sai hoàn toàn",
+      "steps": "1. Nộp bài Reading sai tất cả câu.\n2. Kiểm tra finalScore sau khi auto-grade.",
+      "testData": "Đáp án sai hoàn toàn",
+      "expected": "finalScore chính xác bằng 0, không null.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC028_EXT_CASE_INSENSITIVE_LISTENING",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Chấm điểm",
+      "requirement": "UC028",
+      "title": "Chấm tự động Listening chuẩn hóa khoảng trắng và không phân biệt hoa thường",
+      "precondition": "Bài Listening câu trả lời ngắn: Station",
+      "steps": "1. Nộp đáp án '  STATION '.\n2. Chờ hệ thống tự chấm.\n3. Kiểm tra finalScore = 10.",
+      "testData": "Đáp án: Station | Nộp: '  STATION '",
+      "expected": "Hệ thống chấm đúng và cấp tối đa 10 điểm.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC028_EXT_ZERO_SCORE_LISTENING_ALL_WRONG",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Chấm điểm",
+      "requirement": "UC028",
+      "title": "Chấm tự động Listening trả về 0 điểm khi học viên làm sai toàn bộ",
+      "precondition": "Bài Listening đáp án sai",
+      "steps": "1. Nộp bài Listening với câu trả lời sai.\n2. Kiểm tra kết quả tự chấm.",
+      "testData": "Đáp án sai hoàn toàn",
+      "expected": "Trạng thái COMPLETED với finalScore = 0.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC029_EXT_PENDING_SUBMISSION_NOT_SHOWN_AS_ZERO",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Chấm điểm",
+      "requirement": "UC029",
+      "title": "Bài nộp đang Chờ chấm không bị hiển thị nhầm thành điểm 0 trên Bảng điểm",
+      "precondition": "Bài Writing vừa nộp chưa chấm",
+      "steps": "1. Mở /student/grades.\n2. Kiểm tra ô điểm của bài đang Chờ chấm.",
+      "testData": "Bài Writing PENDING",
+      "expected": "Không hiển thị 0/10 giả tạo cho bài đang chờ chấm.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC029_EXT_STUDENT_CAN_ACCESS_GRADES_VIA_MENU",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Chấm điểm",
+      "requirement": "UC029",
+      "title": "Học viên truy cập màn hình Xem điểm số qua điều hướng giao diện chuẩn",
+      "precondition": "Học viên đã đăng nhập",
+      "steps": "1. Vào dashboard Student.\n2. Mở màn Bảng điểm (/student/grades).\n3. Xác minh bảng điểm hiển thị.",
+      "testData": "Tài khoản Student",
+      "expected": "Truy cập thành công màn Bảng điểm không lỗi tải.",
+      "priority": "Trung bình",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC030_EXT_AUDIT_LOG_CREATED_ON_SCORE_EDIT",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Chấm điểm",
+      "requirement": "UC030",
+      "title": "Chỉnh sửa điểm đã chấm tạo đúng lịch sử biến động điểm và lý do",
+      "precondition": "Bài Writing đã chấm điểm gốc là 6",
+      "steps": "1. Giáo viên sửa điểm từ 6 lên 8 kèm lý do.\n2. Gọi API change-logs kiểm tra lịch sử.",
+      "testData": "6 -> 8, reason: Re-evaluated grammar section",
+      "expected": "Lưu chính xác oldScore=6, newScore=8 và lý do sửa điểm.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC030_EXT_ADMIN_VIEW_AUDIT_GRADINGS_PAGE",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Chấm điểm",
+      "requirement": "UC030",
+      "title": "Admin truy cập màn hình Lịch sử chỉnh sửa điểm toàn hệ thống",
+      "precondition": "Admin đã đăng nhập",
+      "steps": "1. Điều hướng tới /admin/audit/gradings.\n2. Xác minh giao diện nhật ký điểm tải hoàn chỉnh.",
+      "testData": "Tài khoản Admin",
+      "expected": "Hiển thị đầy đủ trang nhật ký chỉnh sửa điểm.",
+      "priority": "Trung bình",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC031_EXT_STUDENT_ANALYTICS_ACCESSIBLE",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Kết quả và báo cáo",
+      "requirement": "UC031",
+      "title": "Học viên xem biểu đồ và tổng hợp kết quả học tập cá nhân trên /student/analytics",
+      "precondition": "Học viên đã đăng nhập",
+      "steps": "1. Lấy API progress của student.\n2. Mở /student/analytics.\n3. Kiểm tra giao diện phân tích kỹ năng.",
+      "testData": "studentId",
+      "expected": "Trang phân tích học tập tải và hiển thị đúng thông tin kỹ năng.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC031_EXT_FOREIGN_STUDENT_ANALYTICS_DENIED",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Kết quả và báo cáo",
+      "requirement": "UC031",
+      "title": "Học viên bị chặn xem kết quả học tập của học viên khác",
+      "precondition": "Tài khoản Student hiện hành",
+      "steps": "1. Gọi GET /reports/students/{otherId}/progress.\n2. Xác nhận API trả 403/404.",
+      "testData": "otherStudentId",
+      "expected": "Hệ thống bảo vệ dữ liệu riêng tư học tập, từ chối 403/404.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC032_EXT_TEACHER_FEEDBACK_VISIBLE_ON_RESULT",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Kết quả và báo cáo",
+      "requirement": "UC032",
+      "title": "Nhận xét chi tiết của Giáo viên hiển thị đầy đủ trong màn Xem bài chữa",
+      "precondition": "Bài Writing đã chấm với nhận xét cụ thể",
+      "steps": "1. Giáo viên lưu điểm 8.5 và nhận xét.\n2. Học viên mở chi tiết bài nộp.\n3. Kiểm tra nội dung nhận xét xuất hiện.",
+      "testData": "finalFeedback mẫu",
+      "expected": "Hiển thị nguyên văn nhận xét của giáo viên.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC032_EXT_STUDENT_FEEDBACK_LIST_ACCESSIBLE",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Kết quả và báo cáo",
+      "requirement": "UC032",
+      "title": "Học viên mở danh sách tổng hợp bài chữa (/student/feedback)",
+      "precondition": "Học viên đã đăng nhập",
+      "steps": "1. Mở /student/feedback.\n2. Xác minh màn hình hiển thị không lỗi 404/500.",
+      "testData": "Student JWT",
+      "expected": "Màn hình bài chữa và feedback tải hoàn chỉnh.",
+      "priority": "Trung bình",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC033_EXT_CREATE_AND_READ_STUDENT_EVALUATION",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Kết quả và báo cáo",
+      "requirement": "UC033",
+      "title": "Giáo viên tạo đánh giá định kỳ cho học viên và đối chiếu danh sách đánh giá",
+      "precondition": "Giáo viên của lớp thử nghiệm",
+      "steps": "1. Giáo viên tạo đánh giá qua API.\n2. Đọc lại danh sách đánh giá của học viên.\n3. Kiểm tra bản ghi mới tồn tại.",
+      "testData": "classId + studentId + comment",
+      "expected": "Lưu và trả về bản ghi đánh giá chính xác.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC033_EXT_STUDENT_CANNOT_CREATE_EVALUATION",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Kết quả và báo cáo",
+      "requirement": "UC033",
+      "title": "Học viên bị chặn khi gọi API tạo đánh giá của Giáo viên",
+      "precondition": "Tài khoản Student đã đăng nhập",
+      "steps": "1. Student gọi POST tạo evaluation.\n2. Xác nhận HTTP 403/404.",
+      "testData": "Student JWT",
+      "expected": "Ngăn chặn thành công thao tác sai vai trò.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC034_EXT_CLASS_PROGRESS_API_AND_UI_SYNC",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Kết quả và báo cáo",
+      "requirement": "UC034",
+      "title": "Bảng theo dõi tiến độ lớp học hiển thị đầy đủ thành viên lớp",
+      "precondition": "Lớp học đã có ít nhất 1 học viên",
+      "steps": "1. Teacher mở /teacher/classes/{id}/progress.\n2. Xác minh bảng tiến độ và tên học viên hiển thị.",
+      "testData": "classId thử nghiệm",
+      "expected": "Hiển thị đầy đủ bảng tiến độ và tên học viên thuộc lớp.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC034_EXT_STUDENT_DENIED_TEACHER_CLASS_PROGRESS",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Kết quả và báo cáo",
+      "requirement": "UC034",
+      "title": "Chặn Học viên truy cập trang theo dõi tiến độ lớp của Giáo viên",
+      "precondition": "Tài khoản Student đã đăng nhập",
+      "steps": "1. Điều hướng Student tới /teacher/classes/{id}/progress.\n2. Xác nhận bị chuyển hướng hoặc báo từ chối quyền.",
+      "testData": "Student JWT",
+      "expected": "Không lộ bảng điểm/tiến độ của các học viên khác trong lớp.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC035_EXT_TEACHER_DENIED_ADMIN_REPORTS",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Kết quả và báo cáo",
+      "requirement": "UC035",
+      "title": "Giáo viên và Học viên bị chặn truy cập API báo cáo tổng hợp toàn hệ thống của Admin",
+      "precondition": "Tài khoản Teacher đã đăng nhập",
+      "steps": "1. Teacher gọi GET /reports/overview và /reports/classes.\n2. Xác nhận API trả về 403.",
+      "testData": "Teacher JWT",
+      "expected": "Bảo mật báo cáo quản trị, từ chối mọi vai trò ngoài Admin.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "NFR_001_FORGOT_PASSWORD",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Phi chức năng",
+      "requirement": "USA01",
+      "title": "Nhãn và kiểm tra bắt buộc trên biểu mẫu Quên mật khẩu (/forgot-password)",
+      "precondition": "Phiên chưa đăng nhập",
+      "steps": "1. Mở /forgot-password.\n2. Audit nhãn ô email.",
+      "testData": "Form quên mật khẩu",
+      "expected": "Hiển thị đầy đủ nhãn nhìn thấy và chỉ báo bắt buộc.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "NFR_001_RESET_PASSWORD",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Phi chức năng",
+      "requirement": "USA01",
+      "title": "Kiểm tra hiển thị biểu mẫu/hướng dẫn Đặt lại mật khẩu (/reset-password)",
+      "precondition": "Phiên chưa đăng nhập",
+      "steps": "1. Mở /reset-password.\n2. Xác nhận trang hiển thị nội dung hợp lệ không trắng trang.",
+      "testData": "Route /reset-password",
+      "expected": "Trang hiển thị rõ hướng dẫn hoặc form đặt lại mật khẩu.",
+      "priority": "Trung bình",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "NFR_001_ADMIN_TEACHER_CREATE",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Phi chức năng",
+      "requirement": "USA01",
+      "title": "Nhãn biểu mẫu Tạo giáo viên (/admin/teachers/create)",
+      "precondition": "Admin đã đăng nhập",
+      "steps": "1. Mở /admin/teachers/create.\n2. Kiểm tra nhãn toàn bộ input đang hiển thị.",
+      "testData": "Form Tạo giáo viên",
+      "expected": "Mọi trường nhập đều có nhãn nhìn thấy và chỉ báo bắt buộc.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "NFR_001_ADMIN_STUDENT_CREATE",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Phi chức năng",
+      "requirement": "USA01",
+      "title": "Nhãn biểu mẫu Tạo học viên (/admin/students/create)",
+      "precondition": "Admin đã đăng nhập",
+      "steps": "1. Mở /admin/students/create.\n2. Kiểm tra nhãn toàn bộ input đang hiển thị.",
+      "testData": "Form Tạo học viên",
+      "expected": "Mọi trường nhập đều có nhãn nhìn thấy và chỉ báo bắt buộc.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "NFR_002_PROFILE_UPDATE",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Phi chức năng",
+      "requirement": "USA02",
+      "title": "Phản hồi trạng thái khi lưu cập nhật Hồ sơ cá nhân (/admin/profile)",
+      "precondition": "Admin đã đăng nhập",
+      "steps": "1. Mở /admin/profile.\n2. Nhấn Lưu thay đổi và kiểm tra thông báo.",
+      "testData": "Hồ sơ Admin",
+      "expected": "Hiển thị thông báo thành công rõ ràng sau khi lưu.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "NFR_002_PASSWORD_VALIDATION_FAIL",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Phi chức năng",
+      "requirement": "USA02",
+      "title": "Phản hồi lỗi rõ ràng khi nhập sai mật khẩu hiện tại ở tab Bảo mật",
+      "precondition": "Admin tại /admin/profile?tab=security",
+      "steps": "1. Nhập sai mật khẩu cũ.\n2. Nhấn Đổi mật khẩu.\n3. Kiểm tra thông báo lỗi.",
+      "testData": "Mật khẩu cũ sai",
+      "expected": "Hiển thị thông báo lỗi cụ thể, không báo thành công giả.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "NFR_009_ADMIN_CLASSES",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Phi chức năng",
+      "requirement": "USA06",
+      "title": "Tìm rỗng và khôi phục danh sách Lớp học (/admin/classes)",
+      "precondition": "Admin đã đăng nhập",
+      "steps": "1. Tìm từ khóa không khớp.\n2. Kiểm tra thông báo rỗng.\n3. Xóa tìm kiếm xác nhận khôi phục.",
+      "testData": "Từ khóa rỗng kết quả",
+      "expected": "Giải thích rõ danh sách trống và khôi phục lớp ban đầu.",
+      "priority": "Trung bình",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "NFR_009_ADMIN_TEACHERS",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Phi chức năng",
+      "requirement": "USA06",
+      "title": "Tìm rỗng và khôi phục danh sách Giáo viên (/admin/teachers)",
+      "precondition": "Admin đã đăng nhập",
+      "steps": "1. Tìm từ khóa không khớp.\n2. Kiểm tra thông báo rỗng.\n3. Xóa tìm kiếm xác nhận khôi phục.",
+      "testData": "Từ khóa rỗng kết quả",
+      "expected": "Hiển thị trạng thái rỗng rõ ràng và khôi phục danh sách.",
+      "priority": "Trung bình",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "NFR_009_ADMIN_STUDENTS",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Phi chức năng",
+      "requirement": "USA06",
+      "title": "Tìm rỗng và khôi phục danh sách Học viên (/admin/students)",
+      "precondition": "Admin đã đăng nhập",
+      "steps": "1. Tìm từ khóa không khớp.\n2. Kiểm tra thông báo rỗng.\n3. Xóa tìm kiếm xác nhận khôi phục.",
+      "testData": "Từ khóa rỗng kết quả",
+      "expected": "Hiển thị trạng thái rỗng rõ ràng và khôi phục danh sách.",
+      "priority": "Trung bình",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "NFR_009_ADMIN_AUDIT_GRADINGS",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Phi chức năng",
+      "requirement": "USA06",
+      "title": "Trạng thái không dữ liệu trên bộ lọc Nhật ký chấm điểm (/admin/audit/gradings)",
+      "precondition": "Admin đã đăng nhập",
+      "steps": "1. Mở /admin/audit/gradings.\n2. Lọc chuỗi không khớp và kiểm tra hiển thị.",
+      "testData": "Từ khóa không khớp",
+      "expected": "Hiển thị trạng thái không có bản ghi phù hợp, không vỡ giao diện.",
+      "priority": "Trung bình",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "NFR_009_TEACHER_CLASSES",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Phi chức năng",
+      "requirement": "USA06",
+      "title": "Tìm rỗng và khôi phục danh sách lớp Giáo viên (/teacher/classes)",
+      "precondition": "Giáo viên đã có lớp",
+      "steps": "1. Tìm từ khóa không khớp.\n2. Kiểm tra thông báo rỗng.\n3. Xóa bộ lọc khôi phục lớp.",
+      "testData": "Từ khóa không khớp",
+      "expected": "Hiển thị thông báo rỗng và khôi phục lại lớp của giáo viên.",
+      "priority": "Trung bình",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC014_EXT_CLOSED_LIST_BADGE_SYNC",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Bài tập",
+      "requirement": "UC014",
+      "title": "Bài tập đã khóa đồng bộ trạng thái Đã đóng giữa danh sách Giáo viên và tổng quan Học viên",
+      "precondition": "Bài tập ở trạng thái CLOSED",
+      "steps": "1. Teacher tìm bài CLOSED trên /teacher/assignments.\n2. Student mở trang overview bài đó.\n3. Kiểm tra nút Bắt đầu bị vô hiệu hóa.",
+      "testData": "closedItem.id",
+      "expected": "Hiển thị nhất quán trạng thái Đã đóng và khóa nút làm bài của Học viên.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC015_EXT_TEACHER_DETAIL_SHOWS_MODULES",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Làm bài",
+      "requirement": "UC015",
+      "title": "Giáo viên xem chi tiết bài tập hiển thị đầy đủ thông tin module và dữ liệu API khớp",
+      "precondition": "Bài tập READING đã mở",
+      "steps": "1. Mở /teacher/assignments/{id}.\n2. Đối chiếu tiêu đề và module READING với API GET /assignments/{id}.",
+      "testData": "item.id",
+      "expected": "Hiển thị đúng tiêu đề, kỹ năng READING và đầy đủ danh sách modules từ API.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC021_EXT_CLOSED_ASSIGNMENT_SUBMIT_API_DENIED",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Làm bài",
+      "requirement": "UC021",
+      "title": "Từ chối nộp bài chính thức khi bài tập vừa bị Giáo viên đóng (CLOSED)",
+      "precondition": "Học viên có lượt làm bài IN_PROGRESS; Giáo viên chuyển bài tập sang CLOSED",
+      "steps": "1. Tạo lượt làm bài khi PUBLISHED.\n2. Giáo viên chuyển trạng thái bài sang CLOSED.\n3. Học viên gọi POST /submissions/{id}/submit.\n4. Kiểm tra API từ chối 400/403/409.",
+      "testData": "submissionId hợp lệ, assignment CLOSED",
+      "expected": "Hệ thống từ chối nộp bài sau khi đóng và không ghi nhận submittedAt.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    },
+    {
+      "id": "UC025_EXT_AI_STATUS_VISIBLE_ON_GRADING_EDITOR",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Chấm điểm AI",
+      "requirement": "UC025",
+      "title": "Màn chấm bài Writing hiển thị đầy đủ công cụ kích hoạt AI gợi ý cho Giáo viên",
+      "precondition": "Bài Writing đã nộp chờ chấm",
+      "steps": "1. Giáo viên mở màn chấm bài Writing.\n2. Xác nhận hiển thị nút/vùng gợi ý AI và API grading trả về hợp lệ.",
+      "testData": "gradingId bài Writing",
+      "expected": "Hiển thị đầy đủ điều khiển gợi ý chấm bài bằng AI trên giao diện chấm điểm.",
+      "priority": "Trung bình",
+      "qaseSyncStatus": "SYNCHRONIZED"
     }
   ],
   "scopeNote": "USA01-06 covered by UI cases. MAI01-06 require source/CI/coverage evidence and cannot be inferred from Selenium pass rate.",
   "parentTotal": 170,
   "splitVersion": 1,
-  "additionsTotal": 164
+  "additionsTotal": 224
 }

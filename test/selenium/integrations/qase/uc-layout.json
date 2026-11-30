@@ -2219,6 +2219,386 @@
     "UC034_EXT_SEARCH_AND_STATUS_FILTER": {
       "qaseCaseId": 5573,
       "suiteId": 308
+    },
+    "NFR_002_LOGIN_FAIL": {
+      "qaseCaseId": 5583,
+      "suiteId": 310
+    },
+    "NFR_002_CREATE_FAIL": {
+      "qaseCaseId": 5581,
+      "suiteId": 310
+    },
+    "NFR_002_SUBMIT_FAIL": {
+      "qaseCaseId": 5584,
+      "suiteId": 310
+    },
+    "NFR_002_GRADING_FAIL": {
+      "qaseCaseId": 5582,
+      "suiteId": 310
+    },
+    "NFR_003_BACK_STUDENT_OVERVIEW": {
+      "qaseCaseId": 5588,
+      "suiteId": 310
+    },
+    "NFR_003_BACK_WRITING": {
+      "qaseCaseId": 5589,
+      "suiteId": 310
+    },
+    "NFR_003_BACK_SPEAKING": {
+      "qaseCaseId": 5587,
+      "suiteId": 310
+    },
+    "NFR_003_BACK_READING": {
+      "qaseCaseId": 5586,
+      "suiteId": 310
+    },
+    "NFR_003_BACK_LISTENING": {
+      "qaseCaseId": 5585,
+      "suiteId": 310
+    },
+    "NFR_008_CHROME_1920_WRITING": {
+      "qaseCaseId": 5601,
+      "suiteId": 310
+    },
+    "NFR_008_CHROME_1920_SPEAKING": {
+      "qaseCaseId": 5600,
+      "suiteId": 310
+    },
+    "NFR_008_CHROME_1920_READING": {
+      "qaseCaseId": 5598,
+      "suiteId": 310
+    },
+    "NFR_008_CHROME_1920_LISTENING": {
+      "qaseCaseId": 5597,
+      "suiteId": 310
+    },
+    "NFR_008_CHROME_1920_RESULT": {
+      "qaseCaseId": 5599,
+      "suiteId": 310
+    },
+    "NFR_008_CHROME_1920_ACCOUNTS_TABLE": {
+      "qaseCaseId": 5596,
+      "suiteId": 310
+    },
+    "NFR_008_CHROME_1366_WRITING": {
+      "qaseCaseId": 5595,
+      "suiteId": 310
+    },
+    "NFR_008_CHROME_1366_SPEAKING": {
+      "qaseCaseId": 5594,
+      "suiteId": 310
+    },
+    "NFR_008_CHROME_1366_READING": {
+      "qaseCaseId": 5592,
+      "suiteId": 310
+    },
+    "NFR_008_CHROME_1366_LISTENING": {
+      "qaseCaseId": 5591,
+      "suiteId": 310
+    },
+    "NFR_008_CHROME_1366_RESULT": {
+      "qaseCaseId": 5593,
+      "suiteId": 310
+    },
+    "NFR_008_CHROME_1366_ACCOUNTS_TABLE": {
+      "qaseCaseId": 5590,
+      "suiteId": 310
+    },
+    "NFR_008_EDGE_1920_WRITING": {
+      "qaseCaseId": 5613,
+      "suiteId": 310
+    },
+    "NFR_008_EDGE_1920_SPEAKING": {
+      "qaseCaseId": 5612,
+      "suiteId": 310
+    },
+    "NFR_008_EDGE_1920_READING": {
+      "qaseCaseId": 5610,
+      "suiteId": 310
+    },
+    "NFR_008_EDGE_1920_LISTENING": {
+      "qaseCaseId": 5609,
+      "suiteId": 310
+    },
+    "NFR_008_EDGE_1920_RESULT": {
+      "qaseCaseId": 5611,
+      "suiteId": 310
+    },
+    "NFR_008_EDGE_1920_ACCOUNTS_TABLE": {
+      "qaseCaseId": 5608,
+      "suiteId": 310
+    },
+    "NFR_008_EDGE_1366_WRITING": {
+      "qaseCaseId": 5607,
+      "suiteId": 310
+    },
+    "NFR_008_EDGE_1366_SPEAKING": {
+      "qaseCaseId": 5606,
+      "suiteId": 310
+    },
+    "NFR_008_EDGE_1366_READING": {
+      "qaseCaseId": 5604,
+      "suiteId": 310
+    },
+    "NFR_008_EDGE_1366_LISTENING": {
+      "qaseCaseId": 5603,
+      "suiteId": 310
+    },
+    "NFR_008_EDGE_1366_RESULT": {
+      "qaseCaseId": 5605,
+      "suiteId": 310
+    },
+    "NFR_008_EDGE_1366_ACCOUNTS_TABLE": {
+      "qaseCaseId": 5602,
+      "suiteId": 310
+    },
+    "NFR_009_STUDENT_CLASSES": {
+      "qaseCaseId": 5615,
+      "suiteId": 310
+    },
+    "NFR_009_STUDENT_ASSIGNMENTS": {
+      "qaseCaseId": 5614,
+      "suiteId": 310
+    },
+    "LOGOUT_008_STUDENT_MULTI_TAB_GUARD": {
+      "qaseCaseId": 5616,
+      "suiteId": 276
+    },
+    "LOGOUT_009_RELOGIN_DIFFERENT_ROLE": {
+      "qaseCaseId": 5617,
+      "suiteId": 276
+    },
+    "TCHR_010_SEARCH_NO_RESULT_AND_RESET": {
+      "qaseCaseId": 5618,
+      "suiteId": 280
+    },
+    "MEM_009_DUPLICATE_ADD_GUARD": {
+      "qaseCaseId": 5619,
+      "suiteId": 283
+    },
+    "MEM_010_STUDENT_CANNOT_MUTATE_MEMBERS": {
+      "qaseCaseId": 5620,
+      "suiteId": 283
+    },
+    "UC010_EXT_STUDENT_CLASS_SEARCH_AND_RESET": {
+      "qaseCaseId": 5621,
+      "suiteId": 284
+    },
+    "UC010_EXT_TEACHER_CLASS_VIEW_CONSISTENT": {
+      "qaseCaseId": 5622,
+      "suiteId": 284
+    },
+    "UC013_EXT_PUBLISH_EMPTY_DRAFT_REJECTED": {
+      "qaseCaseId": 5623,
+      "suiteId": 287
+    },
+    "UC013_EXT_PUBLISHED_VISIBLE_TO_STUDENT": {
+      "qaseCaseId": 5624,
+      "suiteId": 287
+    },
+    "UC014_EXT_CLOSED_ASSIGNMENT_BLOCKS_SUBMIT_API": {
+      "qaseCaseId": 5625,
+      "suiteId": 288
+    },
+    "UC015_EXT_FOREIGN_STUDENT_VIEW_DENIED": {
+      "qaseCaseId": 5626,
+      "suiteId": 289
+    },
+    "UC017_EXT_SPEAKING_PROMPT_AND_CONTROLS_VISIBLE": {
+      "qaseCaseId": 5627,
+      "suiteId": 291
+    },
+    "UC017_EXT_SPEAKING_RELOAD_KEEPS_IN_PROGRESS": {
+      "qaseCaseId": 5628,
+      "suiteId": 291
+    },
+    "UC018_EXT_PASSAGE_AND_QUESTION_VISIBLE": {
+      "qaseCaseId": 5629,
+      "suiteId": 292
+    },
+    "UC018_EXT_DRAFT_SHORT_ANSWER_RELOAD_PERSISTS": {
+      "qaseCaseId": 5630,
+      "suiteId": 292
+    },
+    "UC019_EXT_AUDIO_SOURCE_LOADED": {
+      "qaseCaseId": 5631,
+      "suiteId": 293
+    },
+    "UC019_EXT_LISTENING_ANSWER_PERSISTS_RELOAD": {
+      "qaseCaseId": 5632,
+      "suiteId": 293
+    },
+    "UC020_EXT_REVIEW_SCREEN_SHOWS_ANSWERED_STATE": {
+      "qaseCaseId": 5633,
+      "suiteId": 294
+    },
+    "UC020_EXT_RETURN_FROM_OVERVIEW_TO_WORKSPACE": {
+      "qaseCaseId": 5634,
+      "suiteId": 294
+    },
+    "UC021_EXT_DRAFT_NOT_MARKED_SUBMITTED_BEFORE_CONFIRM": {
+      "qaseCaseId": 5635,
+      "suiteId": 295
+    },
+    "UC022_EXT_MAX_ATTEMPT_LIMIT_BLOCKED": {
+      "qaseCaseId": 5636,
+      "suiteId": 296
+    },
+    "UC022_EXT_SECOND_ATTEMPT_INCREMENTS_COUNT": {
+      "qaseCaseId": 5637,
+      "suiteId": 296
+    },
+    "UC023_EXT_GRADED_STATUS_VISIBLE_ON_STUDENT_LIST": {
+      "qaseCaseId": 5638,
+      "suiteId": 297
+    },
+    "UC023_EXT_TEACHER_SUBMISSIONS_SHOWS_SUBMITTED_COUNT": {
+      "qaseCaseId": 5639,
+      "suiteId": 297
+    },
+    "UC024_EXT_NEGATIVE_SCORE_REJECTED": {
+      "qaseCaseId": 5640,
+      "suiteId": 298
+    },
+    "UC025_EXT_STUDENT_CANNOT_TRIGGER_WRITING_AI": {
+      "qaseCaseId": 5641,
+      "suiteId": 299
+    },
+    "UC026_EXT_STUDENT_CANNOT_TRIGGER_SPEAKING_AI": {
+      "qaseCaseId": 5642,
+      "suiteId": 300
+    },
+    "UC026_EXT_TEACHER_GRADES_SPEAKING_MANUALLY_BEFORE_AI": {
+      "qaseCaseId": 5643,
+      "suiteId": 300
+    },
+    "UC027_EXT_CASE_INSENSITIVE_SHORT_ANSWER": {
+      "qaseCaseId": 5644,
+      "suiteId": 301
+    },
+    "UC027_EXT_ZERO_SCORE_ALL_WRONG": {
+      "qaseCaseId": 5645,
+      "suiteId": 301
+    },
+    "UC028_EXT_CASE_INSENSITIVE_LISTENING": {
+      "qaseCaseId": 5646,
+      "suiteId": 302
+    },
+    "UC028_EXT_ZERO_SCORE_LISTENING_ALL_WRONG": {
+      "qaseCaseId": 5647,
+      "suiteId": 302
+    },
+    "UC029_EXT_PENDING_SUBMISSION_NOT_SHOWN_AS_ZERO": {
+      "qaseCaseId": 5648,
+      "suiteId": 303
+    },
+    "UC029_EXT_STUDENT_CAN_ACCESS_GRADES_VIA_MENU": {
+      "qaseCaseId": 5649,
+      "suiteId": 303
+    },
+    "UC030_EXT_AUDIT_LOG_CREATED_ON_SCORE_EDIT": {
+      "qaseCaseId": 5650,
+      "suiteId": 304
+    },
+    "UC030_EXT_ADMIN_VIEW_AUDIT_GRADINGS_PAGE": {
+      "qaseCaseId": 5651,
+      "suiteId": 304
+    },
+    "UC031_EXT_STUDENT_ANALYTICS_ACCESSIBLE": {
+      "qaseCaseId": 5652,
+      "suiteId": 305
+    },
+    "UC031_EXT_FOREIGN_STUDENT_ANALYTICS_DENIED": {
+      "qaseCaseId": 5653,
+      "suiteId": 305
+    },
+    "UC032_EXT_TEACHER_FEEDBACK_VISIBLE_ON_RESULT": {
+      "qaseCaseId": 5654,
+      "suiteId": 306
+    },
+    "UC032_EXT_STUDENT_FEEDBACK_LIST_ACCESSIBLE": {
+      "qaseCaseId": 5655,
+      "suiteId": 306
+    },
+    "UC033_EXT_CREATE_AND_READ_STUDENT_EVALUATION": {
+      "qaseCaseId": 5656,
+      "suiteId": 307
+    },
+    "UC033_EXT_STUDENT_CANNOT_CREATE_EVALUATION": {
+      "qaseCaseId": 5657,
+      "suiteId": 307
+    },
+    "UC034_EXT_CLASS_PROGRESS_API_AND_UI_SYNC": {
+      "qaseCaseId": 5658,
+      "suiteId": 308
+    },
+    "UC034_EXT_STUDENT_DENIED_TEACHER_CLASS_PROGRESS": {
+      "qaseCaseId": 5659,
+      "suiteId": 308
+    },
+    "UC035_EXT_TEACHER_DENIED_ADMIN_REPORTS": {
+      "qaseCaseId": 5660,
+      "suiteId": 309
+    },
+    "NFR_001_FORGOT_PASSWORD": {
+      "qaseCaseId": 5661,
+      "suiteId": 310
+    },
+    "NFR_001_RESET_PASSWORD": {
+      "qaseCaseId": 5662,
+      "suiteId": 310
+    },
+    "NFR_001_ADMIN_TEACHER_CREATE": {
+      "qaseCaseId": 5663,
+      "suiteId": 310
+    },
+    "NFR_001_ADMIN_STUDENT_CREATE": {
+      "qaseCaseId": 5664,
+      "suiteId": 310
+    },
+    "NFR_002_PROFILE_UPDATE": {
+      "qaseCaseId": 5665,
+      "suiteId": 310
+    },
+    "NFR_002_PASSWORD_VALIDATION_FAIL": {
+      "qaseCaseId": 5666,
+      "suiteId": 310
+    },
+    "NFR_009_ADMIN_CLASSES": {
+      "qaseCaseId": 5667,
+      "suiteId": 310
+    },
+    "NFR_009_ADMIN_TEACHERS": {
+      "qaseCaseId": 5668,
+      "suiteId": 310
+    },
+    "NFR_009_ADMIN_STUDENTS": {
+      "qaseCaseId": 5669,
+      "suiteId": 310
+    },
+    "NFR_009_ADMIN_AUDIT_GRADINGS": {
+      "qaseCaseId": 5670,
+      "suiteId": 310
+    },
+    "NFR_009_TEACHER_CLASSES": {
+      "qaseCaseId": 5671,
+      "suiteId": 310
+    },
+    "UC014_EXT_CLOSED_LIST_BADGE_SYNC": {
+      "qaseCaseId": 5672,
+      "suiteId": 288
+    },
+    "UC015_EXT_TEACHER_DETAIL_SHOWS_MODULES": {
+      "qaseCaseId": 5673,
+      "suiteId": 289
+    },
+    "UC021_EXT_CLOSED_ASSIGNMENT_SUBMIT_API_DENIED": {
+      "qaseCaseId": 5674,
+      "suiteId": 295
+    },
+    "UC025_EXT_AI_STATUS_VISIBLE_ON_GRADING_EDITOR": {
+      "qaseCaseId": 5675,
+      "suiteId": 299
     }
   },
   "verification": {

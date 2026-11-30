@@ -8,7 +8,8 @@
         "params": {
           "role": "Student"
         },
-        "expected": "Danh sách có dữ liệu và mọi dòng đều thuộc vai trò Student."
+        "expected": "Danh sách có dữ liệu và mọi dòng đều thuộc vai trò Student.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "TEACHER",
@@ -16,7 +17,8 @@
         "params": {
           "role": "Teacher"
         },
-        "expected": "Danh sách có dữ liệu và mọi dòng đều thuộc vai trò Teacher."
+        "expected": "Danh sách có dữ liệu và mọi dòng đều thuộc vai trò Teacher.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "ADMIN",
@@ -24,7 +26,8 @@
         "params": {
           "role": "Admin"
         },
-        "expected": "Danh sách có dữ liệu và mọi dòng đều thuộc vai trò Admin."
+        "expected": "Danh sách có dữ liệu và mọi dòng đều thuộc vai trò Admin.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "USER_007": [
@@ -34,7 +37,8 @@
         "params": {
           "field": "name"
         },
-        "expected": "Trường name bị đánh dấu thiếu dữ liệu và có thông báo bắt buộc."
+        "expected": "Trường name bị đánh dấu thiếu dữ liệu và có thông báo bắt buộc.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EMAIL",
@@ -42,7 +46,8 @@
         "params": {
           "field": "email"
         },
-        "expected": "Trường email bị đánh dấu thiếu dữ liệu và có thông báo bắt buộc."
+        "expected": "Trường email bị đánh dấu thiếu dữ liệu và có thông báo bắt buộc.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "ROLE",
@@ -50,7 +55,8 @@
         "params": {
           "field": "role"
         },
-        "expected": "Vai trò mặc định hợp lệ, không có lựa chọn rỗng."
+        "expected": "Vai trò mặc định hợp lệ, không có lựa chọn rỗng.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "USER_010": [
@@ -60,7 +66,8 @@
         "params": {
           "action": "create"
         },
-        "expected": "Hủy create không tạo tài khoản hoặc thay đổi dữ liệu tài khoản cũ; đối chiếu API."
+        "expected": "Hủy create không tạo tài khoản hoặc thay đổi dữ liệu tài khoản cũ; đối chiếu API.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EDIT",
@@ -68,7 +75,8 @@
         "params": {
           "action": "edit"
         },
-        "expected": "Hủy edit không tạo tài khoản hoặc thay đổi dữ liệu tài khoản cũ; đối chiếu API."
+        "expected": "Hủy edit không tạo tài khoản hoặc thay đổi dữ liệu tài khoản cũ; đối chiếu API.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "USER_013": [
@@ -78,7 +86,8 @@
         "params": {
           "mode": "page"
         },
-        "expected": "Chuyển trang có danh sách khác, email không trùng giữa hai trang."
+        "expected": "Chuyển trang có danh sách khác, email không trùng giữa hai trang.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "SIZE",
@@ -86,7 +95,8 @@
         "params": {
           "mode": "size"
         },
-        "expected": "Đổi kích thước trang sang 20: hiển thị đúng 20 email không trùng."
+        "expected": "Đổi kích thước trang sang 20: hiển thị đúng 20 email không trùng.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "TCHR_003": [
@@ -96,7 +106,8 @@
         "params": {
           "missing": "name"
         },
-        "expected": "Thiếu name: hiển thị lỗi trường bắt buộc và không tạo giáo viên."
+        "expected": "Thiếu name: hiển thị lỗi trường bắt buộc và không tạo giáo viên.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EMAIL",
@@ -104,7 +115,8 @@
         "params": {
           "missing": "email"
         },
-        "expected": "Thiếu email: hiển thị lỗi trường bắt buộc và không tạo giáo viên."
+        "expected": "Thiếu email: hiển thị lỗi trường bắt buộc và không tạo giáo viên.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "DUPLICATE",
@@ -112,7 +124,8 @@
         "params": {
           "missing": "duplicate"
         },
-        "expected": "Email đã tồn tại bị từ chối và báo trùng."
+        "expected": "Email đã tồn tại bị từ chối và báo trùng.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "TCHR_004": [
@@ -122,7 +135,8 @@
         "params": {
           "action": "lock"
         },
-        "expected": "Trạng thái LOCKED, đăng nhập bị từ chối."
+        "expected": "Trạng thái LOCKED, đăng nhập bị từ chối.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "UNLOCK",
@@ -130,7 +144,8 @@
         "params": {
           "action": "unlock"
         },
-        "expected": "Trạng thái ACTIVE, đăng nhập lại thành công đúng tài khoản."
+        "expected": "Trạng thái ACTIVE, đăng nhập lại thành công đúng tài khoản.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "PROF_001": [
@@ -140,7 +155,8 @@
         "params": {
           "field": "name"
         },
-        "expected": "Giá trị trường name trên giao diện khớp API của đúng chủ hồ sơ."
+        "expected": "Giá trị trường name trên giao diện khớp API của đúng chủ hồ sơ.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EMAIL",
@@ -148,7 +164,8 @@
         "params": {
           "field": "email"
         },
-        "expected": "Giá trị trường email trên giao diện khớp API của đúng chủ hồ sơ."
+        "expected": "Giá trị trường email trên giao diện khớp API của đúng chủ hồ sơ.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "PHONE",
@@ -156,7 +173,8 @@
         "params": {
           "field": "phone"
         },
-        "expected": "Giá trị trường phone trên giao diện khớp API của đúng chủ hồ sơ."
+        "expected": "Giá trị trường phone trên giao diện khớp API của đúng chủ hồ sơ.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "LOGIN_020": [
@@ -166,7 +184,8 @@
         "params": {
           "field": "email"
         },
-        "expected": "Nhãn email hiển thị, liên kết đúng input bằng for/id; input có required."
+        "expected": "Nhãn email hiển thị, liên kết đúng input bằng for/id; input có required.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "PASSWORD",
@@ -174,7 +193,8 @@
         "params": {
           "field": "password"
         },
-        "expected": "Nhãn password hiển thị, liên kết đúng input bằng for/id; input có required."
+        "expected": "Nhãn password hiển thị, liên kết đúng input bằng for/id; input có required.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "LOGIN_021": [
@@ -184,7 +204,8 @@
         "params": {
           "role": "admin"
         },
-        "expected": "Chưa đăng nhập phải chuyển về /login khi mở dashboard admin."
+        "expected": "Chưa đăng nhập phải chuyển về /login khi mở dashboard admin.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "TEACHER",
@@ -192,7 +213,8 @@
         "params": {
           "role": "teacher"
         },
-        "expected": "Chưa đăng nhập phải chuyển về /login khi mở dashboard teacher."
+        "expected": "Chưa đăng nhập phải chuyển về /login khi mở dashboard teacher.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "STUDENT",
@@ -200,7 +222,8 @@
         "params": {
           "role": "student"
         },
-        "expected": "Chưa đăng nhập phải chuyển về /login khi mở dashboard student."
+        "expected": "Chưa đăng nhập phải chuyển về /login khi mở dashboard student.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "RBAC_006": [
@@ -210,7 +233,8 @@
         "params": {
           "mode": "missing"
         },
-        "expected": "API /users/me trả 401 hoặc 403, không lộ dữ liệu hồ sơ khi token missing."
+        "expected": "API /users/me trả 401 hoặc 403, không lộ dữ liệu hồ sơ khi token missing.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "INVALID",
@@ -218,7 +242,8 @@
         "params": {
           "mode": "invalid"
         },
-        "expected": "API /users/me trả 401 hoặc 403, không lộ dữ liệu hồ sơ khi token invalid."
+        "expected": "API /users/me trả 401 hoặc 403, không lộ dữ liệu hồ sơ khi token invalid.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "ASG_001": [
@@ -228,7 +253,8 @@
         "params": {
           "skill": "Writing"
         },
-        "expected": "Danh sách có bài tập và mọi thẻ đều thuộc kỹ năng Writing."
+        "expected": "Danh sách có bài tập và mọi thẻ đều thuộc kỹ năng Writing.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "SPEAKING",
@@ -236,7 +262,8 @@
         "params": {
           "skill": "Speaking"
         },
-        "expected": "Danh sách có bài tập và mọi thẻ đều thuộc kỹ năng Speaking."
+        "expected": "Danh sách có bài tập và mọi thẻ đều thuộc kỹ năng Speaking.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "READING",
@@ -244,7 +271,8 @@
         "params": {
           "skill": "Reading"
         },
-        "expected": "Danh sách có bài tập và mọi thẻ đều thuộc kỹ năng Reading."
+        "expected": "Danh sách có bài tập và mọi thẻ đều thuộc kỹ năng Reading.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "LISTENING",
@@ -252,7 +280,8 @@
         "params": {
           "skill": "Listening"
         },
-        "expected": "Danh sách có bài tập và mọi thẻ đều thuộc kỹ năng Listening."
+        "expected": "Danh sách có bài tập và mọi thẻ đều thuộc kỹ năng Listening.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "ASG_003": [
@@ -262,7 +291,8 @@
         "params": {
           "action": "cancel"
         },
-        "expected": "Có cảnh báo dữ liệu bài nộp; Hủy giữ nguyên bài."
+        "expected": "Có cảnh báo dữ liệu bài nộp; Hủy giữ nguyên bài.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CONFIRM",
@@ -270,7 +300,8 @@
         "params": {
           "action": "confirm"
         },
-        "expected": "Xác nhận xóa mềm thành công; bài không còn trong danh sách lớp. Không bắt buộc GET chi tiết phải 404; kiểm bảo lưu kết quả riêng trong ASG_027_DELETE_HISTORY."
+        "expected": "Xác nhận xóa mềm thành công; bài không còn trong danh sách lớp. Không bắt buộc GET chi tiết phải 404; kiểm bảo lưu kết quả riêng trong ASG_027_DELETE_HISTORY.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "MEM_003": [
@@ -280,7 +311,8 @@
         "params": {
           "action": "cancel"
         },
-        "expected": "Hủy giữ nguyên thành viên của lớp riêng."
+        "expected": "Hủy giữ nguyên thành viên của lớp riêng.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CONFIRM",
@@ -288,7 +320,8 @@
         "params": {
           "action": "confirm"
         },
-        "expected": "Xác nhận xóa: roster lớp riêng không còn thành viên đó."
+        "expected": "Xác nhận xóa: roster lớp riêng không còn thành viên đó.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "CLS_007": [
@@ -298,7 +331,8 @@
         "params": {
           "action": "close"
         },
-        "expected": "Sau thao tác UI, đọc lại API có trạng thái COMPLETED."
+        "expected": "Sau thao tác UI, đọc lại API có trạng thái COMPLETED.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "REOPEN",
@@ -306,7 +340,8 @@
         "params": {
           "action": "reopen"
         },
-        "expected": "Sau thao tác UI, đọc lại API có trạng thái ACTIVE."
+        "expected": "Sau thao tác UI, đọc lại API có trạng thái ACTIVE.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "GRD_013": [
@@ -316,7 +351,8 @@
         "params": {
           "correctCount": 0
         },
-        "expected": "Hai câu bằng điểm: 0 đáp án đúng phải cho 0/10; đọc lại điểm đã lưu."
+        "expected": "Hai câu bằng điểm: 0 đáp án đúng phải cho 0/10; đọc lại điểm đã lưu.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "SCORE_5",
@@ -324,7 +360,8 @@
         "params": {
           "correctCount": 1
         },
-        "expected": "Hai câu bằng điểm: 1 đáp án đúng phải cho 5/10; đọc lại điểm đã lưu."
+        "expected": "Hai câu bằng điểm: 1 đáp án đúng phải cho 5/10; đọc lại điểm đã lưu.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "SCORE_10",
@@ -332,7 +369,8 @@
         "params": {
           "correctCount": 2
         },
-        "expected": "Hai câu bằng điểm: 2 đáp án đúng phải cho 10/10; đọc lại điểm đã lưu."
+        "expected": "Hai câu bằng điểm: 2 đáp án đúng phải cho 10/10; đọc lại điểm đã lưu.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "PROF_004": [
@@ -342,7 +380,8 @@
         "params": {
           "offset": -1
         },
-        "expected": "Tên 49 ký tự lưu đúng, API và F5 khớp."
+        "expected": "Tên 49 ký tự lưu đúng, API và F5 khớp.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "AT",
@@ -350,7 +389,8 @@
         "params": {
           "offset": 0
         },
-        "expected": "Tên 50 ký tự lưu đúng, API và F5 khớp."
+        "expected": "Tên 50 ký tự lưu đúng, API và F5 khớp.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "ABOVE",
@@ -358,7 +398,8 @@
         "params": {
           "offset": 1
         },
-        "expected": "Không lưu tên vượt 50; nếu trình duyệt giới hạn nhập, chỉ lưu đúng tiền tố 50 ký tự; nếu nhập đủ 51, báo lỗi và giữ dữ liệu cũ."
+        "expected": "Không lưu tên vượt 50; nếu trình duyệt giới hạn nhập, chỉ lưu đúng tiền tố 50 ký tự; nếu nhập đủ 51, báo lỗi và giữ dữ liệu cũ.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "ASG_008": [
@@ -368,7 +409,8 @@
         "params": {
           "offset": -1
         },
-        "expected": "Nhận WAV hợp lệ và tải được metadata audio; giới hạn 50.000.000 byte."
+        "expected": "Nhận WAV hợp lệ và tải được metadata audio; giới hạn 50.000.000 byte.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "AT",
@@ -376,7 +418,8 @@
         "params": {
           "offset": 0
         },
-        "expected": "Nhận WAV hợp lệ và tải được metadata audio; giới hạn 50.000.000 byte."
+        "expected": "Nhận WAV hợp lệ và tải được metadata audio; giới hạn 50.000.000 byte.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "ABOVE",
@@ -384,7 +427,8 @@
         "params": {
           "offset": 1
         },
-        "expected": "Từ chối; không yêu cầu URL upload."
+        "expected": "Từ chối; không yêu cầu URL upload.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "MEM_004": [
@@ -394,7 +438,8 @@
         "params": {
           "offset": -1
         },
-        "expected": "Sĩ số tối đa 150. Thêm thành149/150 thành công; thành151 bị từ chối và roster giữ150."
+        "expected": "Sĩ số tối đa 150. Thêm thành149/150 thành công; thành151 bị từ chối và roster giữ150.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "AT",
@@ -402,7 +447,8 @@
         "params": {
           "offset": 0
         },
-        "expected": "Sĩ số tối đa 150. Thêm thành149/150 thành công; thành151 bị từ chối và roster giữ150."
+        "expected": "Sĩ số tối đa 150. Thêm thành149/150 thành công; thành151 bị từ chối và roster giữ150.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "ABOVE",
@@ -410,7 +456,8 @@
         "params": {
           "offset": 1
         },
-        "expected": "Sĩ số tối đa 150. Thêm thành149/150 thành công; thành151 bị từ chối và roster giữ150."
+        "expected": "Sĩ số tối đa 150. Thêm thành149/150 thành công; thành151 bị từ chối và roster giữ150.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "ASG_015": [
@@ -421,7 +468,8 @@
           "field": "maximumScore",
           "value": -1
         },
-        "expected": "maxScore >=0.01; question.score >=0. Giá trị ngoài miền bị từ chối 400; giá trị hợp lệ lưu và đọc lại đúng."
+        "expected": "maxScore >=0.01; question.score >=0. Giá trị ngoài miền bị từ chối 400; giá trị hợp lệ lưu và đọc lại đúng.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MAXIMUMSCORE_0",
@@ -430,7 +478,8 @@
           "field": "maximumScore",
           "value": 0
         },
-        "expected": "maxScore >=0.01; question.score >=0. Giá trị ngoài miền bị từ chối 400; giá trị hợp lệ lưu và đọc lại đúng."
+        "expected": "maxScore >=0.01; question.score >=0. Giá trị ngoài miền bị từ chối 400; giá trị hợp lệ lưu và đọc lại đúng.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MAXIMUMSCORE_0_5",
@@ -439,7 +488,8 @@
           "field": "maximumScore",
           "value": 0.5
         },
-        "expected": "maxScore >=0.01; question.score >=0. Giá trị ngoài miền bị từ chối 400; giá trị hợp lệ lưu và đọc lại đúng."
+        "expected": "maxScore >=0.01; question.score >=0. Giá trị ngoài miền bị từ chối 400; giá trị hợp lệ lưu và đọc lại đúng.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MAXIMUMSCORE_1000",
@@ -448,7 +498,8 @@
           "field": "maximumScore",
           "value": 1000
         },
-        "expected": "Không gây lỗi máy chủ HTTP 500 (#407): nếu vượt thang điểm cho phép thì trả HTTP 400 validation rõ ràng; nếu chấp nhận trong miền số thì lưu và đọc lại đúng giá trị."
+        "expected": "Không gây lỗi máy chủ HTTP 500 (#407): nếu vượt thang điểm cho phép thì trả HTTP 400 validation rõ ràng; nếu chấp nhận trong miền số thì lưu và đọc lại đúng giá trị.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "QUESTIONSCORE_NEG_1",
@@ -457,7 +508,8 @@
           "field": "questionScore",
           "value": -1
         },
-        "expected": "maxScore >=0.01; question.score >=0. Giá trị ngoài miền bị từ chối 400; giá trị hợp lệ lưu và đọc lại đúng."
+        "expected": "maxScore >=0.01; question.score >=0. Giá trị ngoài miền bị từ chối 400; giá trị hợp lệ lưu và đọc lại đúng.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "QUESTIONSCORE_0",
@@ -466,7 +518,8 @@
           "field": "questionScore",
           "value": 0
         },
-        "expected": "maxScore >=0.01; question.score >=0. Giá trị ngoài miền bị từ chối 400; giá trị hợp lệ lưu và đọc lại đúng."
+        "expected": "maxScore >=0.01; question.score >=0. Giá trị ngoài miền bị từ chối 400; giá trị hợp lệ lưu và đọc lại đúng.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "QUESTIONSCORE_0_5",
@@ -475,7 +528,8 @@
           "field": "questionScore",
           "value": 0.5
         },
-        "expected": "maxScore >=0.01; question.score >=0. Giá trị ngoài miền bị từ chối 400; giá trị hợp lệ lưu và đọc lại đúng."
+        "expected": "maxScore >=0.01; question.score >=0. Giá trị ngoài miền bị từ chối 400; giá trị hợp lệ lưu và đọc lại đúng.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "QUESTIONSCORE_1000",
@@ -484,7 +538,8 @@
           "field": "questionScore",
           "value": 1000
         },
-        "expected": "Không gây lỗi máy chủ HTTP 500 (#407): nếu vượt thang điểm cho phép thì trả HTTP 400 validation rõ ràng; nếu chấp nhận trong miền số thì lưu và đọc lại đúng giá trị."
+        "expected": "Không gây lỗi máy chủ HTTP 500 (#407): nếu vượt thang điểm cho phép thì trả HTTP 400 validation rõ ràng; nếu chấp nhận trong miền số thì lưu và đọc lại đúng giá trị.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "NFR_001": [
@@ -495,7 +550,8 @@
           "form": "login",
           "skipInitialLogin": true
         },
-        "expected": "Trường trên form login có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc."
+        "expected": "Trường trên form login có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CLASS_STEP1",
@@ -503,7 +559,8 @@
         "params": {
           "form": "class-step1"
         },
-        "expected": "Trường trên form class-step1 có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc."
+        "expected": "Trường trên form class-step1 có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CLASS_STEP2",
@@ -511,7 +568,8 @@
         "params": {
           "form": "class-step2"
         },
-        "expected": "Trường trên form class-step2 có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc."
+        "expected": "Trường trên form class-step2 có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CLASS",
@@ -519,7 +577,8 @@
         "params": {
           "form": "class"
         },
-        "expected": "Trường trên form class có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc."
+        "expected": "Trường trên form class có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "ASSIGNMENT",
@@ -527,7 +586,8 @@
         "params": {
           "form": "assignment"
         },
-        "expected": "Trường trên form assignment có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc."
+        "expected": "Trường trên form assignment có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "GRADING",
@@ -535,7 +595,8 @@
         "params": {
           "form": "grading"
         },
-        "expected": "Trường trên form grading có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc."
+        "expected": "Trường trên form grading có nhãn nhìn thấy; trường required có dấu hoặc chữ thông báo bắt buộc.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "NFR_002": [
@@ -546,7 +607,8 @@
           "action": "login",
           "skipInitialLogin": true
         },
-        "expected": "Thao tác login thành công với dữ liệu đúng và có trạng thái loading/disabled thực tế; nhánh đăng nhập kiểm tra chống gửi lặp."
+        "expected": "Thao tác login thành công với dữ liệu đúng và có trạng thái loading/disabled thực tế; nhánh đăng nhập kiểm tra chống gửi lặp.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CREATE",
@@ -554,7 +616,8 @@
         "params": {
           "action": "create"
         },
-        "expected": "Thao tác create thành công với dữ liệu đúng và có trạng thái loading/disabled thực tế; nhánh đăng nhập kiểm tra chống gửi lặp."
+        "expected": "Thao tác create thành công với dữ liệu đúng và có trạng thái loading/disabled thực tế; nhánh đăng nhập kiểm tra chống gửi lặp.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "SUBMIT",
@@ -562,7 +625,8 @@
         "params": {
           "action": "submit"
         },
-        "expected": "Thao tác submit thành công với dữ liệu đúng và có trạng thái loading/disabled thực tế; nhánh đăng nhập kiểm tra chống gửi lặp."
+        "expected": "Thao tác submit thành công với dữ liệu đúng và có trạng thái loading/disabled thực tế; nhánh đăng nhập kiểm tra chống gửi lặp.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "GRADING",
@@ -570,7 +634,8 @@
         "params": {
           "action": "grading"
         },
-        "expected": "Thao tác grading thành công với dữ liệu đúng và có trạng thái loading/disabled thực tế; nhánh đăng nhập kiểm tra chống gửi lặp."
+        "expected": "Thao tác grading thành công với dữ liệu đúng và có trạng thái loading/disabled thực tế; nhánh đăng nhập kiểm tra chống gửi lặp.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "LOGIN_FAIL",
@@ -580,7 +645,7 @@
           "skipInitialLogin": true
         },
         "expected": "Đăng nhập sai mật khẩu hiển thị thông báo lỗi rõ ràng, giữ nguyên trang /login và không báo thành công giả.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CREATE_FAIL",
@@ -589,7 +654,7 @@
           "action": "create-fail"
         },
         "expected": "Tạo bài tập thiếu tiêu đề hiển thị phản hồi lỗi/bắt buộc và không hiển thị trạng thái tạo thành công.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "SUBMIT_FAIL",
@@ -598,7 +663,7 @@
           "action": "submit-fail"
         },
         "expected": "Nộp bài Viết không đủ số từ tối thiểu hiển thị thông báo từ chối rõ ràng và không ghi nhận submittedAt.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "GRADING_FAIL",
@@ -607,7 +672,7 @@
           "action": "grading-fail"
         },
         "expected": "Lưu điểm vượt thang tối đa hiển thị phản hồi lỗi và không lưu điểm không hợp lệ.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "NFR_003": [
@@ -618,7 +683,8 @@
           "screen": "class",
           "kind": "back"
         },
-        "expected": "Nút quay lại class; kết quả đúng yêu cầu của ca gốc và nguồn đặc tả được giữ kèm."
+        "expected": "Nút quay lại class; kết quả đúng yêu cầu của ca gốc và nguồn đặc tả được giữ kèm.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "BACK_GRADING",
@@ -627,7 +693,8 @@
           "screen": "grading",
           "kind": "back"
         },
-        "expected": "Nút quay lại grading; kết quả đúng yêu cầu của ca gốc và nguồn đặc tả được giữ kèm."
+        "expected": "Nút quay lại grading; kết quả đúng yêu cầu của ca gốc và nguồn đặc tả được giữ kèm.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "BACK_RESULT",
@@ -636,7 +703,8 @@
           "screen": "result",
           "kind": "back"
         },
-        "expected": "Nút quay lại result; kết quả đúng yêu cầu của ca gốc và nguồn đặc tả được giữ kèm."
+        "expected": "Nút quay lại result; kết quả đúng yêu cầu của ca gốc và nguồn đặc tả được giữ kèm.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MENU_ADMIN_DASHBOARD",
@@ -647,7 +715,8 @@
           "route": "/admin/dashboard",
           "loginRole": "admin"
         },
-        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MENU_ADMIN_ACCOUNTS",
@@ -658,7 +727,8 @@
           "route": "/admin/accounts",
           "loginRole": "admin"
         },
-        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MENU_ADMIN_CLASSES",
@@ -669,7 +739,8 @@
           "route": "/admin/classes",
           "loginRole": "admin"
         },
-        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MENU_ADMIN_TEACHERS",
@@ -680,7 +751,8 @@
           "route": "/admin/teachers",
           "loginRole": "admin"
         },
-        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MENU_ADMIN_STUDENTS",
@@ -691,7 +763,8 @@
           "route": "/admin/students",
           "loginRole": "admin"
         },
-        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MENU_ADMIN_REPORTS",
@@ -702,7 +775,8 @@
           "route": "/admin/reports",
           "loginRole": "admin"
         },
-        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MENU_ADMIN_AUDIT_GRADINGS",
@@ -713,7 +787,8 @@
           "route": "/admin/audit/gradings",
           "loginRole": "admin"
         },
-        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MENU_ADMIN_COVERAGE",
@@ -733,7 +808,8 @@
           ],
           "loginRole": "admin"
         },
-        "expected": "Các liên kết menu thực tế đều có ca độc lập; menu mới chưa được khai báo phải ghi BLOCKED để rà bổ sung."
+        "expected": "Các liên kết menu thực tế đều có ca độc lập; menu mới chưa được khai báo phải ghi BLOCKED để rà bổ sung.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MENU_TEACHER_DASHBOARD",
@@ -744,7 +820,8 @@
           "route": "/teacher/dashboard",
           "loginRole": "teacher"
         },
-        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MENU_TEACHER_CLASSES",
@@ -755,7 +832,8 @@
           "route": "/teacher/classes",
           "loginRole": "teacher"
         },
-        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MENU_TEACHER_ASSIGNMENTS",
@@ -766,7 +844,8 @@
           "route": "/teacher/assignments",
           "loginRole": "teacher"
         },
-        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MENU_TEACHER_PROGRESS",
@@ -777,7 +856,8 @@
           "route": "/teacher/progress",
           "loginRole": "teacher"
         },
-        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MENU_TEACHER_COVERAGE",
@@ -793,7 +873,8 @@
           ],
           "loginRole": "teacher"
         },
-        "expected": "Các liên kết menu thực tế đều có ca độc lập; menu mới chưa được khai báo phải ghi BLOCKED để rà bổ sung."
+        "expected": "Các liên kết menu thực tế đều có ca độc lập; menu mới chưa được khai báo phải ghi BLOCKED để rà bổ sung.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MENU_STUDENT_DASHBOARD",
@@ -804,7 +885,8 @@
           "route": "/student/dashboard",
           "loginRole": "student"
         },
-        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MENU_STUDENT_CLASSES",
@@ -815,7 +897,8 @@
           "route": "/student/classes",
           "loginRole": "student"
         },
-        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MENU_STUDENT_ASSIGNMENTS",
@@ -826,7 +909,8 @@
           "route": "/student/assignments",
           "loginRole": "student"
         },
-        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MENU_STUDENT_GRADES",
@@ -837,7 +921,8 @@
           "route": "/student/grades",
           "loginRole": "student"
         },
-        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MENU_STUDENT_FEEDBACK",
@@ -848,7 +933,8 @@
           "route": "/student/feedback",
           "loginRole": "student"
         },
-        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404."
+        "expected": "Menu có nhãn, mở đúng URL và trang không báo 404.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MENU_STUDENT_COVERAGE",
@@ -866,7 +952,8 @@
           ],
           "loginRole": "student"
         },
-        "expected": "Các liên kết menu thực tế đều có ca độc lập; menu mới chưa được khai báo phải ghi BLOCKED để rà bổ sung."
+        "expected": "Các liên kết menu thực tế đều có ca độc lập; menu mới chưa được khai báo phải ghi BLOCKED để rà bổ sung.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MENU_ADMIN_SETTINGS",
@@ -878,7 +965,7 @@
           "loginRole": "admin"
         },
         "expected": "Menu có nhãn, mở đúng URL và không báo404.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MENU_STUDENT_ANALYTICS",
@@ -890,7 +977,7 @@
           "loginRole": "student"
         },
         "expected": "Menu có nhãn, mở đúng URL và không báo404.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "BACK_STUDENT_OVERVIEW",
@@ -900,7 +987,7 @@
           "kind": "back"
         },
         "expected": "Từ màn tổng quan bài tập của học viên, nhấn nút quay lại đưa về danh sách bài tập mà không cần nhập URL.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "BACK_WRITING",
@@ -910,7 +997,7 @@
           "kind": "back"
         },
         "expected": "Từ màn làm bài Writing, học viên điều hướng quay lại danh sách bài tập qua liên kết giao diện.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "BACK_SPEAKING",
@@ -920,7 +1007,7 @@
           "kind": "back"
         },
         "expected": "Từ màn làm bài Speaking, học viên nhấn nút quay lại về danh sách bài tập mà không cần nhập URL.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "BACK_READING",
@@ -930,7 +1017,7 @@
           "kind": "back"
         },
         "expected": "Từ màn làm bài Reading, học viên nhấn nút quay lại về tổng quan/danh sách bài tập mà không cần nhập URL.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "BACK_LISTENING",
@@ -940,7 +1027,7 @@
           "kind": "back"
         },
         "expected": "Từ màn làm bài Listening, học viên nhấn nút quay lại về tổng quan/danh sách bài tập mà không cần nhập URL.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "NFR_004": [
@@ -950,7 +1037,8 @@
         "params": {
           "intent": "draft"
         },
-        "expected": "Hai màn hình cùng hành động draft có nhãn tương đương sau chuẩn hóa từ chỉ đối tượng."
+        "expected": "Hai màn hình cùng hành động draft có nhãn tương đương sau chuẩn hóa từ chỉ đối tượng.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CANCEL",
@@ -958,7 +1046,8 @@
         "params": {
           "intent": "cancel"
         },
-        "expected": "Hai màn hình cùng hành động cancel có nhãn tương đương sau chuẩn hóa từ chỉ đối tượng."
+        "expected": "Hai màn hình cùng hành động cancel có nhãn tương đương sau chuẩn hóa từ chỉ đối tượng.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "NFR_005": [
@@ -968,7 +1057,8 @@
         "params": {
           "action": "edit"
         },
-        "expected": "Cùng hành động ở các lần xuất hiện có cùng biểu tượng. Màn không cung cấp hành động được ghi không áp dụng; cần ít nhất2 mẫu so sánh."
+        "expected": "Cùng hành động ở các lần xuất hiện có cùng biểu tượng. Màn không cung cấp hành động được ghi không áp dụng; cần ít nhất2 mẫu so sánh.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "DELETE",
@@ -976,7 +1066,8 @@
         "params": {
           "action": "delete"
         },
-        "expected": "Cùng hành động ở các lần xuất hiện có cùng biểu tượng. Màn không cung cấp hành động được ghi không áp dụng; cần ít nhất2 mẫu so sánh."
+        "expected": "Cùng hành động ở các lần xuất hiện có cùng biểu tượng. Màn không cung cấp hành động được ghi không áp dụng; cần ít nhất2 mẫu so sánh.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "LOCK",
@@ -984,7 +1075,8 @@
         "params": {
           "action": "lock"
         },
-        "expected": "Cùng hành động ở các lần xuất hiện có cùng biểu tượng. Màn không cung cấp hành động được ghi không áp dụng; cần ít nhất2 mẫu so sánh."
+        "expected": "Cùng hành động ở các lần xuất hiện có cùng biểu tượng. Màn không cung cấp hành động được ghi không áp dụng; cần ít nhất2 mẫu so sánh.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "NFR_007": [
@@ -997,7 +1089,8 @@
           "status": "ACTIVE",
           "loginRole": "admin"
         },
-        "expected": "Badge trạng thái đã chọn vẫn có chữ mô tả khi chuyển thang xám."
+        "expected": "Badge trạng thái đã chọn vẫn có chữ mô tả khi chuyển thang xám.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "ACCOUNTS_LOCKED",
@@ -1008,7 +1101,8 @@
           "status": "LOCKED",
           "loginRole": "admin"
         },
-        "expected": "Badge trạng thái đã chọn vẫn có chữ mô tả khi chuyển thang xám."
+        "expected": "Badge trạng thái đã chọn vẫn có chữ mô tả khi chuyển thang xám.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "ASSIGNMENTS_DRAFT",
@@ -1019,7 +1113,8 @@
           "status": "DRAFT",
           "loginRole": "teacher"
         },
-        "expected": "Badge trạng thái đã chọn vẫn có chữ mô tả khi chuyển thang xám."
+        "expected": "Badge trạng thái đã chọn vẫn có chữ mô tả khi chuyển thang xám.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "ASSIGNMENTS_PUBLISHED",
@@ -1030,7 +1125,8 @@
           "status": "PUBLISHED",
           "loginRole": "teacher"
         },
-        "expected": "Badge trạng thái đã chọn vẫn có chữ mô tả khi chuyển thang xám."
+        "expected": "Badge trạng thái đã chọn vẫn có chữ mô tả khi chuyển thang xám.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "ASSIGNMENTS_CLOSED",
@@ -1041,7 +1137,8 @@
           "status": "CLOSED",
           "loginRole": "teacher"
         },
-        "expected": "Badge trạng thái đã chọn vẫn có chữ mô tả khi chuyển thang xám."
+        "expected": "Badge trạng thái đã chọn vẫn có chữ mô tả khi chuyển thang xám.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "NFR_008": [
@@ -1055,7 +1152,8 @@
           "form": "login",
           "skipInitialLogin": true
         },
-        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form login."
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form login.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CHROME_1920_CLASS_STEP1",
@@ -1066,7 +1164,8 @@
           "height": 1080,
           "form": "class-step1"
         },
-        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step1."
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step1.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CHROME_1920_CLASS_STEP2",
@@ -1077,7 +1176,8 @@
           "height": 1080,
           "form": "class-step2"
         },
-        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step2."
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step2.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CHROME_1920_CLASS",
@@ -1088,7 +1188,8 @@
           "height": 1080,
           "form": "class"
         },
-        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class."
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CHROME_1920_ASSIGNMENT",
@@ -1099,7 +1200,8 @@
           "height": 1080,
           "form": "assignment"
         },
-        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form assignment."
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form assignment.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CHROME_1920_GRADING",
@@ -1110,7 +1212,8 @@
           "height": 1080,
           "form": "grading"
         },
-        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form grading."
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form grading.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CHROME_1366_LOGIN",
@@ -1122,7 +1225,8 @@
           "form": "login",
           "skipInitialLogin": true
         },
-        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form login."
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form login.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CHROME_1366_CLASS_STEP1",
@@ -1133,7 +1237,8 @@
           "height": 768,
           "form": "class-step1"
         },
-        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step1."
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step1.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CHROME_1366_CLASS_STEP2",
@@ -1144,7 +1249,8 @@
           "height": 768,
           "form": "class-step2"
         },
-        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step2."
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step2.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CHROME_1366_CLASS",
@@ -1155,7 +1261,8 @@
           "height": 768,
           "form": "class"
         },
-        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class."
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CHROME_1366_ASSIGNMENT",
@@ -1166,7 +1273,8 @@
           "height": 768,
           "form": "assignment"
         },
-        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form assignment."
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form assignment.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CHROME_1366_GRADING",
@@ -1177,7 +1285,8 @@
           "height": 768,
           "form": "grading"
         },
-        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form grading."
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form grading.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EDGE_1920_LOGIN",
@@ -1189,7 +1298,8 @@
           "form": "login",
           "skipInitialLogin": true
         },
-        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form login."
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form login.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EDGE_1920_CLASS_STEP1",
@@ -1200,7 +1310,8 @@
           "height": 1080,
           "form": "class-step1"
         },
-        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step1."
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step1.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EDGE_1920_CLASS_STEP2",
@@ -1211,7 +1322,8 @@
           "height": 1080,
           "form": "class-step2"
         },
-        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step2."
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step2.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EDGE_1920_CLASS",
@@ -1222,7 +1334,8 @@
           "height": 1080,
           "form": "class"
         },
-        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class."
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EDGE_1920_ASSIGNMENT",
@@ -1233,7 +1346,8 @@
           "height": 1080,
           "form": "assignment"
         },
-        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form assignment."
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form assignment.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EDGE_1920_GRADING",
@@ -1244,7 +1358,8 @@
           "height": 1080,
           "form": "grading"
         },
-        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form grading."
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form grading.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EDGE_1366_LOGIN",
@@ -1256,7 +1371,8 @@
           "form": "login",
           "skipInitialLogin": true
         },
-        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form login."
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form login.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EDGE_1366_CLASS_STEP1",
@@ -1267,7 +1383,8 @@
           "height": 768,
           "form": "class-step1"
         },
-        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step1."
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step1.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EDGE_1366_CLASS_STEP2",
@@ -1278,7 +1395,8 @@
           "height": 768,
           "form": "class-step2"
         },
-        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step2."
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class-step2.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EDGE_1366_CLASS",
@@ -1289,7 +1407,8 @@
           "height": 768,
           "form": "class"
         },
-        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class."
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form class.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EDGE_1366_ASSIGNMENT",
@@ -1300,7 +1419,8 @@
           "height": 768,
           "form": "assignment"
         },
-        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form assignment."
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form assignment.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EDGE_1366_GRADING",
@@ -1311,7 +1431,8 @@
           "height": 768,
           "form": "grading"
         },
-        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form grading."
+        "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước đã chọn: không có control khả dụng bị che hoặc tràn khung trên form grading.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CHROME_1920_WRITING",
@@ -1323,7 +1444,7 @@
           "form": "writing"
         },
         "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1920x1080: không có control chính bị che hoặc tràn khung trên màn writing; bảng rộng/nội dung dài cuộn được.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CHROME_1920_SPEAKING",
@@ -1335,7 +1456,7 @@
           "form": "speaking"
         },
         "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1920x1080: không có control chính bị che hoặc tràn khung trên màn speaking; bảng rộng/nội dung dài cuộn được.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CHROME_1920_READING",
@@ -1347,7 +1468,7 @@
           "form": "reading"
         },
         "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1920x1080: không có control chính bị che hoặc tràn khung trên màn reading; bảng rộng/nội dung dài cuộn được.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CHROME_1920_LISTENING",
@@ -1359,7 +1480,7 @@
           "form": "listening"
         },
         "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1920x1080: không có control chính bị che hoặc tràn khung trên màn listening; bảng rộng/nội dung dài cuộn được.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CHROME_1920_RESULT",
@@ -1371,7 +1492,7 @@
           "form": "result"
         },
         "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1920x1080: không có control chính bị che hoặc tràn khung trên màn result; bảng rộng/nội dung dài cuộn được.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CHROME_1920_ACCOUNTS_TABLE",
@@ -1383,7 +1504,7 @@
           "form": "accounts-table"
         },
         "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1920x1080: không có control chính bị che hoặc tràn khung trên màn accounts-table; bảng rộng/nội dung dài cuộn được.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CHROME_1366_WRITING",
@@ -1395,7 +1516,7 @@
           "form": "writing"
         },
         "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1366x768: không có control chính bị che hoặc tràn khung trên màn writing; bảng rộng/nội dung dài cuộn được.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CHROME_1366_SPEAKING",
@@ -1407,7 +1528,7 @@
           "form": "speaking"
         },
         "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1366x768: không có control chính bị che hoặc tràn khung trên màn speaking; bảng rộng/nội dung dài cuộn được.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CHROME_1366_READING",
@@ -1419,7 +1540,7 @@
           "form": "reading"
         },
         "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1366x768: không có control chính bị che hoặc tràn khung trên màn reading; bảng rộng/nội dung dài cuộn được.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CHROME_1366_LISTENING",
@@ -1431,7 +1552,7 @@
           "form": "listening"
         },
         "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1366x768: không có control chính bị che hoặc tràn khung trên màn listening; bảng rộng/nội dung dài cuộn được.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CHROME_1366_RESULT",
@@ -1443,7 +1564,7 @@
           "form": "result"
         },
         "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1366x768: không có control chính bị che hoặc tràn khung trên màn result; bảng rộng/nội dung dài cuộn được.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CHROME_1366_ACCOUNTS_TABLE",
@@ -1455,7 +1576,7 @@
           "form": "accounts-table"
         },
         "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1366x768: không có control chính bị che hoặc tràn khung trên màn accounts-table; bảng rộng/nội dung dài cuộn được.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EDGE_1920_WRITING",
@@ -1467,7 +1588,7 @@
           "form": "writing"
         },
         "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1920x1080: không có control chính bị che hoặc tràn khung trên màn writing; bảng rộng/nội dung dài cuộn được.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EDGE_1920_SPEAKING",
@@ -1479,7 +1600,7 @@
           "form": "speaking"
         },
         "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1920x1080: không có control chính bị che hoặc tràn khung trên màn speaking; bảng rộng/nội dung dài cuộn được.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EDGE_1920_READING",
@@ -1491,7 +1612,7 @@
           "form": "reading"
         },
         "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1920x1080: không có control chính bị che hoặc tràn khung trên màn reading; bảng rộng/nội dung dài cuộn được.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EDGE_1920_LISTENING",
@@ -1503,7 +1624,7 @@
           "form": "listening"
         },
         "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1920x1080: không có control chính bị che hoặc tràn khung trên màn listening; bảng rộng/nội dung dài cuộn được.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EDGE_1920_RESULT",
@@ -1515,7 +1636,7 @@
           "form": "result"
         },
         "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1920x1080: không có control chính bị che hoặc tràn khung trên màn result; bảng rộng/nội dung dài cuộn được.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EDGE_1920_ACCOUNTS_TABLE",
@@ -1527,7 +1648,7 @@
           "form": "accounts-table"
         },
         "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1920x1080: không có control chính bị che hoặc tràn khung trên màn accounts-table; bảng rộng/nội dung dài cuộn được.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EDGE_1366_WRITING",
@@ -1539,7 +1660,7 @@
           "form": "writing"
         },
         "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1366x768: không có control chính bị che hoặc tràn khung trên màn writing; bảng rộng/nội dung dài cuộn được.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EDGE_1366_SPEAKING",
@@ -1551,7 +1672,7 @@
           "form": "speaking"
         },
         "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1366x768: không có control chính bị che hoặc tràn khung trên màn speaking; bảng rộng/nội dung dài cuộn được.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EDGE_1366_READING",
@@ -1563,7 +1684,7 @@
           "form": "reading"
         },
         "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1366x768: không có control chính bị che hoặc tràn khung trên màn reading; bảng rộng/nội dung dài cuộn được.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EDGE_1366_LISTENING",
@@ -1575,7 +1696,7 @@
           "form": "listening"
         },
         "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1366x768: không có control chính bị che hoặc tràn khung trên màn listening; bảng rộng/nội dung dài cuộn được.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EDGE_1366_RESULT",
@@ -1587,7 +1708,7 @@
           "form": "result"
         },
         "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1366x768: không có control chính bị che hoặc tràn khung trên màn result; bảng rộng/nội dung dài cuộn được.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EDGE_1366_ACCOUNTS_TABLE",
@@ -1599,7 +1720,7 @@
           "form": "accounts-table"
         },
         "expected": "Chrome/Edge theo biến thể, zoom 100% tại kích thước 1366x768: không có control chính bị che hoặc tràn khung trên màn accounts-table; bảng rộng/nội dung dài cuộn được.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "NFR_009": [
@@ -1611,7 +1732,8 @@
           "route": "accounts",
           "loginRole": "admin"
         },
-        "expected": "Tìm chuỗi không khớp có thông báo rỗng; xóa tìm kiếm khôi phục danh sách có dữ liệu."
+        "expected": "Tìm chuỗi không khớp có thông báo rỗng; xóa tìm kiếm khôi phục danh sách có dữ liệu.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CLASSES",
@@ -1621,7 +1743,8 @@
           "route": "classes",
           "loginRole": "admin"
         },
-        "expected": "Tìm chuỗi không khớp có thông báo rỗng; xóa tìm kiếm khôi phục danh sách có dữ liệu."
+        "expected": "Tìm chuỗi không khớp có thông báo rỗng; xóa tìm kiếm khôi phục danh sách có dữ liệu.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "ASSIGNMENTS",
@@ -1631,7 +1754,8 @@
           "route": "assignments",
           "loginRole": "teacher"
         },
-        "expected": "Tìm chuỗi không khớp có thông báo rỗng; xóa tìm kiếm khôi phục danh sách có dữ liệu."
+        "expected": "Tìm chuỗi không khớp có thông báo rỗng; xóa tìm kiếm khôi phục danh sách có dữ liệu.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "STUDENT_CLASSES",
@@ -1642,7 +1766,7 @@
           "loginRole": "student"
         },
         "expected": "Học viên tìm lớp không khớp hiện thông báo rỗng; xóa tìm kiếm khôi phục danh sách lớp ban đầu.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "STUDENT_ASSIGNMENTS",
@@ -1653,7 +1777,7 @@
           "loginRole": "student"
         },
         "expected": "Học viên tìm bài tập không khớp hiện thông báo rỗng; xóa tìm kiếm khôi phục danh sách bài tập ban đầu.",
-        "qaseSyncStatus": "UNMAPPED"
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "RES_008": [
@@ -1663,7 +1787,8 @@
         "params": {
           "metric": "classCount"
         },
-        "expected": "Chỉ số classCount hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng."
+        "expected": "Chỉ số classCount hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "COMPLETION_RATE_PERCENT",
@@ -1671,7 +1796,8 @@
         "params": {
           "metric": "completionRatePercent"
         },
-        "expected": "Chỉ số completionRatePercent hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng."
+        "expected": "Chỉ số completionRatePercent hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "AVERAGE_SCORE_PERCENT",
@@ -1679,7 +1805,8 @@
         "params": {
           "metric": "averageScorePercent"
         },
-        "expected": "Chỉ số averageScorePercent hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng."
+        "expected": "Chỉ số averageScorePercent hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "PENDING_GRADING_COUNT",
@@ -1687,7 +1814,8 @@
         "params": {
           "metric": "pendingGradingCount"
         },
-        "expected": "Chỉ số pendingGradingCount hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng."
+        "expected": "Chỉ số pendingGradingCount hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "USERS",
@@ -1695,7 +1823,8 @@
         "params": {
           "metric": "users"
         },
-        "expected": "Chỉ số users hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng."
+        "expected": "Chỉ số users hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "SUBMISSIONS",
@@ -1703,7 +1832,8 @@
         "params": {
           "metric": "submissions"
         },
-        "expected": "Chỉ số submissions hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng."
+        "expected": "Chỉ số submissions hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "DISTRIBUTION",
@@ -1711,7 +1841,8 @@
         "params": {
           "metric": "distribution"
         },
-        "expected": "Chỉ số distribution hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng."
+        "expected": "Chỉ số distribution hiển thị; chỉ số số học khớp response của đúng bộ lọc UI, không nhầm tỷ lệ và số lượng.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "DO_004": [
@@ -1721,7 +1852,8 @@
         "params": {
           "boundary": "min-1"
         },
-        "expected": "Text-only 19 từ bị từ chối; 20 từ được nộp. Ngưỡng PDF/DOCX >20 từ được kiểm bằng ca tệp riêng."
+        "expected": "Text-only 19 từ bị từ chối; 20 từ được nộp. Ngưỡng PDF/DOCX >20 từ được kiểm bằng ca tệp riêng.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MIN_AT",
@@ -1729,7 +1861,8 @@
         "params": {
           "boundary": "min"
         },
-        "expected": "Text-only 19 từ bị từ chối; 20 từ được nộp. Ngưỡng PDF/DOCX >20 từ được kiểm bằng ca tệp riêng."
+        "expected": "Text-only 19 từ bị từ chối; 20 từ được nộp. Ngưỡng PDF/DOCX >20 từ được kiểm bằng ca tệp riêng.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MAX_AT",
@@ -1741,7 +1874,8 @@
         "scopeExclusion": {
           "reason": "Không có giới hạn số từ tối đa chung đã được yêu cầu; giữ ID lịch sử, không tự đặt ngưỡng.",
           "source": "test/requirements/blocked-case-review.json"
-        }
+        },
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MAX_ABOVE",
@@ -1753,7 +1887,8 @@
         "scopeExclusion": {
           "reason": "Không có giới hạn số từ tối đa chung đã được yêu cầu; giữ ID lịch sử, không tự đặt ngưỡng.",
           "source": "test/requirements/blocked-case-review.json"
-        }
+        },
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "DO_012": [
@@ -1764,7 +1899,8 @@
           "boundary": "first",
           "replays": 1
         },
-        "expected": "1 lần phát audio thành công, nút phát vẫn bật và không mất thêm lượt làm bài. Chỉ kết luận cho số lần đã lấy mẫu."
+        "expected": "1 lần phát audio thành công, nút phát vẫn bật và không mất thêm lượt làm bài. Chỉ kết luận cho số lần đã lấy mẫu.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "LAST",
@@ -1773,7 +1909,8 @@
           "boundary": "last",
           "replays": 3
         },
-        "expected": "3 lần phát audio thành công, nút phát vẫn bật và không mất thêm lượt làm bài. Chỉ kết luận cho số lần đã lấy mẫu."
+        "expected": "3 lần phát audio thành công, nút phát vẫn bật và không mất thêm lượt làm bài. Chỉ kết luận cho số lần đã lấy mẫu.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EXCEEDED",
@@ -1782,7 +1919,8 @@
           "boundary": "last+1",
           "replays": 5
         },
-        "expected": "5 lần phát audio thành công, nút phát vẫn bật và không mất thêm lượt làm bài. Chỉ kết luận cho số lần đã lấy mẫu."
+        "expected": "5 lần phát audio thành công, nút phát vẫn bật và không mất thêm lượt làm bài. Chỉ kết luận cho số lần đã lấy mẫu.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "GRD_010": [
@@ -1792,7 +1930,8 @@
         "params": {
           "input": ""
         },
-        "expected": "AI từ chối bài rỗng/quá ngắn, không tự tạo điểm chính thức; đối chứng bài đủ từ phải hoạt động."
+        "expected": "AI từ chối bài rỗng/quá ngắn, không tự tạo điểm chính thức; đối chứng bài đủ từ phải hoạt động.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "SHORT",
@@ -1800,7 +1939,8 @@
         "params": {
           "input": "Hi"
         },
-        "expected": "AI từ chối bài rỗng/quá ngắn, không tự tạo điểm chính thức; đối chứng bài đủ từ phải hoạt động."
+        "expected": "AI từ chối bài rỗng/quá ngắn, không tự tạo điểm chính thức; đối chứng bài đủ từ phải hoạt động.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "OTHER_LANGUAGE",
@@ -1812,7 +1952,8 @@
         "scopeExclusion": {
           "reason": "Không có chính sách từ chối mọi bài khác ngôn ngữ; giữ ca khảo sát, không dùng chất lượng câu trả lời AI làm expected tự đặt.",
           "source": "test/requirements/blocked-case-review.json"
-        }
+        },
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "GRD_014": [
@@ -1822,7 +1963,8 @@
         "params": {
           "comparison": "exact"
         },
-        "expected": "Chuẩn hóa hoa/thường và khoảng trắng; đáp án apple chuẩn hóa đúng đạt10."
+        "expected": "Chuẩn hóa hoa/thường và khoảng trắng; đáp án apple chuẩn hóa đúng đạt10.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "CASE",
@@ -1830,7 +1972,8 @@
         "params": {
           "comparison": "case"
         },
-        "expected": "Chuẩn hóa hoa/thường và khoảng trắng; đáp án apple chuẩn hóa đúng đạt10."
+        "expected": "Chuẩn hóa hoa/thường và khoảng trắng; đáp án apple chuẩn hóa đúng đạt10.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "WHITESPACE",
@@ -1838,7 +1981,8 @@
         "params": {
           "comparison": "whitespace"
         },
-        "expected": "Chuẩn hóa hoa/thường và khoảng trắng; đáp án apple chuẩn hóa đúng đạt10."
+        "expected": "Chuẩn hóa hoa/thường và khoảng trắng; đáp án apple chuẩn hóa đúng đạt10.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "GRD_008": [
@@ -1848,7 +1992,8 @@
         "params": {
           "review": "ACCEPTED"
         },
-        "expected": "Annotation AI được cập nhật đúng trạng thái do giáo viên chọn; AI không tự hoàn tất điểm, giáo viên vẫn lưu được điểm."
+        "expected": "Annotation AI được cập nhật đúng trạng thái do giáo viên chọn; AI không tự hoàn tất điểm, giáo viên vẫn lưu được điểm.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "REJECTED",
@@ -1856,7 +2001,8 @@
         "params": {
           "review": "REJECTED"
         },
-        "expected": "Annotation AI được cập nhật đúng trạng thái do giáo viên chọn; AI không tự hoàn tất điểm, giáo viên vẫn lưu được điểm."
+        "expected": "Annotation AI được cập nhật đúng trạng thái do giáo viên chọn; AI không tự hoàn tất điểm, giáo viên vẫn lưu được điểm.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "SCR_005": [
@@ -1866,7 +2012,8 @@
         "params": {
           "mode": "OUT_OF_RANGE"
         },
-        "expected": "Từ chối điều chỉnh không hợp lệ và giữ nguyên điểm 5 đã lưu."
+        "expected": "Từ chối điều chỉnh không hợp lệ và giữ nguyên điểm 5 đã lưu.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "MISSING_REASON",
@@ -1874,7 +2021,8 @@
         "params": {
           "mode": "MISSING_REASON"
         },
-        "expected": "Từ chối điều chỉnh không hợp lệ và giữ nguyên điểm 5 đã lưu."
+        "expected": "Từ chối điều chỉnh không hợp lệ và giữ nguyên điểm 5 đã lưu.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "DO_019": [
@@ -1884,7 +2032,8 @@
         "params": {
           "seed": 0
         },
-        "expected": "Lượt còn lại được làm/nộp; khi đủ 2 lượt không tạo được lượt mới, vẫn xem được kết quả."
+        "expected": "Lượt còn lại được làm/nộp; khi đủ 2 lượt không tạo được lượt mới, vẫn xem được kết quả.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "LAST",
@@ -1892,7 +2041,8 @@
         "params": {
           "seed": 1
         },
-        "expected": "Lượt còn lại được làm/nộp; khi đủ 2 lượt không tạo được lượt mới, vẫn xem được kết quả."
+        "expected": "Lượt còn lại được làm/nộp; khi đủ 2 lượt không tạo được lượt mới, vẫn xem được kết quả.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "EXHAUSTED",
@@ -1900,7 +2050,8 @@
         "params": {
           "seed": 2
         },
-        "expected": "Lượt còn lại được làm/nộp; khi đủ 2 lượt không tạo được lượt mới, vẫn xem được kết quả."
+        "expected": "Lượt còn lại được làm/nộp; khi đủ 2 lượt không tạo được lượt mới, vẫn xem được kết quả.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ],
     "LOGIN_010": [
@@ -1910,7 +2061,8 @@
         "params": {
           "mode": "LEADING"
         },
-        "expected": "API nhận nguyên email có khoảng trắng đầu/cuối trả400, không cấp token; không dùng hành vi trim của input email làm đáp án."
+        "expected": "API nhận nguyên email có khoảng trắng đầu/cuối trả400, không cấp token; không dùng hành vi trim của input email làm đáp án.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "TRAILING",
@@ -1918,7 +2070,8 @@
         "params": {
           "mode": "TRAILING"
         },
-        "expected": "API nhận nguyên email có khoảng trắng đầu/cuối trả400, không cấp token; không dùng hành vi trim của input email làm đáp án."
+        "expected": "API nhận nguyên email có khoảng trắng đầu/cuối trả400, không cấp token; không dùng hành vi trim của input email làm đáp án.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       },
       {
         "suffix": "BOTH",
@@ -1926,7 +2079,8 @@
         "params": {
           "mode": "BOTH"
         },
-        "expected": "API nhận nguyên email có khoảng trắng đầu/cuối trả400, không cấp token; không dùng hành vi trim của input email làm đáp án."
+        "expected": "API nhận nguyên email có khoảng trắng đầu/cuối trả400, không cấp token; không dùng hành vi trim của input email làm đáp án.",
+        "qaseSyncStatus": "SYNCHRONIZED"
       }
     ]
   }

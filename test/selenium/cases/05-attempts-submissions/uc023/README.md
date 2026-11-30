@@ -12,3 +12,5 @@ Suite Qase: 297.
 | UC023_NEW_GRADED_ZERO | Điểm chính thức 0 không bị coi là chưa chấm | student | [status-additions.cases.js](status-additions.cases.js) | EAM-5384 |
 | UC023_NEW_CORRECTION_LINK | Liên kết bài chữa mở đúng lần nộp và nhận xét | student | [status-additions.cases.js](status-additions.cases.js) | EAM-5385 |
 | UC023_EXT_MULTIMODULE_MIXED_GRADING_STATUS | Bài tập Đọc + Viết đã nộp hiển thị trạng thái Chờ chấm khi phần Viết chưa được chấm | student | [comprehensive.cases.js](comprehensive.cases.js) | EAM-5545 |
+| UC023_EXT_GRADED_STATUS_VISIBLE_ON_STUDENT_LIST | Danh sách bài tập Học viên cập nhật trạng thái Đã chấm sau khi hoàn tất chấm điểm | student | [expanded10.cases.js](expanded10.cases.js) | EAM-5638 |
+| UC023_EXT_TEACHER_SUBMISSIONS_SHOWS_SUBMITTED_COUNT | Giáo viên xem được trạng thái bài nộp của Học viên trong màn quản lý bài nộp | teacher | [expanded10.cases.js](expanded10.cases.js) | EAM-5639 |

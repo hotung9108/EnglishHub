@@ -12,3 +12,5 @@ Suite Qase: 308.
 | UC034_NEW_FOREIGN_CLASS_REPORT | Giáo viên ngoài lớp không đọc được báo cáo đích | student | [progress-additions.cases.js](progress-additions.cases.js) | EAM-5459 |
 | UC034_AUTO_ZERO_VS_PENDING | Tiến độ lớp phân biệt điểm 0 đã chấm với điểm chờ chấm | teacher | [progress-additions.cases.js](progress-additions.cases.js) | EAM-5475 |
 | UC034_EXT_SEARCH_AND_STATUS_FILTER | Tìm kiếm học viên theo họ tên trên bảng Tiến độ lớp lọc chính xác và khôi phục khi xóa lọc | teacher | [comprehensive.cases.js](comprehensive.cases.js) | EAM-5573 |
+| UC034_EXT_CLASS_PROGRESS_API_AND_UI_SYNC | Bảng theo dõi tiến độ lớp học hiển thị đầy đủ thành viên lớp | teacher | [expanded10.cases.js](expanded10.cases.js) | EAM-5658 |
+| UC034_EXT_STUDENT_DENIED_TEACHER_CLASS_PROGRESS | Chặn Học viên truy cập trang theo dõi tiến độ lớp của Giáo viên | student | [expanded10.cases.js](expanded10.cases.js) | EAM-5659 |

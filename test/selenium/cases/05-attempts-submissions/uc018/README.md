@@ -13,3 +13,5 @@ Suite Qase: 292.
 | UC018_EXT_MIXED_QUESTION_TYPES | Làm bài Đọc kết hợp cả câu trắc nghiệm MCQ và câu điền từ ngắn trong cùng module | student | [comprehensive.cases.js](comprehensive.cases.js) | EAM-5531 |
 | UC018_EXT_PREV_NEXT_BOUNDARY_NAV | Điều hướng tuần tự bằng nút Câu sau và Câu trước giữ nguyên đoạn văn và đáp án đã nhập | student | [comprehensive.cases.js](comprehensive.cases.js) | EAM-5532 |
 | UC018_EXT_SUBMITTED_READONLY_LOCK | Bài Đọc đã nộp hết lượt tự động khóa chỉnh sửa trên UI và từ chối nộp đè qua API | student | [comprehensive.cases.js](comprehensive.cases.js) | EAM-5533 |
+| UC018_EXT_PASSAGE_AND_QUESTION_VISIBLE | Giao diện làm bài Reading hiển thị đầy đủ nội dung đọc hiểu và ô trả lời | student | [expanded10.cases.js](expanded10.cases.js) | EAM-5629 |
+| UC018_EXT_DRAFT_SHORT_ANSWER_RELOAD_PERSISTS | Đáp án đang nhập trên bài Reading được bảo toàn sau khi reload trang | student | [expanded10.cases.js](expanded10.cases.js) | EAM-5630 |
