@@ -50,3 +50,7 @@ A task is ONLY considered Done when:
 ## Test requirement decisions
 
 Before creating/editing a test, classifying a failure as a product bug, or marking a requirement unknown, read [test/requirements/README.md](test/requirements/README.md) and query `node test/requirements/find.mjs <case-ID, UC, or topic>`. The register includes approved decisions from issues, merged/reviewed PRs, Trello acceptance criteria and QA closure comments that supplement the SRS. Apply the decision for the version under test and attach `requirementDecisionIds` to the case. If absent, inspect the linked history inventory before calling it unconfirmed. Keep missing fixtures/procedures separate from missing decisions; record genuine source conflicts in [test/requirements/PENDING.md](test/requirements/PENDING.md).
+
+## 6. Comprehensive AI Agent Handoff & Knowledge Base
+For any AI Agent (Antigravity, Claude, Copilot, Codex, etc.) continuing work on this repository, read **[AI_AGENT_HANDOFF.md](AI_AGENT_HANDOFF.md)**. It documents the complete project ground truth, strict 35 Use Cases baseline, 4,488 Qase TMS test cases, 6 black-box test design techniques, live Staging verification results, Lighthouse NFR scores, and critical architectural invariants.
+
