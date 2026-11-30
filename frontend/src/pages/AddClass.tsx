@@ -25,6 +25,7 @@ export const AddClass: React.FC = () => {
   const [submitError, setSubmitError] = useState<string | null>(null);
   const [nameError, setNameError] = useState(false);
   const [teacherError, setTeacherError] = useState(false);
+  const [capacityError, setCapacityError] = useState<string | null>(null);
 
   const [suggestedClassCode] = useState(() => `ENG-2026-${Math.floor(1000 + Math.random() * 9000)}`);
   const [formData, setFormData] = useState({
@@ -89,6 +90,16 @@ export const AddClass: React.FC = () => {
     return hasTeacher;
   };
 
+  const validateCapacity = (val: number): string | null => {
+    if (isNaN(val) || val < 1) {
+      return isVi ? 'Sĩ số tối thiểu phải từ 1 học viên.' : 'Minimum capacity must be at least 1 student.';
+    }
+    if (val > 150) {
+      return isVi ? 'Sĩ số lớp không được vượt quá 150 học viên.' : 'Maximum capacity cannot exceed 150 students.';
+    }
+    return null;
+  };
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!formData.name.trim()) {
@@ -112,6 +123,13 @@ export const AddClass: React.FC = () => {
     if (!validateTeacher()) {
       setCurrentStep(2);
       toast.warning(isVi ? 'Vui lòng phân công giảng viên cho lớp.' : 'Please assign a teacher.');
+      return;
+    }
+    const capErr = validateCapacity(formData.maxStudents);
+    if (capErr) {
+      setCapacityError(capErr);
+      setCurrentStep(3);
+      toast.warning(capErr);
       return;
     }
 
@@ -404,10 +422,23 @@ export const AddClass: React.FC = () => {
                   <label className="adm-form-label">{isVi ? 'Sĩ số tối đa' : 'Maximum Capacity'}</label>
                   <input 
                     type="number"
-                    className="input"
+                    min="1"
+                    max="150"
+                    aria-label={isVi ? 'Sĩ số tối đa' : 'Maximum Capacity'}
+                    className={`input ${capacityError ? 'input-error' : ''}`}
                     value={formData.maxStudents}
-                    onChange={(e) => setFormData({ ...formData, maxStudents: parseInt(e.target.value) || 20 })}
+                    onChange={(e) => {
+                      const val = parseInt(e.target.value, 10);
+                      const num = isNaN(val) ? 0 : val;
+                      setFormData({ ...formData, maxStudents: num });
+                      setCapacityError(validateCapacity(num));
+                    }}
                   />
+                  {capacityError && (
+                    <div className="error-text" role="alert" style={{ color: 'var(--error, #ef4444)', fontSize: '12px', marginTop: '4px' }}>
+                      {capacityError}
+                    </div>
+                  )}
                 </div>
 
                 <div className="adm-form-group">
@@ -433,7 +464,7 @@ export const AddClass: React.FC = () => {
                   <button 
                     type="submit" 
                     className="btn btn-primary"
-                    disabled={submitting || !formData.name.trim() || !formData.startDate}
+                    disabled={submitting || !formData.name.trim() || !formData.startDate || !!capacityError}
                     style={{ display: 'flex', alignItems: 'center', gap: '6px' }}
                   >
                     {submitting ? <Loader2 size={16} className="animate-spin" /> : <Check size={16} />}
