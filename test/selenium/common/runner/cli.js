@@ -1,5 +1,4 @@
 import assert from 'node:assert/strict';
-import { execFileSync } from 'node:child_process';
 import { mkdir, readFile, writeFile, readdir, rm } from 'node:fs/promises';
 import { join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -19,21 +18,20 @@ if(args.includes('--check-only')&&!args.includes('--list'))args.push('--list');
 for(const arg of args.filter(a=>a.startsWith('--')))assert.ok(['--list','--check-only','--no-fixtures'].includes(arg)||/^--role=(admin|teacher|student)$/.test(arg),`Unsupported option ${arg}; use --list to inspect without staging writes`);
 const workbook = args.find(x => !x.startsWith('--') && /\.xlsx$/i.test(x));
 const selection = args.filter(x => x !== workbook && !x.startsWith('--'));
-const reader = fileURLToPath(new URL("../../catalog/read-cases.py", import.meta.url));
 const catalog=JSON.parse(await readFile(new URL("../../catalog/cases.json",import.meta.url),'utf8'));
-const cases=workbook?JSON.parse(execFileSync(process.env.SELENIUM_PYTHON || 'python',[reader,workbook],{encoding:'utf8'})):structuredClone(catalog.cases);
+const cases=structuredClone(catalog.cases);
 if(workbook){const workbookHash=createHash('sha256').update(await readFile(workbook)).digest('hex');assert.equal(workbookHash,catalog.sources.workbook.sha256,'Workbook changed since procedure review; review mapping before rebuilding catalog');}
 for(const test of cases){const entry=catalog.cases.find(c=>c.id===test.id);test.sourceReferences=entry?.sourceReferences;test.pendingOracleOrFixture=entry?.pendingOracleOrFixture;if(entry?.requirementClarification){test.expected=entry.expected;test.originalExpected=entry.originalExpected;test.requirementClarification=entry.requirementClarification;}}
-for (const id of selection) assert.ok(cases.some(t => t.id === id), `Unknown case ID: ${id}`);
+for (const id of selection) assert.ok(cases.some(t => t.id === id || t.parentId === id), `Unknown case ID: ${id}`);
 const roleFilter=args.find(a=>a.startsWith('--role='))?.split('=')[1];
 if(roleFilter)assert.ok(['admin','teacher','student'].includes(roleFilter),'Unknown role');
 const normalizeRole=r=>['empty','outsider','other'].includes(r)?'student':r;
-const selected = cases.filter(t=>(!selection.length||selection.includes(t.id))&&(!roleFilter||normalizeRole(scenarios[t.id]?.data?.role)===roleFilter));
+const selected = cases.filter(t=>(!selection.length||selection.includes(t.id)||selection.includes(t.parentId))&&(!roleFilter||normalizeRole(scenarios[t.id]?.data?.role)===roleFilter));
 assert.ok(selected.length,'No cases selected');
 for (const test of cases) test.scopeExclusion = catalog.cases.find(c => c.id === test.id)?.scopeExclusion;
 import {scenarios,caseFiles} from "./registry.js";
 if (args.includes('--list')) {
-  console.log(JSON.stringify({ total: cases.length, selected:selected.length, active: cases.filter(t => !t.scopeExclusion).length, excluded: cases.filter(t => t.scopeExclusion).length, procedures: cases.filter(t => scenarios[t.id]).length, pendingOracleOrFixture:cases.filter(t=>t.pendingOracleOrFixture).length, cases: selected.map(t => ({ id: t.id, requirement: t.requirement, procedure: !!scenarios[t.id], scopeExclusion: t.scopeExclusion, pendingOracleOrFixture:t.pendingOracleOrFixture,sourceFile:caseFiles[t.id]||null })) }, null, 2));
+  console.log(JSON.stringify({ parentTotal:catalog.parentTotal, additionsTotal:catalog.additionsTotal, total: cases.length, selected:selected.length, active: cases.filter(t => !t.scopeExclusion).length, excluded: cases.filter(t => t.scopeExclusion).length, procedures: cases.filter(t => scenarios[t.id]).length, pendingOracleOrFixture:cases.filter(t=>t.pendingOracleOrFixture).length, cases: selected.map(t => ({ id: t.id, parentId:t.parentId, variant:t.variant, requirement: t.requirement, procedure: !!scenarios[t.id], scopeExclusion: t.scopeExclusion, pendingOracleOrFixture:t.pendingOracleOrFixture,sourceFile:caseFiles[t.id]||null })) }, null, 2));
 } else {
   const baseUrl = (process.env.SELENIUM_BASE_URL || 'https://staging.hotung9108.me').replace(/\/$/, '');
   const apiBase = (process.env.SELENIUM_API_BASE_URL || 'https://api-staging.hotung9108.me/api/v1').replace(/\/$/, '');
@@ -52,11 +50,12 @@ if (args.includes('--list')) {
   let setupError;
   try { if (!args.includes('--no-fixtures') && selected.some(t => !t.scopeExclusion)) await pool.init(); }
   catch (e) { setupError = String(e.message); console.log('Fixture setup blocked:', redact(setupError, secrets)); }
+  run.fixtureSetupError=setupError?redact(setupError,secrets):null;
   const buildDriver = async (test, browserOverride) => {
-    const browser = browserOverride || process.env.SELENIUM_BROWSER || 'chrome';
+    const browser = browserOverride || test.variant?.browser || process.env.SELENIUM_BROWSER || 'chrome';
     const options = browser === 'edge' ? new edge.Options() : new chrome.Options();
     options.addArguments('--window-size=1440,1000', '--use-fake-device-for-media-stream');
-    if (test.id !== 'DO_008') options.addArguments('--use-fake-ui-for-media-stream');
+    if (!['DO_008', 'UC017_AUTO_PERMISSION_RECOVERY'].includes(test.id)) options.addArguments('--use-fake-ui-for-media-stream');
     if (process.env.SELENIUM_HEADLESS !== 'false') options.addArguments('--headless=new');
     const builder = new Builder().forBrowser(browser === 'edge' ? 'MicrosoftEdge' : 'chrome');
     if (browser === 'edge') builder.setEdgeOptions(options); else builder.setChromeOptions(options);

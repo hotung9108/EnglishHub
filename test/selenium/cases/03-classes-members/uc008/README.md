@@ -10,5 +10,8 @@ Suite Qase: 282.
 | CLS_004 | Ngày kết thúc BẰNG ngày bắt đầu (đúng biên) | admin | [admin-classes.cases.js](admin-classes.cases.js) | EAM-4891 |
 | CLS_005 | Ngày kết thúc SAU ngày bắt đầu 1 ngày (trong biên) | admin | [admin-classes.cases.js](admin-classes.cases.js) | EAM-4892 |
 | CLS_006 | Phân công giáo viên bị khóa/không khả dụng | admin | [admin-classes.cases.js](admin-classes.cases.js) | EAM-4893 |
-| CLS_007 | Đóng lớp rồi mở lại | admin | [admin-classes.cases.js](admin-classes.cases.js) | EAM-4894 |
+| CLS_007_CLOSE | Trạng thái lớp: close | admin | [admin-classes.cases.js](admin-classes.cases.js) | EAM-5020 |
+| CLS_007_REOPEN | Trạng thái lớp: reopen | admin | [admin-classes.cases.js](admin-classes.cases.js) | EAM-5021 |
 | CLS_008 | Sửa thông tin lớp | admin | [admin-classes.cases.js](admin-classes.cases.js) | EAM-4895 |
+| CLS_013_CODE_SUGGESTION | Để trống mã lớp khi tạo mới: hệ thống cho phép tạo và tự sinh mã duy nhất | admin | [pm-decisions.cases.js](pm-decisions.cases.js) | EAM-5209 |
+| CLS_014_CODE_CUSTOM | Admin nhập mã lớp tùy chỉnh trên form | admin | [pm-decisions.cases.js](pm-decisions.cases.js) | EAM-5210 |

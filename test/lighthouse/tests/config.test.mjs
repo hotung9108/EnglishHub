@@ -1,0 +1,10 @@
+﻿import test from 'node:test';
+import assert from 'node:assert/strict';
+import {selectTargets,assertRoute,renderIndex} from '../config.mjs';
+test('reject unknown target instead of silently omitting requested coverage',()=>{assert.throws(()=>selectTargets('login,missing'));assert.equal(selectTargets('login,grading').length,2);});
+test('reject login redirect, wrong origin and wrong assignment/module',()=>{const expected='https://staging.hotung9108.me/student/assignments/writing/1?moduleId=2';assertRoute(expected,expected);for(const u of ['https://staging.hotung9108.me/login','https://elsewhere.test/student/assignments/writing/1?moduleId=2','https://staging.hotung9108.me/student/assignments/writing/1?moduleId=3'])assert.throws(()=>assertRoute(u,expected));});
+test('report keeps errors distinct from audited pages and escapes external text',()=>{const html=renderIndex({results:[{id:'<script>',status:'ERROR',error:'<bad>'}],cleanup:{remaining:[{state:'ARCHIVED'}]}});assert.ok(html.includes('&lt;script&gt;'));assert.ok(html.includes('ERROR'));assert.ok(html.includes('ARCHIVED'));assert.ok(!html.includes('<bad>'));});
+
+test('scope registry has unique IDs, explicit UC and requirements',async()=>{const {targets}=await import('../targets.mjs');assert.equal(new Set(targets.map(t=>t.id)).size,targets.length);assert.ok(targets.length>=60);for(const t of targets){assert.ok(t.label&&t.ready&&t.uc.length&&t.requirements.length);assert.ok(!t.requirements.includes('SRS-USA-02'),'Transient processing is not covered by static snapshot');}});
+
+test('UC metadata uses final PDF numbering rather than old assumptions',async()=>{const {targets}=await import('../targets.mjs');const byId=id=>targets.find(t=>t.id===id);assert.deepEqual(byId('admin-profile').uc,['UC003']);assert.deepEqual(byId('accounts').uc,['UC004']);assert.deepEqual(byId('roles').uc,['UC005']);assert.deepEqual(byId('admin-teachers').uc,['UC006']);assert.deepEqual(byId('admin-reports').uc,['UC035']);assert.deepEqual(byId('student-feedback').uc,['UC032']);});

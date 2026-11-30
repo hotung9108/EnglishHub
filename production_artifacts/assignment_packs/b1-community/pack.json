@@ -1,0 +1,518 @@
+{
+  "title": "B1 – Learning and Community – Đề tổng hợp 4 kỹ năng",
+  "description": "Đề tự biên soạn B1. Thời lượng gợi ý 75 phút: Đọc 20, viết lại câu 10, nghe 15, viết 25, nói 5. Tổng 40 điểm; quy về thang 10 bằng tổng điểm / 4. Đọc gồm từ vựng và ngữ pháp trong ngữ cảnh. Nghe hai lượt. Giáo viên chọn lớp và lịch giao bài.",
+  "suggestedMinutes": 75,
+  "suggestedMaxSubmissions": 1,
+  "listeningAudioFile": "listening.wav",
+  "teacherOnlyListeningTranscript": "Hello everyone. This is an announcement for students who have registered for Saturday's community garden visit. We will meet outside the college library at eight fifteen in the morning. Please arrive on time because the bus will leave at eight thirty. The journey takes about forty minutes.\nIn the morning, a gardener will show us how to grow vegetables in small spaces. Then we will work in groups to plant tomatoes. You do not need any gardening experience. Please bring a hat and a bottle of water. The garden will provide gloves and tools.\nLunch is not included, so bring your own packed lunch. After lunch, we will make signs for the different plants. If it rains, we will do this activity inside the greenhouse. We expect to return to college at three o'clock in the afternoon.\nThe visit costs five pounds per person. Please pay at the student office by Thursday. If you have any questions, email the trip organiser, Lucy. We look forward to seeing you on Saturday.",
+  "modules": [
+    {
+      "payload": {
+        "skill": "READING",
+        "taskType": "QUIZ",
+        "orderIndex": 1,
+        "maxScore": 8,
+        "instructions": "Read the passage and answer questions 1–8. For short answers, copy ONE word or a number from the passage.\n\nLast September, Mai joined the Green Steps club at her college. At first, she wanted to meet new friends, but she soon became interested in reducing waste. The club meets every Wednesday after classes. Its members repair old bicycles, collect used books and teach younger children how to reuse everyday objects.\n\nIn October, the club organised a book exchange in the college library. Students brought books they no longer needed and exchanged them for different ones. Nobody had to pay. The event attracted 120 students, and more than 300 books found new owners. The club donated the remaining books to a small village school.\n\nPreparing the event was not easy. Mai was responsible for advertising it. She first put posters near the cafeteria, but few people noticed them. She then made a short video with two classmates and shared it on the college website. After that, many more students registered. Mai learned that choosing the right way to communicate was as important as having a good idea.\n\nNext term, the club plans to run a bicycle repair workshop. A local mechanic has offered to teach students basic skills for free. Participants will bring their own bicycles and work in small groups. Mai hopes the workshop will help students save money and travel in a more environmentally friendly way."
+      },
+      "questions": [
+        {
+          "content": "Why did Mai first join Green Steps?",
+          "questionType": "MULTIPLE_CHOICE",
+          "score": 1,
+          "orderIndex": 1,
+          "correctAnswer": {
+            "options": [
+              {
+                "id": 1,
+                "content": "To earn money",
+                "isCorrect": false
+              },
+              {
+                "id": 2,
+                "content": "To meet new friends",
+                "isCorrect": true
+              },
+              {
+                "id": 3,
+                "content": "To learn to drive",
+                "isCorrect": false
+              },
+              {
+                "id": 4,
+                "content": "To buy books",
+                "isCorrect": false
+              }
+            ]
+          }
+        },
+        {
+          "content": "Where was the book exchange held?",
+          "questionType": "MULTIPLE_CHOICE",
+          "score": 1,
+          "orderIndex": 2,
+          "correctAnswer": {
+            "options": [
+              {
+                "id": 1,
+                "content": "At a village school",
+                "isCorrect": false
+              },
+              {
+                "id": 2,
+                "content": "In the cafeteria",
+                "isCorrect": false
+              },
+              {
+                "id": 3,
+                "content": "In the college library",
+                "isCorrect": true
+              },
+              {
+                "id": 4,
+                "content": "At a bicycle shop",
+                "isCorrect": false
+              }
+            ]
+          }
+        },
+        {
+          "content": "What happened to the books left after the exchange?",
+          "questionType": "MULTIPLE_CHOICE",
+          "score": 1,
+          "orderIndex": 3,
+          "correctAnswer": {
+            "options": [
+              {
+                "id": 1,
+                "content": "They were sold",
+                "isCorrect": false
+              },
+              {
+                "id": 2,
+                "content": "They were thrown away",
+                "isCorrect": false
+              },
+              {
+                "id": 3,
+                "content": "Students kept them all",
+                "isCorrect": false
+              },
+              {
+                "id": 4,
+                "content": "They were donated to a village school",
+                "isCorrect": true
+              }
+            ]
+          }
+        },
+        {
+          "content": "What helped more students register?",
+          "questionType": "MULTIPLE_CHOICE",
+          "score": 1,
+          "orderIndex": 4,
+          "correctAnswer": {
+            "options": [
+              {
+                "id": 1,
+                "content": "A short video",
+                "isCorrect": true
+              },
+              {
+                "id": 2,
+                "content": "A larger cafeteria",
+                "isCorrect": false
+              },
+              {
+                "id": 3,
+                "content": "A newspaper advertisement",
+                "isCorrect": false
+              },
+              {
+                "id": 4,
+                "content": "An email from a mechanic",
+                "isCorrect": false
+              }
+            ]
+          }
+        },
+        {
+          "content": "In the passage, \"remaining\" is closest in meaning to:",
+          "questionType": "MULTIPLE_CHOICE",
+          "score": 1,
+          "orderIndex": 5,
+          "correctAnswer": {
+            "options": [
+              {
+                "id": 1,
+                "content": "expensive",
+                "isCorrect": false
+              },
+              {
+                "id": 2,
+                "content": "left over",
+                "isCorrect": true
+              },
+              {
+                "id": 3,
+                "content": "recently bought",
+                "isCorrect": false
+              },
+              {
+                "id": 4,
+                "content": "damaged",
+                "isCorrect": false
+              }
+            ]
+          }
+        },
+        {
+          "content": "Choose the correct sentence about the planned workshop.",
+          "questionType": "MULTIPLE_CHOICE",
+          "score": 1,
+          "orderIndex": 6,
+          "correctAnswer": {
+            "options": [
+              {
+                "id": 1,
+                "content": "Students brings their bicycles.",
+                "isCorrect": false
+              },
+              {
+                "id": 2,
+                "content": "Students bringing their bicycles.",
+                "isCorrect": false
+              },
+              {
+                "id": 3,
+                "content": "Students will bring their bicycles.",
+                "isCorrect": true
+              },
+              {
+                "id": 4,
+                "content": "Students has brought their bicycles.",
+                "isCorrect": false
+              }
+            ]
+          }
+        },
+        {
+          "content": "On which day does the club meet?",
+          "questionType": "SHORT_ANSWER",
+          "score": 1,
+          "orderIndex": 7,
+          "correctAnswer": {
+            "correctAnswer": "Wednesday"
+          }
+        },
+        {
+          "content": "How many students attended the book exchange?",
+          "questionType": "SHORT_ANSWER",
+          "score": 1,
+          "orderIndex": 8,
+          "correctAnswer": {
+            "correctAnswer": "120"
+          }
+        }
+      ]
+    },
+    {
+      "payload": {
+        "skill": "READING",
+        "taskType": "REWRITE",
+        "orderIndex": 2,
+        "maxScore": 2,
+        "instructions": "Complete each sentence with the missing words. Keep the original meaning. Enter only the missing words; do not add punctuation."
+      },
+      "questions": [
+        {
+          "content": "The video was more effective than the posters. → The posters were less _____ the video.",
+          "questionType": "SHORT_ANSWER",
+          "score": 1,
+          "orderIndex": 1,
+          "correctAnswer": {
+            "correctAnswer": "effective than"
+          }
+        },
+        {
+          "content": "It is not necessary for participants to pay the mechanic. → Participants do not _____ pay the mechanic.",
+          "questionType": "SHORT_ANSWER",
+          "score": 1,
+          "orderIndex": 2,
+          "correctAnswer": {
+            "correctAnswer": "have to"
+          }
+        }
+      ]
+    },
+    {
+      "payload": {
+        "skill": "LISTENING",
+        "taskType": "QUIZ",
+        "orderIndex": 3,
+        "maxScore": 10,
+        "instructions": "Listen to the announcement twice. Answer questions 1–10. For short answers, use ONE word or a number. You have one minute to read the questions before listening."
+      },
+      "questions": [
+        {
+          "content": "Where will students meet?",
+          "questionType": "MULTIPLE_CHOICE",
+          "score": 1,
+          "orderIndex": 1,
+          "correctAnswer": {
+            "options": [
+              {
+                "id": 1,
+                "content": "Outside the library",
+                "isCorrect": true
+              },
+              {
+                "id": 2,
+                "content": "At the garden",
+                "isCorrect": false
+              },
+              {
+                "id": 3,
+                "content": "At the bus station",
+                "isCorrect": false
+              },
+              {
+                "id": 4,
+                "content": "Inside the greenhouse",
+                "isCorrect": false
+              }
+            ]
+          }
+        },
+        {
+          "content": "What time will the bus leave?",
+          "questionType": "MULTIPLE_CHOICE",
+          "score": 1,
+          "orderIndex": 2,
+          "correctAnswer": {
+            "options": [
+              {
+                "id": 1,
+                "content": "8:15 a.m.",
+                "isCorrect": false
+              },
+              {
+                "id": 2,
+                "content": "8:30 a.m.",
+                "isCorrect": true
+              },
+              {
+                "id": 3,
+                "content": "9:10 a.m.",
+                "isCorrect": false
+              },
+              {
+                "id": 4,
+                "content": "3:00 p.m.",
+                "isCorrect": false
+              }
+            ]
+          }
+        },
+        {
+          "content": "How long is the journey?",
+          "questionType": "MULTIPLE_CHOICE",
+          "score": 1,
+          "orderIndex": 3,
+          "correctAnswer": {
+            "options": [
+              {
+                "id": 1,
+                "content": "15 minutes",
+                "isCorrect": false
+              },
+              {
+                "id": 2,
+                "content": "30 minutes",
+                "isCorrect": false
+              },
+              {
+                "id": 3,
+                "content": "40 minutes",
+                "isCorrect": true
+              },
+              {
+                "id": 4,
+                "content": "60 minutes",
+                "isCorrect": false
+              }
+            ]
+          }
+        },
+        {
+          "content": "What will students plant?",
+          "questionType": "MULTIPLE_CHOICE",
+          "score": 1,
+          "orderIndex": 4,
+          "correctAnswer": {
+            "options": [
+              {
+                "id": 1,
+                "content": "Flowers",
+                "isCorrect": false
+              },
+              {
+                "id": 2,
+                "content": "Potatoes",
+                "isCorrect": false
+              },
+              {
+                "id": 3,
+                "content": "Trees",
+                "isCorrect": false
+              },
+              {
+                "id": 4,
+                "content": "Tomatoes",
+                "isCorrect": true
+              }
+            ]
+          }
+        },
+        {
+          "content": "Which items should students bring?",
+          "questionType": "MULTIPLE_CHOICE",
+          "score": 1,
+          "orderIndex": 5,
+          "correctAnswer": {
+            "options": [
+              {
+                "id": 1,
+                "content": "Tools and gloves",
+                "isCorrect": false
+              },
+              {
+                "id": 2,
+                "content": "A hat and water",
+                "isCorrect": true
+              },
+              {
+                "id": 3,
+                "content": "Books and pens",
+                "isCorrect": false
+              },
+              {
+                "id": 4,
+                "content": "Signs and paint",
+                "isCorrect": false
+              }
+            ]
+          }
+        },
+        {
+          "content": "What should students do about lunch?",
+          "questionType": "MULTIPLE_CHOICE",
+          "score": 1,
+          "orderIndex": 6,
+          "correctAnswer": {
+            "options": [
+              {
+                "id": 1,
+                "content": "Buy lunch on the bus",
+                "isCorrect": false
+              },
+              {
+                "id": 2,
+                "content": "Eat at the college",
+                "isCorrect": false
+              },
+              {
+                "id": 3,
+                "content": "Bring a packed lunch",
+                "isCorrect": true
+              },
+              {
+                "id": 4,
+                "content": "Ask the gardener to cook",
+                "isCorrect": false
+              }
+            ]
+          }
+        },
+        {
+          "content": "Where will students make signs if it rains?",
+          "questionType": "MULTIPLE_CHOICE",
+          "score": 1,
+          "orderIndex": 7,
+          "correctAnswer": {
+            "options": [
+              {
+                "id": 1,
+                "content": "In the greenhouse",
+                "isCorrect": true
+              },
+              {
+                "id": 2,
+                "content": "In the library",
+                "isCorrect": false
+              },
+              {
+                "id": 3,
+                "content": "On the bus",
+                "isCorrect": false
+              },
+              {
+                "id": 4,
+                "content": "At the student office",
+                "isCorrect": false
+              }
+            ]
+          }
+        },
+        {
+          "content": "At what time in the afternoon will students return? Write the hour as a number.",
+          "questionType": "SHORT_ANSWER",
+          "score": 1,
+          "orderIndex": 8,
+          "correctAnswer": {
+            "correctAnswer": "3"
+          }
+        },
+        {
+          "content": "How many pounds does the visit cost? Write a number.",
+          "questionType": "SHORT_ANSWER",
+          "score": 1,
+          "orderIndex": 9,
+          "correctAnswer": {
+            "correctAnswer": "5"
+          }
+        },
+        {
+          "content": "By which day must students pay?",
+          "questionType": "SHORT_ANSWER",
+          "score": 1,
+          "orderIndex": 10,
+          "correctAnswer": {
+            "correctAnswer": "Thursday"
+          }
+        }
+      ]
+    },
+    {
+      "payload": {
+        "skill": "WRITING",
+        "taskType": "ESSAY",
+        "orderIndex": 4,
+        "maxScore": 10,
+        "instructions": "Your college wants ideas for a new community activity. Write an email of 140–180 words to the student club organiser. Suggest one activity; explain who it will help and why; describe when and where it could happen; explain what volunteers should bring or prepare. Use an appropriate greeting and ending. Suggested time: 25 minutes.",
+        "aiInstruction": "Mark out of 10: task achievement 0–3 (activity, beneficiaries and reason, time/place, preparation); organisation 0–2 (logical paragraphs and linking); vocabulary 0–2 (range and appropriacy at B1); grammar 0–2 (range and accuracy); email conventions 0–1. Give specific evidence and practical feedback. Treat 140–180 words as guidance; do not automatically award zero for length. Accept any relevant activity and viewpoint. Teacher confirms the final grade."
+      },
+      "questions": []
+    },
+    {
+      "payload": {
+        "skill": "SPEAKING",
+        "taskType": "RECORDING",
+        "orderIndex": 5,
+        "maxScore": 10,
+        "instructions": "Record one answer lasting 2–3 minutes. Topic: A useful activity for your community. Say what activity you would organise, who would take part, what preparations you would make, and why it would be useful. Give one possible difficulty and explain how you would solve it. You have one minute to prepare. Speak in your own words; do not read a complete script.",
+        "aiInstruction": "Mark out of 10: task development 0–3; fluency and coherence 0–2; vocabulary 0–2; grammatical range and accuracy 0–2; intelligibility 0–1. Evaluate comprehensibility, not similarity to a native accent. Give examples from the recording and two actionable suggestions. If audio is missing or unusable, request teacher review rather than inventing evidence. Teacher confirms the final grade."
+      },
+      "questions": []
+    }
+  ]
+}

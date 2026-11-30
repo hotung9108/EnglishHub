@@ -25,7 +25,10 @@ export class FixturePool {
     const event = redact({ role, method, path, request: body, status: response.status, response: data, durationMs: Date.now() - started, at: new Date().toISOString() }, this.secrets);
     this.events.push(event);
     await writeFile(join(this.output, 'api-log.json'), JSON.stringify(this.events, null, 2));
-    if (!allowError && !response.ok) throw Object.assign(new Error(`${method} ${path}: HTTP ${response.status} ${JSON.stringify(redact(data, this.secrets))}`), { status: response.status });
+    if (!allowError && !response.ok) {
+      const detail=data.raw ? (data.raw.match(/<title>(.*?)<\/title>/is)?.[1] || data.raw.slice(0,160)) : JSON.stringify(redact(data,this.secrets));
+      throw Object.assign(new Error(`${method} ${path}: HTTP ${response.status} ${redact(detail,this.secrets)}`), { status: response.status });
+    }
     return allowError ? { status: response.status, data } : data;
   }
   get(role, path) { return this.request(role, 'GET', path); }
@@ -105,7 +108,7 @@ export class FixturePool {
     const m = await this.request(owner, 'POST', `/assignments/${a.id}/modules`, { skill, taskType: skill === 'WRITING' ? 'ESSAY' : skill === 'SPEAKING' ? 'RECORDING' : 'QUIZ', orderIndex: 1, instructions, maxScore: 10 });
     if(skill==='LISTENING'){
       const upload=await this.request(owner,'POST',`/modules/${m.id}/audio`,{mimeType:'audio/wav'});
-      assert.equal(new URL(upload.uploadUrl).protocol,'https:');
+      const audioUrl=new URL(upload.uploadUrl);assert.ok(audioUrl.protocol==='https:'||(audioUrl.protocol==='http:'&&['localhost','127.0.0.1'].includes(audioUrl.hostname)));
       const binary=await readFile(await this.wav());const response=await fetch(upload.uploadUrl,{method:'PUT',headers:{'Content-Type':'audio/wav'},body:binary,signal:AbortSignal.timeout(25000)});assert.ok(response.ok,`WAV upload HTTP ${response.status}`);
       await this.request(owner,'POST',`/modules/${m.id}/audio/confirm`,{storageKey:upload.storageKey});
     }
@@ -117,7 +120,7 @@ export class FixturePool {
     if (status !== 'DRAFT') await this.request(owner, 'PATCH', `/assignments/${a.id}/status`, { status });
     return { ...a, id: a.id, moduleId: m.id, title, skill, instructions, questions: qs, classId, owner, maxSubmissions };
   }
-  async submitted(item, { student = 'student', answer = 'apple', text } = {}) {
+  async submitted(item, { student = 'student', answer = 'apple', text, audioFile } = {}) {
     const s = await this.request(student, 'POST', `/assignments/${item.id}/submissions`);
     const m = s.modules.find(m => m.moduleId === item.moduleId); assert.ok(m?.id);
     let payload={ answers:item.questions.map(q=>({questionId:q.id,content:{text:answer}})) };
@@ -125,9 +128,10 @@ export class FixturePool {
       const speaking=item.skill==='SPEAKING';
       const mimeType=speaking?'audio/wav':'text/plain';
       const upload=await this.request(student,'POST',`/submission-modules/${m.id}/${speaking?'audio':'document'}-upload-url`,{mimeType});
-      assert.equal(new URL(upload.uploadUrl).protocol,'https:');
+      const docUrl=new URL(upload.uploadUrl);assert.ok(docUrl.protocol==='https:'||(docUrl.protocol==='http:'&&['localhost','127.0.0.1'].includes(docUrl.hostname)));
       let bytes;
-      if(speaking){
+      if(speaking&&audioFile){bytes=await readFile(audioFile);}
+      else if(speaking){
         const file=join(this.output,'fixture-speech.wav');
         execFileSync('powershell.exe',['-NoProfile','-Command',`Add-Type -AssemblyName System.Speech; $srsVoice=New-Object System.Speech.Synthesis.SpeechSynthesizer; $srsVoice.SelectVoice('Microsoft David Desktop'); $srsVoice.SetOutputToWaveFile('${file.replaceAll("'","''")}'); $srsVoice.Speak('Today I would like to talk about learning English. Daily practice helps students build confidence and improve communication. We can read interesting books and discuss new ideas with our teachers.'); $srsVoice.Dispose()`],{windowsHide:true});
         bytes=await readFile(file);

@@ -20,6 +20,10 @@ __pycache__/
 *.py[cod]
 *$py.class
 .pytest_cache/
+**/.venv/
+**/venv/
+**/__pycache__/
+**/.pytest_cache/
 
 /sharepoint_extractors
 
@@ -87,3 +91,12 @@ production_artifacts/**/PM_SPEC_FINAL_2_DISCREPANCY_FIXES.md
 /test/api/review/**/environment*.json
 /test/archive/selenium-before-layout-20261116/**
 !/test/archive/selenium-before-layout-20261116/README.md
+
+/reports/
+/backend/build*/
+
+# Ignore heavy binaries and ffmpeg in test reports/artifacts
+production_artifacts/**/deps/
+production_artifacts/**/*.exe
+production_artifacts/**/*.dll
+production_artifacts/**/*.zip

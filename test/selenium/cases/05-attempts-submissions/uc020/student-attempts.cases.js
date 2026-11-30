@@ -13,5 +13,11 @@ import { Blocked } from "../../../common/runner/core.js";
 import { essay, attempts, assignmentCard, overview, start, answer, submit, verifySubmitted, saveQuizAnswers, student, record } from "../../../common/flows/support/student/attempts.js";
 
 export const cases = {
-DO_022:student(async(ctx,ui,{item})=>{await ctx.step('Nộp bài rồi mở lại qua lịch sử; phải hiển thị đúng câu trả lời',async()=>{await start(ctx,ui,item);await answer(ctx,ui,item);await submit(ctx,ui,item);const detail=await verifySubmitted(ctx,item);await overview(ctx,ui,item);const history=await ctx.driver.findElements(By.css('.overview-table tbody tr'));assert.equal(history.length,1);await(await history[0].findElement(By.css('button'))).click();await ui.path(`/student/submissions/${detail.id}`);await ui.has(/apple/);await ui.has(/Đã chấm|Chờ chấm|Graded|Pending/i);});},'READING')
+DO_022:student(async(ctx,ui,{item})=>{await ctx.step('Rà câu hỏi và đánh dấu trước nộp; không dùng lịch sử sau nộp',async()=>{
+ await start(ctx,ui,item);const nav=await ctx.driver.findElements(By.css('.exam-nav-btn'));assert.equal(nav.length,2);
+ await ui.button(/^Câu sau$/i);await(await ui.visible('button[aria-label="Đánh dấu câu hỏi"]')).click();
+ assert.match(await nav[1].getAttribute('class'),/is-bookmarked/);await nav[0].click();await answer(ctx,ui,item,'apple');
+ await nav[1].click();assert.match(await nav[1].getAttribute('class'),/is-bookmarked/);
+ const list=await attempts(ctx,item);assert.ok(list.every(s=>!s.submittedAt));await ctx.evidence('review-before-submit',{questions:2,bookmarkedQuestion:2,attempts:list});
+ });},'READING',{questions:2})
 };
