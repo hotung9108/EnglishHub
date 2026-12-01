@@ -275,4 +275,54 @@ UNION ALL
 SELECT 'student_evaluations', count(*) FROM public.student_evaluations
 UNION ALL
 SELECT 'grading_change_logs', count(*) FROM public.grading_change_logs;
+
+\echo Khóa ngoại liên quan đến 16 bảng nghiệp vụ.
+SELECT ARRAY[
+    'public.users', 'public.teacher_profiles', 'public.student_profiles',
+    'public.classes', 'public.class_members', 'public.assignments', 'public.modules',
+    'public.questions', 'public.submissions', 'public.submission_modules',
+    'public.answers', 'public.answer_annotations', 'public.gradings',
+    'public.refresh_tokens', 'public.student_evaluations', 'public.grading_change_logs'
+]::regclass[] AS be92_dry_run_tables
+\gset
+
+SELECT format('%I.%I', parent_schema.nspname, parent.relname) AS parent_table,
+       format('%I.%I', child_schema.nspname, child.relname) AS child_table,
+       fk.conname AS constraint_name,
+       fk.convalidated
+FROM pg_catalog.pg_constraint AS fk
+JOIN pg_catalog.pg_class AS parent ON parent.oid = fk.confrelid
+JOIN pg_catalog.pg_namespace AS parent_schema ON parent_schema.oid = parent.relnamespace
+JOIN pg_catalog.pg_class AS child ON child.oid = fk.conrelid
+JOIN pg_catalog.pg_namespace AS child_schema ON child_schema.oid = child.relnamespace
+WHERE fk.contype = 'f'
+  AND (fk.confrelid = ANY (:'be92_dry_run_tables'::regclass[])
+       OR fk.conrelid = ANY (:'be92_dry_run_tables'::regclass[]))
+ORDER BY parent_table, child_table, constraint_name;
+
+SELECT count(*) FILTER (WHERE NOT fk.convalidated) AS unvalidated_fk_count,
+       count(*) FILTER (
+           WHERE fk.confrelid = ANY (:'be92_dry_run_tables'::regclass[])
+             AND fk.conrelid <> ALL (:'be92_dry_run_tables'::regclass[])
+       ) AS external_inbound_fk_count
+FROM pg_catalog.pg_constraint AS fk
+WHERE fk.contype = 'f'
+  AND (fk.confrelid = ANY (:'be92_dry_run_tables'::regclass[])
+       OR fk.conrelid = ANY (:'be92_dry_run_tables'::regclass[]));
+
+\echo Trạng thái 14 sequence.
+SELECT string_agg(
+    format('SELECT %L AS sequence_name, %s::bigint AS seqstart, last_value, is_called FROM public.%I',
+           names.sequence_name, seq.seqstart, names.sequence_name),
+    E'\nUNION ALL\n' ORDER BY names.sequence_name
+) || ' ORDER BY sequence_name'
+FROM unnest(ARRAY[
+    'users_id_seq', 'classes_id_seq', 'class_members_id_seq', 'assignments_id_seq',
+    'modules_id_seq', 'questions_id_seq', 'submissions_id_seq', 'submission_modules_id_seq',
+    'answers_id_seq', 'answer_annotations_id_seq', 'gradings_id_seq', 'refresh_tokens_id_seq',
+    'student_evaluations_id_seq', 'grading_change_logs_id_seq'
+]) AS names(sequence_name)
+JOIN pg_catalog.pg_sequence AS seq
+    ON seq.seqrelid = format('public.%I', names.sequence_name)::regclass
+\gexec
 \endif
