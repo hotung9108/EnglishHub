@@ -87,3 +87,8 @@ production_artifacts/**/PM_SPEC_FINAL_2_DISCREPANCY_FIXES.md
 /test/api/review/**/environment*.json
 /test/archive/selenium-before-layout-20261116/**
 !/test/archive/selenium-before-layout-20261116/README.md
+
+# Scratch and local schedule reports
+scratch/
+schedule_report/
+
