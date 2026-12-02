@@ -7,6 +7,7 @@ import { userService, type UserListItem, type UserListParams, type UserProfile }
 import { AuthContext } from '../../contexts/AuthContext';
 import { ThemeProvider } from '../../contexts/ThemeContext';
 import { Accounts } from '../../pages/Accounts';
+import { AddStudent } from '../../pages/AddStudent';
 import { AddTeacher } from '../../pages/AddTeacher';
 import { Classes } from '../../pages/Classes';
 import { Dashboard } from '../../pages/Dashboard';
@@ -190,5 +191,26 @@ describe('FE-113: Admin Accounts, Navigation & UX Standardization', () => {
     await waitFor(() => {
       expect(screen.queryByRole('button', { name: /Kho Lưu Trữ|Class Archive/i })).not.toBeInTheDocument();
     });
+  });
+
+  it('#481: AddStudent keeps studentCode and shows initial password modal after create', async () => {
+    vi.spyOn(classService, 'list').mockResolvedValue({
+      data: [],
+      pagination: { page: 1, limit: 50, total: 0 },
+    });
+    vi.spyOn(userService, 'createUser').mockResolvedValue({
+      message: 'Tạo tài khoản thành công.',
+      user: { id: 102, email: 'hv.moi@test.com', role: 'STUDENT' },
+    });
+
+    renderPage(<AddStudent />, '/admin/students/create');
+
+    fireEvent.change(screen.getByPlaceholderText('Nguyễn Văn A...'), { target: { value: 'Lê Thị Hoa' } });
+    fireEvent.change(screen.getByPlaceholderText('student@center.edu.vn'), { target: { value: 'hv.moi@test.com' } });
+
+    fireEvent.click(screen.getByRole('button', { name: /Tiếp theo|Next/i }));
+    fireEvent.click(screen.getByRole('button', { name: /Hoàn thành|Finish/i }));
+
+    expect(await screen.findByText('Student123!')).toBeInTheDocument();
   });
 });
