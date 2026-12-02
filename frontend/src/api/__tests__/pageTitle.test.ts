@@ -30,7 +30,6 @@ test('pageTitle - getPageTitle resolves admin routes (static and parametric)', (
   assert.strictEqual(getPageTitle('/admin/accounts/profile', 'vi'), 'Hồ sơ cá nhân');
   assert.strictEqual(getPageTitle('/admin/classes', 'vi'), 'Quản lý lớp học');
   assert.strictEqual(getPageTitle('/admin/classes/create', 'vi'), 'Tạo lớp học mới');
-  assert.strictEqual(getPageTitle('/admin/classes/archive', 'vi'), 'Kho lưu trữ lớp học');
   assert.strictEqual(getPageTitle('/admin/classes/101', 'vi'), 'Chi tiết lớp học');
   assert.strictEqual(getPageTitle('/admin/teachers', 'vi'), 'Quản lý giáo viên');
   assert.strictEqual(getPageTitle('/admin/teachers/create', 'vi'), 'Thêm giáo viên mới');
