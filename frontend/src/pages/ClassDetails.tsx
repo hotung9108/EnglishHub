@@ -50,9 +50,12 @@ export const ClassDetails: React.FC = () => {
     name: '',
     level: '',
     description: '',
+    startDate: '',
+    endDate: '',
     maxCapacity: 25,
     teacherId: ''
   });
+  const [settingsDateError, setSettingsDateError] = useState<string | null>(null);
   const [selectedSettingsTeacher, setSelectedSettingsTeacher] = useState<UserListItem | null>(null);
   const [savingSettings, setSavingSettings] = useState(false);
 
@@ -94,6 +97,8 @@ export const ClassDetails: React.FC = () => {
             name: det.name || '',
             level: det.level || '',
             description: det.description || '',
+            startDate: det.startDate ? det.startDate.slice(0, 10) : '',
+            endDate: det.endDate ? det.endDate.slice(0, 10) : '',
             maxCapacity: dynamicCapacity,
             teacherId: initialTeacherId
           });
@@ -161,6 +166,11 @@ export const ClassDetails: React.FC = () => {
   const handleSaveSettings = async (e: React.FormEvent) => {
     e.preventDefault();
     if (classNumericId === null) return;
+    if (settingsForm.startDate && settingsForm.endDate && settingsForm.endDate < settingsForm.startDate) {
+      setSettingsDateError(isVi ? 'Ngày kết thúc phải sau hoặc bằng ngày bắt đầu.' : 'End date must be on or after start date.');
+      return;
+    }
+    setSettingsDateError(null);
     try {
       setSavingSettings(true);
 
@@ -176,6 +186,8 @@ export const ClassDetails: React.FC = () => {
         name: settingsForm.name,
         level: settingsForm.level,
         description: updatedDesc,
+        startDate: settingsForm.startDate || undefined,
+        endDate: settingsForm.endDate || undefined,
         teacherId: targetTeacherId
       });
 
@@ -189,6 +201,8 @@ export const ClassDetails: React.FC = () => {
           name: settingsForm.name,
           level: settingsForm.level,
           description: updatedDesc,
+          startDate: settingsForm.startDate || undefined,
+          endDate: settingsForm.endDate || undefined,
           teacherId: targetTeacherId,
           teacher: updatedTeacher
         });
@@ -761,6 +775,43 @@ export const ClassDetails: React.FC = () => {
                           }}
                         />
                       </div>                                                                                                                                                                
+                      <div className="adm-form-grid">
+                        <div className="adm-form-group">
+                          <label className="adm-form-label" htmlFor="class-settings-start-date">
+                            {isVi ? 'Ngày bắt đầu' : 'Start Date'}
+                          </label>
+                          <input
+                            id="class-settings-start-date"
+                            type="date"
+                            className={`input ${settingsDateError ? 'adm-input-error' : ''}`}
+                            value={settingsForm.startDate}
+                            onChange={(e) => {
+                              setSettingsForm({ ...settingsForm, startDate: e.target.value });
+                              if (settingsDateError) setSettingsDateError(null);
+                            }}
+                          />
+                        </div>
+                        <div className="adm-form-group">
+                          <label className="adm-form-label" htmlFor="class-settings-end-date">
+                            {isVi ? 'Ngày kết thúc' : 'End Date'}
+                          </label>
+                          <input
+                            id="class-settings-end-date"
+                            type="date"
+                            className={`input ${settingsDateError ? 'adm-input-error' : ''}`}
+                            value={settingsForm.endDate}
+                            onChange={(e) => {
+                              setSettingsForm({ ...settingsForm, endDate: e.target.value });
+                              if (settingsDateError) setSettingsDateError(null);
+                            }}
+                          />
+                        </div>
+                      </div>
+                      {settingsDateError && (
+                        <span className="adm-form-field-error" role="alert">
+                          {settingsDateError}
+                        </span>
+                      )}
                       <div className="adm-form-group">
                         <label className="adm-form-label">{isVi ? 'Sĩ số tối đa (Học viên)' : 'Maximum Capacity (Students)'}</label>
                         <input 
