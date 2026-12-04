@@ -186,7 +186,7 @@ export const Dashboard: React.FC = () => {
             variant="secondary" 
             size="md" 
             icon={<Users size={16} />}
-            onClick={() => navigate('/admin/users')}
+            onClick={() => navigate('/admin/accounts')}
           >
             {isVi ? 'Quản lý tài khoản' : 'Accounts'}
           </Button>

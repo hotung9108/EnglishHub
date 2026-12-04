@@ -55,17 +55,30 @@ async function dashboard({ driver, baseUrl, step }, role) {
   });
 }
 
+async function identity(ctx, user, role) {
+  await ctx.step('Đọc danh tính từ API bằng chính phiên trình duyệt; không dùng token admin của pool', async () => {
+    const response = await ctx.driver.executeAsyncScript(`const done=arguments[arguments.length-1];fetch(arguments[0]+'/users/me',{headers:{Authorization:'Bearer '+localStorage.getItem('eh_access_token')}}).then(async r=>done({status:r.status,body:await r.json()})).catch(e=>done({error:String(e)}));`, ctx.pool.base);
+    await ctx.evidence('authenticated-identity', response);
+    assert.equal(response.status, 200, 'Browser session must be accepted by API');
+    assert.equal(response.body.email, user.email);
+    assert.equal(response.body.role.toLowerCase(), role);
+    if (user.id !== undefined) assert.equal(response.body.id, user.id);
+  });
+}
+
 function successful(role, { enter = false, reload = false } = {}) {
   return {
-    data: `Tài khoản fixture ${role} đang hoạt động`,
+    data: { role, precondition: 'Tài khoản fixture đang hoạt động' },
     prepare: () => credentials(role),
     async run(ctx, { email, password }) {
       await open(ctx);
       await submit(ctx, email, password, enter);
       await dashboard(ctx, role);
+      await identity(ctx, { email, id: ctx.pool?.users[role]?.id }, role);
       if (reload) {
         await ctx.step('Tải lại trang bằng trình duyệt', () => ctx.driver.navigate().refresh());
         await dashboard(ctx, role);
+        await identity(ctx, { email, id: ctx.pool?.users[role]?.id }, role);
       }
     }
   };
@@ -76,9 +89,9 @@ async function rejection({ driver, step }, expected = invalidCredentials) {
     const alert = await driver.wait(until.elementLocated(errorAlert), 10000);
     await driver.wait(until.elementIsVisible(alert), 10000);
     const text = (await alert.getText()).trim();
-    assert.match(text, expected);
     assert.equal(new URL(await driver.getCurrentUrl()).pathname, '/login');
     assert.equal(await token(driver), false);
+    assert.match(text, expected);
     return text;
   });
 }
@@ -123,8 +136,8 @@ async function logout(ctx) {
   });
 }
 
-function afterLogin(run) {
-  const setup = successful('admin');
+function afterLogin(run, role = 'admin') {
+  const setup = successful(role);
   return {
     data: setup.data,
     prepare: setup.prepare,
@@ -135,4 +148,4 @@ function afterLogin(run) {
   };
 }
 
-export { emailField, passwordField, submitButton, errorAlert, invalidCredentials, token, credentials, open, submit, dashboard, successful, rejection, required, loginScreen, logout, afterLogin };
+export { emailField, passwordField, submitButton, errorAlert, invalidCredentials, token, credentials, open, submit, dashboard, identity, successful, rejection, required, loginScreen, logout, afterLogin };

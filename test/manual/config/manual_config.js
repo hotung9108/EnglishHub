@@ -20,20 +20,20 @@ module.exports = {
   },
   accounts: {
     student: {
-      email: process.env.SELENIUM_STUDENT_EMAIL || '',
-      password: process.env.SELENIUM_STUDENT_PASSWORD || '',
+      email: process.env.SELENIUM_STUDENT_EMAIL || 'ngo.thi.phuong@gmail.com',
+      password: process.env.SELENIUM_STUDENT_PASSWORD || 'Password123!',
       fullName: 'Ngô Thị Phương',
       role: 'student'
     },
     teacher: {
-      email: process.env.SELENIUM_TEACHER_EMAIL || '',
-      password: process.env.SELENIUM_TEACHER_PASSWORD || '',
+      email: process.env.SELENIUM_TEACHER_EMAIL || 'pham.dieu.anh@gmail.com',
+      password: process.env.SELENIUM_TEACHER_PASSWORD || 'Password123!',
       fullName: 'Phạm Diệu Anh',
       role: 'teacher'
     },
     admin: {
-      email: process.env.SELENIUM_ADMIN_EMAIL || '',
-      password: process.env.SELENIUM_ADMIN_PASSWORD || '',
+      email: process.env.SELENIUM_ADMIN_EMAIL || 'hoang.thanh.ngan@utc-polyglot.edu.vn',
+      password: process.env.SELENIUM_ADMIN_PASSWORD || 'Password123!',
       fullName: 'Hoàng Thanh Ngân',
       role: 'admin'
     }

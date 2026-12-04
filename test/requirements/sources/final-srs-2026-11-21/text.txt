@@ -1,0 +1,2976 @@
+--- PDF PAGE 1 ---
+TRƯỜNG ĐẠI HỌC GIAO THÔNG VẬN TẢI
+KHOA CÔNG NGHỆTHÔNG TIN
+—o0o—
+TÀI LIỆU ĐẶC TẢPHẦN MỀM
+HỌC PHẦN PROJECT 1
+ĐỀTÀI:
+XÂY DỰNG WEBSITE QUẢN LÝ BÀI TẬP VÀ CHẤM CHỮA
+BÀI TIẾNG ANH THÔNG MINH
+Giảng viên hướng dẫn:
+TS. Nguyễn Trọng Phúc
+Nhóm:
+4
+Sinh viên thực hiện:
+HồViệt Tùng – 231230949
+Đoàn Thái Sơn – 231220886
+Trần Tiến Sơn – 231210892
+Nguyễn Văn Tú – 231230941
+Phạm Minh Tuấn – 231230946
+Hà Nội, Năm 2026
+
+
+--- PDF PAGE 2 ---
+TRƯỜNG ĐẠI HỌC GIAO THÔNG VẬN TẢI
+KHOA CÔNG NGHỆTHÔNG TIN
+—o0o—
+TÀI LIỆU ĐẶC TẢPHẦN MỀM
+HỌC PHẦN PROJECT 1
+ĐỀTÀI:
+XÂY DỰNG WEBSITE QUẢN LÝ BÀI TẬP VÀ CHẤM CHỮA
+BÀI TIẾNG ANH THÔNG MINH
+Giảng viên hướng dẫn:
+TS. Nguyễn Trọng Phúc
+Nhóm:
+4
+Sinh viên thực hiện:
+HồViệt Tùng – 231230949
+Đoàn Thái Sơn – 231220886
+Trần Tiến Sơn – 231210892
+Nguyễn Văn Tú – 231230941
+Phạm Minh Tuấn – 231230946
+Hà Nội, Năm 2026
+
+
+--- PDF PAGE 3 ---
+LỜI CẢM ƠN
+Lời đầu tiên nhóm chúng em xin chân thành cảm ơn thầy Nguyễn Trọng Phúc đã nhiệt tình giảng
+dạy và truyền đạt cho chúng em những kiến thức quan trọng trong suốt học phần Project 1. Những
+kiến thức và góp ý của thầy đã góp phần giúp nhóm hoàn thiện đềtài này.
+Do kiến thức chuyên môn còn hạn chếnên nhóm chúng em sẽkhông tránh khỏi những thiếu sót
+trong bài, nhóm chúng em hi vọng sẽnhận được thêm những góp ý của thầy đểgiúp đềtài hoàn thiện
+hơn.
+Chúng em xin chân thành cảm ơn thầy!
+1
+
+
+--- PDF PAGE 4 ---
+MỤC LỤC
+LỜI MỞĐẦU
+7
+BẢNG PHÂN CÔNG NHIỆM VỤ
+8
+1
+GIỚI THIỆU
+9
+1.1
+Mục đích
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+9
+1.2
+Phạm vi . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+9
+1.3
+Thuật ngữ/ từviết tắt . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+9
+1.4
+Tài liệu tham khảo
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+10
+2
+GIẢI PHÁP KỸTHUẬT
+11
+2.1
+Môi trường vận hành . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+11
+2.2
+Công nghệphát triển . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+11
+2.3
+Công cụsửdụng trong dựán . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+11
+3
+YÊU CẦU CHỨC NĂNG
+12
+3.1
+Tác nhân . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+12
+3.2
+Xác định các ca sửdụng
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+12
+3.3
+Sơ đồca sửdụng . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+15
+3.4
+Biểu đồhoạt động, đặc tảuse case và UI . . . . . . . . . . . . . . . . . . . . . . . .
+16
+3.4.1
+Đăng nhập
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+16
+3.4.2
+Đăng xuất . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+19
+3.4.3
+Quản lý tài khoản cá nhân . . . . . . . . . . . . . . . . . . . . . . . . . . .
+21
+3.4.4
+Quản lý tài khoản người dùng . . . . . . . . . . . . . . . . . . . . . . . . .
+24
+3.4.5
+Phân quyền người dùng
+. . . . . . . . . . . . . . . . . . . . . . . . . . . .
+27
+3.4.6
+Quản lý giáo viên . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+30
+3.4.7
+Quản lý học viên . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+33
+3.4.8
+Quản lý lớp học . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+35
+3.4.9
+Quản lý thành viên lớp học . . . . . . . . . . . . . . . . . . . . . . . . . . .
+38
+3.4.10 Xem danh sách lớp học . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+41
+3.4.11 Quản lý bài tập . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+44
+3.4.12 Tạo bài tập . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+47
+3.4.13 Mởbài tập
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+50
+3.4.14 Khóa bài tập
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+52
+3.4.15 Xem bài tập . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+54
+3.4.16 Làm bài tập viết
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+56
+3.4.17 Làm bài tập nói . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+59
+3.4.18 Làm bài tập đọc . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+62
+3.4.19 Làm bài tập nghe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+64
+3.4.20 Xem lại bài làm . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+66
+3.4.21 Nộp bài tập . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+68
+3.4.22 Quản lý lần làm và làm lại bài . . . . . . . . . . . . . . . . . . . . . . . . .
+71
+3.4.23 Xem trạng thái bài làm . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+74
+3.4.24 Chấm bài thủcông . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+76
+3.4.25 Hỗtrợchấm chữa bài viết bằng AI . . . . . . . . . . . . . . . . . . . . . . .
+79
+3.4.26 Hỗtrợchấm chữa bài nói bằng AI . . . . . . . . . . . . . . . . . . . . . . .
+82
+3.4.27 Chấm bài đọc . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+85
+2
+
+
+--- PDF PAGE 5 ---
+3.4.28 Chấm bài nghe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+88
+3.4.29 Xem điểm số. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+91
+3.4.30 Quản lý điểm số
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+94
+3.4.31 Xem kết quảhọc tập . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+97
+3.4.32 Xem bài chữa . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+100
+3.4.33 Xem và đánh giá kết quảhọc viên . . . . . . . . . . . . . . . . . . . . . . .
+103
+3.4.34 Theo dõi tiến độhọc tập . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+106
+3.4.35 Xem báo cáo và thống kê học tập
+. . . . . . . . . . . . . . . . . . . . . . .
+109
+4
+YÊU CẦU PHI CHỨC NĂNG
+112
+4.1
+Usability – Khảnăng sửdụng
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+112
+4.1.1
+Mục đích . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+112
+4.1.2
+Danh sách yêu cầu . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+112
+4.1.3
+Phương pháp đánh giá . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+113
+4.2
+Maintainability – Khảnăng bảo trì . . . . . . . . . . . . . . . . . . . . . . . . . . .
+114
+4.2.1
+Mục đích . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+114
+4.2.2
+Danh sách yêu cầu . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+114
+4.2.3
+Phương pháp đánh giá . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+115
+3
+
+
+--- PDF PAGE 6 ---
+DANH MỤC ẢNH
+Sơ đồca sửdụng tổng quan . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+15
+Hoạt động đăng nhập . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+16
+UI đăng nhập
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+18
+Hoạt động đăng xuất
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+19
+UI đăng xuất . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+20
+Hoạt động quản lý tài khoản cá nhân . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+21
+UI quản lý tài khoản cá nhân . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+23
+Hoạt động quản lý tài khoản người dùng . . . . . . . . . . . . . . . . . . . . . . . . . . .
+24
+UI quản lý tài khoản người dùng . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+26
+Hoạt động phân quyền người dùng . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+27
+UI phân quyền người dùng . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+29
+Hoạt động quản lý giáo viên
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+30
+UI quản lý giáo viên . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+32
+Hoạt động quản lý học viên . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+33
+UI quản lý học viên . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+34
+Hoạt động quản lý lớp học
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+35
+UI quản lý lớp học
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+37
+Hoạt động quản lý thành viên lớp học
+. . . . . . . . . . . . . . . . . . . . . . . . . . . .
+38
+UI quản lý thành viên lớp học . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+40
+Hoạt động xem danh sách lớp học
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+41
+UI xem danh sách lớp học . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+43
+Hoạt động quản lý bài tập . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+44
+UI quản lý bài tập . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+46
+Hoạt động tạo bài tập . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+47
+UI tạo bài tập . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+49
+Hoạt động mởbài tập . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+50
+UI mởbài tập . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+51
+Hoạt động khóa bài tập . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+52
+UI khóa bài tập
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+53
+Hoạt động xem bài tập
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+54
+UI xem bài tập . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+55
+Hoạt động làm bài tập viết
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+56
+UI làm bài tập viết . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+58
+Hoạt động làm bài tập nói . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+59
+UI làm bài tập nói . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+61
+Hoạt động làm bài tập đọc
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+62
+UI làm bài tập đọc . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+63
+Hoạt động làm bài tập nghe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+64
+UI làm bài tập nghe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+65
+Hoạt động xem lại bài làm
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+66
+UI xem lại bài làm . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+67
+Hoạt động nộp bài tập . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+68
+UI nộp bài tập . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+70
+Hoạt động quản lý lần làm và làm lại bài . . . . . . . . . . . . . . . . . . . . . . . . . . .
+71
+UI quản lý lần làm và làm lại bài . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+73
+Hoạt động xem trạng thái bài làm . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+74
+UI xem trạng thái bài làm . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+75
+Hoạt động chấm bài thủcông . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+76
+4
+
+
+--- PDF PAGE 7 ---
+UI chấm bài thủcông . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+78
+Hoạt động hỗtrợchấm chữa bài viết bằng ai . . . . . . . . . . . . . . . . . . . . . . . . .
+79
+UI hỗtrợchấm chữa bài viết bằng ai . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+81
+Hoạt động hỗtrợchấm chữa bài nói bằng ai . . . . . . . . . . . . . . . . . . . . . . . . .
+82
+UI hỗtrợchấm chữa bài nói bằng ai . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+84
+Hoạt động chấm bài đọc
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+85
+UI chấm bài đọc . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+87
+Hoạt động chấm bài nghe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+88
+UI chấm bài nghe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+90
+Hoạt động xem điểm số. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+91
+UI xem điểm số. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+93
+Hoạt động quản lý điểm số. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+94
+UI quản lý điểm số
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+96
+Hoạt động xem kết quảhọc tập . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+97
+UI xem kết quảhọc tập . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+99
+Hoạt động xem bài chữa
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+100
+UI xem bài chữa . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+102
+Hoạt động xem và đánh giá kết quảhọc viên . . . . . . . . . . . . . . . . . . . . . . . . .
+103
+UI xem và đánh giá kết quảhọc viên . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+105
+Hoạt động theo dõi tiến độhọc tập . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+106
+UI theo dõi tiến độhọc tập . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+108
+Hoạt động xem báo cáo và thống kê học tập . . . . . . . . . . . . . . . . . . . . . . . . .
+109
+UI xem báo cáo và thống kê học tập
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+111
+5
+
+
+--- PDF PAGE 8 ---
+DANH MỤC BẢNG
+Thuật ngữ/ từviết tắt . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+10
+Danh sách Ca sửdụng (Use Cases) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+14
+Đặc tảca sửdụng UC001: Đăng nhập
+. . . . . . . . . . . . . . . . . . . . . . . . . . . .
+17
+Đặc tảca sửdụng UC002: Đăng xuất . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+20
+Đặc tảca sửdụng UC003: Quản lý tài khoản cá nhân . . . . . . . . . . . . . . . . . . . .
+22
+Đặc tảca sửdụng UC004: Quản lý tài khoản người dùng . . . . . . . . . . . . . . . . . .
+25
+Đặc tảca sửdụng UC005: Phân quyền người dùng
+. . . . . . . . . . . . . . . . . . . . .
+28
+Đặc tảca sửdụng UC006: Quản lý giáo viên . . . . . . . . . . . . . . . . . . . . . . . . .
+31
+Đặc tảca sửdụng UC007: Quản lý học viên . . . . . . . . . . . . . . . . . . . . . . . . .
+34
+Đặc tảca sửdụng UC008: Quản lý lớp học
+. . . . . . . . . . . . . . . . . . . . . . . . .
+36
+Đặc tảca sửdụng UC009: Quản lý thành viên lớp học . . . . . . . . . . . . . . . . . . . .
+39
+Đặc tảca sửdụng UC010: Xem danh sách lớp học . . . . . . . . . . . . . . . . . . . . . .
+42
+Đặc tảca sửdụng UC011: Quản lý bài tập . . . . . . . . . . . . . . . . . . . . . . . . . .
+45
+Đặc tảca sửdụng UC012: Tạo bài tập . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+48
+Đặc tảca sửdụng UC013: Mởbài tập
+. . . . . . . . . . . . . . . . . . . . . . . . . . . .
+51
+Đặc tảca sửdụng UC014: Khóa bài tập
+. . . . . . . . . . . . . . . . . . . . . . . . . . .
+53
+Đặc tảca sửdụng UC015: Xem bài tập . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+55
+Đặc tảca sửdụng UC016: Làm bài tập viết
+. . . . . . . . . . . . . . . . . . . . . . . . .
+57
+Đặc tảca sửdụng UC017: Làm bài tập nói . . . . . . . . . . . . . . . . . . . . . . . . . .
+60
+Đặc tảca sửdụng UC018: Làm bài tập đọc
+. . . . . . . . . . . . . . . . . . . . . . . . .
+63
+Đặc tảca sửdụng UC019: Làm bài tập nghe . . . . . . . . . . . . . . . . . . . . . . . . .
+65
+Đặc tảca sửdụng UC020: Xem lại bài làm . . . . . . . . . . . . . . . . . . . . . . . . . .
+67
+Đặc tảca sửdụng UC021: Nộp bài tập . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+69
+Đặc tảca sửdụng UC022: Quản lý lần làm và làm lại bài . . . . . . . . . . . . . . . . . .
+72
+Đặc tảca sửdụng UC023: Xem trạng thái bài làm . . . . . . . . . . . . . . . . . . . . . .
+75
+Đặc tảca sửdụng UC024: Chấm bài thủcông . . . . . . . . . . . . . . . . . . . . . . . .
+77
+Đặc tảca sửdụng UC025: Hỗtrợchấm chữa bài viết bằng AI . . . . . . . . . . . . . . . .
+80
+Đặc tảca sửdụng UC026: Hỗtrợchấm chữa bài nói bằng AI . . . . . . . . . . . . . . . .
+83
+Đặc tảca sửdụng UC027: Chấm bài đọc . . . . . . . . . . . . . . . . . . . . . . . . . . .
+86
+Đặc tảca sửdụng UC028: Chấm bài nghe . . . . . . . . . . . . . . . . . . . . . . . . . .
+89
+Đặc tảca sửdụng UC029: Xem điểm số. . . . . . . . . . . . . . . . . . . . . . . . . . .
+92
+Đặc tảca sửdụng UC030: Quản lý điểm số
+. . . . . . . . . . . . . . . . . . . . . . . . .
+95
+Đặc tảca sửdụng UC031: Xem kết quảhọc tập . . . . . . . . . . . . . . . . . . . . . . .
+98
+Đặc tảca sửdụng UC032: Xem bài chữa . . . . . . . . . . . . . . . . . . . . . . . . . . .
+101
+Đặc tảca sửdụng UC033: Xem và đánh giá kết quảhọc viên . . . . . . . . . . . . . . . .
+104
+Đặc tảca sửdụng UC034: Theo dõi tiến độhọc tập . . . . . . . . . . . . . . . . . . . . .
+107
+Đặc tảca sửdụng UC035: Xem báo cáo và thống kê học tập
+. . . . . . . . . . . . . . . .
+110
+Danh sách yêu cầu phi chức năng – Khảnăng sửdụng . . . . . . . . . . . . . . . . . . . .
+113
+Danh sách yêu cầu phi chức năng – Khảnăng bảo trì
+. . . . . . . . . . . . . . . . . . . .
+115
+6
+
+
+--- PDF PAGE 9 ---
+LỜI MỞĐẦU
+Giữa bối cảnh đất nước bước vào thời kỳhội nhập quốc tếsâu rộng như hiện nay, tiếng Anh đã
+trởthành một năng lực quan trọng và không thểthiếu trong công việc và học tập. Điều này kéo theo
+nhu cầu đào tạo và rèn luyện các kỹnăng tiếng Anh ngày càng tăng. Đi cùng với sựphát triển của các
+trung tâm tiếng Anh thì cũng đặt ra yêu cầu ngày càng cao cho việc tổchức, quản lý và đánh giá quá
+trình học tập của từng học viên. Trong đó việc quản lý bài tập và đánh giá kết quảcủa một học viên
+và trên nhiều kỹnăng là một trong những yêu cầu cần được quan tâm nhiều trong hoạt động giáo dục
+và đào tạo.
+Cùng với xu hướng chuyển đổi số, công nghệthông tin ngày càng được ứng dụng sâu rộng vào
+hoạt động giáo dục và đào tạo nhằm nâng cao hiệu quảvận hành và chất lượng dịch vụ. Đặc biệt với
+sựphát triển thần tốc của trí tuệnhân tạo AI đã và đang tạo ra khảnăng tựđộng hoá và hỗtrợnhiều
+nghiệp vụtrước đây phụthuộc nhiều vào xửlý thủcông trong đó có hoạt động đánh giá và phản hồi
+kết quảhọc tập. Đối với đào tạo tiếng Anh, AI có tiềm năng cao trong hỗtrợxửlý và đánh giá các
+dạng bài tập đa dạng, đồng thời cung cấp phản hồi cho người học, từđó tạo cơ sởcho việc xây dựng
+các hệthống quản lý và đánh giá bài tập tiếng Anh với sựtrợgiúp của AI.
+Xuất phát từnhững yêu cầu ngày càng cao trong công tác tổchức, quản lý và đánh giá hoạt động
+học tập tiếng Anh, nhóm thực hiện dựán “XÂY DỰNG WEBSITE QUẢN LÝ BÀI TẬP VÀ CHẤM
+CHỮA BÀI TIẾNG ANH THÔNG MINH”, được thực hiện trong khuôn khổhọc phần Project 1, dưới
+sựhướng dẫn của Tiến Sĩ Nguyễn Trọng Phúc. Dựán hướng tới xây dựng một nền tảng quản lý tập
+trung và cho phép trung tâm và giáo viên tổchức lớp học, giao bài tập theo từng kỹnăng Nghe - Nói -
+Đọc - Viết, đồng thời hỗtrợhọc viên làm bài tập, nộp bài và theo dõi kết quảmột cách trực quan. Một
+trong những chức năng đáng chú ý của hệthống là việc tích hợp trí tuệnhân tạo vào quy trình chấm
+chữa hai kỹnăng Nói và Viết - hai kỹnăng vốn tốn nhiều thời gian chấm chữa thủcông giúp tối ưu
+và rút ngắn thời gian phản hồi cho giáo viên và giúp học viên nhận được nhận xét chi tiết và kịp thời
+sau mỗi bài làm.
+Đểđảm bảo dựán được triển khai có tổchức và bám sát tiến độ, nhóm định hướng áp dụng
+phương pháp phát triển linh hoạt (Agile/Scrum) với các chu kỳphát triển lặp, cơ chếphản hồi liên tục
+và sựphối hợp giữa các thành viên theo từng vai trò: Project Manager, DevOps, Developer và Tester.
+Trong giai đoạn phát triển ban đầu, nhóm tập trung thực hiện các hoạt động cốt lõi của quy trình phát
+triển phần mềm, bao gồm xác định và quản lý yêu cầu, lập kếhoạch, phân tích và thiết kế, phát triển,
+kiểm thửvà đánh giá sản phẩm. Các hoạt động được thực hiện với sựhỗtrợcủa các công cụquản
+lý dựán và quản lý mã nguồn phù hợp nhằm tạo điều kiện cho việc phối hợp và theo dõi tiến độcủa
+nhóm.
+Báo cáo này trình bày quá trình thực hiện dựán trong giai đoạn đầu, từviệc xác định và phân
+tích yêu cầu, lựa chọn giải pháp công nghệđến xây dựng kếhoạch phát triển ban đầu. Nhóm kỳvọng
+báo cáo sẽphản ánh quá trình chuẩn bịvà triển khai dựán một cách nghiêm túc, đồng thời đặt nền
+móng cho việc phát triển và hoàn thiện sản phẩm trong các giai đoạn tiếp theo, đáp ứng các yêu cầu
+của học phần và định hướng của giảng viên.
+7
+
+
+--- PDF PAGE 10 ---
+BẢNG PHÂN CÔNG NHIỆM VỤ
+Vịtrí
+Tên thành viên
+Nhiệm vụchính & Trách nhiệm hỗtrợ
+Project Manager
+(PM)
+HồViệt Tùng
+Nhiệm vụchính: Xây dựng kếhoạch tổng thểvà theo dõi
+tiến độtriển khai của dựán. Chủđộng nhìn nhận và xửlý
+các rào cản phát sinh trong quá trình thực hiện. Giám sát
+và đảm bảo chất lượng đầu ra của dựán.
+Hỗtrợ: Hỗtrợthiết lập quy chuẩn kiểm soát mã nguồn
+(Branch Protection Ruleset, PR Convention Linter), cấu
+hình tựđộng hóa quy trình CI/CD và hỗtrợxửlý các lỗi
+phát sinh trong hệthống.
+DevOps
+Phạm Minh Tuấn,
+HồViệt Tùng
+Nhiệm vụchính: Thiết lập và quản trịhạtầng phục vụ
+triển khai hệthống. Xây dựng quy trình tích hợp và triển
+khai liên tục (CI/CD) nhằm tựđộng hóa quá trình deploy.
+Đảm bảo ứng dụng vận hành ổn định.
+Hỗtrợ: Hỗtrợtối ưu hóa container và thiết lập các kịch
+bản kiểm thửtựđộng trong pipeline CI/CD.
+Developer
+Trần Tiến Sơn
+Nhiệm vụchính: Xây dựng giao diện người dùng dựa trên
+bản thiết kếđã thống nhất. Tích hợp API từBackend, xử
+lý logic hiển thịdữliệu và đảm bảo ứng dụng hoạt động
+ổn định trên các thiết bị. Phối hợp triển khai các chức năng
+tích hợp AI hỗtrợchấm chữa bài tiếng Anh trên giao diện
+người dùng.
+Hỗtrợ: Hỗtrợphát triển và viết test tích hợp cho một số
+API phía Backend phục vụluồng đóng gói bài làm học
+viên và tải tệp tin bài thi.
+Developer
+Đoàn Thái Sơn,
+Phạm Minh Tuấn
+Nhiệm vụchính: Thiết kếkiến trúc cơ sởdữliệu và phát
+triển các API RESTful. Xửlý các logic nghiệp vụcốt lõi,
+quản lý xác thực/phân quyền người dùng và tối ưu hóa
+hiệu suất xửlý dữliệu phía server.
+Hỗtrợ: Xây dựng và tích hợp AI; hỗtrợkết nối và kiểm
+thửtích hợp giữa các API Backend và tầng lưu trữS3.
+Tester
+Nguyễn Văn Tú
+Nhiệm vụchính: Phân tích yêu cầu và xây dựng test case
+phù hợp cho từng chức năng. Thực hiện kiểm thửphần
+mềm bằng phương pháp thủcông hoặc tựđộng nhằm phát
+hiện các lỗi vềchức năng, giao diện lỗi vềchức năng, giao
+diện và tính ổn định vận hành. Phối hợp với nhóm Dev để
+tái hiện và khắc phục lỗi trước khi phát hành.
+Hỗtrợ: Hỗtrợthiết lập bộkhung kiểm thửtựđộng
+hóa toàn trình (E2E Testing Framework) trên môi trường
+Staging.
+8
+
+
+--- PDF PAGE 11 ---
+CHƯƠNG 1:
+GIỚI THIỆU
+1.1.
+Mục đích
+Mục tiêu của dựán là xây dựng một website quản lý bài tập và chấm chữa bài tiếng Anh, tập
+trung vào việc hỗtrợgiáo viên giao bài, mở/khóa bài tập, chấm điểm và chữa bài (kết hợp chấm chữa
+thông minh bằng AI) cho học viên trên cả4 kỹnăng Nghe – Nói – Đọc – Viết theo từng lớp học; đồng
+thời cho phép học viên làm bài, nộp bài, xem lại phần chữa bài và theo dõi kết quảtrực tuyến. Hệ
+thống có tích hợp chức năng quản lý cơ bản vềhọc viên, lớp học, điểm số, và một phân hệAdmin
+dành cho trung tâm đểquản lý tài khoản người dùng.
+1.2.
+Phạm vi
+Đối tượng sửdụng: Quản lý trung tâm với giao diện quản trị, giáo viên với giao diện giảng dạy
+và học viên với giao diện học tập.
+Website cung cấp cho học viên một hệthống làm bài tập trực tuyến trên cảbốn kỹnăng Nghe,
+Nói, Đọc, Viết theo từng lớp cụthể, cho phép nộp bài, xem lại phần chữa bài chi tiết và theo dõi lịch
+sửđiểm số, tiến độhọc tập của bản thân cá nhân học sinh theo thời gia. Đối với giáo viên, hệthống hỗ
+trợtạo, mởvà khoá bài tập, chấm điểm bài làm của học viên với sựhỗtrợchấm chữa từtrí tuệnhân
+tạo cho hai kỹnăng Nói và Viết, đồng thời theo dõi tình trạng nộp bài và kết quảcủa từng học viên
+trong lớp mình phụtrách.
+1.3.
+Thuật ngữ/ từviết tắt
+Bảng dưới đây trình bày một sốthuật ngữvà từviết tắt được sửdụng xuyên suốt tài liệu.
+9
+
+
+--- PDF PAGE 12 ---
+Thuật ngữ
+Giải thích
+Use Case
+Mô tảtập các tương tác nghiệp vụgiữa tác nhân (Actor) với hệthống.
+SRS
+Software Requirements Specifications – Tài liệu Đặc tảYêu cầu Phần
+mềm.
+API
+Application Programming Interface – Giao diện lập trình ứng dụng
+RESTful.
+JWT
+JSON Web Token – Cơ chếxác thực người dùng không trạng thái
+(Stateless Authentication).
+LLM
+Large Language Model – Mô hình ngôn ngữlớn.
+S3
+Simple Storage Service – Chuẩn giao thức lưu trữtệp tin và dữliệu đa
+phương tiện.
+MinIO
+Hệthống lưu trữđối tượng tương thích chuẩn Amazon S3 cho môi trường
+Local / Dev.
+Neon DB
+Hệthống cơ sởdữliệu đám mây PostgreSQL không máy chủcho Staging
+và Production.
+RBAC
+Role-Based Access Control – Mô hình kiểm soát quyền truy cập dựa trên
+vai trò người dùng.
+E2E
+End-to-End Testing – Kiểm thửtoàn trình từgiao diện người dùng đến
+tầng cơ sởdữliệu.
+POM
+Page Object Model – Mô hình thiết kếmã nguồn kiểm thửtựđộng hóa
+phân tách giao diện.
+DoD
+Definition of Done – Định nghĩa tiêu chuẩn hoàn thành một hạng mục
+công việc.
+Bảng 2: Thuật ngữ/ từviết tắt
+1.4.
+Tài liệu tham khảo
+Các tài liệu tiêu chuẩn và tài liệu kỹthuật được tham khảo trong quá trình đặc tảyêu cầu phần mềm
+bao gồm:
+1. IEEE Std 830-1998: IEEE Recommended Practice for Software Requirements Specifications,
+IEEE Computer Society, 1998.
+2. Spring Boot Reference Documentation (v3.x): VMware Tanzu / Spring Team, 2024. Địa chỉ
+truy cập: https://docs.spring.io/spring-boot/docs/current/reference/html/
+3. React 19 Official Documentation: Meta Open Source, 2024. Địa chỉtruy cập: https://
+react.dev/
+4. Google Gemini API Developer Guide: Google DeepMind, 2024. Địa chỉtruy cập: https:
+//ai.google.dev/docs
+5. PostgreSQL 16 Documentation: The PostgreSQL Global Development Group, 2024. Địa chỉ
+truy cập: https://www.postgresql.org/docs/16/
+6. MinIO Object Storage Documentation: MinIO Inc., 2024. Địa chỉtruy cập: https://min.
+io/docs/minio/linux/index.html
+7. Neon Serverless PostgreSQL Documentation: Neon Inc., 2024. Địa chỉtruy cập: https:
+//neon.tech/docs
+8. Selenium WebDriver Documentation: Software Freedom Conservancy, 2024. Địa chỉtruy
+cập: https://www.selenium.dev/documentation/
+10
+
+
+--- PDF PAGE 13 ---
+CHƯƠNG 2:
+GIẢI PHÁP KỸTHUẬT
+2.1.
+Môi trường vận hành
+Hệthống EnglishHub được định hướng hoạt động trên nền tảng ứng dụng Web, cho phép các nhóm
+người dùng (Quản lý trung tâm, Giáo viên, Học viên) truy cập trực tiếp thông qua trình duyệt web tiêu
+chuẩn trên máy tính và thiết bịdi động mà không yêu cầu cài đặt thêm phần mềm hỗtrợchuyên biệt.
+Vềphía máy chủ, hệthống được thiết kếđểcó khảnăng vận hành ổn định trên các nền tảng hệđiều
+hành máy chủphổbiến (như Linux/Windows Server), hỗtrợcơ chếlưu trữphân tán đối với các tệp
+dữliệu đa phương tiện (tệp ghi âm bài nói, đềbài nghe) nhằm đảm bảo an toàn và bảo mật dữliệu bài
+làm của học viên.
+2.2.
+Công nghệphát triển
+- Backend Core Service: Java 21, Spring Boot 3.3.4, Spring Data JPA, Hibernate.
+- AI Assistant Microservice: Python 3.11-slim, FastAPI, Google Flash SDK.
+- Frontend Application: React 19, TypeScript, Vite, Tailwind CSS, Shadcn UI, Lucide Icons.
+- Hệquản trịCSDL: PostgreSQL 16 (môi trường Local / Dev) và Neon Serverless PostgreSQL
+(môi trường Staging / Production).
+- Lưu trữtệp đa phương tiện: MinIO S3 Bucket ởmôi trường Dev và Cloud Storage ởStaging/Prod.
+2.3.
+Công cụsửdụng trong dựán
+- Quản lý dựán: Trello Board theo mô hình Scrum 10 Sprints độc lập.
+- Quản lý kịch bản & Báo cáo lỗi: Hệthống Qase và GitHub Issues, Git Branch Protection Ruleset.
+- Kiểm thửtựđộng hóa: JUnit 5, Mockito cho Backend; Vitest và React Testing Library cho
+Frontend; Pytest cho AI Service; Selenium WebDriver cho kiểm thửE2E luồng giao diện.
+- Tựđộng hóa CI/CD: GitHub Actions.
+- Công cụđóng gói & Môi trường: Docker, Docker Compose.
+- Thiết kếgiao diện & Sơ đồ: Balsamiq Wireframe, Draw.io, Mermaid.
+11
+
+
+--- PDF PAGE 14 ---
+CHƯƠNG 3:
+YÊU CẦU CHỨC NĂNG
+3.1.
+Tác nhân
+Hệthống gồm có các tác nhân là Học viên, Giáo viên và Quản lý. Quản lý có vai trò quản trị
+hoạt động của hệthống, giáo viên có vai trò quản lý lớp học, quản lý học viên trong lớp học, quản lý
+bài tập của học viên, quản lý bài tập.
+3.2.
+Xác định các ca sửdụng
+STT
+Ca sửdụng
+Mô tảngắn
+Tác nhân
+1
+Đăng nhập
+Người dùng đăng nhập vào hệthống bằng tài
+khoản và mật khẩu; hệthống xác thực thông
+tin, kiểm tra trạng thái tài khoản và xác định
+quyền truy cập.
+Quản lý, Giáo viên,
+Học viên
+2
+Đăng xuất
+Người dùng kết thúc phiên đăng nhập hiện
+tại và đăng xuất khỏi hệthống.
+Quản lý, Giáo viên,
+Học viên
+3
+Quản lý tài khoản cá
+nhân
+Người dùng xem và cập nhật thông tin cá
+nhân, mật khẩu và các thông tin liên quan
+đến tài khoản.
+Quản lý, Giáo viên,
+Học viên
+4
+Quản lý tài khoản
+người dùng
+Quản lý trung tâm tạo, cập nhật, xem,
+khóa/mởkhóa tài khoản người dùng.
+Quản lý
+5
+Phân quyền người
+dùng
+Quản lý trung tâm quản lý gán vai trò cho
+người dùng.
+Quản lý
+6
+Quản lý giáo viên
+Quản lý trung tâm xem, thêm, cập nhật và
+quản lý thông tin giáo viên.
+Quản lý
+7
+Quản lý học viên
+Quản lý trung tâm quản lý hồsơ, tài khoản,
+trạng thái và thông tin cơ bản của học viên.
+Quản lý
+8
+Quản lý lớp học
+Quản lý trung tâm tạo, cập nhật, xem,
+đóng/mởlớp học và quản lý giáo viên phụ
+trách lớp.
+Quản lý
+9
+Quản lý thành viên
+lớp học
+Quản lý trung tâm hoặc giáo viên thêm, xóa
+và quản lý danh sách học viên thuộc lớp học.
+Quản lý, Giáo viên
+10
+Xem danh sách lớp
+học
+Giáo viên hoặc học viên xem danh sách các
+lớp học mà mình được phân công hoặc tham
+gia.
+Giáo viên, Học viên
+11
+Quản lý bài tập
+Giáo viên xem, tìm kiếm, lọc, chỉnh sửa, xóa
+và quản lý các bài tập theo lớp học và kỹ
+năng.
+Giáo viên
+12
+Tạo bài tập
+Giáo viên tạo bài tập, thiết lập nội dung, câu
+hỏi, đáp án, kỹnăng, điểm số, thời gian, số
+lần làm và các yêu cầu làm bài.
+Giáo viên
+13
+Mởbài tập
+Giáo viên mởbài tập đểhọc viên có thểtruy
+cập và thực hiện.
+Giáo viên
+12
+
+
+--- PDF PAGE 15 ---
+STT
+Ca sửdụng
+Mô tảngắn
+Tác nhân
+14
+Khóa bài tập
+Giáo viên khóa bài tập đểngăn học viên tiếp
+tục làm hoặc nộp bài.
+Giáo viên
+15
+Xem bài tập
+Học viên xem danh sách, nội dung, đềbài,
+thời hạn, trạng thái và các yêu cầu của bài
+tập được giao.
+Học viên
+16
+Làm bài tập viết
+Học viên đọc đềbài, nhập nội dung bài viết,
+chỉnh sửa, lưu bài và hoàn thành phần trảlời
+của kỹnăng Viết.
+Học viên
+17
+Làm bài tập nói
+Học viên thực hiện bài Nói bằng cách ghi âm,
+nghe lại, ghi âm lại nếu cần và hoàn thành
+phần trảlời.
+Học viên
+18
+Làm bài tập đọc
+Học viên đọc nội dung, thực hiện các dạng
+câu hỏi và nhập/chọn đáp án cho bài tập Đọc.
+Học viên
+19
+Làm bài tập nghe
+Học viên nghe nội dung âm thanh, thực hiện
+các câu hỏi và nhập/chọn đáp án cho bài tập
+Nghe.
+Học viên
+20
+Xem lại bài làm
+Học viên xem lại bài làm của bản thân.
+Học viên
+21
+Nộp bài tập
+Học viên xác nhận và nộp bài làm.
+Học viên
+22
+Quản lý lần làm và
+làm lại bài
+Học viên theo dõi sốlần làm, lịch sửcác lần
+nộp và làm lại bài.
+Học viên
+23
+Xem trạng thái bài
+làm
+Học viên theo dõi trạng thái bài làm như chưa
+làm, đang làm, đã nộp, đang chấm, đã chấm.
+Học viên
+24
+Chấm bài thủcông
+Giáo viên xem bài làm, chấm điểm, nhận xét
+và xác nhận kết quảchấm.
+Giáo viên
+25
+Hỗtrợchấm chữa
+bài viết bằng AI
+AI phân tích, nhận xét, đưa ra điểm và đề
+xuất sửa lỗi cho bài làm.
+Giáo viên
+26
+Hỗtrợchấm chữa
+bài nói bằng AI
+AI phân tích, nhận xét, đưa ra kết quảđề
+xuất.
+Giáo viên
+27
+Chấm bài đọc
+Hệthống tựđộng đối chiếu đáp án của bài
+Đọc, xác định câu đúng/sai và tính điểm;
+Giáo viên xác nhận kết quả.
+Hệthống, Giáo viên
+28
+Chấm bài nghe
+Hệthống tựđộng đối chiếu đáp án của bài
+Nghe, xác định câu đúng/sai và tính điểm;
+Giáo viên xác nhận kết quả.
+Hệthống, Giáo viên
+29
+Xem điểm số
+Giáo viên hoặc học viên xem điểm của các
+bài tập, điểm theo kỹnăng và kết quảhọc tập
+đã được công bố.
+Giáo viên, Học viên
+30
+Quản lý điểm số
+Giáo viên xem và quản lý điểm sốcủa học
+viên trong lớp; hệthống lưu lại lịch sửthay
+đổi điểm.
+Giáo viên
+31
+Xem kết quảhọc tập
+Học viên theo dõi kết quảhọc tập tổng quan
+và kết quảtheo từng bài tập, kỹnăng hoặc
+lớp học.
+Học viên
+13
+
+
+--- PDF PAGE 16 ---
+STT
+Ca sửdụng
+Mô tảngắn
+Tác nhân
+32
+Xem bài chữa
+Học viên xem đáp án, câu trảlời của mình,
+lỗi sai, nhận xét của giáo viên/AI, hướng dẫn
+sửa và các nội dung chữa bài sau khi được
+chấm.
+Học viên
+33
+Xem và đánh giá kết
+quảhọc viên
+Giáo viên xem điểm số, bài làm, kết quảtheo
+từng kỹnăng và đưa ra nhận xét, đánh giá về
+năng lực của học viên.
+Giáo viên
+34
+Theo dõi tiến độhọc
+tập
+Giáo viên theo dõi tình trạng làm bài, tỷlệ
+hoàn thành, bài chưa nộp, điểm sốvà tiến độ
+của học viên theo từng kỹnăng.
+Giáo viên
+35
+Xem
+báo
+cáo
+và
+thống kê học tập
+Quản trịviên xem Dashboard tổng thể, theo
+dõi các chỉsốvềlớp học, bài nộp và phổ
+điểm học viên.
+Quản lý
+Bảng 3: Danh sách Ca sửdụng (Use Cases)
+14
+
+
+--- PDF PAGE 17 ---
+3.3.
+Sơ đồca sửdụng
+Hình 1: Sơ đồca sửdụng tổng quan
+15
+
+
+--- PDF PAGE 18 ---
+3.4.
+Biểu đồhoạt động, đặc tảuse case và UI
+3.4.1
+Đăng nhập
+Hình 2: Hoạt động đăng nhập
+16
+
+
+--- PDF PAGE 19 ---
+Mã Use case
+UC001
+Tên Use case
+Đăng nhập
+Tác nhân
+Quản lý, Giáo viên, Học viên.
+Mục tiêu
+Xác thực danh tính người dùng và điều hướng vào không gian làm việc tương
+ứng với vai trò.
+Mô tảtổng quan
+Người dùng cung cấp thông tin đăng nhập (tên tài khoản/email và mật khẩu)
+đểtruy cập hệthống.
+Yêu cầu tham
+khảo
+Quy định vềbảo mật xác thực và phân quyền tài khoản người dùng.
+Tiền điều kiện
+Người dùng có tài khoản đang ởtrạng thái hoạt động trên hệthống.
+Dòng sựkiện
+chính
+1. Người dùng truy cập trang đăng nhập và nhập thông tin tài khoản, mật
+khẩu.
+2. Người dùng nhấn nút xác nhận đăng nhập.
+3. Hệthống kiểm tra tính hợp lệcủa định dạng dữliệu đầu vào.
+4. Hệthống xác thực thông tin tài khoản và kiểm tra trạng thái kích hoạt của
+tài khoản.
+5. Hệthống khởi tạo phiên làm việc, cấp quyền truy cập theo vai trò (Quản
+lý, Giáo viên, hoặc Học viên).
+6. Hệthống chuyển hướng người dùng đến trang chủ/bảng điều khiển tương
+ứng với vai trò.
+Các dòng sựkiện
+phụ
+- Dữliệu không hợp lệhoặc sai thông tin: Hệthống hiển thịthông báo lỗi tài
+khoản hoặc mật khẩu không chính xác và yêu cầu người dùng nhập lại.
+- Tài khoản bịkhóa: Hệthống thông báo tài khoản đang bịtạm khóa và từ
+chối cấp quyền truy cập.
+Hậu điều kiện
+Phiên đăng nhập được thiết lập thành công, người dùng ởtrạng thái đã xác
+thực.
+Bảng 4: Đặc tảca sửdụng UC001: Đăng nhập
+17
+
+
+--- PDF PAGE 20 ---
+Hình 3: UI đăng nhập
+18
+
+
+--- PDF PAGE 21 ---
+3.4.2
+Đăng xuất
+Hình 4: Hoạt động đăng xuất
+19
+
+
+--- PDF PAGE 22 ---
+Mã Use case
+UC002
+Tên Use case
+Đăng xuất
+Tác nhân
+Quản lý, Giáo viên, Học viên.
+Mục tiêu
+Kết thúc phiên làm việc an toàn của người dùng hiện tại trên hệthống.
+Mô tảtổng quan
+Người dùng yêu cầu hủy phiên đăng nhập, hệthống thu hồi quyền truy cập và
+đưa người dùng vềtrang đăng nhập.
+Yêu cầu tham
+khảo
+Quy chuẩn an toàn phiên làm việc.
+Tiền điều kiện
+Người dùng đang trong trạng thái đăng nhập hợp lệ.
+Dòng sựkiện
+chính
+1. Người dùng chọn chức năng Đăng xuất trên giao diện cá nhân.
+2. Hệthống tiếp nhận yêu cầu và tiến hành hủy phiên làm việc hiện tại.
+3. Hệthống xóa thông tin xác thực lưu trữtrên trình duyệt của người dùng.
+4. Hệthống điều hướng người dùng vềtrang đăng nhập và hiển thịthông báo
+đăng xuất thành công.
+Các dòng sựkiện
+phụ
+- Phiên làm việc đã hết hạn trước đó: Hệthống tựđộng chuyển hướng người
+dùng vềtrang đăng nhập.
+Hậu điều kiện
+Phiên làm việc bịvô hiệu hóa hoàn toàn, người dùng không thểthực hiện các
+thao tác yêu cầu xác thực.
+Bảng 5: Đặc tảca sửdụng UC002: Đăng xuất
+Hình 5: UI đăng xuất
+20
+
+
+--- PDF PAGE 23 ---
+3.4.3
+Quản lý tài khoản cá nhân
+Hình 6: Hoạt động quản lý tài khoản cá nhân
+21
+
+
+--- PDF PAGE 24 ---
+Mã Use case
+UC003
+Tên Use case
+Quản lý tài khoản cá nhân
+Tác nhân
+Quản lý, Giáo viên, Học viên.
+Mục tiêu
+Xem thông tin tài khoản và cập nhật hồsơ cá nhân, đổi mật khẩu.
+Mô tảtổng quan
+Cho phép người dùng theo dõi thông tin cá nhân và cập nhật họtên, liên hệ
+hoặc thay đổi mật khẩu.
+Yêu cầu tham
+khảo
+Quy định vềbảo mật thông tin tài khoản người dùng.
+Tiền điều kiện
+Người dùng đã đăng nhập vào hệthống.
+Dòng sựkiện
+chính
+1. Người dùng điều hướng đến mục Tài khoản cá nhân / Hồsơ.
+2. Hệthống tải và hiển thịthông tin chi tiết hiện tại của người dùng.
+3. Người dùng chọn chỉnh sửa thông tin (họtên, liên hệ) hoặc đổi mật khẩu.
+4. Người dùng nhập dữliệu mới và nhấn Lưu thay đổi.
+5. Hệthống kiểm tra tính hợp lệcủa dữliệu (và kiểm tra mật khẩu cũ nếu
+thực hiện đổi mật khẩu).
+6. Hệthống cập nhật thông tin tài khoản và thông báo kết quảthành công cho
+người dùng.
+Các dòng sựkiện
+phụ
+- Mật khẩu cũ không chính xác hoặc mật khẩu mới không đạt chuẩn: Hệ
+thống báo lỗi và giữnguyên form nhập.
+Hậu điều kiện
+Thông tin hồsơ cá nhân hoặc mật khẩu mới được cập nhật thành công.
+Bảng 6: Đặc tảca sửdụng UC003: Quản lý tài khoản cá nhân
+22
+
+
+--- PDF PAGE 25 ---
+Hình 7: UI quản lý tài khoản cá nhân
+23
+
+
+--- PDF PAGE 26 ---
+3.4.4
+Quản lý tài khoản người dùng
+Hình 8: Hoạt động quản lý tài khoản người dùng
+24
+
+
+--- PDF PAGE 27 ---
+Mã Use case
+UC004
+Tên Use case
+Quản lý tài khoản người dùng
+Tác nhân
+Quản lý.
+Mục tiêu
+Quản lý tập trung danh sách tài khoản toàn hệthống (tạo mới, cập nhật,
+khóa/mởkhóa).
+Mô tảtổng quan
+Quản lý thực hiện tra cứu danh sách người dùng, thêm tài khoản mới, chỉnh
+sửa thông tin cơ bản hoặc mở/khóa tài khoản.
+Yêu cầu tham
+khảo
+Chính sách quản trịngười dùng trung tâm.
+Tiền điều kiện
+Quản lý đã đăng nhập với vai trò Quản lý.
+Dòng sựkiện
+chính
+1. Quản lý truy cập trang Quản lý tài khoản người dùng.
+2. Hệthống hiển thịdanh sách người dùng kèm bộlọc và ô tìm kiếm.
+3. Quản lý thực hiện một trong các thao tác:
+4. - Tạo tài khoản mới: Nhập thông tin tài khoản, vai trò ban đầu, xác nhận
+tạo.
+5. - Sửa tài khoản: Chọn tài khoản, chỉnh sửa thông tin, xác nhận lưu.
+6. - Khóa/Mởkhóa: Chọn tài khoản và thay đổi trạng thái kích hoạt.
+7. Hệthống kiểm tra dữliệu và cập nhật trạng thái tài khoản vào cơ sởdữ
+liệu.
+8. Hệthống thông báo thao tác thành công và làm mới danh sách hiển thị.
+Các dòng sựkiện
+phụ
+- Thông tin tài khoản bịtrùng lặp (email): Hệthống báo lỗi trùng lặp và yêu
+cầu đổi thông tin.
+- Quản lý hủy thao tác: Hệthống đóng biểu mẫu và giữnguyên trạng thái ban
+đầu.
+Hậu điều kiện
+Danh sách tài khoản người dùng được cập nhật tương ứng với thao tác của
+Quản lý.
+Bảng 7: Đặc tảca sửdụng UC004: Quản lý tài khoản người dùng
+25
+
+
+--- PDF PAGE 28 ---
+Hình 9: UI quản lý tài khoản người dùng
+26
+
+
+--- PDF PAGE 29 ---
+3.4.5
+Phân quyền người dùng
+Hình 10: Hoạt động phân quyền người dùng
+27
+
+
+--- PDF PAGE 30 ---
+Mã Use case
+UC005
+Tên Use case
+Phân quyền người dùng
+Tác nhân
+Quản lý.
+Mục tiêu
+Gán hoặc điều chỉnh vai trò cho các tài khoản trong hệthống.
+Mô tảtổng quan
+Quản lý lựa chọn tài khoản và phân quyền tương ứng (Quản lý, Giáo viên,
+Học viên) đểkiểm soát quyền truy cập tài nguyên.
+Yêu cầu tham
+khảo
+Mô hình kiểm soát truy cập dựa trên vai trò (RBAC).
+Tiền điều kiện
+Quản lý đã đăng nhập và tài khoản cần phân quyền đang tồn tại trên hệthống.
+Dòng sựkiện
+chính
+1. Quản lý truy cập khu vực Phân quyền / Quản lý vai trò người dùng.
+2. Quản lý tìm kiếm và chọn người dùng cần thay đổi quyền.
+3. Hệthống hiển thịthông tin vai trò hiện tại của người dùng.
+4. Quản lý chọn vai trò mới cho tài khoản.
+5. Quản lý xác nhận thay đổi vai trò.
+6. Hệthống ghi nhận thay đổi và áp dụng vai trò mới cho tài khoản.
+7. Hệthống thông báo kết quảphân quyền thành công.
+Các dòng sựkiện
+phụ
+- Quản lý tựtước quyền quản trịtối cao của chính mình: Hệthống đưa ra
+cảnh báo ngăn chặn và từchối thao tác nếu không hợp lệ.
+Hậu điều kiện
+Quyền hạn của tài khoản được cập nhật và có hiệu lực ngay trong các phiên
+làm việc tiếp theo.
+Bảng 8: Đặc tảca sửdụng UC005: Phân quyền người dùng
+28
+
+
+--- PDF PAGE 31 ---
+Hình 11: UI phân quyền người dùng
+29
+
+
+--- PDF PAGE 32 ---
+3.4.6
+Quản lý giáo viên
+Hình 12: Hoạt động quản lý giáo viên
+30
+
+
+--- PDF PAGE 33 ---
+Mã Use case
+UC006
+Tên Use case
+Quản lý giáo viên
+Tác nhân
+Quản lý.
+Mục tiêu
+Quản lý hồsơ, chuyên môn và thông tin hoạt động của đội ngũ giáo viên.
+Mô tảtổng quan
+Quản lý xem danh sách giáo viên, thêm mới hồsơ giáo viên, chỉnh sửa thông
+tin chuyên môn.
+Yêu cầu tham
+khảo
+Quy trình quản lý nhân sựgiảng dạy.
+Tiền điều kiện
+Quản lý đã đăng nhập vào hệthống.
+Dòng sựkiện
+chính
+1. Quản lý chọn chức năng Quản lý giáo viên.
+2. Hệthống hiển thịdanh sách giáo viên kèm thông tin tóm tắt và bộlọc tìm
+kiếm.
+3. Quản lý thực hiện thao tác (Thêm giáo viên mới, Cập nhật thông tin giảng
+dạy, hoặc Khóa/Mởkhóa trạng thái hoạt động).
+4. Hệthống kiểm tra tính hợp lệcủa dữliệu nhập.
+5. Hệthống lưu trữthông tin giáo viên và thông báo kết quảxửlý thành công.
+6. Danh sách giáo viên được đồng bộhiển thịmới.
+Các dòng sựkiện
+phụ
+- Thiếu dữliệu bắt buộc hoặc trùng thông tin liên lạc: Hệthống đánh dấu
+trường lỗi và yêu cầu bổsung.
+Hậu điều kiện
+Thông tin hồsơ giáo viên được tạo mới hoặc cập nhật chính xác.
+Bảng 9: Đặc tảca sửdụng UC006: Quản lý giáo viên
+31
+
+
+--- PDF PAGE 34 ---
+Hình 13: UI quản lý giáo viên
+32
+
+
+--- PDF PAGE 35 ---
+3.4.7
+Quản lý học viên
+Hình 14: Hoạt động quản lý học viên
+33
+
+
+--- PDF PAGE 36 ---
+Mã Use case
+UC007
+Tên Use case
+Quản lý học viên
+Tác nhân
+Quản lý.
+Mục tiêu
+Quản lý hồsơ, thông tin học tập và trạng thái tài khoản của học viên.
+Mô tảtổng quan
+Cho phép Quản lý tìm kiếm học viên, xem chi tiết lý lịch học tập, tạo mới học
+viên hoặc cập nhật thông tin cá nhân.
+Yêu cầu tham
+khảo
+Quy trình quản trịhọc viên của trung tâm.
+Tiền điều kiện
+Quản lý đã đăng nhập với vai trò Quản lý.
+Dòng sựkiện
+chính
+1. Quản lý truy cập giao diện Quản lý học viên.
+2. Hệthống hiển thịdanh sách học viên cùng các tùy chọn tìm kiếm và lọc.
+3. Quản lý chọn thêm mới học viên hoặc chọn một học viên đểsửa thông tin.
+4. Quản lý nhập/sửa các thông tin cần thiết và xác nhận lưu.
+5. Hệthống xác thực tính hợp lệcủa dữliệu và ghi nhận vào hệthống.
+6. Hệthống hiển thịthông báo hoàn thành và làm mới danh sách học viên.
+Các dòng sựkiện
+phụ
+- Dữliệu mã học viên hoặc email đã tồn tại: Hệthống báo lỗi trùng lặp và
+không lưu thay đổi.
+Hậu điều kiện
+Hồsơ học viên được cập nhật hoặc khởi tạo thành công trong hệthống.
+Bảng 10: Đặc tảca sửdụng UC007: Quản lý học viên
+Hình 15: UI quản lý học viên
+34
+
+
+--- PDF PAGE 37 ---
+3.4.8
+Quản lý lớp học
+Hình 16: Hoạt động quản lý lớp học
+35
+
+
+--- PDF PAGE 38 ---
+Mã Use case
+UC008
+Tên Use case
+Quản lý lớp học
+Tác nhân
+Quản lý.
+Mục tiêu
+Tạo mới, chỉnh sửa, đóng/mởlớp học và phân công giáo viên phụtrách.
+Mô tảtổng quan
+Quản lý thiết lập các lớp học mới, gán giáo viên đứng lớp, cấu hình thời gian
+đào tạo và thay đổi trạng thái hoạt động của lớp.
+Yêu cầu tham
+khảo
+Quy chếtổchức và vận hành lớp học.
+Tiền điều kiện
+Quản lý đã đăng nhập vào hệthống.
+Dòng sựkiện
+chính
+1. Quản lý mởtrang Quản lý lớp học.
+2. Hệthống hiển thịdanh sách lớp học hiện có kèm trạng thái (Đang mở, Đã
+kết thúc).
+3. Quản lý thực hiện hành động: Tạo lớp mới, Sửa thông tin lớp, Phân công
+giáo viên phụtrách, hoặc Đóng/Mởlớp.
+4. Hệthống kiểm tra thông tin lớp học và giáo viên phụtrách được chỉđịnh.
+5. Hệthống lưu thông tin lớp học và cập nhật trạng thái hoạt động.
+6. Hệthống phản hồi kết quảthành công và hiển thịlớp học trên danh sách.
+Các dòng sựkiện
+phụ
+- Giáo viên được phân công không hợp lệhoặc không khảdụng: Hệthống
+đưa ra cảnh báo đểQuản lý chọn giáo viên khác.
+Hậu điều kiện
+Lớp học được tạo hoặc cập nhật trạng thái thành công, thông tin liên kết giáo
+viên được ghi nhận.
+Bảng 11: Đặc tảca sửdụng UC008: Quản lý lớp học
+36
+
+
+--- PDF PAGE 39 ---
+Hình 17: UI quản lý lớp học
+37
+
+
+--- PDF PAGE 40 ---
+3.4.9
+Quản lý thành viên lớp học
+Hình 18: Hoạt động quản lý thành viên lớp học
+38
+
+
+--- PDF PAGE 41 ---
+Mã Use case
+UC009
+Tên Use case
+Quản lý thành viên lớp học
+Tác nhân
+Quản lý, Giáo viên.
+Mục tiêu
+Thêm, xóa học viên trong danh sách của một lớp học cụthể.
+Mô tảtổng quan
+Cho phép người phụtrách lớp hoặc Quản lý quản lý danh sách học viên thuộc
+lớp, phục vụgiao bài tập.
+Yêu cầu tham
+khảo
+Quy định biên chếlớp học.
+Tiền điều kiện
+Lớp học đã được tạo và tác nhân có quyền quản lý lớp học đó.
+Dòng sựkiện
+chính
+1. Tác nhân truy cập vào chi tiết một lớp học và chọn mục Thành viên lớp.
+2. Hệthống hiển thịdanh sách học viên hiện đang tham gia lớp.
+3. Tác nhân thực hiện thao tác thêm học viên mới vào lớp hoặc xóa học viên
+khỏi lớp.
+4. Tác nhân xác nhận hành động thay đổi danh sách thành viên.
+5. Hệthống kiểm tra sĩ số, tính hợp lệcủa tài khoản học viên và cập nhật
+danh sách.
+6. Hệthống thông báo kết quảcập nhật thành viên thành công.
+Các dòng sựkiện
+phụ
+- Học viên đã có sẵn trong lớp: Hệthống thông báo học viên đã tham gia và
+bỏqua lượt thêm.
+- Xóa thành viên khỏi lớp: Hệthống yêu cầu xác nhận trước khi xóa nhằm
+tránh thao tác nhầm lẫn.
+Hậu điều kiện
+Danh sách thành viên của lớp học được cập nhật chính xác.
+Bảng 12: Đặc tảca sửdụng UC009: Quản lý thành viên lớp học
+39
+
+
+--- PDF PAGE 42 ---
+Hình 19: UI quản lý thành viên lớp học
+40
+
+
+--- PDF PAGE 43 ---
+3.4.10
+Xem danh sách lớp học
+Hình 20: Hoạt động xem danh sách lớp học
+41
+
+
+--- PDF PAGE 44 ---
+Mã Use case
+UC010
+Tên Use case
+Xem danh sách lớp học
+Tác nhân
+Giáo viên, Học viên.
+Mục tiêu
+Tra cứu và truy cập nhanh vào các lớp học mà người dùng đang tham gia hoặc
+phụtrách.
+Mô tảtổng quan
+Giáo viên theo dõi các lớp mình phụtrách giảng dạy; Học viên theo dõi các
+lớp mình đang theo học kèm thông tin cơ bản của lớp.
+Yêu cầu tham
+khảo
+Giao diện điều hướng khóa học và lớp học.
+Tiền điều kiện
+Người dùng đã đăng nhập vào hệthống.
+Dòng sựkiện
+chính
+1. Người dùng chọn mục Danh sách lớp học trên thanh điều hướng.
+2. Hệthống truy vấn các lớp học có gắn với tài khoản của người dùng.
+3. Hệthống hiển thịdanh sách các lớp học kèm tên lớp, giáo viên phụtrách,
+sĩ sốvà trạng thái.
+4. Người dùng có thểlọc hoặc chọn một lớp học đểchuyển vào trang chi tiết
+lớp học đó.
+Các dòng sựkiện
+phụ
+- Người dùng chưa thuộc lớp học nào: Hệthống hiển thịthông báo chưa có
+lớp học và gợi ý liên hệngười phụtrách.
+Hậu điều kiện
+Người dùng nắm bắt được danh sách lớp học và có thểtiếp tục chọn lớp để
+xem và thao tác chi tiết.
+Bảng 13: Đặc tảca sửdụng UC010: Xem danh sách lớp học
+42
+
+
+--- PDF PAGE 45 ---
+Hình 21: UI xem danh sách lớp học
+43
+
+
+--- PDF PAGE 46 ---
+3.4.11
+Quản lý bài tập
+Hình 22: Hoạt động quản lý bài tập
+44
+
+
+--- PDF PAGE 47 ---
+Mã Use case
+UC011
+Tên Use case
+Quản lý bài tập
+Tác nhân
+Giáo viên.
+Mục tiêu
+Theo dõi, tìm kiếm, phân loại và quản lý toàn bộbài tập của lớp học theo các
+kỹnăn.
+Mô tảtổng quan
+Giáo viên xem danh sách các bài tập đã tạo, lọc theo kỹnăng (Nghe, Nói,
+Đọc, Viết) hoặc trạng thái bài tập, thực hiện sửa/khóa/xóa bài tập.
+Yêu cầu tham
+khảo
+Quy trình quản lý học liệu và bài kiểm tra.
+Tiền điều kiện
+Giáo viên đã đăng nhập và được phân công phụtrách lớp học.
+Dòng sựkiện
+chính
+1. Giáo viên mởtrang Quản lý bài tập trong lớp học phụtrách.
+2. Hệthống tải danh sách các bài tập hiện có cùng thông tin tổng quan (tiêu
+đề, kỹnăng, hạn nộp, trạng thái).
+3. Giáo viên áp dụng bộlọc (kỹnăng, trạng thái mở/đóng) hoặc từkhóa tìm
+kiếm.
+4. Hệthống lọc và hiển thịkết quảtương ứng.
+5. Giáo viên có thểchọn thao tác quản trịcụthể.
+Các dòng sựkiện
+phụ
+- Xóa bài tập đã có học viên nộp: Hệthống cảnh báo vềviệc ảnh hưởng đến
+dữliệu bài làm của học viên và yêu cầu xác nhận kỹ.
+Hậu điều kiện
+Trạng thái và danh mục bài tập trong lớp được quản lý đồng bộ.
+Bảng 14: Đặc tảca sửdụng UC011: Quản lý bài tập
+45
+
+
+--- PDF PAGE 48 ---
+Hình 23: UI quản lý bài tập
+46
+
+
+--- PDF PAGE 49 ---
+3.4.12
+Tạo bài tập
+Hình 24: Hoạt động tạo bài tập
+47
+
+
+--- PDF PAGE 50 ---
+Mã Use case
+UC012
+Tên Use case
+Tạo bài tập
+Tác nhân
+Giáo viên.
+Mục tiêu
+Khởi tạo bài tập mới với đầy đủđềbài, câu hỏi, tài liệu đính kèm, thang điểm
+và sốlần làm bài.
+Mô tảtổng quan
+Giáo viên thiết lập bài tập cho một hoặc nhiều kỹnăng tiếng Anh, cài đặt thời
+hạn nộp, sốlần làm bài tối đa và nội dung câu hỏi/đáp án.
+Yêu cầu tham
+khảo
+Tiêu chuẩn cấu trúc bài kiểm tra đánh giá năng lực ngôn ngữ.
+Tiền điều kiện
+Giáo viên có quyền tạo nội dung trong lớp học.
+Dòng sựkiện
+chính
+1. Giáo viên nhấn nút Tạo bài tập mới tại giao diện quản lý bài tập.
+2. Giáo viên nhập thông tin chung: tiêu đề, mô tả, lớp học áp dụng, thời hạn
+hoàn thành, sốlần làm bài.
+3. Giáo viên cấu hình nội dung theo kỹnăng (soạn câu hỏi, tải tệp âm thanh,
+đoạn văn đọc, hoặc đềbài viết/nói).
+4. Giáo viên thiết lập thang điểm, câu hỏi, đáp án (nếu có trắc nghiệm/điền
+từ).
+5. Giáo viên nhấn Lưu bài tập (ởdạng bản nháp hoặc xuất bản).
+6. Hệthống xác thực tính hợp lệcủa nội dung đềbài và lưu vào cơ sởdữliệu.
+7. Hệthống thông báo tạo bài tập thành công và quay lại danh sách bài tập.
+Các dòng sựkiện
+phụ
+- Thiếu các trường thông tin bắt buộc hoặc file đính kèm quá dung lượng: Hệ
+thống hiển thịcảnh báo lỗi cụthểđểgiáo viên khắc phục.
+Hậu điều kiện
+Bài tập mới được ghi nhận vào hệthống và sẵn sàng đểhọc viên tiếp cận theo
+thiết lập.
+Bảng 15: Đặc tảca sửdụng UC012: Tạo bài tập
+48
+
+
+--- PDF PAGE 51 ---
+Hình 25: UI tạo bài tập
+49
+
+
+--- PDF PAGE 52 ---
+3.4.13
+Mởbài tập
+Hình 26: Hoạt động mởbài tập
+50
+
+
+--- PDF PAGE 53 ---
+Mã Use case
+UC013
+Tên Use case
+Mởbài tập
+Tác nhân
+Giáo viên.
+Mục tiêu
+Chuyển trạng thái bài tập sang Mởđểhọc viên có thểnhìn thấy và bắt đầu
+làm bài.
+Mô tảtổng quan
+Cho phép giáo viên phát hành bài tập tới học viên trong lớp.
+Yêu cầu tham
+khảo
+Quy chếgiao nhận bài tập.
+Tiền điều kiện
+Bài tập đã được tạo thành công và đang ởtrạng thái Nháp hoặc Đang đóng.
+Dòng sựkiện
+chính
+1. Giáo viên tìm bài tập cần mởtrong danh sách bài tập của lớp.
+2. Giáo viên chọn chức năng Mởbài tập (hoặc Xuất bản).
+3. Hệthống hiển thịhộp thoại xác nhận.
+4. Giáo viên xác nhận mởbài tập.
+5. Hệthống cập nhật trạng thái bài tập sang trạng thái Mở/Hoạt động.
+6. Hệthống hiển thịthông báo đã mởbài tập thành công.
+Các dòng sựkiện
+phụ
+- Hạn nộp bài đã qua so với thời điểm hiện tại: Hệthống yêu cầu cập nhật lại
+hạn nộp mới trước khi cho phép mở.
+Hậu điều kiện
+Học viên trong lớp có thểxem đềvà tham gia làm bài tập này.
+Bảng 16: Đặc tảca sửdụng UC013: Mởbài tập
+Hình 27: UI mởbài tập
+51
+
+
+--- PDF PAGE 54 ---
+3.4.14
+Khóa bài tập
+Hình 28: Hoạt động khóa bài tập
+52
+
+
+--- PDF PAGE 55 ---
+Mã Use case
+UC014
+Tên Use case
+Khóa bài tập
+Tác nhân
+Giáo viên.
+Mục tiêu
+Tạm dừng hoặc khóa bài tập đểngăn chặn học viên tiếp tục nộp mới.
+Mô tảtổng quan
+Giáo viên chủđộng đóng bài tập khi hết hạn hoặc khi cần tạm khóa.
+Yêu cầu tham
+khảo
+Quy tắc kết thúc thời gian nộp bài.
+Tiền điều kiện
+Bài tập đang ởtrạng thái Mở.
+Dòng sựkiện
+chính
+1. Giáo viên chọn bài tập đang mởcần khóa.
+2. Giáo viên kích hoạt thao tác Khóa bài tập.
+3. Hệthống yêu cầu giáo viên xác nhận hành động khóa.
+4. Giáo viên bấm xác nhận khóa.
+5. Hệthống chuyển đổi trạng thái bài tập thành Đã khóa / Đã đóng.
+6. Hệthống cập nhật trạng thái trên giao diện và ngừng tiếp nhận bài nộp mới
+từhọc viên.
+Các dòng sựkiện
+phụ
+- Giáo viên hủy xác nhận: Hệthống giữnguyên trạng thái mởcủa bài tập.
+Hậu điều kiện
+Bài tập bịkhóa, học viên không thểtiếp tục gửi bài làm mới.
+Bảng 17: Đặc tảca sửdụng UC014: Khóa bài tập
+Hình 29: UI khóa bài tập
+53
+
+
+--- PDF PAGE 56 ---
+3.4.15
+Xem bài tập
+Hình 30: Hoạt động xem bài tập
+54
+
+
+--- PDF PAGE 57 ---
+Mã Use case
+UC015
+Tên Use case
+Xem bài tập
+Tác nhân
+Học viên.
+Mục tiêu
+Nắm bắt thông tin chi tiết, yêu cầu, thời hạn và nội dung bài tập được giao.
+Mô tảtổng quan
+Học viên duyệt danh sách bài tập của lớp, xem đềbài, thang điểm, thời gian
+làm bài và sốlần làm bài còn lại.
+Yêu cầu tham
+khảo
+Quy định làm bài kiểm tra trực tuyến.
+Tiền điều kiện
+Học viên đã tham gia lớp học và bài tập đang ởtrạng thái cho phép truy cập.
+Dòng sựkiện
+chính
+1. Học viên mởdanh sách bài tập của lớp học.
+2. Học viên chọn bài tập cần theo dõi.
+3. Hệthống kiểm tra quyền truy cập và trạng thái của bài tập.
+4. Hệthống hiển thịthông tin chi tiết: tên bài, hạn nộp, các kỹnăng cần thực
+hiện và lịch sửnộp bài trước đó (nếu có).
+5. Học viên nắm thông tin và sẵn sàng chọn bắt đầu làm bài.
+Các dòng sựkiện
+phụ
+- Bài tập đã bịkhóa hoặc chưa được mở: Hệthống chỉhiển thịthông tin tổng
+quan và thông báo không cho phép làm bài.
+Hậu điều kiện
+Học viên nắm rõ yêu cầu bài tập và có thểchuyển tiếp sang thao tác làm bài.
+Bảng 18: Đặc tảca sửdụng UC015: Xem bài tập
+Hình 31: UI xem bài tập
+55
+
+
+--- PDF PAGE 58 ---
+3.4.16
+Làm bài tập viết
+Hình 32: Hoạt động làm bài tập viết
+56
+
+
+--- PDF PAGE 59 ---
+Mã Use case
+UC016
+Tên Use case
+Làm bài tập viết
+Tác nhân
+Học viên.
+Mục tiêu
+Đọc yêu cầu bài viết và thực hiện nội dung câu trảlời kỹnăng Viết.
+Mô tảtổng quan
+Học viên nhập nội dung đoạn văn/bài luận theo chủđềyêu cầu hoặc đính kèm
+tài liệu văn bản theo quy định.
+Yêu cầu tham
+khảo
+Tiêu chuẩn kiểm tra kỹnăng Writing.
+Tiền điều kiện
+Học viên đã mởbài tập có phần kỹnăng Viết và bài tập còn hạn nộp.
+Dòng sựkiện
+chính
+1. Học viên truy cập vào phần bài tập Viết.
+2. Hệthống hiển thịđềbài, sốtừyêu cầu (word count limit) và khung soạn
+thảo.
+3. Học viên nhập nội dung bài viết vào khung văn bản hoặc tải lên tệp tài liệu
+bài viết.
+4. Học viên rà soát nội dung và nhấn Lưu câu trảlời kỹnăng Viết.
+5. Hệthống lưu trữdữliệu văn bản làm bài và xác nhận lưu thành công.
+Các dòng sựkiện
+phụ
+- Nội dung bài viết vượt quá dung lượng quy định hoặc tệp tải lên sai định
+dạng: Hệthống hiển thịthông báo lỗi đểhọc viên chỉnh sửa.
+Hậu điều kiện
+Nội dung bài viết được lưu trữtrong bài làm của học viên.
+Bảng 19: Đặc tảca sửdụng UC016: Làm bài tập viết
+57
+
+
+--- PDF PAGE 60 ---
+Hình 33: UI làm bài tập viết
+58
+
+
+--- PDF PAGE 61 ---
+3.4.17
+Làm bài tập nói
+Hình 34: Hoạt động làm bài tập nói
+59
+
+
+--- PDF PAGE 62 ---
+Mã Use case
+UC017
+Tên Use case
+Làm bài tập nói
+Tác nhân
+Học viên.
+Mục tiêu
+Thực hiện phần thi kỹnăng Nói thông qua ghi âm trực tiếp hoặc tải tệp âm
+thanh.
+Mô tảtổng quan
+Học viên đọc đềbài nói, thực hiện thu âm câu trảlời, nghe lại kiểm tra chất
+lượng và lưu phần trảlời kỹnăng Nói.
+Yêu cầu tham
+khảo
+Tiêu chuẩn kiểm tra kỹnăng Speaking.
+Tiền điều kiện
+Thiết bịcủa học viên có micro hoạt động và được cấp quyền truy cập trình
+duyệt.
+Dòng sựkiện
+chính
+1. Học viên mởphần bài tập kỹnăng Nói.
+2. Hệthống hiển thịđềbài, công cụghi âm.
+3. Học viên ghi âm trực tiếp trên trình duyệt.
+4. Học viên nghe lại bản ghi âm đểđánh giá độrõ ràng của âm thanh.
+5. Học viên xác nhận lưu bản ghi âm cho câu hỏi.
+6. Hệthống tải tệp âm thanh lên hệthống lưu trữvà liên kết vào bài làm của
+học viên.
+Các dòng sựkiện
+phụ
+- Học viên chưa hài lòng với bản thu: Chọn hủy bản ghi tạm và thực hiện ghi
+âm lại từbước 3.
+- Trình duyệt chưa cấp quyền micro: Hệthống nhắc nhởcấp quyền truy cập
+micro cho trang web.
+Hậu điều kiện
+Tệp ghi âm bài nói được lưu trữthành công và liên kết vào bài nộp.
+Bảng 20: Đặc tảca sửdụng UC017: Làm bài tập nói
+60
+
+
+--- PDF PAGE 63 ---
+Hình 35: UI làm bài tập nói
+61
+
+
+--- PDF PAGE 64 ---
+3.4.18
+Làm bài tập đọc
+Hình 36: Hoạt động làm bài tập đọc
+62
+
+
+--- PDF PAGE 65 ---
+Mã Use case
+UC018
+Tên Use case
+Làm bài tập đọc
+Tác nhân
+Học viên.
+Mục tiêu
+Đọc hiểu đoạn văn bản và chọn/nhập đáp án cho các câu hỏi kỹnăng Đọc.
+Mô tảtổng quan
+Học viên đọc văn bản ngữliệu và thao tác với các dạng bài trắc nghiệm, điền
+khuyết.
+Yêu cầu tham
+khảo
+Tiêu chuẩn bài kiểm tra kỹnăng Reading.
+Tiền điều kiện
+Bài tập Đọc đang mởvà học viên đang trong phiên làm bài.
+Dòng sựkiện
+chính
+1. Học viên mởbài tập kỹnăng Đọc.
+2. Hệthống hiển thịvăn bản đọc cùng danh sách các câu hỏi liên quan.
+3. Học viên đọc tài liệu và thao tác chọn/nhập đáp án cho từng câu hỏi.
+4. Học viên hoàn thành tất cảcâu hỏi và nhấn Lưu câu trảlời phần Đọc.
+5. Hệthống xác nhận toàn bộcâu trảlời đã được ghi nhận.
+Các dòng sựkiện
+phụ
+- Học viên chưa trảlời hết câu hỏi: Hệthống hiển thịcảnh báo sốlượng câu
+còn trống đểhọc viên kiểm tra lại.
+Hậu điều kiện
+Đáp án bài đọc được lưu vào trạng thái bài làm của học viên.
+Bảng 21: Đặc tảca sửdụng UC018: Làm bài tập đọc
+Hình 37: UI làm bài tập đọc
+63
+
+
+--- PDF PAGE 66 ---
+3.4.19
+Làm bài tập nghe
+Hình 38: Hoạt động làm bài tập nghe
+64
+
+
+--- PDF PAGE 67 ---
+Mã Use case
+UC019
+Tên Use case
+Làm bài tập nghe
+Tác nhân
+Học viên.
+Mục tiêu
+Nghe ngữliệu âm thanh và hoàn thành các câu hỏi kiểm tra kỹnăng Nghe.
+Mô tảtổng quan
+Học viên nghe file audio do bài tập cung cấp và chọn đáp án tương ứng.
+Yêu cầu tham
+khảo
+Tiêu chuẩn bài kiểm tra kỹnăng Listening.
+Tiền điều kiện
+Thiết bịhọc viên có thiết bịphát âm thanh hoạt động bình thường.
+Dòng sựkiện
+chính
+1. Học viên chọn phần bài tập kỹnăng Nghe.
+2. Hệthống hiển thịtrình phát âm thanh và các câu hỏi.
+3. Học viên bấm phát audio và tập trung nghe nội dung.
+4. Học viên chọn đáp án trắc nghiệm hoặc nhập từcòn thiếu vào ô trảlời.
+5. Học viên hoàn thành phần nghe và chọn Lưu câu trảlời bài Nghe.
+6. Hệthống kiểm tra và lưu trữđáp án của học viên.
+Các dòng sựkiện
+phụ
+- Học viên chưa trảlời hết câu hỏi: Hệthống hiển thịcảnh báo sốlượng câu
+còn trống đểhọc viên kiểm tra lại.
+Hậu điều kiện
+Danh sách câu trảlời của bài Nghe được ghi nhận vào hệthống.
+Bảng 22: Đặc tảca sửdụng UC019: Làm bài tập nghe
+Hình 39: UI làm bài tập nghe
+65
+
+
+--- PDF PAGE 68 ---
+3.4.20
+Xem lại bài làm
+Hình 40: Hoạt động xem lại bài làm
+66
+
+
+--- PDF PAGE 69 ---
+Mã Use case
+UC020
+Tên Use case
+Xem lại bài làm
+Tác nhân
+Học viên.
+Mục tiêu
+Rà soát lại toàn bộcâu trảlời của các kỹnăng khi nộp bài.
+Mô tảtổng quan
+Cung cấp màn hình tổng hợp đểhọc viên xem lại bài làm.
+Yêu cầu tham
+khảo
+Trải nghiệm học viên khi xem lại bài làm.
+Tiền điều kiện
+Học viên nộp bài làm.
+Dòng sựkiện
+chính
+1. Học viên chọn Xem lại bài làm.
+2. Hệthống tổng hợp các câu hỏi, bài làm thuộc tất cảkỹnăng trong bài tập.
+3. Hệthống cảnh báo có câu hỏi đang bịbỏtrống nếu có.
+4. Học viên kiểm tra tổng thểdanh sách câu trảlời.
+Các dòng sựkiện
+phụ
+Hậu điều kiện
+Học viên xem được lại bài làm.
+Bảng 23: Đặc tảca sửdụng UC020: Xem lại bài làm
+Hình 41: UI xem lại bài làm
+67
+
+
+--- PDF PAGE 70 ---
+3.4.21
+Nộp bài tập
+Hình 42: Hoạt động nộp bài tập
+68
+
+
+--- PDF PAGE 71 ---
+Mã Use case
+UC021
+Tên Use case
+Nộp bài tập
+Tác nhân
+Học viên.
+Mục tiêu
+Gửi toàn bộnội dung bài làm hoàn chỉnh lên hệthống đểchờchấm điểm.
+Mô tảtổng quan
+Học viên thực hiện thao tác xác nhận nộp bài cuối cùng, hệthống chốt bài
+làm, ghi nhận thời gian nộp và bắt đầu quy trình đánh giá.
+Yêu cầu tham
+khảo
+Quy chếnộp bài kiểm tra.
+Tiền điều kiện
+Học viên đang có bài làm và chưa vượt quá sốlần nộp.
+Dòng sựkiện
+chính
+1. Học viên nhấn nút Nộp bài tập trên màn hình làm bài.
+2. Hệthống hiển thịhộp thoại xác nhận nộp bài (thông báo không thểsửa đổi
+sau khi nộp).
+3. Học viên chọn Xác nhận nộp bài.
+4. Hệthống tiến hành đóng gói toàn bộcâu trảlời, lưu trạng thái bài làm
+thành ”Đã nộp”, ghi nhận thời điểm nộp.
+5. Hệthống kích hoạt quy trình tựđộng chấm điểm sơ bộ(với các kỹnăng
+trắc nghiệm) và đưa bài làm vào hàng đợi chấm.
+6. Hệthống hiển thịthông báo nộp bài thành công và chuyển học viên về
+trang kết quảnộp bài.
+Các dòng sựkiện
+phụ
+- Mất kết nối mạng khi đang gửi dữliệu: Hệthống thông báo lỗi đường
+truyền và cho phép học viên thửgửi lại bài mà không mất nội dung đã làm.
+Hậu điều kiện
+Bài làm chuyển sang trạng thái Đã nộp; sốlần làm bài của học viên tăng thêm
+1.
+Bảng 24: Đặc tảca sửdụng UC021: Nộp bài tập
+69
+
+
+--- PDF PAGE 72 ---
+Hình 43: UI nộp bài tập
+70
+
+
+--- PDF PAGE 73 ---
+3.4.22
+Quản lý lần làm và làm lại bài
+Hình 44: Hoạt động quản lý lần làm và làm lại bài
+71
+
+
+--- PDF PAGE 74 ---
+Mã Use case
+UC022
+Tên Use case
+Quản lý lần làm và làm lại bài
+Tác nhân
+Học viên.
+Mục tiêu
+Theo dõi sốlần làm bài đã sửdụng, lịch sửcác lần nộp và tiến hành làm lại
+bài tập nếu còn lượt cho phép.
+Mô tảtổng quan
+Hệthống kiểm tra sốlần làm bài tối đa do giáo viên quy định; cho phép học
+viên bắt đầu lượt làm mới khi đủđiều kiện.
+Yêu cầu tham
+khảo
+Chính sách làm lại bài tập đểnâng cao năng lực học tập.
+Tiền điều kiện
+Học viên được phép truy cập bài tập.
+Dòng sựkiện
+chính
+1. Học viên mởchi tiết bài tập đã từng làm.
+2. Hệthống hiển thịlịch sửcác lần nộp (thời gian nộp, điểm sốlần đó nếu đã
+chấm) và sốlượt làm bài còn lại.
+3. Học viên chọn Làm lại bài tập.
+4. Hệthống kiểm tra điều kiện: sốlần đã làm nhỏhơn sốlần tối đa và bài tập
+vẫn đang mở.
+5. Hệthống khởi tạo một phiên làm bài mới cho học viên.
+6. Học viên bắt đầu thực hiện bài tập ởlượt mới.
+Các dòng sựkiện
+phụ
+- Đã hết lượt làm bài tối đa: Hệthống vô hiệu hóa nút làm lại và thông báo
+đã đạt giới hạn sốlần làm.
+- Bài tập đã bịgiáo viên khóa: Hệthống thông báo bài tập không còn mởđể
+làm lại.
+Hậu điều kiện
+Phiên làm bài mới được khởi tạo và ghi nhận độc lập với các lần làm trước.
+Bảng 25: Đặc tảca sửdụng UC022: Quản lý lần làm và làm lại bài
+72
+
+
+--- PDF PAGE 75 ---
+Hình 45: UI quản lý lần làm và làm lại bài
+73
+
+
+--- PDF PAGE 76 ---
+3.4.23
+Xem trạng thái bài làm
+Hình 46: Hoạt động xem trạng thái bài làm
+74
+
+
+--- PDF PAGE 77 ---
+Mã Use case
+UC023
+Tên Use case
+Xem trạng thái bài làm
+Tác nhân
+Học viên.
+Mục tiêu
+Theo dõi tiến trình xửlý bài làm của bản thân theo từng mốc trạng thái.
+Mô tảtổng quan
+Học viên nắm được bài làm của mình đang ởgiai đoạn nào: Chưa làm, Đang
+làm dở, Đã nộp, Đang chấm, hay Đã hoàn thành chấm điểm.
+Yêu cầu tham
+khảo
+Bảng theo dõi tiến độcá nhân.
+Tiền điều kiện
+Học viên đã đăng nhập và truy cập vào môn học/lớp học.
+Dòng sựkiện
+chính
+1. Học viên vào trang danh sách bài tập hoặc lịch sửnộp bài.
+2. Hệthống tải danh mục bài tập và hiển thịnhãn trạng thái cụthểcho từng
+bài.
+3. Học viên có thểxem nhanh trạng thái hiện thời của từng bài làm.
+4. Nếu bài tập đã chấm xong, hệthống hiển thịđiểm sốtóm tắt và nút xem
+chi tiết bài chữa.
+Các dòng sựkiện
+phụ
+- Không có dữliệu bài làm: Hệthống hiển thịtrạng thái mặc định là ”Chưa
+làm”.
+Hậu điều kiện
+Học viên nắm được chính xác tiến độvà trạng thái bài làm của mình.
+Bảng 26: Đặc tảca sửdụng UC023: Xem trạng thái bài làm
+Hình 47: UI xem trạng thái bài làm
+75
+
+
+--- PDF PAGE 78 ---
+3.4.24
+Chấm bài thủcông
+Hình 48: Hoạt động chấm bài thủcông
+76
+
+
+--- PDF PAGE 79 ---
+Mã Use case
+UC024
+Tên Use case
+Chấm bài thủcông
+Tác nhân
+Giáo viên.
+Mục tiêu
+Xem xét bài làm của học viên, nhập điểm sốvà ghi chú nhận xét chi tiết theo
+năng lực.
+Mô tảtổng quan
+Giáo viên đánh giá các phần tựluận (như bài viết, bài nói), đưa ra điểm số
+từng tiêu chí và lời khuyên phát triển kỹnăng cho học viên.
+Yêu cầu tham
+khảo
+Tiêu chí đánh giá và bảng rubric chấm điểm ngoại ngữ.
+Tiền điều kiện
+Học viên đã nộp bài và bài làm đang ởtrạng thái chờchấm hoặc cần giáo viên
+xác nhận.
+Dòng sựkiện
+chính
+1. Giáo viên mởdanh sách bài nộp của lớp và chọn một bài nộp cần chấm.
+2. Hệthống hiển thịnội dung bài làm của học viên (văn bản viết, file ghi âm
+nói) kèm đềbài và khung chấm điểm.
+3. Giáo viên nghe/đọc nội dung làm bài của học viên.
+4. Giáo viên nhập điểm sốcho từng phần/tiêu chí và điền nhận xét, góp ý.
+5. Giáo viên nhấn Hoàn thành chấm bài.
+6. Hệthống kiểm tra điểm hợp lệ, tính điểm tổng kết và lưu kết quảchấm vào
+hệthống.
+7. Hệthống cập nhật trạng thái bài làm thành ”Đã chấm”.
+Các dòng sựkiện
+phụ
+- Điểm nhập vượt quá thang điểm tối đa: Hệthống hiển thịcảnh báo lỗi và
+yêu cầu nhập lại điểm hợp lệ.
+Hậu điều kiện
+Điểm sốvà nhận xét của giáo viên được ghi nhận chính thức trong hệthống.
+Bảng 27: Đặc tảca sửdụng UC024: Chấm bài thủcông
+77
+
+
+--- PDF PAGE 80 ---
+Hình 49: UI chấm bài thủcông
+78
+
+
+--- PDF PAGE 81 ---
+3.4.25
+Hỗtrợchấm chữa bài viết bằng AI
+Hình 50: Hoạt động hỗtrợchấm chữa bài viết bằng ai
+79
+
+
+--- PDF PAGE 82 ---
+Mã Use case
+UC025
+Tên Use case
+Hỗtrợchấm chữa bài viết bằng AI
+Tác nhân
+Giáo viên.
+Mục tiêu
+Sửdụng trợlý AI đểphân tích bài làm và đềxuất điểm sốcho bài viết của
+học viên.
+Mô tảtổng quan
+Giáo viên kích hoạt trợlý AI nhằm phát hiện lỗi sai, đưa ra gợi ý sửa lỗi và
+gợi ý điểm, giúp giáo viên tiết kiệm thời gian chấm bài.
+Yêu cầu tham
+khảo
+Tiêu chuẩn hỗtrợchấm Writing ứng dụng AI.
+Tiền điều kiện
+Bài làm kỹnăng Viết của học viên đã được nộp và giáo viên đang mởbài để
+chấm.
+Dòng sựkiện
+chính
+1. Tại màn hình chấm bài viết, giáo viên bấm nút ”Yêu cầu AI phân tích /
+Chấm chữa”.
+2. Hệthống gửi nội dung bài viết và yêu cầu chấm đến mô-đun AI xửlý.
+3. Trợlý AI tiến hành phân tích văn bản: tìm kiếm lỗi ngữpháp, chính tả,
+cách dùng từ, tính mạch lạc và ước lượng điểm theo tiêu chí.
+4. Hệthống hiển thịkết quảphân tích của AI trên giao diện cho giáo viên
+(đoạn highlight lỗi, giải thích lỗi và điểm đềxuất).
+5. Giáo viên xem xét các gợi ý của AI, có thểchấp nhận, điều chỉnh hoặc bác
+bỏgợi ý.
+6. Giáo viên hoàn thiện nhận xét và xác nhận điểm cuối cùng.
+Các dòng sựkiện
+phụ
+- Dịch vụAI phản hồi chậm hoặc gián đoạn: Hệthống hiển thịthông báo lỗi
+tạm thời và cho phép giáo viên chấm thủcông thông thường hoặc gửi lại
+yêu cầu.
+Hậu điều kiện
+Kết quảphân tích của AI hỗtrợgiáo viên đưa ra điểm sốvà nhận xét nhanh
+chóng, chính xác.
+Bảng 28: Đặc tảca sửdụng UC025: Hỗtrợchấm chữa bài viết bằng AI
+80
+
+
+--- PDF PAGE 83 ---
+Hình 51: UI hỗtrợchấm chữa bài viết bằng ai
+81
+
+
+--- PDF PAGE 84 ---
+3.4.26
+Hỗtrợchấm chữa bài nói bằng AI
+Hình 52: Hoạt động hỗtrợchấm chữa bài nói bằng ai
+82
+
+
+--- PDF PAGE 85 ---
+Mã Use case
+UC026
+Tên Use case
+Hỗtrợchấm chữa bài nói bằng AI
+Tác nhân
+Giáo viên.
+Mục tiêu
+Sửdụng AI đểchuyển ngữâm thanh thành văn bản, đánh giá bài nói.
+Mô tảtổng quan
+Trợlý AI phân tích tệp âm thanh bài nói của học viên, phát hiện từphát âm
+sai theo chuẩn phiên âm IPA và đềxuất điểm nói sơ bộ.
+Yêu cầu tham
+khảo
+Tiêu chuẩn kiểm tra và đánh giá phát âm tựđộng Speaking.
+Tiền điều kiện
+Bản ghi âm bài nói của học viên đã được tải lên hoàn tất và giáo viên đang ở
+trang chấm bài nói.
+Dòng sựkiện
+chính
+1. Giáo viên mởbài nói của học viên và nhấn ”AI hỗtrợđánh giá phát âm”.
+2. Hệthống tiếp nhận tệp âm thanh và kích hoạt mô-đun AI phân tích tiếng
+nói.
+3. AI chuyển đổi âm thanh thành văn bản (transcript), phân tích các lỗi phát
+âm, ngữđiệu, độtrôi chảy và đưa ra nhận xét chi tiết.
+4. Hệthống trình bày kết quảphân tích: bản gỡbăng lời nói, các từbịsai
+kèm phiên âm IPA chuẩn và điểm sốđềxuất.
+5. Giáo viên nghe lại bản ghi, kiểm tra kết quảAI gợi ý và điều chỉnh điểm
+số/nhận xét theo đánh giá sư phạm của mình.
+6. Giáo viên lưu kết quảđánh giá cuối cùng.
+Các dòng sựkiện
+phụ
+- Tệp âm thanh chất lượng quá kém hoặc lẫn nhiều tạp âm: Hệthống đưa ra
+cảnh báo độchính xác của AI bịsuy giảm đểgiáo viên tựlắng nghe kỹhơn.
+Hậu điều kiện
+Nhận xét phát âm chi tiết và điểm bài nói được hoàn tất trên bài làm của học
+viên.
+Bảng 29: Đặc tảca sửdụng UC026: Hỗtrợchấm chữa bài nói bằng AI
+83
+
+
+--- PDF PAGE 86 ---
+Hình 53: UI hỗtrợchấm chữa bài nói bằng ai
+84
+
+
+--- PDF PAGE 87 ---
+3.4.27
+Chấm bài đọc
+Hình 54: Hoạt động chấm bài đọc
+85
+
+
+--- PDF PAGE 88 ---
+Mã Use case
+UC027
+Tên Use case
+Chấm bài đọc
+Tác nhân
+Giáo viên.
+Mục tiêu
+Tựđộng đối chiếu câu trảlời trắc nghiệm của kỹnăng Đọc với đáp án đúng
+đểtính điểm ngay sau khi nộp bài.
+Mô tảtổng quan
+Hệthống tựđộng so khớp đáp án bài Đọc, tính điểm sốtương ứng và cho
+phép giáo viên theo dõi hoặc điều chỉnh nếu có khiếu nại.
+Yêu cầu tham
+khảo
+Cơ chếchấm trắc nghiệm tựđộng khách quan.
+Tiền điều kiện
+Học viên nộp bài làm có chứa phần kỹnăng Đọc và bài tập có sẵn bộđáp án
+chuẩn.
+Dòng sựkiện
+chính
+1. Khi học viên nộp bài, hệthống kích hoạt tiến trình chấm bài Đọc.
+2. Hệthống đối chiếu từng câu trảlời của học viên với bảng đáp án chuẩn
+được cấu hình.
+3. Hệthống xác định các câu đúng/sai, áp dụng thang điểm đểtính tổng điểm
+kỹnăng Đọc.
+4. Hệthống lưu kết quảchấm vào cơ sởdữliệu.
+5. Giáo viên có thểmởxem kết quảchấm tựđộng của bài đọc.
+Các dòng sựkiện
+phụ
+Hậu điều kiện
+Điểm bài đọc được ghi nhận tựđộng vào bảng điểm của bài làm.
+Bảng 30: Đặc tảca sửdụng UC027: Chấm bài đọc
+86
+
+
+--- PDF PAGE 89 ---
+Hình 55: UI chấm bài đọc
+87
+
+
+--- PDF PAGE 90 ---
+3.4.28
+Chấm bài nghe
+Hình 56: Hoạt động chấm bài nghe
+88
+
+
+--- PDF PAGE 91 ---
+Mã Use case
+UC028
+Tên Use case
+Chấm bài nghe
+Tác nhân
+Giáo viên.
+Mục tiêu
+Tựđộng so sánh kết quảlàm bài kỹnăng Nghe của học viên với đáp án mẫu
+đểcho ra điểm sốchuẩn xác.
+Mô tảtổng quan
+Hệthống tựđộng kiểm tra đáp án các câu hỏi trắc nghiệm/điền từngắn của
+bài Nghe và tính điểm tựđộng.
+Yêu cầu tham
+khảo
+Cơ chếchấm điểm tựđộng cho kỹnăng Listening.
+Tiền điều kiện
+Học viên hoàn tất nộp bài thi kỹnăng Nghe.
+Dòng sựkiện
+chính
+1. Ngay khi bài tập được nộp, hệthống lấy danh sách đáp án kỹnăng Nghe
+của học viên.
+2. Hệthống tựđộng so khớp các câu trảlời với bộđáp án đúng của bài nghe.
+3. Hệthống tính toán sốlượng câu đúng và quy đổi ra điểm sốtheo cấu hình
+thang điểm.
+4. Hệthống ghi nhận kết quảđiểm sốvào hồsơ bài làm.
+5. Giáo viên kiểm tra lại kết quảchấm tựđộng của bài nghe.
+Các dòng sựkiện
+phụ
+Hậu điều kiện
+Điểm sốphần thi kỹnăng Nghe được lưu trữđầy đủtrong hệthống.
+Bảng 31: Đặc tảca sửdụng UC028: Chấm bài nghe
+89
+
+
+--- PDF PAGE 92 ---
+Hình 57: UI chấm bài nghe
+90
+
+
+--- PDF PAGE 93 ---
+3.4.29
+Xem điểm số
+Hình 58: Hoạt động xem điểm số
+91
+
+
+--- PDF PAGE 94 ---
+Mã Use case
+UC029
+Tên Use case
+Xem điểm số
+Tác nhân
+Giáo viên, Học viên.
+Mục tiêu
+Xem điểm chi tiết của các bài tập đã hoàn thành theo từng kỹnăng và điểm
+trung bình chung.
+Mô tảtổng quan
+Giáo viên theo dõi điểm của học sinh trong lớp; Học viên tra cứu điểm các bài
+thi và xem phân bốđiểm theo 4 kỹnăng.
+Yêu cầu tham
+khảo
+Bảng tra cứu điểm sốvà xếp hạng học tập.
+Tiền điều kiện
+Bài tập đã được chấm điểm và công bốkết quả.
+Dòng sựkiện
+chính
+1. Người dùng chọn mục Điểm sốtrên menu quản lý hoặc màn hình học tập.
+2. Hệthống tải dữliệu điểm sốtương ứng với quyền của tài khoản (Giáo viên
+xem cảlớp, Học viên chỉxem của cá nhân).
+3. Hệthống hiển thịdanh sách các bài tập kèm theo điểm sốtừng kỹnăng
+(Nghe, Nói, Đọc, Viết) và điểm tổng kết.
+4. Người dùng có thểlọc theo lớp, theo bài tập hoặc theo khoảng thời gian.
+Các dòng sựkiện
+phụ
+- Bài tập chưa được chấm xong: Hệthống hiển thịtrạng thái ”Đang chấm”
+thay cho điểm số.
+Hậu điều kiện
+Người dùng nắm bắt được thông tin điểm sốchính xác và minh bạch.
+Bảng 32: Đặc tảca sửdụng UC029: Xem điểm số
+92
+
+
+--- PDF PAGE 95 ---
+Hình 59: UI xem điểm số
+93
+
+
+--- PDF PAGE 96 ---
+3.4.30
+Quản lý điểm số
+Hình 60: Hoạt động quản lý điểm số
+94
+
+
+--- PDF PAGE 97 ---
+Mã Use case
+UC030
+Tên Use case
+Quản lý điểm số
+Tác nhân
+Giáo viên.
+Mục tiêu
+Theo dõi toàn bộsổđiểm của lớp học, chỉnh sửa hoặc phúc khảo điểm sốkhi
+cần thiết.
+Mô tảtổng quan
+Giáo viên quản lý bảng điểm chung của lớp học, thực hiện điều chỉnh điểm
+theo quy định và ghi nhận lịch sửthay đổi điểm.
+Yêu cầu tham
+khảo
+Quy chếquản lý sổđiểm và đánh giá người học.
+Tiền điều kiện
+Giáo viên có quyền phụtrách lớp học tương ứng.
+Dòng sựkiện
+chính
+1. Giáo viên mởtrang Quản lý sổđiểm của lớp học.
+2. Hệthống hiển thịbảng điểm tổng hợp gồm danh sách học viên và cột điểm
+của từng bài tập.
+3. Giáo viên chọn học viên và bài tập cần xem xét lại điểm.
+4. Giáo viên nhập điểm sốđiều chỉnh kèm theo lý do thay đổi điểm.
+5. Giáo viên bấm Lưu thay đổi bảng điểm.
+6. Hệthống kiểm tra tính hợp lệcủa điểm mới, lưu lịch sửsửa đổi và cập
+nhật lại điểm tổng kết.
+7. Hệthống thông báo cập nhật điểm thành công.
+Các dòng sựkiện
+phụ
+- Điểm mới nhập sai khoảng giá trịquy định: Hệthống báo lỗi và không cho
+phép cập nhật.
+Hậu điều kiện
+Bảng điểm của lớp được cập nhật lại, lịch sửchỉnh sửa điểm được lưu vết đầy
+đủ.
+Bảng 33: Đặc tảca sửdụng UC030: Quản lý điểm số
+95
+
+
+--- PDF PAGE 98 ---
+Hình 61: UI quản lý điểm số
+96
+
+
+--- PDF PAGE 99 ---
+3.4.31
+Xem kết quảhọc tập
+Hình 62: Hoạt động xem kết quảhọc tập
+97
+
+
+--- PDF PAGE 100 ---
+Mã Use case
+UC031
+Tên Use case
+Xem kết quảhọc tập
+Tác nhân
+Học viên.
+Mục tiêu
+Theo dõi quá trình tiến bộcủa bản thân qua các bài tập và mức độhoàn thiện
+các kỹnăng ngôn ngữ.
+Mô tảtổng quan
+Học viên theo dõi tổng quan năng lực cá nhân, điểm trung bình các kỹnăng
+và mức độchuyên cần trong suốt quá trình theo học.
+Yêu cầu tham
+khảo
+Bảng tổng kết năng lực người học.
+Tiền điều kiện
+Học viên đã tham gia lớp học và đã hoàn thành ít nhất một bài kiểm tra.
+Dòng sựkiện
+chính
+1. Học viên vào mục Kết quảhọc tập cá nhân.
+2. Hệthống tổng hợp toàn bộkết quảlàm bài của học viên trong lớp hoặc
+khóa học.
+3. Hệthống hiển thịbảng điểm tổng quan: điểm trung bình từng kỹnăng, tỷ
+lệhoàn thành bài tập, các nhận xét của giáo viên.
+4. Học viên theo dõi bảng điểm.
+Các dòng sựkiện
+phụ
+- Chưa có bài tập nào được chấm: Hệthống hiển thịthông báo chưa đủdữ
+liệu đểthống kê kết quảhọc tập.
+Hậu điều kiện
+Học viên nắm rõ bức tranh học tập của chính mình đểcải thiện kết quả.
+Bảng 34: Đặc tảca sửdụng UC031: Xem kết quảhọc tập
+98
+
+
+--- PDF PAGE 101 ---
+Hình 63: UI xem kết quảhọc tập
+99
+
+
+--- PDF PAGE 102 ---
+3.4.32
+Xem bài chữa
+Hình 64: Hoạt động xem bài chữa
+100
+
+
+--- PDF PAGE 103 ---
+Mã Use case
+UC032
+Tên Use case
+Xem bài chữa
+Tác nhân
+Học viên.
+Mục tiêu
+Xem lại chi tiết từng câu hỏi, bài làm đã gửi, lời giải đáp án, nhận xét của
+giáo viên và góp ý từAI.
+Mô tảtổng quan
+Giúp học viên học hỏi từcác lỗi sai, xem rõ đoạn văn viết được sửa như thế
+nào hoặc phát âm từnào chưa chuẩn đểtựhoàn thiện.
+Yêu cầu tham
+khảo
+Tính năng chữa bài và phản hồi học tập (Feedback & Correction).
+Tiền điều kiện
+Bài làm của học viên đã có kết quảchấm chính thức từgiáo viên hoặc hệ
+thống.
+Dòng sựkiện
+chính
+1. Học viên mởbài tập đã hoàn thành và nhấn nút ”Xem bài chữa / Chi tiết
+kết quả”.
+2. Hệthống hiển thịtoàn diện bài làm của học viên song song với đáp án
+đúng.
+3. Học viên xem nhận xét cụthểcủa giáo viên trên từng câu hỏi/đoạn văn.
+4. Học viên xem các lỗi sai vềtừvựng, ngữpháp (đối với bài Viết) hoặc phát
+âm (đối với bài Nói) đã được phân tích.
+5. Học viên ghi nhận các lưu ý đểrút kinh nghiệm cho các bài làm tiếp theo.
+Các dòng sựkiện
+phụ
+Hậu điều kiện
+Học viên tiếp thu đầy đủnhận xét và hướng dẫn khắc phục sai sót.
+Bảng 35: Đặc tảca sửdụng UC032: Xem bài chữa
+101
+
+
+--- PDF PAGE 104 ---
+Hình 65: UI xem bài chữa
+102
+
+
+--- PDF PAGE 105 ---
+3.4.33
+Xem và đánh giá kết quảhọc viên
+Hình 66: Hoạt động xem và đánh giá kết quảhọc viên
+103
+
+
+--- PDF PAGE 106 ---
+Mã Use case
+UC033
+Tên Use case
+Xem và đánh giá kết quảhọc viên
+Tác nhân
+Giáo viên.
+Mục tiêu
+Đánh giá tổng quan năng lực của từng học viên dựa trên điểm sốvà sựtiến bộ
+qua các bài làm.
+Mô tảtổng quan
+Giáo viên xem hồsơ học tập của học viên, đánh giá sựchuyển biến vềnăng
+lực tiếng Anh và ghi chú nhận xét định kỳ.
+Yêu cầu tham
+khảo
+Quy trình đánh giá kết quảđào tạo định kỳ.
+Tiền điều kiện
+Giáo viên đã đăng nhập và đang quản lý lớp học.
+Dòng sựkiện
+chính
+1. Giáo viên truy cập danh sách học viên trong lớp và chọn một học viên cụ
+thể.
+2. Hệthống trình bày bảng điểm kỹnăng và lịch sửđiểm sốcủa học viên.
+3. Giáo viên xem xét các chỉsốnăng lực theo từng kỹnăng và nhận diện các
+phần học viên còn yếu.
+4. Giáo viên nhập nhận xét đánh giá tổng kết năng lực học viên.
+5. Giáo viên xác nhận lưu đánh giá.
+6. Hệthống ghi nhận đánh giá vào hồsơ học tập của học viên.
+Các dòng sựkiện
+phụ
+- Học viên mới chưa có đủdữliệu bài nộp: Hệthống hiển thịnhắc nhởdữ
+liệu đánh giá còn hạn chế.
+Hậu điều kiện
+Nhận xét đánh giá năng lực của giáo viên được lưu trữtrong hồsơ của học
+viên.
+Bảng 36: Đặc tảca sửdụng UC033: Xem và đánh giá kết quảhọc viên
+104
+
+
+--- PDF PAGE 107 ---
+Hình 67: UI xem và đánh giá kết quảhọc viên
+105
+
+
+--- PDF PAGE 108 ---
+3.4.34
+Theo dõi tiến độhọc tập
+Hình 68: Hoạt động theo dõi tiến độhọc tập
+106
+
+
+--- PDF PAGE 109 ---
+Mã Use case
+UC034
+Tên Use case
+Theo dõi tiến độhọc tập
+Tác nhân
+Giáo viên.
+Mục tiêu
+Theo dõi tình trạng làm bài, tỷlệnộp bài đúng hạn và tiến độhoàn thành
+chương trình của học viên trong lớp.
+Mô tảtổng quan
+Cung cấp bức tranh tổng thểcho giáo viên biết bao nhiêu học viên đã nộp,
+bao nhiêu học viên chưa nộp bài, giúp giáo viên kịp thời đôn đốc học tập.
+Yêu cầu tham
+khảo
+Bảng quản lý tiến độhọc tập.
+Tiền điều kiện
+Giáo viên phụtrách ít nhất một lớp học đang hoạt động.
+Dòng sựkiện
+chính
+1. Giáo viên mởtrang Theo dõi tiến độcủa lớp học.
+2. Hệthống tổng hợp dữliệu làm bài của toàn bộhọc viên theo các bài tập đã
+giao.
+3. Hệthống hiển thịtỷlệphần trăm hoàn thành, danh sách học viên chưa làm
+bài, học viên nộp muộn và phân bốđiểm số.
+4. Giáo viên xem chi tiết từng nhóm học viên đểcó phương án nhắc nhởhoặc
+hỗtrợhọc tập.
+Các dòng sựkiện
+phụ
+- Bộlọc tìm kiếm theo bài tập cụthể: Hệthống lọc dữliệu tức thì theo bài tập
+mà giáo viên lựa chọn.
+Hậu điều kiện
+Giáo viên nắm vững tình hình học tập thực tếcủa lớp đểcó biện pháp giảng
+dạy phù hợp.
+Bảng 37: Đặc tảca sửdụng UC034: Theo dõi tiến độhọc tập
+107
+
+
+--- PDF PAGE 110 ---
+Hình 69: UI theo dõi tiến độhọc tập
+108
+
+
+--- PDF PAGE 111 ---
+3.4.35
+Xem báo cáo và thống kê học tập
+Hình 70: Hoạt động xem báo cáo và thống kê học tập
+109
+
+
+--- PDF PAGE 112 ---
+Mã Use case
+UC035
+Tên Use case
+Xem báo cáo và thống kê học tập
+Tác nhân
+Quản lý.
+Mục tiêu
+Xem báo cáo sốliệu tổng quan toàn hệthống vềlớp học, bài tập, chất lượng
+đào tạo và phổđiểm học viên.
+Mô tảtổng quan
+Quản lý truy cập bảng điều khiển thống kê (Dashboard) đểquan sát các chỉsố
+vận hành tổng thể: sốlớp đang mở, sốbài tập nộp trong kỳ, tỷlệhoàn thành
+và chất lượng điểm sốcủa các lớp.
+Yêu cầu tham
+khảo
+Báo cáo thống kê hiệu quảđào tạo dành cho cấp quản trị.
+Tiền điều kiện
+Quản lý đã đăng nhập với vai trò Quản lý hệthống.
+Dòng sựkiện
+chính
+1. Quản lý điều hướng tới mục Báo cáo & Thống kê trên bảng điều khiển
+quản trị.
+2. Hệthống truy vấn cơ sởdữliệu và hiển thịcác sốliệu thống kê tổng thể
+(tổng sốngười dùng, sốlớp đang học, tổng sốbài nộp, biểu đồphổđiểm).
+3. Quản lý lựa chọn bộlọc thời gian, khóa học, giáo viên hoặc lớp học cần
+phân tích.
+4. Hệthống cập nhật các biểu đồvà bảng chỉsốtương ứng theo tiêu chí đã
+chọn.
+5. Quản lý có thểxuất báo cáo thống kê phục vụcông tác báo cáo trung tâm.
+Các dòng sựkiện
+phụ
+- Không có dữliệu trong khoảng thời gian được chọn: Hệthống hiển thị
+thông báo chưa có dữliệu ghi nhận và hướng dẫn mởrộng phạm vi lọc.
+Hậu điều kiện
+Báo cáo tổng thểđược hiển thịphục vụcho công tác ra quyết định của Quản
+lý.
+Bảng 38: Đặc tảca sửdụng UC035: Xem báo cáo và thống kê học tập
+110
+
+
+--- PDF PAGE 113 ---
+Hình 71: UI xem báo cáo và thống kê học tập
+111
+
+
+--- PDF PAGE 114 ---
+CHƯƠNG 4:
+YÊU CẦU PHI CHỨC NĂNG
+Chương này quy định các yêu cầu vềkhảnăng sửdụng và khảnăng bảo trì của hệthống
+EnglishHub. Mỗi yêu cầu được xác định theo phạm vi và tiêu chí chấp nhận cụthể. Các yêu cầu
+này đóng vai trò là căn cứkỹthuật đểthiết kếkiến trúc, triển khai hệthống và xây dựng các tiêu chí
+nghiệm thu chất lượng phần mềm.
+4.1.
+Usability – Khảnăng sửdụng
+4.1.1
+Mục đích
+Hệthống phải cung cấp giao diện có nhãn rõ ràng, phản hồi trạng thái xửlý và hỗtrợngười dùng
+điều hướng trong phạm vi nghiệp vụcủa từng vai trò. Các đối tượng sửdụng gồm Quản lý trung tâm
+(Admin), Giáo viên (Teacher) và Học viên (Student).
+Việc đánh giá tập trung vào các màn hình phục vụđăng nhập, quản lý tài khoản, quản lý lớp học,
+tạo bài tập, làm bài, nộp bài và xem kết quả. Danh sách màn hình, biểu mẫu và đường đi cụthểphải
+được xác định trong kếhoạch kiểm thửtrước khi thực hiện đánh giá.
+Hệthống hướng tới phạm vi tương thích tối ưu trên các trình duyệt phổbiến gồm Google Chrome
+và Microsoft Edge trên máy tính (ởđộphân giải tiêu chuẩn và mức thu phóng 100%). Giai đoạn
+ban đầu ưu tiên tối ưu hóa trải nghiệm trên môi trường desktop trước khi mởrộng tiêu chí chuyên sâu
+cho thiết bịdi động và máy tính bảng.
+4.1.2
+Danh sách yêu cầu
+Mã
+Yêu cầu phi chức
+năng
+Tiêu chí chấp nhận
+Công cụvà phương pháp kiểm
+tra
+USA-
+01
+Biểu mẫu phải có
+nhãn và phản hồi
+khi dữliệu không
+hợp lệ.
+Trên các form đăng nhập, tạo lớp, tạo bài
+tập và nhập điểm: trường nhập có nhãn
+nhìn thấy được; trường bắt buộc có dấu
+hiệu nhận biết; dữliệu thiếu hoặc sai quy
+tắc của UC tương ứng bịtừchối và có
+thông báo bằng văn bản xác định trường
+hoặc nguyên nhân cần sửa. Placeholder
+không thay thếnhãn trường nhập.
+Selenium WebDriver; kiểm thử
+thủcông; Vitest/React Testing
+Library; Lighthouse
+Accessibility.
+USA-
+02
+Hệthống phải phản
+hồi trạng thái của
+thao tác.
+Đối với đăng nhập, tạo bài tập, nộp bài
+và lưu điểm: giao diện thểhiện đang xử
+lý; khi hoàn tất có thông báo hoặc thay
+đổi màn hình/trạng thái đểnhận biết kết
+quả; khi thất bại có thông báo lỗi và
+không hiển thịthành công. Khi đang
+đăng nhập hoặc nộp bài, nút gửi tương
+ứng bịvô hiệu hóa đểhạn chếthao tác
+lặp trên giao diện.
+Selenium WebDriver;
+Vitest/React Testing Library;
+kiểm thửthủcông; Lighthouse
+Accessibility.
+USA-
+03
+Người dùng phải
+điều hướng được tới
+các chức năng thuộc
+vai trò của mình.
+Menu mởđúng trang theo tên chức
+năng. Tại các màn chi tiết lớp, bài tập và
+kết quảthuộc phạm vi kiểm tra, có thao
+tác quay lại danh sách hoặc trang liên
+quan mà không cần tựnhập URL.
+Selenium WebDriver; kiểm thử
+thủcông; Lighthouse
+Accessibility.
+(Xem tiếp trang sau)
+112
+
+
+--- PDF PAGE 115 ---
+Mã
+Yêu cầu phi chức
+năng
+Tiêu chí chấp nhận
+Công cụvà phương pháp kiểm
+tra
+USA-
+04
+Các thành phần giao
+diện dùng cho cùng
+một hành động phải
+nhất quán.
+Trong các màn thuộc phạm vi kiểm tra:
+cùng một hành động sửdụng tên gọi và
+biểu tượng thống nhất; trạng thái nghiệp
+vụcó cùng ý nghĩa hiển thị; trạng thái có
+chữmô tả, không chỉphân biệt bằng
+màu sắc.
+Checklist thủcông; Lighthouse
+Accessibility.
+USA-
+05
+Giao diện phải thao
+tác được trên môi
+trường desktop
+thuộc phạm vi
+nghiệm thu.
+Trên Chrome và Edge trong điều kiện
+nêu tại mục 4.1.1, các màn thuộc phạm
+vi kiểm tra không che khuất trường nhập
+hoặc nút thao tác chính. Bảng rộng được
+phép cuộn ngang đểxem đủdữliệu và
+các thao tác. Nội dung dài được phép
+cuộn dọc.
+Selenium WebDriver; kiểm thử
+thủcông; Lighthouse
+Accessibility.
+USA-
+06
+Hệthống phải giải
+thích rõ khi danh
+sách không có dữ
+liệu.
+Các danh sách tài khoản, lớp học và bài
+tập hiển thịthông báo khi không có kết
+quả. Nếu có tìm kiếm hoặc bộlọc, người
+dùng có thểxóa điều kiện đểtải lại danh
+sách không áp dụng các điều kiện đó.
+Selenium WebDriver; kiểm thử
+thủcông; Lighthouse
+Accessibility.
+Bảng 39: Danh sách yêu cầu phi chức năng – Khảnăng sửdụng
+4.1.3
+Phương pháp đánh giá
+Nhóm kết hợp kiểm tra thủcông với kiểm thửtựđộng trên ứng dụng:
+- Kiểm tra thủcông: đánh giá nhãn trường nhập, bốcục, thông báo, tính nhất quán và khảnăng
+thao tác trên môi trường desktop đã xác định.
+- Selenium WebDriver: thực hiện các đường đi, kiểm tra điều hướng, validation và phản hồi giao
+diện trên ứng dụng thực tế.
+- Vitest và React Testing Library: kiểm tra logic component, trạng thái nút và xửlý lỗi ởFrontend.
+Kết quảsửdụng API giảlập không thay thếkết quảkiểm thửtích hợp với Backend thực tế.
+- Chrome/Edge DevTools: hỗtrợghi nhận viewport, quan sát trạng thái và xác định vấn đềhiển
+thịkhi cần.
+- Qase làm nền tảng quản lý kiểm thửtập trung, kết hợp Excel hỗtrợtrích xuất và báo cáo:
+quản lý danh sách tình huống, kết quảvà liên kết minh chứng.
+Mỗi tình huống kiểm tra phải ghi tối thiểu: mã NFR, màn hình hoặc UC liên quan, điều kiện kiểm
+tra, dữliệu đầu vào, bước thực hiện, kết quảmong đợi, kết quảthực tế, trạng thái và minh chứng.
+Quy tắc kết luận cho từng yêu cầu:
+- Đạt: toàn bộtình huống bắt buộc đã xác định cho yêu cầu đó được thực hiện và đạt.
+- Không đạt: có ít nhất một tình huống bắt buộc không đáp ứng tiêu chí chấp nhận.
+- Chưa xác minh: chưa có tình huống bắt buộc nào được xác nhận không đạt, nhưng vẫn còn tình
+huống chưa chạy hoặc bịchặn.
+Trường hợp có cảtình huống không đạt và tình huống chưa chạy, kết luận Không đạt, đồng thời
+ghi rõ phạm vi còn chưa kiểm tra.
+Tỷlệtest case đạt có thểdùng đểtổng hợp tiến độthực hiện. Không áp dụng một ngưỡng phần
+trăm chung đểthay thếtiêu chí chấp nhận của các yêu cầu khác nhau. Kết quảtrên một vai trò, một
+màn hình hoặc một trình duyệt không tựđộng đại diện cho các phạm vi còn lại.
+113
+
+
+--- PDF PAGE 116 ---
+Các quy tắc nghiệp vụnhư lưu nháp bài Viết, giới hạn lượt nghe, phân quyền, nộp bài và hỗtrợ
+chấm bằng AI được đặc tảtại các UC tương ứng. Việc giới hạn phạm vi đánh giá Usability không loại
+bỏcác yêu cầu chức năng này.
+4.2.
+Maintainability – Khảnăng bảo trì
+4.2.1
+Mục đích
+Mã nguồn, tài liệu, cấu hình và bộkiểm thửphải hỗtrợthành viên xác định vịtrí cần thay đổi,
+chạy lại hệthống, truy vết lịch sửthay đổi và kiểm tra ảnh hưởng của thay đổi trong phạm vi dựán.
+Khảnăng bảo trì được đảm bảo thông qua cấu trúc mã nguồn rõ ràng, tài liệu hướng dẫn đầy đủ,
+việc tuân thủquy trình kiểm soát phiên bản và tích hợp các bộkiểm thửtựđộng trong quá trình phát
+triển hệthống.
+4.2.2
+Danh sách yêu cầu
+Mã
+Yêu cầu phi chức
+năng
+Tiêu chí chấp nhận
+Công cụvà phương pháp kiểm
+tra
+MAI-
+01
+Mã nguồn phải
+được phân chia theo
+trách nhiệm và có
+mô tảcấu trúc.
+Mã nguồn Frontend, Backend và AI
+Service phải được tổchức thành các
+thành phần riêng biệt, có tài liệu mô tả
+trách nhiệm và vịtrí xửlý chính. Toàn
+bộmã nguồn phát triển phải tuân thủquy
+ước tổchức và phân tách trách nhiệm
+module đã định nghĩa.
+Code review; tài liệu module;
+SonarQube (hỗtrợ).
+MAI-
+02
+Thay đổi cấu trúc cơ
+sởdữliệu phải được
+quản lý bằng
+migration có phiên
+bản.
+Các thay đổi vềcấu trúc cơ sởdữliệu
+phải được quản lý bằng các tệp migration
+có đánh sốphiên bản tuần tựvà lưu trữ
+trong hệthống quản lý mã nguồn, đảm
+bảo khảnăng đồng bộvà phục hồi cấu
+trúc dữliệu tựđộng giữa các môi trường.
+Migration scripts; Git; kiểm thử
+Backend; nhật ký CI.
+MAI-
+03
+Mã nguồn phải
+được quản lý phiên
+bản và truy vết được
+thay đổi.
+Mã nguồn phải được quản lý tập trung
+trên hệthống quản lý phiên bản (VCS),
+toàn bộlịch sửthay đổi phải được lưu
+vết rõ ràng kèm thông tin định danh và
+mô tảthay đổi tương ứng với từng tác
+vụ.
+Git/GitHub; kiểm tra lịch sử
+commit, PR và review.
+MAI-
+04
+Có hướng dẫn thiết
+lập, cấu hình và
+chạy hệthống.
+Tài liệu dựán phải cung cấp đầy đủyêu
+cầu môi trường, cấu hình và hướng dẫn
+khởi chạy hệthống. Một thành viên khác
+có thểthực hiện theo hướng dẫn đểkhởi
+chạy các thành phần của hệthống mà
+không cần chỉnh sửa mã nguồn nghiệp
+vụ.
+README; cấu hình mẫu;
+Docker Compose; kiểm thửthủ
+công.
+(Xem tiếp trang sau)
+114
+
+
+--- PDF PAGE 117 ---
+Mã
+Yêu cầu phi chức
+năng
+Tiêu chí chấp nhận
+Công cụvà phương pháp kiểm
+tra
+MAI-
+05
+Có bộkiểm thửđể
+kiểm tra lại các
+chức năng trọng yếu
+sau thay đổi.
+Hệthống phải có bộkiểm thửhồi quy
+cho các chức năng trọng yếu (xác thực,
+tạo bài tập, làm bài tập và chấm bài).
+Các thành phần giao diện người dùng cốt
+lõi phải được xây dựng kịch bản kiểm
+thửtựđộng, hướng tới mục tiêu độbao
+phủmã nguồn (code coverage) tối thiểu
+80% cho các chỉsốcơ bản (statements,
+branches, functions, lines) đểđảm bảo
+độtin cậy sau các lần cập nhật.
+Regression test; Vitest/React
+Testing Library; JUnit/Mockito;
+Pytest; Selenium; báo cáo
+coverage; SonarQube (hỗtrợ).
+MAI-
+06
+Có kiểm tra tựđộng
+đểphát hiện lỗi mã
+nguồn và lỗi đóng
+gói.
+Hệthống phải thiết lập quy trình kiểm
+tra tựđộng (CI) đểtựđộng kích hoạt
+kiểm tra lỗi: Frontend thực hiện kiểm tra
+mã nguồn (lint, typecheck), chạy test và
+build; Backend và AI Service tựđộng
+chạy bộkiểm thửvà kiểm tra đóng gói
+thành công trước khi phát hành.
+GitHub Actions; test; lint;
+typecheck; build.
+Bảng 40: Danh sách yêu cầu phi chức năng – Khảnăng bảo trì
+4.2.3
+Phương pháp đánh giá
+Nhóm đánh giá từng yêu cầu bằng loại minh chứng phù hợp:
+- Cấu trúc mã nguồn và review: xác định vịtrí thành phần, trách nhiệm và sựtuân thủquy ước
+trong phạm vi phát triển (MAI-01). Không dùng tỷlệtest case đạt đểsuy ra mức độc lập giữa các
+module.
+- Migration và Git: đối chiếu thay đổi schema với tệp migration có phiên bản và kết quảkiểm tra
+Backend (MAI-02).
+- Hệthống VCS: kiểm tra lịch sửcommit, nội dung cập nhật, liên kết công việc và trạng thái phê
+duyệt (MAI-03).
+- README, cấu hình mẫu và Docker Compose: kiểm tra khảnăng thực hiện lại hướng dẫn thiết
+lập và chạy hệthống (MAI-04). Sựtồn tại của tài liệu chưa thay thếviệc làm theo tài liệu thành
+công.
+- Bộkiểm thửhồi quy và báo cáo coverage: kiểm tra kết quảcủa các ca kiểm thửvà độbao phủ
+mã nguồn trong phạm vi được chỉđịnh (MAI-05).
+- Quy trình CI và các công cụkiểm tra mã nguồn: đối chiếu kết quảthực thi test, lint, typecheck
+và build tựđộng (MAI-06).
+Ngưỡng coverage 80% tại MAI-05 được đặt ra làm mục tiêu đo lường mức độbao phủmã nguồn
+cho các thành phần giao diện trọng yếu của hệthống.
+Các yêu cầu được kết luận Đạt, Không đạt hoặc Chưa xác minh theo quy tắc tại mục 4.1.3.
+Không áp dụng ngưỡng 80%/85% chung cho toàn nhóm Maintainability. Không dùng kết quảthao
+tác trên giao diện làm bằng chứng vềchất lượng cấu trúc mã nguồn hoặc quy trình review.
+115

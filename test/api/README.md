@@ -4,8 +4,6 @@
 
 Tất cả đang **NEEDS_REVIEW**. Chưa bật chạy collection hoặc ghi Qase. Environment cũ và runner có credential mặc định không được nhập vào bộ hiện hành; nguyên gốc vẫn trong archive riêng.
 
-Ví dụ mật khẩu seed trong bản review dùng `{{qaFixturePassword}}`; script tạo fixture mới có mật khẩu giả riêng, không dùng mật khẩu tài khoản local. Cần review dữ liệu seed, biến môi trường và luồng đổi/khôi phục mật khẩu trước khi chạy collection, không coi `api:check` là xác nhận các tình huống đó đã được thực thi.
-
 Từ test/: **npm run api:list**, **npm run api:check**, **npm run find -- --scope=api**. Lọc suite: **node api/catalog.js --check --suite=teacher-assignment**. Không nạp .env hay gửi request.
 
 Trước khi duyệt: kiểm UC theo Group-04, request/expected/assertion, dữ liệu và cleanup riêng, so với API test có sẵn, cập nhật mapping Qase thật. Không tái dùng suite ID cũ mặc định.

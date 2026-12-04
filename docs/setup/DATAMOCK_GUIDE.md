@@ -151,28 +151,47 @@ Không dùng `down -v` trừ khi thực sự muốn xoá volume database local.
 `database/clean-old-seed-data.sql` dùng với `psql` từ thư mục gốc repo. Chọn
 đúng cụm kiểm thử, xem tận mắt tên DB và chỉ dùng `be92_sandbox` hoặc DB tạm
 được phép (`be92_*_check`, `be92_partial_check_*`, `be92_special_*_check`).
-Guard chỉ nhận biết marker trong tên DB.
+Dùng psql 11 trở lên. Guard marker dùng `lower()` phụ thuộc locale và đã được
+kiểm trên locale của sandbox. Giá trị ghi cứng ở đây là ví dụ sandbox. Đặt
+`db` một lần trong shell và giữ nguyên cho cả ba bước.
 
 ```sh
-psql -X -d be92_sandbox -f database/clean-old-seed-data.sql; echo "exit=$?"
+psql --version
+db=be92_sandbox
+psql -X -d "$db" -c '\conninfo'
+psql -X -d "$db" -c 'SELECT version();'
+PGOPTIONS='-c default_transaction_read_only=on' \
+  psql -X -d "$db" -f database/clean-old-seed-data.sql
+echo "exit=$?"
 ```
 
-Dry-run trả số dòng của 16 bảng. Trước khi xóa, dừng backend local, đóng IDE
-và connection pool, rồi kiểm tra không còn session khác:
+Bỏ hẳn biến psql `BE92_CONFIRM_DELETE` khi chạy dry-run. Dùng role có quyền
+`SELECT` trên 16 bảng và 14 sequence. Dry-run in số dòng, FK liên quan và
+trạng thái sequence. Kiểm tra `unvalidated_fk_count` và
+`external_inbound_fk_count` đều bằng 0 trước khi xóa. DevOps dùng checklist ở
+bản bàn giao bên dưới khi chạy trên DB đích đã được duyệt. Khi gửi kết quả
+dry-run lên Trello, DevOps dán kèm output `psql --version` và `SELECT version()`.
+
+Lệnh xóa bị từ chối nếu DB còn session khác. Dừng backend, đóng IDE, worker
+và connection pool, rồi chạy truy vấn kiểm tra session.
 
 ```sh
-psql -X -At -d be92_sandbox -c 'SELECT current_database(), count(*) FROM pg_catalog.pg_stat_activity WHERE datname = current_database() AND pid <> pg_backend_pid();'
+psql -X -At -d "$db" -c 'SELECT current_database(), count(*) FROM pg_catalog.pg_stat_activity WHERE datname = current_database() AND pid <> pg_backend_pid();'
 ```
 
-Chỉ khi kết quả là `be92_sandbox|0` và sandbox có thể xóa, chạy:
+Chỉ chạy lệnh xóa khi tên DB trả về khớp `$db`, số session khác bằng 0 và
+sandbox được phép xóa.
 
 ```sh
-psql -X -d be92_sandbox -v 'BE92_CONFIRM_DELETE=DELETE_BE92_DATA:be92_sandbox' -f database/clean-old-seed-data.sql; echo "exit=$?"
+psql -X -d "$db" -v "BE92_CONFIRM_DELETE=DELETE_BE92_DATA:$db" -f database/clean-old-seed-data.sql
+echo "exit=$?"
 ```
 
 Mã `0` báo thành công. Mã `3` báo bị từ chối hoặc có lỗi SQL. Sau khi xóa
 thành công, 16 bảng không còn dòng, 14 sequence trở về điểm bắt đầu, và
-`flyway_schema_history` giữ nguyên. Không còn tài khoản đăng nhập cho tới
+`flyway_schema_history` giữ nguyên. Chạy lại dry-run để xác nhận 16 số đếm
+bằng 0, `last_value = seqstart` và `is_called = false` (`f` trong psql).
+Không còn tài khoản đăng nhập cho tới
 khi nạp seed Release v1.0.0. MinIO được xử lý riêng. Xem
 [bàn giao BE-92](../../production_artifacts/be_to_tester/BE-92-clean-old-seed-data.md)
 để chạy checklist DevOps và kiểm PH-03.

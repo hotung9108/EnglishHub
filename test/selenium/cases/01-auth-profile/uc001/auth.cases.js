@@ -1,3 +1,4 @@
+import {reconciled} from "../../../common/flows/reconciled.js";
 import assert from 'node:assert/strict';
 
 import { randomUUID } from 'node:crypto';
@@ -6,9 +7,52 @@ import { By, Key, until } from 'selenium-webdriver';
 
 import { Blocked } from "../../../common/runner/core.js";
 
-import { emailField, passwordField, submitButton, errorAlert, invalidCredentials, token, credentials, open, submit, dashboard, successful, rejection, required, loginScreen, logout, afterLogin } from "../../../common/flows/support/common/auth.js";
+import { emailField, passwordField, submitButton, errorAlert, invalidCredentials, token, credentials, open, submit, dashboard, identity, successful, rejection, required, loginScreen, logout, afterLogin } from "../../../common/flows/support/common/auth.js";
+
+function retryLogin(role) {
+  return {
+    data: { role, objective: 'correct-password-after-rejection-without-reloading' },
+    prepare: () => credentials(role),
+    async run(ctx, user) {
+      await open(ctx);
+      await submit(ctx, user.email, `${user.password}x`);
+      await rejection(ctx);
+      await ctx.step('Thay mật khẩu sai bằng mật khẩu đúng trên cùng form', async () => {
+        const field = await ctx.driver.findElement(passwordField);
+        await field.sendKeys(Key.chord(Key.CONTROL, 'a'), Key.BACK_SPACE);
+        await field.sendKeys(user.password);
+        await ctx.driver.findElement(submitButton).click();
+      });
+      await dashboard(ctx, role);
+      await identity(ctx, { email: user.email, id: ctx.pool.users[role].id }, role);
+    }
+  };
+}
+
+function lockedRole(role) {
+  return {
+    data: { role, objective: 'locked-account-refused' },
+    async prepare(cleanup, ctx) {
+      const user = await ctx.pool.createUser(role.toUpperCase(), `Locked${role}`);
+      await ctx.pool.request('admin', 'PATCH', `/admin/users/${user.id}/status`, { status: 'LOCKED' });
+      const found = await ctx.pool.get('admin', `/admin/users?q=${encodeURIComponent(user.email)}&limit=100`);
+      const actual = found.data.find(item => item.id === user.id);
+      assert.equal(actual?.email, user.email);
+      assert.equal(actual?.status, 'LOCKED');
+      return user;
+    },
+    async run(ctx, user) {
+      await open(ctx);
+      await submit(ctx, user.email, user.password);
+      await rejection(ctx, /tạm khóa|đã bị khóa|bị khóa|temporarily locked|account is locked/iu);
+    }
+  };
+}
 
 export const cases = {
+LOGIN_026_STUDENT: retryLogin('student'),
+LOGIN_028_LOCKED_TEACHER: lockedRole('teacher'),
+LOGIN_028_LOCKED_ADMIN: lockedRole('admin'),
 LOGIN_001: successful('admin'),
 LOGIN_002: {
     data: 'Email admin fixture, mật khẩu sai',
@@ -40,7 +84,7 @@ LOGIN_004: {
     async run(ctx, { email, password }) {
       await open(ctx);
       await submit(ctx, email, password);
-      await rejection(ctx, /tạm khóa|temporarily locked|account is locked/iu);
+      await rejection(ctx, /tạm khóa|đã bị khóa|bị khóa|temporarily locked|account is locked/iu);
     }
   },
 LOGIN_005: required('', '', [['login-email', 'valueMissing'], ['login-password', 'valueMissing']]),
@@ -48,24 +92,7 @@ LOGIN_006: required('', 'FixtureSample123!', [['login-email', 'valueMissing']]),
 LOGIN_007: required('selenium@example.invalid', '', [['login-password', 'valueMissing']]),
 LOGIN_008: required('abc', 'FixtureSample123!', [['login-email', 'typeMismatch']]),
 LOGIN_009: required('abc@', 'FixtureSample123!', [['login-email', 'typeMismatch']]),
-LOGIN_010: {
-    data: 'Email fixture có dấu cách bao quanh, mật khẩu đúng',
-    prepare: () => credentials('admin'),
-    async run(ctx, { email, password }) {
-      await open(ctx);
-      await submit(ctx, ` ${email} `, password);
-      const outcome = await ctx.step('Ghi nhận ứng dụng vào dashboard hay từ chối', () =>
-        ctx.driver.wait(async () => {
-          if (new URL(await ctx.driver.getCurrentUrl()).pathname === '/admin/dashboard') return 'dashboard';
-          const alerts = await ctx.driver.findElements(errorAlert);
-          if (alerts.length && await alerts[0].isDisplayed()) return 'rejected';
-          return false;
-        }, 10000)
-      );
-      if (outcome === 'dashboard') await dashboard(ctx, 'admin');
-      else await rejection(ctx);
-    }
-  },
+LOGIN_010:reconciled.LOGIN_010,
 LOGIN_011: {
     data: 'Email fixture viết hoa, mật khẩu đúng',
     prepare: () => credentials('admin'),
@@ -133,7 +160,7 @@ LOGIN_020: {
     async run(ctx) {
       await open(ctx);
       await ctx.step('Kiểm tra nhãn hiển thị, liên kết với input và thuộc tính bắt buộc', async () => {
-        for (const [id, labelText] of [['login-email', /^Email$/iu], ['login-password', /^(Mật khẩu|Password)$/iu]]) {
+        for (const [id, labelText] of [['login-email', /^Email$/iu], ['login-password', /^(Mật khẩu|Password)$/iu]].filter(([id])=>id===`login-${ctx.variant.field}`)) {
           const label = await ctx.driver.findElement(By.css(`label[for="${id}"]`));
           assert.equal(await label.isDisplayed(), true);
           assert.match((await label.getText()).trim(), labelText);
@@ -146,7 +173,7 @@ LOGIN_020: {
 LOGIN_021: {
     data: 'Phiên mới, URL dashboard của ba vai trò',
     async run(ctx) {
-      for (const role of ['admin', 'teacher', 'student']) {
+      for (const role of [ctx.variant.role]) {
         await ctx.step(`Truy cập dashboard ${role} khi chưa đăng nhập`, async () => {
           await ctx.driver.get(new URL(`/${role}/dashboard`, ctx.baseUrl).href);
           await ctx.driver.wait(until.urlIs(new URL('/login', ctx.baseUrl).href), 10000);

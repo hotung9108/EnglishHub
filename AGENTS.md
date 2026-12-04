@@ -46,3 +46,7 @@ A task is ONLY considered Done when:
 - Relevant documentation (`docs/`) is updated.
 - Necessary artifacts are placed in `production_artifacts/` for the next agent.
 - Strictly follow [.agents/private/rules/no-auto-commit-push.md](file:///D:/Codin/utc-code/HK4_1/Project1/EnglishHub/.agents/private/rules/no-auto-commit-push.md): NEVER commit or push without explicit user command.
+
+## Test requirement decisions
+
+Before creating/editing a test, classifying a failure as a product bug, or marking a requirement unknown, read [test/requirements/README.md](test/requirements/README.md) and query `node test/requirements/find.mjs <case-ID, UC, or topic>`. The register includes approved decisions from issues, merged/reviewed PRs, Trello acceptance criteria and QA closure comments that supplement the SRS. Apply the decision for the version under test and attach `requirementDecisionIds` to the case. If absent, inspect the linked history inventory before calling it unconfirmed. Keep missing fixtures/procedures separate from missing decisions; record genuine source conflicts in [test/requirements/PENDING.md](test/requirements/PENDING.md).

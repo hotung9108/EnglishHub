@@ -35,8 +35,7 @@ pending = {
     'GRD_014': 'Case/whitespace matching convention unspecified',
 }
 excluded = {
-    'DO_017': 'Không có chức năng tự nộp khi hết giờ; loại khỏi phạm vi kiểm thử theo xác nhận của người dùng.',
-    'GRD_012': 'Không có đặc tả xử lý audio nhiễu; loại khỏi phạm vi kiểm thử theo xác nhận của người dùng.',
+    'DO_017': 'SRS cuối UC021 không còn yêu cầu tự nộp khi hết giờ; đối chiếu bản PDF được chỉ định trước khi nhập lại catalog.',
 }
 for case in cases:
     if case['id'] in excluded:

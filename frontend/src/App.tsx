@@ -31,7 +31,6 @@ const StudentDetails = React.lazy(() => import('./pages/StudentDetails'));
 const Profile = React.lazy(() => import('./pages/Profile'));
 const AdminReports = React.lazy(() => import('./pages/AdminReports'));
 const AdminGradingAuditLogs = React.lazy(() => import('./pages/AdminGradingAuditLogs'));
-const AdminClassArchive = React.lazy(() => import('./pages/AdminClassArchive'));
 const Roles = React.lazy(() => import('./pages/Roles'));
 
 // Teacher Pages (Code-split via React.lazy)
@@ -108,7 +107,6 @@ function App() {
                   <Route path="roles" element={<Roles />} />
                   <Route path="classes" element={<Classes />} />
                   <Route path="classes/create" element={<AddClass />} />
-                  <Route path="classes/archive" element={<AdminClassArchive />} />
                   <Route path="classes/:id" element={<ClassDetails />} />
                   <Route path="teachers" element={<Teachers />} />
                   <Route path="teachers/create" element={<AddTeacher />} />

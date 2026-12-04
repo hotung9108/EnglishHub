@@ -1,0 +1,142 @@
+{
+  "startedAt": "2026-11-29T14:04:33.171Z",
+  "baseUrl": "https://staging.hotung9108.me",
+  "apiBaseUrl": "https://api-staging.hotung9108.me/api/v1",
+  "cards": [
+    {
+      "cardId": "FE-102",
+      "title": "Kiểm tra độ dài bài viết Writing tối thiểu 20 từ cả text và file",
+      "useCase": "UC025",
+      "startedAt": "2026-11-29T14:04:44.117Z",
+      "status": "PASSED",
+      "details": {
+        "shortTextValidated": true,
+        "shortFileValidated": true,
+        "validTextLength": 21,
+        "submitted": true
+      },
+      "screenshots": [
+        "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\STAGING_RETEST_SPRINT10\\screenshots\\FE-102-short-text-warning.png",
+        "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\STAGING_RETEST_SPRINT10\\screenshots\\FE-102-short-file-warning.png",
+        "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\STAGING_RETEST_SPRINT10\\screenshots\\FE-102-valid-submit-success.png"
+      ],
+      "durationMs": 13865
+    },
+    {
+      "cardId": "FE-101",
+      "title": "Cảnh báo nộp bài trống và nút xóa mềm bài tập",
+      "useCase": "UC011, UC016",
+      "startedAt": "2026-11-29T14:04:57.983Z",
+      "status": "PASSED",
+      "details": {
+        "softDeletePreserved": true,
+        "preservedFinalScore": 8.5,
+        "assignmentId": 2205
+      },
+      "screenshots": [
+        "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\STAGING_RETEST_SPRINT10\\screenshots\\FE-101-empty-submission-view.png"
+      ],
+      "durationMs": 11701
+    },
+    {
+      "cardId": "FE-97",
+      "title": "Tách biệt triệt để luồng nộp một module và nộp toàn bộ bài tập",
+      "useCase": "UC021",
+      "startedAt": "2026-11-29T14:05:09.685Z",
+      "status": "PASSED",
+      "details": {
+        "moduleSubmitSeparated": true,
+        "assignmentStatusAfterSingleModule": "IN_PROGRESS",
+        "submittedAtIsNull": true
+      },
+      "screenshots": [
+        "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\STAGING_RETEST_SPRINT10\\screenshots\\FE-97-module-submitted-overview-in-progress.png",
+        "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\STAGING_RETEST_SPRINT10\\screenshots\\FE-97-presubmit-dashboard.png"
+      ],
+      "durationMs": 15977
+    },
+    {
+      "cardId": "BE-93/FE-110",
+      "title": "Lưu trữ và đồng bộ API/UI mã lớp học tự sinh và mã lớp tùy chỉnh",
+      "useCase": "UC008",
+      "startedAt": "2026-11-29T14:05:25.663Z",
+      "status": "FAILED",
+      "details": {},
+      "screenshots": [],
+      "error": "Custom class must preserve custom code in DB\n+ actual - expected\n\n+ 'ENG-753'\n- 'QA-CODE-126374'\n",
+      "durationMs": 1931
+    },
+    {
+      "cardId": "FE-112",
+      "title": "Hiển thị điểm quy đổi thang 10 chuẩn hóa kèm điểm thô",
+      "useCase": "UC027, UC031",
+      "startedAt": "2026-11-29T14:05:27.596Z",
+      "status": "PASSED",
+      "details": {
+        "rawScore": 16,
+        "maxScore": 20,
+        "expectedNormalized": 8,
+        "studentPageVerified": true,
+        "teacherStudioVerified": false
+      },
+      "screenshots": [
+        "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\STAGING_RETEST_SPRINT10\\screenshots\\FE-112-student-normalized-score.png",
+        "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\STAGING_RETEST_SPRINT10\\screenshots\\FE-112-teacher-grading-studio-score.png"
+      ],
+      "durationMs": 16036
+    },
+    {
+      "cardId": "FE-106",
+      "title": "Tối ưu hóa, sửa lỗi và đồng bộ UI/UX module Quản trị viên Admin",
+      "useCase": "UC004, UC005, UC008, UC035",
+      "startedAt": "2026-11-29T14:05:43.633Z",
+      "status": "PASSED",
+      "details": {
+        "pages": [
+          {
+            "page": "dashboard",
+            "title": "Bảng điều khiển Quản trị | EnglishHub",
+            "status": "LOADED"
+          },
+          {
+            "page": "users",
+            "title": "Không tìm thấy trang | EnglishHub",
+            "status": "LOADED"
+          },
+          {
+            "page": "classes",
+            "title": "Quản lý lớp học | EnglishHub",
+            "status": "LOADED"
+          },
+          {
+            "page": "reports",
+            "title": "Báo cáo & Thống kê | EnglishHub",
+            "status": "LOADED"
+          }
+        ]
+      },
+      "screenshots": [
+        "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\STAGING_RETEST_SPRINT10\\screenshots\\FE-106-admin-dashboard.png",
+        "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\STAGING_RETEST_SPRINT10\\screenshots\\FE-106-admin-users.png",
+        "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\STAGING_RETEST_SPRINT10\\screenshots\\FE-106-admin-classes.png",
+        "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\STAGING_RETEST_SPRINT10\\screenshots\\FE-106-admin-reports.png"
+      ],
+      "durationMs": 12371
+    },
+    {
+      "cardId": "FE-109",
+      "title": "Tối ưu hóa giao diện thân thiện với thiết bị di động (Mobile Responsive)",
+      "useCase": "NFR-USA",
+      "startedAt": "2026-11-29T14:05:56.005Z",
+      "status": "FAILED",
+      "details": {},
+      "screenshots": [
+        "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\STAGING_RETEST_SPRINT10\\screenshots\\FE-109-mobile-dashboard-390.png",
+        "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\STAGING_RETEST_SPRINT10\\screenshots\\FE-109-FAILURE.png"
+      ],
+      "error": "element not interactable\n  (Session info: chrome=158.0.8127.38)",
+      "durationMs": 3713
+    }
+  ],
+  "finishedAt": "2026-11-29T14:05:59.794Z"
+}

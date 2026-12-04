@@ -87,9 +87,23 @@
       "qaseCaseId": 4827,
       "suiteId": 275
     },
-    "LOGIN_010": {
-      "qaseCaseId": 4828,
-      "suiteId": 275
+    "LOGIN_010_LEADING": {
+      "qaseCaseId": 4989,
+      "suiteId": 275,
+      "parentId": "LOGIN_010",
+      "parentQaseCaseId": 4828
+    },
+    "LOGIN_010_TRAILING": {
+      "qaseCaseId": 4990,
+      "suiteId": 275,
+      "parentId": "LOGIN_010",
+      "parentQaseCaseId": 4828
+    },
+    "LOGIN_010_BOTH": {
+      "qaseCaseId": 4991,
+      "suiteId": 275,
+      "parentId": "LOGIN_010",
+      "parentQaseCaseId": 4828
     },
     "LOGIN_011": {
       "qaseCaseId": 4829,
@@ -127,13 +141,35 @@
       "qaseCaseId": 4837,
       "suiteId": 275
     },
-    "LOGIN_020": {
-      "qaseCaseId": 4838,
-      "suiteId": 275
+    "LOGIN_020_EMAIL": {
+      "qaseCaseId": 4992,
+      "suiteId": 275,
+      "parentId": "LOGIN_020",
+      "parentQaseCaseId": 4838
     },
-    "LOGIN_021": {
-      "qaseCaseId": 4839,
-      "suiteId": 275
+    "LOGIN_020_PASSWORD": {
+      "qaseCaseId": 4993,
+      "suiteId": 275,
+      "parentId": "LOGIN_020",
+      "parentQaseCaseId": 4838
+    },
+    "LOGIN_021_ADMIN": {
+      "qaseCaseId": 4994,
+      "suiteId": 275,
+      "parentId": "LOGIN_021",
+      "parentQaseCaseId": 4839
+    },
+    "LOGIN_021_TEACHER": {
+      "qaseCaseId": 4995,
+      "suiteId": 275,
+      "parentId": "LOGIN_021",
+      "parentQaseCaseId": 4839
+    },
+    "LOGIN_021_STUDENT": {
+      "qaseCaseId": 4996,
+      "suiteId": 275,
+      "parentId": "LOGIN_021",
+      "parentQaseCaseId": 4839
     },
     "LOGIN_022": {
       "qaseCaseId": 4840,
@@ -171,9 +207,23 @@
       "qaseCaseId": 4848,
       "suiteId": 276
     },
-    "PROF_001": {
-      "qaseCaseId": 4849,
-      "suiteId": 277
+    "PROF_001_NAME": {
+      "qaseCaseId": 4997,
+      "suiteId": 277,
+      "parentId": "PROF_001",
+      "parentQaseCaseId": 4849
+    },
+    "PROF_001_EMAIL": {
+      "qaseCaseId": 4998,
+      "suiteId": 277,
+      "parentId": "PROF_001",
+      "parentQaseCaseId": 4849
+    },
+    "PROF_001_PHONE": {
+      "qaseCaseId": 4999,
+      "suiteId": 277,
+      "parentId": "PROF_001",
+      "parentQaseCaseId": 4849
     },
     "PROF_002": {
       "qaseCaseId": 4850,
@@ -183,9 +233,23 @@
       "qaseCaseId": 4851,
       "suiteId": 277
     },
-    "PROF_004": {
-      "qaseCaseId": 4852,
-      "suiteId": 277
+    "PROF_004_BELOW": {
+      "qaseCaseId": 5000,
+      "suiteId": 277,
+      "parentId": "PROF_004",
+      "parentQaseCaseId": 4852
+    },
+    "PROF_004_AT": {
+      "qaseCaseId": 5001,
+      "suiteId": 277,
+      "parentId": "PROF_004",
+      "parentQaseCaseId": 4852
+    },
+    "PROF_004_ABOVE": {
+      "qaseCaseId": 5002,
+      "suiteId": 277,
+      "parentId": "PROF_004",
+      "parentQaseCaseId": 4852
     },
     "PROF_005": {
       "qaseCaseId": 4853,
@@ -231,9 +295,23 @@
       "qaseCaseId": 4863,
       "suiteId": 278
     },
-    "USER_004": {
-      "qaseCaseId": 4864,
-      "suiteId": 278
+    "USER_004_STUDENT": {
+      "qaseCaseId": 5003,
+      "suiteId": 278,
+      "parentId": "USER_004",
+      "parentQaseCaseId": 4864
+    },
+    "USER_004_TEACHER": {
+      "qaseCaseId": 5004,
+      "suiteId": 278,
+      "parentId": "USER_004",
+      "parentQaseCaseId": 4864
+    },
+    "USER_004_ADMIN": {
+      "qaseCaseId": 5005,
+      "suiteId": 278,
+      "parentId": "USER_004",
+      "parentQaseCaseId": 4864
     },
     "USER_005": {
       "qaseCaseId": 4865,
@@ -243,9 +321,23 @@
       "qaseCaseId": 4866,
       "suiteId": 278
     },
-    "USER_007": {
-      "qaseCaseId": 4867,
-      "suiteId": 278
+    "USER_007_NAME": {
+      "qaseCaseId": 5006,
+      "suiteId": 278,
+      "parentId": "USER_007",
+      "parentQaseCaseId": 4867
+    },
+    "USER_007_EMAIL": {
+      "qaseCaseId": 5007,
+      "suiteId": 278,
+      "parentId": "USER_007",
+      "parentQaseCaseId": 4867
+    },
+    "USER_007_ROLE": {
+      "qaseCaseId": 5008,
+      "suiteId": 278,
+      "parentId": "USER_007",
+      "parentQaseCaseId": 4867
     },
     "USER_008": {
       "qaseCaseId": 4868,
@@ -255,9 +347,17 @@
       "qaseCaseId": 4869,
       "suiteId": 278
     },
-    "USER_010": {
-      "qaseCaseId": 4870,
-      "suiteId": 278
+    "USER_010_CREATE": {
+      "qaseCaseId": 5009,
+      "suiteId": 278,
+      "parentId": "USER_010",
+      "parentQaseCaseId": 4870
+    },
+    "USER_010_EDIT": {
+      "qaseCaseId": 5010,
+      "suiteId": 278,
+      "parentId": "USER_010",
+      "parentQaseCaseId": 4870
     },
     "USER_011": {
       "qaseCaseId": 4871,
@@ -267,9 +367,17 @@
       "qaseCaseId": 4872,
       "suiteId": 278
     },
-    "USER_013": {
-      "qaseCaseId": 4873,
-      "suiteId": 278
+    "USER_013_PAGE": {
+      "qaseCaseId": 5011,
+      "suiteId": 278,
+      "parentId": "USER_013",
+      "parentQaseCaseId": 4873
+    },
+    "USER_013_SIZE": {
+      "qaseCaseId": 5012,
+      "suiteId": 278,
+      "parentId": "USER_013",
+      "parentQaseCaseId": 4873
     },
     "RBAC_001": {
       "qaseCaseId": 4874,
@@ -291,9 +399,17 @@
       "qaseCaseId": 4878,
       "suiteId": 279
     },
-    "RBAC_006": {
-      "qaseCaseId": 4879,
-      "suiteId": 279
+    "RBAC_006_MISSING": {
+      "qaseCaseId": 5013,
+      "suiteId": 279,
+      "parentId": "RBAC_006",
+      "parentQaseCaseId": 4879
+    },
+    "RBAC_006_INVALID": {
+      "qaseCaseId": 5014,
+      "suiteId": 279,
+      "parentId": "RBAC_006",
+      "parentQaseCaseId": 4879
     },
     "TCHR_001": {
       "qaseCaseId": 4880,
@@ -303,13 +419,35 @@
       "qaseCaseId": 4881,
       "suiteId": 280
     },
-    "TCHR_003": {
-      "qaseCaseId": 4882,
-      "suiteId": 280
+    "TCHR_003_NAME": {
+      "qaseCaseId": 5015,
+      "suiteId": 280,
+      "parentId": "TCHR_003",
+      "parentQaseCaseId": 4882
     },
-    "TCHR_004": {
-      "qaseCaseId": 4883,
-      "suiteId": 280
+    "TCHR_003_EMAIL": {
+      "qaseCaseId": 5016,
+      "suiteId": 280,
+      "parentId": "TCHR_003",
+      "parentQaseCaseId": 4882
+    },
+    "TCHR_003_DUPLICATE": {
+      "qaseCaseId": 5017,
+      "suiteId": 280,
+      "parentId": "TCHR_003",
+      "parentQaseCaseId": 4882
+    },
+    "TCHR_004_LOCK": {
+      "qaseCaseId": 5018,
+      "suiteId": 280,
+      "parentId": "TCHR_004",
+      "parentQaseCaseId": 4883
+    },
+    "TCHR_004_UNLOCK": {
+      "qaseCaseId": 5019,
+      "suiteId": 280,
+      "parentId": "TCHR_004",
+      "parentQaseCaseId": 4883
     },
     "STDT_001": {
       "qaseCaseId": 4884,
@@ -351,9 +489,17 @@
       "qaseCaseId": 4893,
       "suiteId": 282
     },
-    "CLS_007": {
-      "qaseCaseId": 4894,
-      "suiteId": 282
+    "CLS_007_CLOSE": {
+      "qaseCaseId": 5020,
+      "suiteId": 282,
+      "parentId": "CLS_007",
+      "parentQaseCaseId": 4894
+    },
+    "CLS_007_REOPEN": {
+      "qaseCaseId": 5021,
+      "suiteId": 282,
+      "parentId": "CLS_007",
+      "parentQaseCaseId": 4894
     },
     "CLS_008": {
       "qaseCaseId": 4895,
@@ -367,13 +513,35 @@
       "qaseCaseId": 4897,
       "suiteId": 283
     },
-    "MEM_003": {
-      "qaseCaseId": 4898,
-      "suiteId": 283
+    "MEM_003_CANCEL": {
+      "qaseCaseId": 5022,
+      "suiteId": 283,
+      "parentId": "MEM_003",
+      "parentQaseCaseId": 4898
     },
-    "MEM_004": {
-      "qaseCaseId": 4899,
-      "suiteId": 283
+    "MEM_003_CONFIRM": {
+      "qaseCaseId": 5023,
+      "suiteId": 283,
+      "parentId": "MEM_003",
+      "parentQaseCaseId": 4898
+    },
+    "MEM_004_BELOW": {
+      "qaseCaseId": 5024,
+      "suiteId": 283,
+      "parentId": "MEM_004",
+      "parentQaseCaseId": 4899
+    },
+    "MEM_004_AT": {
+      "qaseCaseId": 5025,
+      "suiteId": 283,
+      "parentId": "MEM_004",
+      "parentQaseCaseId": 4899
+    },
+    "MEM_004_ABOVE": {
+      "qaseCaseId": 5026,
+      "suiteId": 283,
+      "parentId": "MEM_004",
+      "parentQaseCaseId": 4899
     },
     "MEM_005": {
       "qaseCaseId": 4900,
@@ -391,17 +559,45 @@
       "qaseCaseId": 4903,
       "suiteId": 284
     },
-    "ASG_001": {
-      "qaseCaseId": 4904,
-      "suiteId": 285
+    "ASG_001_WRITING": {
+      "qaseCaseId": 5027,
+      "suiteId": 285,
+      "parentId": "ASG_001",
+      "parentQaseCaseId": 4904
+    },
+    "ASG_001_SPEAKING": {
+      "qaseCaseId": 5028,
+      "suiteId": 285,
+      "parentId": "ASG_001",
+      "parentQaseCaseId": 4904
+    },
+    "ASG_001_READING": {
+      "qaseCaseId": 5029,
+      "suiteId": 285,
+      "parentId": "ASG_001",
+      "parentQaseCaseId": 4904
+    },
+    "ASG_001_LISTENING": {
+      "qaseCaseId": 5030,
+      "suiteId": 285,
+      "parentId": "ASG_001",
+      "parentQaseCaseId": 4904
     },
     "ASG_002": {
       "qaseCaseId": 4905,
       "suiteId": 285
     },
-    "ASG_003": {
-      "qaseCaseId": 4906,
-      "suiteId": 285
+    "ASG_003_CANCEL": {
+      "qaseCaseId": 5031,
+      "suiteId": 285,
+      "parentId": "ASG_003",
+      "parentQaseCaseId": 4906
+    },
+    "ASG_003_CONFIRM": {
+      "qaseCaseId": 5032,
+      "suiteId": 285,
+      "parentId": "ASG_003",
+      "parentQaseCaseId": 4906
     },
     "ASG_004": {
       "qaseCaseId": 4907,
@@ -419,9 +615,23 @@
       "qaseCaseId": 4910,
       "suiteId": 286
     },
-    "ASG_008": {
-      "qaseCaseId": 4911,
-      "suiteId": 286
+    "ASG_008_BELOW": {
+      "qaseCaseId": 5033,
+      "suiteId": 286,
+      "parentId": "ASG_008",
+      "parentQaseCaseId": 4911
+    },
+    "ASG_008_AT": {
+      "qaseCaseId": 5034,
+      "suiteId": 286,
+      "parentId": "ASG_008",
+      "parentQaseCaseId": 4911
+    },
+    "ASG_008_ABOVE": {
+      "qaseCaseId": 5035,
+      "suiteId": 286,
+      "parentId": "ASG_008",
+      "parentQaseCaseId": 4911
     },
     "ASG_009": {
       "qaseCaseId": 4912,
@@ -447,9 +657,53 @@
       "qaseCaseId": 4917,
       "suiteId": 286
     },
-    "ASG_015": {
-      "qaseCaseId": 4918,
-      "suiteId": 286
+    "ASG_015_MAXIMUMSCORE_NEG_1": {
+      "qaseCaseId": 5036,
+      "suiteId": 286,
+      "parentId": "ASG_015",
+      "parentQaseCaseId": 4918
+    },
+    "ASG_015_MAXIMUMSCORE_0": {
+      "qaseCaseId": 5037,
+      "suiteId": 286,
+      "parentId": "ASG_015",
+      "parentQaseCaseId": 4918
+    },
+    "ASG_015_MAXIMUMSCORE_0_5": {
+      "qaseCaseId": 5038,
+      "suiteId": 286,
+      "parentId": "ASG_015",
+      "parentQaseCaseId": 4918
+    },
+    "ASG_015_MAXIMUMSCORE_1000": {
+      "qaseCaseId": 5039,
+      "suiteId": 286,
+      "parentId": "ASG_015",
+      "parentQaseCaseId": 4918
+    },
+    "ASG_015_QUESTIONSCORE_NEG_1": {
+      "qaseCaseId": 5040,
+      "suiteId": 286,
+      "parentId": "ASG_015",
+      "parentQaseCaseId": 4918
+    },
+    "ASG_015_QUESTIONSCORE_0": {
+      "qaseCaseId": 5041,
+      "suiteId": 286,
+      "parentId": "ASG_015",
+      "parentQaseCaseId": 4918
+    },
+    "ASG_015_QUESTIONSCORE_0_5": {
+      "qaseCaseId": 5042,
+      "suiteId": 286,
+      "parentId": "ASG_015",
+      "parentQaseCaseId": 4918
+    },
+    "ASG_015_QUESTIONSCORE_1000": {
+      "qaseCaseId": 5043,
+      "suiteId": 286,
+      "parentId": "ASG_015",
+      "parentQaseCaseId": 4918
     },
     "ASG_016": {
       "qaseCaseId": 4919,
@@ -491,9 +745,29 @@
       "qaseCaseId": 4928,
       "suiteId": 290
     },
-    "DO_004": {
-      "qaseCaseId": 4929,
-      "suiteId": 290
+    "DO_004_MIN_BELOW": {
+      "qaseCaseId": 5044,
+      "suiteId": 290,
+      "parentId": "DO_004",
+      "parentQaseCaseId": 4929
+    },
+    "DO_004_MIN_AT": {
+      "qaseCaseId": 5045,
+      "suiteId": 290,
+      "parentId": "DO_004",
+      "parentQaseCaseId": 4929
+    },
+    "DO_004_MAX_AT": {
+      "qaseCaseId": 5046,
+      "suiteId": 260,
+      "parentId": "DO_004",
+      "parentQaseCaseId": 4929
+    },
+    "DO_004_MAX_ABOVE": {
+      "qaseCaseId": 5047,
+      "suiteId": 260,
+      "parentId": "DO_004",
+      "parentQaseCaseId": 4929
     },
     "DO_005": {
       "qaseCaseId": 4930,
@@ -523,9 +797,23 @@
       "qaseCaseId": 4936,
       "suiteId": 293
     },
-    "DO_012": {
-      "qaseCaseId": 4937,
-      "suiteId": 293
+    "DO_012_FIRST": {
+      "qaseCaseId": 5048,
+      "suiteId": 293,
+      "parentId": "DO_012",
+      "parentQaseCaseId": 4937
+    },
+    "DO_012_LAST": {
+      "qaseCaseId": 5049,
+      "suiteId": 293,
+      "parentId": "DO_012",
+      "parentQaseCaseId": 4937
+    },
+    "DO_012_EXCEEDED": {
+      "qaseCaseId": 5050,
+      "suiteId": 293,
+      "parentId": "DO_012",
+      "parentQaseCaseId": 4937
     },
     "DO_013": {
       "qaseCaseId": 4938,
@@ -551,9 +839,23 @@
       "qaseCaseId": 4943,
       "suiteId": 295
     },
-    "DO_019": {
-      "qaseCaseId": 4944,
-      "suiteId": 296
+    "DO_019_FIRST": {
+      "qaseCaseId": 5051,
+      "suiteId": 296,
+      "parentId": "DO_019",
+      "parentQaseCaseId": 4944
+    },
+    "DO_019_LAST": {
+      "qaseCaseId": 5052,
+      "suiteId": 296,
+      "parentId": "DO_019",
+      "parentQaseCaseId": 4944
+    },
+    "DO_019_EXHAUSTED": {
+      "qaseCaseId": 5053,
+      "suiteId": 296,
+      "parentId": "DO_019",
+      "parentQaseCaseId": 4944
     },
     "DO_020": {
       "qaseCaseId": 4945,
@@ -599,17 +901,39 @@
       "qaseCaseId": 4955,
       "suiteId": 298
     },
-    "GRD_008": {
-      "qaseCaseId": 4956,
-      "suiteId": 299
+    "GRD_008_ACCEPTED": {
+      "qaseCaseId": 5054,
+      "suiteId": 299,
+      "parentId": "GRD_008",
+      "parentQaseCaseId": 4956
+    },
+    "GRD_008_REJECTED": {
+      "qaseCaseId": 5055,
+      "suiteId": 299,
+      "parentId": "GRD_008",
+      "parentQaseCaseId": 4956
     },
     "GRD_009": {
       "qaseCaseId": 4957,
       "suiteId": 299
     },
-    "GRD_010": {
-      "qaseCaseId": 4958,
-      "suiteId": 299
+    "GRD_010_EMPTY": {
+      "qaseCaseId": 5056,
+      "suiteId": 299,
+      "parentId": "GRD_010",
+      "parentQaseCaseId": 4958
+    },
+    "GRD_010_SHORT": {
+      "qaseCaseId": 5057,
+      "suiteId": 299,
+      "parentId": "GRD_010",
+      "parentQaseCaseId": 4958
+    },
+    "GRD_010_OTHER_LANGUAGE": {
+      "qaseCaseId": 5058,
+      "suiteId": 260,
+      "parentId": "GRD_010",
+      "parentQaseCaseId": 4958
     },
     "GRD_011": {
       "qaseCaseId": 4959,
@@ -617,15 +941,43 @@
     },
     "GRD_012": {
       "qaseCaseId": 4960,
-      "suiteId": 260
+      "suiteId": 300
     },
-    "GRD_013": {
-      "qaseCaseId": 4961,
-      "suiteId": 301
+    "GRD_013_SCORE_0": {
+      "qaseCaseId": 5059,
+      "suiteId": 301,
+      "parentId": "GRD_013",
+      "parentQaseCaseId": 4961
     },
-    "GRD_014": {
-      "qaseCaseId": 4962,
-      "suiteId": 302
+    "GRD_013_SCORE_5": {
+      "qaseCaseId": 5060,
+      "suiteId": 301,
+      "parentId": "GRD_013",
+      "parentQaseCaseId": 4961
+    },
+    "GRD_013_SCORE_10": {
+      "qaseCaseId": 5061,
+      "suiteId": 301,
+      "parentId": "GRD_013",
+      "parentQaseCaseId": 4961
+    },
+    "GRD_014_EXACT": {
+      "qaseCaseId": 5062,
+      "suiteId": 302,
+      "parentId": "GRD_014",
+      "parentQaseCaseId": 4962
+    },
+    "GRD_014_CASE": {
+      "qaseCaseId": 5063,
+      "suiteId": 302,
+      "parentId": "GRD_014",
+      "parentQaseCaseId": 4962
+    },
+    "GRD_014_WHITESPACE": {
+      "qaseCaseId": 5064,
+      "suiteId": 302,
+      "parentId": "GRD_014",
+      "parentQaseCaseId": 4962
     },
     "GRD_015": {
       "qaseCaseId": 4963,
@@ -651,9 +1003,17 @@
       "qaseCaseId": 4968,
       "suiteId": 304
     },
-    "SCR_005": {
-      "qaseCaseId": 4969,
-      "suiteId": 304
+    "SCR_005_OUT_OF_RANGE": {
+      "qaseCaseId": 5065,
+      "suiteId": 304,
+      "parentId": "SCR_005",
+      "parentQaseCaseId": 4969
+    },
+    "SCR_005_MISSING_REASON": {
+      "qaseCaseId": 5066,
+      "suiteId": 304,
+      "parentId": "SCR_005",
+      "parentQaseCaseId": 4969
     },
     "RES_001": {
       "qaseCaseId": 4970,
@@ -683,9 +1043,47 @@
       "qaseCaseId": 4976,
       "suiteId": 308
     },
-    "RES_008": {
-      "qaseCaseId": 4977,
-      "suiteId": 309
+    "RES_008_CLASS_COUNT": {
+      "qaseCaseId": 5067,
+      "suiteId": 309,
+      "parentId": "RES_008",
+      "parentQaseCaseId": 4977
+    },
+    "RES_008_COMPLETION_RATE_PERCENT": {
+      "qaseCaseId": 5068,
+      "suiteId": 309,
+      "parentId": "RES_008",
+      "parentQaseCaseId": 4977
+    },
+    "RES_008_AVERAGE_SCORE_PERCENT": {
+      "qaseCaseId": 5069,
+      "suiteId": 309,
+      "parentId": "RES_008",
+      "parentQaseCaseId": 4977
+    },
+    "RES_008_PENDING_GRADING_COUNT": {
+      "qaseCaseId": 5070,
+      "suiteId": 309,
+      "parentId": "RES_008",
+      "parentQaseCaseId": 4977
+    },
+    "RES_008_USERS": {
+      "qaseCaseId": 5071,
+      "suiteId": 309,
+      "parentId": "RES_008",
+      "parentQaseCaseId": 4977
+    },
+    "RES_008_SUBMISSIONS": {
+      "qaseCaseId": 5072,
+      "suiteId": 309,
+      "parentId": "RES_008",
+      "parentQaseCaseId": 4977
+    },
+    "RES_008_DISTRIBUTION": {
+      "qaseCaseId": 5073,
+      "suiteId": 309,
+      "parentId": "RES_008",
+      "parentQaseCaseId": 4977
     },
     "RES_009": {
       "qaseCaseId": 4978,
@@ -693,6 +1091,1632 @@
     },
     "RES_010": {
       "qaseCaseId": 4979,
+      "suiteId": 309
+    },
+    "NFR_001_LOGIN": {
+      "qaseCaseId": 5074,
+      "suiteId": 310,
+      "parentId": "NFR_001",
+      "parentQaseCaseId": 4980
+    },
+    "NFR_001_CLASS_STEP1": {
+      "qaseCaseId": 5075,
+      "suiteId": 310,
+      "parentId": "NFR_001",
+      "parentQaseCaseId": 4980
+    },
+    "NFR_001_CLASS_STEP2": {
+      "qaseCaseId": 5076,
+      "suiteId": 310,
+      "parentId": "NFR_001",
+      "parentQaseCaseId": 4980
+    },
+    "NFR_001_CLASS": {
+      "qaseCaseId": 5077,
+      "suiteId": 310,
+      "parentId": "NFR_001",
+      "parentQaseCaseId": 4980
+    },
+    "NFR_001_ASSIGNMENT": {
+      "qaseCaseId": 5078,
+      "suiteId": 310,
+      "parentId": "NFR_001",
+      "parentQaseCaseId": 4980
+    },
+    "NFR_001_GRADING": {
+      "qaseCaseId": 5079,
+      "suiteId": 310,
+      "parentId": "NFR_001",
+      "parentQaseCaseId": 4980
+    },
+    "NFR_002_LOGIN": {
+      "qaseCaseId": 5080,
+      "suiteId": 310,
+      "parentId": "NFR_002",
+      "parentQaseCaseId": 4981
+    },
+    "NFR_002_CREATE": {
+      "qaseCaseId": 5081,
+      "suiteId": 310,
+      "parentId": "NFR_002",
+      "parentQaseCaseId": 4981
+    },
+    "NFR_002_SUBMIT": {
+      "qaseCaseId": 5082,
+      "suiteId": 310,
+      "parentId": "NFR_002",
+      "parentQaseCaseId": 4981
+    },
+    "NFR_002_GRADING": {
+      "qaseCaseId": 5083,
+      "suiteId": 310,
+      "parentId": "NFR_002",
+      "parentQaseCaseId": 4981
+    },
+    "NFR_003_BACK_CLASS": {
+      "qaseCaseId": 5084,
+      "suiteId": 310,
+      "parentId": "NFR_003",
+      "parentQaseCaseId": 4982
+    },
+    "NFR_003_BACK_GRADING": {
+      "qaseCaseId": 5085,
+      "suiteId": 310,
+      "parentId": "NFR_003",
+      "parentQaseCaseId": 4982
+    },
+    "NFR_003_BACK_RESULT": {
+      "qaseCaseId": 5086,
+      "suiteId": 310,
+      "parentId": "NFR_003",
+      "parentQaseCaseId": 4982
+    },
+    "NFR_003_MENU_ADMIN_DASHBOARD": {
+      "qaseCaseId": 5087,
+      "suiteId": 310,
+      "parentId": "NFR_003",
+      "parentQaseCaseId": 4982
+    },
+    "NFR_003_MENU_ADMIN_ACCOUNTS": {
+      "qaseCaseId": 5088,
+      "suiteId": 310,
+      "parentId": "NFR_003",
+      "parentQaseCaseId": 4982
+    },
+    "NFR_003_MENU_ADMIN_CLASSES": {
+      "qaseCaseId": 5089,
+      "suiteId": 310,
+      "parentId": "NFR_003",
+      "parentQaseCaseId": 4982
+    },
+    "NFR_003_MENU_ADMIN_TEACHERS": {
+      "qaseCaseId": 5090,
+      "suiteId": 310,
+      "parentId": "NFR_003",
+      "parentQaseCaseId": 4982
+    },
+    "NFR_003_MENU_ADMIN_STUDENTS": {
+      "qaseCaseId": 5091,
+      "suiteId": 310,
+      "parentId": "NFR_003",
+      "parentQaseCaseId": 4982
+    },
+    "NFR_003_MENU_ADMIN_REPORTS": {
+      "qaseCaseId": 5092,
+      "suiteId": 310,
+      "parentId": "NFR_003",
+      "parentQaseCaseId": 4982
+    },
+    "NFR_003_MENU_ADMIN_AUDIT_GRADINGS": {
+      "qaseCaseId": 5093,
+      "suiteId": 310,
+      "parentId": "NFR_003",
+      "parentQaseCaseId": 4982
+    },
+    "NFR_003_MENU_ADMIN_COVERAGE": {
+      "qaseCaseId": 5094,
+      "suiteId": 310,
+      "parentId": "NFR_003",
+      "parentQaseCaseId": 4982
+    },
+    "NFR_003_MENU_TEACHER_DASHBOARD": {
+      "qaseCaseId": 5095,
+      "suiteId": 310,
+      "parentId": "NFR_003",
+      "parentQaseCaseId": 4982
+    },
+    "NFR_003_MENU_TEACHER_CLASSES": {
+      "qaseCaseId": 5096,
+      "suiteId": 310,
+      "parentId": "NFR_003",
+      "parentQaseCaseId": 4982
+    },
+    "NFR_003_MENU_TEACHER_ASSIGNMENTS": {
+      "qaseCaseId": 5097,
+      "suiteId": 310,
+      "parentId": "NFR_003",
+      "parentQaseCaseId": 4982
+    },
+    "NFR_003_MENU_TEACHER_PROGRESS": {
+      "qaseCaseId": 5098,
+      "suiteId": 310,
+      "parentId": "NFR_003",
+      "parentQaseCaseId": 4982
+    },
+    "NFR_003_MENU_TEACHER_COVERAGE": {
+      "qaseCaseId": 5099,
+      "suiteId": 310,
+      "parentId": "NFR_003",
+      "parentQaseCaseId": 4982
+    },
+    "NFR_003_MENU_STUDENT_DASHBOARD": {
+      "qaseCaseId": 5100,
+      "suiteId": 310,
+      "parentId": "NFR_003",
+      "parentQaseCaseId": 4982
+    },
+    "NFR_003_MENU_STUDENT_CLASSES": {
+      "qaseCaseId": 5101,
+      "suiteId": 310,
+      "parentId": "NFR_003",
+      "parentQaseCaseId": 4982
+    },
+    "NFR_003_MENU_STUDENT_ASSIGNMENTS": {
+      "qaseCaseId": 5102,
+      "suiteId": 310,
+      "parentId": "NFR_003",
+      "parentQaseCaseId": 4982
+    },
+    "NFR_003_MENU_STUDENT_GRADES": {
+      "qaseCaseId": 5103,
+      "suiteId": 310,
+      "parentId": "NFR_003",
+      "parentQaseCaseId": 4982
+    },
+    "NFR_003_MENU_STUDENT_FEEDBACK": {
+      "qaseCaseId": 5104,
+      "suiteId": 310,
+      "parentId": "NFR_003",
+      "parentQaseCaseId": 4982
+    },
+    "NFR_003_MENU_STUDENT_COVERAGE": {
+      "qaseCaseId": 5105,
+      "suiteId": 310,
+      "parentId": "NFR_003",
+      "parentQaseCaseId": 4982
+    },
+    "NFR_004_DRAFT": {
+      "qaseCaseId": 5106,
+      "suiteId": 310,
+      "parentId": "NFR_004",
+      "parentQaseCaseId": 4983
+    },
+    "NFR_004_CANCEL": {
+      "qaseCaseId": 5107,
+      "suiteId": 310,
+      "parentId": "NFR_004",
+      "parentQaseCaseId": 4983
+    },
+    "NFR_005_EDIT": {
+      "qaseCaseId": 5108,
+      "suiteId": 310,
+      "parentId": "NFR_005",
+      "parentQaseCaseId": 4984
+    },
+    "NFR_005_DELETE": {
+      "qaseCaseId": 5109,
+      "suiteId": 310,
+      "parentId": "NFR_005",
+      "parentQaseCaseId": 4984
+    },
+    "NFR_005_LOCK": {
+      "qaseCaseId": 5110,
+      "suiteId": 310,
+      "parentId": "NFR_005",
+      "parentQaseCaseId": 4984
+    },
+    "NFR_006": {
+      "qaseCaseId": 4985,
+      "suiteId": 310
+    },
+    "NFR_007_ACCOUNTS_ACTIVE": {
+      "qaseCaseId": 5111,
+      "suiteId": 310,
+      "parentId": "NFR_007",
+      "parentQaseCaseId": 4986
+    },
+    "NFR_007_ACCOUNTS_LOCKED": {
+      "qaseCaseId": 5112,
+      "suiteId": 310,
+      "parentId": "NFR_007",
+      "parentQaseCaseId": 4986
+    },
+    "NFR_007_ASSIGNMENTS_DRAFT": {
+      "qaseCaseId": 5113,
+      "suiteId": 310,
+      "parentId": "NFR_007",
+      "parentQaseCaseId": 4986
+    },
+    "NFR_007_ASSIGNMENTS_PUBLISHED": {
+      "qaseCaseId": 5114,
+      "suiteId": 310,
+      "parentId": "NFR_007",
+      "parentQaseCaseId": 4986
+    },
+    "NFR_007_ASSIGNMENTS_CLOSED": {
+      "qaseCaseId": 5115,
+      "suiteId": 310,
+      "parentId": "NFR_007",
+      "parentQaseCaseId": 4986
+    },
+    "NFR_008_CHROME_1920_LOGIN": {
+      "qaseCaseId": 5116,
+      "suiteId": 310,
+      "parentId": "NFR_008",
+      "parentQaseCaseId": 4987
+    },
+    "NFR_008_CHROME_1920_CLASS_STEP1": {
+      "qaseCaseId": 5117,
+      "suiteId": 310,
+      "parentId": "NFR_008",
+      "parentQaseCaseId": 4987
+    },
+    "NFR_008_CHROME_1920_CLASS_STEP2": {
+      "qaseCaseId": 5118,
+      "suiteId": 310,
+      "parentId": "NFR_008",
+      "parentQaseCaseId": 4987
+    },
+    "NFR_008_CHROME_1920_CLASS": {
+      "qaseCaseId": 5119,
+      "suiteId": 310,
+      "parentId": "NFR_008",
+      "parentQaseCaseId": 4987
+    },
+    "NFR_008_CHROME_1920_ASSIGNMENT": {
+      "qaseCaseId": 5120,
+      "suiteId": 310,
+      "parentId": "NFR_008",
+      "parentQaseCaseId": 4987
+    },
+    "NFR_008_CHROME_1920_GRADING": {
+      "qaseCaseId": 5121,
+      "suiteId": 310,
+      "parentId": "NFR_008",
+      "parentQaseCaseId": 4987
+    },
+    "NFR_008_CHROME_1366_LOGIN": {
+      "qaseCaseId": 5122,
+      "suiteId": 310,
+      "parentId": "NFR_008",
+      "parentQaseCaseId": 4987
+    },
+    "NFR_008_CHROME_1366_CLASS_STEP1": {
+      "qaseCaseId": 5123,
+      "suiteId": 310,
+      "parentId": "NFR_008",
+      "parentQaseCaseId": 4987
+    },
+    "NFR_008_CHROME_1366_CLASS_STEP2": {
+      "qaseCaseId": 5124,
+      "suiteId": 310,
+      "parentId": "NFR_008",
+      "parentQaseCaseId": 4987
+    },
+    "NFR_008_CHROME_1366_CLASS": {
+      "qaseCaseId": 5125,
+      "suiteId": 310,
+      "parentId": "NFR_008",
+      "parentQaseCaseId": 4987
+    },
+    "NFR_008_CHROME_1366_ASSIGNMENT": {
+      "qaseCaseId": 5126,
+      "suiteId": 310,
+      "parentId": "NFR_008",
+      "parentQaseCaseId": 4987
+    },
+    "NFR_008_CHROME_1366_GRADING": {
+      "qaseCaseId": 5127,
+      "suiteId": 310,
+      "parentId": "NFR_008",
+      "parentQaseCaseId": 4987
+    },
+    "NFR_008_EDGE_1920_LOGIN": {
+      "qaseCaseId": 5128,
+      "suiteId": 310,
+      "parentId": "NFR_008",
+      "parentQaseCaseId": 4987
+    },
+    "NFR_008_EDGE_1920_CLASS_STEP1": {
+      "qaseCaseId": 5129,
+      "suiteId": 310,
+      "parentId": "NFR_008",
+      "parentQaseCaseId": 4987
+    },
+    "NFR_008_EDGE_1920_CLASS_STEP2": {
+      "qaseCaseId": 5130,
+      "suiteId": 310,
+      "parentId": "NFR_008",
+      "parentQaseCaseId": 4987
+    },
+    "NFR_008_EDGE_1920_CLASS": {
+      "qaseCaseId": 5131,
+      "suiteId": 310,
+      "parentId": "NFR_008",
+      "parentQaseCaseId": 4987
+    },
+    "NFR_008_EDGE_1920_ASSIGNMENT": {
+      "qaseCaseId": 5132,
+      "suiteId": 310,
+      "parentId": "NFR_008",
+      "parentQaseCaseId": 4987
+    },
+    "NFR_008_EDGE_1920_GRADING": {
+      "qaseCaseId": 5133,
+      "suiteId": 310,
+      "parentId": "NFR_008",
+      "parentQaseCaseId": 4987
+    },
+    "NFR_008_EDGE_1366_LOGIN": {
+      "qaseCaseId": 5134,
+      "suiteId": 310,
+      "parentId": "NFR_008",
+      "parentQaseCaseId": 4987
+    },
+    "NFR_008_EDGE_1366_CLASS_STEP1": {
+      "qaseCaseId": 5135,
+      "suiteId": 310,
+      "parentId": "NFR_008",
+      "parentQaseCaseId": 4987
+    },
+    "NFR_008_EDGE_1366_CLASS_STEP2": {
+      "qaseCaseId": 5136,
+      "suiteId": 310,
+      "parentId": "NFR_008",
+      "parentQaseCaseId": 4987
+    },
+    "NFR_008_EDGE_1366_CLASS": {
+      "qaseCaseId": 5137,
+      "suiteId": 310,
+      "parentId": "NFR_008",
+      "parentQaseCaseId": 4987
+    },
+    "NFR_008_EDGE_1366_ASSIGNMENT": {
+      "qaseCaseId": 5138,
+      "suiteId": 310,
+      "parentId": "NFR_008",
+      "parentQaseCaseId": 4987
+    },
+    "NFR_008_EDGE_1366_GRADING": {
+      "qaseCaseId": 5139,
+      "suiteId": 310,
+      "parentId": "NFR_008",
+      "parentQaseCaseId": 4987
+    },
+    "NFR_009_ACCOUNTS": {
+      "qaseCaseId": 5140,
+      "suiteId": 310,
+      "parentId": "NFR_009",
+      "parentQaseCaseId": 4988
+    },
+    "NFR_009_CLASSES": {
+      "qaseCaseId": 5141,
+      "suiteId": 310,
+      "parentId": "NFR_009",
+      "parentQaseCaseId": 4988
+    },
+    "NFR_009_ASSIGNMENTS": {
+      "qaseCaseId": 5142,
+      "suiteId": 310,
+      "parentId": "NFR_009",
+      "parentQaseCaseId": 4988
+    },
+    "LOGIN_026_STUDENT": {
+      "qaseCaseId": 5145,
+      "suiteId": 275
+    },
+    "LOGIN_028_LOCKED_TEACHER": {
+      "qaseCaseId": 5146,
+      "suiteId": 275
+    },
+    "LOGIN_028_LOCKED_ADMIN": {
+      "qaseCaseId": 5147,
+      "suiteId": 275
+    },
+    "LOGOUT_006_TEACHER": {
+      "qaseCaseId": 5148,
+      "suiteId": 276
+    },
+    "LOGOUT_006_STUDENT": {
+      "qaseCaseId": 5149,
+      "suiteId": 276
+    },
+    "LOGOUT_007_ADMIN": {
+      "qaseCaseId": 5150,
+      "suiteId": 276
+    },
+    "PROF_013_MIN_BELOW": {
+      "qaseCaseId": 5153,
+      "suiteId": 277
+    },
+    "PROF_013_MIN_AT": {
+      "qaseCaseId": 5154,
+      "suiteId": 277
+    },
+    "PROF_013_MIN_ABOVE": {
+      "qaseCaseId": 5155,
+      "suiteId": 277
+    },
+    "PROF_014_NO_UPPERCASE": {
+      "qaseCaseId": 5156,
+      "suiteId": 277
+    },
+    "PROF_014_NO_DIGIT": {
+      "qaseCaseId": 5157,
+      "suiteId": 277
+    },
+    "PROF_015_TEACHER": {
+      "qaseCaseId": 5158,
+      "suiteId": 277
+    },
+    "PROF_015_STUDENT": {
+      "qaseCaseId": 5159,
+      "suiteId": 277
+    },
+    "USER_014_TEACHER": {
+      "qaseCaseId": 5160,
+      "suiteId": 278
+    },
+    "USER_014_ADMIN": {
+      "qaseCaseId": 5161,
+      "suiteId": 278
+    },
+    "USER_015_CANCEL_LOCK": {
+      "qaseCaseId": 5162,
+      "suiteId": 278
+    },
+    "USER_015_CANCEL_UNLOCK": {
+      "qaseCaseId": 5163,
+      "suiteId": 278
+    },
+    "RBAC_007_TEACHER_ADMIN": {
+      "qaseCaseId": 5166,
+      "suiteId": 279
+    },
+    "RBAC_007_ADMIN_STUDENT": {
+      "qaseCaseId": 5168,
+      "suiteId": 279
+    },
+    "RBAC_008_TEACHER": {
+      "qaseCaseId": 5169,
+      "suiteId": 279
+    },
+    "RBAC_008_STUDENT": {
+      "qaseCaseId": 5170,
+      "suiteId": 279
+    },
+    "TCHR_005": {
+      "qaseCaseId": 5171,
+      "suiteId": 280
+    },
+    "TCHR_006": {
+      "qaseCaseId": 5172,
+      "suiteId": 280
+    },
+    "STDT_005_NAME": {
+      "qaseCaseId": 5173,
+      "suiteId": 281
+    },
+    "STDT_005_EMAIL": {
+      "qaseCaseId": 5174,
+      "suiteId": 281
+    },
+    "STDT_005_INVALID_EMAIL": {
+      "qaseCaseId": 5175,
+      "suiteId": 281
+    },
+    "CLV_004_EMPTY_TEACHER": {
+      "qaseCaseId": 5176,
+      "suiteId": 284
+    },
+    "CLV_005_STUDENT": {
+      "qaseCaseId": 5177,
+      "suiteId": 284
+    },
+    "CLV_005_TEACHER": {
+      "qaseCaseId": 5178,
+      "suiteId": 284
+    },
+    "ASG_023_SPEAKING": {
+      "qaseCaseId": 5179,
+      "suiteId": 286
+    },
+    "ASG_024_TITLE_BELOW": {
+      "qaseCaseId": 5180,
+      "suiteId": 286
+    },
+    "ASG_024_TITLE_AT": {
+      "qaseCaseId": 5181,
+      "suiteId": 286
+    },
+    "ASG_024_TITLE_ABOVE": {
+      "qaseCaseId": 5182,
+      "suiteId": 286
+    },
+    "ASG_025_CANCEL_PUBLISH": {
+      "qaseCaseId": 5183,
+      "suiteId": 287
+    },
+    "ASG_026_BLOCK_EXISTING_ATTEMPT": {
+      "qaseCaseId": 5184,
+      "suiteId": 288
+    },
+    "GRD_017_SPEAKING": {
+      "qaseCaseId": 5185,
+      "suiteId": 298
+    },
+    "GRD_018_LISTENING_ZERO": {
+      "qaseCaseId": 5186,
+      "suiteId": 302
+    },
+    "GRD_018_LISTENING_HALF": {
+      "qaseCaseId": 5187,
+      "suiteId": 302
+    },
+    "GRD_018_LISTENING_FULL": {
+      "qaseCaseId": 5188,
+      "suiteId": 302
+    },
+    "NFR_003_MENU_ADMIN_SETTINGS": {
+      "qaseCaseId": 5189,
+      "suiteId": 310
+    },
+    "NFR_003_MENU_STUDENT_ANALYTICS": {
+      "qaseCaseId": 5190,
+      "suiteId": 310
+    },
+    "WRT_FILE_SIZE_BELOW": {
+      "qaseCaseId": 5191,
+      "suiteId": 290
+    },
+    "WRT_FILE_SIZE_AT": {
+      "qaseCaseId": 5192,
+      "suiteId": 290
+    },
+    "WRT_FILE_SIZE_ABOVE": {
+      "qaseCaseId": 5193,
+      "suiteId": 290
+    },
+    "WRT_PDF_WORDS_0": {
+      "qaseCaseId": 5194,
+      "suiteId": 290
+    },
+    "WRT_PDF_WORDS_19": {
+      "qaseCaseId": 5195,
+      "suiteId": 290
+    },
+    "WRT_PDF_WORDS_20": {
+      "qaseCaseId": 5196,
+      "suiteId": 290
+    },
+    "WRT_PDF_WORDS_21": {
+      "qaseCaseId": 5197,
+      "suiteId": 290
+    },
+    "WRT_DOCX_WORDS_20": {
+      "qaseCaseId": 5200,
+      "suiteId": 290
+    },
+    "WRT_DOCX_WORDS_21": {
+      "qaseCaseId": 5201,
+      "suiteId": 290
+    },
+    "WRT_FILE_FORMAT_TXT": {
+      "qaseCaseId": 5202,
+      "suiteId": 290
+    },
+    "WRT_FILE_FORMAT_DOC": {
+      "qaseCaseId": 5203,
+      "suiteId": 290
+    },
+    "WRT_FILE_FORMAT_PDF": {
+      "qaseCaseId": 5204,
+      "suiteId": 290
+    },
+    "WRT_FILE_FORMAT_DOCX": {
+      "qaseCaseId": 5205,
+      "suiteId": 290
+    },
+    "STDT_006_CODE_CREATE": {
+      "qaseCaseId": 5206,
+      "suiteId": 281
+    },
+    "STDT_007_CODE_EDIT": {
+      "qaseCaseId": 5207,
+      "suiteId": 281
+    },
+    "STDT_008_CODE_GENERATED": {
+      "qaseCaseId": 5208,
+      "suiteId": 281
+    },
+    "CLS_013_CODE_SUGGESTION": {
+      "qaseCaseId": 5209,
+      "suiteId": 282
+    },
+    "CLS_014_CODE_CUSTOM": {
+      "qaseCaseId": 5210,
+      "suiteId": 282
+    },
+    "ASG_026_DELETE_WARNING": {
+      "qaseCaseId": 5211,
+      "suiteId": 285
+    },
+    "ASG_027_DELETE_HISTORY": {
+      "qaseCaseId": 5212,
+      "suiteId": 285
+    },
+    "ASG_028_CAP_BELOW_USED": {
+      "qaseCaseId": 5213,
+      "suiteId": 287
+    },
+    "ASG_029_CAP_EQUAL_USED": {
+      "qaseCaseId": 5214,
+      "suiteId": 287
+    },
+    "ASG_030_CAP_ABOVE_USED": {
+      "qaseCaseId": 5215,
+      "suiteId": 287
+    },
+    "UC020_NEW_COMPLETION_STATES": {
+      "qaseCaseId": 5361,
+      "suiteId": 294,
+      "sourceFile": "cases/05-attempts-submissions/uc020/review-additions.cases.js"
+    },
+    "UC020_NEW_UNANSWERED_WARNING": {
+      "qaseCaseId": 5362,
+      "suiteId": 294,
+      "sourceFile": "cases/05-attempts-submissions/uc020/review-additions.cases.js"
+    },
+    "UC020_NEW_FLAGGED_STATE": {
+      "qaseCaseId": 5363,
+      "suiteId": 294,
+      "sourceFile": "cases/05-attempts-submissions/uc020/review-additions.cases.js"
+    },
+    "UC020_NEW_JUMP_TO_QUESTION": {
+      "qaseCaseId": 5364,
+      "suiteId": 294,
+      "sourceFile": "cases/05-attempts-submissions/uc020/review-additions.cases.js"
+    },
+    "UC020_NEW_EDIT_AND_RETURN": {
+      "qaseCaseId": 5365,
+      "suiteId": 294,
+      "sourceFile": "cases/05-attempts-submissions/uc020/review-additions.cases.js"
+    },
+    "UC023_NEW_NOT_STARTED": {
+      "qaseCaseId": 5380,
+      "suiteId": 297,
+      "sourceFile": "cases/05-attempts-submissions/uc023/status-additions.cases.js"
+    },
+    "UC023_NEW_IN_PROGRESS": {
+      "qaseCaseId": 5381,
+      "suiteId": 297,
+      "sourceFile": "cases/05-attempts-submissions/uc023/status-additions.cases.js"
+    },
+    "UC023_NEW_SUBMITTED_PENDING": {
+      "qaseCaseId": 5382,
+      "suiteId": 297,
+      "sourceFile": "cases/05-attempts-submissions/uc023/status-additions.cases.js"
+    },
+    "UC023_NEW_GRADED_SUMMARY": {
+      "qaseCaseId": 5383,
+      "suiteId": 297,
+      "sourceFile": "cases/05-attempts-submissions/uc023/status-additions.cases.js"
+    },
+    "UC023_NEW_GRADED_ZERO": {
+      "qaseCaseId": 5384,
+      "suiteId": 297,
+      "sourceFile": "cases/05-attempts-submissions/uc023/status-additions.cases.js"
+    },
+    "UC023_NEW_CORRECTION_LINK": {
+      "qaseCaseId": 5385,
+      "suiteId": 297,
+      "sourceFile": "cases/05-attempts-submissions/uc023/status-additions.cases.js"
+    },
+    "UC034_NEW_COMPLETION_RATE": {
+      "qaseCaseId": 5453,
+      "suiteId": 308,
+      "sourceFile": "cases/07-results-reports/uc034/progress-additions.cases.js"
+    },
+    "UC034_NEW_NOT_STARTED_GROUP": {
+      "qaseCaseId": 5454,
+      "suiteId": 308,
+      "sourceFile": "cases/07-results-reports/uc034/progress-additions.cases.js"
+    },
+    "UC034_NEW_EMPTY_CLASS_DATA": {
+      "qaseCaseId": 5458,
+      "suiteId": 308,
+      "sourceFile": "cases/07-results-reports/uc034/progress-additions.cases.js"
+    },
+    "UC034_NEW_ZERO_STUDENTS": {
+      "qaseCaseId": 5474,
+      "suiteId": 308,
+      "sourceFile": "cases/07-results-reports/uc034/progress-additions.cases.js"
+    },
+    "UC034_NEW_FOREIGN_CLASS_REPORT": {
+      "qaseCaseId": 5459,
+      "suiteId": 308,
+      "sourceFile": "cases/07-results-reports/uc034/progress-additions.cases.js"
+    },
+    "UC034_AUTO_ZERO_VS_PENDING": {
+      "qaseCaseId": 5475,
+      "suiteId": 308,
+      "sourceFile": "cases/07-results-reports/uc034/progress-additions.cases.js"
+    },
+    "UC014_AUTO_CANCEL_STILL_SUBMIT": {
+      "qaseCaseId": 5476,
+      "suiteId": 288,
+      "sourceFile": "cases/04-assignments/uc014/low-coverage.cases.js"
+    },
+    "UC014_AUTO_CLOSED_RELOAD": {
+      "qaseCaseId": 5477,
+      "suiteId": 288,
+      "sourceFile": "cases/04-assignments/uc014/low-coverage.cases.js"
+    },
+    "UC015_AUTO_EXACT_DEADLINE": {
+      "qaseCaseId": 5478,
+      "suiteId": 289,
+      "sourceFile": "cases/05-attempts-submissions/uc015/low-coverage.cases.js"
+    },
+    "UC015_AUTO_REFRESH_NO_ATTEMPT": {
+      "qaseCaseId": 5479,
+      "suiteId": 289,
+      "sourceFile": "cases/05-attempts-submissions/uc015/low-coverage.cases.js"
+    },
+    "UC015_AUTO_FOREIGN_OVERVIEW": {
+      "qaseCaseId": 5480,
+      "suiteId": 289,
+      "sourceFile": "cases/05-attempts-submissions/uc015/low-coverage.cases.js"
+    },
+    "UC017_AUTO_PERMISSION_RECOVERY": {
+      "qaseCaseId": 5481,
+      "suiteId": 291,
+      "sourceFile": "cases/05-attempts-submissions/uc017/low-coverage.cases.js"
+    },
+    "UC017_AUTO_SAVED_PLAYBACK_RELOAD": {
+      "qaseCaseId": 5482,
+      "suiteId": 291,
+      "sourceFile": "cases/05-attempts-submissions/uc017/low-coverage.cases.js"
+    },
+    "UC018_AUTO_DISTINCT_ANSWERS": {
+      "qaseCaseId": 5483,
+      "suiteId": 292,
+      "sourceFile": "cases/05-attempts-submissions/uc018/low-coverage.cases.js"
+    },
+    "UC018_AUTO_EDIT_BEFORE_SUBMIT": {
+      "qaseCaseId": 5484,
+      "suiteId": 292,
+      "sourceFile": "cases/05-attempts-submissions/uc018/low-coverage.cases.js"
+    },
+    "UC018_AUTO_NAVIGATION_RETAINS": {
+      "qaseCaseId": 5485,
+      "suiteId": 292,
+      "sourceFile": "cases/05-attempts-submissions/uc018/low-coverage.cases.js"
+    },
+    "UC019_AUTO_DISTINCT_GAPS": {
+      "qaseCaseId": 5486,
+      "suiteId": 293,
+      "sourceFile": "cases/05-attempts-submissions/uc019/low-coverage.cases.js"
+    },
+    "UC026_AUTO_FULL_TRANSCRIPT": {
+      "qaseCaseId": 5487,
+      "suiteId": 300,
+      "sourceFile": "cases/06-grading-scores/uc026/low-coverage.cases.js"
+    },
+    "UC026_AUTO_SUGGESTION_NOT_OFFICIAL": {
+      "qaseCaseId": 5488,
+      "suiteId": 300,
+      "sourceFile": "cases/06-grading-scores/uc026/low-coverage.cases.js"
+    },
+    "UC026_AUTO_TEACHER_OVERRIDES_AI": {
+      "qaseCaseId": 5489,
+      "suiteId": 300,
+      "sourceFile": "cases/06-grading-scores/uc026/low-coverage.cases.js"
+    },
+    "UC027_AUTO_UNEQUAL_QUESTION_WEIGHTS": {
+      "qaseCaseId": 5490,
+      "suiteId": 301,
+      "sourceFile": "cases/06-grading-scores/uc027/low-coverage.cases.js"
+    },
+    "UC029_AUTO_ZERO_VS_PENDING": {
+      "qaseCaseId": 5491,
+      "suiteId": 303,
+      "sourceFile": "cases/06-grading-scores/uc029/low-coverage.cases.js"
+    },
+    "UC029_AUTO_DISTINCT_SKILL_SCORES": {
+      "qaseCaseId": 5492,
+      "suiteId": 303,
+      "sourceFile": "cases/06-grading-scores/uc029/low-coverage.cases.js"
+    },
+    "UC030_AUTO_ADJUST_TO_ZERO": {
+      "qaseCaseId": 5493,
+      "suiteId": 304,
+      "sourceFile": "cases/06-grading-scores/uc030/low-coverage.cases.js"
+    },
+    "UC030_AUTO_MULTIPLE_AUDIT_ENTRIES": {
+      "qaseCaseId": 5494,
+      "suiteId": 304,
+      "sourceFile": "cases/06-grading-scores/uc030/low-coverage.cases.js"
+    },
+    "UC031_AUTO_OFFICIAL_ZERO": {
+      "qaseCaseId": 5495,
+      "suiteId": 305,
+      "sourceFile": "cases/07-results-reports/uc031/low-coverage.cases.js"
+    },
+    "UC031_AUTO_DISTINCT_SKILL_AVERAGES": {
+      "qaseCaseId": 5496,
+      "suiteId": 305,
+      "sourceFile": "cases/07-results-reports/uc031/low-coverage.cases.js"
+    },
+    "UC031_AUTO_FOREIGN_REPORT_DENIED": {
+      "qaseCaseId": 5497,
+      "suiteId": 305,
+      "sourceFile": "cases/07-results-reports/uc031/low-coverage.cases.js"
+    },
+    "UC032_AUTO_WRONG_ANSWER_COMPARISON": {
+      "qaseCaseId": 5498,
+      "suiteId": 306,
+      "sourceFile": "cases/07-results-reports/uc032/low-coverage.cases.js"
+    },
+    "UC032_AUTO_ATTEMPT_SPECIFIC_FEEDBACK": {
+      "qaseCaseId": 5499,
+      "suiteId": 306,
+      "sourceFile": "cases/07-results-reports/uc032/low-coverage.cases.js"
+    },
+    "UC032_AUTO_WRITING_UNICODE_FEEDBACK": {
+      "qaseCaseId": 5500,
+      "suiteId": 306,
+      "sourceFile": "cases/07-results-reports/uc032/low-coverage.cases.js"
+    },
+    "UC033_AUTO_STUDENT_ISOLATION": {
+      "qaseCaseId": 5501,
+      "suiteId": 307,
+      "sourceFile": "cases/07-results-reports/uc033/low-coverage.cases.js"
+    },
+    "UC033_AUTO_UNICODE_RELOAD": {
+      "qaseCaseId": 5502,
+      "suiteId": 307,
+      "sourceFile": "cases/07-results-reports/uc033/low-coverage.cases.js"
+    },
+    "UC033_AUTO_FOREIGN_TEACHER_WRITE": {
+      "qaseCaseId": 5503,
+      "suiteId": 307,
+      "sourceFile": "cases/07-results-reports/uc033/low-coverage.cases.js"
+    },
+    "UC010_EXT_FOREIGN_CLASS_STUDENT_DENIED": {
+      "qaseCaseId": 5517,
+      "suiteId": 284
+    },
+    "UC010_EXT_SEARCH_FILTER_CLASS": {
+      "qaseCaseId": 5518,
+      "suiteId": 284
+    },
+    "UC013_EXT_EDIT_PUBLISHED_METADATA": {
+      "qaseCaseId": 5519,
+      "suiteId": 287
+    },
+    "UC013_EXT_FOREIGN_TEACHER_PUBLISH_DENIED": {
+      "qaseCaseId": 5520,
+      "suiteId": 287
+    },
+    "UC014_EXT_CLOSED_PRESERVES_SUBMITTED": {
+      "qaseCaseId": 5521,
+      "suiteId": 288
+    },
+    "UC014_EXT_FOREIGN_TEACHER_CLOSE_DENIED": {
+      "qaseCaseId": 5522,
+      "suiteId": 288
+    },
+    "UC014_EXT_STUDENT_START_AFTER_CLOSE_API": {
+      "qaseCaseId": 5523,
+      "suiteId": 288
+    },
+    "UC015_EXT_DRAFT_HIDDEN_FROM_STUDENT": {
+      "qaseCaseId": 5524,
+      "suiteId": 289
+    },
+    "UC015_EXT_SKILL_AND_SEARCH_FILTER": {
+      "qaseCaseId": 5525,
+      "suiteId": 289
+    },
+    "UC015_EXT_REMAINING_ATTEMPTS_DISPLAY": {
+      "qaseCaseId": 5526,
+      "suiteId": 289
+    },
+    "UC017_EXT_SUBMIT_DISABLED_WITHOUT_AUDIO": {
+      "qaseCaseId": 5527,
+      "suiteId": 291
+    },
+    "UC017_EXT_AUDIO_MIME_BOUNDARY": {
+      "qaseCaseId": 5528,
+      "suiteId": 291
+    },
+    "UC017_EXT_SECOND_ATTEMPT_SPEAKING": {
+      "qaseCaseId": 5529,
+      "suiteId": 291
+    },
+    "UC018_EXT_MCQ_OPTION_SELECTION": {
+      "qaseCaseId": 5530,
+      "suiteId": 292
+    },
+    "UC018_EXT_MIXED_QUESTION_TYPES": {
+      "qaseCaseId": 5531,
+      "suiteId": 292
+    },
+    "UC018_EXT_PREV_NEXT_BOUNDARY_NAV": {
+      "qaseCaseId": 5532,
+      "suiteId": 292
+    },
+    "UC018_EXT_SUBMITTED_READONLY_LOCK": {
+      "qaseCaseId": 5533,
+      "suiteId": 292
+    },
+    "UC019_EXT_MCQ_WITH_AUDIO_PLAYBACK": {
+      "qaseCaseId": 5534,
+      "suiteId": 293
+    },
+    "UC019_EXT_PAUSE_SEEK_KEEPS_ANSWERS": {
+      "qaseCaseId": 5535,
+      "suiteId": 293
+    },
+    "UC019_EXT_SUBMITTED_LISTENING_LOCK": {
+      "qaseCaseId": 5536,
+      "suiteId": 293
+    },
+    "UC020_EXT_CONFIRM_PARTIAL_SUBMIT": {
+      "qaseCaseId": 5537,
+      "suiteId": 294
+    },
+    "UC020_EXT_MULTIMODULE_STEPPER_STATUS": {
+      "qaseCaseId": 5538,
+      "suiteId": 294
+    },
+    "UC021_EXT_MULTIMODULE_PARTIAL_NO_FINALIZE": {
+      "qaseCaseId": 5539,
+      "suiteId": 295
+    },
+    "UC021_EXT_MULTIMODULE_COMPLETE_FINALIZE": {
+      "qaseCaseId": 5540,
+      "suiteId": 295
+    },
+    "UC021_EXT_FOREIGN_SUBMISSION_SUBMIT_DENIED": {
+      "qaseCaseId": 5541,
+      "suiteId": 295
+    },
+    "UC022_EXT_PRESERVE_PREVIOUS_ATTEMPT_DATA": {
+      "qaseCaseId": 5542,
+      "suiteId": 296
+    },
+    "UC022_EXT_SINGLE_ACTIVE_IN_PROGRESS": {
+      "qaseCaseId": 5543,
+      "suiteId": 296
+    },
+    "UC022_EXT_RETRY_MULTIMODULE_FRESH_STATE": {
+      "qaseCaseId": 5544,
+      "suiteId": 296
+    },
+    "UC023_EXT_MULTIMODULE_MIXED_GRADING_STATUS": {
+      "qaseCaseId": 5545,
+      "suiteId": 297
+    },
+    "UC025_EXT_CRITERIA_SUGGESTION_NON_FINAL": {
+      "qaseCaseId": 5546,
+      "suiteId": 299
+    },
+    "UC025_EXT_TEACHER_OVERRIDE_AI_WRITING": {
+      "qaseCaseId": 5547,
+      "suiteId": 299
+    },
+    "UC025_EXT_MANUAL_GRADING_WITHOUT_AI": {
+      "qaseCaseId": 5548,
+      "suiteId": 299
+    },
+    "UC026_EXT_MANUAL_SPEAKING_WITHOUT_AI": {
+      "qaseCaseId": 5549,
+      "suiteId": 300
+    },
+    "UC026_EXT_FOREIGN_TEACHER_AI_GRADING_DENIED": {
+      "qaseCaseId": 5550,
+      "suiteId": 300
+    },
+    "UC026_EXT_SPEAKING_BOUNDARY_SCORE_VALIDATION": {
+      "qaseCaseId": 5551,
+      "suiteId": 300
+    },
+    "UC027_EXT_MCQ_AUTO_GRADE_ACCURACY": {
+      "qaseCaseId": 5552,
+      "suiteId": 301
+    },
+    "UC027_EXT_BLANK_SUBMISSION_ZERO_SCORE": {
+      "qaseCaseId": 5553,
+      "suiteId": 301
+    },
+    "UC027_EXT_SCALE_NORMALIZATION_TO_10": {
+      "qaseCaseId": 5554,
+      "suiteId": 301
+    },
+    "UC027_EXT_MIXED_READING_WRITING_AUTO_PARTIAL": {
+      "qaseCaseId": 5555,
+      "suiteId": 301
+    },
+    "UC028_EXT_LISTENING_MCQ_AUTO_GRADE": {
+      "qaseCaseId": 5556,
+      "suiteId": 302
+    },
+    "UC028_EXT_LISTENING_UNEQUAL_WEIGHTS": {
+      "qaseCaseId": 5557,
+      "suiteId": 302
+    },
+    "UC029_EXT_STUDENT_CLASS_AND_SKILL_FILTER": {
+      "qaseCaseId": 5558,
+      "suiteId": 303
+    },
+    "UC029_EXT_RAW_AND_SCALED_10_COLUMNS": {
+      "qaseCaseId": 5559,
+      "suiteId": 303
+    },
+    "UC029_EXT_FOREIGN_CLASS_GRADEBOOK_DENIED": {
+      "qaseCaseId": 5560,
+      "suiteId": 303
+    },
+    "UC030_EXT_DECIMAL_SCORE_ADJUSTMENT": {
+      "qaseCaseId": 5561,
+      "suiteId": 304
+    },
+    "UC030_EXT_STUDENT_SEES_UPDATED_SCORE": {
+      "qaseCaseId": 5562,
+      "suiteId": 304
+    },
+    "UC030_EXT_FOREIGN_TEACHER_ADJUST_DENIED": {
+      "qaseCaseId": 5563,
+      "suiteId": 304
+    },
+    "UC031_EXT_PENDING_EXCLUDED_FROM_AVERAGE": {
+      "qaseCaseId": 5564,
+      "suiteId": 305
+    },
+    "UC031_EXT_UPDATED_GRADE_REFLECTS_IN_KPI": {
+      "qaseCaseId": 5565,
+      "suiteId": 305
+    },
+    "UC031_EXT_MULTI_ATTEMPT_RESULT_CONSISTENCY": {
+      "qaseCaseId": 5566,
+      "suiteId": 305
+    },
+    "UC032_EXT_DOCUMENT_SUBMISSION_VIEW_DOWNLOAD": {
+      "qaseCaseId": 5567,
+      "suiteId": 306
+    },
+    "UC032_EXT_FOREIGN_STUDENT_SUBMISSION_DENIED": {
+      "qaseCaseId": 5568,
+      "suiteId": 306
+    },
+    "UC032_EXT_SPEAKING_FEEDBACK_AND_AUDIO": {
+      "qaseCaseId": 5569,
+      "suiteId": 306
+    },
+    "UC033_EXT_EMPTY_EVALUATION_REJECTED": {
+      "qaseCaseId": 5570,
+      "suiteId": 307
+    },
+    "UC033_EXT_DELETE_OWN_EVALUATION": {
+      "qaseCaseId": 5571,
+      "suiteId": 307
+    },
+    "UC033_EXT_MULTIPLE_CHRONOLOGICAL_HISTORY": {
+      "qaseCaseId": 5572,
+      "suiteId": 307
+    },
+    "UC034_EXT_SEARCH_AND_STATUS_FILTER": {
+      "qaseCaseId": 5573,
+      "suiteId": 308
+    },
+    "NFR_002_LOGIN_FAIL": {
+      "qaseCaseId": 5583,
+      "suiteId": 310
+    },
+    "NFR_002_CREATE_FAIL": {
+      "qaseCaseId": 5581,
+      "suiteId": 310
+    },
+    "NFR_002_SUBMIT_FAIL": {
+      "qaseCaseId": 5584,
+      "suiteId": 310
+    },
+    "NFR_002_GRADING_FAIL": {
+      "qaseCaseId": 5582,
+      "suiteId": 310
+    },
+    "NFR_003_BACK_STUDENT_OVERVIEW": {
+      "qaseCaseId": 5588,
+      "suiteId": 310
+    },
+    "NFR_003_BACK_WRITING": {
+      "qaseCaseId": 5589,
+      "suiteId": 310
+    },
+    "NFR_003_BACK_SPEAKING": {
+      "qaseCaseId": 5587,
+      "suiteId": 310
+    },
+    "NFR_003_BACK_READING": {
+      "qaseCaseId": 5586,
+      "suiteId": 310
+    },
+    "NFR_003_BACK_LISTENING": {
+      "qaseCaseId": 5585,
+      "suiteId": 310
+    },
+    "NFR_008_CHROME_1920_WRITING": {
+      "qaseCaseId": 5601,
+      "suiteId": 310
+    },
+    "NFR_008_CHROME_1920_SPEAKING": {
+      "qaseCaseId": 5600,
+      "suiteId": 310
+    },
+    "NFR_008_CHROME_1920_READING": {
+      "qaseCaseId": 5598,
+      "suiteId": 310
+    },
+    "NFR_008_CHROME_1920_LISTENING": {
+      "qaseCaseId": 5597,
+      "suiteId": 310
+    },
+    "NFR_008_CHROME_1920_RESULT": {
+      "qaseCaseId": 5599,
+      "suiteId": 310
+    },
+    "NFR_008_CHROME_1920_ACCOUNTS_TABLE": {
+      "qaseCaseId": 5596,
+      "suiteId": 310
+    },
+    "NFR_008_CHROME_1366_WRITING": {
+      "qaseCaseId": 5595,
+      "suiteId": 310
+    },
+    "NFR_008_CHROME_1366_SPEAKING": {
+      "qaseCaseId": 5594,
+      "suiteId": 310
+    },
+    "NFR_008_CHROME_1366_READING": {
+      "qaseCaseId": 5592,
+      "suiteId": 310
+    },
+    "NFR_008_CHROME_1366_LISTENING": {
+      "qaseCaseId": 5591,
+      "suiteId": 310
+    },
+    "NFR_008_CHROME_1366_RESULT": {
+      "qaseCaseId": 5593,
+      "suiteId": 310
+    },
+    "NFR_008_CHROME_1366_ACCOUNTS_TABLE": {
+      "qaseCaseId": 5590,
+      "suiteId": 310
+    },
+    "NFR_008_EDGE_1920_WRITING": {
+      "qaseCaseId": 5613,
+      "suiteId": 310
+    },
+    "NFR_008_EDGE_1920_SPEAKING": {
+      "qaseCaseId": 5612,
+      "suiteId": 310
+    },
+    "NFR_008_EDGE_1920_READING": {
+      "qaseCaseId": 5610,
+      "suiteId": 310
+    },
+    "NFR_008_EDGE_1920_LISTENING": {
+      "qaseCaseId": 5609,
+      "suiteId": 310
+    },
+    "NFR_008_EDGE_1920_RESULT": {
+      "qaseCaseId": 5611,
+      "suiteId": 310
+    },
+    "NFR_008_EDGE_1920_ACCOUNTS_TABLE": {
+      "qaseCaseId": 5608,
+      "suiteId": 310
+    },
+    "NFR_008_EDGE_1366_WRITING": {
+      "qaseCaseId": 5607,
+      "suiteId": 310
+    },
+    "NFR_008_EDGE_1366_SPEAKING": {
+      "qaseCaseId": 5606,
+      "suiteId": 310
+    },
+    "NFR_008_EDGE_1366_READING": {
+      "qaseCaseId": 5604,
+      "suiteId": 310
+    },
+    "NFR_008_EDGE_1366_LISTENING": {
+      "qaseCaseId": 5603,
+      "suiteId": 310
+    },
+    "NFR_008_EDGE_1366_RESULT": {
+      "qaseCaseId": 5605,
+      "suiteId": 310
+    },
+    "NFR_008_EDGE_1366_ACCOUNTS_TABLE": {
+      "qaseCaseId": 5602,
+      "suiteId": 310
+    },
+    "NFR_009_STUDENT_CLASSES": {
+      "qaseCaseId": 5615,
+      "suiteId": 310
+    },
+    "NFR_009_STUDENT_ASSIGNMENTS": {
+      "qaseCaseId": 5614,
+      "suiteId": 310
+    },
+    "LOGOUT_008_STUDENT_MULTI_TAB_GUARD": {
+      "qaseCaseId": 5616,
+      "suiteId": 276
+    },
+    "LOGOUT_009_RELOGIN_DIFFERENT_ROLE": {
+      "qaseCaseId": 5617,
+      "suiteId": 276
+    },
+    "TCHR_010_SEARCH_NO_RESULT_AND_RESET": {
+      "qaseCaseId": 5618,
+      "suiteId": 280
+    },
+    "MEM_009_DUPLICATE_ADD_GUARD": {
+      "qaseCaseId": 5619,
+      "suiteId": 283
+    },
+    "MEM_010_STUDENT_CANNOT_MUTATE_MEMBERS": {
+      "qaseCaseId": 5620,
+      "suiteId": 283
+    },
+    "UC010_EXT_STUDENT_CLASS_SEARCH_AND_RESET": {
+      "qaseCaseId": 5621,
+      "suiteId": 284
+    },
+    "UC010_EXT_TEACHER_CLASS_VIEW_CONSISTENT": {
+      "qaseCaseId": 5622,
+      "suiteId": 284
+    },
+    "UC013_EXT_PUBLISH_EMPTY_DRAFT_REJECTED": {
+      "qaseCaseId": 5623,
+      "suiteId": 287
+    },
+    "UC013_EXT_PUBLISHED_VISIBLE_TO_STUDENT": {
+      "qaseCaseId": 5624,
+      "suiteId": 287
+    },
+    "UC014_EXT_CLOSED_ASSIGNMENT_BLOCKS_SUBMIT_API": {
+      "qaseCaseId": 5625,
+      "suiteId": 288
+    },
+    "UC015_EXT_FOREIGN_STUDENT_VIEW_DENIED": {
+      "qaseCaseId": 5626,
+      "suiteId": 289
+    },
+    "UC017_EXT_SPEAKING_PROMPT_AND_CONTROLS_VISIBLE": {
+      "qaseCaseId": 5627,
+      "suiteId": 291
+    },
+    "UC017_EXT_SPEAKING_RELOAD_KEEPS_IN_PROGRESS": {
+      "qaseCaseId": 5628,
+      "suiteId": 291
+    },
+    "UC018_EXT_PASSAGE_AND_QUESTION_VISIBLE": {
+      "qaseCaseId": 5629,
+      "suiteId": 292
+    },
+    "UC018_EXT_DRAFT_SHORT_ANSWER_RELOAD_PERSISTS": {
+      "qaseCaseId": 5630,
+      "suiteId": 292
+    },
+    "UC019_EXT_AUDIO_SOURCE_LOADED": {
+      "qaseCaseId": 5631,
+      "suiteId": 293
+    },
+    "UC019_EXT_LISTENING_ANSWER_PERSISTS_RELOAD": {
+      "qaseCaseId": 5632,
+      "suiteId": 293
+    },
+    "UC020_EXT_REVIEW_SCREEN_SHOWS_ANSWERED_STATE": {
+      "qaseCaseId": 5633,
+      "suiteId": 294
+    },
+    "UC020_EXT_RETURN_FROM_OVERVIEW_TO_WORKSPACE": {
+      "qaseCaseId": 5634,
+      "suiteId": 294
+    },
+    "UC021_EXT_DRAFT_NOT_MARKED_SUBMITTED_BEFORE_CONFIRM": {
+      "qaseCaseId": 5635,
+      "suiteId": 295
+    },
+    "UC022_EXT_MAX_ATTEMPT_LIMIT_BLOCKED": {
+      "qaseCaseId": 5636,
+      "suiteId": 296
+    },
+    "UC022_EXT_SECOND_ATTEMPT_INCREMENTS_COUNT": {
+      "qaseCaseId": 5637,
+      "suiteId": 296
+    },
+    "UC023_EXT_GRADED_STATUS_VISIBLE_ON_STUDENT_LIST": {
+      "qaseCaseId": 5638,
+      "suiteId": 297
+    },
+    "UC023_EXT_TEACHER_SUBMISSIONS_SHOWS_SUBMITTED_COUNT": {
+      "qaseCaseId": 5639,
+      "suiteId": 297
+    },
+    "UC024_EXT_NEGATIVE_SCORE_REJECTED": {
+      "qaseCaseId": 5640,
+      "suiteId": 298
+    },
+    "UC025_EXT_STUDENT_CANNOT_TRIGGER_WRITING_AI": {
+      "qaseCaseId": 5641,
+      "suiteId": 299
+    },
+    "UC026_EXT_STUDENT_CANNOT_TRIGGER_SPEAKING_AI": {
+      "qaseCaseId": 5642,
+      "suiteId": 300
+    },
+    "UC026_EXT_TEACHER_GRADES_SPEAKING_MANUALLY_BEFORE_AI": {
+      "qaseCaseId": 5643,
+      "suiteId": 300
+    },
+    "UC027_EXT_CASE_INSENSITIVE_SHORT_ANSWER": {
+      "qaseCaseId": 5644,
+      "suiteId": 301
+    },
+    "UC027_EXT_ZERO_SCORE_ALL_WRONG": {
+      "qaseCaseId": 5645,
+      "suiteId": 301
+    },
+    "UC028_EXT_CASE_INSENSITIVE_LISTENING": {
+      "qaseCaseId": 5646,
+      "suiteId": 302
+    },
+    "UC028_EXT_ZERO_SCORE_LISTENING_ALL_WRONG": {
+      "qaseCaseId": 5647,
+      "suiteId": 302
+    },
+    "UC029_EXT_PENDING_SUBMISSION_NOT_SHOWN_AS_ZERO": {
+      "qaseCaseId": 5648,
+      "suiteId": 303
+    },
+    "UC029_EXT_STUDENT_CAN_ACCESS_GRADES_VIA_MENU": {
+      "qaseCaseId": 5649,
+      "suiteId": 303
+    },
+    "UC030_EXT_AUDIT_LOG_CREATED_ON_SCORE_EDIT": {
+      "qaseCaseId": 5650,
+      "suiteId": 304
+    },
+    "UC030_EXT_ADMIN_VIEW_AUDIT_GRADINGS_PAGE": {
+      "qaseCaseId": 5651,
+      "suiteId": 304
+    },
+    "UC031_EXT_STUDENT_ANALYTICS_ACCESSIBLE": {
+      "qaseCaseId": 5652,
+      "suiteId": 305
+    },
+    "UC031_EXT_FOREIGN_STUDENT_ANALYTICS_DENIED": {
+      "qaseCaseId": 5653,
+      "suiteId": 305
+    },
+    "UC032_EXT_TEACHER_FEEDBACK_VISIBLE_ON_RESULT": {
+      "qaseCaseId": 5654,
+      "suiteId": 306
+    },
+    "UC032_EXT_STUDENT_FEEDBACK_LIST_ACCESSIBLE": {
+      "qaseCaseId": 5655,
+      "suiteId": 306
+    },
+    "UC033_EXT_CREATE_AND_READ_STUDENT_EVALUATION": {
+      "qaseCaseId": 5656,
+      "suiteId": 307
+    },
+    "UC033_EXT_STUDENT_CANNOT_CREATE_EVALUATION": {
+      "qaseCaseId": 5657,
+      "suiteId": 307
+    },
+    "UC034_EXT_CLASS_PROGRESS_API_AND_UI_SYNC": {
+      "qaseCaseId": 5658,
+      "suiteId": 308
+    },
+    "UC034_EXT_STUDENT_DENIED_TEACHER_CLASS_PROGRESS": {
+      "qaseCaseId": 5659,
+      "suiteId": 308
+    },
+    "UC035_EXT_TEACHER_DENIED_ADMIN_REPORTS": {
+      "qaseCaseId": 5660,
+      "suiteId": 309
+    },
+    "NFR_001_FORGOT_PASSWORD": {
+      "qaseCaseId": 5661,
+      "suiteId": 310
+    },
+    "NFR_001_RESET_PASSWORD": {
+      "qaseCaseId": 5662,
+      "suiteId": 310
+    },
+    "NFR_001_ADMIN_TEACHER_CREATE": {
+      "qaseCaseId": 5663,
+      "suiteId": 310
+    },
+    "NFR_001_ADMIN_STUDENT_CREATE": {
+      "qaseCaseId": 5664,
+      "suiteId": 310
+    },
+    "NFR_002_PROFILE_UPDATE": {
+      "qaseCaseId": 5665,
+      "suiteId": 310
+    },
+    "NFR_002_PASSWORD_VALIDATION_FAIL": {
+      "qaseCaseId": 5666,
+      "suiteId": 310
+    },
+    "NFR_009_ADMIN_CLASSES": {
+      "qaseCaseId": 5667,
+      "suiteId": 310
+    },
+    "NFR_009_ADMIN_TEACHERS": {
+      "qaseCaseId": 5668,
+      "suiteId": 310
+    },
+    "NFR_009_ADMIN_STUDENTS": {
+      "qaseCaseId": 5669,
+      "suiteId": 310
+    },
+    "NFR_009_ADMIN_AUDIT_GRADINGS": {
+      "qaseCaseId": 5670,
+      "suiteId": 310
+    },
+    "NFR_009_TEACHER_CLASSES": {
+      "qaseCaseId": 5671,
+      "suiteId": 310
+    },
+    "UC014_EXT_CLOSED_LIST_BADGE_SYNC": {
+      "qaseCaseId": 5672,
+      "suiteId": 288
+    },
+    "UC015_EXT_TEACHER_DETAIL_SHOWS_MODULES": {
+      "qaseCaseId": 5673,
+      "suiteId": 289
+    },
+    "UC021_EXT_CLOSED_ASSIGNMENT_SUBMIT_API_DENIED": {
+      "qaseCaseId": 5674,
+      "suiteId": 295
+    },
+    "UC025_EXT_AI_STATUS_VISIBLE_ON_GRADING_EDITOR": {
+      "qaseCaseId": 5675,
+      "suiteId": 299
+    }
+  },
+  "verification": {
+    "updatesAcknowledged": 170,
+    "fullReadback": "incomplete: Qase list calls did not finish; cancelled read-only verification"
+  },
+  "backup": "D:/ki7/prj1/backups/qase-ui-before-replacement-20261117/before-uc-layout.json",
+  "historicalParents": {
+    "LOGIN_010": {
+      "qaseCaseId": 4828,
+      "suiteId": 275
+    },
+    "LOGIN_020": {
+      "qaseCaseId": 4838,
+      "suiteId": 275
+    },
+    "LOGIN_021": {
+      "qaseCaseId": 4839,
+      "suiteId": 275
+    },
+    "PROF_001": {
+      "qaseCaseId": 4849,
+      "suiteId": 277
+    },
+    "PROF_004": {
+      "qaseCaseId": 4852,
+      "suiteId": 277
+    },
+    "USER_004": {
+      "qaseCaseId": 4864,
+      "suiteId": 278
+    },
+    "USER_007": {
+      "qaseCaseId": 4867,
+      "suiteId": 278
+    },
+    "USER_010": {
+      "qaseCaseId": 4870,
+      "suiteId": 278
+    },
+    "USER_013": {
+      "qaseCaseId": 4873,
+      "suiteId": 278
+    },
+    "RBAC_006": {
+      "qaseCaseId": 4879,
+      "suiteId": 279
+    },
+    "TCHR_003": {
+      "qaseCaseId": 4882,
+      "suiteId": 280
+    },
+    "TCHR_004": {
+      "qaseCaseId": 4883,
+      "suiteId": 280
+    },
+    "CLS_007": {
+      "qaseCaseId": 4894,
+      "suiteId": 282
+    },
+    "MEM_003": {
+      "qaseCaseId": 4898,
+      "suiteId": 283
+    },
+    "MEM_004": {
+      "qaseCaseId": 4899,
+      "suiteId": 283
+    },
+    "ASG_001": {
+      "qaseCaseId": 4904,
+      "suiteId": 285
+    },
+    "ASG_003": {
+      "qaseCaseId": 4906,
+      "suiteId": 285
+    },
+    "ASG_008": {
+      "qaseCaseId": 4911,
+      "suiteId": 286
+    },
+    "ASG_015": {
+      "qaseCaseId": 4918,
+      "suiteId": 286
+    },
+    "DO_004": {
+      "qaseCaseId": 4929,
+      "suiteId": 290
+    },
+    "DO_012": {
+      "qaseCaseId": 4937,
+      "suiteId": 293
+    },
+    "DO_019": {
+      "qaseCaseId": 4944,
+      "suiteId": 296
+    },
+    "GRD_008": {
+      "qaseCaseId": 4956,
+      "suiteId": 299
+    },
+    "GRD_010": {
+      "qaseCaseId": 4958,
+      "suiteId": 299
+    },
+    "GRD_013": {
+      "qaseCaseId": 4961,
+      "suiteId": 301
+    },
+    "GRD_014": {
+      "qaseCaseId": 4962,
+      "suiteId": 302
+    },
+    "SCR_005": {
+      "qaseCaseId": 4969,
+      "suiteId": 304
+    },
+    "RES_008": {
+      "qaseCaseId": 4977,
       "suiteId": 309
     },
     "NFR_001": {
@@ -715,10 +2739,6 @@
       "qaseCaseId": 4984,
       "suiteId": 310
     },
-    "NFR_006": {
-      "qaseCaseId": 4985,
-      "suiteId": 310
-    },
     "NFR_007": {
       "qaseCaseId": 4986,
       "suiteId": 310
@@ -732,9 +2752,61 @@
       "suiteId": 310
     }
   },
-  "verification": {
-    "updatesAcknowledged": 170,
-    "fullReadback": "incomplete: Qase list calls did not finish; cancelled read-only verification"
-  },
-  "backup": "D:/ki7/prj1/backups/qase-ui-before-replacement-20261117/before-uc-layout.json"
+  "archiveSuiteId": 312,
+  "retiredAdditions": {
+    "LOGIN_026_ADMIN": {
+      "qaseCaseId": 5143,
+      "suiteId": 275,
+      "archivedToSuiteId": 312,
+      "retiredAt": "2026-11-25"
+    },
+    "LOGIN_026_TEACHER": {
+      "qaseCaseId": 5144,
+      "suiteId": 275,
+      "archivedToSuiteId": 312,
+      "retiredAt": "2026-11-25"
+    },
+    "LOGOUT_007_TEACHER": {
+      "qaseCaseId": 5151,
+      "suiteId": 276,
+      "archivedToSuiteId": 312,
+      "retiredAt": "2026-11-25"
+    },
+    "LOGOUT_007_STUDENT": {
+      "qaseCaseId": 5152,
+      "suiteId": 276,
+      "archivedToSuiteId": 312,
+      "retiredAt": "2026-11-25"
+    },
+    "RBAC_007_STUDENT_ADMIN": {
+      "qaseCaseId": 5164,
+      "suiteId": 279,
+      "archivedToSuiteId": 312,
+      "retiredAt": "2026-11-25"
+    },
+    "RBAC_007_TEACHER_STUDENT": {
+      "qaseCaseId": 5165,
+      "suiteId": 279,
+      "archivedToSuiteId": 312,
+      "retiredAt": "2026-11-25"
+    },
+    "RBAC_007_ADMIN_TEACHER": {
+      "qaseCaseId": 5167,
+      "suiteId": 279,
+      "archivedToSuiteId": 312,
+      "retiredAt": "2026-11-25"
+    },
+    "WRT_DOCX_WORDS_0": {
+      "qaseCaseId": 5198,
+      "suiteId": 290,
+      "archivedToSuiteId": 312,
+      "retiredAt": "2026-11-25"
+    },
+    "WRT_DOCX_WORDS_19": {
+      "qaseCaseId": 5199,
+      "suiteId": 290,
+      "archivedToSuiteId": 312,
+      "retiredAt": "2026-11-25"
+    }
+  }
 }

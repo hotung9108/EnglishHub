@@ -138,6 +138,8 @@ export class UserService {
 
   async listUsers(params: UserListParams = {}, options?: ApiRequestOptions): Promise<UserListResponse> {
     const response = await this.http.get<UserListResponse>(USERS_ENDPOINT, {
+      useCache: true,
+      cacheTtlMs: 30000,
       ...options,
       params: buildListParams(params),
     });

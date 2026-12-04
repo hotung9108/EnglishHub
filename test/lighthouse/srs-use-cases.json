@@ -1,0 +1,177 @@
+[
+  {
+    "id": "UC001",
+    "title": "Đăng nhập",
+    "pdfPage": 19
+  },
+  {
+    "id": "UC002",
+    "title": "Đăng xuất",
+    "pdfPage": 22
+  },
+  {
+    "id": "UC003",
+    "title": "Quản lý tài khoản cá nhân",
+    "pdfPage": 24
+  },
+  {
+    "id": "UC004",
+    "title": "Quản lý tài khoản người dùng",
+    "pdfPage": 27
+  },
+  {
+    "id": "UC005",
+    "title": "Phân quyền người dùng",
+    "pdfPage": 30
+  },
+  {
+    "id": "UC006",
+    "title": "Quản lý giáo viên",
+    "pdfPage": 33
+  },
+  {
+    "id": "UC007",
+    "title": "Quản lý học viên",
+    "pdfPage": 36
+  },
+  {
+    "id": "UC008",
+    "title": "Quản lý lớp học",
+    "pdfPage": 38
+  },
+  {
+    "id": "UC009",
+    "title": "Quản lý thành viên lớp học",
+    "pdfPage": 41
+  },
+  {
+    "id": "UC010",
+    "title": "Xem danh sách lớp học",
+    "pdfPage": 44
+  },
+  {
+    "id": "UC011",
+    "title": "Quản lý bài tập",
+    "pdfPage": 47
+  },
+  {
+    "id": "UC012",
+    "title": "Tạo bài tập",
+    "pdfPage": 50
+  },
+  {
+    "id": "UC013",
+    "title": "Mởbài tập",
+    "pdfPage": 53
+  },
+  {
+    "id": "UC014",
+    "title": "Khóa bài tập",
+    "pdfPage": 55
+  },
+  {
+    "id": "UC015",
+    "title": "Xem bài tập",
+    "pdfPage": 57
+  },
+  {
+    "id": "UC016",
+    "title": "Làm bài tập viết",
+    "pdfPage": 59
+  },
+  {
+    "id": "UC017",
+    "title": "Làm bài tập nói",
+    "pdfPage": 62
+  },
+  {
+    "id": "UC018",
+    "title": "Làm bài tập đọc",
+    "pdfPage": 65
+  },
+  {
+    "id": "UC019",
+    "title": "Làm bài tập nghe",
+    "pdfPage": 67
+  },
+  {
+    "id": "UC020",
+    "title": "Xem lại bài làm",
+    "pdfPage": 69
+  },
+  {
+    "id": "UC021",
+    "title": "Nộp bài tập",
+    "pdfPage": 71
+  },
+  {
+    "id": "UC022",
+    "title": "Quản lý lần làm và làm lại bài",
+    "pdfPage": 74
+  },
+  {
+    "id": "UC023",
+    "title": "Xem trạng thái bài làm",
+    "pdfPage": 77
+  },
+  {
+    "id": "UC024",
+    "title": "Chấm bài thủcông",
+    "pdfPage": 79
+  },
+  {
+    "id": "UC025",
+    "title": "Hỗtrợchấm chữa bài viết bằng AI",
+    "pdfPage": 82
+  },
+  {
+    "id": "UC026",
+    "title": "Hỗtrợchấm chữa bài nói bằng AI",
+    "pdfPage": 85
+  },
+  {
+    "id": "UC027",
+    "title": "Chấm bài đọc",
+    "pdfPage": 88
+  },
+  {
+    "id": "UC028",
+    "title": "Chấm bài nghe",
+    "pdfPage": 91
+  },
+  {
+    "id": "UC029",
+    "title": "Xem điểm số",
+    "pdfPage": 94
+  },
+  {
+    "id": "UC030",
+    "title": "Quản lý điểm số",
+    "pdfPage": 97
+  },
+  {
+    "id": "UC031",
+    "title": "Xem kết quảhọc tập",
+    "pdfPage": 100
+  },
+  {
+    "id": "UC032",
+    "title": "Xem bài chữa",
+    "pdfPage": 103
+  },
+  {
+    "id": "UC033",
+    "title": "Xem và đánh giá kết quảhọc viên",
+    "pdfPage": 106
+  },
+  {
+    "id": "UC034",
+    "title": "Theo dõi tiến độhọc tập",
+    "pdfPage": 109
+  },
+  {
+    "id": "UC035",
+    "title": "Xem báo cáo và thống kê học tập",
+    "pdfPage": 112
+  }
+]

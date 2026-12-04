@@ -3,10 +3,10 @@ import {readFile,readdir} from 'node:fs/promises';
 import {fileURLToPath} from 'node:url';
 import {join} from 'node:path';
 
-export async function procedureFingerprint() {
-  const root=fileURLToPath(new URL("../..",import.meta.url));
+export async function procedureFingerprint(rootOverride) {
+  const root=rootOverride||fileURLToPath(new URL("../..",import.meta.url));
   const names=[];
-  async function visit(directory){for(const e of await readdir(join(root,directory),{withFileTypes:true})){const name=join(directory,e.name);if(e.name.startsWith('.')||['reports','node_modules','__pycache__'].includes(e.name))continue;if(e.isDirectory())await visit(name);else if(/\.(js|mjs|py|json|mp3|wav|txt|pdf)$/.test(name))names.push(name);}}
+  async function visit(directory){for(const e of await readdir(join(root,directory),{withFileTypes:true})){const name=join(directory,e.name);if(e.name.startsWith('.')||['reports','node_modules','__pycache__'].includes(e.name)||name.replaceAll('\\','/')==='catalog/reviews')continue;if(e.isDirectory())await visit(name);else if(/\.(js|mjs|py|json|mp3|wav|txt|pdf)$/.test(name))names.push(name);}}
   for(const dir of ['cases','common','catalog','config','fixtures','integrations','tools','tests'])await visit(dir);
   names.push('run.js','package.json','package-lock.json');names.sort();
   const hash=createHash('sha256');

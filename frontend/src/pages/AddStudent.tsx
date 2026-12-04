@@ -1,10 +1,11 @@
 import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { 
-  ArrowLeft, ArrowRight, Check, Loader2, AlertCircle
+  ArrowLeft, ArrowRight, Check, Loader2, AlertCircle, Copy, CheckCircle2, X
 } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
 import { useToast } from '../components/common/ToastContext';
+import { useSubmitGuard } from '../hooks/useSubmitGuard';
 import { validateFullName } from '../utils/nameValidation';
 import { userService } from '../api/services/user.service';
 import { classService } from '../api/services/class.service';
@@ -20,6 +21,13 @@ export const AddStudent: React.FC = () => {
   const [classes, setClasses] = useState<ClassSummary[]>([]);
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
+  const submitGuard = useSubmitGuard();
+  const [createdCredentials, setCreatedCredentials] = useState<{
+    fullName: string;
+    email: string;
+    password: string;
+  } | null>(null);
+  const [copiedPassword, setCopiedPassword] = useState(false);
 
   const [defaultStudentCode] = useState(() => `STU2026${String(Math.floor(1000 + Math.random() * 9000))}`);
   const [formData, setFormData] = useState({
@@ -93,16 +101,18 @@ export const AddStudent: React.FC = () => {
       return;
     }
     setNameError('');
+    if (!submitGuard.tryAcquire()) return;
 
     try {
       setSubmitting(true);
       setSubmitError(null);
 
+      const initialPassword = formData.password.trim() || 'Student123!';
       const created = await userService.createUser({
         role: 'STUDENT',
         fullName: valResult.normalized,
         email: formData.email.trim(),
-        password: formData.password || 'Student123!',
+        password: initialPassword,
         studentCode: formData.code || undefined,
         dateOfBirth: formData.dob || undefined,
         parentPhone: formData.parentPhone || undefined
@@ -117,12 +127,17 @@ export const AddStudent: React.FC = () => {
       }
 
       toast.success(isVi ? 'Thêm học viên thành công!' : 'Student created successfully!');
-      navigate('/admin/students');
+      setCreatedCredentials({
+        fullName: valResult.normalized,
+        email: formData.email.trim(),
+        password: initialPassword,
+      });
     } catch (err: unknown) {
       const msg = err instanceof Error ? err.message : isVi ? 'Không thể ghi danh học viên mới.' : 'Failed to register student.';
       setSubmitError(msg);
       toast.error(msg);
     } finally {
+      submitGuard.release();
       setSubmitting(false);
     }
   };
@@ -441,6 +456,97 @@ export const AddStudent: React.FC = () => {
           </div>
         </div>
       </div>
+
+      {createdCredentials && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="student-initial-password-title"
+          style={{
+            position: 'fixed',
+            inset: 0,
+            zIndex: 99990,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            background: 'rgba(0, 0, 0, 0.55)',
+            backdropFilter: 'blur(4px)',
+            padding: '16px',
+          }}
+        >
+          <div
+            style={{
+              background: 'var(--surface, #FFFFFF)',
+              color: 'var(--text-primary, #171412)',
+              borderRadius: '12px',
+              boxShadow: '0 20px 40px rgba(0, 0, 0, 0.25)',
+              border: '1px solid var(--border-color, #EAE6DF)',
+              width: '100%',
+              maxWidth: '460px',
+              padding: '24px',
+              display: 'flex',
+              flexDirection: 'column',
+              gap: '16px',
+            }}
+          >
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderBottom: '1px solid var(--border-color, #EAE6DF)', paddingBottom: '12px' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: 'var(--color-success, #16A34A)' }}>
+                <CheckCircle2 size={20} />
+                <h3 id="student-initial-password-title" style={{ margin: 0, fontSize: '16px', fontWeight: 600 }}>
+                  {isVi ? 'Thông tin mật khẩu khởi tạo' : 'Initial Student Password'}
+                </h3>
+              </div>
+              <button
+                type="button"
+                className="btn-ghost"
+                aria-label={isVi ? 'Đóng' : 'Close'}
+                onClick={() => navigate('/admin/students')}
+                style={{ padding: '4px', cursor: 'pointer', border: 'none', background: 'transparent' }}
+              >
+                <X size={18} />
+              </button>
+            </div>
+            <p style={{ margin: 0, fontSize: '13px', color: 'var(--text-secondary, #736B63)', lineHeight: 1.5 }}>
+              {isVi
+                ? 'Vui lòng sao chép và gửi mật khẩu khởi tạo lần đầu này cho học viên để đăng nhập.'
+                : 'Please copy and share this initial password with the student for first-time login.'}
+            </p>
+            <div style={{ padding: '12px', background: 'var(--surface-dim, #F5F5F4)', borderRadius: '8px', border: '1px solid var(--border-color, #EAE6DF)' }}>
+              <div style={{ fontSize: '12px', color: 'var(--text-secondary, #736B63)', marginBottom: '8px', fontWeight: 500 }}>
+                {createdCredentials.fullName} ({createdCredentials.email})
+              </div>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '8px', background: 'var(--surface, #FFFFFF)', padding: '10px 12px', borderRadius: '6px', border: '1px solid var(--border-color, #EAE6DF)' }}>
+                <code style={{ fontFamily: 'monospace', fontSize: '16px', fontWeight: 600, color: 'var(--color-primary, #0284C7)', userSelect: 'all' }}>
+                  {createdCredentials.password}
+                </code>
+                <button
+                  type="button"
+                  className="btn btn-secondary btn-sm"
+                  onClick={async () => {
+                    try {
+                      if (navigator.clipboard?.writeText) {
+                        await navigator.clipboard.writeText(createdCredentials.password);
+                      }
+                      setCopiedPassword(true);
+                      setTimeout(() => setCopiedPassword(false), 2000);
+                    } catch {
+                      toast.error(isVi ? 'Không thể sao chép mật khẩu.' : 'Failed to copy password.');
+                    }
+                  }}
+                >
+                  {copiedPassword ? <Check size={14} /> : <Copy size={14} />}
+                  <span>{copiedPassword ? (isVi ? 'Đã chép' : 'Copied') : (isVi ? 'Sao chép' : 'Copy')}</span>
+                </button>
+              </div>
+            </div>
+            <div style={{ display: 'flex', justifyContent: 'flex-end' }}>
+              <button type="button" className="btn btn-primary" onClick={() => navigate('/admin/students')}>
+                {isVi ? 'Đã hiểu' : 'Got it'}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 };

@@ -1,5 +1,6 @@
 plugins {
 	id 'java'
+	id 'jacoco'
 	id 'org.springframework.boot' version '4.1.1'
 	id 'io.spring.dependency-management' version '1.1.7'
 }
@@ -53,6 +54,16 @@ tasks.named('test') {
 	systemProperty 'spring.cache.type', 'none'
 	// Keep existing tests isolated from automatic default accounts unless explicitly enabled
 	systemProperty 'app.seed.default-accounts.enabled', 'false'
+	finalizedBy jacocoTestReport
+}
+
+jacocoTestReport {
+	dependsOn test
+	reports {
+		xml.required = true
+		csv.required = true
+		html.required = true
+	}
 }
 
 dependencyManagement {

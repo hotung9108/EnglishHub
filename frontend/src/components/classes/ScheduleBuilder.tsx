@@ -1,5 +1,6 @@
 import React, { useState, useMemo, useCallback } from 'react';
 import { Calendar, Clock, Check, Edit2, AlertCircle, ArrowRight } from 'lucide-react';
+import '../../styles/schedule-builder.css';
 
 export interface ScheduleBuilderProps {
   value: string;
@@ -198,18 +199,18 @@ export const ScheduleBuilder: React.FC<ScheduleBuilderProps> = ({
   }, [customMode, customText, selectedDays, startTime, endTime, isVi]);
 
   return (
-    <div className="flex flex-col gap-4 p-4 sm:p-5 border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 rounded-xl shadow-sm transition-all">
+    <div className="sb-card">
       {/* 1. Header Bar with Mode Toggle */}
-      <div className="flex items-center justify-between pb-3 border-b border-slate-200 dark:border-slate-800">
-        <div className="flex items-center gap-2">
-          <div className="w-7 h-7 rounded-lg bg-emerald-100 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 flex items-center justify-center shadow-xs">
-            <Calendar size={15} />
+      <div className="sb-header">
+        <div className="sb-header-left">
+          <div className="sb-header-icon">
+            <Calendar size={16} />
           </div>
           <div>
-            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-800 dark:text-slate-200">
+            <h4 className="sb-header-title">
               {isVi ? 'Thiết lập thời khóa biểu lớp học' : 'Class Schedule Configuration'}
             </h4>
-            <p className="text-[11px] text-slate-500 dark:text-slate-400">
+            <p className="sb-header-sub">
               {isVi ? 'Chọn ngày trong tuần và khung ca học cố định' : 'Set recurring class days and shift hours'}
             </p>
           </div>
@@ -218,7 +219,7 @@ export const ScheduleBuilder: React.FC<ScheduleBuilderProps> = ({
         <button
           type="button"
           onClick={handleToggleMode}
-          className="text-xs font-semibold flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-emerald-300 dark:border-emerald-700 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-800 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-colors cursor-pointer"
+          className="sb-mode-btn"
         >
           <Edit2 size={13} />
           <span>
@@ -232,21 +233,21 @@ export const ScheduleBuilder: React.FC<ScheduleBuilderProps> = ({
       {!customMode ? (
         <>
           {/* 2. Days of the Week Selection (7-Column Grid) */}
-          <div className="flex flex-col gap-2">
-            <div className="flex items-center justify-between">
-              <label className="text-xs font-bold text-slate-800 dark:text-slate-200 flex items-center gap-1">
+          <div className="sb-section">
+            <div className="sb-section-head">
+              <label className="sb-section-label">
                 <span>{isVi ? '1. Các ngày học trong tuần:' : '1. Weekly Class Days:'}</span>
-                <span className="text-rose-600 font-bold">*</span>
+                <span className="sb-required">*</span>
               </label>
               {selectedDays.length > 0 && (
-                <span className="text-[11px] font-semibold text-emerald-700 dark:text-emerald-400">
+                <span className="sb-session-badge">
                   {isVi ? `Đã chọn ${selectedDays.length} buổi/tuần` : `Selected ${selectedDays.length} sessions/wk`}
                 </span>
               )}
             </div>
 
             {/* 7-column Responsive Day Grid */}
-            <div className="grid grid-cols-4 sm:grid-cols-7 gap-1.5 sm:gap-2">
+            <div className="sb-days-grid">
               {DAYS_OF_WEEK.map(day => {
                 const isSelected = selectedDays.includes(day.id);
                 return (
@@ -254,21 +255,13 @@ export const ScheduleBuilder: React.FC<ScheduleBuilderProps> = ({
                     key={day.id}
                     type="button"
                     onClick={() => handleToggleDay(day.id)}
-                    className={`flex flex-col items-center justify-center p-2 rounded-xl border text-center transition-all cursor-pointer min-h-[58px] ${
-                      isSelected
-                        ? 'border-emerald-700 bg-emerald-800 text-white shadow-sm ring-1 ring-emerald-700'
-                        : 'border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:border-emerald-600 hover:bg-emerald-50/40 dark:hover:bg-slate-700/50'
-                    }`}
+                    className={`sb-day-btn ${isSelected ? 'is-active' : ''}`}
                   >
-                    <div className="flex items-center gap-1">
-                      <span className="text-sm font-bold tracking-tight">
-                        {isVi ? day.shortVi : day.shortEn}
-                      </span>
-                      {isSelected && <Check size={13} className="stroke-[3]" />}
+                    <div className="sb-day-short-row">
+                      <span>{isVi ? day.shortVi : day.shortEn}</span>
+                      {isSelected && <Check size={12} strokeWidth={3} />}
                     </div>
-                    <span className={`text-[11px] leading-tight mt-0.5 ${
-                      isSelected ? 'text-emerald-100 font-medium' : 'text-slate-500 dark:text-slate-400 font-normal'
-                    }`}>
+                    <span className="sb-day-full">
                       {isVi ? day.fullVi : day.fullEn}
                     </span>
                   </button>
@@ -277,8 +270,8 @@ export const ScheduleBuilder: React.FC<ScheduleBuilderProps> = ({
             </div>
 
             {/* Quick Day Presets */}
-            <div className="flex flex-wrap items-center gap-1.5 mt-1 pt-1">
-              <span className="text-xs font-semibold text-slate-600 dark:text-slate-400 mr-1">
+            <div className="sb-presets-row">
+              <span className="sb-presets-label">
                 {isVi ? 'Gợi ý lịch mẫu:' : 'Day presets:'}
               </span>
               {DAY_PRESETS.map(preset => {
@@ -289,11 +282,7 @@ export const ScheduleBuilder: React.FC<ScheduleBuilderProps> = ({
                     key={preset.id}
                     type="button"
                     onClick={() => handleApplyPreset(preset.days)}
-                    className={`text-xs px-2.5 py-1 rounded-full border transition-all cursor-pointer ${
-                      isActive
-                        ? 'border-emerald-700 bg-emerald-100 dark:bg-emerald-900/40 text-emerald-900 dark:text-emerald-200 font-bold shadow-xs'
-                        : 'border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 text-slate-700 dark:text-slate-300 hover:border-slate-400 hover:bg-slate-100 font-medium'
-                    }`}
+                    className={`sb-preset-pill ${isActive ? 'is-active' : ''}`}
                   >
                     {isVi ? preset.labelVi : preset.labelEn}
                   </button>
@@ -303,22 +292,22 @@ export const ScheduleBuilder: React.FC<ScheduleBuilderProps> = ({
           </div>
 
           {/* 3. Time Range & Shift Presets */}
-          <div className="flex flex-col gap-2.5 pt-3 border-t border-slate-200 dark:border-slate-800">
-            <label className="text-xs font-bold text-slate-800 dark:text-slate-200 flex items-center gap-1">
+          <div className="sb-section sb-section--divider">
+            <label className="sb-section-label">
               <span>{isVi ? '2. Khung giờ học và ca mẫu:' : '2. Class Hours & Shift Presets:'}</span>
-              <span className="text-rose-600 font-bold">*</span>
+              <span className="sb-required">*</span>
             </label>
 
             {/* Time Inputs Group */}
-            <div className="flex flex-wrap items-center gap-3 bg-slate-50 dark:bg-slate-800/50 p-2.5 rounded-xl border border-slate-200 dark:border-slate-700">
-              <div className="flex items-center gap-2">
-                <Clock size={16} className="text-emerald-700 dark:text-emerald-400 flex-shrink-0" />
-                <span className="text-xs font-semibold text-slate-700 dark:text-slate-300">
+            <div className="sb-time-row">
+              <div className="sb-time-field">
+                <span className="sb-time-label">
+                  <Clock size={14} style={{ color: 'var(--eh-primary)' }} />
                   {isVi ? 'Giờ bắt đầu:' : 'Start:'}
                 </span>
                 <input
                   type="time"
-                  className="px-3 py-1.5 text-sm font-mono font-bold border border-slate-300 dark:border-slate-600 rounded-lg bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-emerald-700/20 focus:border-emerald-700 shadow-xs"
+                  className="input sb-time-input"
                   value={startTime}
                   onChange={(e) => {
                     setStartTime(e.target.value);
@@ -327,17 +316,17 @@ export const ScheduleBuilder: React.FC<ScheduleBuilderProps> = ({
                 />
               </div>
 
-              <div className="hidden sm:flex items-center text-slate-400">
+              <div className="sb-time-arrow">
                 <ArrowRight size={15} />
               </div>
 
-              <div className="flex items-center gap-2">
-                <span className="text-xs font-semibold text-slate-700 dark:text-slate-300">
+              <div className="sb-time-field">
+                <span className="sb-time-label">
                   {isVi ? 'Giờ kết thúc:' : 'End:'}
                 </span>
                 <input
                   type="time"
-                  className="px-3 py-1.5 text-sm font-mono font-bold border border-slate-300 dark:border-slate-600 rounded-lg bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-emerald-700/20 focus:border-emerald-700 shadow-xs"
+                  className="input sb-time-input"
                   value={endTime}
                   onChange={(e) => {
                     setEndTime(e.target.value);
@@ -345,17 +334,17 @@ export const ScheduleBuilder: React.FC<ScheduleBuilderProps> = ({
                   }}
                 />
               </div>
-
-              {isTimeOrderWarning && (
-                <div className="flex items-center gap-1.5 text-xs text-amber-800 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/40 border border-amber-300 dark:border-amber-700 px-2.5 py-1 rounded-lg">
-                  <AlertCircle size={14} className="flex-shrink-0 text-amber-600" />
-                  <span>{isVi ? 'Giờ kết thúc nên sau giờ bắt đầu' : 'End time should be after start time'}</span>
-                </div>
-              )}
             </div>
 
+            {isTimeOrderWarning && (
+              <div className="sb-time-warning">
+                <AlertCircle size={14} style={{ flexShrink: 0 }} />
+                <span>{isVi ? 'Giờ kết thúc nên sau giờ bắt đầu' : 'End time should be after start time'}</span>
+              </div>
+            )}
+
             {/* Shift Presets Grid (2x2 on mobile, 4-column on desktop) */}
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-1">
+            <div className="sb-shifts-grid">
               {SHIFT_PRESETS.map(shift => {
                 const isShiftActive = startTime === shift.startTime && endTime === shift.endTime;
                 return (
@@ -363,23 +352,15 @@ export const ScheduleBuilder: React.FC<ScheduleBuilderProps> = ({
                     key={shift.id}
                     type="button"
                     onClick={() => handleApplyShiftPreset(shift)}
-                    className={`flex flex-col p-2.5 rounded-xl border text-left transition-all cursor-pointer ${
-                      isShiftActive
-                        ? 'border-emerald-700 bg-emerald-50 dark:bg-emerald-950/50 ring-1 ring-emerald-700/40 shadow-xs'
-                        : 'border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 hover:border-emerald-600 hover:bg-emerald-50/30'
-                    }`}
+                    className={`sb-shift-card ${isShiftActive ? 'is-active' : ''}`}
                   >
-                    <div className="flex items-center justify-between">
-                      <span className={`text-xs font-bold ${
-                        isShiftActive ? 'text-emerald-900 dark:text-emerald-200' : 'text-slate-800 dark:text-slate-200'
-                      }`}>
+                    <div className="sb-shift-head">
+                      <span className="sb-shift-title">
                         {isVi ? shift.titleVi : shift.titleEn}
                       </span>
-                      {isShiftActive && <Check size={13} className="text-emerald-700 dark:text-emerald-400 stroke-[3]" />}
+                      {isShiftActive && <Check size={13} strokeWidth={3} style={{ color: 'var(--eh-primary)' }} />}
                     </div>
-                    <span className={`text-xs font-mono font-semibold mt-0.5 ${
-                      isShiftActive ? 'text-emerald-700 dark:text-emerald-300' : 'text-slate-500 dark:text-slate-400'
-                    }`}>
+                    <span className="sb-shift-hours">
                       {shift.startTime} - {shift.endTime}
                     </span>
                   </button>
@@ -389,40 +370,40 @@ export const ScheduleBuilder: React.FC<ScheduleBuilderProps> = ({
           </div>
 
           {/* 4. Formatted Summary Preview Box */}
-          <div className="p-3 sm:p-3.5 rounded-xl bg-emerald-50/80 dark:bg-emerald-950/30 border border-emerald-300 dark:border-emerald-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 transition-all">
-            <div className="flex items-center gap-2">
-              <div className="w-6 h-6 rounded-md bg-emerald-600 text-white flex items-center justify-center flex-shrink-0">
-                <Check size={14} className="stroke-[3]" />
+          <div className="sb-summary">
+            <div className="sb-summary-left">
+              <div className="sb-summary-icon">
+                <Check size={13} strokeWidth={3} />
               </div>
-              <span className="text-xs font-bold text-emerald-900 dark:text-emerald-200">
+              <span className="sb-summary-label">
                 {isVi ? 'Thời khóa biểu đã cấu hình:' : 'Configured Schedule Summary:'}
               </span>
             </div>
 
-            <div className="flex items-center gap-2">
-              <span className="px-3 py-1 rounded-lg bg-white dark:bg-slate-800 border border-emerald-400 dark:border-emerald-700 font-mono font-bold text-emerald-950 dark:text-emerald-100 text-sm shadow-xs break-all">
-                {displaySummary}
-              </span>
-            </div>
+            <span className="sb-summary-value">
+              {displaySummary}
+            </span>
           </div>
         </>
       ) : (
         /* 5. Custom Free-text Mode */
-        <div className="flex flex-col gap-2 pt-2">
-          <label className="text-xs font-bold text-slate-800 dark:text-slate-200 flex items-center justify-between">
-            <span>{isVi ? 'Nhập nội dung thời khóa biểu tùy ý:' : 'Enter custom schedule string:'}</span>
-            <span className="text-[11px] font-normal text-slate-500">
+        <div className="sb-section">
+          <div className="sb-section-head">
+            <label className="sb-section-label">
+              {isVi ? 'Nhập nội dung thời khóa biểu tùy ý:' : 'Enter custom schedule string:'}
+            </label>
+            <span className="sb-header-sub">
               {isVi ? 'Ví dụ: T2 - T4 (18:00 - 20:00), Thứ 7 thực hành lab' : 'e.g. Mon - Wed (18:00 - 20:00)'}
             </span>
-          </label>
+          </div>
           <input
             type="text"
-            className="w-full px-3.5 py-2 text-sm border border-slate-300 dark:border-slate-700 rounded-xl bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-emerald-700/20 focus:border-emerald-700 shadow-xs"
+            className="input"
             placeholder={isVi ? 'Nhập thời khóa biểu tự do...' : 'Enter custom schedule...'}
             value={customText}
             onChange={(e) => handleCustomTextChange(e.target.value)}
           />
-          <p className="text-[11px] text-slate-500 italic">
+          <p className="sb-custom-hint">
             {isVi
               ? 'Lưu ý: Chuỗi này sẽ được lưu trực tiếp vào mô tả lớp học và hiển thị cho học viên.'
               : 'Note: This string will be saved directly into class description and displayed to students.'}

@@ -1,0 +1,95 @@
+--- previous
++++ final
+@@ -1095,8 +1095,8 @@
+ 8. Hệthống thông báo thao tác thành công và làm mới danh sách hiển thị.
+ Các dòng sựkiện
+ phụ
+-- Thông tin tài khoản bịtrùng lặp (email/username): Hệthống báo lỗi trùng
+-lặp và yêu cầu đổi thông tin.
++- Thông tin tài khoản bịtrùng lặp (email): Hệthống báo lỗi trùng lặp và yêu
++cầu đổi thông tin.
+ - Quản lý hủy thao tác: Hệthống đóng biểu mẫu và giữnguyên trạng thái ban
+ đầu.
+ Hậu điều kiện
+@@ -1747,25 +1747,22 @@
+ Tác nhân
+ Học viên.
+ Mục tiêu
+-Rà soát lại toàn bộcâu trảlời của các kỹnăng sau khi nộp bài.
++Rà soát lại toàn bộcâu trảlời của các kỹnăng khi nộp bài.
+ Mô tảtổng quan
+ Cung cấp màn hình tổng hợp đểhọc viên xem lại bài làm.
+ Yêu cầu tham
+ khảo
+ Trải nghiệm học viên khi xem lại bài làm.
+ Tiền điều kiện
+-Học viên đã nộp bài làm.
++Học viên nộp bài làm.
+ Dòng sựkiện
+ chính
+ 1. Học viên chọn Xem lại bài làm.
+ 2. Hệthống tổng hợp các câu hỏi, bài làm thuộc tất cảkỹnăng trong bài tập.
+-3. Hệthống đánh dấu trạng thái của kỹnăng (Đã chấm, Chờchấm). Nếu bài
+-đã được chấm sẽhiển thịbài làm đúng/sai, nhận xét của giáo viên.
++3. Hệthống cảnh báo có câu hỏi đang bịbỏtrống nếu có.
+ 4. Học viên kiểm tra tổng thểdanh sách câu trảlời.
+ Các dòng sựkiện
+ phụ
+-- Phát hiện còn câu hỏi chưa điền: Hệthống cảnh báo rõ ràng các câu hỏi
+-đang bịbỏtrống.
+ Hậu điều kiện
+ Học viên xem được lại bài làm.
+ Bảng 23: Đặc tảca sửdụng UC020: Xem lại bài làm
+@@ -1792,8 +1789,7 @@
+ khảo
+ Quy chếnộp bài kiểm tra.
+ Tiền điều kiện
+-Học viên đang có bài làm dởdang trong phiên hợp lệvà chưa vượt quá sốlần
+-nộp.
++Học viên đang có bài làm và chưa vượt quá sốlần nộp.
+ Dòng sựkiện
+ chính
+ 1. Học viên nhấn nút Nộp bài tập trên màn hình làm bài.
+@@ -1810,8 +1806,6 @@
+ phụ
+ - Mất kết nối mạng khi đang gửi dữliệu: Hệthống thông báo lỗi đường
+ truyền và cho phép học viên thửgửi lại bài mà không mất nội dung đã làm.
+-- Hết giờlàm bài trong lúc đang làm: Hệthống tựđộng thu bài và hoàn tất
+-nộp bài tựđộng.
+ Hậu điều kiện
+ Bài làm chuyển sang trạng thái Đã nộp; sốlần làm bài của học viên tăng thêm
+ 1.
+@@ -2246,9 +2240,9 @@
+ 1. Học viên vào mục Kết quảhọc tập cá nhân.
+ 2. Hệthống tổng hợp toàn bộkết quảlàm bài của học viên trong lớp hoặc
+ khóa học.
+-3. Hệthống hiển thịbiểu đồ/bảng chỉsốtổng quan: điểm trung bình từng kỹ
+-năng, tỷlệhoàn thành bài tập, các điểm mạnh/điểm yếu cần khắc phục.
+-4. Học viên theo dõi các chỉsốvà định hướng kếhoạch ôn tập.
++3. Hệthống hiển thịbảng điểm tổng quan: điểm trung bình từng kỹnăng, tỷ
++lệhoàn thành bài tập, các nhận xét của giáo viên.
++4. Học viên theo dõi bảng điểm.
+ Các dòng sựkiện
+ phụ
+ - Chưa có bài tập nào được chấm: Hệthống hiển thịthông báo chưa đủdữ
+@@ -2316,8 +2310,8 @@
+ Tác nhân
+ Giáo viên.
+ Mục tiêu
+-Đánh giá tổng quan năng lực của từng học viên dựa trên điểm số, mức độtích
+-cực và sựtiến bộqua các bài làm.
++Đánh giá tổng quan năng lực của từng học viên dựa trên điểm sốvà sựtiến bộ
++qua các bài làm.
+ Mô tảtổng quan
+ Giáo viên xem hồsơ học tập của học viên, đánh giá sựchuyển biến vềnăng
+ lực tiếng Anh và ghi chú nhận xét định kỳ.
+@@ -2330,8 +2324,7 @@
+ chính
+ 1. Giáo viên truy cập danh sách học viên trong lớp và chọn một học viên cụ
+ thể.
+-2. Hệthống trình bày biểu đồphát triển kỹnăng và lịch sửđiểm sốcủa học
+-viên.
++2. Hệthống trình bày bảng điểm kỹnăng và lịch sửđiểm sốcủa học viên.
+ 3. Giáo viên xem xét các chỉsốnăng lực theo từng kỹnăng và nhận diện các
+ phần học viên còn yếu.
+ 4. Giáo viên nhập nhận xét đánh giá tổng kết năng lực học viên.

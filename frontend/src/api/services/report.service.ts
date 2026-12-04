@@ -33,7 +33,12 @@ export class ReportService {
       teacherId: params.teacherId,
     });
 
-    return this.http.get<ReportOverviewResponse>('/reports/overview', { ...options, params: query });
+    return this.http.get<ReportOverviewResponse>('/reports/overview', {
+      useCache: true,
+      cacheTtlMs: 30000,
+      ...options,
+      params: query,
+    });
   }
 
   listClasses(
@@ -48,7 +53,12 @@ export class ReportService {
       limit: params.limit,
     });
 
-    return this.http.get<ReportClassListResponse>('/reports/classes', { ...options, params: query });
+    return this.http.get<ReportClassListResponse>('/reports/classes', {
+      useCache: true,
+      cacheTtlMs: 30000,
+      ...options,
+      params: query,
+    });
   }
 
   getClassProgress(
@@ -63,6 +73,8 @@ export class ReportService {
     });
 
     return this.http.get<ReportClassProgressResponse>(`/reports/classes/${classId}/progress`, {
+      useCache: true,
+      cacheTtlMs: 30000,
       ...options,
       params: query,
     });
@@ -80,6 +92,8 @@ export class ReportService {
     });
 
     return this.http.get<ReportStudentProgressResponse>(`/reports/students/${studentId}/progress`, {
+      useCache: true,
+      cacheTtlMs: 30000,
       ...options,
       params: query,
     });
