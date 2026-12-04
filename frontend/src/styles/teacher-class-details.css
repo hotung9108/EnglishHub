@@ -304,9 +304,15 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  border-bottom: 2px solid #e2e8f0;
-  padding-bottom: 2px;
+  border-bottom: 2px solid var(--border-color, #e6dfd5);
+  padding-bottom: 4px;
   overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+}
+
+.tcd-tabs-bar::-webkit-scrollbar {
+  display: none;
 }
 
 .tcd-tab-item {
