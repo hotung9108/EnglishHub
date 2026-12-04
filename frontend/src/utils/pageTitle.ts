@@ -23,7 +23,6 @@ export const ROUTE_TITLE_RULES: RouteTitleRule[] = [
   // --- Admin Nested & Parametric Routes ---
   { pattern: /^\/admin\/accounts\/profile\/?$/, titleVi: 'Hồ sơ cá nhân', titleEn: 'Profile' },
   { pattern: /^\/admin\/classes\/create\/?$/, titleVi: 'Tạo lớp học mới', titleEn: 'Create Class' },
-  { pattern: /^\/admin\/classes\/archive\/?$/, titleVi: 'Kho lưu trữ lớp học', titleEn: 'Class Archive' },
   { pattern: /^\/admin\/classes\/[^/]+\/?$/, titleVi: 'Chi tiết lớp học', titleEn: 'Class Details' },
   { pattern: /^\/admin\/teachers\/create\/?$/, titleVi: 'Thêm giáo viên mới', titleEn: 'Add Teacher' },
   { pattern: /^\/admin\/teachers\/[^/]+\/?$/, titleVi: 'Chi tiết giáo viên', titleEn: 'Teacher Details' },
