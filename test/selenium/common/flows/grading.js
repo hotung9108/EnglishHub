@@ -19,7 +19,7 @@ async function annotationCard(ctx,annotation){
   }return false;
 }
 async function gradingFixture(ctx,skill='WRITING',options={}){
-  const item=await ctx.pool.assignment(skill,options);const submission=await ctx.pool.submitted(item,ctx.test.id==='GRD_008'?{text:Array(10).fill('Yesterday he go to school and she do not likes the lesson. The students was excited because learning English are useful. I has studied for two years but I still makes mistakes. This essay contain deliberate grammar errors for the teacher to review.').join(' ')}:{});
+  const item=await ctx.pool.assignment(skill,options);const submission=await ctx.pool.submitted(item,(ctx.test.parentId||ctx.test.id)==='GRD_008'?{text:Array(10).fill('Yesterday he go to school and she do not likes the lesson. The students was excited because learning English are useful. I has studied for two years but I still makes mistakes. This essay contain deliberate grammar errors for the teacher to review.').join(' ')}:{});
   const grading=await ctx.pool.get('teacher',`/submission-modules/${submission.submissionModuleId}/grading`);
   return{item,...submission,grading,publicData:{assignmentId:item.id,title:item.title,submissionId:submission.submissionId,skill,maxScore:10}};
 }

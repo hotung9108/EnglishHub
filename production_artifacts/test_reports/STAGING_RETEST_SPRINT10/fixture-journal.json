@@ -1,0 +1,162 @@
+[
+  {
+    "type": "user",
+    "email": "sel179596107317150e3c7-teacher-b096f60b9f@example.invalid",
+    "fullName": "Selenium teacher bajgfgabjf",
+    "role": "TEACHER",
+    "state": "CREATED",
+    "id": 6600
+  },
+  {
+    "type": "user",
+    "email": "sel179596107317150e3c7-student-ec24e8091b@example.invalid",
+    "fullName": "Selenium student ecceeiajbb",
+    "role": "STUDENT",
+    "state": "CREATED",
+    "id": 6601
+  },
+  {
+    "type": "user",
+    "email": "sel179596107317150e3c7-outsider-4bf66f91b7@example.invalid",
+    "fullName": "Selenium outsider ebfggfjbbh",
+    "role": "TEACHER",
+    "state": "CREATED",
+    "id": 6602
+  },
+  {
+    "type": "user",
+    "email": "sel179596107317150e3c7-other-80a6786717@example.invalid",
+    "fullName": "Selenium other iaaghighbh",
+    "role": "STUDENT",
+    "state": "CREATED",
+    "id": 6603
+  },
+  {
+    "type": "user",
+    "email": "sel179596107317150e3c7-locked-7b94058365@example.invalid",
+    "fullName": "Selenium locked hbjeafidgf",
+    "role": "STUDENT",
+    "state": "CREATED",
+    "id": 6604
+  },
+  {
+    "type": "user",
+    "email": "sel179596107317150e3c7-profile-567790abfa@example.invalid",
+    "fullName": "Selenium profile fghhjaabfa",
+    "role": "ADMIN",
+    "state": "CREATED",
+    "id": 6605
+  },
+  {
+    "type": "user",
+    "email": "sel179596107317150e3c7-empty-226f3238a7@example.invalid",
+    "fullName": "Selenium empty ccgfdcdiah",
+    "role": "STUDENT",
+    "state": "CREATED",
+    "id": 6606
+  },
+  {
+    "type": "class",
+    "name": "SEL179596107317150e3c7-Main-3e8743",
+    "teacherId": 6600,
+    "state": "CREATED",
+    "id": 749
+  },
+  {
+    "type": "class",
+    "name": "SEL179596107317150e3c7-Foreign-8a38dc",
+    "teacherId": 6602,
+    "state": "CREATED",
+    "id": 750
+  },
+  {
+    "type": "member",
+    "id": 3083,
+    "classId": 749,
+    "studentId": 6601,
+    "state": "CREATED"
+  },
+  {
+    "type": "member",
+    "id": 3084,
+    "classId": 749,
+    "studentId": 6603,
+    "state": "CREATED"
+  },
+  {
+    "type": "member",
+    "id": 3085,
+    "classId": 750,
+    "studentId": 6603,
+    "state": "CREATED"
+  },
+  {
+    "type": "user",
+    "email": "sel179596107317150e3c7-uiadmin-d009f8e492@example.invalid",
+    "fullName": "Selenium UiAdmin daajfieejc",
+    "role": "ADMIN",
+    "state": "CREATED",
+    "id": 6607
+  },
+  {
+    "type": "assignment",
+    "title": "SEL179596107317150e3c7-WRITING-290ee45452",
+    "classId": 749,
+    "owner": "teacher",
+    "state": "CREATED",
+    "id": 2204
+  },
+  {
+    "type": "assignment",
+    "title": "SEL179596107317150e3c7-READING-638a8cd304",
+    "classId": 749,
+    "owner": "teacher",
+    "state": "CREATED",
+    "id": 2205
+  },
+  {
+    "type": "assignment",
+    "title": "SEL179596107317150e3c7-READING-65f7e1597d",
+    "classId": 749,
+    "owner": "teacher",
+    "state": "CREATED",
+    "id": 2206
+  },
+  {
+    "type": "assignment",
+    "title": "SEL179596107317150e3c7-READING-a5d60770f1",
+    "classId": 749,
+    "owner": "teacher",
+    "state": "CREATED",
+    "id": 2207
+  },
+  {
+    "type": "class",
+    "name": "SEL179596107317150e3c7-AutoClassA-1a4391",
+    "teacherId": 6600,
+    "state": "CREATED",
+    "id": 751
+  },
+  {
+    "type": "class",
+    "name": "SEL179596107317150e3c7-AutoClassB-b4c417",
+    "teacherId": 6600,
+    "state": "CREATED",
+    "id": 752
+  },
+  {
+    "type": "class",
+    "name": "SEL179596107317150e3c7-CustomClassTest-603c14",
+    "teacherId": 6600,
+    "state": "CREATED",
+    "id": 753
+  },
+  {
+    "type": "assignment",
+    "title": "SEL179596107317150e3c7-READING-b1b89e1f93",
+    "classId": 749,
+    "owner": "teacher",
+    "state": "CREATED",
+    "id": 2208
+  }
+]

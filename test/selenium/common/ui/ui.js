@@ -42,7 +42,13 @@ export class UI {
   }
   async date(el, value) { await this.driver.executeScript(`Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(arguments[0],arguments[1]);arguments[0].dispatchEvent(new Event('input',{bubbles:true}));arguments[0].dispatchEvent(new Event('change',{bubbles:true}));`, el, value); assert.equal(await el.getAttribute('value'), value); }
   async select(css, value) { await this.driver.wait(async()=>{const el=await this.visible(css);return this.driver.executeScript('return Array.from(arguments[0].options).some(o=>o.value===arguments[1])',el,String(value));},this.timeout,`Dropdown must load option ${value}`);const el=await this.visible(css);await new Select(el).selectByValue(String(value)); }
-  async nav(route) { await this.driver.wait(async()=>{try{await(await this.visible(`aside a[href="${route}"]`)).click();return true;}catch(e){if(e.name==='StaleElementReferenceError')return false;throw e;}},this.timeout);await this.path(route);await this.ready(); }
+  async nav(route) {
+    // On mobile the drawer starts closed; use the real menu control before
+    // looking for its links instead of treating the hidden drawer as a defect.
+    const needsMenu=await this.driver.executeScript('return innerWidth<=768&&!document.querySelector("aside.sidebar.open")');
+    if(needsMenu)await(await this.visible('.mobile-header-menu-btn')).click();
+    await this.driver.wait(async()=>{try{await(await this.visible(`aside a[href="${route}"]`)).click();return true;}catch(e){if(e.name==='StaleElementReferenceError')return false;throw e;}},this.timeout);await this.path(route);await this.ready();
+  }
   async ready() {
     let previous='',stable=0;
     await this.driver.wait(async()=>{const snapshot=await this.driver.executeScript('const m=document.querySelector("main");return m?{text:m.innerText,busy:!!m.querySelector("[aria-busy=true],.eh-skeleton")}:null');if(!snapshot)return false;stable=snapshot.text===previous&&!snapshot.busy&&!/Đang tải|Đang nạp|Loading\\.\\.\\./i.test(snapshot.text)?stable+1:0;previous=snapshot.text;return stable>=2;},this.timeout,'UI must finish loading',150);
@@ -62,9 +68,14 @@ export class UI {
   }
   async error(pattern) {
     await this.driver.wait(async () => {
+      try {
       const text = [];
       for (const el of await this.driver.findElements(By.css('[role=alert],main div:has(>svg.lucide-circle-alert):has(>span),main div:has(>svg.lucide-alert-circle):has(>span),.tsd-toast,.fixed.bottom-24.right-8,.tsd-error-card,.tsd-audio-error,.analytics-error-banner,.settings-field-error,.settings-alert-error,.adm-alert-error,.text-error,.adm-alert-banner,.edit-toast,.input-error-text,.field-error,.text-red-500,.text-red-600'))) if (await el.isDisplayed()) text.push(await el.getText());
       return pattern.test(text.join('\n'));
+      } catch (error) {
+        if (error.name === 'StaleElementReferenceError') return false;
+        throw error;
+      }
     }, this.timeout, `Missing validation error ${pattern}`);
   }
   async row(value) {
@@ -87,7 +98,7 @@ export class UI {
     if (alert) { if (accept) await alert.accept(); else await alert.dismiss(); return; }
     const scope = '[role=dialog],.adm-modal,.confirm-dialog,.modal-overlay,.tad-modal-overlay';
     await this.visible(scope);
-    await this.button(accept ? /^(Xác nhận|Confirm|Đóng bài tập|Close Assignment|Khóa tài khoản|Mở khóa tài khoản|Mở khóa|Xóa khỏi lớp|Xóa|Remove|Delete|Confirm.*)$/i : /^(Hủy|Hủy bỏ|Cancel)$/i, scope);
+    await this.button(accept ? /^(Xác nhận|Xác nhận nộp bài|Confirm|Đóng bài tập|Close Assignment|Khóa tài khoản|Mở khóa tài khoản|Mở khóa|Xóa khỏi lớp|Xóa|Remove|Delete|Confirm.*)$/i : /^(Hủy|Hủy bỏ|Kiểm tra lại|Cancel)$/i, scope);
   }
 }
 export function scenario(role, run, prepare) {
@@ -95,12 +106,14 @@ export function scenario(role, run, prepare) {
     data: { role, isolation: 'unique fixture per run/case' },
     prepare: async (cleanup, ctx) => {
       if (ctx.setupError) throw new Error(ctx.setupError);
-      assert.ok(ctx.pool?.users[role], `Missing ${role} fixture`);
+      const loginRole=ctx.variant?.loginRole||role;
+      assert.ok(ctx.pool?.users[loginRole], `Missing ${loginRole} fixture`);
       return prepare?.(ctx, cleanup);
     },
     async run(ctx, fixture) {
       const ui = new UI(ctx);
-      await ctx.step(`Login as dedicated ${role} fixture`, () => ui.login(role));
+      const loginRole=ctx.variant?.loginRole||role;
+      if(!ctx.variant?.skipInitialLogin)await ctx.step(`Login as dedicated ${loginRole} fixture`, () => ui.login(loginRole));
       await run(ctx, ui, fixture);
     }
   };

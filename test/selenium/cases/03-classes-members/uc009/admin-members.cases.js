@@ -1,3 +1,4 @@
+import {reconciled} from "../../../common/flows/reconciled.js";
 import assert from 'node:assert/strict';
 
 import { By, Key } from 'selenium-webdriver';
@@ -20,7 +21,7 @@ MEM_002:admin(async(ctx,ui)=>{await ctx.step('Picker không cho chọn thêm ng�
     await members(ctx,ui);await ui.button(/^(Chọn học viên có sẵn|Thêm học viên|Thêm học viên có sẵn|Add Student|Select Existing Students)$/i);
     const search='input[placeholder^="Tìm kiếm học viên theo tên"],input[placeholder^="Search by name, email, student ID"]';
     await ctx.driver.wait(async()=>await(await ui.visible(search)).isEnabled(),10000);await ui.fill(search,ctx.pool.users.student.email);
-    await ui.has(/Đã tham gia|Đã có trong lớp|Enrolled|already|Không tìm thấy học viên|No students found/i,'body');
+    await ui.has(/Đã tham gia|Đã có trong lớp|đã ở trong lớp|Không còn tài khoản học viên nào khả dụng|Enrolled|already|Không tìm thấy học viên|No students found/i,'body');
     const before=await ctx.pool.get('admin',`/classes/${ctx.pool.class.id}/members`);
     const duplicate=await ctx.pool.request('admin','POST',`/classes/${ctx.pool.class.id}/members`,{studentId:ctx.pool.users.student.id},{allowError:true});
     if(duplicate.status<300&&duplicate.data.memberId){ctx.pool.resources.push({type:'member',id:duplicate.data.memberId,classId:ctx.pool.class.id,studentId:ctx.pool.users.student.id,state:'CREATED'});await ctx.pool.journal();}
@@ -29,6 +30,6 @@ MEM_002:admin(async(ctx,ui)=>{await ctx.step('Picker không cho chọn thêm ng�
     assert.equal(duplicate.status,409);assert.match(duplicate.data.error,/đã có trong lớp|already/i);
     assert.deepEqual(after.data.map(m=>m.memberId).sort(),before.data.map(m=>m.memberId).sort());assert.equal(after.data.filter(m=>m.studentId===ctx.pool.users.student.id).length,1);
   });}),
-MEM_003:admin(async(ctx,ui)=>{await ctx.step('Xóa học viên fixture: Hủy giữ nguyên, Xác nhận mới xóa',async()=>{const c=await ctx.pool.createClass('RemoveMember');await ctx.pool.request('admin','POST',`/classes/${c.id}/members`,{studentId:ctx.pool.users.other.id});await openClass(ctx,ui,c);await ui.rowAction(ctx.pool.users.other.fullName,/Xóa khỏi lớp|Remove from class/i);await ui.confirm(false);assert.equal((await ctx.pool.get('admin',`/classes/${c.id}/members`)).data.length,1);await ui.rowAction(ctx.pool.users.other.fullName,/Xóa khỏi lớp|Remove from class/i);await ui.confirm(true);await ctx.driver.wait(async()=>(await ctx.pool.get('admin',`/classes/${c.id}/members`)).data.length===0,10000);});}),
-MEM_004:admin(async(ctx)=>{await ctx.step('Đối chiếu giới hạn sĩ số',()=>{throw new Blocked('Excel ghi nếu có giới hạn; UC009 không quy định giá trị max hoặc quan hệ với metadata Sĩ số. Cần xác nhận giới hạn trước khi sinh dữ liệu biên.');});})
+MEM_003:admin(async(ctx,ui)=>{await ctx.step(`Xóa học viên fixture: ${ctx.variant.action}`,async()=>{const c=await ctx.pool.createClass('RemoveMember');await ctx.pool.request('admin','POST',`/classes/${c.id}/members`,{studentId:ctx.pool.users.other.id});await openClass(ctx,ui,c);await ui.rowAction(ctx.pool.users.other.fullName,/Xóa khỏi lớp|Remove from class/i);await ui.confirm(ctx.variant.action==='confirm');if(ctx.variant.action==='cancel')assert.equal((await ctx.pool.get('admin',`/classes/${c.id}/members`)).data.length,1);else await ctx.driver.wait(async()=>(await ctx.pool.get('admin',`/classes/${c.id}/members`)).data.length===0,10000);});}),
+MEM_004:reconciled.MEM_004
 };

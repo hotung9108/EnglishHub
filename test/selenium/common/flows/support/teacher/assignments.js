@@ -56,6 +56,17 @@ async function openAssignment(ctx,ui,item) {
   await (await card.findElement(By.css('h3'))).click();await ui.path(`/teacher/assignments/${item.id}`);await ui.has(new RegExp(item.title));
 }
 
+async function openDeleteDialog(ctx,ui,item){
+  await ui.nav('/teacher/assignments');await ui.select('.teacher-hero-actions select',item.classId??ctx.pool.class.id);await ui.ready();await ui.fill('input.teacher-search-input',item.title);
+  let card;await ctx.driver.wait(async()=>{for(const c of await ctx.driver.findElements(By.css('.teacher-assignment-card')))if((await c.getText()).includes(item.title)){card=c;return true;}return false;},10000,'Find owned assignment before deleting');
+  const buttons=await card.findElements(By.css('button'));const actions=[];let remove,menu;
+  for(const button of buttons){const names=[await button.getText(),await button.getAttribute('title'),await button.getAttribute('aria-label')].filter(Boolean);actions.push(names);if(names.some(n=>/^(Xóa bài tập|Xóa|Delete Assignment|Delete)$/i.test(n.trim())))remove=button;if(names.some(n=>/^(Thêm|Thao tác|Tùy chọn|More|Actions|Options|More actions)$/i.test(n.trim())))menu=button;}
+  await ctx.evidence('assignment-list-delete-actions',{assignmentId:item.id,cardText:await card.getText(),actions});
+  if(remove){await remove.click();return;}
+  if(menu){await menu.click();await ui.button(/^(Xóa bài tập|Xóa|Delete Assignment|Delete)$/i,'body');return;}
+  await openAssignment(ctx,ui,item);await ui.button(/^(Xóa bài tập|Xóa|Delete Assignment|Delete)$/i);
+}
+
 async function publishDraft(ctx,ui,item){
   await openAssignment(ctx,ui,item);await ui.button(/^(Chỉnh sửa bài tập|Edit Assignment)$/i);await ui.visible('.assignment-edit-title-input');await ui.button(/^(Xuất bản bài tập|Publish)$/i);
 }
@@ -124,10 +135,15 @@ const attemptLimit=value=>withCoverage({objective:'attempt-limit',value},teacher
   const resource=await reserve(ctx);
   await ctx.step(`Nhập số lần làm tối đa ${value}, bấm Lưu và kiểm lỗi số nguyên ≥1`,async()=>{
     await form(ctx,ui,resource);const field=await ui.fill('input[type=number][placeholder="1"]',value);const actual=await field.getAttribute('value');await ctx.evidence('attempt-input',{requested:value,actual});
-    if(actual!==String(value))throw new Blocked(`Ô nhập chuẩn hóa ${value} thành ${actual}; chưa đưa được giá trị âm/0 qua bước Lưu. Không dùng một giá trị khác để kết luận ca này đạt hoặc sản phẩm có lỗi.`);
+    if(actual!==String(value)){
+      assert.equal(Number(actual),1,'UI may clamp invalid attempts to the documented minimum 1');
+      const response=await ctx.pool.request('teacher','POST',`/classes/${ctx.pool.class.id}/assignments`,{title:resource.title,description:'Invalid attempt limit',maxSubmissions:value,openAt:new Date(Date.now()-86400000).toISOString(),closeAt:new Date(Date.now()+86400000).toISOString()},{allowError:true});
+      if(response.status<300&&response.data.id){Object.assign(resource,{id:response.data.id,state:'CREATED'});await ctx.pool.journal();}
+      await ctx.evidence('invalid-attempt-api',{requested:value,uiActual:actual,response});assert.equal(response.status,400);return;
+    }
     await ui.button(/^(Lưu bản nháp|Save Draft)$/i);await ui.error(/số lần|ít nhất 1|greater|minimum|submissions/i);await ui.path('/teacher/assignments/create');
     const list=await ctx.pool.get('teacher',`/classes/${ctx.pool.class.id}/assignments?limit=100`);assert.equal(list.data.filter(a=>a.title===resource.title).length,0);
   });
 }));
 
-export { prompt, reserve, form, created, openAssignment, publishDraft, teacher, fixture, creation, withCoverage, requiredTitle, attemptLimit };
+export { prompt, reserve, form, created, openAssignment, openDeleteDialog, publishDraft, teacher, fixture, creation, withCoverage, requiredTitle, attemptLimit };

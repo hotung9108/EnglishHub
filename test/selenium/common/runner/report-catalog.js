@@ -27,7 +27,7 @@ export async function collectReports({root,catalogPath}){
    }catch(e){warnings.push({path:relative(root,join(dir,'summary.json')).replaceAll('\\','/'),message:'Bỏ qua summary không đúng định dạng hoặc không đọc được'});}
   }
   if(depth>=5)return;
-  for(const e of entries){if(!e.isDirectory()||e.isSymbolicLink()||e.name.startsWith('.')||['tmp','node_modules','__pycache__'].includes(e.name)||/^[A-Z]+_\d+$/.test(e.name))continue;await visit(join(dir,e.name),depth+1);}
+  for(const e of entries){if(!e.isDirectory()||e.isSymbolicLink()||e.name.startsWith('.')||['tmp','node_modules','__pycache__'].includes(e.name)||/^[A-Z]+_\d+(?:_[A-Z0-9_]+)?$/.test(e.name))continue;await visit(join(dir,e.name),depth+1);}
  }
  await visit(root,0);
  runs.sort((a,b)=>String(b.finishedAt||b.startedAt||'').localeCompare(String(a.finishedAt||a.startedAt||'')));

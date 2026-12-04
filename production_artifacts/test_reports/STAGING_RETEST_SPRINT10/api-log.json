@@ -1,0 +1,1419 @@
+[
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "admin@englishhub.com",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 6512,
+        "fullName": "Admin EnglishHub",
+        "email": "admin@englishhub.com",
+        "role": "ADMIN"
+      }
+    },
+    "durationMs": 778,
+    "at": "2026-11-29T14:04:33.951Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium teacher bajgfgabjf",
+      "email": "sel179596107317150e3c7-teacher-b096f60b9f@example.invalid",
+      "password": "[REDACTED]",
+      "role": "TEACHER"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 6600,
+        "email": "sel179596107317150e3c7-teacher-b096f60b9f@example.invalid",
+        "role": "TEACHER"
+      }
+    },
+    "durationMs": 561,
+    "at": "2026-11-29T14:04:34.517Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "sel179596107317150e3c7-teacher-b096f60b9f@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 6600,
+        "fullName": "Selenium teacher bajgfgabjf",
+        "email": "sel179596107317150e3c7-teacher-b096f60b9f@example.invalid",
+        "role": "TEACHER"
+      }
+    },
+    "durationMs": 606,
+    "at": "2026-11-29T14:04:35.124Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium student ecceeiajbb",
+      "email": "sel179596107317150e3c7-student-ec24e8091b@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 6601,
+        "email": "sel179596107317150e3c7-student-ec24e8091b@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 533,
+    "at": "2026-11-29T14:04:35.658Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "sel179596107317150e3c7-student-ec24e8091b@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 6601,
+        "fullName": "Selenium student ecceeiajbb",
+        "email": "sel179596107317150e3c7-student-ec24e8091b@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 390,
+    "at": "2026-11-29T14:04:36.050Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium outsider ebfggfjbbh",
+      "email": "sel179596107317150e3c7-outsider-4bf66f91b7@example.invalid",
+      "password": "[REDACTED]",
+      "role": "TEACHER"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 6602,
+        "email": "sel179596107317150e3c7-outsider-4bf66f91b7@example.invalid",
+        "role": "TEACHER"
+      }
+    },
+    "durationMs": 616,
+    "at": "2026-11-29T14:04:36.668Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "sel179596107317150e3c7-outsider-4bf66f91b7@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 6602,
+        "fullName": "Selenium outsider ebfggfjbbh",
+        "email": "sel179596107317150e3c7-outsider-4bf66f91b7@example.invalid",
+        "role": "TEACHER"
+      }
+    },
+    "durationMs": 428,
+    "at": "2026-11-29T14:04:37.098Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium other iaaghighbh",
+      "email": "sel179596107317150e3c7-other-80a6786717@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 6603,
+        "email": "sel179596107317150e3c7-other-80a6786717@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 452,
+    "at": "2026-11-29T14:04:37.552Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "sel179596107317150e3c7-other-80a6786717@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 6603,
+        "fullName": "Selenium other iaaghighbh",
+        "email": "sel179596107317150e3c7-other-80a6786717@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 446,
+    "at": "2026-11-29T14:04:37.999Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium locked hbjeafidgf",
+      "email": "sel179596107317150e3c7-locked-7b94058365@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 6604,
+        "email": "sel179596107317150e3c7-locked-7b94058365@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 502,
+    "at": "2026-11-29T14:04:38.504Z"
+  },
+  {
+    "role": "admin",
+    "method": "PATCH",
+    "path": "/admin/users/6604/status",
+    "request": {
+      "status": "LOCKED"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã khoá tài khoản."
+    },
+    "durationMs": 384,
+    "at": "2026-11-29T14:04:38.891Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel179596107317150e3c7-locked-7b94058365%40example.invalid&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 6604,
+          "fullName": "Selenium locked hbjeafidgf",
+          "email": "sel179596107317150e3c7-locked-7b94058365@example.invalid",
+          "role": "STUDENT",
+          "status": "LOCKED"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 294,
+    "at": "2026-11-29T14:04:39.185Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium profile fghhjaabfa",
+      "email": "sel179596107317150e3c7-profile-567790abfa@example.invalid",
+      "password": "[REDACTED]",
+      "role": "ADMIN"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 6605,
+        "email": "sel179596107317150e3c7-profile-567790abfa@example.invalid",
+        "role": "ADMIN"
+      }
+    },
+    "durationMs": 387,
+    "at": "2026-11-29T14:04:39.574Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "sel179596107317150e3c7-profile-567790abfa@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 6605,
+        "fullName": "Selenium profile fghhjaabfa",
+        "email": "sel179596107317150e3c7-profile-567790abfa@example.invalid",
+        "role": "ADMIN"
+      }
+    },
+    "durationMs": 458,
+    "at": "2026-11-29T14:04:40.036Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium empty ccgfdcdiah",
+      "email": "sel179596107317150e3c7-empty-226f3238a7@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 6606,
+        "email": "sel179596107317150e3c7-empty-226f3238a7@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 493,
+    "at": "2026-11-29T14:04:40.530Z"
+  },
+  {
+    "role": null,
+    "method": "POST",
+    "path": "/auth/login",
+    "request": {
+      "email": "sel179596107317150e3c7-empty-226f3238a7@example.invalid",
+      "password": "[REDACTED]"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đăng nhập thành công.",
+      "accessToken": "[REDACTED]",
+      "refreshToken": "[REDACTED]",
+      "user": {
+        "id": 6606,
+        "fullName": "Selenium empty ccgfdcdiah",
+        "email": "sel179596107317150e3c7-empty-226f3238a7@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 598,
+    "at": "2026-11-29T14:04:41.130Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/classes",
+    "request": {
+      "name": "SEL179596107317150e3c7-Main-3e8743",
+      "level": "B1",
+      "teacherId": 6600,
+      "startDate": "2026-11-22",
+      "endDate": "2027-11-29"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo lớp thành công.",
+      "id": 749,
+      "code": "ENG-749"
+    },
+    "durationMs": 372,
+    "at": "2026-11-29T14:04:41.518Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/classes",
+    "request": {
+      "name": "SEL179596107317150e3c7-Foreign-8a38dc",
+      "level": "B1",
+      "teacherId": 6602,
+      "startDate": "2026-11-22",
+      "endDate": "2027-11-29"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo lớp thành công.",
+      "id": 750,
+      "code": "ENG-750"
+    },
+    "durationMs": 650,
+    "at": "2026-11-29T14:04:42.171Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/classes/749/members",
+    "request": {
+      "studentId": 6601
+    },
+    "status": 201,
+    "response": {
+      "message": "Đã thêm học viên vào lớp.",
+      "memberId": 3083
+    },
+    "durationMs": 366,
+    "at": "2026-11-29T14:04:42.539Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/classes/749/members",
+    "request": {
+      "studentId": 6603
+    },
+    "status": 201,
+    "response": {
+      "message": "Đã thêm học viên vào lớp.",
+      "memberId": 3084
+    },
+    "durationMs": 388,
+    "at": "2026-11-29T14:04:42.928Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/classes/750/members",
+    "request": {
+      "studentId": 6603
+    },
+    "status": 201,
+    "response": {
+      "message": "Đã thêm học viên vào lớp.",
+      "memberId": 3085
+    },
+    "durationMs": 318,
+    "at": "2026-11-29T14:04:43.248Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium UiAdmin daajfieejc",
+      "email": "sel179596107317150e3c7-uiadmin-d009f8e492@example.invalid",
+      "password": "[REDACTED]",
+      "role": "ADMIN"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 6607,
+        "email": "sel179596107317150e3c7-uiadmin-d009f8e492@example.invalid",
+        "role": "ADMIN"
+      }
+    },
+    "durationMs": 407,
+    "at": "2026-11-29T14:04:43.657Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/classes/749/assignments",
+    "request": {
+      "title": "SEL179596107317150e3c7-WRITING-290ee45452",
+      "description": "Isolated SRS Selenium fixture",
+      "maxSubmissions": 2,
+      "openAt": "2026-11-28T14:04:44.118Z",
+      "closeAt": "2026-12-06T14:04:44.117Z"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo bài tập thành công.",
+      "id": 2204
+    },
+    "durationMs": 536,
+    "at": "2026-11-29T14:04:44.654Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/assignments/2204/modules",
+    "request": {
+      "skill": "WRITING",
+      "taskType": "ESSAY",
+      "orderIndex": 1,
+      "instructions": "SRS WRITING: describe daily practice in English.",
+      "maxScore": 10
+    },
+    "status": 201,
+    "response": {
+      "message": "Thêm module thành công.",
+      "id": 2280
+    },
+    "durationMs": 687,
+    "at": "2026-11-29T14:04:45.343Z"
+  },
+  {
+    "role": "teacher",
+    "method": "PATCH",
+    "path": "/assignments/2204/status",
+    "request": {
+      "status": "PUBLISHED"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã công bố bài tập."
+    },
+    "durationMs": 459,
+    "at": "2026-11-29T14:04:45.803Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2204&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 237,
+    "at": "2026-11-29T14:04:47.717Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2204&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1609,
+          "assignmentId": 2204,
+          "studentId": 6601,
+          "attemptNumber": 1,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1687,
+              "moduleId": 2280,
+              "skill": "WRITING",
+              "taskType": "ESSAY",
+              "status": "IN_PROGRESS",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 374,
+    "at": "2026-11-29T14:04:53.426Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1609",
+    "status": 200,
+    "response": {
+      "id": 1609,
+      "assignmentId": 2204,
+      "studentId": 6601,
+      "attemptNumber": 1,
+      "status": "IN_PROGRESS",
+      "submittedAt": null,
+      "createdAt": "2026-11-29T14:04:50.389677Z",
+      "modules": [
+        {
+          "id": 1687,
+          "moduleId": 2280,
+          "skill": "WRITING",
+          "taskType": "ESSAY",
+          "status": "IN_PROGRESS",
+          "grading": {
+            "id": 1687,
+            "method": "TEACHER_MANUAL",
+            "status": "PENDING",
+            "finalScore": null,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": null
+          }
+        }
+      ]
+    },
+    "durationMs": 443,
+    "at": "2026-11-29T14:04:54.862Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/classes/749/assignments",
+    "request": {
+      "title": "SEL179596107317150e3c7-READING-638a8cd304",
+      "description": "Isolated SRS Selenium fixture",
+      "maxSubmissions": 2,
+      "openAt": "2026-11-28T14:04:57.983Z",
+      "closeAt": "2026-12-06T14:04:57.983Z"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo bài tập thành công.",
+      "id": 2205
+    },
+    "durationMs": 291,
+    "at": "2026-11-29T14:04:58.275Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/assignments/2205/modules",
+    "request": {
+      "skill": "READING",
+      "taskType": "QUIZ",
+      "orderIndex": 1,
+      "instructions": "SRS READING: describe daily practice in English.",
+      "maxScore": 10
+    },
+    "status": 201,
+    "response": {
+      "message": "Thêm module thành công.",
+      "id": 2281
+    },
+    "durationMs": 576,
+    "at": "2026-11-29T14:04:58.853Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/modules/2281/questions",
+    "request": {
+      "content": "SRS question 1: type apple",
+      "questionType": "SHORT_ANSWER",
+      "correctAnswer": {
+        "correctAnswer": "apple"
+      },
+      "score": 10,
+      "orderIndex": 1
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo câu hỏi thành công.",
+      "id": 1136
+    },
+    "durationMs": 593,
+    "at": "2026-11-29T14:04:59.447Z"
+  },
+  {
+    "role": "teacher",
+    "method": "PATCH",
+    "path": "/assignments/2205/status",
+    "request": {
+      "status": "PUBLISHED"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã công bố bài tập."
+    },
+    "durationMs": 408,
+    "at": "2026-11-29T14:04:59.855Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/assignments/2205/submissions",
+    "status": 201,
+    "response": {
+      "id": 1610,
+      "assignmentId": 2205,
+      "attemptNumber": 1,
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-11-29T14:04:59.376163443Z",
+      "modules": [
+        {
+          "id": 1688,
+          "moduleId": 2281,
+          "skill": "READING",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    "durationMs": 697,
+    "at": "2026-11-29T14:05:00.553Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submission-modules/1688/submit",
+    "request": {
+      "answers": [
+        {
+          "questionId": 1136,
+          "content": {
+            "text": "apple"
+          }
+        }
+      ]
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã nộp phần làm bài.",
+      "submissionModuleId": 1688,
+      "status": "SUBMITTED",
+      "answers": [
+        {
+          "id": 1542,
+          "questionId": 1136,
+          "content": {
+            "text": "apple"
+          },
+          "docStorageKey": null,
+          "docMimeType": null,
+          "docUploadStatus": null,
+          "audioStorageKey": null,
+          "audioMimeType": null,
+          "audioUploadStatus": null
+        }
+      ]
+    },
+    "durationMs": 691,
+    "at": "2026-11-29T14:05:01.245Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submissions/1610/submit",
+    "status": 200,
+    "response": {
+      "message": "Nộp bài thành công.",
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-29T14:05:00.687546295Z"
+    },
+    "durationMs": 473,
+    "at": "2026-11-29T14:05:01.718Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1688/grading",
+    "status": 200,
+    "response": {
+      "id": 1688,
+      "method": "AUTO",
+      "status": "COMPLETED",
+      "finalScore": 10
+    },
+    "durationMs": 997,
+    "at": "2026-11-29T14:05:02.716Z"
+  },
+  {
+    "role": "teacher",
+    "method": "PUT",
+    "path": "/gradings/1688",
+    "request": {
+      "finalScore": 8.5,
+      "finalFeedback": "Preserved grade test",
+      "note": "FE-101 soft-delete preservation"
+    },
+    "status": 200,
+    "response": {
+      "message": "Cập nhật điểm thành công."
+    },
+    "durationMs": 905,
+    "at": "2026-11-29T14:05:03.622Z"
+  },
+  {
+    "role": "teacher",
+    "method": "DELETE",
+    "path": "/assignments/2205",
+    "status": 200,
+    "response": {
+      "message": "Đã xoá bài tập."
+    },
+    "durationMs": 413,
+    "at": "2026-11-29T14:05:04.037Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/gradings/1688",
+    "status": 200,
+    "response": {
+      "id": 1688,
+      "submissionModuleId": 1688,
+      "method": "TEACHER_MANUAL",
+      "status": "COMPLETED",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": 8.5,
+      "finalFeedback": "Preserved grade test",
+      "maxScoreSnapshot": 10,
+      "reviewedBy": 6600,
+      "reviewedAt": "2026-11-29T14:05:02.51124Z",
+      "gradedAt": "2026-11-29T14:05:02.51124Z",
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 240,
+    "at": "2026-11-29T14:05:04.278Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/classes/749/assignments",
+    "request": {
+      "title": "SEL179596107317150e3c7-READING-65f7e1597d",
+      "description": "Isolated SRS Selenium fixture",
+      "maxSubmissions": 2,
+      "openAt": "2026-11-28T14:05:04.280Z",
+      "closeAt": "2026-12-06T14:05:04.279Z"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo bài tập thành công.",
+      "id": 2206
+    },
+    "durationMs": 197,
+    "at": "2026-11-29T14:05:04.477Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/assignments/2206/modules",
+    "request": {
+      "skill": "READING",
+      "taskType": "QUIZ",
+      "orderIndex": 1,
+      "instructions": "SRS READING: describe daily practice in English.",
+      "maxScore": 10
+    },
+    "status": 201,
+    "response": {
+      "message": "Thêm module thành công.",
+      "id": 2282
+    },
+    "durationMs": 548,
+    "at": "2026-11-29T14:05:05.027Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/modules/2282/questions",
+    "request": {
+      "content": "SRS question 1: type apple",
+      "questionType": "SHORT_ANSWER",
+      "correctAnswer": {
+        "correctAnswer": "apple"
+      },
+      "score": 10,
+      "orderIndex": 1
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo câu hỏi thành công.",
+      "id": 1137
+    },
+    "durationMs": 509,
+    "at": "2026-11-29T14:05:05.538Z"
+  },
+  {
+    "role": "teacher",
+    "method": "PATCH",
+    "path": "/assignments/2206/status",
+    "request": {
+      "status": "PUBLISHED"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã công bố bài tập."
+    },
+    "durationMs": 401,
+    "at": "2026-11-29T14:05:05.940Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/classes/749/assignments",
+    "request": {
+      "title": "SEL179596107317150e3c7-READING-a5d60770f1",
+      "description": "Isolated SRS Selenium fixture",
+      "maxSubmissions": 2,
+      "openAt": "2026-11-28T14:05:09.686Z",
+      "closeAt": "2026-12-06T14:05:09.685Z"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo bài tập thành công.",
+      "id": 2207
+    },
+    "durationMs": 257,
+    "at": "2026-11-29T14:05:09.943Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/assignments/2207/modules",
+    "request": {
+      "skill": "READING",
+      "taskType": "QUIZ",
+      "orderIndex": 1,
+      "instructions": "SRS READING: describe daily practice in English.",
+      "maxScore": 10
+    },
+    "status": 201,
+    "response": {
+      "message": "Thêm module thành công.",
+      "id": 2283
+    },
+    "durationMs": 489,
+    "at": "2026-11-29T14:05:10.434Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/modules/2283/questions",
+    "request": {
+      "content": "SRS question 1: type apple",
+      "questionType": "SHORT_ANSWER",
+      "correctAnswer": {
+        "correctAnswer": "apple"
+      },
+      "score": 10,
+      "orderIndex": 1
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo câu hỏi thành công.",
+      "id": 1138
+    },
+    "durationMs": 772,
+    "at": "2026-11-29T14:05:11.206Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/assignments/2207/modules",
+    "request": {
+      "skill": "WRITING",
+      "taskType": "ESSAY",
+      "orderIndex": 2,
+      "maxScore": 10,
+      "instructions": "Please write an essay of at least 20 words about technology."
+    },
+    "status": 201,
+    "response": {
+      "message": "Thêm module thành công.",
+      "id": 2284
+    },
+    "durationMs": 617,
+    "at": "2026-11-29T14:05:11.824Z"
+  },
+  {
+    "role": "teacher",
+    "method": "PATCH",
+    "path": "/assignments/2207/status",
+    "request": {
+      "status": "PUBLISHED"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã công bố bài tập."
+    },
+    "durationMs": 464,
+    "at": "2026-11-29T14:05:12.289Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2207&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 222,
+    "at": "2026-11-29T14:05:13.734Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2207&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1611,
+          "assignmentId": 2207,
+          "studentId": 6601,
+          "attemptNumber": 1,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1689,
+              "moduleId": 2283,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "IN_PROGRESS",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            },
+            {
+              "id": 1690,
+              "moduleId": 2284,
+              "skill": "WRITING",
+              "taskType": "ESSAY",
+              "status": "IN_PROGRESS",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 479,
+    "at": "2026-11-29T14:05:19.108Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1611",
+    "status": 200,
+    "response": {
+      "id": 1611,
+      "assignmentId": 2207,
+      "studentId": 6601,
+      "attemptNumber": 1,
+      "status": "IN_PROGRESS",
+      "submittedAt": null,
+      "createdAt": "2026-11-29T14:05:15.560509Z",
+      "modules": [
+        {
+          "id": 1689,
+          "moduleId": 2283,
+          "skill": "READING",
+          "taskType": "QUIZ",
+          "status": "GRADED",
+          "grading": {
+            "id": 1689,
+            "method": "AUTO",
+            "status": "COMPLETED",
+            "finalScore": 10,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": null
+          }
+        },
+        {
+          "id": 1690,
+          "moduleId": 2284,
+          "skill": "WRITING",
+          "taskType": "ESSAY",
+          "status": "IN_PROGRESS",
+          "grading": {
+            "id": 1690,
+            "method": "TEACHER_MANUAL",
+            "status": "PENDING",
+            "finalScore": null,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": null
+          }
+        }
+      ]
+    },
+    "durationMs": 326,
+    "at": "2026-11-29T14:05:22.412Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/classes",
+    "request": {
+      "name": "SEL179596107317150e3c7-AutoClassA-1a4391",
+      "level": "B1",
+      "teacherId": 6600,
+      "startDate": "2026-11-22",
+      "endDate": "2027-11-29"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo lớp thành công.",
+      "id": 751,
+      "code": "ENG-751"
+    },
+    "durationMs": 381,
+    "at": "2026-11-29T14:05:26.045Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/classes",
+    "request": {
+      "name": "SEL179596107317150e3c7-AutoClassB-b4c417",
+      "level": "B1",
+      "teacherId": 6600,
+      "startDate": "2026-11-22",
+      "endDate": "2027-11-29"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo lớp thành công.",
+      "id": 752,
+      "code": "ENG-752"
+    },
+    "durationMs": 325,
+    "at": "2026-11-29T14:05:26.372Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/classes",
+    "request": {
+      "name": "SEL179596107317150e3c7-CustomClassTest-603c14",
+      "level": "B1",
+      "teacherId": 6600,
+      "startDate": "2026-11-22",
+      "endDate": "2027-11-29",
+      "code": "QA-CODE-126374"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo lớp thành công.",
+      "id": 753,
+      "code": "ENG-753"
+    },
+    "durationMs": 403,
+    "at": "2026-11-29T14:05:26.778Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/751",
+    "status": 200,
+    "response": {
+      "id": 751,
+      "code": "ENG-751",
+      "name": "SEL179596107317150e3c7-AutoClassA-1a4391",
+      "level": "B1",
+      "description": null,
+      "startDate": "2026-11-22",
+      "endDate": "2027-11-29",
+      "status": "ACTIVE",
+      "teacher": {
+        "id": 6600,
+        "fullName": "Selenium teacher bajgfgabjf"
+      },
+      "memberCount": 0
+    },
+    "durationMs": 224,
+    "at": "2026-11-29T14:05:27.004Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/752",
+    "status": 200,
+    "response": {
+      "id": 752,
+      "code": "ENG-752",
+      "name": "SEL179596107317150e3c7-AutoClassB-b4c417",
+      "level": "B1",
+      "description": null,
+      "startDate": "2026-11-22",
+      "endDate": "2027-11-29",
+      "status": "ACTIVE",
+      "teacher": {
+        "id": 6600,
+        "fullName": "Selenium teacher bajgfgabjf"
+      },
+      "memberCount": 0
+    },
+    "durationMs": 303,
+    "at": "2026-11-29T14:05:27.309Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/753",
+    "status": 200,
+    "response": {
+      "id": 753,
+      "code": "ENG-753",
+      "name": "SEL179596107317150e3c7-CustomClassTest-603c14",
+      "level": "B1",
+      "description": null,
+      "startDate": "2026-11-22",
+      "endDate": "2027-11-29",
+      "status": "ACTIVE",
+      "teacher": {
+        "id": 6600,
+        "fullName": "Selenium teacher bajgfgabjf"
+      },
+      "memberCount": 0
+    },
+    "durationMs": 233,
+    "at": "2026-11-29T14:05:27.543Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/classes/749/assignments",
+    "request": {
+      "title": "SEL179596107317150e3c7-READING-b1b89e1f93",
+      "description": "Isolated SRS Selenium fixture",
+      "maxSubmissions": 2,
+      "openAt": "2026-11-28T14:05:27.597Z",
+      "closeAt": "2026-12-06T14:05:27.596Z"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo bài tập thành công.",
+      "id": 2208
+    },
+    "durationMs": 275,
+    "at": "2026-11-29T14:05:27.872Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/assignments/2208/modules",
+    "request": {
+      "skill": "READING",
+      "taskType": "QUIZ",
+      "orderIndex": 1,
+      "instructions": "SRS READING: describe daily practice in English.",
+      "maxScore": 10
+    },
+    "status": 201,
+    "response": {
+      "message": "Thêm module thành công.",
+      "id": 2285
+    },
+    "durationMs": 425,
+    "at": "2026-11-29T14:05:28.299Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/modules/2285/questions",
+    "request": {
+      "content": "SRS question 1: type apple",
+      "questionType": "SHORT_ANSWER",
+      "correctAnswer": {
+        "correctAnswer": "apple"
+      },
+      "score": 10,
+      "orderIndex": 1
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo câu hỏi thành công.",
+      "id": 1139
+    },
+    "durationMs": 678,
+    "at": "2026-11-29T14:05:28.979Z"
+  },
+  {
+    "role": "teacher",
+    "method": "PUT",
+    "path": "/modules/2285",
+    "request": {
+      "maxScore": 20
+    },
+    "status": 200,
+    "response": {
+      "message": "Cập nhật module thành công."
+    },
+    "durationMs": 660,
+    "at": "2026-11-29T14:05:29.641Z"
+  },
+  {
+    "role": "teacher",
+    "method": "PATCH",
+    "path": "/assignments/2208/status",
+    "request": {
+      "status": "PUBLISHED"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã công bố bài tập."
+    },
+    "durationMs": 451,
+    "at": "2026-11-29T14:05:30.093Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/assignments/2208/submissions",
+    "status": 201,
+    "response": {
+      "id": 1612,
+      "assignmentId": 2208,
+      "attemptNumber": 1,
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-11-29T14:05:29.652810237Z",
+      "modules": [
+        {
+          "id": 1691,
+          "moduleId": 2285,
+          "skill": "READING",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    "durationMs": 749,
+    "at": "2026-11-29T14:05:30.843Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submission-modules/1691/submit",
+    "request": {
+      "answers": [
+        {
+          "questionId": 1139,
+          "content": {
+            "text": "apple"
+          }
+        }
+      ]
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã nộp phần làm bài.",
+      "submissionModuleId": 1691,
+      "status": "SUBMITTED",
+      "answers": [
+        {
+          "id": 1544,
+          "questionId": 1139,
+          "content": {
+            "text": "apple"
+          },
+          "docStorageKey": null,
+          "docMimeType": null,
+          "docUploadStatus": null,
+          "audioStorageKey": null,
+          "audioMimeType": null,
+          "audioUploadStatus": null
+        }
+      ]
+    },
+    "durationMs": 793,
+    "at": "2026-11-29T14:05:31.637Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submissions/1612/submit",
+    "status": 200,
+    "response": {
+      "message": "Nộp bài thành công.",
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-29T14:05:30.990953078Z"
+    },
+    "durationMs": 359,
+    "at": "2026-11-29T14:05:31.997Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1691/grading",
+    "status": 200,
+    "response": {
+      "id": 1691,
+      "method": "AUTO",
+      "status": "COMPLETED",
+      "finalScore": 10
+    },
+    "durationMs": 408,
+    "at": "2026-11-29T14:05:32.406Z"
+  },
+  {
+    "role": "teacher",
+    "method": "PUT",
+    "path": "/gradings/1691",
+    "request": {
+      "finalScore": 16,
+      "finalFeedback": "Graded raw 16 of 20 = 8.0 of 10.0",
+      "note": "FE-112 normalized scale verification"
+    },
+    "status": 200,
+    "response": {
+      "message": "Cập nhật điểm thành công."
+    },
+    "durationMs": 833,
+    "at": "2026-11-29T14:05:33.241Z"
+  }
+]

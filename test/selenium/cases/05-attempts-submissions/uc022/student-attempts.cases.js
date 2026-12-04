@@ -13,7 +13,7 @@ import { Blocked } from "../../../common/runner/core.js";
 import { essay, attempts, assignmentCard, overview, start, answer, submit, verifySubmitted, saveQuizAnswers, student, record } from "../../../common/flows/support/student/attempts.js";
 
 export const cases = {
-DO_019:student(async(ctx,ui,{item})=>{for(let i=1;i<=2;i++)await ctx.step(`Làm và nộp lượt ${i}/2`,async()=>{await start(ctx,ui,item);await answer(ctx,ui,item);await submit(ctx,ui,item);await verifySubmitted(ctx,item,i);});await ctx.step('Hết lượt: không cho làm lại; nút Xem kết quả vẫn được dùng',async()=>{
+DO_019:student(async(ctx,ui,{item})=>{for(let n=0;n<ctx.variant.seed;n++)await ctx.pool.submitted(item);if(ctx.variant.seed<2)for(const i of [ctx.variant.seed+1])await ctx.step(`Làm và nộp lượt ${i}/2`,async()=>{await start(ctx,ui,item);await answer(ctx,ui,item);await submit(ctx,ui,item);await verifySubmitted(ctx,item,i);});if(ctx.variant.seed===2)await ctx.step('Hết lượt: không cho làm lại; nút Xem kết quả vẫn được dùng',async()=>{
     await overview(ctx,ui,item);const cta=await ui.visible('.overview-cta-btn');const label=await cta.getText();const enabled=await cta.isEnabled();
     if(enabled){assert.match(label,/Xem kết quả|View.*result/i);await cta.click();await ctx.driver.wait(async()=>new URL(await ctx.driver.getCurrentUrl()).pathname.startsWith('/student/submissions/'),10000);}
     const denied=await ctx.pool.request('student','POST',`/assignments/${item.id}/submissions`,undefined,{allowError:true});const history=await attempts(ctx,item);
