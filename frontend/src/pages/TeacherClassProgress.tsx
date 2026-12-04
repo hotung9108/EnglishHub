@@ -373,12 +373,22 @@ export const TeacherClassProgress: React.FC = () => {
       let daysLeft = 0;
       let status: 'open' | 'closed' | 'upcoming' = 'open';
 
-      if (closeDate) {
+      if (a.status === 'DRAFT') {
+        status = 'upcoming';
+        if (closeDate) {
+          const diffMs = closeDate.getTime() - loadedAt;
+          daysLeft = Math.max(0, Math.ceil(diffMs / (1000 * 60 * 60 * 24)));
+        }
+      } else if (a.status === 'CLOSED') {
+        status = 'closed';
+        if (closeDate) {
+          const diffMs = closeDate.getTime() - loadedAt;
+          daysLeft = Math.max(0, Math.ceil(diffMs / (1000 * 60 * 60 * 24)));
+        }
+      } else if (closeDate) {
         const diffMs = closeDate.getTime() - loadedAt;
         daysLeft = Math.max(0, Math.ceil(diffMs / (1000 * 60 * 60 * 24)));
-        if (diffMs < 0) status = 'closed';
-        else if (a.status === 'DRAFT') status = 'upcoming';
-        else status = 'open';
+        status = diffMs < 0 ? 'closed' : 'open';
       }
 
       const detectedSkills = detectAllSkills(a, subs);
@@ -1182,8 +1192,8 @@ export const TeacherClassProgress: React.FC = () => {
                       </span>
                     )}
                   </div>
-                  <span className={`tcd-status-chip ${hw.status === 'open' ? 'ontime' : 'support'}`}>
-                    {hw.status === 'open' ? (isVi ? 'Đang mở' : 'Open') : (isVi ? 'Đã đóng' : 'Closed')}
+                  <span className={`tcd-status-chip ${hw.status === 'open' ? 'ontime' : hw.status === 'upcoming' ? 'neutral' : 'support'}`}>
+                    {hw.status === 'open' ? (isVi ? 'Đang mở' : 'Open') : hw.status === 'upcoming' ? (isVi ? 'Bản nháp' : 'Draft') : (isVi ? 'Đã đóng' : 'Closed')}
                   </span>
                 </div>
 

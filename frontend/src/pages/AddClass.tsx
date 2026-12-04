@@ -25,6 +25,7 @@ export const AddClass: React.FC = () => {
   const [submitError, setSubmitError] = useState<string | null>(null);
   const [nameError, setNameError] = useState(false);
   const [teacherError, setTeacherError] = useState(false);
+  const [maxStudentsError, setMaxStudentsError] = useState<string | null>(null);
 
   const [suggestedClassCode] = useState(() => `ENG-2026-${Math.floor(1000 + Math.random() * 9000)}`);
   const [formData, setFormData] = useState({
@@ -37,7 +38,7 @@ export const AddClass: React.FC = () => {
     teacherId: '',
     teacherName: '',
     schedule: 'T2 - T4 - T6 (18:00 - 20:00)',
-    maxStudents: 20,
+    maxStudents: '20',
     notes: ''
   });
 
@@ -89,6 +90,18 @@ export const AddClass: React.FC = () => {
     return hasTeacher;
   };
 
+  const validateMaxStudents = (rawValue: string): string | null => {
+    const trimmed = rawValue.trim();
+    if (!trimmed || !/^-?\d+$/.test(trimmed)) {
+      return isVi ? 'Sĩ số tối đa phải là số nguyên từ 1 đến 150.' : 'Maximum capacity must be an integer between 1 and 150.';
+    }
+    const num = Number(trimmed);
+    if (!Number.isInteger(num) || num < 1 || num > 150) {
+      return isVi ? 'Sĩ số tối đa phải nằm trong khoảng từ 1 đến 150 học viên.' : 'Maximum capacity must be between 1 and 150 students.';
+    }
+    return null;
+  };
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!formData.name.trim()) {
@@ -114,12 +127,19 @@ export const AddClass: React.FC = () => {
       toast.warning(isVi ? 'Vui lòng phân công giảng viên cho lớp.' : 'Please assign a teacher.');
       return;
     }
+    const capacityErr = validateMaxStudents(formData.maxStudents);
+    if (capacityErr) {
+      setMaxStudentsError(capacityErr);
+      setCurrentStep(3);
+      return;
+    }
+    setMaxStudentsError(null);
 
     try {
       setSubmitting(true);
       setSubmitError(null);
 
-      const description = `Sĩ số: ${formData.maxStudents || 25} • ${formData.schedule}${formData.room ? ` • ${formData.room}` : ''}${formData.notes ? ` • ${formData.notes}` : ''}`;
+      const description = `Sĩ số: ${Number(formData.maxStudents)} • ${formData.schedule}${formData.room ? ` • ${formData.room}` : ''}${formData.notes ? ` • ${formData.notes}` : ''}`;
 
       await classService.create({
         name: formData.name.trim(),
@@ -401,13 +421,30 @@ export const AddClass: React.FC = () => {
             {currentStep === 3 && (
               <div style={{ display: 'flex', flexDirection: 'column', gap: '18px' }}>
                 <div className="adm-form-group">
-                  <label className="adm-form-label">{isVi ? 'Sĩ số tối đa' : 'Maximum Capacity'}</label>
+                  <label className="adm-form-label" htmlFor="add-class-max-students">
+                    {isVi ? 'Sĩ số tối đa (1–150)' : 'Maximum Capacity (1–150)'}
+                  </label>
                   <input 
+                    id="add-class-max-students"
                     type="number"
-                    className="input"
+                    min={1}
+                    max={150}
+                    className={`input ${maxStudentsError ? 'adm-input-error' : ''}`}
                     value={formData.maxStudents}
-                    onChange={(e) => setFormData({ ...formData, maxStudents: parseInt(e.target.value) || 20 })}
+                    aria-invalid={Boolean(maxStudentsError)}
+                    aria-describedby={maxStudentsError ? 'class-max-students-error' : undefined}
+                    onChange={(e) => {
+                      const nextVal = e.target.value;
+                      setFormData({ ...formData, maxStudents: nextVal });
+                      setMaxStudentsError(validateMaxStudents(nextVal));
+                    }}
+                    onBlur={() => setMaxStudentsError(validateMaxStudents(formData.maxStudents))}
                   />
+                  {maxStudentsError && (
+                    <span id="class-max-students-error" className="adm-form-field-error" role="alert">
+                      {maxStudentsError}
+                    </span>
+                  )}
                 </div>
 
                 <div className="adm-form-group">

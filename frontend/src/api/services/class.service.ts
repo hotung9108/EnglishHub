@@ -56,6 +56,7 @@ export interface UpdateClassPayload {
   code?: string;
   level?: string;
   description?: string;
+  startDate?: string;
   endDate?: string;
   status?: ClassStatus;
   teacherId?: number;
