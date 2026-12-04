@@ -26,7 +26,6 @@ import {
   type SubmissionListItem,
   type SubmissionModuleDetailResponse,
   type SubmissionSkill,
-  type SubmittedAnswerItem
 } from '../api/services/submission.service';
 import { assignmentService, type AssignmentDetail } from '../api/services/assignment.service';
 import { questionService, extractMcqOptions, extractShortAnswerText } from '../api/services/question.service';
@@ -39,65 +38,18 @@ import {
   type StudentAnnotationCategory,
 } from '../utils/annotationCategory.utils';
 import { extractAnnotationSnippet, extractAnswerContentText, extractTranscriptText } from '../utils/annotationSnippet.utils';
+import {
+  ANNOTATION_FILTER_OPTIONS,
+  extractAnswerText,
+  resolveRetryModuleId,
+  type DisplayAnnotation,
+  type QuestionDisplayItem,
+} from '../utils/studentSubmissionResult.utils';
 import { useStudentSubmissionPolling } from '../hooks/useStudentSubmissionPolling';
 import '../styles/student-result.css';
 
-interface DisplayAnnotation {
-  id: number;
-  type: StudentAnnotationCategory;
-  badgeLabel: string;
-  original: string;
-  suggestion: string | null;
-  explanation: string;
-  teacherNote?: string;
-  approved: boolean;
-  startOffset?: number;
-  endOffset?: number;
-}
-
-const ANNOTATION_FILTER_OPTIONS: ReadonlyArray<{
-  category: StudentAnnotationCategory;
-  labelKey: string;
-}> = [
-  { category: 'grammar', labelKey: 'studentResult.filterGrammar' },
-  { category: 'vocabulary', labelKey: 'studentResult.filterVocab' },
-  { category: 'cohesion', labelKey: 'studentResult.filterCohesion' },
-  { category: 'punctuation', labelKey: 'studentResult.filterPunctuation' },
-  { category: 'spelling', labelKey: 'studentResult.filterSpelling' },
-  { category: 'pronunciation', labelKey: 'studentResult.filterPronunciation' },
-  { category: 'fluency', labelKey: 'studentResult.filterFluency' },
-  { category: 'positive', labelKey: 'studentResult.filterPositive' },
-];
-
-interface QuestionDisplayItem {
-  id: number;
-  questionNumber: number;
-  prompt: string;
-  questionType: string;
-  options: { key: string; text: string }[];
-  studentAnswer: string;
-  correctAnswer: string;
-  isCorrect?: boolean;
-  explanation?: string;
-}
-
-function extractAnswerText(answers: SubmittedAnswerItem[] | undefined): string {
-  return extractAnswerContentText(answers);
-}
-
-// eslint-disable-next-line react-refresh/only-export-components -- exported for focused retry-selection coverage
-export function resolveRetryModuleId(
-  modules: SubmissionDetail['modules'] | undefined,
-  selectedModuleId: number | null,
-  moduleDetailId: number | undefined,
-): number | null {
-  if (!modules?.length) return null;
-
-  return modules.find(module => module.id === selectedModuleId)?.id
-    ?? modules.find(module => module.id === moduleDetailId)?.id
-    ?? modules[0]?.id
-    ?? null;
-}
+// eslint-disable-next-line react-refresh/only-export-components -- re-exported for focused retry-selection coverage
+export { resolveRetryModuleId };
 
 export const StudentSubmissionResult: React.FC = () => {
   const { id } = useParams<{ id: string }>();
