@@ -166,11 +166,7 @@ export const ClassDetails: React.FC = () => {
   const handleSaveSettings = async (e: React.FormEvent) => {
     e.preventDefault();
     if (classNumericId === null) return;
-    if (!settingsForm.startDate) {
-      setSettingsDateError(isVi ? 'Vui lòng chọn ngày bắt đầu.' : 'Please select a start date.');
-      return;
-    }
-    if (settingsForm.endDate && settingsForm.endDate < settingsForm.startDate) {
+    if (settingsForm.startDate && settingsForm.endDate && settingsForm.endDate < settingsForm.startDate) {
       setSettingsDateError(isVi ? 'Ngày kết thúc phải sau hoặc bằng ngày bắt đầu.' : 'End date must be on or after start date.');
       return;
     }
@@ -782,7 +778,7 @@ export const ClassDetails: React.FC = () => {
                       <div className="adm-form-grid">
                         <div className="adm-form-group">
                           <label className="adm-form-label" htmlFor="class-settings-start-date">
-                            {isVi ? 'Ngày bắt đầu *' : 'Start Date *'}
+                            {isVi ? 'Ngày bắt đầu' : 'Start Date'}
                           </label>
                           <input
                             id="class-settings-start-date"
