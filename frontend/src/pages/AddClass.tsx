@@ -9,6 +9,7 @@ import { useToast } from '../components/common/ToastContext';
 import { classService } from '../api/services/class.service';
 import { userService } from '../api/services/user.service';
 import type { UserListItem } from '../api/services/user.service';
+import { useSubmitGuard } from '../hooks/useSubmitGuard';
 import { TeacherPicker } from '../components/classes/TeacherPicker';
 import { ScheduleBuilder } from '../components/classes/ScheduleBuilder';
 
@@ -22,6 +23,7 @@ export const AddClass: React.FC = () => {
   const [teachers, setTeachers] = useState<UserListItem[]>([]);
   const [loadingTeachers, setLoadingTeachers] = useState(false);
   const [submitting, setSubmitting] = useState(false);
+  const submitGuard = useSubmitGuard();
   const [submitError, setSubmitError] = useState<string | null>(null);
   const [nameError, setNameError] = useState(false);
   const [teacherError, setTeacherError] = useState(false);
@@ -135,6 +137,8 @@ export const AddClass: React.FC = () => {
     }
     setMaxStudentsError(null);
 
+    if (!submitGuard.tryAcquire()) return;
+
     try {
       setSubmitting(true);
       setSubmitError(null);
@@ -158,6 +162,7 @@ export const AddClass: React.FC = () => {
       setSubmitError(msg);
       toast.error(msg);
     } finally {
+      submitGuard.release();
       setSubmitting(false);
     }
   };

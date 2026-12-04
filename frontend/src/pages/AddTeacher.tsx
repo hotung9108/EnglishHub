@@ -5,6 +5,7 @@ import {
 } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
 import { useToast } from '../components/common/ToastContext';
+import { useSubmitGuard } from '../hooks/useSubmitGuard';
 import { validateFullName } from '../utils/nameValidation';
 import { userService } from '../api/services/user.service';
 import { classService } from '../api/services/class.service';
@@ -21,6 +22,7 @@ export const AddTeacher: React.FC = () => {
   const [classes, setClasses] = useState<ClassSummary[]>([]);
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
+  const submitGuard = useSubmitGuard();
   const [createdCredentials, setCreatedCredentials] = useState<{
     fullName: string;
     email: string;
@@ -99,6 +101,7 @@ export const AddTeacher: React.FC = () => {
       return;
     }
     setNameError('');
+    if (!submitGuard.tryAcquire()) return;
 
     try {
       setSubmitting(true);
@@ -128,6 +131,7 @@ export const AddTeacher: React.FC = () => {
         setSubmitError(msg);
       }
     } finally {
+      submitGuard.release();
       setSubmitting(false);
     }
   };
