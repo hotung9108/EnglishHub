@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { 
-  ArrowLeft, ArrowRight, Check, Award, Loader2, AlertCircle
+  ArrowLeft, ArrowRight, Check, Award, Loader2, AlertCircle, Copy, CheckCircle2, X
 } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
 import { useToast } from '../components/common/ToastContext';
@@ -21,10 +21,15 @@ export const AddTeacher: React.FC = () => {
   const [classes, setClasses] = useState<ClassSummary[]>([]);
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
+  const [createdCredentials, setCreatedCredentials] = useState<{
+    fullName: string;
+    email: string;
+    password: string;
+  } | null>(null);
+  const [copiedPassword, setCopiedPassword] = useState(false);
 
   const [formData, setFormData] = useState({
     name: '',
-    code: '',
     email: '',
     phone: '',
     password: '',
@@ -99,16 +104,21 @@ export const AddTeacher: React.FC = () => {
       setSubmitting(true);
       setSubmitError(null);
 
+      const initialPassword = formData.password.trim() || 'Teacher123!';
       await userService.createUser({
         role: 'TEACHER',
         fullName: valResult.normalized,
         email: formData.email.trim(),
-        password: formData.password || 'Teacher123!',
+        password: initialPassword,
         specialization: formData.certs || undefined
       });
 
       toast.success(isVi ? 'Thêm giảng viên thành công!' : 'Teacher created successfully!');
-      navigate('/admin/teachers');
+      setCreatedCredentials({
+        fullName: valResult.normalized,
+        email: formData.email.trim(),
+        password: initialPassword,
+      });
     } catch (err: unknown) {
       if (parseApiError(err).statusCode === 409) {
         setEmailError('duplicate');
@@ -235,28 +245,15 @@ export const AddTeacher: React.FC = () => {
                   )}
                 </div>
 
-                <div className="adm-form-grid">
-                  <div className="adm-form-group">
-                    <label className="adm-form-label">{isVi ? 'Mã định danh (GV Code)' : 'Faculty Code'}</label>
-                    <input 
-                      type="text"
-                      className="input font-mono"
-                      placeholder={isVi ? 'Tự sinh hoặc nhập' : 'Auto-assigned'}
-                      value={formData.code}
-                      onChange={(e) => setFormData({ ...formData, code: e.target.value })}
-                    />
-                  </div>
-
-                  <div className="adm-form-group">
-                    <label className="adm-form-label">{isVi ? 'Số điện thoại' : 'Phone'}</label>
-                    <input 
-                      type="text"
-                      className="input"
-                      placeholder="0912-345-678"
-                      value={formData.phone}
-                      onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                    />
-                  </div>
+                <div className="adm-form-group">
+                  <label className="adm-form-label">{isVi ? 'Số điện thoại' : 'Phone'}</label>
+                  <input 
+                    type="text"
+                    className="input"
+                    placeholder="0912-345-678"
+                    value={formData.phone}
+                    onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                  />
                 </div>
 
                 <div className="adm-form-group">
@@ -435,7 +432,7 @@ export const AddTeacher: React.FC = () => {
                   {formData.name || (isVi ? 'Họ và tên giảng viên' : 'Teacher Full Name')}
                 </h3>
                 <span className="font-mono text-primary font-semibold adm-preview-code">
-                  {formData.code || 'GV-NEW'}
+                  {isVi ? 'Giảng viên' : 'TEACHER'}
                 </span>
               </div>
             </div>
@@ -454,6 +451,97 @@ export const AddTeacher: React.FC = () => {
           </div>
         </div>
       </div>
+
+      {createdCredentials && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="teacher-initial-password-title"
+          style={{
+            position: 'fixed',
+            inset: 0,
+            zIndex: 99990,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            background: 'rgba(0, 0, 0, 0.55)',
+            backdropFilter: 'blur(4px)',
+            padding: '16px',
+          }}
+        >
+          <div
+            style={{
+              background: 'var(--surface, #FFFFFF)',
+              color: 'var(--text-primary, #171412)',
+              borderRadius: '12px',
+              boxShadow: '0 20px 40px rgba(0, 0, 0, 0.25)',
+              border: '1px solid var(--border-color, #EAE6DF)',
+              width: '100%',
+              maxWidth: '460px',
+              padding: '24px',
+              display: 'flex',
+              flexDirection: 'column',
+              gap: '16px',
+            }}
+          >
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderBottom: '1px solid var(--border-color, #EAE6DF)', paddingBottom: '12px' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: 'var(--color-success, #16A34A)' }}>
+                <CheckCircle2 size={20} />
+                <h3 id="teacher-initial-password-title" style={{ margin: 0, fontSize: '16px', fontWeight: 600 }}>
+                  {isVi ? 'Thông tin mật khẩu khởi tạo' : 'Initial Teacher Password'}
+                </h3>
+              </div>
+              <button
+                type="button"
+                className="btn-ghost"
+                aria-label={isVi ? 'Đóng' : 'Close'}
+                onClick={() => navigate('/admin/teachers')}
+                style={{ padding: '4px', cursor: 'pointer', border: 'none', background: 'transparent' }}
+              >
+                <X size={18} />
+              </button>
+            </div>
+            <p style={{ margin: 0, fontSize: '13px', color: 'var(--text-secondary, #736B63)', lineHeight: 1.5 }}>
+              {isVi
+                ? 'Vui lòng sao chép và gửi mật khẩu khởi tạo lần đầu này cho giảng viên để đăng nhập.'
+                : 'Please copy and share this initial password with the teacher for first-time login.'}
+            </p>
+            <div style={{ padding: '12px', background: 'var(--surface-dim, #F5F5F4)', borderRadius: '8px', border: '1px solid var(--border-color, #EAE6DF)' }}>
+              <div style={{ fontSize: '12px', color: 'var(--text-secondary, #736B63)', marginBottom: '8px', fontWeight: 500 }}>
+                {createdCredentials.fullName} ({createdCredentials.email})
+              </div>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '8px', background: 'var(--surface, #FFFFFF)', padding: '10px 12px', borderRadius: '6px', border: '1px solid var(--border-color, #EAE6DF)' }}>
+                <code style={{ fontFamily: 'monospace', fontSize: '16px', fontWeight: 600, color: 'var(--color-primary, #0284C7)', userSelect: 'all' }}>
+                  {createdCredentials.password}
+                </code>
+                <button
+                  type="button"
+                  className="btn btn-secondary btn-sm"
+                  onClick={async () => {
+                    try {
+                      if (navigator.clipboard?.writeText) {
+                        await navigator.clipboard.writeText(createdCredentials.password);
+                      }
+                      setCopiedPassword(true);
+                      setTimeout(() => setCopiedPassword(false), 2000);
+                    } catch {
+                      toast.error(isVi ? 'Không thể sao chép mật khẩu.' : 'Failed to copy password.');
+                    }
+                  }}
+                >
+                  {copiedPassword ? <Check size={14} /> : <Copy size={14} />}
+                  <span>{copiedPassword ? (isVi ? 'Đã chép' : 'Copied') : (isVi ? 'Sao chép' : 'Copy')}</span>
+                </button>
+              </div>
+            </div>
+            <div style={{ display: 'flex', justifyContent: 'flex-end' }}>
+              <button type="button" className="btn btn-primary" onClick={() => navigate('/admin/teachers')}>
+                {isVi ? 'Đã hiểu' : 'Got it'}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 };
