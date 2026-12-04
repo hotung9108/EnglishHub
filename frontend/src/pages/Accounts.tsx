@@ -10,6 +10,7 @@ import { useAuth } from '../hooks/useAuth';
 import { validateFullName } from '../utils/nameValidation';
 import { useUsers } from '../hooks/useUsers';
 import { useDebounce } from '../hooks/useDebounce';
+import { useSubmitGuard } from '../hooks/useSubmitGuard';
 import { userService } from '../api/services/user.service';
 import type { UserListItem } from '../api/services/user.service';
 import { Button, EmptyState, Pagination, ConfirmModal } from '../components/common';
@@ -75,6 +76,7 @@ export const Accounts: React.FC = () => {
   const [emailError, setEmailError] = useState('');
   const [actionLoading, setActionLoading] = useState(false);
   const [actionError, setActionError] = useState('');
+  const saveGuard = useSubmitGuard();
 
   const displayedUsers = useMemo(() => {
     if (statusFilter === 'All') return users;
@@ -162,6 +164,7 @@ export const Accounts: React.FC = () => {
     setNameError('');
     setActionError('');
     const cleanName = valResult.normalized;
+    if (!saveGuard.tryAcquire()) return;
 
     try {
       setActionLoading(true);
@@ -218,6 +221,7 @@ export const Accounts: React.FC = () => {
       setActionError(msg);
       toastError(msg);
     } finally {
+      saveGuard.release();
       setActionLoading(false);
     }
   };

@@ -28,6 +28,8 @@ test('ReportService - GET overview with all params', async () => {
     method: 'GET',
     url: '/reports/overview',
     options: {
+      useCache: true,
+      cacheTtlMs: 30000,
       params: { from: '2026-01-01', to: '2026-06-30', classId: 3, teacherId: 10 },
     },
   }]);
@@ -75,6 +77,8 @@ test('ReportService - GET class list with pagination params', async () => {
     method: 'GET',
     url: '/reports/classes',
     options: {
+      useCache: true,
+      cacheTtlMs: 30000,
       params: { from: '2026-01-01', to: '2026-06-30', teacherId: 10, page: 2, limit: 10 },
     },
   }]);
@@ -107,6 +111,8 @@ test('ReportService - GET class progress with threshold', async () => {
     method: 'GET',
     url: '/reports/classes/3/progress',
     options: {
+      useCache: true,
+      cacheTtlMs: 30000,
       params: { from: '2026-01-01', to: '2026-06-30', threshold: 60 },
     },
   }]);
@@ -130,6 +136,6 @@ test('ReportService - GET student progress omits undefined query params', async 
   assert.deepStrictEqual(http.calls, [{
     method: 'GET',
     url: '/reports/students/40/progress',
-    options: { params: { classId: 3 } },
+    options: { useCache: true, cacheTtlMs: 30000, params: { classId: 3 } },
   }]);
 });

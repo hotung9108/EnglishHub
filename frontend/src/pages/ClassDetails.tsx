@@ -6,6 +6,7 @@ import {
   RotateCcw, ShieldAlert, ChevronRight, X
 } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
+import { useSubmitGuard } from '../hooks/useSubmitGuard';
 import { classService } from '../api/services/class.service';
 import { assignmentService } from '../api/services/assignment.service';
 import { Button, EmptyState, Pagination, StatusBadge, Skeleton, ConfirmModal, useToast } from '../components/common';
@@ -55,6 +56,7 @@ export const ClassDetails: React.FC = () => {
   });
   const [selectedSettingsTeacher, setSelectedSettingsTeacher] = useState<UserListItem | null>(null);
   const [savingSettings, setSavingSettings] = useState(false);
+  const settingsSaveGuard = useSubmitGuard();
 
   // Quick change teacher modal state (UC008 / Issue #344)
   const [showChangeTeacherModal, setShowChangeTeacherModal] = useState(false);
@@ -161,6 +163,7 @@ export const ClassDetails: React.FC = () => {
   const handleSaveSettings = async (e: React.FormEvent) => {
     e.preventDefault();
     if (classNumericId === null) return;
+    if (!settingsSaveGuard.tryAcquire()) return;
     try {
       setSavingSettings(true);
 
@@ -198,6 +201,7 @@ export const ClassDetails: React.FC = () => {
     } catch (err: unknown) {
       toastError(err instanceof Error ? err.message : isVi ? 'Không thể lưu cài đặt lớp học.' : 'Failed to update class.');
     } finally {
+      settingsSaveGuard.release();
       setSavingSettings(false);
     }
   };

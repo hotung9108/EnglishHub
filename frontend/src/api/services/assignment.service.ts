@@ -100,6 +100,8 @@ export class AssignmentService {
     const response = await this.http.get<AssignmentListResponse>(
       `/classes/${classId}/assignments`,
       {
+        useCache: true,
+        cacheTtlMs: 30000,
         ...options,
         params: buildAssignmentListParams(params),
       }
@@ -127,7 +129,11 @@ export class AssignmentService {
     assignmentId: AssignmentId,
     options?: ApiRequestOptions
   ): Promise<AssignmentDetail> {
-    return this.http.get<AssignmentDetail>(`/assignments/${assignmentId}`, options);
+    return this.http.get<AssignmentDetail>(`/assignments/${assignmentId}`, {
+      useCache: true,
+      cacheTtlMs: 30000,
+      ...options,
+    });
   }
 
   async updateAssignment(

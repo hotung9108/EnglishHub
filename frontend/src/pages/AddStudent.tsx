@@ -5,6 +5,7 @@ import {
 } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
 import { useToast } from '../components/common/ToastContext';
+import { useSubmitGuard } from '../hooks/useSubmitGuard';
 import { validateFullName } from '../utils/nameValidation';
 import { userService } from '../api/services/user.service';
 import { classService } from '../api/services/class.service';
@@ -20,6 +21,7 @@ export const AddStudent: React.FC = () => {
   const [classes, setClasses] = useState<ClassSummary[]>([]);
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
+  const submitGuard = useSubmitGuard();
 
   const [defaultStudentCode] = useState(() => `STU2026${String(Math.floor(1000 + Math.random() * 9000))}`);
   const [formData, setFormData] = useState({
@@ -93,6 +95,7 @@ export const AddStudent: React.FC = () => {
       return;
     }
     setNameError('');
+    if (!submitGuard.tryAcquire()) return;
 
     try {
       setSubmitting(true);
@@ -123,6 +126,7 @@ export const AddStudent: React.FC = () => {
       setSubmitError(msg);
       toast.error(msg);
     } finally {
+      submitGuard.release();
       setSubmitting(false);
     }
   };
