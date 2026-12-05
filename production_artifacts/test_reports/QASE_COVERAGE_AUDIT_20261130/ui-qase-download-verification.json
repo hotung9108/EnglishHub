@@ -1,0 +1,144 @@
+{
+  "verifiedAt": "2026-11-30T14:46:42.267Z",
+  "runId": 38,
+  "files": [
+    {
+      "id": "UI_NAV_001",
+      "caseId": 8017,
+      "filename": "UI_NAV_001.zip",
+      "bytes": 263388,
+      "sha256": "5f008d23773e66ec65c3cc18f5eede271f4c4a72a2305e4009c10016c5d23041",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "UI_ACC_001",
+      "caseId": 8018,
+      "filename": "UI_ACC_001.zip",
+      "bytes": 273691,
+      "sha256": "24f8dc85380ce56145b254c20cdb66b0d1e03de76141aebd05fc8554569c3fc8",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "UI_ACC_002",
+      "caseId": 8019,
+      "filename": "UI_ACC_002.zip",
+      "bytes": 374812,
+      "sha256": "3707ff642803fe7fadf5a8358c76100633bcc4067c81b92e96528bd12c0d2620",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "UI_CLASS_001",
+      "caseId": 8020,
+      "filename": "UI_CLASS_001.zip",
+      "bytes": 225785,
+      "sha256": "de9408eb31e97e8eadcc66bf023b984f534aa9b87e8cfe6e6884cd076401866a",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "UI_CLASS_002",
+      "caseId": 8021,
+      "filename": "UI_CLASS_002.zip",
+      "bytes": 302697,
+      "sha256": "e0f90d531fa07e607738a28be4b7b524baf9cc6fa22c4212a1865468fd7d20e0",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "UI_CLASS_003",
+      "caseId": 8022,
+      "filename": "UI_CLASS_003.zip",
+      "bytes": 322661,
+      "sha256": "5405299825a1e75fc71a25f36ce5d6a3da93a19e85f9b40ce065f4dd98fb3efc",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "UI_TCHR_001",
+      "caseId": 8023,
+      "filename": "UI_TCHR_001.zip",
+      "bytes": 309924,
+      "sha256": "c00e56fa5a65fd5b68978d0afff3e67cb11e39df5e126ea9dc1390137d7ef5af",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "UI_TCHR_002",
+      "caseId": 8024,
+      "filename": "UI_TCHR_002.zip",
+      "bytes": 252674,
+      "sha256": "3ce78d67dbca279b5cfce9539ad94fc0b8949f5ace038d9fe2f9c022fda626a9",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "UI_STDT_001",
+      "caseId": 8025,
+      "filename": "UI_STDT_001.zip",
+      "bytes": 232404,
+      "sha256": "0768a51db78a63f19c4a9ce311bd95cdd7cff2d77b1d7576a28b4dc2620327f4",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "UI_MEMBER_001",
+      "caseId": 8026,
+      "filename": "UI_MEMBER_001.zip",
+      "bytes": 260615,
+      "sha256": "97746b5f03ce701ca111abe580edd781f6f220d5c893d9dd057556aca29f26af",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "UI_DRAFT_001",
+      "caseId": 8027,
+      "filename": "UI_DRAFT_001.zip",
+      "bytes": 256591,
+      "sha256": "c03153bbd8e358a899c0024a187385f69073297bf99ae3b96afbe9ab709e63b5",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "UI_IDENT_001",
+      "caseId": 8028,
+      "filename": "UI_IDENT_001.zip",
+      "bytes": 286796,
+      "sha256": "cfc820966616ebc467e0e6f6344d1803582941415611d513865c6c42c1ad8acb",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "UI_WINDOW_001",
+      "caseId": 8029,
+      "filename": "UI_WINDOW_001.zip",
+      "bytes": 311735,
+      "sha256": "82df03116954340c62a21e6742a1d6b37a231c7b9d0f9a8b710af697df92af28",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "UI_E2E_READING",
+      "caseId": 8030,
+      "filename": "UI_E2E_READING.zip",
+      "bytes": 1295998,
+      "sha256": "def0dccf5b6988abe868a1e271cf799ae213b33a9442a5f9d503ac9d6f4748f8",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "UI_E2E_LISTENING",
+      "caseId": 8031,
+      "filename": "UI_E2E_LISTENING.zip",
+      "bytes": 1243379,
+      "sha256": "3f0e7cb352f3026a09f9d5a7f82e1a9fc37d60f69d9ee98e36e2505348e2865c",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "UI_E2E_WRITING",
+      "caseId": 8032,
+      "filename": "UI_E2E_WRITING.zip",
+      "bytes": 1280742,
+      "sha256": "ccf6700076cd8e6cb881640f95c15390472524c6aa9b4f4836cdeb02daa5e457",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "UI_E2E_SPEAKING",
+      "caseId": 8033,
+      "filename": "UI_E2E_SPEAKING.zip",
+      "bytes": 1265458,
+      "sha256": "4d9d578db7be54851533d1df6b3a6b69b328194ebb0edc65ede0e5b6938eab59",
+      "status": "VERIFIED"
+    }
+  ],
+  "verified": 17,
+  "total": 17
+}

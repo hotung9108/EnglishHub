@@ -1,0 +1,39 @@
+{
+  "plan": "resume-20261204-plan-v5-wave1-pc-r3.json",
+  "startedAt": "2026-12-04T08:54:53.683013+00:00",
+  "status": "QUEUE_RECORDED_NOT_FULL_COVERAGE_ACCEPTANCE",
+  "tasks": [
+    {
+      "task": {
+        "id": "pc-proc3-verify",
+        "device": "pc",
+        "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-pc-proc3-selection.json"
+      },
+      "startedAt": "2026-12-04T08:54:54.592758+00:00",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-pc-proc3-verify-20261204-085454.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-pc-proc3-verify-20261204-085454.stderr.log",
+      "status": "EXECUTION_RECORDED",
+      "pid": 50500,
+      "lastProcessPollAt": "2026-12-04T08:56:09.763795+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "pc-2026-12-04T08-54-55-386Z",
+      "counts": {
+        "PASSED": 3,
+        "FAILED": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "results": 3,
+      "total": 3,
+      "cleanupErrors": []
+    }
+  ],
+  "availableMemory": {
+    "physicalMiB": 1952,
+    "commitMiB": 1218,
+    "cFreeMiB": 5241,
+    "effectiveCommitMiB": 5435
+  },
+  "endedAt": "2026-12-04T08:56:14.782996+00:00"
+}

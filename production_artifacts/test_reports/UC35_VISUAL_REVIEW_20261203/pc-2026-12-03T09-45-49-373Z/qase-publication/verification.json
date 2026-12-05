@@ -1,0 +1,155 @@
+{
+  "at": "2026-12-03T09:55:16.876Z",
+  "run": 41,
+  "cases": 2,
+  "uniqueCases": 2,
+  "attachments": 22,
+  "results": [
+    {
+      "filename": "UC35-pc-GRD_008_ACCEPTED-003-step.png",
+      "bytes": 118346,
+      "sha256": "e41244690d5ad5b4389ec82838de6159574485c07355ca38877e9713ae87f016",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-GRD_008_ACCEPTED-004-settled-002.png",
+      "bytes": 118336,
+      "sha256": "33eb2ac3254122463d01e19140f4591b3d63903b285883412df8c2d5988025fe",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-GRD_008_ACCEPTED-001-step.png",
+      "bytes": 75319,
+      "sha256": "fe2eb64671080343e7a8d2765c2e62c689d66b37ae22cdcacb2a3f44a16030f6",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-GRD_008_ACCEPTED-002-settled-001.png",
+      "bytes": 132644,
+      "sha256": "c65ab22e2cbe8ae9d9a87de841f4cc635e748e203ede925f7ce00f594506de77",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-GRD_008_ACCEPTED-005-step.png",
+      "bytes": 51158,
+      "sha256": "41e0cda5ee84dd7769831770f522eece78b24df9750c79cd42adea617d9c0ba6",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-GRD_008_ACCEPTED-fullpage-003.png",
+      "bytes": 115504,
+      "sha256": "c88b0007a014479408298c2ea9d9628ed8895a55779b7d7fc68affdb5466b024",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-GRD_008_ACCEPTED-007-final.png",
+      "bytes": 115609,
+      "sha256": "e095101c3c1d801343e32792766e4275fd9729ec4beeaf3ad142fab7b8e16b3c",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-GRD_008_ACCEPTED-fullpage-001.png",
+      "bytes": 170381,
+      "sha256": "b34a08aaae326f8c9cc9313b314545f5f988c2b3db18e21f74fd3fc52269ee3e",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-GRD_008_ACCEPTED-fullpage-002.png",
+      "bytes": 346585,
+      "sha256": "901a88c98a9f1384f81731d1be496417c1ccf727d72ab6a8aa86d188b2bef2bc",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-RES_005-001-step.png",
+      "bytes": 78111,
+      "sha256": "3f491d37a64a5ea02c7199fd7743e7e65aaac3ff059cab109f9f6f7030107096",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-GRD_008_ACCEPTED-006-settled-003.png",
+      "bytes": 115611,
+      "sha256": "337b40224cee2329744a339ff0971fd474fcfb375dcb315bde133d649f6ce609",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-RES_005-fullpage-001.png",
+      "bytes": 173852,
+      "sha256": "69f9d159e10c918a43236f1a881eeed87cce39afbab022d7a1c4871cd1485eb9",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-RES_005-002-settled-001.png",
+      "bytes": 134018,
+      "sha256": "a0b46de353e00a00a5170eef8d62cbb6b5ff8001735fb6aa41dff36fccb9bacf",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-RES_005-003-step.png",
+      "bytes": 197434,
+      "sha256": "fd40e6563a7e85bbd2f507484997330f03b41fbc0c7b056cbcb56c350922d9af",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-RES_005-005-step.png",
+      "bytes": 197821,
+      "sha256": "2a0010c85cf1faf970d83d311b7b1500a37530b92a704d2fd66d518b2064481a",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-RES_005-004-settled-002.png",
+      "bytes": 197446,
+      "sha256": "0323cf8ec708af2e5565024405760537182b301f6eca4208566be0aa85943206",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-RES_005-fullpage-002.png",
+      "bytes": 243394,
+      "sha256": "4154f52cdc8df3dbed555b5cdbdfcd6fc9e286f3205d684071c28ef01179b1f0",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-RES_005-006-settled-003.png",
+      "bytes": 197821,
+      "sha256": "2a0010c85cf1faf970d83d311b7b1500a37530b92a704d2fd66d518b2064481a",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-RES_005-007-final.png",
+      "bytes": 199858,
+      "sha256": "f2574806f4217bc26068a2fbef240c77b73f833fe6a7aa4749234337a88a47b3",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-RES_005-fullpage-003.png",
+      "bytes": 243263,
+      "sha256": "1e32bec50470f84bb172a3d3b38675ae0c75b057fa92094685b7817465ef224f",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-UC025-GRD_008_ACCEPTED.zip",
+      "bytes": 1327210,
+      "sha256": "2044daa7bead339179305012033ca498cd7896ca26613e5d23a1f9ef3440dc25",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-UC033-RES_005.zip",
+      "bytes": 1838566,
+      "sha256": "0e64270b64bc63b07894891c531509bb38ce9db449d2e500857b9058f979b9e4",
+      "verified": true
+    }
+  ],
+  "runStats": {
+    "total": 2,
+    "statuses": {
+      "passed": 2
+    },
+    "untested": 0,
+    "passed": 2,
+    "failed": 0,
+    "blocked": 0,
+    "skipped": 0,
+    "retest": 0,
+    "in_progress": 0,
+    "invalid": 0
+  }
+}

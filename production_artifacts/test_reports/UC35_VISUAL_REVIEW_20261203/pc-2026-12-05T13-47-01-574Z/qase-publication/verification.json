@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-05T13:51:26.371Z",
+  "run": 63,
+  "cases": 1,
+  "uniqueCases": 1,
+  "attachments": 1,
+  "results": [
+    {
+      "filename": "UC35-pc-UC020-UC020_EXT_RETURN_FROM_OVERVIEW_TO_WORKSPACE.zip",
+      "bytes": 684808,
+      "sha256": "3b8e1ed4ce6a0cda3fb4315b51ca7090d02045dec97715ee01e788ac8babe4ed",
+      "verified": true
+    }
+  ],
+  "runStats": {
+    "total": 1,
+    "statuses": {
+      "failed": 1
+    },
+    "untested": 0,
+    "passed": 0,
+    "failed": 1,
+    "blocked": 0,
+    "skipped": 0,
+    "retest": 0,
+    "in_progress": 0,
+    "invalid": 0
+  }
+}

@@ -1,0 +1,1260 @@
+[
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/classes/795/assignments?limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 2267,
+          "title": "SEL1796046423507e079ee-UI-1796046529120",
+          "status": "DRAFT",
+          "closeAt": "2026-12-07T13:48:00Z",
+          "skills": [
+            "LISTENING"
+          ]
+        },
+        {
+          "id": 2265,
+          "title": "SEL1796046423507e079ee-UI-1796046449414",
+          "status": "CLOSED",
+          "closeAt": "2026-12-07T13:47:00Z",
+          "skills": [
+            "READING"
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 490,
+    "at": "2026-11-30T13:48:58.513Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2267",
+    "status": 200,
+    "response": {
+      "id": 2267,
+      "title": "SEL1796046423507e079ee-UI-1796046529120",
+      "status": "DRAFT",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2345,
+          "skill": "LISTENING"
+        }
+      ]
+    },
+    "durationMs": 241,
+    "at": "2026-11-30T13:48:58.756Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2267/modules",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 2345,
+          "skill": "LISTENING",
+          "orderIndex": 1,
+          "maxScore": 10
+        }
+      ]
+    },
+    "durationMs": 312,
+    "at": "2026-11-30T13:48:59.071Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/modules/2345",
+    "status": 200,
+    "response": {
+      "id": 2345,
+      "skill": "LISTENING",
+      "taskType": "QUIZ",
+      "orderIndex": 1,
+      "maxScore": 10,
+      "instructions": "SRS LISTENING content for daily practice",
+      "aiInstruction": null,
+      "sourceAudioStorageKey": "modules/2345/audio/8cfa02be-23ab-4493-a755-e2f132fefd7e.wav",
+      "sourceAudioDurationSeconds": null,
+      "sourceAudioMimeType": "audio/wav",
+      "sourceAudioUploadStatus": "READY",
+      "sourceAudioDownloadUrl": "[REDACTED]"
+    },
+    "durationMs": 297,
+    "at": "2026-11-30T13:48:59.369Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/modules/2345/questions",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1161,
+          "content": "Which fruit?",
+          "questionType": "SHORT_ANSWER",
+          "score": 10,
+          "orderIndex": 1,
+          "correctAnswer": {
+            "correctAnswer": "apple"
+          }
+        }
+      ]
+    },
+    "durationMs": 343,
+    "at": "2026-11-30T13:48:59.714Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2267/modules",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 2345,
+          "skill": "LISTENING",
+          "orderIndex": 1,
+          "maxScore": 10
+        }
+      ]
+    },
+    "durationMs": 329,
+    "at": "2026-11-30T13:49:01.689Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/modules/2345/questions",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1161,
+          "content": "Which fruit?",
+          "questionType": "SHORT_ANSWER",
+          "score": 10,
+          "orderIndex": 1,
+          "correctAnswer": {
+            "correctAnswer": "apple"
+          }
+        }
+      ]
+    },
+    "durationMs": 442,
+    "at": "2026-11-30T13:49:02.132Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2267",
+    "status": 200,
+    "response": {
+      "id": 2267,
+      "title": "SEL1796046423507e079ee-UI-1796046529120",
+      "status": "DRAFT",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2345,
+          "skill": "LISTENING"
+        }
+      ]
+    },
+    "durationMs": 260,
+    "at": "2026-11-30T13:49:02.393Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/assignments/2267",
+    "status": 403,
+    "response": {
+      "error": "Bạn không có quyền thực hiện thao tác này."
+    },
+    "durationMs": 309,
+    "at": "2026-11-30T13:49:07.042Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2267",
+    "status": 200,
+    "response": {
+      "id": 2267,
+      "title": "SEL1796046423507e079ee-UI-1796046529120",
+      "status": "DRAFT",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2345,
+          "skill": "LISTENING"
+        }
+      ]
+    },
+    "durationMs": 376,
+    "at": "2026-11-30T13:49:13.627Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2267",
+    "status": 200,
+    "response": {
+      "id": 2267,
+      "title": "SEL1796046423507e079ee-UI-1796046529120",
+      "status": "DRAFT",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2345,
+          "skill": "LISTENING"
+        }
+      ]
+    },
+    "durationMs": 285,
+    "at": "2026-11-30T13:49:14.131Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2267",
+    "status": 200,
+    "response": {
+      "id": 2267,
+      "title": "SEL1796046423507e079ee-UI-1796046529120",
+      "status": "PUBLISHED",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2345,
+          "skill": "LISTENING"
+        }
+      ]
+    },
+    "durationMs": 313,
+    "at": "2026-11-30T13:49:14.655Z"
+  },
+  {
+    "role": "empty",
+    "method": "GET",
+    "path": "/assignments/2267",
+    "status": 403,
+    "response": {
+      "error": "Bạn không có quyền thực hiện thao tác này."
+    },
+    "durationMs": 263,
+    "at": "2026-11-30T13:49:17.467Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2267&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 241,
+    "at": "2026-11-30T13:49:20.957Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2267&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1671,
+          "assignmentId": 2267,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1751,
+              "moduleId": 2345,
+              "skill": "LISTENING",
+              "taskType": "QUIZ",
+              "status": "IN_PROGRESS",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 536,
+    "at": "2026-11-30T13:49:25.663Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2267&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1671,
+          "assignmentId": 2267,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1751,
+              "moduleId": 2345,
+              "skill": "LISTENING",
+              "taskType": "QUIZ",
+              "status": "IN_PROGRESS",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 326,
+    "at": "2026-11-30T13:49:26.892Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2267&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1671,
+          "assignmentId": 2267,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:49:28.495012Z",
+          "modules": [
+            {
+              "id": 1751,
+              "moduleId": 2345,
+              "skill": "LISTENING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "finalScore": 0,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 395,
+    "at": "2026-11-30T13:49:30.498Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1671",
+    "status": 200,
+    "response": {
+      "id": 1671,
+      "assignmentId": 2267,
+      "studentId": 7116,
+      "attemptNumber": 1,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:49:28.495012Z",
+      "createdAt": "2026-11-30T13:49:23.550662Z",
+      "modules": [
+        {
+          "id": 1751,
+          "moduleId": 2345,
+          "skill": "LISTENING",
+          "taskType": "QUIZ",
+          "status": "GRADED",
+          "grading": {
+            "id": 1751,
+            "method": "AUTO",
+            "status": "COMPLETED",
+            "finalScore": 0,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": null
+          }
+        }
+      ]
+    },
+    "durationMs": 281,
+    "at": "2026-11-30T13:49:30.780Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1751/grading",
+    "status": 200,
+    "response": {
+      "id": 1751,
+      "method": "AUTO",
+      "status": "COMPLETED",
+      "finalScore": 0
+    },
+    "durationMs": 384,
+    "at": "2026-11-30T13:49:31.221Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1751",
+    "status": 200,
+    "response": {
+      "id": 1751,
+      "moduleId": 2345,
+      "skill": "LISTENING",
+      "taskType": "QUIZ",
+      "status": "GRADED",
+      "grading": {
+        "id": 1751,
+        "method": "AUTO",
+        "status": "COMPLETED",
+        "finalScore": 0,
+        "maxScoreSnapshot": 10,
+        "aiFeedback": null,
+        "finalFeedback": null
+      },
+      "questions": [
+        {
+          "id": 1161,
+          "content": "Which fruit?",
+          "questionType": "SHORT_ANSWER",
+          "score": 10,
+          "orderIndex": 1,
+          "correctAnswer": {
+            "correctAnswer": "apple"
+          }
+        }
+      ],
+      "answers": [
+        {
+          "id": 1585,
+          "questionId": 1161,
+          "content": {
+            "text": "banana",
+            "score": 0,
+            "isCorrect": false
+          },
+          "docStorageKey": null,
+          "docMimeType": null,
+          "docUploadStatus": null,
+          "audioStorageKey": null,
+          "audioMimeType": null,
+          "audioUploadStatus": null,
+          "audioDownloadUrl": "[REDACTED]",
+          "docDownloadUrl": "[REDACTED]"
+        }
+      ]
+    },
+    "durationMs": 548,
+    "at": "2026-11-30T13:49:41.004Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1671",
+    "status": 200,
+    "response": {
+      "id": 1671,
+      "assignmentId": 2267,
+      "studentId": 7116,
+      "attemptNumber": 1,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:49:28.495012Z",
+      "createdAt": "2026-11-30T13:49:23.550662Z",
+      "modules": [
+        {
+          "id": 1751,
+          "moduleId": 2345,
+          "skill": "LISTENING",
+          "taskType": "QUIZ",
+          "status": "GRADED",
+          "grading": {
+            "id": 1751,
+            "method": "AUTO",
+            "status": "COMPLETED",
+            "finalScore": 0,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": null
+          }
+        }
+      ]
+    },
+    "durationMs": 461,
+    "at": "2026-11-30T13:49:48.688Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2267&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1671,
+          "assignmentId": 2267,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:49:28.495012Z",
+          "modules": [
+            {
+              "id": 1751,
+              "moduleId": 2345,
+              "skill": "LISTENING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "finalScore": 0,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 477,
+    "at": "2026-11-30T13:49:49.210Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1671",
+    "status": 200,
+    "response": {
+      "id": 1671,
+      "assignmentId": 2267,
+      "studentId": 7116,
+      "attemptNumber": 1,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:49:28.495012Z",
+      "createdAt": "2026-11-30T13:49:23.550662Z",
+      "modules": [
+        {
+          "id": 1751,
+          "moduleId": 2345,
+          "skill": "LISTENING",
+          "taskType": "QUIZ",
+          "status": "GRADED",
+          "grading": {
+            "id": 1751,
+            "method": "AUTO",
+            "status": "COMPLETED",
+            "finalScore": 0,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": null
+          }
+        }
+      ]
+    },
+    "durationMs": 391,
+    "at": "2026-11-30T13:49:49.602Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submission-modules/1751",
+    "status": 200,
+    "response": {
+      "id": 1751,
+      "moduleId": 2345,
+      "skill": "LISTENING",
+      "taskType": "QUIZ",
+      "status": "GRADED",
+      "grading": {
+        "id": 1751,
+        "method": "AUTO",
+        "status": "COMPLETED",
+        "finalScore": 0,
+        "maxScoreSnapshot": 10,
+        "aiFeedback": null,
+        "finalFeedback": null
+      },
+      "questions": [
+        {
+          "id": 1161,
+          "content": "Which fruit?",
+          "questionType": "SHORT_ANSWER",
+          "score": 10,
+          "orderIndex": 1,
+          "correctAnswer": {
+            "correctAnswer": "apple"
+          }
+        }
+      ],
+      "answers": [
+        {
+          "id": 1585,
+          "questionId": 1161,
+          "content": {
+            "text": "banana",
+            "score": 0,
+            "isCorrect": false
+          },
+          "docStorageKey": null,
+          "docMimeType": null,
+          "docUploadStatus": null,
+          "audioStorageKey": null,
+          "audioMimeType": null,
+          "audioUploadStatus": null,
+          "audioDownloadUrl": "[REDACTED]",
+          "docDownloadUrl": "[REDACTED]"
+        }
+      ]
+    },
+    "durationMs": 630,
+    "at": "2026-11-30T13:49:50.233Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2267&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1671,
+          "assignmentId": 2267,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:49:28.495012Z",
+          "modules": [
+            {
+              "id": 1751,
+              "moduleId": 2345,
+              "skill": "LISTENING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "finalScore": 0,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 408,
+    "at": "2026-11-30T13:49:50.645Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2267&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1672,
+          "assignmentId": 2267,
+          "studentId": 7116,
+          "attemptNumber": 2,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1752,
+              "moduleId": 2345,
+              "skill": "LISTENING",
+              "taskType": "QUIZ",
+              "status": "IN_PROGRESS",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1671,
+          "assignmentId": 2267,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:49:28.495012Z",
+          "modules": [
+            {
+              "id": 1751,
+              "moduleId": 2345,
+              "skill": "LISTENING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "finalScore": 0,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 484,
+    "at": "2026-11-30T13:49:56.855Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1671",
+    "status": 200,
+    "response": {
+      "id": 1671,
+      "assignmentId": 2267,
+      "studentId": 7116,
+      "attemptNumber": 1,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:49:28.495012Z",
+      "createdAt": "2026-11-30T13:49:23.550662Z",
+      "modules": [
+        {
+          "id": 1751,
+          "moduleId": 2345,
+          "skill": "LISTENING",
+          "taskType": "QUIZ",
+          "status": "GRADED",
+          "grading": {
+            "id": 1751,
+            "method": "AUTO",
+            "status": "COMPLETED",
+            "finalScore": 0,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": null
+          }
+        }
+      ]
+    },
+    "durationMs": 387,
+    "at": "2026-11-30T13:49:57.263Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2267&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1672,
+          "assignmentId": 2267,
+          "studentId": 7116,
+          "attemptNumber": 2,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1752,
+              "moduleId": 2345,
+              "skill": "LISTENING",
+              "taskType": "QUIZ",
+              "status": "IN_PROGRESS",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1671,
+          "assignmentId": 2267,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:49:28.495012Z",
+          "modules": [
+            {
+              "id": 1751,
+              "moduleId": 2345,
+              "skill": "LISTENING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "finalScore": 0,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 391,
+    "at": "2026-11-30T13:49:57.687Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2267&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1672,
+          "assignmentId": 2267,
+          "studentId": 7116,
+          "attemptNumber": 2,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:49:59.11544Z",
+          "modules": [
+            {
+              "id": 1752,
+              "moduleId": 2345,
+              "skill": "LISTENING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "finalScore": 10,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1671,
+          "assignmentId": 2267,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:49:28.495012Z",
+          "modules": [
+            {
+              "id": 1751,
+              "moduleId": 2345,
+              "skill": "LISTENING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "finalScore": 0,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 399,
+    "at": "2026-11-30T13:50:01.104Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1672",
+    "status": 200,
+    "response": {
+      "id": 1672,
+      "assignmentId": 2267,
+      "studentId": 7116,
+      "attemptNumber": 2,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:49:59.11544Z",
+      "createdAt": "2026-11-30T13:49:54.211808Z",
+      "modules": [
+        {
+          "id": 1752,
+          "moduleId": 2345,
+          "skill": "LISTENING",
+          "taskType": "QUIZ",
+          "status": "GRADED",
+          "grading": {
+            "id": 1752,
+            "method": "AUTO",
+            "status": "COMPLETED",
+            "finalScore": 10,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": null
+          }
+        }
+      ]
+    },
+    "durationMs": 393,
+    "at": "2026-11-30T13:50:01.498Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submission-modules/1751",
+    "status": 200,
+    "response": {
+      "id": 1751,
+      "moduleId": 2345,
+      "skill": "LISTENING",
+      "taskType": "QUIZ",
+      "status": "GRADED",
+      "grading": {
+        "id": 1751,
+        "method": "AUTO",
+        "status": "COMPLETED",
+        "finalScore": 0,
+        "maxScoreSnapshot": 10,
+        "aiFeedback": null,
+        "finalFeedback": null
+      },
+      "questions": [
+        {
+          "id": 1161,
+          "content": "Which fruit?",
+          "questionType": "SHORT_ANSWER",
+          "score": 10,
+          "orderIndex": 1,
+          "correctAnswer": {
+            "correctAnswer": "apple"
+          }
+        }
+      ],
+      "answers": [
+        {
+          "id": 1585,
+          "questionId": 1161,
+          "content": {
+            "text": "banana",
+            "score": 0,
+            "isCorrect": false
+          },
+          "docStorageKey": null,
+          "docMimeType": null,
+          "docUploadStatus": null,
+          "audioStorageKey": null,
+          "audioMimeType": null,
+          "audioUploadStatus": null,
+          "audioDownloadUrl": "[REDACTED]",
+          "docDownloadUrl": "[REDACTED]"
+        }
+      ]
+    },
+    "durationMs": 509,
+    "at": "2026-11-30T13:50:02.008Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1671",
+    "status": 200,
+    "response": {
+      "id": 1671,
+      "assignmentId": 2267,
+      "studentId": 7116,
+      "attemptNumber": 1,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:49:28.495012Z",
+      "createdAt": "2026-11-30T13:49:23.550662Z",
+      "modules": [
+        {
+          "id": 1751,
+          "moduleId": 2345,
+          "skill": "LISTENING",
+          "taskType": "QUIZ",
+          "status": "GRADED",
+          "grading": {
+            "id": 1751,
+            "method": "AUTO",
+            "status": "COMPLETED",
+            "finalScore": 0,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": null
+          }
+        }
+      ]
+    },
+    "durationMs": 357,
+    "at": "2026-11-30T13:50:02.368Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2267&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1672,
+          "assignmentId": 2267,
+          "studentId": 7116,
+          "attemptNumber": 2,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:49:59.11544Z",
+          "modules": [
+            {
+              "id": 1752,
+              "moduleId": 2345,
+              "skill": "LISTENING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "finalScore": 10,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1671,
+          "assignmentId": 2267,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:49:28.495012Z",
+          "modules": [
+            {
+              "id": 1751,
+              "moduleId": 2345,
+              "skill": "LISTENING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "finalScore": 0,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 339,
+    "at": "2026-11-30T13:50:02.753Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/assignments/2267/submissions",
+    "status": 400,
+    "response": {
+      "error": "Không thể bắt đầu làm bài tập này lúc này."
+    },
+    "durationMs": 383,
+    "at": "2026-11-30T13:50:06.637Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2267&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1672,
+          "assignmentId": 2267,
+          "studentId": 7116,
+          "attemptNumber": 2,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:49:59.11544Z",
+          "modules": [
+            {
+              "id": 1752,
+              "moduleId": 2345,
+              "skill": "LISTENING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "finalScore": 10,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1671,
+          "assignmentId": 2267,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:49:28.495012Z",
+          "modules": [
+            {
+              "id": 1751,
+              "moduleId": 2345,
+              "skill": "LISTENING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "finalScore": 0,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 393,
+    "at": "2026-11-30T13:50:07.033Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2267",
+    "status": 200,
+    "response": {
+      "id": 2267,
+      "title": "SEL1796046423507e079ee-UI-1796046529120",
+      "status": "PUBLISHED",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2345,
+          "skill": "LISTENING"
+        }
+      ]
+    },
+    "durationMs": 420,
+    "at": "2026-11-30T13:50:11.777Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2267",
+    "status": 200,
+    "response": {
+      "id": 2267,
+      "title": "SEL1796046423507e079ee-UI-1796046529120",
+      "status": "CLOSED",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2345,
+          "skill": "LISTENING"
+        }
+      ]
+    },
+    "durationMs": 360,
+    "at": "2026-11-30T13:50:12.353Z"
+  },
+  {
+    "role": "other",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2267&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 376,
+    "at": "2026-11-30T13:50:16.112Z"
+  },
+  {
+    "role": "other",
+    "method": "POST",
+    "path": "/assignments/2267/submissions",
+    "status": 400,
+    "response": {
+      "error": "Không thể bắt đầu làm bài tập này lúc này."
+    },
+    "durationMs": 424,
+    "at": "2026-11-30T13:50:16.537Z"
+  },
+  {
+    "role": "other",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2267&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 271,
+    "at": "2026-11-30T13:50:16.809Z"
+  }
+]

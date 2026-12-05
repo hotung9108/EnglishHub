@@ -1,0 +1,89 @@
+{
+  "plan": "resume-20261204-plan-v5-cont2.json",
+  "startedAt": "2026-12-05T05:41:40.113246+00:00",
+  "status": "QUEUE_RECORDED_NOT_FULL_COVERAGE_ACCEPTANCE",
+  "tasks": [
+    {
+      "task": {
+        "id": "mobile-retest-deduped",
+        "device": "mobile",
+        "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-mobile-retest-selection.json"
+      },
+      "startedAt": "2026-12-05T05:41:41.383308+00:00",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-mobile-retest-deduped-20261205-054141.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-mobile-retest-deduped-20261205-054141.stderr.log",
+      "status": "EXECUTION_RECORDED",
+      "pid": 43592,
+      "lastProcessPollAt": "2026-12-05T05:53:12.474429+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "mobile-2026-12-05T05-41-43-163Z",
+      "counts": {
+        "PASSED": 6,
+        "FAILED": 16,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "results": 22,
+      "total": 22,
+      "cleanupErrors": []
+    },
+    {
+      "task": {
+        "id": "natural-expiry-tablet",
+        "device": "tablet",
+        "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/natural-expiry-pending-selection.json"
+      },
+      "startedAt": "2026-12-05T05:53:18.896732+00:00",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-natural-expiry-tablet-20261205-055318.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-natural-expiry-tablet-20261205-055318.stderr.log",
+      "status": "EXECUTION_RECORDED",
+      "pid": 20736,
+      "lastProcessPollAt": "2026-12-05T06:08:56.230281+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "tablet-2026-12-05T05-53-20-772Z",
+      "counts": {
+        "PASSED": 1,
+        "FAILED": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "results": 1,
+      "total": 1,
+      "cleanupErrors": []
+    },
+    {
+      "task": {
+        "id": "natural-expiry-mobile",
+        "device": "mobile",
+        "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/natural-expiry-pending-selection.json"
+      },
+      "startedAt": "2026-12-05T06:09:02.214689+00:00",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-natural-expiry-mobile-20261205-060902.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-natural-expiry-mobile-20261205-060902.stderr.log",
+      "status": "EXECUTION_RECORDED",
+      "pid": 24500,
+      "lastProcessPollAt": "2026-12-05T06:24:31.940357+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "mobile-2026-12-05T06-09-02-816Z",
+      "counts": {
+        "PASSED": 1,
+        "FAILED": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "results": 1,
+      "total": 1,
+      "cleanupErrors": []
+    }
+  ],
+  "availableMemory": {
+    "physicalMiB": 2893,
+    "commitMiB": 6836,
+    "cFreeMiB": 7090,
+    "effectiveCommitMiB": 13670
+  },
+  "endedAt": "2026-12-05T06:24:36.951509+00:00"
+}

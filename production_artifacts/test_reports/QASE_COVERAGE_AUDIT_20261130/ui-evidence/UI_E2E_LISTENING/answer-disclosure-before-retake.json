@@ -1,0 +1,51 @@
+{
+  "maxSubmissions": 2,
+  "attempts": 1,
+  "module": {
+    "id": 1751,
+    "moduleId": 2345,
+    "skill": "LISTENING",
+    "taskType": "QUIZ",
+    "status": "GRADED",
+    "grading": {
+      "id": 1751,
+      "method": "AUTO",
+      "status": "COMPLETED",
+      "finalScore": 0,
+      "maxScoreSnapshot": 10,
+      "aiFeedback": null,
+      "finalFeedback": null
+    },
+    "questions": [
+      {
+        "id": 1161,
+        "content": "Which fruit?",
+        "questionType": "SHORT_ANSWER",
+        "score": 10,
+        "orderIndex": 1,
+        "correctAnswer": {
+          "correctAnswer": "apple"
+        }
+      }
+    ],
+    "answers": [
+      {
+        "id": 1585,
+        "questionId": 1161,
+        "content": {
+          "text": "banana",
+          "score": 0,
+          "isCorrect": false
+        },
+        "docStorageKey": null,
+        "docMimeType": null,
+        "docUploadStatus": null,
+        "audioStorageKey": null,
+        "audioMimeType": null,
+        "audioUploadStatus": null,
+        "audioDownloadUrl": "[REDACTED]",
+        "docDownloadUrl": "[REDACTED]"
+      }
+    ]
+  }
+}

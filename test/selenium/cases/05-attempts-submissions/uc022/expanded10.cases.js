@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { scenario } from '../../../common/ui/ui.js';
 import { customAssignment } from '../../../common/flows/comprehensive-support.js';
-import { start, answer, submit, verifySubmitted } from '../../../common/flows/support/student/attempts.js';
+import { start, answer, submit, verifySubmitted,attempts } from '../../../common/flows/support/student/attempts.js';
 
 export const cases = {
   UC022_EXT_MAX_ATTEMPT_LIMIT_BLOCKED: scenario('student', async (ctx, ui, { item }) => {
@@ -21,11 +21,14 @@ export const cases = {
       await start(ctx, ui, item);
       await answer(ctx, ui, item);
       await submit(ctx, ui, item);
-      const second = await ctx.pool.request('student', 'POST', `/assignments/${item.id}/submissions`);
+      const first=await verifySubmitted(ctx,item);
+      const second = await start(ctx,ui,item);
       assert.ok(second.id, 'Second attempt must be created when maxSubmissions=2');
-      const all = await ctx.pool.get('student', `/assignments/${item.id}/submissions`);
-      assert.equal((all.data || all).length, 2);
-      await ctx.evidence('second-attempt-created', { total: 2 });
+      assert.notEqual(second.id,first.id);
+      const all = await attempts(ctx,item);
+      assert.equal(all.length, 2);assert.equal(all.find(s=>s.id===first.id)?.submittedAt,first.submittedAt);
+      assert.equal(all.find(s=>s.id===second.id)?.status,'IN_PROGRESS');
+      await ctx.evidence('second-attempt-created', {first,second,all});
     });
   }, async ctx => ({ item: await customAssignment(ctx, { maxSubmissions: 2 }) }))
 };

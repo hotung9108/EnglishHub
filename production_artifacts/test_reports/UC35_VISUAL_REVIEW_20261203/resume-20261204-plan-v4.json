@@ -1,0 +1,57 @@
+{
+  "previousQueue": "resume-20261204-state-v3.json",
+  "partialRun": "tablet-2026-12-04T03-26-02-529Z",
+  "partialResultsPreserved": 111,
+  "originalUnexecuted": 106,
+  "unexecutedMovedToTargetedBatch": 0,
+  "cleanupRecovery": "tablet-2026-12-04T03-26-02-529Z/verified-rename-recovery.json",
+  "tasks": [
+    {
+      "id": "pc-teacher-profile-edit",
+      "device": "pc",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v4-teacher-profile-selection.json"
+    },
+    {
+      "id": "tablet-verified-procedure-fixes",
+      "device": "tablet",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v4-tablet-fixes-selection.json"
+    },
+    {
+      "id": "mobile-teacher-profile-edit",
+      "device": "mobile",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v4-teacher-profile-selection.json"
+    },
+    {
+      "id": "tablet-unexecuted-after-partial-run",
+      "device": "tablet",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v4-tablet-unexecuted-selection.json"
+    },
+    {
+      "id": "tablet-planned-retest-remaining",
+      "device": "tablet",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v4-tablet-retest-selection.json"
+    },
+    {
+      "id": "mobile-remaining",
+      "device": "mobile",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/serial-mobile-remaining-selection.json",
+      "reason": "Missing UI evidence"
+    },
+    {
+      "id": "mobile-retest",
+      "device": "mobile",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/serial-mobile-retest-selection.json",
+      "reason": "One retest with current procedure, corrected PDF fixtures and serial resource configuration"
+    },
+    {
+      "id": "natural-expiry-tablet",
+      "device": "tablet",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/natural-expiry-pending-selection.json"
+    },
+    {
+      "id": "natural-expiry-mobile",
+      "device": "mobile",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/natural-expiry-pending-selection.json"
+    }
+  ]
+}

@@ -1034,9 +1034,9 @@
       "technique": "Chuyển trạng thái",
       "title": "Phiên hết hạn tự chuyển về đăng nhập",
       "precondition": "Phiên do server cấp đã hết hạn thật; trạng thái refresh xác định, không dùng token giả hoặc chỉ xóa localStorage.",
-      "steps": "Chuẩn bị phiên hết hạn thật và thực hiện thao tác cần xác thực. Hiện chưa có fixture này; dừng BLOCKED, không xóa token để thay thế mục tiêu.",
+      "steps": "Đăng nhập bằng UI; đọc exp của access token thật. API chỉ thu hồi refresh token để chuẩn bị tiền điều kiện, giữ storage. Rời ứng dụng, chờ access token hết hạn tự nhiên, kiểm server từ chối token cũ; mở URL bảo vệ và kiểm UI tự về login, không còn token. Không đổi clock hoặc sửa/ký lại JWT.",
       "testData": "Chưa có fixture token hết hạn hợp lệ.",
-      "expected": "Chuyển về đăng nhập và từ chối phiên hết hạn. Không dùng xóa localStorage để chứng minh hết hạn.",
+      "expected": "API xác nhận access token hết hạn thật trả401/403; UI tự chuyển về/login và xóa xác thực khi refresh đã bị thu hồi. Không dùng xóa storage để giả expiry; không tuyên bố đã chờ refresh token hết hạn tự nhiên7ngày. TTL>65phút thì BLOCKED có lý do.",
       "priority": "Cao",
       "sourceReferences": {
         "UC002": {
@@ -1049,7 +1049,11 @@
         "testData": "Token hết hạn",
         "expected": "Chuyển tự động về /login"
       },
-      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2"
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2",
+      "requirementDecisionIds": [
+        "SRS-UC002",
+        "DEC-LOGOUT-REFRESH"
+      ]
     },
     {
       "row": 31,
@@ -10188,9 +10192,9 @@
       "requirement": "UC007",
       "title": "Sửa học viên: không sửa tay mã",
       "precondition": "Tài khoản/dữ liệu fixture riêng trên staging; không dùng dữ liệu thật",
-      "steps": "Tạo học viên riêng, mở chỉnh sửa và kiểm trường mã chỉ đọc/disabled.",
+      "steps": "Admin tìm đúng học viên theo email trong /admin/students; mở hồ sơ, bấm Sửa và kiểm trường mã trong drawer hồ sơ. Trường input phải readonly/disabled hoặc là văn bản hiển thị không có control chỉnh sửa. Ghi giá trị/representation; định dạng và sinh mã kiểm ở case riêng.",
       "testData": "Dữ liệu sinh riêng theo ca; không ghi thông tin đăng nhập",
-      "expected": "Trường mã học viên trên form chỉnh sửa ở trạng thái chỉ đọc (readonly) hoặc vô hiệu hóa (disabled), không cho phép sửa tay theo chốt PM #340.",
+      "expected": "Mã học viên trong đúng hồ sơ không thể chỉnh sửa qua UI; readonly/disabled hoặc văn bản chỉ đọc. Không yêu cầu một loại HTML control cụ thể và không suy mã đúng định dạng từ việc không chỉnh được.",
       "priority": "Cao",
       "requirementDecisionIds": [
         "SRS-UC007",
@@ -12975,9 +12979,9 @@
       "requirement": "UC009",
       "title": "Ngăn thêm trùng học viên đã thuộc danh sách thành viên lớp",
       "precondition": "Lớp học đã có sẵn 1 học viên thử nghiệm",
-      "steps": "1. Gửi yêu cầu thêm lại cùng studentId vào lớp.\n2. Xác minh API từ chối 400/409.\n3. Đọc lại danh sách thành viên xác nhận không trùng.",
+      "steps": "Chuẩn bị thành viên đã ghi danh; Admin mở picker và tìm đúng email, chờ request candidates hoàn tất. Học viên không được chọn thêm lần hai, nút thêm0học viên bị khóa. ProbeAPI thêm trùng trả400/409; GET roster đếm đúng studentId và chỉ có1bản ghi.",
       "testData": "Lớp thử nghiệm và studentId đã gán",
-      "expected": "Hệ thống từ chối trùng lặp và chỉ giữ 1 bản ghi thành viên duy nhất.",
+      "expected": "UI không cho ghi danh trùng; server từ chối probeAPI400/409; roster có đúng1hàng với studentId mục tiêu. Phân biệt memberId với studentId.",
       "priority": "Cao",
       "qaseSyncStatus": "SYNCHRONIZED"
     },
@@ -13025,13 +13029,17 @@
       "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
       "group": "Bài tập",
       "requirement": "UC013",
-      "title": "Từ chối mở bài tập nháp chưa có module hoặc câu hỏi",
+      "title": "UI chặn xuất bản bài nháp rỗng; ghi giới hạn API theo Q8",
       "precondition": "Bài tập DRAFT chưa tạo module",
-      "steps": "1. Tạo bài tập DRAFT rỗng.\n2. Gửi yêu cầu chuyển sang PUBLISHED.\n3. Kiểm tra HTTP 400/422 và trạng thái vẫn DRAFT.",
+      "steps": "Chuẩn bị bài DRAFT chưa có module bằng API. Teacher mở editor, thử Xuất bản bằng UI; kiểm validation hoặc disabled. Reload và xác minh bài vẫn DRAFT. Probe PATCH API riêng, lưu response và GET readback để ghi giới hạn được Q8 chấp nhận; cleanup fixture.",
       "testData": "assignmentId không có module",
-      "expected": "Hệ thống từ chối mở bài rỗng và giữ nguyên trạng thái DRAFT.",
+      "expected": "UI chặn xuất bản bài rỗng, DRAFT giữ nguyên sau reload. API probe có thể cho phép PUBLISHED: ghi giới hạn theo DEC-EMPTY-DRAFT-UI-ONLY, không đánh FAIL chỉ vì API cho phép. Không thay kết quả lịch sử.",
       "priority": "Cao",
-      "qaseSyncStatus": "SYNCHRONIZED"
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "requirementDecisionIds": [
+        "SRS-UC013",
+        "DEC-EMPTY-DRAFT-UI-ONLY"
+      ]
     },
     {
       "id": "UC013_EXT_PUBLISHED_VISIBLE_TO_STUDENT",
@@ -13718,10 +13726,15 @@
       "precondition": "Học viên và Giáo viên cùng lớp phụ trách bài Speaking",
       "steps": "1. Học viên nộp bài Speaking có file âm thanh (.wav).\n2. Giáo viên mở phòng chấm bài, xác nhận trình phát audio phát được giọng nói.\n3. Giáo viên chấm 8.5 kèm lời phê chi tiết.\n4. Học viên mở lại bài làm đối soát điểm số và lời phê.",
       "testData": "Speaking submission kèm audio; điểm 8.5",
-      "expected": "Trình phát audio trên giao diện GV tải thành công; điểm số 8.5 và nhận xét hiển thị chính xác cho học viên.",
+      "expected": "Trình phát audio trên giao diện GV tải thành công; điểm số 8.5 và nhận xét hiển thị chính xác cho học viên. Kiểm đúng Student/assignment/submission/module, grading COMPLETED, điểm thô và lời phê sau reload; ghi enum parent riêng tại #480. Tiếp tục kiểm audio/lịch sử Admin nếu áp dụng, cuối ca giữ BLOCKED khi oracle #480 chưa được chốt; không chuyển FAIL cũ thành PASS.",
       "priority": "Cao",
       "qaseSyncStatus": "SYNCHRONIZED",
-      "qaseCaseId": 8001
+      "qaseCaseId": 8001,
+      "requirementDecisionIds": [
+        "SRS-UC024",
+        "DEC-GRADING-PRECISION"
+      ],
+      "assertionReview": "Strict assertions revised by QASE_COVERAGE_AUDIT_20261130; execution status is separate"
     },
     {
       "id": "CEG_JRN_002",
@@ -13732,24 +13745,33 @@
       "precondition": "Bài Writing có đính kèm file tài liệu PDF",
       "steps": "1. Học viên nộp bài Writing kèm tệp PDF.\n2. Giáo viên mở màn chấm bài, kiểm tra link tải tệp.\n3. Giáo viên chấm 9.0 điểm.\n4. Học viên mở xem kết quả bài chữa.",
       "testData": "File PDF essay_submission.pdf; điểm 9.0",
-      "expected": "Tệp tải về nguyên vẹn; học viên xem được kết quả bài chữa đầy đủ.",
+      "expected": "Tệp tải về nguyên vẹn; học viên xem được kết quả bài chữa đầy đủ. Kiểm đúng Student/assignment/submission/module, grading COMPLETED, điểm thô và lời phê sau reload; ghi enum parent riêng tại #480. Tiếp tục kiểm audio/lịch sử Admin nếu áp dụng, cuối ca giữ BLOCKED khi oracle #480 chưa được chốt; không chuyển FAIL cũ thành PASS.",
       "priority": "Cao",
       "qaseSyncStatus": "SYNCHRONIZED",
-      "qaseCaseId": 8002
+      "qaseCaseId": 8002,
+      "requirementDecisionIds": [
+        "SRS-UC024",
+        "DEC-GRADING-PRECISION"
+      ],
+      "assertionReview": "Strict assertions revised by QASE_COVERAGE_AUDIT_20261130; execution status is separate"
     },
     {
       "id": "ST_SUB_001",
       "addedInCampaign": "DEEP_TESTING_6_TECHNIQUES_2026-11-30",
       "group": "Vòng đời bài làm",
       "requirement": "UC021",
-      "title": "Máy trạng thái ST: Kiểm thử chuyển trạng thái chuẩn NOT_STARTED -> IN_PROGRESS -> SUBMITTED -> GRADED",
+      "title": "Máy trạng thái ST: NO_ATTEMPT → IN_PROGRESS → SUBMITTED → công bố điểm; enum parent được rà riêng #480",
       "precondition": "Bài tập đang OPEN trong lớp",
-      "steps": "1. Bắt đầu bài làm (NOT_STARTED -> IN_PROGRESS).\n2. Trả lời câu hỏi và submit module.\n3. Nộp toàn bộ bài thi (IN_PROGRESS -> SUBMITTED).\n4. Giáo viên chấm điểm (SUBMITTED -> GRADED).",
+      "steps": "Observe zero attempts; start IN_PROGRESS; upload real document; submit parent; reject submitted module edit; grade using grading.id; verify exact student score and grading.status=COMPLETED; record actual parent status under oracle review #480.",
       "testData": "Reading submission",
-      "expected": "Toàn bộ chuỗi chuyển trạng thái diễn ra hợp lệ và không thể đảo ngược sai quy tắc.",
+      "expected": "Toàn bộ chuỗi chuyển trạng thái diễn ra hợp lệ và không thể đảo ngược sai quy tắc. Kiểm đúng Student/assignment/submission/module, grading COMPLETED, điểm thô và lời phê sau reload; ghi enum parent riêng tại #480. Tiếp tục kiểm audio/lịch sử Admin nếu áp dụng, cuối ca giữ BLOCKED khi oracle #480 chưa được chốt; không chuyển FAIL cũ thành PASS.",
       "priority": "Cao",
       "qaseSyncStatus": "SYNCHRONIZED",
-      "qaseCaseId": 8003
+      "qaseCaseId": 8003,
+      "requirementDecisionIds": [
+        "SRS-UC021"
+      ],
+      "assertionReview": "Strict assertions revised by QASE_COVERAGE_AUDIT_20261130; execution status is separate"
     },
     {
       "id": "JOURNEY_004",
@@ -13758,12 +13780,17 @@
       "requirement": "UC030",
       "title": "Chuỗi điều chỉnh điểm phúc khảo: Giáo viên sửa điểm kèm lý do -> Học viên và Admin đồng bộ ngay",
       "precondition": "Bài đã có điểm chính thức",
-      "steps": "1. Giáo viên mở bài đã chấm, sửa điểm thành 7.5 và nhập lý do.\n2. Lưu kết quả.\n3. Kiểm tra bản ghi điểm mới và lịch sử audit.",
+      "steps": "1. Giáo viên mở bài đã chấm, sửa điểm thành 7.5 và nhập lý do.\n2. Lưu kết quả.\n3. Kiểm tra bản ghi điểm mới và lịch sử audit. Mở đúng GR-id bằng nút Xem lịch sử sửa điểm; kiểm Teacher, điểm cũ6, điểm mới7.5 và lý do trong drawer; reload rồi mở lại đúng drawer và kiểm persistence.",
       "testData": "Điểm sửa: 7.5; lý do: phúc khảo",
-      "expected": "Điểm mới 7.5 được cập nhật; hệ thống ghi nhận lịch sử thay đổi điểm.",
+      "expected": "Điểm mới 7.5 được cập nhật; hệ thống ghi nhận lịch sử thay đổi điểm. Kiểm đúng Student/assignment/submission/module, grading COMPLETED, điểm thô và lời phê sau reload; ghi enum parent riêng tại #480. Tiếp tục kiểm audio/lịch sử Admin nếu áp dụng, cuối ca giữ BLOCKED khi oracle #480 chưa được chốt; không chuyển FAIL cũ thành PASS.",
       "priority": "Cao",
       "qaseSyncStatus": "SYNCHRONIZED",
-      "qaseCaseId": 8004
+      "qaseCaseId": 8004,
+      "requirementDecisionIds": [
+        "SRS-UC030",
+        "DEC-GRADE-ADJUST-AUDIT"
+      ],
+      "assertionReview": "Strict assertions revised by QASE_COVERAGE_AUDIT_20261130; execution status is separate"
     },
     {
       "id": "EP_CLS_001",
@@ -13777,7 +13804,11 @@
       "expected": "Hiển thị lỗi: Sĩ số tối thiểu phải từ 1 học viên; nút tạo lớp bị vô hiệu hóa.",
       "priority": "Cao",
       "qaseSyncStatus": "SYNCHRONIZED",
-      "qaseCaseId": 8005
+      "qaseCaseId": 8005,
+      "requirementDecisionIds": [
+        "SRS-UC008"
+      ],
+      "assertionReview": "Strict assertions revised by QASE_COVERAGE_AUDIT_20261130; execution status is separate"
     },
     {
       "id": "EP_CLS_002",
@@ -13791,7 +13822,11 @@
       "expected": "Hiển thị lỗi: Sĩ số lớp không được vượt quá 150 học viên; nút tạo lớp bị vô hiệu hóa.",
       "priority": "Cao",
       "qaseSyncStatus": "SYNCHRONIZED",
-      "qaseCaseId": 8006
+      "qaseCaseId": 8006,
+      "requirementDecisionIds": [
+        "SRS-UC008"
+      ],
+      "assertionReview": "Strict assertions revised by QASE_COVERAGE_AUDIT_20261130; execution status is separate"
     },
     {
       "id": "BVA_CLS_001",
@@ -13805,7 +13840,11 @@
       "expected": "Hệ thống chấp nhận cả 2 giá trị biên hợp lệ 1 và 150 mà không báo lỗi.",
       "priority": "Cao",
       "qaseSyncStatus": "SYNCHRONIZED",
-      "qaseCaseId": 8007
+      "qaseCaseId": 8007,
+      "requirementDecisionIds": [
+        "SRS-UC008"
+      ],
+      "assertionReview": "Strict assertions revised by QASE_COVERAGE_AUDIT_20261130; execution status is separate"
     },
     {
       "id": "DT_CLS_001",
@@ -13813,13 +13852,18 @@
       "group": "Quản lý thành viên lớp",
       "requirement": "UC009",
       "title": "Bảng quyết định DT: Khi lớp đầy (0 chỗ trống), modal chặn chọn thêm học viên",
-      "precondition": "Lớp học có sĩ số tối đa bằng đúng số học viên hiện tại",
+      "precondition": "Dedicated class with approved global limit 150 and 150 enrolled synthetic students",
       "steps": "1. Tạo lớp và thêm học viên cho đến khi đầy lớp.\n2. Mở modal chọn học viên để thêm tiếp.\n3. Kiểm tra trạng thái modal.",
-      "testData": "Lớp sĩ số 1, đã có 1 học viên",
+      "testData": "150 enrolled synthetic students + one distinct candidate",
       "expected": "Modal thông báo hết chỗ trống; checkbox chọn học viên bị vô hiệu hóa.",
       "priority": "Cao",
       "qaseSyncStatus": "SYNCHRONIZED",
-      "qaseCaseId": 8008
+      "qaseCaseId": 8008,
+      "requirementDecisionIds": [
+        "SRS-UC009",
+        "DEC-CLASS-CAPACITY"
+      ],
+      "assertionReview": "Strict assertions revised by QASE_COVERAGE_AUDIT_20261130; execution status is separate"
     },
     {
       "id": "BVA_GRD_001",
@@ -13830,10 +13874,15 @@
       "precondition": "Giáo viên mở màn hình chấm bài",
       "steps": "1. Chấm điểm 0.0 -> lưu thành công.\n2. Chấm điểm 10.0 -> lưu thành công.",
       "testData": "Điểm 0.0 và 10.0",
-      "expected": "Lưu thành công cả 2 mốc biên sàn và biên trần thang điểm 10.",
+      "expected": "Lưu thành công cả 2 mốc biên sàn và biên trần thang điểm 10. Kiểm đúng Student/assignment/submission/module, grading COMPLETED, điểm thô và lời phê sau reload; ghi enum parent riêng tại #480. Tiếp tục kiểm audio/lịch sử Admin nếu áp dụng, cuối ca giữ BLOCKED khi oracle #480 chưa được chốt; không chuyển FAIL cũ thành PASS.",
       "priority": "Cao",
       "qaseSyncStatus": "SYNCHRONIZED",
-      "qaseCaseId": 8009
+      "qaseCaseId": 8009,
+      "requirementDecisionIds": [
+        "SRS-UC024",
+        "DEC-GRADING-PRECISION"
+      ],
+      "assertionReview": "Strict assertions revised by QASE_COVERAGE_AUDIT_20261130; execution status is separate"
     },
     {
       "id": "BVA_GRD_002",
@@ -13847,7 +13896,12 @@
       "expected": "Hệ thống từ chối lưu cả 2 giá trị vi phạm biên và không ghi đè điểm cũ.",
       "priority": "Cao",
       "qaseSyncStatus": "SYNCHRONIZED",
-      "qaseCaseId": 8010
+      "qaseCaseId": 8010,
+      "requirementDecisionIds": [
+        "SRS-UC024",
+        "DEC-GRADING-PRECISION"
+      ],
+      "assertionReview": "Strict assertions revised by QASE_COVERAGE_AUDIT_20261130; execution status is separate"
     },
     {
       "id": "DT_GRD_001",
@@ -13858,10 +13912,15 @@
       "precondition": "Bài đã có điểm",
       "steps": "1. Nhập điểm mới 8.5.\n2. Nhập lý do điều chỉnh rõ ràng.\n3. Nhấn Lưu kết quả.",
       "testData": "Điểm: 8.5; lý do: phúc khảo",
-      "expected": "Lưu điểm thành công và ghi nhận đầy đủ lý do vào lịch sử thay đổi điểm.",
+      "expected": "Lưu điểm thành công và ghi nhận đầy đủ lý do vào lịch sử thay đổi điểm. Kiểm đúng Student/assignment/submission/module, grading COMPLETED, điểm thô và lời phê sau reload; ghi enum parent riêng tại #480. Tiếp tục kiểm audio/lịch sử Admin nếu áp dụng, cuối ca giữ BLOCKED khi oracle #480 chưa được chốt; không chuyển FAIL cũ thành PASS.",
       "priority": "Cao",
       "qaseSyncStatus": "SYNCHRONIZED",
-      "qaseCaseId": 8011
+      "qaseCaseId": 8011,
+      "requirementDecisionIds": [
+        "SRS-UC030",
+        "DEC-GRADE-ADJUST-AUDIT"
+      ],
+      "assertionReview": "Strict assertions revised by QASE_COVERAGE_AUDIT_20261130; execution status is separate"
     },
     {
       "id": "BVA_UPL_001",
@@ -13875,7 +13934,11 @@
       "expected": "Tệp đúng 10MB được cấp URL tải lên; tệp vượt 1 byte bị từ chối ngay lập tức.",
       "priority": "Cao",
       "qaseSyncStatus": "SYNCHRONIZED",
-      "qaseCaseId": 8012
+      "qaseCaseId": 8012,
+      "requirementDecisionIds": [
+        "SRS-UC021"
+      ],
+      "assertionReview": "Strict assertions revised by QASE_COVERAGE_AUDIT_20261130; execution status is separate"
     }
   ],
   "scopeNote": "USA01-06 covered by UI cases. MAI01-06 require source/CI/coverage evidence and cannot be inferred from Selenium pass rate.",

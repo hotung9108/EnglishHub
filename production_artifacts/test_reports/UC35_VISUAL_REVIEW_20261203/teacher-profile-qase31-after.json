@@ -1,0 +1,46 @@
+{
+  "id": 31,
+  "title": "[VIS_UC006_PROFILE_EDIT][TC_UC06_31] Admin cập nhật hồ sơ và chuyên môn giáo viên qua UI, kiểm sau reload",
+  "description": "Tái sử dụng ID31 hiện có cho cùng nghiệp vụ cập nhật giáo viên, không tạo case trùng. Nguồn: SRS-UC006, DEC-NAME-LENGTH, SRS cuối21/11/2026. Code: test/selenium/cases/02-users-permissions/uc006/visual-review.cases.js::VIS_UC006_PROFILE_EDIT. Đã thiết kế/có code; chưa chạy procedure mới trên ba cấu hình, chưa kết luận PASS. API chỉ tạo fixture và đọc lại; nhập/sửa/lưu và mở lại hồ sơ qua UI. Giữ kết quả lịch sử gắn procedure/phiên bản cũ.",
+  "steps": [
+    {
+      "hash": "efc0c382d6d3dcea29b3f9e02b1b23be2a3ef1a2",
+      "position": 1,
+      "action": "Admin đăng nhập qua UI, kiểm /users/me bằng token browser; tìm đúng giáo viên theo email rồi mở hồ sơ.",
+      "expected_result": "Đúng Admin ID; đúng Teacher ID/email/role; không chọn chỉ theo tên giống nhau."
+    },
+    {
+      "hash": "058a09d0ba03beb3544f46a212e3e572572a2e94",
+      "position": 2,
+      "action": "Bấm Sửa; nhập Họ và tên, Số điện thoại, Chuyên môn bằng bàn phím.",
+      "expected_result": "Ba field giữ đúng dữ liệu đã nhập, chụp drawer trước khi lưu."
+    },
+    {
+      "hash": "2447fad8d0b20760bbcadac34472081288f9e895",
+      "position": 3,
+      "action": "Bấm Lưu thay đổi và đối chiếu phản hồi/dữ liệu lưu.",
+      "expected_result": "Thông báo thành công; GET đúng user có fullName/phone/specialization chính xác, email/role không đổi. Không dùng toast thay assertion dữ liệu."
+    },
+    {
+      "hash": "6a517c484494bde521367122e3763dd84ca7dec9",
+      "position": 4,
+      "action": "Reload hồ sơ, bấm Sửa lại và kiểm từng field.",
+      "expected_result": "Giá trị ba field còn đúng sau reload; ghi ảnh và readback gắn Teacher ID."
+    },
+    {
+      "hash": "8a1c2857c0b1796d7c292baed386cc05a7b3770d",
+      "position": 5,
+      "action": "Quay lại danh sách giáo viên, tìm email và kiểm tên mới; đối chiếu giáo viên khác.",
+      "expected_result": "Danh sách đồng bộ tên mới; dữ liệu ID/fullName/email/phone/specialization/role/status của giáo viên đối chứng không bị thay đổi."
+    },
+    {
+      "hash": "aa537390106092fe008cc2f6b730ec7d115f10b0",
+      "position": 6,
+      "action": "Ghi actual/kết quả/phiên bản/bằng chứng và cleanup.",
+      "expected_result": "Chỉ PASS trong phạm vi ca khi mọi tình huống bắt buộc đạt; không đại diện toànUC006 hoặc ba cấu hình chưa chạy."
+    }
+  ],
+  "preconditions": "Admin ACTIVE, giáo viên tổng hợp riêng chưa bị khóa và giáo viên đối chứng. Dữ liệu hợp lệ: Selenium Teacher Updated, phone10chữ số, IELTS Speaking and Writing. Ghi thời gian, asset/SHA nếu biết, Chrome và viewport thực; tablet/mobile là mô phỏng viewport/touch.",
+  "suite_id": 198,
+  "automation": 2
+}

@@ -1,0 +1,260 @@
+{
+  "controls": [
+    {
+      "ariaLabel": null,
+      "className": "assignment-edit-back-btn",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Quản lý bài tập",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "assignment-edit-title-input",
+      "href": null,
+      "placeholder": "Nhập tiêu đề bài tập mới...",
+      "tag": "INPUT",
+      "text": "",
+      "title": "",
+      "type": "text"
+    },
+    {
+      "ariaLabel": null,
+      "className": "select-input font-semibold text-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "SELECT",
+      "text": "Lớp: SEL1796046423507e079ee-Main-6d6caf",
+      "title": "",
+      "type": "select-one"
+    },
+    {
+      "ariaLabel": null,
+      "className": "tae-btn-add-module",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Thêm module",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "tae-meta-title-input flex-1",
+      "href": null,
+      "placeholder": "Tên gợi nhớ (VD: Passage 1, Task 1...)",
+      "tag": "INPUT",
+      "text": "",
+      "title": "",
+      "type": "text"
+    },
+    {
+      "ariaLabel": null,
+      "className": "tae-meta-score-input",
+      "href": null,
+      "placeholder": "10",
+      "tag": "INPUT",
+      "text": "",
+      "title": "",
+      "type": "text"
+    },
+    {
+      "ariaLabel": null,
+      "className": "edit-form-textarea",
+      "href": null,
+      "placeholder": "Nhập chủ đề đề bài, ngữ cảnh và câu hỏi chỉ thị...",
+      "tag": "TEXTAREA",
+      "text": "",
+      "title": "",
+      "type": "textarea"
+    },
+    {
+      "ariaLabel": null,
+      "className": "",
+      "href": null,
+      "placeholder": "",
+      "tag": "INPUT",
+      "text": "",
+      "title": "",
+      "type": "file"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-outline btn-sm flex items-center gap-1",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Tải ảnh lên",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "edit-form-input",
+      "href": null,
+      "placeholder": "Hoặc dán đường dẫn ảnh (https://...)",
+      "tag": "INPUT",
+      "text": "",
+      "title": "",
+      "type": "text"
+    },
+    {
+      "ariaLabel": null,
+      "className": "edit-form-input",
+      "href": null,
+      "placeholder": "0",
+      "tag": "INPUT",
+      "text": "",
+      "title": "",
+      "type": "number"
+    },
+    {
+      "ariaLabel": null,
+      "className": "tae-schedule-input",
+      "href": null,
+      "placeholder": "",
+      "tag": "INPUT",
+      "text": "",
+      "title": "",
+      "type": "datetime-local"
+    },
+    {
+      "ariaLabel": null,
+      "className": "tae-schedule-input font-medium",
+      "href": null,
+      "placeholder": "",
+      "tag": "INPUT",
+      "text": "",
+      "title": "",
+      "type": "datetime-local"
+    },
+    {
+      "ariaLabel": null,
+      "className": "tae-stepper-btn",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Giảm số lần nộp",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "tae-stepper-input",
+      "href": null,
+      "placeholder": "1",
+      "tag": "INPUT",
+      "text": "",
+      "title": "",
+      "type": "number"
+    },
+    {
+      "ariaLabel": null,
+      "className": "tae-stepper-btn",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Tăng số lần nộp",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary bg-white btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Hủy bỏ",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary bg-white btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Xem thử giao diện học viên",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary bg-white btn-sm flex items-center gap-2",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Lưu bản nháp",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-primary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Giao bài tập",
+      "title": "",
+      "type": "button"
+    }
+  ],
+  "errors": [],
+  "loading": [
+    {
+      "at": "2026-11-30T13:47:24.129Z",
+      "buttons": [
+        {
+          "disabled": true,
+          "spinner": false,
+          "text": "Đang xác thực..."
+        }
+      ],
+      "route": "/login"
+    }
+  ],
+  "requests": [
+    {
+      "at": "2026-11-30T13:47:25.517Z",
+      "durationMs": 104,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1796046423507e079ee-teacher-a8b8033874@example.invalid",
+        "fullName": "Selenium teacher aibiaddihe",
+        "id": 7115,
+        "role": "TEACHER",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:26.142Z",
+      "durationMs": 310,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-795",
+            "id": 795,
+            "name": "SEL1796046423507e079ee-Main-6d6caf",
+            "status": "ACTIVE",
+            "teacherId": 7115
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    }
+  ],
+  "url": "https://staging.hotung9108.me/teacher/assignments/create"
+}

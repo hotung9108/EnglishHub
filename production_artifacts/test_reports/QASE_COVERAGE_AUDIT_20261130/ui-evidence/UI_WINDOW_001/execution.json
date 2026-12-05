@@ -1,0 +1,72 @@
+{
+  "id": "UI_WINDOW_001",
+  "title": "Assignment opening/submission dates are traced to business rules",
+  "requirement": "UC012",
+  "requirementDecisionIds": [
+    "SRS-UC012",
+    "SRS-UC022",
+    "DEC-ASSIGN-REOPEN"
+  ],
+  "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+  "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+  "steps": "Teacher opens create form → inspect open/close controls → compare retake window rule and closed-assignment behavior in E2E.",
+  "expected": "Record fields and requirement sources. Removing the window is a proposal, not an approved product defect.",
+  "startedAt": "2026-11-30T13:47:22.539Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-30T13:47:22.540Z",
+      "status": "PASSED",
+      "durationMs": 466
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-30T13:47:23.007Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated teacher fixture",
+      "at": "2026-11-30T13:47:23.009Z",
+      "status": "PASSED",
+      "durationMs": 2210
+    },
+    {
+      "phase": "Execution",
+      "description": "Inspect actual submission window controls",
+      "at": "2026-11-30T13:47:25.313Z",
+      "status": "BLOCKED",
+      "error": "Blocked: Submission window is present and supported by UC022/open-close contract. Removal is a scope proposal, not a confirmed bug.",
+      "stack": "Blocked: Submission window is present and supported by UC022/open-close contract. Removal is a scope proposal, not a confirmed bug.\n    at file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/ui-audit.js:114:328\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async Object.step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:76:25)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/ui-audit.js:114:2\n    at async Object.run (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/ui/ui.js:117:7)\n    at async executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:103:5)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/tools/run-ui-audit.mjs:33:16",
+      "durationMs": 1259
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-30T13:47:26.667Z",
+      "status": "PASSED",
+      "durationMs": 41
+    }
+  ],
+  "screenshots": [
+    "UI_WINDOW_001/001-step.png",
+    "UI_WINDOW_001/002-failure.png",
+    "UI_WINDOW_001/003-final.png"
+  ],
+  "evidence": [
+    "UI_WINDOW_001/submission-window.json",
+    "UI_WINDOW_001/browser-network-and-loading.json"
+  ],
+  "actualData": {
+    "role": "teacher",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "BLOCKED",
+  "reason": "Blocked: Submission window is present and supported by UC022/open-close contract. Removal is a scope proposal, not a confirmed bug.",
+  "failureType": "PREREQUISITE_OR_ORACLE",
+  "durationMs": 4170,
+  "finishedAt": "2026-11-30T13:47:26.709Z"
+}

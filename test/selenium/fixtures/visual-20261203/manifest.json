@@ -1,0 +1,85 @@
+{
+  "at": "2026-12-03T14:23:13.698661+00:00",
+  "reason": "Old PDFs draw all tokens on one line; browser-visible extraction can be 13 while the raw content has30. New files wrap inside A4.",
+  "files": [
+    {
+      "path": "test\\selenium\\fixtures\\visual-20261203\\writing-0.pdf",
+      "words": 0,
+      "pypdfWords": 0,
+      "visibleWords": 0,
+      "bytes": 1275,
+      "sha256": "aea6a124e10fe7c2c36df9b6898437f3a6c78535f00de43abd4620c09b81ea6e",
+      "render": "production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\pdf-fixture-validation\\writing-0.png"
+    },
+    {
+      "path": "test\\selenium\\fixtures\\visual-20261203\\writing-19.pdf",
+      "words": 19,
+      "pypdfWords": 19,
+      "visibleWords": 19,
+      "bytes": 1525,
+      "sha256": "961bee21bb69e050673357dd7fe0c8674b0b60c9fe82330f9a9a66e901867763",
+      "render": "production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\pdf-fixture-validation\\writing-19.png"
+    },
+    {
+      "path": "test\\selenium\\fixtures\\visual-20261203\\writing-20.pdf",
+      "words": 20,
+      "pypdfWords": 20,
+      "visibleWords": 20,
+      "bytes": 1536,
+      "sha256": "17fa8dfc40ac0d5c8bd1e83eebf54577391e6135abf15a6748d11b2f1dea0d1b",
+      "render": "production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\pdf-fixture-validation\\writing-20.png"
+    },
+    {
+      "path": "test\\selenium\\fixtures\\visual-20261203\\writing-21.pdf",
+      "words": 21,
+      "pypdfWords": 21,
+      "visibleWords": 21,
+      "bytes": 1542,
+      "sha256": "b6af81a67477f78fa41581d4cc641e10c561138fbab54fe55f39ea59cb1fdba2",
+      "render": "production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\pdf-fixture-validation\\writing-21.png"
+    },
+    {
+      "path": "test\\selenium\\fixtures\\visual-20261203\\writing-30.pdf",
+      "words": 30,
+      "pypdfWords": 30,
+      "visibleWords": 30,
+      "bytes": 1643,
+      "sha256": "37cbb0be41b921121086bae5915fb690725c658f17d19f786454f76adbd18bb5",
+      "render": "production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\pdf-fixture-validation\\writing-30.png"
+    },
+    {
+      "path": "test\\selenium\\fixtures\\visual-20261203\\writing-size-9999999.pdf",
+      "words": 30,
+      "pypdfWords": 30,
+      "visibleWords": 30,
+      "bytes": 9999999,
+      "sha256": "5fed200ea79cabde792651bf668dfedee3349a3dd453bf3ba3685fe6882ead8a",
+      "render": "production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\pdf-fixture-validation\\writing-size-9999999.png"
+    },
+    {
+      "path": "test\\selenium\\fixtures\\visual-20261203\\writing-size-10000000.pdf",
+      "words": 30,
+      "pypdfWords": 30,
+      "visibleWords": 30,
+      "bytes": 10000000,
+      "sha256": "39f356f3e17d569ebc7c6be08fe1d20396163a6598e62d674594ee961d6226b3",
+      "render": "production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\pdf-fixture-validation\\writing-size-10000000.png"
+    },
+    {
+      "path": "test\\selenium\\fixtures\\visual-20261203\\writing-size-10000001.pdf",
+      "words": 30,
+      "pypdfWords": 30,
+      "visibleWords": 30,
+      "bytes": 10000001,
+      "sha256": "eae30695fbd0140f5bd3743e9618ecb942851d1716cebf86f479aa163c5aa313",
+      "render": "production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\pdf-fixture-validation\\writing-size-10000001.png"
+    }
+  ],
+  "originalControl": {
+    "path": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\test\\selenium\\fixtures\\requirements\\writing-30.pdf",
+    "sha256": "854ff4e55a95abf286778c7581d5290ef2c2296aabab675f8601433477751b26",
+    "pypdfWords": 30,
+    "visibleWords": 13
+  },
+  "renderer": "pdftoppm version 26.09.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC"
+}

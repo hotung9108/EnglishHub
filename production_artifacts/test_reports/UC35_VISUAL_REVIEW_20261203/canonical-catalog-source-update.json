@@ -1,0 +1,209 @@
+[
+  {
+    "id": "LOGOUT_004",
+    "fields": [
+      "steps",
+      "expected",
+      "requirementDecisionIds"
+    ],
+    "before": {
+      "row": 30,
+      "id": "LOGOUT_004",
+      "group": "Xác thực",
+      "requirement": "UC002",
+      "technique": "Chuyển trạng thái",
+      "title": "Phiên hết hạn tự chuyển về đăng nhập",
+      "precondition": "Phiên do server cấp đã hết hạn thật; trạng thái refresh xác định, không dùng token giả hoặc chỉ xóa localStorage.",
+      "steps": "Chuẩn bị phiên hết hạn thật và thực hiện thao tác cần xác thực. Hiện chưa có fixture này; dừng BLOCKED, không xóa token để thay thế mục tiêu.",
+      "testData": "Chưa có fixture token hết hạn hợp lệ.",
+      "expected": "Chuyển về đăng nhập và từ chối phiên hết hạn. Không dùng xóa localStorage để chứng minh hết hạn.",
+      "priority": "Cao",
+      "sourceReferences": {
+        "UC002": {
+          "pdfPage": 22,
+          "printedPage": 20
+        }
+      },
+      "beforeUCReview": {
+        "steps": "Xóa/làm hết hạn token; thao tác bất kỳ",
+        "testData": "Token hết hạn",
+        "expected": "Chuyển tự động về /login"
+      },
+      "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2"
+    }
+  },
+  {
+    "id": "UC013_EXT_PUBLISH_EMPTY_DRAFT_REJECTED",
+    "fields": [
+      "title",
+      "steps",
+      "expected",
+      "requirementDecisionIds"
+    ],
+    "before": {
+      "id": "UC013_EXT_PUBLISH_EMPTY_DRAFT_REJECTED",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Bài tập",
+      "requirement": "UC013",
+      "title": "Từ chối mở bài tập nháp chưa có module hoặc câu hỏi",
+      "precondition": "Bài tập DRAFT chưa tạo module",
+      "steps": "1. Tạo bài tập DRAFT rỗng.\n2. Gửi yêu cầu chuyển sang PUBLISHED.\n3. Kiểm tra HTTP 400/422 và trạng thái vẫn DRAFT.",
+      "testData": "assignmentId không có module",
+      "expected": "Hệ thống từ chối mở bài rỗng và giữ nguyên trạng thái DRAFT.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    }
+  },
+  {
+    "id": "CEG_JRN_001",
+    "fields": [
+      "expected"
+    ],
+    "before": {
+      "id": "CEG_JRN_001",
+      "addedInCampaign": "DEEP_TESTING_6_TECHNIQUES_2026-11-30",
+      "group": "Chuỗi liên hoàn đa vai trò",
+      "requirement": "UC024",
+      "title": "Chuỗi CEG: Học viên nộp Voice -> Giáo viên nghe audio & chấm 8.5 -> Học viên đối soát điểm 8.5",
+      "precondition": "Học viên và Giáo viên cùng lớp phụ trách bài Speaking",
+      "steps": "1. Học viên nộp bài Speaking có file âm thanh (.wav).\n2. Giáo viên mở phòng chấm bài, xác nhận trình phát audio phát được giọng nói.\n3. Giáo viên chấm 8.5 kèm lời phê chi tiết.\n4. Học viên mở lại bài làm đối soát điểm số và lời phê.",
+      "testData": "Speaking submission kèm audio; điểm 8.5",
+      "expected": "Trình phát audio trên giao diện GV tải thành công; điểm số 8.5 và nhận xét hiển thị chính xác cho học viên.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "qaseCaseId": 8001,
+      "requirementDecisionIds": [
+        "SRS-UC024",
+        "DEC-GRADING-PRECISION"
+      ],
+      "assertionReview": "Strict assertions revised by QASE_COVERAGE_AUDIT_20261130; execution status is separate"
+    }
+  },
+  {
+    "id": "CEG_JRN_002",
+    "fields": [
+      "expected"
+    ],
+    "before": {
+      "id": "CEG_JRN_002",
+      "addedInCampaign": "DEEP_TESTING_6_TECHNIQUES_2026-11-30",
+      "group": "Chuỗi liên hoàn đa vai trò",
+      "requirement": "UC024",
+      "title": "Chuỗi CEG: Học viên nộp PDF -> Giáo viên kiểm tra tài liệu & chấm điểm -> Học viên xem bài chữa",
+      "precondition": "Bài Writing có đính kèm file tài liệu PDF",
+      "steps": "1. Học viên nộp bài Writing kèm tệp PDF.\n2. Giáo viên mở màn chấm bài, kiểm tra link tải tệp.\n3. Giáo viên chấm 9.0 điểm.\n4. Học viên mở xem kết quả bài chữa.",
+      "testData": "File PDF essay_submission.pdf; điểm 9.0",
+      "expected": "Tệp tải về nguyên vẹn; học viên xem được kết quả bài chữa đầy đủ.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "qaseCaseId": 8002,
+      "requirementDecisionIds": [
+        "SRS-UC024",
+        "DEC-GRADING-PRECISION"
+      ],
+      "assertionReview": "Strict assertions revised by QASE_COVERAGE_AUDIT_20261130; execution status is separate"
+    }
+  },
+  {
+    "id": "ST_SUB_001",
+    "fields": [
+      "title",
+      "steps",
+      "expected"
+    ],
+    "before": {
+      "id": "ST_SUB_001",
+      "addedInCampaign": "DEEP_TESTING_6_TECHNIQUES_2026-11-30",
+      "group": "Vòng đời bài làm",
+      "requirement": "UC021",
+      "title": "Máy trạng thái ST: Kiểm thử chuyển trạng thái chuẩn NOT_STARTED -> IN_PROGRESS -> SUBMITTED -> GRADED",
+      "precondition": "Bài tập đang OPEN trong lớp",
+      "steps": "Observe zero attempts; start IN_PROGRESS; upload real document; submit parent; reject submitted module edit; grade using grading.id; verify exact student score and lifecycle GRADED.",
+      "testData": "Reading submission",
+      "expected": "Toàn bộ chuỗi chuyển trạng thái diễn ra hợp lệ và không thể đảo ngược sai quy tắc.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "qaseCaseId": 8003,
+      "requirementDecisionIds": [
+        "SRS-UC021"
+      ],
+      "assertionReview": "Strict assertions revised by QASE_COVERAGE_AUDIT_20261130; execution status is separate"
+    }
+  },
+  {
+    "id": "JOURNEY_004",
+    "fields": [
+      "steps",
+      "expected"
+    ],
+    "before": {
+      "id": "JOURNEY_004",
+      "addedInCampaign": "DEEP_TESTING_6_TECHNIQUES_2026-11-30",
+      "group": "Quản lý điểm số",
+      "requirement": "UC030",
+      "title": "Chuỗi điều chỉnh điểm phúc khảo: Giáo viên sửa điểm kèm lý do -> Học viên và Admin đồng bộ ngay",
+      "precondition": "Bài đã có điểm chính thức",
+      "steps": "1. Giáo viên mở bài đã chấm, sửa điểm thành 7.5 và nhập lý do.\n2. Lưu kết quả.\n3. Kiểm tra bản ghi điểm mới và lịch sử audit.",
+      "testData": "Điểm sửa: 7.5; lý do: phúc khảo",
+      "expected": "Điểm mới 7.5 được cập nhật; hệ thống ghi nhận lịch sử thay đổi điểm.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "qaseCaseId": 8004,
+      "requirementDecisionIds": [
+        "SRS-UC030",
+        "DEC-GRADE-ADJUST-AUDIT"
+      ],
+      "assertionReview": "Strict assertions revised by QASE_COVERAGE_AUDIT_20261130; execution status is separate"
+    }
+  },
+  {
+    "id": "BVA_GRD_001",
+    "fields": [
+      "expected"
+    ],
+    "before": {
+      "id": "BVA_GRD_001",
+      "addedInCampaign": "DEEP_TESTING_6_TECHNIQUES_2026-11-30",
+      "group": "Chấm điểm",
+      "requirement": "UC024",
+      "title": "Phân tích giá trị biên BVA: Chấm điểm biên sàn 0.0 và biên trần 10.0 hợp lệ",
+      "precondition": "Giáo viên mở màn hình chấm bài",
+      "steps": "1. Chấm điểm 0.0 -> lưu thành công.\n2. Chấm điểm 10.0 -> lưu thành công.",
+      "testData": "Điểm 0.0 và 10.0",
+      "expected": "Lưu thành công cả 2 mốc biên sàn và biên trần thang điểm 10.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "qaseCaseId": 8009,
+      "requirementDecisionIds": [
+        "SRS-UC024",
+        "DEC-GRADING-PRECISION"
+      ],
+      "assertionReview": "Strict assertions revised by QASE_COVERAGE_AUDIT_20261130; execution status is separate"
+    }
+  },
+  {
+    "id": "DT_GRD_001",
+    "fields": [
+      "expected"
+    ],
+    "before": {
+      "id": "DT_GRD_001",
+      "addedInCampaign": "DEEP_TESTING_6_TECHNIQUES_2026-11-30",
+      "group": "Quản lý điểm số",
+      "requirement": "UC030",
+      "title": "Bảng quyết định DT: Sửa điểm kèm lý do bắt buộc để ghi audit log",
+      "precondition": "Bài đã có điểm",
+      "steps": "1. Nhập điểm mới 8.5.\n2. Nhập lý do điều chỉnh rõ ràng.\n3. Nhấn Lưu kết quả.",
+      "testData": "Điểm: 8.5; lý do: phúc khảo",
+      "expected": "Lưu điểm thành công và ghi nhận đầy đủ lý do vào lịch sử thay đổi điểm.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "qaseCaseId": 8011,
+      "requirementDecisionIds": [
+        "SRS-UC030",
+        "DEC-GRADE-ADJUST-AUDIT"
+      ],
+      "assertionReview": "Strict assertions revised by QASE_COVERAGE_AUDIT_20261130; execution status is separate"
+    }
+  }
+]

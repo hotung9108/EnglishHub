@@ -1,0 +1,11 @@
+{
+  "plan": "resume-20261204-plan-v5-wave1-pc-r3.json",
+  "startedAt": "2026-12-04T08:49:56.599178+00:00",
+  "status": "DEFERRED_MEMORY",
+  "tasks": [],
+  "availableMemory": {
+    "physicalMiB": 2137,
+    "commitMiB": 843
+  },
+  "endedAt": "2026-12-04T08:49:57.086882+00:00"
+}

@@ -1,0 +1,11 @@
+{
+  "previousQueue": "resume-20261204-plan-v5-wave1-pc.json",
+  "note": "Verify 3 procedure fixes (CLS_008, MEM_009, VIS_UC019_ALL_BLANK_BLOCKED) on PC before Tablet/Mobile",
+  "tasks": [
+    {
+      "id": "pc-proc3-verify",
+      "device": "pc",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-pc-proc3-selection.json"
+    }
+  ]
+}

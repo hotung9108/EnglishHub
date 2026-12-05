@@ -1,0 +1,709 @@
+{
+  "total": 4,
+  "entities": [
+    {
+      "id": 8030,
+      "test_case_id": 8030,
+      "position": 14,
+      "title": "[UI_E2E_READING] E2E Reading: tạo nháp, công bố, nộp, tự chấm, làm lại và giới hạn lượt",
+      "description": "Yêu cầu: UC012, UC013, UC014, UC015, UC018, UC021, UC022, UC027, UC029, UC032\nNguồn: SRS cuối21/11/2026 và test/requirements/approved.json.\nMã nội bộ: UI_E2E_READING\nCode: test/selenium/common/flows/ui-audit.js\nChạy có reviewer: node test/selenium/tools/run-exploratory-review.mjs UI_E2E_READING\nBốn trạng thái: đã thiết kế=CÓ; có code=CÓ cho assertion ghi trong procedure; đã chạy=CÓ ngày03/12/2026; đã đạt=XEM RESULT, không dùng automation để suy PASS.\nKết quả03/12 dùng procedure/hash đóng băng và được nhập run riêng; giữ run38/30-11 và snapshot case trước cập nhật.\nNguồn quyết định mới: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402\nQuyết định ẩn đáp án, hộp thoại mật khẩu, bỏ teacherCode và gộp Kho có case retest riêng; procedure cũ chưa chứng minh các thay đổi mới đạt.\nBằng chứng local: 2026-12-03T07-10-56-447Z/UI_E2E_READING/; EXECUTION_REVIEW.md; SHA triển khai NOT_VERIFIED.\nKhông suy lỗi chỉ từ HTTP2xx/toast/element; kiểm dữ liệu đúng người/bài/lượt, reload và hậu điều kiện. Chưa kiểm35UC toàn vẹn.\n\nBổ sung procedure E2E xuyên Admin–Teacher–Student: SRS-UC008/009/010, DEC-CLASS-DATE-ORDER, DEC-ENROLL-PERMISSIONS. Code bổ sung: test/selenium/common/flows/visual-admin-journey.js; chạy bằng node test/selenium/tools/capture-35uc.mjs --device=pc|tablet|mobile --journeys (thay bằng một giá trị thiết bị thực tế). PC 1366×768, tablet 820×1180, mobile 390×844; tablet/mobile mô phỏng CSS viewport/touch Chrome. Lượt tuần tự mới: PC/tablet BLOCKED #480, mobile FAILED procedure khi tìm nút xuất bản; chưa kết luận lỗi sản phẩm từ timeout. Báo cáo local UC35_VISUAL_REVIEW_20261203/JOURNEY_EVIDENCE_REVIEW.md. Chưa công bố đầy đủ 12 kết quả mới lên Qase; không kế thừa PASS hoặc sửa run lịch sử.",
+      "preconditions": "Staging; dữ liệu tổng hợp có prefix riêng; quyền Admin/Teacher/Student đúng lớp và ngoài lớp. Ghi build/SHA nếu biết, thời gian, Chrome và viewport thực. Chuẩn bị dữ liệu bằng API không thay hành động UI đang kiểm.",
+      "postconditions": "Đối chiếu dữ liệu lưu theo steps; cleanup chỉ fixture sở hữu; ghi lớp phải lưu trữ do409. Giữ mọi lịch sử FAIL/BLOCKED. Che mật khẩu/token/URL ký.",
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 321,
+      "custom_fields": [],
+      "attachments": [
+        {
+          "size": 742801,
+          "mime": "application/zip",
+          "filename": "UI_E2E_READING_20261203.zip",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/30fe5855e2ebdf53113443f08729a2e9cbfef680/UI_E2E_READING_20261203.zip"
+        },
+        {
+          "size": 58799,
+          "mime": "application/zip",
+          "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+        }
+      ],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "88b4c5a5c2802e7c9543277c1cc0df787f36e72a",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Admin tạo lớp mới qua wizard giao diện, gán đúng giáo viên và ngày bắt đầu/kết thúc; reload chi tiết.",
+          "expected_result": "Lớp mới lưu đúng tên, giáo viên, ngày và trạng thái; ghi classId thực tế, không dùng lớp fixture được tạo bằng API thay bước này.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "f644d184a1ace8e2d6f6e85f532824d2bb50fd6f",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Admin thêm hai học viên vào lớp mới bằng picker giao diện; đối chiếu đúng ID và danh sách sau reload.",
+          "expected_result": "Hai học viên đúng identity được thêm đúng lớp; số lượng/thành viên khớp dữ liệu lưu. Học viên ngoài lớp dùng để kiểm từ chối không được thêm.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "a614d1ccd0a5e500005f56c371289c824a8b99e9",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Teacher và Student đăng nhập qua UI trong các trình duyệt riêng; mở lớp vừa tạo rồi reload.",
+          "expected_result": "Cả hai vai trò thấy đúng lớp và thành viên theo quyền; các bước tạo bài/nộp/chấm phía sau sử dụng cùng classId. Ghi identity và ảnh theo vai trò.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "c6d65d7f31fbf87029d1ca078fcb478ef0754bc8",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 4,
+          "action": "Teacher tạo bài và nội dung kỹ năng qua UI, chọn maxSubmissions=2, lưu DRAFT.",
+          "expected_result": "Bài, module, câu hỏi/audio nguồn được lưu đúng; DRAFT vẫn riêng tư.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "0c90f12e3c7c45ead13c67b6f77af6926cdfd566",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 5,
+          "action": "Student đúng lớp tìm bài rồi thử URL trực tiếp.",
+          "expected_result": "Không thấy bài nháp, API trả 403/404; không hiển thị nội dung.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "9ab4ba2910fe2270e19996fe24ac6b7c9e979e3f",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 6,
+          "action": "Teacher công bố qua UI; Student đúng lớp mở bài, Student ngoài lớp thử URL.",
+          "expected_result": "Đúng lớp thấy đúng bài và cấu hình; ngoài lớp bị từ chối.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "90249d7b3bb315d3e306cd619328dfa77e8d7720",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 7,
+          "action": "Student bắt đầu lượt 1; quan sát response câu hỏi trước chấm rồi làm/nộp qua UI.",
+          "expected_result": "Chưa trả đáp án chuẩn; lưu đúng câu trả lời/tệp và submittedAt của đúng submission.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "1f8bfec885a180e30b406a9733f9bffee49c890d",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 8,
+          "action": "Teacher mở đúng bài nộp; kiểm đáp án, tải tệp hoặc phát audio; chấm tay nếu Writing/Speaking.",
+          "expected_result": "Reading/Listening đáp án banana tự chấm 0; Writing tải đúng bytes, Speaking phát audio thật; điểm chấm tay 7.25/10, feedback chính xác.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "8d70665ae4aa22a82d1ec59697016bc43bd68efd",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 9,
+          "action": "Student xem kết quả, lời phê và đáp án sau chấm rồi reload.",
+          "expected_result": "Điểm chuẩn hóa 7.3/10 và điểm thô 7.25/10 đối với chấm tay; bài tự chấm 0/10; dữ liệu vẫn đúng. Chính sách ẩn đáp án mới được kiểm riêng ở DEC03-ANS-01–05; kết quả cũ không chứng minh bản sửa đã đạt.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "635c26572c61c048a03631c7ec7b933fbcff712a",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 10,
+          "action": "Student khi còn lượt mở lượt 2; kiểm câu trả lời khởi tạo và nộp đáp án apple/bài khác.",
+          "expected_result": "Submission ID mới; không tự sao chép câu trả lời; nội dung/điểm lượt 1 giữ nguyên; ghi việc xem đáp án trước lượt 2 theo UC032/UC022.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "76094c23051186b87b75a05d9d9d4067f6e5ad3e",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 11,
+          "action": "Sau hai lượt, kiểm UI và gọi thử tạo lượt 3.",
+          "expected_result": "Không có hành động bắt đầu/làm lại hữu hiệu; API từ chối 4xx và không thêm bản ghi. Nút Xem kết quả có thể vẫn bật.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "1807bcfb540ee34e69fb2b19907c3a29a2bc7cfa",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 12,
+          "action": "Teacher đóng bài qua UI; học viên khác cùng lớp chưa làm thử bắt đầu.",
+          "expected_result": "UI và server chặn do CLOSED, không tạo bản ghi dở.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "e809a50704b1554f3fc626ebead870075e12f116",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 13,
+          "action": "Đối chiếu parent submission, module và grading; kiểm nguồn contract liên quan issue480.",
+          "expected_result": "Không ép parent=GRADED khi chưa có contract. Ghi enum thật, module/điểm/lời phê/persistence; thiếu căn cứ oracle thì BLOCKED, không tự gọi lỗi sản phẩm.",
+          "data": "https://github.com/hotung9108/EnglishHub/issues/480",
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-30T13:44:50+00:00",
+      "updated_at": "2026-12-03T16:24:56+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 8031,
+      "test_case_id": 8031,
+      "position": 15,
+      "title": "[UI_E2E_LISTENING] E2E Listening: audio, công bố, nộp, tự chấm, làm lại và giới hạn lượt",
+      "description": "Yêu cầu: UC012, UC013, UC014, UC015, UC019, UC021, UC022, UC028, UC029, UC032\nNguồn: SRS cuối21/11/2026 và test/requirements/approved.json.\nMã nội bộ: UI_E2E_LISTENING\nCode: test/selenium/common/flows/ui-audit.js\nChạy có reviewer: node test/selenium/tools/run-exploratory-review.mjs UI_E2E_LISTENING\nBốn trạng thái: đã thiết kế=CÓ; có code=CÓ cho assertion ghi trong procedure; đã chạy=CÓ ngày03/12/2026; đã đạt=XEM RESULT, không dùng automation để suy PASS.\nKết quả03/12 dùng procedure/hash đóng băng và được nhập run riêng; giữ run38/30-11 và snapshot case trước cập nhật.\nNguồn quyết định mới: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402\nQuyết định ẩn đáp án, hộp thoại mật khẩu, bỏ teacherCode và gộp Kho có case retest riêng; procedure cũ chưa chứng minh các thay đổi mới đạt.\nBằng chứng local: 2026-12-03T07-47-11-552Z/UI_E2E_LISTENING/; EXECUTION_REVIEW.md; SHA triển khai NOT_VERIFIED.\nKhông suy lỗi chỉ từ HTTP2xx/toast/element; kiểm dữ liệu đúng người/bài/lượt, reload và hậu điều kiện. Chưa kiểm35UC toàn vẹn.\n\nBổ sung procedure E2E xuyên Admin–Teacher–Student: SRS-UC008/009/010, DEC-CLASS-DATE-ORDER, DEC-ENROLL-PERMISSIONS. Code bổ sung: test/selenium/common/flows/visual-admin-journey.js; chạy bằng node test/selenium/tools/capture-35uc.mjs --device=pc|tablet|mobile --journeys (thay bằng một giá trị thiết bị thực tế). PC 1366×768, tablet 820×1180, mobile 390×844; tablet/mobile mô phỏng CSS viewport/touch Chrome. Lượt tuần tự mới: PC/tablet BLOCKED #480, mobile FAILED procedure khi tìm nút xuất bản; chưa kết luận lỗi sản phẩm từ timeout. Báo cáo local UC35_VISUAL_REVIEW_20261203/JOURNEY_EVIDENCE_REVIEW.md. Chưa công bố đầy đủ 12 kết quả mới lên Qase; không kế thừa PASS hoặc sửa run lịch sử.",
+      "preconditions": "Staging; dữ liệu tổng hợp có prefix riêng; quyền Admin/Teacher/Student đúng lớp và ngoài lớp. Ghi build/SHA nếu biết, thời gian, Chrome và viewport thực. Chuẩn bị dữ liệu bằng API không thay hành động UI đang kiểm.",
+      "postconditions": "Đối chiếu dữ liệu lưu theo steps; cleanup chỉ fixture sở hữu; ghi lớp phải lưu trữ do409. Giữ mọi lịch sử FAIL/BLOCKED. Che mật khẩu/token/URL ký.",
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 321,
+      "custom_fields": [],
+      "attachments": [
+        {
+          "size": 312296,
+          "mime": "application/zip",
+          "filename": "UI_E2E_LISTENING_20261203.zip",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/00413e218843217ad6e722e16bfb565a013dc8bc/UI_E2E_LISTENING_20261203.zip"
+        },
+        {
+          "size": 58799,
+          "mime": "application/zip",
+          "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+        }
+      ],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "a52266d0ce647bbb2ced9282ec557243f8b4653d",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Admin tạo lớp mới qua wizard giao diện, gán đúng giáo viên và ngày bắt đầu/kết thúc; reload chi tiết.",
+          "expected_result": "Lớp mới lưu đúng tên, giáo viên, ngày và trạng thái; ghi classId thực tế, không dùng lớp fixture được tạo bằng API thay bước này.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "febee10f7f3a4ec82cf6d169ccae422ee62cbfe0",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Admin thêm hai học viên vào lớp mới bằng picker giao diện; đối chiếu đúng ID và danh sách sau reload.",
+          "expected_result": "Hai học viên đúng identity được thêm đúng lớp; số lượng/thành viên khớp dữ liệu lưu. Học viên ngoài lớp dùng để kiểm từ chối không được thêm.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "e57206cacd2e96fbe66fdb188a2f0a37f3cfe3eb",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Teacher và Student đăng nhập qua UI trong các trình duyệt riêng; mở lớp vừa tạo rồi reload.",
+          "expected_result": "Cả hai vai trò thấy đúng lớp và thành viên theo quyền; các bước tạo bài/nộp/chấm phía sau sử dụng cùng classId. Ghi identity và ảnh theo vai trò.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "eccc6a09f4ee3c5c62f86fc2b39c3d42dcd85a03",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 4,
+          "action": "Teacher tạo bài và nội dung kỹ năng qua UI, chọn maxSubmissions=2, lưu DRAFT.",
+          "expected_result": "Bài, module, câu hỏi/audio nguồn được lưu đúng; DRAFT vẫn riêng tư.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "2870ea7f3f4e1b810cb092ed13d33ac6d25f728c",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 5,
+          "action": "Student đúng lớp tìm bài rồi thử URL trực tiếp.",
+          "expected_result": "Không thấy bài nháp, API trả 403/404; không hiển thị nội dung.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "d35c32d7b0e750ea317d28b8940626b5bd35747d",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 6,
+          "action": "Teacher công bố qua UI; Student đúng lớp mở bài, Student ngoài lớp thử URL.",
+          "expected_result": "Đúng lớp thấy đúng bài và cấu hình; ngoài lớp bị từ chối.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "01d7c6614049cac79a7c4756713dde973e7598a7",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 7,
+          "action": "Student bắt đầu lượt 1; quan sát response câu hỏi trước chấm rồi làm/nộp qua UI.",
+          "expected_result": "Chưa trả đáp án chuẩn; lưu đúng câu trả lời/tệp và submittedAt của đúng submission.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "c5df5fced556d6cc92062c5045162f58293100b6",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 8,
+          "action": "Teacher mở đúng bài nộp; kiểm đáp án, tải tệp hoặc phát audio; chấm tay nếu Writing/Speaking.",
+          "expected_result": "Reading/Listening đáp án banana tự chấm 0; Writing tải đúng bytes, Speaking phát audio thật; điểm chấm tay 7.25/10, feedback chính xác.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "1bec63f1f553b9086c6e2b851b4a6b31a51d4cc7",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 9,
+          "action": "Student xem kết quả, lời phê và đáp án sau chấm rồi reload.",
+          "expected_result": "Điểm chuẩn hóa 7.3/10 và điểm thô 7.25/10 đối với chấm tay; bài tự chấm 0/10; dữ liệu vẫn đúng. Chính sách ẩn đáp án mới được kiểm riêng ở DEC03-ANS-01–05; kết quả cũ không chứng minh bản sửa đã đạt.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "1cd6ef820b83a73d3661fa7f5322eca9737999d3",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 10,
+          "action": "Student khi còn lượt mở lượt 2; kiểm câu trả lời khởi tạo và nộp đáp án apple/bài khác.",
+          "expected_result": "Submission ID mới; không tự sao chép câu trả lời; nội dung/điểm lượt 1 giữ nguyên; ghi việc xem đáp án trước lượt 2 theo UC032/UC022.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "2b46cb0dc412d76f753adf1394af559d8c6e1107",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 11,
+          "action": "Sau hai lượt, kiểm UI và gọi thử tạo lượt 3.",
+          "expected_result": "Không có hành động bắt đầu/làm lại hữu hiệu; API từ chối 4xx và không thêm bản ghi. Nút Xem kết quả có thể vẫn bật.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "cef468642707e4bf6f0c3766b3a0172255a68955",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 12,
+          "action": "Teacher đóng bài qua UI; học viên khác cùng lớp chưa làm thử bắt đầu.",
+          "expected_result": "UI và server chặn do CLOSED, không tạo bản ghi dở.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "00d141335cd4db48bff6e8612e17e416e3b393d9",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 13,
+          "action": "Đối chiếu parent submission, module và grading; kiểm nguồn contract liên quan issue480.",
+          "expected_result": "Không ép parent=GRADED khi chưa có contract. Ghi enum thật, module/điểm/lời phê/persistence; thiếu căn cứ oracle thì BLOCKED, không tự gọi lỗi sản phẩm.",
+          "data": "https://github.com/hotung9108/EnglishHub/issues/480",
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-30T13:44:50+00:00",
+      "updated_at": "2026-12-03T16:24:56+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 8032,
+      "test_case_id": 8032,
+      "position": 16,
+      "title": "[UI_E2E_WRITING] E2E Writing: nộp tệp, chấm tay, điểm/lời phê và lượt độc lập",
+      "description": "Yêu cầu: UC012, UC013, UC014, UC015, UC016, UC021, UC022, UC024, UC029, UC032\nNguồn: SRS cuối21/11/2026 và test/requirements/approved.json.\nMã nội bộ: UI_E2E_WRITING\nCode: test/selenium/common/flows/ui-audit.js\nChạy có reviewer: node test/selenium/tools/run-exploratory-review.mjs UI_E2E_WRITING\nBốn trạng thái: đã thiết kế=CÓ; có code=CÓ cho assertion ghi trong procedure; đã chạy=CÓ ngày03/12/2026; đã đạt=XEM RESULT, không dùng automation để suy PASS.\nKết quả03/12 dùng procedure/hash đóng băng và được nhập run riêng; giữ run38/30-11 và snapshot case trước cập nhật.\nNguồn quyết định mới: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402\nQuyết định ẩn đáp án, hộp thoại mật khẩu, bỏ teacherCode và gộp Kho có case retest riêng; procedure cũ chưa chứng minh các thay đổi mới đạt.\nBằng chứng local: 2026-12-03T07-47-11-552Z/UI_E2E_WRITING/; EXECUTION_REVIEW.md; SHA triển khai NOT_VERIFIED.\nKhông suy lỗi chỉ từ HTTP2xx/toast/element; kiểm dữ liệu đúng người/bài/lượt, reload và hậu điều kiện. Chưa kiểm35UC toàn vẹn.\n\nBổ sung procedure E2E xuyên Admin–Teacher–Student: SRS-UC008/009/010, DEC-CLASS-DATE-ORDER, DEC-ENROLL-PERMISSIONS. Code bổ sung: test/selenium/common/flows/visual-admin-journey.js; chạy bằng node test/selenium/tools/capture-35uc.mjs --device=pc|tablet|mobile --journeys (thay bằng một giá trị thiết bị thực tế). PC 1366×768, tablet 820×1180, mobile 390×844; tablet/mobile mô phỏng CSS viewport/touch Chrome. Lượt tuần tự mới: PC/tablet BLOCKED #480, mobile FAILED procedure khi tìm nút xuất bản; chưa kết luận lỗi sản phẩm từ timeout. Báo cáo local UC35_VISUAL_REVIEW_20261203/JOURNEY_EVIDENCE_REVIEW.md. Chưa công bố đầy đủ 12 kết quả mới lên Qase; không kế thừa PASS hoặc sửa run lịch sử.",
+      "preconditions": "Staging; dữ liệu tổng hợp có prefix riêng; quyền Admin/Teacher/Student đúng lớp và ngoài lớp. Ghi build/SHA nếu biết, thời gian, Chrome và viewport thực. Chuẩn bị dữ liệu bằng API không thay hành động UI đang kiểm.",
+      "postconditions": "Đối chiếu dữ liệu lưu theo steps; cleanup chỉ fixture sở hữu; ghi lớp phải lưu trữ do409. Giữ mọi lịch sử FAIL/BLOCKED. Che mật khẩu/token/URL ký.",
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 321,
+      "custom_fields": [],
+      "attachments": [
+        {
+          "size": 340825,
+          "mime": "application/zip",
+          "filename": "UI_E2E_WRITING_20261203.zip",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/1055c05d034d71c226c2899c18c7127985642791/UI_E2E_WRITING_20261203.zip"
+        },
+        {
+          "size": 58799,
+          "mime": "application/zip",
+          "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+        }
+      ],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "efce82df5ffe8c500ece2970bd9b15c3edfb37c1",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Admin tạo lớp mới qua wizard giao diện, gán đúng giáo viên và ngày bắt đầu/kết thúc; reload chi tiết.",
+          "expected_result": "Lớp mới lưu đúng tên, giáo viên, ngày và trạng thái; ghi classId thực tế, không dùng lớp fixture được tạo bằng API thay bước này.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "2884a13fd55bb5ef20c277d2d43c01120e9f3c91",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Admin thêm hai học viên vào lớp mới bằng picker giao diện; đối chiếu đúng ID và danh sách sau reload.",
+          "expected_result": "Hai học viên đúng identity được thêm đúng lớp; số lượng/thành viên khớp dữ liệu lưu. Học viên ngoài lớp dùng để kiểm từ chối không được thêm.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "dee0912a1ac315eb4fec4c0d5aafd7599cfb0cc6",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Teacher và Student đăng nhập qua UI trong các trình duyệt riêng; mở lớp vừa tạo rồi reload.",
+          "expected_result": "Cả hai vai trò thấy đúng lớp và thành viên theo quyền; các bước tạo bài/nộp/chấm phía sau sử dụng cùng classId. Ghi identity và ảnh theo vai trò.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "df8aabf903360166cf34ac4a1643ff2ede91f78e",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 4,
+          "action": "Teacher tạo bài và nội dung kỹ năng qua UI, chọn maxSubmissions=2, lưu DRAFT.",
+          "expected_result": "Bài, module, câu hỏi/audio nguồn được lưu đúng; DRAFT vẫn riêng tư.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "68cd6055998c0d9c18f57018717f7c693c07487e",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 5,
+          "action": "Student đúng lớp tìm bài rồi thử URL trực tiếp.",
+          "expected_result": "Không thấy bài nháp, API trả 403/404; không hiển thị nội dung.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "b9e0f4badc951c0ff16939490b4940caf1fbe60b",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 6,
+          "action": "Teacher công bố qua UI; Student đúng lớp mở bài, Student ngoài lớp thử URL.",
+          "expected_result": "Đúng lớp thấy đúng bài và cấu hình; ngoài lớp bị từ chối.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "720f39b1b7213397ac0c50d121cd7041fdccd2c8",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 7,
+          "action": "Student bắt đầu lượt 1; quan sát response câu hỏi trước chấm rồi làm/nộp qua UI.",
+          "expected_result": "Chưa trả đáp án chuẩn; lưu đúng câu trả lời/tệp và submittedAt của đúng submission.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "a92495f0b2c35a9d21bd0c2bc5f6bc6c0196f353",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 8,
+          "action": "Teacher mở đúng bài nộp; kiểm đáp án, tải tệp hoặc phát audio; chấm tay nếu Writing/Speaking.",
+          "expected_result": "Reading/Listening đáp án banana tự chấm 0; Writing tải đúng bytes, Speaking phát audio thật; điểm chấm tay 7.25/10, feedback chính xác.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "ee86c86d20cec6e8359c90a68e2ab92ccd16314d",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 9,
+          "action": "Student xem kết quả, lời phê và đáp án sau chấm rồi reload.",
+          "expected_result": "Điểm chuẩn hóa 7.3/10 và điểm thô 7.25/10 đối với chấm tay; bài tự chấm 0/10; dữ liệu vẫn đúng. Chính sách ẩn đáp án mới được kiểm riêng ở DEC03-ANS-01–05; kết quả cũ không chứng minh bản sửa đã đạt.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "959e708086927cdf67bd99e9b67215660963241b",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 10,
+          "action": "Student khi còn lượt mở lượt 2; kiểm câu trả lời khởi tạo và nộp đáp án apple/bài khác.",
+          "expected_result": "Submission ID mới; không tự sao chép câu trả lời; nội dung/điểm lượt 1 giữ nguyên; ghi việc xem đáp án trước lượt 2 theo UC032/UC022.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "54df50fa581d5227062bbf7dd560bb544ab37381",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 11,
+          "action": "Sau hai lượt, kiểm UI và gọi thử tạo lượt 3.",
+          "expected_result": "Không có hành động bắt đầu/làm lại hữu hiệu; API từ chối 4xx và không thêm bản ghi. Nút Xem kết quả có thể vẫn bật.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "b6b8910d83c214a59c9ce813ba89389a5110aa35",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 12,
+          "action": "Teacher đóng bài qua UI; học viên khác cùng lớp chưa làm thử bắt đầu.",
+          "expected_result": "UI và server chặn do CLOSED, không tạo bản ghi dở.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "d4e3dd24c38b9db403f0624cf79aea0897b0d012",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 13,
+          "action": "Đối chiếu parent submission, module và grading; kiểm nguồn contract liên quan issue480.",
+          "expected_result": "Không ép parent=GRADED khi chưa có contract. Ghi enum thật, module/điểm/lời phê/persistence; thiếu căn cứ oracle thì BLOCKED, không tự gọi lỗi sản phẩm.",
+          "data": "https://github.com/hotung9108/EnglishHub/issues/480",
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-30T13:44:50+00:00",
+      "updated_at": "2026-12-03T16:24:57+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 8033,
+      "test_case_id": 8033,
+      "position": 17,
+      "title": "[UI_E2E_SPEAKING] E2E Speaking: nộp audio, chấm tay, điểm/lời phê và lượt độc lập",
+      "description": "Yêu cầu: UC012, UC013, UC014, UC015, UC017, UC021, UC022, UC024, UC029, UC032\nNguồn: SRS cuối21/11/2026 và test/requirements/approved.json.\nMã nội bộ: UI_E2E_SPEAKING\nCode: test/selenium/common/flows/ui-audit.js\nChạy có reviewer: node test/selenium/tools/run-exploratory-review.mjs UI_E2E_SPEAKING\nBốn trạng thái: đã thiết kế=CÓ; có code=CÓ cho assertion ghi trong procedure; đã chạy=CÓ ngày03/12/2026; đã đạt=XEM RESULT, không dùng automation để suy PASS.\nKết quả03/12 dùng procedure/hash đóng băng và được nhập run riêng; giữ run38/30-11 và snapshot case trước cập nhật.\nNguồn quyết định mới: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402\nQuyết định ẩn đáp án, hộp thoại mật khẩu, bỏ teacherCode và gộp Kho có case retest riêng; procedure cũ chưa chứng minh các thay đổi mới đạt.\nBằng chứng local: 2026-12-03T07-47-11-552Z/UI_E2E_SPEAKING/; EXECUTION_REVIEW.md; SHA triển khai NOT_VERIFIED.\nKhông suy lỗi chỉ từ HTTP2xx/toast/element; kiểm dữ liệu đúng người/bài/lượt, reload và hậu điều kiện. Chưa kiểm35UC toàn vẹn.\n\nBổ sung procedure E2E xuyên Admin–Teacher–Student: SRS-UC008/009/010, DEC-CLASS-DATE-ORDER, DEC-ENROLL-PERMISSIONS. Code bổ sung: test/selenium/common/flows/visual-admin-journey.js; chạy bằng node test/selenium/tools/capture-35uc.mjs --device=pc|tablet|mobile --journeys (thay bằng một giá trị thiết bị thực tế). PC 1366×768, tablet 820×1180, mobile 390×844; tablet/mobile mô phỏng CSS viewport/touch Chrome. Lượt tuần tự mới: PC/tablet BLOCKED #480, mobile FAILED procedure khi tìm nút xuất bản; chưa kết luận lỗi sản phẩm từ timeout. Báo cáo local UC35_VISUAL_REVIEW_20261203/JOURNEY_EVIDENCE_REVIEW.md. Chưa công bố đầy đủ 12 kết quả mới lên Qase; không kế thừa PASS hoặc sửa run lịch sử.",
+      "preconditions": "Staging; dữ liệu tổng hợp có prefix riêng; quyền Admin/Teacher/Student đúng lớp và ngoài lớp. Ghi build/SHA nếu biết, thời gian, Chrome và viewport thực. Chuẩn bị dữ liệu bằng API không thay hành động UI đang kiểm.",
+      "postconditions": "Đối chiếu dữ liệu lưu theo steps; cleanup chỉ fixture sở hữu; ghi lớp phải lưu trữ do409. Giữ mọi lịch sử FAIL/BLOCKED. Che mật khẩu/token/URL ký.",
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 321,
+      "custom_fields": [],
+      "attachments": [
+        {
+          "size": 301504,
+          "mime": "application/zip",
+          "filename": "UI_E2E_SPEAKING_20261203.zip",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/cb3c3011468f0db97c04c0b42f620da1c4152a59/UI_E2E_SPEAKING_20261203.zip"
+        },
+        {
+          "size": 58799,
+          "mime": "application/zip",
+          "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+        }
+      ],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "c1b8d339c4c357c9eef21583f47465bdaa416829",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Admin tạo lớp mới qua wizard giao diện, gán đúng giáo viên và ngày bắt đầu/kết thúc; reload chi tiết.",
+          "expected_result": "Lớp mới lưu đúng tên, giáo viên, ngày và trạng thái; ghi classId thực tế, không dùng lớp fixture được tạo bằng API thay bước này.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "3c33d19c420a2ea7c66d2a13f3f996861842d14d",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Admin thêm hai học viên vào lớp mới bằng picker giao diện; đối chiếu đúng ID và danh sách sau reload.",
+          "expected_result": "Hai học viên đúng identity được thêm đúng lớp; số lượng/thành viên khớp dữ liệu lưu. Học viên ngoài lớp dùng để kiểm từ chối không được thêm.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "d62f0ddfc0cb03f73c94c6d820b2fccfeba66cd8",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Teacher và Student đăng nhập qua UI trong các trình duyệt riêng; mở lớp vừa tạo rồi reload.",
+          "expected_result": "Cả hai vai trò thấy đúng lớp và thành viên theo quyền; các bước tạo bài/nộp/chấm phía sau sử dụng cùng classId. Ghi identity và ảnh theo vai trò.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "d9f14d407102b24867ffd220fb4d8919b0855b09",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 4,
+          "action": "Teacher tạo bài và nội dung kỹ năng qua UI, chọn maxSubmissions=2, lưu DRAFT.",
+          "expected_result": "Bài, module, câu hỏi/audio nguồn được lưu đúng; DRAFT vẫn riêng tư.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "d1e7cdbc8ea1eae8c431c8603d9ae89679ae682d",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 5,
+          "action": "Student đúng lớp tìm bài rồi thử URL trực tiếp.",
+          "expected_result": "Không thấy bài nháp, API trả 403/404; không hiển thị nội dung.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "81f2089dc7a121dbe72192249a6d7cba5e947ec7",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 6,
+          "action": "Teacher công bố qua UI; Student đúng lớp mở bài, Student ngoài lớp thử URL.",
+          "expected_result": "Đúng lớp thấy đúng bài và cấu hình; ngoài lớp bị từ chối.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "8c78acbd6ffa39f8451247b800c34b8e14c4b942",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 7,
+          "action": "Student bắt đầu lượt 1; quan sát response câu hỏi trước chấm rồi làm/nộp qua UI.",
+          "expected_result": "Chưa trả đáp án chuẩn; lưu đúng câu trả lời/tệp và submittedAt của đúng submission.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "c58855bdb60eab71ec97870e40558dfabf0f61b6",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 8,
+          "action": "Teacher mở đúng bài nộp; kiểm đáp án, tải tệp hoặc phát audio; chấm tay nếu Writing/Speaking.",
+          "expected_result": "Reading/Listening đáp án banana tự chấm 0; Writing tải đúng bytes, Speaking phát audio thật; điểm chấm tay 7.25/10, feedback chính xác.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "b5617251ecce0b9e6754ef7c9c778ed536924b0a",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 9,
+          "action": "Student xem kết quả, lời phê và đáp án sau chấm rồi reload.",
+          "expected_result": "Điểm chuẩn hóa 7.3/10 và điểm thô 7.25/10 đối với chấm tay; bài tự chấm 0/10; dữ liệu vẫn đúng. Chính sách ẩn đáp án mới được kiểm riêng ở DEC03-ANS-01–05; kết quả cũ không chứng minh bản sửa đã đạt.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "9f94b702e19f8c6e3e42505d1020ef7bb9118191",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 10,
+          "action": "Student khi còn lượt mở lượt 2; kiểm câu trả lời khởi tạo và nộp đáp án apple/bài khác.",
+          "expected_result": "Submission ID mới; không tự sao chép câu trả lời; nội dung/điểm lượt 1 giữ nguyên; ghi việc xem đáp án trước lượt 2 theo UC032/UC022.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "5c0a1d9fba487b6ce952e12b1f5c824111e7beea",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 11,
+          "action": "Sau hai lượt, kiểm UI và gọi thử tạo lượt 3.",
+          "expected_result": "Không có hành động bắt đầu/làm lại hữu hiệu; API từ chối 4xx và không thêm bản ghi. Nút Xem kết quả có thể vẫn bật.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "362cfd67470a6071a1533c8c060376514f78cc46",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 12,
+          "action": "Teacher đóng bài qua UI; học viên khác cùng lớp chưa làm thử bắt đầu.",
+          "expected_result": "UI và server chặn do CLOSED, không tạo bản ghi dở.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "ec82ee97f7263052050681d2026fb1033be9a6bf",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 13,
+          "action": "Đối chiếu parent submission, module và grading; kiểm nguồn contract liên quan issue480.",
+          "expected_result": "Không ép parent=GRADED khi chưa có contract. Ghi enum thật, module/điểm/lời phê/persistence; thiếu căn cứ oracle thì BLOCKED, không tự gọi lỗi sản phẩm.",
+          "data": "https://github.com/hotung9108/EnglishHub/issues/480",
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-30T13:44:50+00:00",
+      "updated_at": "2026-12-03T16:24:57+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    }
+  ]
+}

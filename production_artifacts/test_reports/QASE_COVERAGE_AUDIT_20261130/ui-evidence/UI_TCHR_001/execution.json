@@ -1,0 +1,73 @@
+{
+  "id": "UI_TCHR_001",
+  "title": "Teacher creation with explicit password supports login",
+  "requirement": "UC006",
+  "requirementDecisionIds": [
+    "SRS-UC006",
+    "DEC-PASSWORD-COMPLEXITY"
+  ],
+  "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+  "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+  "steps": "Create teacher via wizard with explicit password → verify saved account → login in clean session → reload.",
+  "expected": "Exact created teacher can log in; persisted role and email match.",
+  "startedAt": "2026-11-30T14:39:19.746Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-30T14:39:19.747Z",
+      "status": "PASSED",
+      "durationMs": 398
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-30T14:39:20.146Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-30T14:39:20.147Z",
+      "status": "PASSED",
+      "durationMs": 2265
+    },
+    {
+      "phase": "Execution",
+      "description": "Create teacher via UI and log in as exact account",
+      "at": "2026-11-30T14:39:22.522Z",
+      "status": "PASSED",
+      "durationMs": 8312
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-30T14:39:30.935Z",
+      "status": "PASSED",
+      "durationMs": 42
+    }
+  ],
+  "screenshots": [
+    "UI_TCHR_001/001-step.png",
+    "UI_TCHR_001/002-step.png",
+    "UI_TCHR_001/003-final.png"
+  ],
+  "evidence": [
+    "UI_TCHR_001/person-form-before.json",
+    "UI_TCHR_001/person-confirmation.json",
+    "UI_TCHR_001/person-after-create-network.json",
+    "UI_TCHR_001/created-person-readback.json",
+    "UI_TCHR_001/new-account-login-after-reload.json",
+    "UI_TCHR_001/created-person-detail.json",
+    "UI_TCHR_001/browser-network-and-loading.json",
+    "UI_TCHR_001/api-responses.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "PASSED",
+  "durationMs": 11232,
+  "finishedAt": "2026-11-30T14:39:30.978Z"
+}

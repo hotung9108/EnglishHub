@@ -1,0 +1,43 @@
+[
+  {
+    "file": "additional-cases.json",
+    "case": {
+      "id": "STDT_007_CODE_EDIT",
+      "addedInCampaign": "PM_DECISIONS_2026-11-21",
+      "group": "Quyết định PM",
+      "requirement": "UC007",
+      "title": "Sửa học viên: không sửa tay mã",
+      "precondition": "Tài khoản/dữ liệu fixture riêng trên staging; không dùng dữ liệu thật",
+      "steps": "Tạo học viên riêng, mở chỉnh sửa và kiểm trường mã chỉ đọc/disabled.",
+      "testData": "Dữ liệu sinh riêng theo ca; không ghi thông tin đăng nhập",
+      "expected": "Trường mã học viên trên form chỉnh sửa ở trạng thái chỉ đọc (readonly) hoặc vô hiệu hóa (disabled), không cho phép sửa tay theo chốt PM #340.",
+      "priority": "Cao",
+      "requirementDecisionIds": [
+        "SRS-UC007",
+        "DEC-STUDENT-CODE-AUTO"
+      ],
+      "qaseSyncStatus": "SYNCHRONIZED",
+      "sourceReferences": {
+        "PM": {
+          "decisionId": "DEC-STUDENT-CODE-AUTO"
+        }
+      }
+    }
+  },
+  {
+    "file": "additional-cases.json",
+    "case": {
+      "id": "MEM_009_DUPLICATE_ADD_GUARD",
+      "addedInCampaign": "EXPANDED_10_PER_UC_2026-11-29",
+      "group": "Lớp học",
+      "requirement": "UC009",
+      "title": "Ngăn thêm trùng học viên đã thuộc danh sách thành viên lớp",
+      "precondition": "Lớp học đã có sẵn 1 học viên thử nghiệm",
+      "steps": "1. Gửi yêu cầu thêm lại cùng studentId vào lớp.\n2. Xác minh API từ chối 400/409.\n3. Đọc lại danh sách thành viên xác nhận không trùng.",
+      "testData": "Lớp thử nghiệm và studentId đã gán",
+      "expected": "Hệ thống từ chối trùng lặp và chỉ giữ 1 bản ghi thành viên duy nhất.",
+      "priority": "Cao",
+      "qaseSyncStatus": "SYNCHRONIZED"
+    }
+  }
+]

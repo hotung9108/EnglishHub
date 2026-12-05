@@ -1,0 +1,48 @@
+{
+  "plan": "resume-20261204-plan-v5-wave1-pc.json",
+  "startedAt": "2026-12-04T08:39:26.299338+00:00",
+  "status": "DEFERRED_NEEDS_REVIEW",
+  "tasks": [
+    {
+      "task": {
+        "id": "pc-verified-fixes-and-q7q9",
+        "device": "pc",
+        "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-pc-fixes-selection.json"
+      },
+      "startedAt": "2026-12-04T08:39:27.036584+00:00",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-pc-verified-fixes-and-q7q9-20261204-083927.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-pc-verified-fixes-and-q7q9-20261204-083927.stderr.log",
+      "status": "EXECUTION_RECORDED",
+      "pid": 33872,
+      "lastProcessPollAt": "2026-12-04T08:47:15.474572+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "pc-2026-12-04T08-39-27-744Z",
+      "counts": {
+        "PASSED": 12,
+        "FAILED": 5,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "results": 17,
+      "total": 17,
+      "cleanupErrors": [
+        {
+          "resource": {
+            "type": "class",
+            "name": "SEL17963735702176d2d71-Editable-22080d",
+            "teacherId": 9361,
+            "state": "CREATED",
+            "id": 1042
+          },
+          "error": "Identity changed; refuse cleanup\n+ actual - expected\n\n+ 'SEL17963735702176d2d71-Editable-22080d-Edited'\n- 'SEL17963735702176d2d71-Editable-22080d'\n"
+        }
+      ]
+    }
+  ],
+  "availableMemory": {
+    "physicalMiB": 2695,
+    "commitMiB": 3471
+  },
+  "endedAt": "2026-12-04T08:47:20.486608+00:00"
+}

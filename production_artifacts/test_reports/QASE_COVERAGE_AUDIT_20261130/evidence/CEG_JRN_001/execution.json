@@ -1,0 +1,82 @@
+{
+  "id": "CEG_JRN_001",
+  "addedInCampaign": "DEEP_TESTING_6_TECHNIQUES_2026-11-30",
+  "group": "Chuỗi liên hoàn đa vai trò",
+  "requirement": "UC024",
+  "title": "Chuỗi CEG: Học viên nộp Voice -> Giáo viên nghe audio & chấm 8.5 -> Học viên đối soát điểm 8.5",
+  "precondition": "Học viên và Giáo viên cùng lớp phụ trách bài Speaking",
+  "steps": "1. Học viên nộp bài Speaking có file âm thanh (.wav).\n2. Giáo viên mở phòng chấm bài, xác nhận trình phát audio phát được giọng nói.\n3. Giáo viên chấm 8.5 kèm lời phê chi tiết.\n4. Học viên mở lại bài làm đối soát điểm số và lời phê.",
+  "testData": "Speaking submission kèm audio; điểm 8.5",
+  "expected": "Trình phát audio trên giao diện GV tải thành công; điểm số 8.5 và nhận xét hiển thị chính xác cho học viên.",
+  "priority": "Cao",
+  "qaseSyncStatus": "SYNCHRONIZED",
+  "qaseCaseId": 8001,
+  "requirementDecisionIds": [
+    "SRS-UC024",
+    "DEC-GRADING-PRECISION"
+  ],
+  "assertionReview": "Strict assertions revised by QASE_COVERAGE_AUDIT_20261130; execution status is separate",
+  "startedAt": "2026-11-30T13:14:40.388Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-30T13:14:40.389Z",
+      "status": "PASSED",
+      "durationMs": 413
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-30T13:14:40.803Z",
+      "status": "PASSED",
+      "durationMs": 5725
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated teacher fixture",
+      "at": "2026-11-30T13:14:46.529Z",
+      "status": "PASSED",
+      "durationMs": 2352
+    },
+    {
+      "phase": "Execution",
+      "description": "Real uploaded speech, teacher playback, exact published score and student replay",
+      "at": "2026-11-30T13:14:48.975Z",
+      "status": "FAILED",
+      "error": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+      "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n\n    at exactStudentResult (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/deep-evidence.js:10:10)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/06-grading-scores/uc024/deep.cases.js:11:39\n    at async Object.step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:76:25)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/06-grading-scores/uc024/deep.cases.js:8:3\n    at async Object.run (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/ui/ui.js:117:7)\n    at async executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:103:5)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/cli.js:70:22",
+      "durationMs": 18872
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-30T13:15:07.969Z",
+      "status": "PASSED",
+      "durationMs": 70
+    }
+  ],
+  "screenshots": [
+    "CEG_JRN_001/001-step.png",
+    "CEG_JRN_001/002-failure.png",
+    "CEG_JRN_001/003-final.png"
+  ],
+  "evidence": [
+    "CEG_JRN_001/actual-audio-playback.json",
+    "CEG_JRN_001/final-grade.json",
+    "CEG_JRN_001/browser-network-and-loading.json",
+    "CEG_JRN_001/api-responses.json"
+  ],
+  "actualData": {
+    "assignmentId": 2247,
+    "title": "SEL1796044470886bc70de-SPEAKING-bf1051b6d7",
+    "submissionId": 1650,
+    "skill": "SPEAKING",
+    "maxScore": 10
+  },
+  "status": "FAILED",
+  "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+  "failureType": "ASSERTION_MISMATCH",
+  "durationMs": 27652,
+  "finishedAt": "2026-11-30T13:15:08.040Z"
+}

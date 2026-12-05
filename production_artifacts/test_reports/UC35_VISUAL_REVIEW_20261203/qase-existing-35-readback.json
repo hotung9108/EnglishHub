@@ -1,0 +1,2760 @@
+{
+  "readAt": "2026-12-03T09:35:04.385Z",
+  "total": 35,
+  "entities": [
+    {
+      "id": 4819,
+      "test_case_id": 4819,
+      "position": 1,
+      "title": "[LOGIN_001] Đăng nhập thành công với tài khoản Quản trị viên đang hoạt động",
+      "description": "Kiểm tra Quản trị viên có thể đăng nhập thành công bằng email và mật khẩu hợp lệ, được điều hướng đúng vào trang Tổng quan quản trị và xác thực đúng danh tính phiên.",
+      "preconditions": "1. Người dùng mở trình duyệt mới tại trang Đăng nhập (/login), chưa đăng nhập hệ thống.\n2. Đã có tài khoản Quản trị viên đang ở trạng thái Hoạt động (ACTIVE).",
+      "postconditions": null,
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 275,
+      "custom_fields": [],
+      "attachments": [
+        {
+          "size": 40696,
+          "mime": "application/zip",
+          "filename": "QA29-history-evidence-reviewed-20261121.zip",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/196d9e42c67397879e52d6eed52a8bc9353795ba/QA29-history-evidence-reviewed-20261121.zip"
+        }
+      ],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "734fb4cef6062e82260ebbec2248e52d0e315166",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Truy cập đường dẫn trang Đăng nhập (/login) trên trình duyệt",
+          "expected_result": "Màn hình Đăng nhập hiển thị đầy đủ trường Email, trường Mật khẩu và nút \"Đăng nhập\".",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "887f2118b84a3993d9793c2d2f69fa9174f43157",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Nhập chính xác địa chỉ email và mật khẩu của tài khoản Quản trị viên đang hoạt động",
+          "expected_result": "Trường Email hiển thị đúng địa chỉ đã nhập; trường Mật khẩu hiển thị các ký tự được che kín.",
+          "data": "Email: admin@englishhub.vn\nMật khẩu: Admin@123456",
+          "attachments": []
+        },
+        {
+          "hash": "189d3129ba21d566671f089c42ea7cf699fc0677",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Nhấn nút \"Đăng nhập\"",
+          "expected_result": "Hệ thống xác thực thành công và chuyển hướng trình duyệt sang trang Tổng quan Quản trị viên (/admin/dashboard).",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "70876df06465f901096c6d98ae932d6604aeb3ed",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 4,
+          "action": "Kiểm tra không gian làm việc hiển thị và đối chiếu thông tin danh tính phiên qua API /api/v1/users/me",
+          "expected_result": "Giao diện hiển thị bảng điều khiển của Quản trị viên; API /users/me chấp nhận token phiên hiện tại và trả về đúng ID, email cùng vai trò ADMIN.",
+          "data": "Endpoint đối chiếu: GET /api/v1/users/me",
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC001",
+          "internal_id": 402
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:33+00:00",
+      "updated_at": "2026-11-26T12:16:53+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4844,
+      "test_case_id": 4844,
+      "position": 1,
+      "title": "[LOGOUT_001] Đăng xuất thành công khỏi hệ thống và kết thúc quyền truy cập trang nội bộ",
+      "description": "Kiểm tra người dùng sau khi nhấn Đăng xuất được đưa về màn hình Đăng nhập và không thể mở lại trang Tổng quan khi chưa đăng nhập lại.",
+      "preconditions": "1. Người dùng đã đăng nhập thành công vào hệ thống bằng tài khoản Quản trị viên và đang ở trang /admin/dashboard.",
+      "postconditions": null,
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 276,
+      "custom_fields": [],
+      "attachments": [
+        {
+          "size": 13388190,
+          "mime": "application/zip",
+          "filename": "RETEST-REVIEW-SPRINT7-20261026.zip",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/b04c5502466d96e97f10ff8812b8c9c25d0c24e0/RETEST-REVIEW-SPRINT7-20261026.zip"
+        }
+      ],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "8a89c05ff1a7915436dadcf8b9585a61caea7419",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Tại thanh điều hướng của trang Quản trị viên, nhấp vào menu tài khoản và chọn nút \"Đăng xuất\"",
+          "expected_result": "Hệ thống kết thúc phiên làm việc và chuyển hướng trình duyệt về trang Đăng nhập (/login) (không bắt buộc hiển thị thông báo đăng xuất thành công).",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "ea936deb5cb4b2aad62c99e982716106eaf62a8e",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Quan sát giao diện màn hình Đăng nhập sau khi chuyển hướng",
+          "expected_result": "Biểu mẫu Đăng nhập hiển thị bình thường, không còn thông tin tài khoản cũ trên giao diện.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "0e0c7f2c8ae5af4bdccd181ded8b0ad277871eec",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Nhập trực tiếp đường dẫn /admin/dashboard lên thanh địa chỉ trình duyệt và nhấn Enter",
+          "expected_result": "Hệ thống chặn truy cập vào trang nội bộ và tự động điều hướng người dùng quay lại màn hình /login.",
+          "data": "Đường dẫn kiểm tra: /admin/dashboard",
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC002",
+          "internal_id": 430
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:41+00:00",
+      "updated_at": "2026-11-26T15:00:15+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4861,
+      "test_case_id": 4861,
+      "position": 1,
+      "title": "[USER_001] Kiểm tra hiển thị danh sách tài khoản, ô tìm kiếm và bộ lọc vai trò",
+      "description": "Kiểm tra giao diện trang Quản lý tài khoản hiển thị đầy đủ bảng danh sách người dùng, ô nhập từ khóa tìm kiếm và các nút lọc theo 3 vai trò hệ thống.",
+      "preconditions": "1. Quản trị viên đã đăng nhập thành công vào hệ thống.\n2. Hệ thống đã có sẵn dữ liệu tài khoản thuộc các vai trò Học viên, Giáo viên và Quản trị viên.",
+      "postconditions": null,
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 278,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "fc0c88235f9276e1a174306c84610e4f5faf1c34",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Từ thanh điều hướng của Quản trị viên, nhấp chọn mục \"Quản lý tài khoản\" (/admin/accounts).",
+          "expected_result": "Trang Quản lý tài khoản tải thành công, hiển thị bố cục rõ ràng và không báo lỗi hệ thống.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "bfb207f5ff911068605507e268cd503b244a5cf1",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Quan sát bảng danh sách tài khoản người dùng ở khu vực nội dung chính.",
+          "expected_result": "Bảng danh sách hiển thị các dòng tài khoản cùng đầy đủ các cột thông tin (Họ tên, Email, Vai trò, Trạng thái, Thao tác).",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "36baac3acfa160604a204f2fcb56600bb2822d75",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Kiểm tra ô tìm kiếm tài khoản phía trên bảng danh sách.",
+          "expected_result": "Ô tìm kiếm hiển thị rõ ràng, không bị che khuất và cho phép nhấp chuột nhập từ khóa.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "e99bc352b2bbeefb0fe03dbcee7c1ab4955f01ff",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 4,
+          "action": "Kiểm tra các nút bộ lọc vai trò người dùng trên thanh công cụ lọc.",
+          "expected_result": "Hiển thị đầy đủ các nút lọc cho cả 3 vai trò gồm Student (Học viên), Teacher (Giáo viên) và Admin (Quản trị viên).",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC004",
+          "internal_id": 450
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:42+00:00",
+      "updated_at": "2026-11-26T12:17:09+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4874,
+      "test_case_id": 4874,
+      "position": 1,
+      "title": "[RBAC_001] Đổi vai trò từ Học viên sang Giáo viên và kiểm tra quyền ở phiên đăng nhập kế tiếp",
+      "description": "Kiểm tra khi Quản trị viên nâng vai trò một tài khoản từ Học viên lên Giáo viên thì ở lần đăng nhập tiếp theo người dùng nhận đúng bảng điều khiển và menu của Giáo viên.",
+      "preconditions": "1. Quản trị viên đã đăng nhập và đang mở trang Quản lý tài khoản (/admin/accounts).\n2. Đã có tài khoản Học viên đang hoạt động (ví dụ: hocvien.chuyenvaitro@englishhub.vn).",
+      "postconditions": "Khôi phục lại vai trò Học viên ban đầu cho tài khoản sau khi kiểm thử.",
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 279,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "07f72ce5d803f8de38e14b90b559cbeffd2f9963",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Tìm kiếm tài khoản Học viên trên trang Quản lý tài khoản và nhấn nút \"Sửa\".",
+          "expected_result": "Ngăn chỉnh sửa mở ra hiển thị vai trò hiện tại của tài khoản là Học viên (Student).",
+          "data": "Từ khóa tìm kiếm: hocvien.chuyenvaitro@englishhub.vn",
+          "attachments": []
+        },
+        {
+          "hash": "0b44c9e52d71f6f91b03c82989233890c5bf56e0",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Chọn đổi trường \"Vai trò\" sang Giáo viên (Teacher) và nhấn nút \"Lưu\".",
+          "expected_result": "Hệ thống thông báo cập nhật thành công và cột Vai trò trên danh sách đổi thành Giáo viên.",
+          "data": "Vai trò mới: Giáo viên (Teacher)",
+          "attachments": []
+        },
+        {
+          "hash": "b2b969f09a29113f96ad3d068083490798b1156b",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Mở trình duyệt ẩn danh (hoặc đăng xuất phiên hiện tại) và đăng nhập bằng tài khoản vừa đổi vai trò.",
+          "expected_result": "Hệ thống xác thực đăng nhập thành công.",
+          "data": "Email: hocvien.chuyenvaitro@englishhub.vn\nMật khẩu: MatKhau@123",
+          "attachments": []
+        },
+        {
+          "hash": "b8dc62d64b42139c2ee26adb1f0380a17bceb004",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 4,
+          "action": "Quan sát trang tổng quan và các mục chức năng trên thanh điều hướng bên trái.",
+          "expected_result": "Người dùng được đưa vào trang tổng quan Giáo viên và nhìn thấy đầy đủ menu giảng dạy (bao gồm mục Quản lý bài tập /teacher/assignments).",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC005",
+          "internal_id": 464
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:43+00:00",
+      "updated_at": "2026-11-26T12:17:21+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4880,
+      "test_case_id": 4880,
+      "position": 1,
+      "title": "[TCHR_001] Xem danh sách và tìm kiếm giáo viên tại màn hình Quản lý giáo viên",
+      "description": "Kiểm tra Quản trị viên mở trang Quản lý giáo viên xem được danh sách giáo viên và tìm kiếm chính xác hồ sơ giáo viên theo địa chỉ email.",
+      "preconditions": "1. Quản trị viên đã đăng nhập vào hệ thống.\n2. Hệ thống đã có sẵn hồ sơ Giáo viên (ví dụ: giaovien.lan@englishhub.vn) và các giáo viên khác.",
+      "postconditions": null,
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 280,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "1fa0ca771bd236c35915b15b07b7102b637cced6",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Từ thanh menu Quản trị viên, điều hướng tới màn hình \"Quản lý giáo viên\" (/admin/teachers).",
+          "expected_result": "Màn hình Quản lý giáo viên mở thành công, hiển thị danh sách hồ sơ giáo viên và ô tìm kiếm.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "3e8b431628ca436c95990b0e9f6d9a1db29714f4",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Nhập địa chỉ email của giáo viên cần tìm vào ô tìm kiếm trên trang Quản lý giáo viên.",
+          "expected_result": "Danh sách giáo viên tự động lọc theo từ khóa vừa nhập.",
+          "data": "Từ khóa tìm kiếm: giaovien.lan@englishhub.vn",
+          "attachments": []
+        },
+        {
+          "hash": "d8204285d4d855c5ffc909140f7f9bd39ffc2b0a",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Quan sát các thẻ/dòng kết quả giáo viên hiển thị sau khi tìm kiếm.",
+          "expected_result": "Màn hình hiển thị đúng họ tên và email của giáo viên giaovien.lan@englishhub.vn, không hiển thị các tài khoản không khớp từ khóa.",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC006",
+          "internal_id": 471
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:43+00:00",
+      "updated_at": "2026-11-26T12:17:23+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4884,
+      "test_case_id": 4884,
+      "position": 1,
+      "title": "[STDT_001] Thêm mới học viên hợp lệ tại màn hình Quản lý học viên",
+      "description": "Kiểm tra Quản trị viên thêm mới thành công hồ sơ Học viên với thông tin hợp lệ trên trang Quản lý học viên và bản ghi mới được lưu đúng vai trò.",
+      "preconditions": "1. Quản trị viên đã đăng nhập vào hệ thống.\n2. Mã học viên và địa chỉ email dự kiến tạo mới chưa tồn tại trong hệ thống.",
+      "postconditions": "Xóa hoặc khóa hồ sơ Học viên thử nghiệm vừa tạo sau khi hoàn tất kiểm thử.",
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 281,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "99486af78ecf8c74f25fb1fda7c510a681a8ca71",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Điều hướng tới màn hình \"Quản lý học viên\" (/admin/students) và nhấn nút \"Thêm học viên\".",
+          "expected_result": "Hệ thống mở biểu mẫu hướng dẫn thêm mới học viên.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "d83d03b95d261b6907ec129aaa6691c8a6fd7cb4",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Nhập đầy đủ thông tin hợp lệ gồm Mã học viên (chuẩn STD kèm 6 chữ số), Họ tên, Email và Mật khẩu khởi tạo.",
+          "expected_result": "Tất cả các trường thông tin nhận dữ liệu hợp lệ, không phát sinh cảnh báo lỗi định dạng.",
+          "data": "Mã học viên: STD260101\nHọ tên: Nguyễn Minh Khôi\nEmail: khoi.nguyen.hv@englishhub.vn\nMật khẩu: MatKhau@123",
+          "attachments": []
+        },
+        {
+          "hash": "05ecd414629a3ea50b8addd483d326dbd6a5ec71",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Nhấn nút xác nhận lưu để hoàn tất tạo hồ sơ học viên mới.",
+          "expected_result": "Hệ thống thông báo thêm mới học viên thành công.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "e4f055d117cd7f6453d77dd5f43dfbc811f5847b",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 4,
+          "action": "Tải lại trang (F5) và nhập email khoi.nguyen.hv@englishhub.vn vào ô tìm kiếm học viên.",
+          "expected_result": "Hồ sơ học viên \"Nguyễn Minh Khôi\" xuất hiện trong danh sách với đúng email khoi.nguyen.hv@englishhub.vn và vai trò Học viên.",
+          "data": "Từ khóa tìm kiếm: khoi.nguyen.hv@englishhub.vn",
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC007",
+          "internal_id": 476
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:44+00:00",
+      "updated_at": "2026-11-26T12:17:29+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4888,
+      "test_case_id": 4888,
+      "position": 1,
+      "title": "[CLS_001] Tạo lớp học mới hợp lệ và gán giáo viên phụ trách thành công",
+      "description": "Kiểm tra Quản trị viên tạo mới một lớp học với khoảng thời gian hợp lệ, phân công giáo viên đang hoạt động và dữ liệu được lưu bền vững sau khi tải lại trang.",
+      "preconditions": "1. Quản trị viên đã đăng nhập vào hệ thống EnglishHub và mở trang Quản lý lớp học (/admin/classes).\n2. Đã có ít nhất một tài khoản Giáo viên đang ở trạng thái Hoạt động (ví dụ: gv.nguyenlan@englishhub.vn).",
+      "postconditions": "Xóa hoặc chuyển lưu trữ lớp học thử nghiệm vừa tạo sau khi hoàn tất kiểm thử.",
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 282,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "63c1d3beb2c9a1c40f2fb633cca095abba5ae89a",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Nhấn nút 'Tạo lớp học mới' trên màn hình Quản lý lớp học.",
+          "expected_result": "Hệ thống mở biểu mẫu khởi tạo lớp học mới (/admin/classes/create).",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "8505a78be5d2f48aa5524426e5ea3845c621aa63",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Nhập Tên lớp, chọn Ngày bắt đầu là ngày hiện tại, Ngày kết thúc sau 30 ngày rồi nhấn 'Tiếp theo'.",
+          "expected_result": "Hệ thống chấp nhận thông tin cơ bản và chuyển sang bước phân công Giáo viên phụ trách.",
+          "data": "Tên lớp: TOEIC-K1-2026\nNgày bắt đầu: 26/11/2026\nNgày kết thúc: 26/12/2026",
+          "attachments": []
+        },
+        {
+          "hash": "1cb8d25ea15ff86e1311112525582f88f47accee",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Mở ô chọn giảng viên, tìm theo Email giáo viên đang hoạt động, chọn đúng giáo viên rồi nhấn 'Tiếp theo'.",
+          "expected_result": "Giáo viên được chọn hiển thị trên biểu mẫu và hệ thống chuyển tới bước xác nhận hoàn tất.",
+          "data": "Giáo viên phụ trách: gv.nguyenlan@englishhub.vn",
+          "attachments": []
+        },
+        {
+          "hash": "84bb92df7fe2e58d1d81a7bc1953cf4988fa37fb",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 4,
+          "action": "Nhấn nút lưu để hoàn tất tạo lớp học.",
+          "expected_result": "Hiển thị thông báo tạo lớp thành công, điều hướng về danh sách lớp (/admin/classes) với lớp 'TOEIC-K1-2026' ở trạng thái 'Đang mở'.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "43d00a52984482ef7feb5fe8c670a2e9e8026132",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 5,
+          "action": "Nhấn phím F5 tải lại trang và nhập tên lớp vừa tạo vào ô tìm kiếm.",
+          "expected_result": "Lớp 'TOEIC-K1-2026' vẫn hiển thị đầy đủ với đúng tên giáo viên phụ trách và khoảng thời gian 26/11/2026 – 26/12/2026.",
+          "data": "Từ khóa tìm kiếm: TOEIC-K1-2026",
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC008",
+          "internal_id": 481
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:44+00:00",
+      "updated_at": "2026-11-26T12:17:31+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4896,
+      "test_case_id": 4896,
+      "position": 1,
+      "title": "[MEM_001] Thêm học viên có sẵn vào danh sách thành viên lớp học thành công",
+      "description": "Kiểm tra Quản trị viên có thể tìm kiếm và thêm một học viên đang hoạt động (chưa thuộc lớp) vào danh sách thành viên của lớp học.",
+      "preconditions": "1. Quản trị viên đã đăng nhập vào hệ thống EnglishHub.\n2. Đã có sẵn một lớp học đang mở và một tài khoản Học viên chưa tham gia lớp này (ví dụ: hv.moi@englishhub.vn).",
+      "postconditions": "Gỡ học viên vừa thêm ra khỏi lớp để trả lại trạng thái dữ liệu ban đầu.",
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 283,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "9168779b485dbeba08689293971bff0b99ad8e7a",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Mở chi tiết lớp học từ màn hình Quản lý lớp học (/admin/classes) và chuyển sang thẻ 'Danh sách học viên'.",
+          "expected_result": "Danh sách thành viên hiện tại của lớp hiển thị kèm nút thêm học viên.",
+          "data": "Lớp học: IELTS Foundation K12",
+          "attachments": []
+        },
+        {
+          "hash": "a6dc2f24abc1a375b04ba9cee1141d88102e0764",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Nhấn nút 'Chọn học viên có sẵn' (hoặc 'Thêm học viên') để mở hộp thoại chọn học viên.",
+          "expected_result": "Hộp thoại tìm kiếm và chọn học viên mở ra.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "7f0cd30da9840c6f755040b8ed80adb5edf8bcf8",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Nhập Email học viên vào ô tìm kiếm, tích chọn hộp kiểm bên cạnh tên học viên rồi nhấn nút 'Thêm 1 học viên vào lớp'.",
+          "expected_result": "Hệ thống thông báo thêm thành viên thành công và đóng hộp thoại chọn học viên.",
+          "data": "Email tìm kiếm: hv.moi@englishhub.vn",
+          "attachments": []
+        },
+        {
+          "hash": "9e0f3fa1c8079f0cd34c4e5eb43877ef3289f30a",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 4,
+          "action": "Tải lại danh sách thành viên của lớp học và kiểm tra sự xuất hiện của học viên vừa thêm.",
+          "expected_result": "Học viên 'hv.moi@englishhub.vn' xuất hiện trong bảng Danh sách học viên của lớp và sĩ số lớp tăng thêm 1.",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC009",
+          "internal_id": 490
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:45+00:00",
+      "updated_at": "2026-11-26T12:17:35+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4901,
+      "test_case_id": 4901,
+      "position": 1,
+      "title": "[CLV_001] Học viên chỉ nhìn thấy các lớp học mà mình đã được ghi danh",
+      "description": "Kiểm tra màn hình Danh sách lớp học của Học viên chỉ hiển thị đúng những lớp học viên đó đang tham gia kèm đầy đủ thông tin tóm tắt, không lộ lớp khác.",
+      "preconditions": "1. Học viên đã đăng nhập thành công vào hệ thống EnglishHub.\n2. Học viên đang tham gia lớp 'IELTS Foundation K12'; trên hệ thống đồng thời tồn tại lớp khác 'TOEIC Intensive K09' mà học viên không tham gia.",
+      "postconditions": null,
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 284,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "34a52a45c8114f322cec6faa3cc7c289c1c6318c",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Từ thanh điều hướng của Học viên, nhấn vào mục 'Danh sách lớp học' (/student/classes).",
+          "expected_result": "Màn hình Danh sách lớp học của Học viên tải thành công.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "4dac936ad3ea8f9467d35b333156bf077a2abf80",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Quan sát các thẻ lớp học được liệt kê trên màn hình và kiểm tra các thông tin hiển thị trên thẻ.",
+          "expected_result": "Hiển thị thẻ lớp 'IELTS Foundation K12' với đầy đủ Tên lớp, Giáo viên phụ trách, Sĩ số và Trạng thái lớp.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "048d1e6cdd4198f09b3060e6ad4b7e2896d94e8c",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Kiểm tra toàn bộ danh sách hiển thị để đối chiếu với lớp học mà học viên không tham gia.",
+          "expected_result": "Lớp 'TOEIC Intensive K09' hoàn toàn không xuất hiện trên màn hình danh sách lớp của Học viên.",
+          "data": "Lớp đối chứng không tham gia: TOEIC Intensive K09",
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC010",
+          "internal_id": 496
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:45+00:00",
+      "updated_at": "2026-11-26T12:17:39+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4907,
+      "test_case_id": 4907,
+      "position": 1,
+      "title": "[ASG_004] Tạo bài tập kỹ năng Viết (Writing) hợp lệ và lưu ở trạng thái Bản nháp",
+      "description": "Kiểm tra Giáo viên có thể soạn mới một bài tập kỹ năng Viết với đầy đủ tiêu đề, đề bài, hạn nộp và lưu lại ở trạng thái Bản nháp (DRAFT).",
+      "preconditions": "1. Giáo viên đã đăng nhập vào hệ thống EnglishHub.\n2. Giáo viên đang phụ trách ít nhất một lớp học đang hoạt động (ví dụ: 'IELTS Foundation K12').",
+      "postconditions": "Xóa bài tập nháp thử nghiệm sau khi hoàn tất kiểm thử.",
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 286,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "e0dacc9754d5e3a3b3b0fefee597298dd59c5b19",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Truy cập màn hình Danh sách lớp học (/teacher/classes) và nhấn nút 'Giao bài tập mới'.",
+          "expected_result": "Hệ thống mở màn hình tạo bài tập mới (/teacher/assignments/create) với module mặc định là kỹ năng Viết (Writing).",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "ab33c1fa0ad1ffb9c25e5baa4bee61789e87a11f",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Chọn lớp học phụ trách, nhập Tiêu đề bài tập, nhập nội dung đề bài Viết và chọn Ngày mở bài, Hạn nộp bài hợp lệ.",
+          "expected_result": "Toàn bộ thông tin chung và nội dung đề bài Viết hiển thị đúng trên biểu mẫu.",
+          "data": "Lớp học: IELTS Foundation K12\nTiêu đề: Writing Task 2 - Technology in Education\nĐề bài: Discuss the advantages and disadvantages of online learning in at least 250 words.\nNgày mở: 26/11/2026 08:00\nHạn nộp: 03/12/2026 23:59",
+          "attachments": []
+        },
+        {
+          "hash": "a5d9dfdb9952b2d4cb12148e92eedb821183932d",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Nhấn nút 'Lưu bản nháp' ở góc trên biểu mẫu.",
+          "expected_result": "Hệ thống lưu bài tập thành công và điều hướng về trang Quản lý bài tập (/teacher/assignments).",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "05e485c14744928a8bbbe5c4e67da53051e3e486",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 4,
+          "action": "Tải lại trang (F5), chọn lớp 'IELTS Foundation K12' và tìm kiếm theo tiêu đề bài vừa tạo.",
+          "expected_result": "Bài tập xuất hiện trong danh sách của Giáo viên với nhãn kỹ năng WRITING và trạng thái là 'Bản nháp'.",
+          "data": "Từ khóa tìm kiếm: Writing Task 2 - Technology in Education",
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC012",
+          "internal_id": 504
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:45+00:00",
+      "updated_at": "2026-11-26T12:17:55+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4920,
+      "test_case_id": 4920,
+      "position": 1,
+      "title": "[ASG_017] Xuất bản bài tập từ trạng thái Bản nháp sang Đang mở qua hộp thoại xác nhận",
+      "description": "Kiểm tra Giáo viên mở (xuất bản) một bài tập từ trạng thái Bản nháp trên giao diện sẽ hiển thị hộp thoại xác nhận, và sau khi đồng ý thì Học viên trong lớp nhìn thấy bài tập.",
+      "preconditions": "1. Giáo viên đã đăng nhập và vào lớp học đang phụ trách.\n2. Lớp học có một bài tập hợp lệ đang ở trạng thái Bản nháp (DRAFT) với hạn nộp trong tương lai.\n3. Có tài khoản Học viên thuộc cùng lớp học để đối chứng.",
+      "postconditions": "Đóng hoặc xóa bài tập thử nghiệm sau khi hoàn tất kiểm thử.",
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 287,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "433a470986fb44b046ab6c8616e821c79fa69765",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Mở chi tiết bài tập đang ở trạng thái Bản nháp và nhấn nút Mở bài tập (Xuất bản)",
+          "expected_result": "Hệ thống hiển thị hộp thoại xác nhận hỏi Giáo viên có chắc chắn muốn mở/xuất bản bài tập hay không.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "1d289c3f9f95bf205fcb152b9d2a1a9f47c7807e",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Nhấn nút Xác nhận trên hộp thoại mở bài tập",
+          "expected_result": "Hộp thoại đóng lại, hệ thống thông báo thành công và trạng thái bài tập chuyển sang Đang mở (PUBLISHED).",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "a1c50dc63c7fc71f60ffd7eb6df1bdc1e363eb79",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Đăng xuất tài khoản Giáo viên và đăng nhập bằng tài khoản Học viên thuộc lớp học đó",
+          "expected_result": "Học viên đăng nhập thành công vào trang dành cho Học viên.",
+          "data": "Email: hoc.vien@englishhub.vn\nMật khẩu: MatKhau@123",
+          "attachments": []
+        },
+        {
+          "hash": "593146ca66bf92e9c5f29af0baaf57acb6e2fdc3",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 4,
+          "action": "Điều hướng tới trang Danh sách bài tập (/student/assignments) và tìm kiếm theo tiêu đề bài tập vừa mở",
+          "expected_result": "Bài tập vừa xuất bản xuất hiện trên danh sách bài tập của Học viên ở trạng thái sẵn sàng làm bài.",
+          "data": "Từ khóa tìm kiếm: Tiêu đề bài tập vừa xuất bản",
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC013",
+          "internal_id": 518
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:46+00:00",
+      "updated_at": "2026-11-26T12:18:02+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4922,
+      "test_case_id": 4922,
+      "position": 1,
+      "title": "[ASG_019] Đóng bài tập đang mở và chặn Học viên bắt đầu lượt nộp bài mới",
+      "description": "Kiểm tra chức năng Đóng (khóa) bài tập đang mở từ phía Giáo viên sẽ chuyển bài sang trạng thái Đã đóng (CLOSED) và ngăn Học viên bắt đầu hoặc nộp lượt bài mới.",
+      "preconditions": "1. Giáo viên đã đăng nhập và có một bài tập đang ở trạng thái Đang mở (PUBLISHED) trong lớp phụ trách.\n2. Học viên trong lớp chưa hết lượt làm bài.",
+      "postconditions": "Mở lại bài tập thử nghiệm nếu cần tiếp tục sử dụng cho ca kiểm thử khác.",
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 288,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "49f41c098412b436e22dbfcd448033ff8a1fc464",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Giáo viên mở trang chi tiết bài tập đang mở và nhấn nút Đóng bài tập",
+          "expected_result": "Hộp thoại xác nhận đóng bài tập xuất hiện trên màn hình.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "0c074050c02ed482e3aec926a33cc7f3f6da4b5a",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Nhấn nút Xác nhận để hoàn tất đóng bài tập",
+          "expected_result": "Hệ thống thông báo thành công và chuyển trạng thái bài tập sang Đã đóng (CLOSED).",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "864506b141b55dabf4fa1d94c25a7caafb97d2c7",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Đăng nhập tài khoản Học viên cùng lớp và mở trang Tổng quan của bài tập vừa đóng (/student/assignments/{id}/overview)",
+          "expected_result": "Trang tổng quan hiển thị bài tập đã đóng và nút Bắt đầu làm bài bị vô hiệu hóa (không thể nhấn).",
+          "data": "Email: hoc.vien@englishhub.vn\nMật khẩu: MatKhau@123",
+          "attachments": []
+        },
+        {
+          "hash": "f0bdb31fa9545f806cac94d63d6e71537b67b24f",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 4,
+          "action": "Kiểm tra gửi yêu cầu bắt đầu lượt làm mới cho bài tập đã đóng",
+          "expected_result": "Hệ thống từ chối khởi tạo lượt làm mới, đảm bảo Học viên không thể nộp bài sau khi bài đã khóa.",
+          "data": "POST /assignments/{id}/submissions",
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC014",
+          "internal_id": 521
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:47+00:00",
+      "updated_at": "2026-11-26T12:18:05+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4926,
+      "test_case_id": 4926,
+      "position": 1,
+      "title": "[DO_001] Xem đầy đủ thông tin chi tiết trên trang tổng quan của bài tập đang mở",
+      "description": "Kiểm tra Học viên khi chọn một bài tập đang mở từ danh sách sẽ xem được đầy đủ tiêu đề, kỹ năng, thời hạn nộp, số lượt còn lại và khu vực lịch sử nộp bài.",
+      "preconditions": "1. Học viên đã đăng nhập vào hệ thống.\n2. Lớp học của Học viên có ít nhất một bài tập kỹ năng Viết đang ở trạng thái Đang mở (PUBLISHED).",
+      "postconditions": null,
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 289,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "01cf7bb07f8891d0fb724321cfe4bda4e614ed3a",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Truy cập màn hình Danh sách bài tập của Học viên (/student/assignments)",
+          "expected_result": "Danh sách các bài tập được giao trong lớp hiển thị đầy đủ trên màn hình.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "fedd985dc14abf364ecdd1bfd0a1a13bc4fd33af",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Nhấn chọn vào thẻ bài tập kỹ năng Viết đang mở để xem chi tiết",
+          "expected_result": "Hệ thống điều hướng sang trang Tổng quan bài tập (/student/assignments/{id}/overview).",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "938283b8446b9f863e5bd7a6d836afc6fb9d24ae",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Quan sát các thông tin quy tắc và lịch sử hiển thị trên trang Tổng quan bài tập",
+          "expected_result": "Màn hình hiển thị rõ ràng tiêu đề bài tập, nhãn kỹ năng Viết, thời hạn nộp, số lần làm còn lại, khu vực lịch sử nộp bài và nút Bắt đầu làm bài.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "9223ed11adfa94adafbaaf51cac9e04bbf0f16e0",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 4,
+          "action": "Kiểm tra số lượt đã dùng khi Học viên chỉ mới mở xem trang Tổng quan mà chưa bấm Bắt đầu",
+          "expected_result": "Số lượt đã làm vẫn bằng 0; việc xem trang tổng quan không tự động tiêu hao lượt làm bài của Học viên.",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC015",
+          "internal_id": 527
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:47+00:00",
+      "updated_at": "2026-11-26T12:18:07+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4928,
+      "test_case_id": 4928,
+      "position": 1,
+      "title": "[DO_003] Nhập nội dung bài tập Viết, lưu bản nháp và giữ nguyên văn bản sau khi tải lại trang",
+      "description": "Kiểm tra Học viên khi làm bài tập kỹ năng Viết có thể nhập văn bản, nhấn Lưu bản nháp và khi tải lại trình duyệt (F5) thì toàn bộ nội dung đã viết vẫn được giữ nguyên.",
+      "preconditions": "1. Học viên đã đăng nhập vào hệ thống.\n2. Lớp học có một bài tập kỹ năng Viết đang ở trạng thái Đang mở (PUBLISHED) và Học viên còn lượt làm bài.",
+      "postconditions": "Xóa lượt làm bài nháp thử nghiệm sau khi hoàn tất kiểm thử.",
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 290,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "45ccedebbadf416fbf25b2c264d597fbb3ce2b88",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Mở trang Tổng quan của bài tập Viết và nhấn nút Bắt đầu làm bài",
+          "expected_result": "Hệ thống khởi tạo lượt làm bài ở trạng thái Đang làm (IN_PROGRESS) và mở giao diện soạn thảo bài Viết.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "d9e64aa917a0b13f34380761fd2c6fa0eb048d52",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Nhập đoạn văn tiếng Anh vào ô soạn thảo bài viết rồi nhấn nút Lưu bản nháp",
+          "expected_result": "Hệ thống lưu tạm thành công và hiển thị thông báo Đã lưu trên màn hình.",
+          "data": "Nội dung bài viết: Learning English opens many opportunities for students to communicate globally, access international knowledge, and build confidence in their future careers.",
+          "attachments": []
+        },
+        {
+          "hash": "6098a49425435964840523af38d8ae5b470f776f",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Nhấn tải lại trang trình duyệt (F5) và chờ màn hình làm bài tải lại hoàn tất",
+          "expected_result": "Ô soạn thảo bài viết vẫn hiển thị đầy đủ, chính xác từng ký tự đoạn văn đã lưu trước khi tải lại trang và lượt làm vẫn ở trạng thái Đang làm (IN_PROGRESS).",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC016",
+          "internal_id": 530
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:48+00:00",
+      "updated_at": "2026-11-26T12:18:10+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4931,
+      "test_case_id": 4931,
+      "position": 1,
+      "title": "[DO_006] Thực hiện ghi âm bài tập Nói, nghe lại bản thu và nộp bài thành công",
+      "description": "Kiểm tra luồng chuẩn Học viên làm bài tập kỹ năng Nói: thu âm trực tiếp từ micro, dừng ghi âm, phát nghe lại bản thu trên giao diện rồi nhấn nộp bài lưu lên máy chủ.",
+      "preconditions": "1. Học viên đã đăng nhập vào hệ thống.\n2. Lớp học có một bài tập kỹ năng Nói đang mở (PUBLISHED).\n3. Trình duyệt đã được cấp quyền truy cập thiết bị thu âm (micro).",
+      "postconditions": "Xóa lượt nộp bài Nói thử nghiệm sau khi hoàn tất kiểm thử.",
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 291,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "1956409dd18dcf4d22f2726f06254df4125d85e7",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Mở trang Tổng quan bài tập Nói và nhấn nút Bắt đầu làm bài",
+          "expected_result": "Màn hình làm bài tập Nói mở ra hiển thị đề bài hướng dẫn và nút Ghi âm.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "a5aa5a6a1702633cbec7a9768ad3473e1bb786d5",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Nhấn nút Ghi âm, đọc nội dung bài nói trong khoảng 5–10 giây rồi nhấn nút Dừng ghi âm",
+          "expected_result": "Đồng hồ thu âm chạy đúng thời gian và sau khi dừng xuất hiện trình phát âm thanh cho bản ghi vừa thu.",
+          "data": "Nội dung thu âm: Hello teacher, today I would like to talk about my favorite book and why I read it every weekend.",
+          "attachments": []
+        },
+        {
+          "hash": "e977b8a65f2ca1f9122bf265bc5064ecf2a26d7a",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Nhấn nút Nghe lại (Phát bản ghi) trên giao diện làm bài",
+          "expected_result": "Trình phát âm thanh phát lại rõ ràng tiếng nói vừa thu và thanh thời gian chạy tiến bình thường.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "0ea10694dc7c1a802057b79cf1ef0d7e480c4049",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 4,
+          "action": "Nhấn nút Nộp bài và xác nhận hoàn tất nộp bài tập Nói",
+          "expected_result": "Hệ thống tải tệp âm thanh lên thành công ở trạng thái Sẵn sàng (READY), gắn đúng vào bài nộp của Học viên và ghi nhận thời gian nộp.",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC017",
+          "internal_id": 534
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:48+00:00",
+      "updated_at": "2026-11-26T12:18:16+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4934,
+      "test_case_id": 4934,
+      "position": 1,
+      "title": "[DO_009] Làm bài tập Đọc: trả lời đầy đủ các câu hỏi và lưu ghi nhận đáp án thành công",
+      "description": "Kiểm tra chức năng trả lời đầy đủ tất cả câu hỏi trong bài tập Đọc và xác nhận hệ thống lưu khớp chính xác đáp án với từng câu hỏi của lượt làm bài.",
+      "preconditions": "1. Đã đăng nhập hệ thống bằng tài khoản Học viên đang hoạt động.\n2. Lớp học có bài tập kỹ năng Đọc (Reading) đang ở trạng thái Mở.",
+      "postconditions": "Xóa lượt làm thử nghiệm sau khi hoàn tất kiểm tra.",
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 292,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "3db369c248dacb1d25ba33ed8411672385eeb3e2",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Truy cập danh sách bài tập của Học viên, mở bài tập Đọc đang Mở và nhấn nút \"Bắt đầu làm bài\".",
+          "expected_result": "Màn hình làm bài Đọc hiển thị đầy đủ đoạn văn đọc hiểu và danh sách các câu hỏi đi kèm.",
+          "data": "Bài tập: Reading Comprehension - Renewable Energy",
+          "attachments": []
+        },
+        {
+          "hash": "210a0b6b3bc8e3acb203fc7bceee08ff339f7f5c",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Nhập đầy đủ câu trả lời hợp lệ cho tất cả các câu hỏi trong phần thi Đọc.",
+          "expected_result": "Các ô đáp án hiển thị đúng nội dung vừa nhập và huy hiệu tiến độ cập nhật đủ số câu đã trả lời.",
+          "data": "Câu 1: solar\nCâu 2: turbine",
+          "attachments": []
+        },
+        {
+          "hash": "0ea14e88088215d1bdd9cc9999bd7dab9b6550de",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Thực hiện thao tác lưu / hoàn thành nộp phần thi Đọc và xác nhận trên hộp thoại (nếu có).",
+          "expected_result": "Hệ thống thông báo ghi nhận bài làm phần Đọc thành công và không phát sinh lỗi.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "e8c686ca4e9bac783238296cc42086d7abdc6cf4",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 4,
+          "action": "Mở lại chi tiết bài nộp để đối chiếu danh sách đáp án đã lưu theo từng mã câu hỏi.",
+          "expected_result": "Toàn bộ đáp án phần Đọc được lưu trữ chính xác, khớp đúng mã bài nộp và từng mã câu hỏi tương ứng.",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC018",
+          "internal_id": 538
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:48+00:00",
+      "updated_at": "2026-11-26T12:18:19+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4936,
+      "test_case_id": 4936,
+      "position": 1,
+      "title": "[DO_011] Làm bài tập Nghe: phát âm thanh đề bài thành công và lưu chính xác đáp án đã chọn",
+      "description": "Kiểm tra Học viên khi làm bài tập Nghe có thể nhấn phát tệp âm thanh đề bài bình thường và lưu lại đầy đủ đáp án của phần thi Nghe.",
+      "preconditions": "1. Đã đăng nhập hệ thống bằng tài khoản Học viên đang hoạt động.\n2. Lớp học có bài tập kỹ năng Nghe (Listening) đính kèm tệp âm thanh hợp lệ và đang ở trạng thái Mở.",
+      "postconditions": "Xóa lượt nộp thử nghiệm sau khi hoàn tất kiểm tra.",
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 293,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "8eb5b82a23cd1b39fad4bc75f31c0e31acb27310",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Mở bài tập Nghe đang hoạt động từ danh sách bài tập của Học viên và nhấn nút \"Bắt đầu làm bài\".",
+          "expected_result": "Màn hình làm bài Nghe mở ra với trình phát âm thanh đề bài và danh sách câu hỏi.",
+          "data": "Bài tập: Listening Practice - Airport Announcement",
+          "attachments": []
+        },
+        {
+          "hash": "c8654244d1a2840a0fe417b7dda0ab7a03e52214",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Nhấn nút \"Phát âm thanh\" trên giao diện đề bài và theo dõi thời gian chạy của trình phát.",
+          "expected_result": "Tệp âm thanh phát bình thường không báo lỗi, bộ đếm thời gian phát tiến lên lớn hơn 0 giây.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "cbac2cdde616299cd596d66bab94952e8f7bec72",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Nhập đáp án cho các câu hỏi của bài Nghe rồi thực hiện thao tác lưu / hoàn thành nộp phần thi Nghe.",
+          "expected_result": "Hệ thống ghi nhận thao tác lưu/nộp phần Nghe thành công.",
+          "data": "Câu 1: gate twelve",
+          "attachments": []
+        },
+        {
+          "hash": "1725235265176e1e6a57f8170730f1ffae862586",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 4,
+          "action": "Kiểm tra lại dữ liệu chi tiết phần thi Nghe của lượt nộp trên hệ thống.",
+          "expected_result": "Đáp án phần Nghe được lưu trữ chính xác vào đúng mã bài nộp và mã câu hỏi tương ứng.",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC019",
+          "internal_id": 542
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:48+00:00",
+      "updated_at": "2026-11-26T12:18:22+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4938,
+      "test_case_id": 4938,
+      "position": 1,
+      "title": "[DO_013] Nộp bài tập thành công khi nhấn Xác nhận trên hộp thoại xác nhận nộp bài",
+      "description": "Kiểm tra luồng nộp bài tiêu chuẩn: khi Học viên nhấn Nộp bài rồi chọn Xác nhận trên hộp thoại, hệ thống chuyển trạng thái sang Đã nộp, ghi nhận thời gian nộp và điều hướng sang trang kết quả.",
+      "preconditions": "1. Đã đăng nhập hệ thống bằng tài khoản Học viên đang hoạt động.\n2. Có bài tập Đọc đang ở trạng thái Mở.",
+      "postconditions": "Xóa lượt nộp thử nghiệm sau khi hoàn tất kiểm tra.",
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 295,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "5fef10fe495f86b83408cf97c52ae71669a2ee24",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Mở bài tập Đọc đang hoạt động, nhấn \"Bắt đầu làm bài\" và điền đầy đủ đáp án cho các câu hỏi.",
+          "expected_result": "Đáp án được hiển thị đầy đủ trên màn hình làm bài.",
+          "data": "Câu 1: apple",
+          "attachments": []
+        },
+        {
+          "hash": "611ee6d3b32cb684f4c11fab6d9cc3897a65bed9",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Nhấn vào nút \"Hoàn thành & Nộp\" trên giao diện làm bài.",
+          "expected_result": "Hệ thống mở hộp thoại xác nhận hỏi Học viên có chắc chắn muốn nộp bài hay không.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "71bceb205a3bf66e690149eb548d170ebe8d788a",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Nhấn nút \"Xác nhận\" trên hộp thoại xác nhận nộp bài.",
+          "expected_result": "Hộp thoại đóng lại, hệ thống xử lý chốt nộp bài thành công.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "924b6452ce20c26324c24b6c803004ef3beac245",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 4,
+          "action": "Quan sát đường dẫn trang chuyển hướng, trạng thái bài nộp và thời gian nộp bài được lưu.",
+          "expected_result": "Trình duyệt điều hướng tới đúng trang kết quả nộp (/student/submissions/{id}); bài mang trạng thái Đã nộp và có thời gian submittedAt chính xác.",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC021",
+          "internal_id": 545
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:48+00:00",
+      "updated_at": "2026-11-26T12:18:28+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4947,
+      "test_case_id": 4947,
+      "position": 1,
+      "title": "[DO_022] Rà soát trạng thái câu hỏi đã làm, chưa làm và đánh dấu xem lại trước khi nộp bài",
+      "description": "Kiểm tra Học viên trong quá trình làm bài có thể đánh dấu câu hỏi cần xem lại, theo dõi trạng thái câu đã làm / chưa làm trên bảng điều hướng và quay lại chỉnh sửa trước khi nộp chính thức.",
+      "preconditions": "1. Đã đăng nhập hệ thống bằng tài khoản Học viên đang hoạt động.\n2. Có bài tập gồm 2 câu hỏi đang ở trạng thái Mở.",
+      "postconditions": null,
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 294,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "bd20d47b4dbff4543f85c56f1d604fc6972e6baa",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Mở bài tập 2 câu hỏi và nhấn \"Bắt đầu làm bài\", quan sát bảng điều hướng danh sách câu hỏi trên màn hình.",
+          "expected_result": "Bảng điều hướng hiển thị đủ 2 nút câu hỏi tương ứng Câu 1 và Câu 2 ở trạng thái chưa trả lời.",
+          "data": "Bài tập: Reading Review Check (2 câu hỏi)",
+          "attachments": []
+        },
+        {
+          "hash": "b1da045661eef4a7e8692121ff583b36c5c8bf0e",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Nhấn nút \"Câu sau\" để chuyển sang Câu 2, sau đó nhấn vào nút \"Đánh dấu câu hỏi\".",
+          "expected_result": "Nút Câu 2 trên bảng điều hướng chuyển sang trạng thái được đánh dấu xem lại (hiển thị ký hiệu đánh dấu).",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "bece07964666e177f7eff2754a13c38f721d2386",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Nhấp chọn Câu 1 trên bảng điều hướng, nhập đáp án cho Câu 1 rồi nhấp quay lại Câu 2 để đối chiếu bảng điều hướng.",
+          "expected_result": "Bảng điều hướng thể hiện rõ Câu 1 đã trả lời và Câu 2 vẫn giữ nguyên trạng thái được đánh dấu cần xem lại.",
+          "data": "Đáp án Câu 1: apple\nCâu 2: (để trống, đã đánh dấu)",
+          "attachments": []
+        },
+        {
+          "hash": "3bb1449af5c788db8b80bacc0d3aa284f9f438c2",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 4,
+          "action": "Kiểm tra trạng thái của lượt làm bài hiện tại khi Học viên đang rà soát và chưa nhấn nộp bài.",
+          "expected_result": "Lượt làm bài vẫn ở trạng thái Đang làm (chưa có thời gian submittedAt), cho phép Học viên tiếp tục chỉnh sửa bất kỳ câu nào.",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC020",
+          "internal_id": 557
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:49+00:00",
+      "updated_at": "2026-11-26T12:18:25+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4948,
+      "test_case_id": 4948,
+      "position": 1,
+      "title": "[DO_023] Vòng đời nhãn trạng thái bài làm hiển thị đúng: Chưa làm → Đang làm → Chờ chấm → Đã có điểm",
+      "description": "Kiểm tra sự chuyển đổi nhãn trạng thái bài tập Viết phía Học viên qua từng giai đoạn thực tế từ lúc mới giao, bắt đầu làm, đã nộp chờ chấm cho đến khi Giáo viên lưu điểm chính thức.",
+      "preconditions": "1. Có tài khoản Học viên và tài khoản Giáo viên phụ trách lớp đều đang hoạt động.\n2. Lớp học vừa được giao một bài tập kỹ năng Viết (Writing) mới ở trạng thái Mở.",
+      "postconditions": "Khôi phục trạng thái bài tập hoặc xóa lượt nộp và kết quả chấm thử nghiệm.",
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 297,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "40745480f44ebbca29ae477b05c41899cfa6038e",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Đăng nhập tài khoản Học viên, mở danh sách bài tập của lớp và quan sát nhãn trạng thái trên thẻ bài tập Viết mới giao.",
+          "expected_result": "Thẻ bài tập hiển thị rõ nhãn trạng thái \"Chưa làm\".",
+          "data": "Bài tập: Writing Progress Lifecycle",
+          "attachments": []
+        },
+        {
+          "hash": "16f28c3df58e45e96cb9337a64838b2e9fcc7160",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Nhấn \"Bắt đầu làm bài\" để mở lượt làm bài Viết (chưa nộp), sau đó quay lại danh sách bài tập kiểm tra nhãn trạng thái.",
+          "expected_result": "Thẻ bài tập cập nhật hiển thị nhãn trạng thái \"Đang làm\".",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "c40786ae167d6ce3687b5a2b553cbc218c93c56d",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Mở lại lượt làm, nhập bài luận hợp lệ (trên 20 từ), xác nhận nộp bài hoàn tất rồi kiểm tra thẻ bài tập tại danh sách.",
+          "expected_result": "Thẻ bài tập chuyển sang hiển thị nhãn \"Chờ chấm\" (hoặc \"Đang chấm\").",
+          "data": "Bài luận mẫu: Practicing writing every day helps students organize ideas clearly and improve academic vocabulary effectively.",
+          "attachments": []
+        },
+        {
+          "hash": "5716b1169b00f84862cafbbea1f903a76d596f95",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 4,
+          "action": "Đăng nhập tài khoản Giáo viên, mở màn hình chấm bài nộp này nhưng chưa bấm lưu điểm; kiểm tra lại nhãn bên phía Học viên.",
+          "expected_result": "Khi Giáo viên mới mở xem mà chưa lưu điểm, phía Học viên vẫn giữ trạng thái \"Chờ chấm\" / \"Đang chấm\", chưa báo đã có điểm.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "0d78ef608c8aaf615ae169bfb18a41147a519f91",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 5,
+          "action": "Giáo viên nhập điểm chính thức 7/10 kèm nhận xét và nhấn hoàn tất chấm bài; tải lại danh sách bài tập phía Học viên để đối chiếu.",
+          "expected_result": "Thẻ bài tập phía Học viên chuyển sang hiển thị \"Đã có điểm\" (hoặc \"Đã chấm\") với điểm số chính thức bằng 7 khớp đúng dữ liệu đã lưu.",
+          "data": "Điểm chấm chính thức: 7\nNhận xét: Bài viết mạch lạc, đúng trọng tâm.",
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC023",
+          "internal_id": 559
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:49+00:00",
+      "updated_at": "2026-11-26T12:18:35+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4949,
+      "test_case_id": 4949,
+      "position": 1,
+      "title": "[GRD_001] Chấm bài Viết thủ công thành công với điểm số hợp lệ (7.5/10) và nhận xét chi tiết",
+      "description": "Kiểm tra Giáo viên có thể nhập điểm số thập phân hợp lệ trong thang 0–10 kèm nhận xét đánh giá cho bài nộp Viết và lưu hoàn tất chấm bài thành công.",
+      "preconditions": "1. Đã đăng nhập hệ thống bằng tài khoản Giáo viên phụ trách lớp.\n2. Trong lớp có bài nộp phần Viết của Học viên đang ở trạng thái \"Chờ chấm\".",
+      "postconditions": "Khôi phục lại trạng thái chưa chấm hoặc xóa kết quả chấm thử nghiệm sau khi kiểm tra.",
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 298,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "695690c97ade712fd668a141e9019537216ef888",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Mở danh sách bài nộp của lớp học và nhấn chọn bài nộp phần Viết của Học viên đang ở trạng thái \"Chờ chấm\".",
+          "expected_result": "Hệ thống mở màn hình chấm bài thủ công, hiển thị nội dung bài viết của Học viên cùng ô nhập điểm và ô nhận xét.",
+          "data": "Bài nộp: Writing Essay - Học viên Nguyễn An",
+          "attachments": []
+        },
+        {
+          "hash": "4da76fa8d67e68be8b1c14939556270bc94f5005",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Nhập điểm số hợp lệ vào ô điểm và nhập nội dung đánh giá chi tiết vào khung nhận xét.",
+          "expected_result": "Ô điểm và khung nhận xét hiển thị đầy đủ dữ liệu Giáo viên vừa nhập.",
+          "data": "Điểm số: 7.5\nNhận xét: Good progress. Practice vocabulary.",
+          "attachments": []
+        },
+        {
+          "hash": "d1d4256e9f5f522095012c3c429817383cbfcd37",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Nhấn nút \"Hoàn thành chấm bài\" để lưu kết quả chấm điểm chính thức.",
+          "expected_result": "Hệ thống thông báo lưu điểm thành công và cập nhật trạng thái bài nộp sang \"Đã chấm\".",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "32cd8a4104f46a38e886f2a99be4f0b2e6ad78dc",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 4,
+          "action": "Mở lại màn hình chấm của chính bài nộp vừa lưu để đối chiếu dữ liệu lưu trữ.",
+          "expected_result": "Ô điểm giữ chính xác giá trị 7.5 và khung nhận xét hiển thị đúng chuỗi \"Good progress. Practice vocabulary.\".",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC024",
+          "internal_id": 561
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:49+00:00",
+      "updated_at": "2026-11-26T12:18:54+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4959,
+      "test_case_id": 4959,
+      "position": 1,
+      "title": "[GRD_011] AI hỗ trợ chấm bài Nói hiển thị nội dung gỡ băng, phiên âm từ phát âm sai và điểm đề xuất",
+      "description": "Kiểm tra tính năng AI hỗ trợ đánh giá phát âm trên bài nộp kỹ năng Nói trả về đầy đủ nội dung văn bản gỡ băng (transcript), danh sách từ phát âm sai kèm phiên âm và mức điểm đề xuất.",
+      "preconditions": "1. Giáo viên đã đăng nhập vào hệ thống.\n2. Lớp học có bài nộp kỹ năng Nói chứa bản ghi âm giọng đọc tiếng Anh rõ ràng của Học viên.",
+      "postconditions": null,
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 300,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "ffd07573eeada1ddfae4858e9605ccec0e6c81be",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Mở chi tiết bài nộp kỹ năng Nói của Học viên trên màn hình chấm bài của Giáo viên.",
+          "expected_result": "Màn hình chấm bài Nói hiển thị trình phát bản ghi âm của Học viên và nút AI hỗ trợ đánh giá phát âm.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "0624c7bc2a3214df8d01ae5b098576310ecc0b09",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Nhấn nút AI hỗ trợ đánh giá phát âm và chờ hệ thống phân tích bản thu âm.",
+          "expected_result": "Hệ thống gửi yêu cầu phân tích và hiển thị tiến trình xử lý của AI.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "69b5cebf81e4d58ab02ee6c239ab980dea54433e",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Kiểm tra các thành phần kết quả đánh giá AI hiển thị trên khung hỗ trợ chấm Nói sau khi xử lý xong.",
+          "expected_result": "Giao diện hiển thị đầy đủ nội dung gỡ băng (transcript), danh sách các từ cần cải thiện kèm ký hiệu phiên âm thực tế và mức điểm đề xuất trên thang 10.",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC026",
+          "internal_id": 573
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:49+00:00",
+      "updated_at": "2026-11-26T12:18:57+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4965,
+      "test_case_id": 4965,
+      "position": 1,
+      "title": "[SCR_001] Học viên chỉ xem được điểm số các bài nộp của chính mình trên Bảng điểm cá nhân",
+      "description": "Kiểm tra tính bảo mật dữ liệu cá nhân trên trang Điểm số của Học viên, đảm bảo chỉ hiển thị kết quả các bài nộp thuộc về chính Học viên đang đăng nhập, không lộ điểm của Học viên khác cùng lớp.",
+      "preconditions": "1. Trong cùng một lớp học có Học viên A và Học viên B đều đã nộp bài và được chấm điểm.\n2. Người kiểm thử đang đăng nhập bằng tài khoản Học viên A.",
+      "postconditions": null,
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 303,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "59866798be45ae5758cba7a7fb04e8a1c5fc913f",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Từ thanh điều hướng của Học viên A, nhấn chọn mục Điểm số (/student/grades).",
+          "expected_result": "Trang Bảng điểm cá nhân tải thành công, hiển thị danh sách các bài tập và kết quả điểm của Học viên A.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "849b6ae5f9dd0c4c12954914505d088ea9f3046e",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Rà soát toàn bộ các dòng kết quả hiển thị trên bảng điểm và thử tìm kiếm tên của Học viên B.",
+          "expected_result": "Bảng điểm tuyệt đối không xuất hiện tên hay kết quả bài làm nào của Học viên B.",
+          "data": "Tên học viên khác cùng lớp: Nguyễn Văn B",
+          "attachments": []
+        },
+        {
+          "hash": "fa1ef162383b9c586768f840472548acf27b17b5",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Kiểm tra dữ liệu danh sách bài nộp trả về từ hệ thống dưới phiên đăng nhập của Học viên A.",
+          "expected_result": "Mọi bản ghi bài nộp trả về đều mang đúng mã định danh của Học viên A, không chứa dữ liệu của người học khác.",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC029",
+          "internal_id": 583
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:50+00:00",
+      "updated_at": "2026-11-26T12:19:10+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4968,
+      "test_case_id": 4968,
+      "position": 1,
+      "title": "[SCR_004] Giáo viên điều chỉnh điểm đã chấm kèm lý do và hệ thống ghi nhận lịch sử thay đổi",
+      "description": "Kiểm tra khi Giáo viên sửa lại điểm của một bài nộp đã chấm hoàn tất, hệ thống bắt buộc nhập lý do điều chỉnh trong hộp thoại xác nhận và lưu đầy đủ lịch sử điểm cũ, điểm mới kèm lý do.",
+      "preconditions": "1. Giáo viên đã đăng nhập vào hệ thống.\n2. Có một bài nộp của Học viên đã được Giáo viên chấm lần đầu với mức điểm 5/10.",
+      "postconditions": "Khôi phục dữ liệu điểm bài nộp thử nghiệm về trạng thái ban đầu.",
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 304,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "e5e19272569feeeaf549318d7dc169f697faf250",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Mở lại màn hình chi tiết chấm điểm của bài nộp đang có điểm chính thức là 5, sửa giá trị trong ô Điểm số thành 7 rồi nhấn Lưu & Gửi điểm cho học sinh.",
+          "expected_result": "Hệ thống mở hộp thoại (modal) yêu cầu Giáo viên nhập lý do điều chỉnh điểm trước khi lưu.",
+          "data": "Điểm cũ: 5\nĐiểm điều chỉnh mới: 7",
+          "attachments": []
+        },
+        {
+          "hash": "a2fccb801d73aa0749b319a665cc31a1febcd355",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Nhập lý do điều chỉnh vào ô văn bản trong hộp thoại và nhấn nút Xác nhận & Cập nhật điểm.",
+          "expected_result": "Hộp thoại đóng lại, hệ thống thông báo cập nhật điểm thành công và hiển thị điểm chính thức mới là 7/10.",
+          "data": "Lý do điều chỉnh: Phúc khảo bổ sung điểm phần lập luận câu 2",
+          "attachments": []
+        },
+        {
+          "hash": "a0c6cad62884832d74fbf4d5492c5d2b11aa77ed",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Tải lại trang và mở xem mục Lịch sử thay đổi điểm của bài nộp vừa điều chỉnh.",
+          "expected_result": "Danh sách lịch sử ghi nhận chính xác bản ghi chuyển đổi từ điểm cũ 5 sang điểm mới 7 kèm đúng nội dung lý do và thời gian cập nhật.",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC030",
+          "internal_id": 587
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:50+00:00",
+      "updated_at": "2026-11-26T12:19:12+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4970,
+      "test_case_id": 4970,
+      "position": 1,
+      "title": "[RES_001] Trang Kết quả học tập hiển thị bảng điểm tổng quan và điểm trung bình từng kỹ năng khớp dữ liệu đã chấm",
+      "description": "Kiểm tra trang Kết quả học tập của Học viên hiển thị đầy đủ thống kê tổng quan và điểm trung bình theo từng kỹ năng đúng với kết quả các bài tập đã được chấm điểm chính thức.",
+      "preconditions": "1. Học viên đã đăng nhập vào hệ thống.\n2. Học viên đã có ít nhất một bài tập (ví dụ kỹ năng Đọc) được chấm điểm chính thức hoàn tất.",
+      "postconditions": null,
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 305,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "306984d772a7317830bd8cca7472b8508094a068",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Từ giao diện Học viên, điều hướng tới trang Kết quả học tập (/student/analytics).",
+          "expected_result": "Trang Kết quả học tập mở thành công, không báo lỗi phân quyền và hiển thị khu vực tổng quan năng lực theo kỹ năng.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "71ec1aa156361712885271f2f014b16f35ee54d5",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Quan sát các thẻ thống kê điểm trung bình kỹ năng (Nghe, Nói, Đọc, Viết) trên màn hình.",
+          "expected_result": "Thẻ kỹ năng Đọc (Reading) hiển thị rõ con số điểm trung bình hợp lệ trên thang điểm.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "319d11dd9acb54554cba0e161a81b62a6343fe2b",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Đối chiếu số liệu điểm trung bình trên giao diện với kết quả tính toán thực tế từ các bài nộp đã chấm của Học viên.",
+          "expected_result": "Con số trung bình kỹ năng và danh sách bài đã chấm trên trang Kết quả học tập khớp chính xác 100% với dữ liệu điểm đã lưu.",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC031",
+          "internal_id": 590
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:50+00:00",
+      "updated_at": "2026-11-26T12:19:15+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4972,
+      "test_case_id": 4972,
+      "position": 1,
+      "title": "[RES_003] Học viên xem bài chữa chi tiết: bài làm, đáp án đúng, nhận xét của Giáo viên và chú thích lỗi",
+      "description": "Kiểm tra Học viên xem được đầy đủ nội dung bài làm đối chiếu với đáp án đúng, điểm số, lời nhận xét của Giáo viên và các chú thích lỗi trên màn hình Xem bài chữa khi bài nộp đã chấm.",
+      "preconditions": "1. Học viên đã đăng nhập vào hệ thống.\n2. Học viên có một bài nộp kỹ năng Đọc (Reading) đã được Giáo viên chấm chính thức 8.0/10 kèm lời nhận xét đánh giá.",
+      "postconditions": null,
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 306,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "54f7d1d812c4c2ed9da25d3b5d3071838b2c60d4",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Từ menu Học viên, mở trang Danh sách bài tập (/student/assignments) và chọn bài tập đã có trạng thái Đã chấm.",
+          "expected_result": "Hệ thống hiển thị thông tin tổng quan lượt nộp cùng nút thao tác Xem bài chữa.",
+          "data": "Bài tập: Reading Vocabulary Quiz 01 (Trạng thái: Đã chấm - 8.0/10)",
+          "attachments": []
+        },
+        {
+          "hash": "84775a414c6f4c234969273b6f535521174a7a2c",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Nhấn nút Xem bài chữa để mở màn hình chi tiết kết quả bài nộp (/student/submissions/{submissionId}).",
+          "expected_result": "Màn hình Xem bài chữa tải thành công, hiển thị rõ tổng điểm chính thức 8.0/10 ở phần đầu kết quả.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "2d9e988c5c71ca656fa9111ea7fa74f72beccfb8",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Kiểm tra khu vực nội dung câu hỏi và khu vực đánh giá tổng kết trên màn hình bài chữa.",
+          "expected_result": "Giao diện hiển thị song song câu trả lời của Học viên với đáp án đúng, kèm đầy đủ lời nhận xét của Giáo viên và ghi chú lỗi từ vựng/ngữ pháp/phát âm (nếu có).",
+          "data": "Đáp án đúng kỳ vọng: apple\nNhận xét Giáo viên: Bài làm nắm chắc từ vựng trọng tâm, cần đọc kỹ câu hỏi phụ.",
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC032",
+          "internal_id": 593
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:50+00:00",
+      "updated_at": "2026-11-26T12:19:18+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4974,
+      "test_case_id": 4974,
+      "position": 1,
+      "title": "[RES_005] Giáo viên nhập và lưu nhận xét đánh giá năng lực vào hồ sơ Học viên",
+      "description": "Xác minh Giáo viên phụ trách lớp có thể mở hồ sơ chi tiết của Học viên trên trang Tiến độ lớp để viết và lưu nhận xét đánh giá năng lực học tập định kỳ.",
+      "preconditions": "1. Giáo viên đã đăng nhập vào hệ thống.\n2. Giáo viên đang phụ trách một lớp học hoạt động có Học viên đã tham gia làm bài tập.",
+      "postconditions": "Xóa bản ghi nhận xét đánh giá vừa tạo thử nghiệm trong hồ sơ Học viên để giữ sạch dữ liệu mẫu.",
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 307,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "549b29597fe954802049808c4cc4e4aacf354f6a",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Điều hướng tới trang Danh sách lớp học (/teacher/classes) và nhấn mở trang Theo dõi tiến độ của lớp đang phụ trách.",
+          "expected_result": "Màn hình Tiến độ lớp hiển thị bảng danh sách các Học viên trong lớp kèm kết quả học tập.",
+          "data": "Lớp học: IELTS Foundation K12",
+          "attachments": []
+        },
+        {
+          "hash": "e977413ba5a2c31cb8f133864f7a8e6c111ecb86",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Tại dòng thông tin của Học viên cần đánh giá, nhấn nút Xem chi tiết / Báo cáo để mở ngăn thông tin Học viên (Drawer).",
+          "expected_result": "Ngăn chi tiết Học viên trượt mở bên phải màn hình, hiển thị thông tin kết quả các kỹ năng và ô nhập nhận xét đánh giá năng lực.",
+          "data": "Học viên: Nguyễn Minh Anh",
+          "attachments": []
+        },
+        {
+          "hash": "da6c4afa032a13a94c18a7e9d7c7fb28391dec3a",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Nhập nội dung nhận xét năng lực vào ô văn bản đánh giá rồi nhấn nút Lưu đánh giá (Lưu nhận xét).",
+          "expected_result": "Hệ thống hiển thị thông báo 'Đã lưu nhận xét' thành công và bổ sung ngay nhận xét vừa tạo vào danh sách lịch sử đánh giá.",
+          "data": "Nội dung nhận xét: Học viên nắm vững ngữ pháp cơ bản, cần luyện đọc thêm tài liệu học thuật mỗi ngày để mở rộng vốn từ.",
+          "attachments": []
+        },
+        {
+          "hash": "661aadd8c9ae81539a57e5adbdd1ffffd597d242",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 4,
+          "action": "Tải lại trang, mở lại ngăn chi tiết của Học viên và đối chiếu với API danh sách đánh giá (/students/{id}/evaluations).",
+          "expected_result": "Bản ghi nhận xét năng lực được lưu bền vững trong hồ sơ Học viên, nội dung trên giao diện và API khớp hoàn toàn.",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC033",
+          "internal_id": 596
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:50+00:00",
+      "updated_at": "2026-11-26T12:19:22+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4976,
+      "test_case_id": 4976,
+      "position": 1,
+      "title": "[RES_007] Giáo viên theo dõi tiến độ lớp học: đối chiếu sĩ số, tỷ lệ hoàn thành và danh sách bài tập",
+      "description": "Xác minh màn hình Theo dõi tiến độ lớp của Giáo viên hiển thị chính xác tổng sĩ số lớp, tỷ lệ hoàn thành bài tập (%) và danh sách bài tập khớp với dữ liệu thực tế của lớp đó.",
+      "preconditions": "1. Giáo viên đã đăng nhập vào hệ thống.\n2. Lớp học do Giáo viên phụ trách có đúng 2 Học viên ghi danh và 1 bài tập được giao, trong đó có 1 Học viên đã nộp bài và 1 Học viên chưa nộp.",
+      "postconditions": null,
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 308,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "a2d00243f985a7ff07b5c11b1e388e9bf16d14f0",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Truy cập trang Danh sách lớp học (/teacher/classes), tìm kiếm theo tên lớp học và nhấn nút mở chi tiết Theo dõi tiến độ của lớp.",
+          "expected_result": "Hệ thống mở đúng trang Theo dõi tiến độ của lớp B1 Communication Class 04 kèm các thẻ KPI và bảng học viên.",
+          "data": "Tên lớp tìm kiếm: B1 Communication Class 04",
+          "attachments": []
+        },
+        {
+          "hash": "49433ed13fc42b8ffdb385233b295f13dc1f6b4e",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Quan sát các thẻ chỉ số KPI trên đầu trang và đối chiếu với dữ liệu phản hồi từ API /reports/classes/{id}/progress.",
+          "expected_result": "Thẻ Tổng số học viên hiển thị đúng 2 và thẻ Tỷ lệ hoàn thành hiển thị đúng 50%, khớp hoàn toàn với API báo cáo và danh sách thành viên của lớp.",
+          "data": "Sĩ số kỳ vọng: 2 Học viên\nTỷ lệ hoàn thành kỳ vọng: 50%",
+          "attachments": []
+        },
+        {
+          "hash": "ec96c08309f0dd6ed1077709eae6caf47bceb00e",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Nhấn chuyển sang tab Danh sách Bài tập trên thanh điều hướng nội bộ của trang tiến độ lớp.",
+          "expected_result": "Tab Danh sách Bài tập mở thành công, hiển thị đúng bài tập đã giao cho lớp cùng thống kê lượt nộp tương ứng, không bị lẫn dữ liệu từ lớp khác.",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC034",
+          "internal_id": 599
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-16T18:18:50+00:00",
+      "updated_at": "2026-11-26T12:19:30+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 4997,
+      "test_case_id": 4997,
+      "position": 13,
+      "title": "[PROF_001_NAME] Hiển thị chính xác trường Họ và tên của chủ tài khoản trên trang Hồ sơ cá nhân",
+      "description": "Kiểm tra giá trị trường Họ và tên hiển thị trên màn hình Hồ sơ cá nhân khớp chính xác với dữ liệu hồ sơ của người dùng đang đăng nhập.",
+      "preconditions": "1. Người dùng đã đăng nhập vào hệ thống bằng tài khoản đang hoạt động.",
+      "postconditions": null,
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 277,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "e67b9ecd8c4475505bd8b605435bfbf76fc1a692",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Điều hướng tới màn hình \"Hồ sơ cá nhân\" (/profile) từ menu tài khoản",
+          "expected_result": "Màn hình Hồ sơ cá nhân mở thành công và tải đầy đủ biểu mẫu thông tin tài khoản.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "71960c12ed5edca328e69fffa31fcfcdf931073f",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Quan sát giá trị đang hiển thị trong ô \"Họ và tên\" trên giao diện",
+          "expected_result": "Ô Họ và tên hiển thị rõ ràng tên của tài khoản đang đăng nhập, không bị trống hay lỗi hiển thị ký tự tiếng Việt.",
+          "data": "Trường kiểm tra: Họ và tên",
+          "attachments": []
+        },
+        {
+          "hash": "dc0f2fb38950589bfbf4ccbc590fec6b1fbb2eee",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Đối chiếu giá trị Họ và tên trên giao diện với trường fullName trả về từ API /api/v1/users/me",
+          "expected_result": "Giá trị trường Họ và tên trên giao diện trùng khớp 100% với dữ liệu API của đúng chủ hồ sơ.",
+          "data": "Endpoint đối chiếu: GET /api/v1/users/me",
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC003",
+          "internal_id": 436
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-17T14:18:48+00:00",
+      "updated_at": "2026-11-26T12:17:03+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 5027,
+      "test_case_id": 5027,
+      "position": 5,
+      "title": "[ASG_001_WRITING] Lọc danh sách bài tập của lớp theo kỹ năng Viết (Writing)",
+      "description": "Kiểm tra bộ lọc kỹ năng Writing trên trang Quản lý bài tập của Giáo viên chỉ trả về các thẻ bài tập thuộc đúng kỹ năng Viết.",
+      "preconditions": "1. Giáo viên đã đăng nhập vào hệ thống EnglishHub.\n2. Lớp phụ trách đã có đủ bài tập thuộc cả 4 kỹ năng: Nghe (Listening), Nói (Speaking), Đọc (Reading) và Viết (Writing).",
+      "postconditions": null,
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 285,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "8215783c16a8b7f575789c82d8d95d15be719fbe",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Truy cập trang Quản lý bài tập (/teacher/assignments) và chọn lớp học phụ trách tại hộp chọn lớp.",
+          "expected_result": "Danh sách hiển thị toàn bộ bài tập thuộc nhiều kỹ năng khác nhau của lớp.",
+          "data": "Lớp học: IELTS Foundation K12",
+          "attachments": []
+        },
+        {
+          "hash": "667ded8600cfd26574f09a04dea8895e0343d180",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Nhấn chọn thẻ lọc kỹ năng 'WRITING' trên thanh công cụ lọc bài tập.",
+          "expected_result": "Nút lọc 'WRITING' chuyển sang trạng thái đang chọn và danh sách bài tập được cập nhật.",
+          "data": "Kỹ năng lọc: WRITING",
+          "attachments": []
+        },
+        {
+          "hash": "8dc0a6e291375574c28711085dda9c216016e965",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Kiểm tra nhãn kỹ năng trên toàn bộ các thẻ bài tập đang hiển thị trong danh sách.",
+          "expected_result": "Danh sách có ít nhất 1 bài tập và 100% thẻ bài tập hiển thị đều mang nhãn kỹ năng WRITING, không lẫn bài của kỹ năng khác.",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC011",
+          "internal_id": 500
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-17T14:18:56+00:00",
+      "updated_at": "2026-11-26T12:17:56+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 5051,
+      "test_case_id": 5051,
+      "position": 4,
+      "title": "[DO_019_FIRST] Làm và nộp lượt đầu tiên (1/2) thành công khi bài tập giới hạn tối đa 2 lượt",
+      "description": "Kiểm tra Học viên khi chưa có lượt làm nào trên bài tập giới hạn tối đa 2 lượt (maxSubmissions = 2) có thể bắt đầu làm và nộp thành công lượt đầu tiên.",
+      "preconditions": "1. Đã đăng nhập hệ thống bằng tài khoản Học viên đang hoạt động.\n2. Bài tập Đọc đang ở trạng thái Mở, giới hạn tối đa 2 lượt làm và Học viên chưa làm lượt nào (0/2).",
+      "postconditions": "Xóa lượt nộp thử nghiệm sau khi hoàn tất kiểm tra.",
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 296,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "e3dce8eb2c5a9fafb056f162cdc0064007c55941",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Mở trang tổng quan của bài tập Đọc giới hạn tối đa 2 lượt làm và nhấn nút \"Bắt đầu làm bài\".",
+          "expected_result": "Hệ thống khởi tạo lượt làm thứ 1 thành công và mở màn hình câu hỏi bài Đọc.",
+          "data": "Bài tập: Reading Attempt Limit - Max 2 (Lượt 1/2)",
+          "attachments": []
+        },
+        {
+          "hash": "4d827461aa5bbfeb862315551a386cd8cc0a9d71",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Nhập đầy đủ đáp án hợp lệ cho các câu hỏi trong lượt làm đầu tiên.",
+          "expected_result": "Ô đáp án ghi nhận câu trả lời và tiến độ cập nhật hoàn tất.",
+          "data": "Câu 1: apple",
+          "attachments": []
+        },
+        {
+          "hash": "b23f0f9c7915db656ba03d73c9f7a7ece5a6d776",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Nhấn nút \"Hoàn thành & Nộp\" và xác nhận hoàn tất nộp bài lượt thứ 1.",
+          "expected_result": "Hệ thống chốt nộp lượt thứ 1 thành công và ghi nhận thời gian nộp.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "06eccd0440ee77d269faf20f7bac047872fe8752",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 4,
+          "action": "Quay lại trang tổng quan bài tập để kiểm tra lịch sử bài nộp và số lượt làm còn lại.",
+          "expected_result": "Bảng lịch sử ghi nhận 1 lượt đã nộp hoàn tất và Học viên vẫn còn 1 lượt làm lại khả dụng.",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC022",
+          "internal_id": 553
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-17T14:18:58+00:00",
+      "updated_at": "2026-11-26T12:18:33+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 5054,
+      "test_case_id": 5054,
+      "position": 4,
+      "title": "[GRD_008_ACCEPTED] Giáo viên chấp nhận (Duyệt) gợi ý sửa lỗi của AI trên bài Viết và lưu điểm chính thức",
+      "description": "Kiểm tra luồng Giáo viên yêu cầu AI phân tích bài Viết, thực hiện nhấn Duyệt trên thẻ chú thích gợi ý sửa lỗi của AI và tự quyết định lưu điểm số chính thức.",
+      "preconditions": "1. Giáo viên đã đăng nhập vào hệ thống.\n2. Đã có bài nộp kỹ năng Viết dài trên 20 từ có chứa một số lỗi ngữ pháp/diễn đạt để AI sinh chú thích gợi ý sửa lỗi.",
+      "postconditions": "Khôi phục dữ liệu bài nộp thử nghiệm về trạng thái ban đầu.",
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 299,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "b10a508ace4596fbb985c56fd3a4e9e6e70ececa",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Mở màn hình chấm chi tiết bài nộp kỹ năng Viết của Học viên và nhấn nút Yêu cầu AI phân tích.",
+          "expected_result": "Hệ thống xử lý và hiển thị Điểm AI đề xuất (trên thang 10), nhận xét tổng quan cùng danh sách các thẻ chú thích lỗi ở trạng thái Chờ duyệt; bài nộp chưa tự chốt điểm chính thức.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "eaaca9eb53089c12cf2b9bdde0d9a737a4c45ee1",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Cuộn tới một thẻ chú thích gợi ý sửa lỗi của AI đang chờ duyệt và nhấn nút Duyệt.",
+          "expected_result": "Trạng thái của thẻ chú thích được cập nhật ngay trên giao diện thành Đã duyệt mà không cần tải lại trang.",
+          "data": "Thao tác trên thẻ chú thích AI: Duyệt (Accept)",
+          "attachments": []
+        },
+        {
+          "hash": "503fe75a010efd9acb1f8678cf0a7baf087075e3",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Nhập điểm số chính thức và nhận xét của Giáo viên vào khung chấm điểm rồi nhấn nút Lưu & Gửi điểm cho học sinh.",
+          "expected_result": "Hệ thống lưu thành công điểm chính thức 6.5/10, cập nhật trạng thái bài nộp sang Đã chấm và bảo toàn trạng thái Đã duyệt của chú thích AI.",
+          "data": "Điểm số: 6.5\nNhận xét: Giáo viên đã xem xét gợi ý AI và thống nhất mức điểm 6.5.",
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC025",
+          "internal_id": 569
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-17T14:18:58+00:00",
+      "updated_at": "2026-11-26T12:18:42+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 5059,
+      "test_case_id": 5059,
+      "position": 3,
+      "title": "[GRD_013_SCORE_0] Tự động chấm bài Đọc đạt 0/10 điểm khi Học viên trả lời sai cả 2 câu hỏi",
+      "description": "Kiểm tra cơ chế tự động chấm bài kỹ năng Đọc gồm 2 câu hỏi bằng điểm nhau (5 điểm/câu): khi Học viên trả lời sai cả 2 câu, hệ thống tính đúng điểm 0/10.",
+      "preconditions": "1. Giáo viên đã giao bài tập kỹ năng Đọc gồm 2 câu hỏi (mỗi câu 5 điểm, đáp án chuẩn là \"apple\").\n2. Học viên thuộc lớp đã đăng nhập vào hệ thống.",
+      "postconditions": "Xóa lượt làm bài thử nghiệm sau khi kiểm tra.",
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 301,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "d4c5578fa1f7467e7805b2767776c03349ef0254",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Học viên mở bài tập kỹ năng Đọc và nhấn nút Bắt đầu làm bài.",
+          "expected_result": "Giao diện làm bài hiển thị nội dung đoạn văn Đọc và câu hỏi số 1.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "295c293ca3eebaed2bfaa4f9e837a8dfdf8c4c1b",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Nhập đáp án sai cho Câu 1, nhấn nút Câu sau và tiếp tục nhập đáp án sai cho Câu 2.",
+          "expected_result": "Hệ thống ghi nhận tạm thời cả hai câu trả lời đã nhập trên màn hình làm bài.",
+          "data": "Câu 1: wrong\nCâu 2: wrong",
+          "attachments": []
+        },
+        {
+          "hash": "caf828574bf3342686b38e816f51411cb96ef85b",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Nhấn nút Nộp bài và xác nhận hoàn tất nộp bài tập Đọc.",
+          "expected_result": "Bài làm được nộp thành công và hệ thống kích hoạt chấm điểm tự động ngay lập tức.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "af3bebc6a58c6c5ba988694e10bbba38a5bc219b",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 4,
+          "action": "Mở trang kết quả bài nộp để kiểm tra điểm số chính thức được lưu.",
+          "expected_result": "Trạng thái chấm hoàn tất, điểm số chính thức hiển thị chính xác là 0/10.",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC027",
+          "internal_id": 576
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-17T14:18:58+00:00",
+      "updated_at": "2026-11-26T12:19:01+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 5062,
+      "test_case_id": 5062,
+      "position": 2,
+      "title": "[GRD_014_EXACT] Tự động chấm bài Nghe đạt 10/10 khi nhập đáp án khớp chính xác từ chuẩn",
+      "description": "Kiểm tra hệ thống chấm tự động bài tập kỹ năng Nghe dạng điền từ ngắn ghi nhận đạt điểm tối đa 10/10 khi Học viên nhập câu trả lời trùng khớp hoàn toàn với đáp án chuẩn.",
+      "preconditions": "1. Giáo viên đã phát hành bài tập kỹ năng Nghe có câu hỏi điền từ với đáp án chuẩn là \"apple\" (thang điểm 10).\n2. Học viên thuộc lớp đã đăng nhập vào hệ thống.",
+      "postconditions": "Xóa lượt nộp bài thử nghiệm sau khi kiểm tra.",
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 302,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "e97fbb9f31be49d8e9cf2ce8bd39b571b949e8fb",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Học viên mở bài tập kỹ năng Nghe và nhấn nút Bắt đầu làm bài.",
+          "expected_result": "Màn hình làm bài hiển thị trình phát âm thanh bài Nghe và ô nhập đáp án.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "505dd5db97abb39dbc806ed277df46e426f240a9",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Nghe đoạn thu âm, nhập chính xác từ khóa đáp án chữ thường vào ô trả lời và nhấn nút Nộp bài.",
+          "expected_result": "Hệ thống xác nhận nộp bài thành công và thực hiện chấm điểm tự động.",
+          "data": "Câu trả lời: apple",
+          "attachments": []
+        },
+        {
+          "hash": "bc3479fa9ebea30811d17119feae743e549058d5",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Mở màn hình xem kết quả của bài nộp vừa hoàn thành.",
+          "expected_result": "Hệ thống chấm đúng đáp án và hiển thị điểm chính thức là 10/10.",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC028",
+          "internal_id": 578
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-17T14:18:59+00:00",
+      "updated_at": "2026-11-26T12:19:06+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 5067,
+      "test_case_id": 5067,
+      "position": 4,
+      "title": "[RES_008_CLASS_COUNT] Báo cáo tổng quan Quản trị viên hiển thị chính xác chỉ số Tổng lớp đang theo dõi",
+      "description": "Kiểm tra thẻ chỉ số 'Tổng lớp đang theo dõi' trên màn hình Báo cáo & Thống kê của Quản trị viên hiển thị đúng số lượng lớp học khớp với trường classCount từ API theo bộ lọc hiện hành.",
+      "preconditions": "1. Quản trị viên đã đăng nhập vào hệ thống.\n2. Hệ thống đã có dữ liệu các lớp học đang hoạt động để thống kê báo cáo.",
+      "postconditions": null,
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 309,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "5e32d3c07e86bed2f1c46155322507e55d98df5e",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Từ menu Quản trị viên, truy cập màn hình Báo cáo & Thống kê (/admin/reports) và chờ dữ liệu tổng quan tải xong.",
+          "expected_result": "Trang Báo cáo & Thống kê hiển thị đầy đủ hàng thẻ chỉ số KPI tổng quan và gửi yêu cầu GET /reports/overview thành công (HTTP 200).",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "6a30838daa283fc74153fc08f276d23df08922d7",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Đọc giá trị hiển thị trên thẻ chỉ số có nhãn 'Tổng lớp đang theo dõi'.",
+          "expected_result": "Thẻ hiển thị một số nguyên không âm rõ ràng, không kèm ký hiệu phần trăm (%) gây nhầm lẫn với tỷ lệ.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "036ae6b62901608abd259c7190be5d2c715cc130",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Đối chiếu con số trên thẻ 'Tổng lớp đang theo dõi' với giá trị trường classCount trong phản hồi API /reports/overview của đúng bộ lọc hiện tại.",
+          "expected_result": "Giá trị hiển thị trên giao diện bằng chính xác giá trị trường classCount do API trả về.",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC035",
+          "internal_id": 601
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-17T14:18:59+00:00",
+      "updated_at": "2026-11-26T12:19:34+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    }
+  ]
+}

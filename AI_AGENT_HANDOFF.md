@@ -1,4 +1,6 @@
 # AI AGENT HANDOFF: KNOWLEDGE BASE & AUDITED STATE
+> **Tiếp quản kiểm thử hiện tại (04/12/2026): đọc [HANDOFF_TESTING_CURRENT.md](HANDOFF_TESTING_CURRENT.md) trước.** Tài liệu đó tổng hợp quyết định mới, kết quả, giới hạn, Qase/GitHub và hàng đợi chạy tiếp. Số lượng và kết luận ngày30/11 phía dưới là lịch sử, cần đối chiếu bản tổng hợp trước khi sử dụng.
+
 > **Target Audience**: AI Agents (Antigravity, Claude Code, GitHub Copilot, Codex, etc.) resuming work on the **EnglishHub** repository.  
 > **Repository**: `D:/ki7/prj1/BTL_PRJ1/EnglishHub`  
 > **Active Git Branch**: `feat/QA-31-complete-suite-and-docs`  

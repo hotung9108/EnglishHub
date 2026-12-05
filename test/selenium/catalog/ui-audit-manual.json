@@ -1,0 +1,482 @@
+[
+  {
+    "id": 8017,
+    "localId": "UI_NAV_001",
+    "title": "[UI_NAV_001] Dashboard account shortcut reaches account management",
+    "suite_id": 321,
+    "description": "Requirement: UC004\nDecisions: SRS-UC004\nSource: test/selenium/common/flows/ui-audit.js\nRunner: node test/selenium/tools/run-ui-audit.mjs UI_NAV_001\nScope: bounded browser assertions. Proposals are not approved defects; preserve failure history.",
+    "preconditions": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+    "steps": [
+      {
+        "action": "Từ Dashboard bấm Tạo lớp học mới, Báo cáo thống kê, Kiểm toán bài thi, Xem tất cả lớp và bốn KPI; trở về Dashboard giữa mỗi lần.",
+        "expected_result": "Mỗi lối tắt tới đúng nhóm route hợp lệ, không NotFound; lưu tám actual URL. Kiểm đường đi này không tự chứng minh nút Tạo lớp đã mở wizard."
+      },
+      {
+        "action": "Đăng nhập Admin, mở Dashboard, bấm Quản lý tài khoản.",
+        "expected_result": "Đích hợp lệ /admin/accounts, có nội dung quản lý tài khoản."
+      },
+      {
+        "action": "Reload trang đích.",
+        "expected_result": "Không hiển thị NotFound/404."
+      }
+    ],
+    "automation": "automated",
+    "priority": "high"
+  },
+  {
+    "id": 8018,
+    "localId": "UI_ACC_001",
+    "title": "[UI_ACC_001] Role filter counts agree with global paginated totals",
+    "suite_id": 321,
+    "description": "Requirement: UC004\nDecisions: SRS-UC004\nSource: test/selenium/common/flows/ui-audit.js\nRunner: node test/selenium/tools/run-ui-audit.mjs UI_ACC_001\nScope: bounded browser assertions. Proposals are not approved defects; preserve failure history.",
+    "preconditions": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+    "steps": [
+      {
+        "action": "Mở tài khoản với dữ liệu vượt 10 bản ghi; ghi các badge vai trò trước khi lọc.",
+        "expected_result": "Mỗi badge biểu diễn tổng cùng phạm vi, không lấy số lượng trang hiện tại làm tổng."
+      },
+      {
+        "action": "Đối chiếu tổng Student/Teacher/Admin với API phân trang theo vai trò.",
+        "expected_result": "Các tổng khớp chính xác; lưu cả request và số liệu UI."
+      }
+    ],
+    "automation": "automated",
+    "priority": "high"
+  },
+  {
+    "id": 8019,
+    "localId": "UI_ACC_002",
+    "title": "[UI_ACC_002] Status filter finds matching records beyond first page",
+    "suite_id": 321,
+    "description": "Requirement: UC004\nDecisions: SRS-UC004\nSource: test/selenium/common/flows/ui-audit.js\nRunner: node test/selenium/tools/run-ui-audit.mjs UI_ACC_002\nScope: bounded browser assertions. Proposals are not approved defects; preserve failure history.",
+    "preconditions": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+    "steps": [
+      {
+        "action": "Chuẩn bị >10 tài khoản riêng; tài khoản LOCKED mục tiêu được chứng minh nằm ngoài trang đầu.",
+        "expected_result": "GET trang đầu và UI chưa chứa tài khoản mục tiêu."
+      },
+      {
+        "action": "Tìm prefix riêng, bấm filter Khóa và quan sát request, hàng, tổng và phân trang.",
+        "expected_result": "Tìm được cả tài khoản LOCKED ngoài trang đầu; tổng chỉ tính bản ghi phù hợp, không phải toàn bộ 21 tài khoản."
+      }
+    ],
+    "automation": "automated",
+    "priority": "high"
+  },
+  {
+    "id": 8020,
+    "localId": "UI_CLASS_001",
+    "title": "[UI_CLASS_001] Create class through UI and verify teacher and student visibility",
+    "suite_id": 321,
+    "description": "Requirement: UC008\nDecisions: SRS-UC008, DEC-CLASS-DATE-ORDER, DEC-CLASS-CODE-POLICY\nSource: test/selenium/common/flows/ui-audit.js\nRunner: node test/selenium/tools/run-ui-audit.mjs UI_CLASS_001\nScope: bounded browser assertions. Proposals are not approved defects; preserve failure history.",
+    "preconditions": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+    "steps": [
+      {
+        "action": "Admin tạo lớp bằng wizard: tên duy nhất, ngày bắt đầu/hết thúc, chọn đúng giáo viên.",
+        "expected_result": "Lưu duy nhất một lớp; teacherId và hai ngày đọc lại khớp dữ liệu nhập."
+      },
+      {
+        "action": "Chọn học viên có sẵn, tìm đúng email, tick checkbox và xác nhận thêm.",
+        "expected_result": "Roster lưu đúng studentId sau khi request hoàn tất."
+      },
+      {
+        "action": "Đăng nhập sạch Teacher rồi Student đã thêm; mở danh sách lớp và reload.",
+        "expected_result": "Hai vai trò đều thấy đúng tên/ID lớp vừa tạo."
+      }
+    ],
+    "automation": "automated",
+    "priority": "high"
+  },
+  {
+    "id": 8021,
+    "localId": "UI_CLASS_002",
+    "title": "[UI_CLASS_002] Class settings expose editable training dates",
+    "suite_id": 321,
+    "description": "Requirement: UC008\nDecisions: SRS-UC008, DEC-CLASS-DATE-ORDER\nSource: test/selenium/common/flows/ui-audit.js\nRunner: node test/selenium/tools/run-ui-audit.mjs UI_CLASS_002\nScope: bounded browser assertions. Proposals are not approved defects; preserve failure history.",
+    "preconditions": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+    "steps": [
+      {
+        "action": "Admin mở lớp sở hữu và tab Cài đặt lớp học.",
+        "expected_result": "Có điều khiển sửa thời gian đào tạo theo UC008."
+      },
+      {
+        "action": "Nếu có điều khiển, thay hai ngày hợp lệ, lưu và reload; thử ngày kết thúc trước bắt đầu.",
+        "expected_result": "Dữ liệu hợp lệ giữ đúng sau reload; dữ liệu sai thứ tự bị từ chối. Thiếu control phải báo FAIL/GAP, không bỏ qua."
+      }
+    ],
+    "automation": "automated",
+    "priority": "high"
+  },
+  {
+    "id": 8022,
+    "localId": "UI_CLASS_003",
+    "title": "[UI_CLASS_003] Class archive and lifecycle are assessed against requirements",
+    "suite_id": 321,
+    "description": "Requirement: UC008\nDecisions: SRS-UC008, DEC-CLASS-LIFECYCLE\nSource: test/selenium/common/flows/ui-audit.js\nRunner: node test/selenium/tools/run-ui-audit.mjs UI_CLASS_003\nScope: bounded browser assertions. Proposals are not approved defects; preserve failure history.",
+    "preconditions": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+    "steps": [
+      {
+        "action": "Quan sát filter lớp và kho lưu trữ; ghi lại các nhãn.",
+        "expected_result": "Phân biệt hoàn thành, hủy, lưu trữ; đề xuất bỏ mục không tự thành yêu cầu."
+      },
+      {
+        "action": "Đóng lớp sở hữu, reload; mở lại rồi reload.",
+        "expected_result": "Trạng thái lưu COMPLETED rồi ACTIVE chính xác; không suy luận lưu trữ là xóa."
+      }
+    ],
+    "automation": "automated",
+    "priority": "high"
+  },
+  {
+    "id": 8023,
+    "localId": "UI_TCHR_001",
+    "title": "[UI_TCHR_001] Teacher creation with explicit password supports login",
+    "suite_id": 321,
+    "description": "Requirement: UC006\nDecisions: SRS-UC006, DEC-PASSWORD-COMPLEXITY\nSource: test/selenium/common/flows/ui-audit.js\nRunner: node test/selenium/tools/run-ui-audit.mjs UI_TCHR_001\nScope: bounded browser assertions. Proposals are not approved defects; preserve failure history.",
+    "preconditions": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+    "steps": [
+      {
+        "action": "Điền AUDIT-GV-CODE vào ô mã giáo viên trước khi tạo; lưu form, request body và GET chi tiết sau tạo.",
+        "expected_result": "Ghi chính xác field có được gửi và đọc lại hay không; không tự đặt chính sách teacherCode khi SRS chưa chốt. Phần đăng nhập vẫn phải đạt bằng đúng tài khoản vừa tạo."
+      },
+      {
+        "action": "Điền tên, email duy nhất và mật khẩu hợp lệ qua wizard tạo giáo viên.",
+        "expected_result": "Tạo đúng một tài khoản TEACHER; email và vai trò đọc lại khớp."
+      },
+      {
+        "action": "Đăng nhập phiên sạch bằng tài khoản mới rồi reload.",
+        "expected_result": "Đúng teacher dashboard và danh tính tài khoản vừa tạo, không chỉ kiểm toast."
+      }
+    ],
+    "automation": "automated",
+    "priority": "high"
+  },
+  {
+    "id": 8024,
+    "localId": "UI_TCHR_002",
+    "title": "[UI_TCHR_002] Blank teacher password: observe actual provisioning and communication",
+    "suite_id": 321,
+    "description": "Requirement: UC006\nDecisions: SRS-UC006\nSource: test/selenium/common/flows/ui-audit.js\nRunner: node test/selenium/tools/run-ui-audit.mjs UI_TCHR_002\nScope: bounded browser assertions. Proposals are not approved defects; preserve failure history.",
+    "preconditions": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+    "steps": [
+      {
+        "action": "Để trống mật khẩu khi tạo giáo viên; ghi hint, xác nhận và response đã che bí mật.",
+        "expected_result": "Phân biệt mật khẩu mặc định với ngẫu nhiên bằng dữ liệu quan sát."
+      },
+      {
+        "action": "Kiểm đăng nhập bằng giá trị được tài liệu/UI công bố.",
+        "expected_result": "Xác minh khả năng đăng nhập; kết luận về chính sách thông báo phải có nguồn đã duyệt, nếu thiếu ghi BLOCKED riêng."
+      }
+    ],
+    "automation": "automated",
+    "priority": "high"
+  },
+  {
+    "id": 8025,
+    "localId": "UI_STDT_001",
+    "title": "[UI_STDT_001] Student code control and UI creation persistence",
+    "suite_id": 321,
+    "description": "Requirement: UC007\nDecisions: SRS-UC007, DEC-STUDENT-CODE-AUTO\nSource: test/selenium/common/flows/ui-audit.js\nRunner: node test/selenium/tools/run-ui-audit.mjs UI_STDT_001\nScope: bounded browser assertions. Proposals are not approved defects; preserve failure history.",
+    "preconditions": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+    "steps": [
+      {
+        "action": "Tạo học viên qua UI; kiểm form, payload và GET /admin/users/{id}.",
+        "expected_result": "studentCode lưu được; mã phải là STD + 6 chữ số theo DEC-STUDENT-CODE-AUTO, không coi DTO list bỏ field là DB thiếu cột."
+      },
+      {
+        "action": "Đăng nhập Student mới và reload.",
+        "expected_result": "Danh tính đúng; giữ bằng chứng dữ liệu mã và sự khác biệt với mã giao diện tự ghép."
+      }
+    ],
+    "automation": "automated",
+    "priority": "high"
+  },
+  {
+    "id": 8026,
+    "localId": "UI_MEMBER_001",
+    "title": "[UI_MEMBER_001] Teacher sees exact member email",
+    "suite_id": 321,
+    "description": "Requirement: UC009\nDecisions: SRS-UC009\nSource: test/selenium/common/flows/ui-audit.js\nRunner: node test/selenium/tools/run-ui-audit.mjs UI_MEMBER_001\nScope: bounded browser assertions. Proposals are not approved defects; preserve failure history.",
+    "preconditions": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+    "steps": [
+      {
+        "action": "Teacher mở lớp sở hữu → Quản lý thành viên → hàng học viên fixture.",
+        "expected_result": "Hàng đúng học viên chứa chính xác email của người đó."
+      },
+      {
+        "action": "Reload và mở lại danh sách.",
+        "expected_result": "Email không bị mất; phân biệt phản ánh Usability với yêu cầu trường cụ thể trong SRS."
+      }
+    ],
+    "automation": "automated",
+    "priority": "high"
+  },
+  {
+    "id": 8027,
+    "localId": "UI_DRAFT_001",
+    "title": "[UI_DRAFT_001] Draft is distinguished from closed in teacher list",
+    "suite_id": 321,
+    "description": "Requirement: UC011\nDecisions: SRS-UC011, DEC-ASSIGN-DRAFT-HIDDEN\nSource: test/selenium/common/flows/ui-audit.js\nRunner: node test/selenium/tools/run-ui-audit.mjs UI_DRAFT_001\nScope: bounded browser assertions. Proposals are not approved defects; preserve failure history.",
+    "preconditions": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+    "steps": [
+      {
+        "action": "Chuẩn bị bài DRAFT; Teacher mở tab Danh sách Bài tập trong lớp.",
+        "expected_result": "Tìm đúng card theo tiêu đề/ID, không lấy chữ Bản nháp của bộ lọc làm kết quả."
+      },
+      {
+        "action": "Đối chiếu badge card với trạng thái API.",
+        "expected_result": "Card DRAFT có nhãn Nháp/Bản nháp/Draft, phân biệt với Đã đóng."
+      }
+    ],
+    "automation": "automated",
+    "priority": "high"
+  },
+  {
+    "id": 8028,
+    "localId": "UI_IDENT_001",
+    "title": "[UI_IDENT_001] Inspect class, teacher and student code controls against approved policy",
+    "suite_id": 321,
+    "description": "Requirement: UC007\nDecisions: DEC-STUDENT-CODE-AUTO, DEC-CLASS-CODE-POLICY, DEC-IDENTITY-EMAIL-USERCODE\nSource: test/selenium/common/flows/ui-audit.js\nRunner: node test/selenium/tools/run-ui-audit.mjs UI_IDENT_001\nScope: bounded browser assertions. Proposals are not approved defects; preserve failure history.",
+    "preconditions": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+    "steps": [
+      {
+        "action": "Mở form tạo lớp, giáo viên, học viên; chưa lưu; ghi điều khiển mã.",
+        "expected_result": "Phân biệt mã nhập tay, mã tự sinh và display ID; mã lớp được PM cho phép."
+      },
+      {
+        "action": "Kiểm mã học viên readonly/disabled; đối chiếu entity/migration và case tạo học viên.",
+        "expected_result": "Đúng quy tắc không nhập/sửa tay; quy ước mã thực tế được kiểm riêng ở UI_STDT_001."
+      }
+    ],
+    "automation": "automated",
+    "priority": "high"
+  },
+  {
+    "id": 8029,
+    "localId": "UI_WINDOW_001",
+    "title": "[UI_WINDOW_001] Assignment opening/submission dates are traced to business rules",
+    "suite_id": 321,
+    "description": "Requirement: UC012\nDecisions: SRS-UC012, SRS-UC022, DEC-ASSIGN-REOPEN\nSource: test/selenium/common/flows/ui-audit.js\nRunner: node test/selenium/tools/run-ui-audit.mjs UI_WINDOW_001\nScope: bounded browser assertions. Proposals are not approved defects; preserve failure history.",
+    "preconditions": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+    "steps": [
+      {
+        "action": "Teacher mở form tạo bài, chọn lớp, ghi hai điều khiển mở/hạn nộp.",
+        "expected_result": "Đối chiếu UC012/UC022 và DEC-ASSIGN-REOPEN; yêu cầu bỏ khoảng thời gian là đề xuất."
+      },
+      {
+        "action": "Dùng checkpoint E2E CLOSED để kiểm hiệu lực cửa sổ nộp.",
+        "expected_result": "Không kết luận trường thừa chỉ từ sở thích; chưa có quyết định xóa thì BLOCKED nghiệm thu đề xuất."
+      }
+    ],
+    "automation": "automated",
+    "priority": "high"
+  },
+  {
+    "id": 8030,
+    "localId": "UI_E2E_READING",
+    "title": "[UI_E2E_READING] UI journey READING: teacher draft/publish → student submit → teacher grade → student result/retake",
+    "suite_id": 321,
+    "description": "Requirement: UC027\nDecisions: DEC-ASSIGN-DRAFT-HIDDEN, DEC-ATTEMPT-CONFIG, DEC-ANSWER-CAMELCASE, DEC-GRADING-FEEDBACK\nSource: test/selenium/common/flows/ui-audit.js\nRunner: node test/selenium/tools/run-ui-audit.mjs UI_E2E_READING\nScope: bounded browser assertions. Proposals are not approved defects; preserve failure history.",
+    "preconditions": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+    "steps": [
+      {
+        "action": "Teacher tạo bài và nội dung kỹ năng qua UI, chọn maxSubmissions=2, lưu DRAFT.",
+        "expected_result": "Bài, module, câu hỏi/audio nguồn được lưu đúng; DRAFT vẫn riêng tư."
+      },
+      {
+        "action": "Student đúng lớp tìm bài rồi thử URL trực tiếp.",
+        "expected_result": "Không thấy bài nháp, API trả 403/404; không hiển thị nội dung."
+      },
+      {
+        "action": "Teacher công bố qua UI; Student đúng lớp mở bài, Student ngoài lớp thử URL.",
+        "expected_result": "Đúng lớp thấy đúng bài và cấu hình; ngoài lớp bị từ chối."
+      },
+      {
+        "action": "Student bắt đầu lượt 1; quan sát response câu hỏi trước chấm rồi làm/nộp qua UI.",
+        "expected_result": "Chưa trả đáp án chuẩn; lưu đúng câu trả lời/tệp và submittedAt của đúng submission."
+      },
+      {
+        "action": "Teacher mở đúng bài nộp; kiểm đáp án, tải tệp hoặc phát audio; chấm tay nếu Writing/Speaking.",
+        "expected_result": "Reading/Listening đáp án banana tự chấm 0; Writing tải đúng bytes, Speaking phát audio thật; điểm chấm tay 7.25/10, feedback chính xác."
+      },
+      {
+        "action": "Student xem kết quả, lời phê và đáp án sau chấm rồi reload.",
+        "expected_result": "Điểm chuẩn hóa 7.3/10 và điểm thô 7.25/10 đối với chấm tay; bài tự chấm 0/10; dữ liệu vẫn đúng."
+      },
+      {
+        "action": "Student khi còn lượt mở lượt 2; kiểm câu trả lời khởi tạo và nộp đáp án apple/bài khác.",
+        "expected_result": "Submission ID mới; không tự sao chép câu trả lời; nội dung/điểm lượt 1 giữ nguyên; ghi việc xem đáp án trước lượt 2 theo UC032/UC022."
+      },
+      {
+        "action": "Sau hai lượt, kiểm UI và gọi thử tạo lượt 3.",
+        "expected_result": "Không có hành động bắt đầu/làm lại hữu hiệu; API từ chối 4xx và không thêm bản ghi. Nút Xem kết quả có thể vẫn bật."
+      },
+      {
+        "action": "Teacher đóng bài qua UI; học viên khác cùng lớp chưa làm thử bắt đầu.",
+        "expected_result": "UI và server chặn do CLOSED, không tạo bản ghi dở."
+      },
+      {
+        "action": "Đối chiếu trạng thái parent submission, module và grading chính thức.",
+        "expected_result": "Grading COMPLETED phải nhất quán với trạng thái đã chấm; parent SUBMITTED còn lại phải FAIL, không che bởi các bước trước đạt."
+      }
+    ],
+    "automation": "automated",
+    "priority": "high"
+  },
+  {
+    "id": 8031,
+    "localId": "UI_E2E_LISTENING",
+    "title": "[UI_E2E_LISTENING] UI journey LISTENING: teacher draft/publish → student submit → teacher grade → student result/retake",
+    "suite_id": 321,
+    "description": "Requirement: UC028\nDecisions: DEC-ASSIGN-DRAFT-HIDDEN, DEC-ATTEMPT-CONFIG, DEC-ANSWER-CAMELCASE, DEC-GRADING-FEEDBACK\nSource: test/selenium/common/flows/ui-audit.js\nRunner: node test/selenium/tools/run-ui-audit.mjs UI_E2E_LISTENING\nScope: bounded browser assertions. Proposals are not approved defects; preserve failure history.",
+    "preconditions": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+    "steps": [
+      {
+        "action": "Teacher tạo bài và nội dung kỹ năng qua UI, chọn maxSubmissions=2, lưu DRAFT.",
+        "expected_result": "Bài, module, câu hỏi/audio nguồn được lưu đúng; DRAFT vẫn riêng tư."
+      },
+      {
+        "action": "Student đúng lớp tìm bài rồi thử URL trực tiếp.",
+        "expected_result": "Không thấy bài nháp, API trả 403/404; không hiển thị nội dung."
+      },
+      {
+        "action": "Teacher công bố qua UI; Student đúng lớp mở bài, Student ngoài lớp thử URL.",
+        "expected_result": "Đúng lớp thấy đúng bài và cấu hình; ngoài lớp bị từ chối."
+      },
+      {
+        "action": "Student bắt đầu lượt 1; quan sát response câu hỏi trước chấm rồi làm/nộp qua UI.",
+        "expected_result": "Chưa trả đáp án chuẩn; lưu đúng câu trả lời/tệp và submittedAt của đúng submission."
+      },
+      {
+        "action": "Teacher mở đúng bài nộp; kiểm đáp án, tải tệp hoặc phát audio; chấm tay nếu Writing/Speaking.",
+        "expected_result": "Reading/Listening đáp án banana tự chấm 0; Writing tải đúng bytes, Speaking phát audio thật; điểm chấm tay 7.25/10, feedback chính xác."
+      },
+      {
+        "action": "Student xem kết quả, lời phê và đáp án sau chấm rồi reload.",
+        "expected_result": "Điểm chuẩn hóa 7.3/10 và điểm thô 7.25/10 đối với chấm tay; bài tự chấm 0/10; dữ liệu vẫn đúng."
+      },
+      {
+        "action": "Student khi còn lượt mở lượt 2; kiểm câu trả lời khởi tạo và nộp đáp án apple/bài khác.",
+        "expected_result": "Submission ID mới; không tự sao chép câu trả lời; nội dung/điểm lượt 1 giữ nguyên; ghi việc xem đáp án trước lượt 2 theo UC032/UC022."
+      },
+      {
+        "action": "Sau hai lượt, kiểm UI và gọi thử tạo lượt 3.",
+        "expected_result": "Không có hành động bắt đầu/làm lại hữu hiệu; API từ chối 4xx và không thêm bản ghi. Nút Xem kết quả có thể vẫn bật."
+      },
+      {
+        "action": "Teacher đóng bài qua UI; học viên khác cùng lớp chưa làm thử bắt đầu.",
+        "expected_result": "UI và server chặn do CLOSED, không tạo bản ghi dở."
+      },
+      {
+        "action": "Đối chiếu trạng thái parent submission, module và grading chính thức.",
+        "expected_result": "Grading COMPLETED phải nhất quán với trạng thái đã chấm; parent SUBMITTED còn lại phải FAIL, không che bởi các bước trước đạt."
+      }
+    ],
+    "automation": "automated",
+    "priority": "high"
+  },
+  {
+    "id": 8032,
+    "localId": "UI_E2E_WRITING",
+    "title": "[UI_E2E_WRITING] UI journey WRITING: teacher draft/publish → student submit → teacher grade → student result/retake",
+    "suite_id": 321,
+    "description": "Requirement: UC024\nDecisions: DEC-ASSIGN-DRAFT-HIDDEN, DEC-ATTEMPT-CONFIG, DEC-ANSWER-CAMELCASE, DEC-GRADING-FEEDBACK\nSource: test/selenium/common/flows/ui-audit.js\nRunner: node test/selenium/tools/run-ui-audit.mjs UI_E2E_WRITING\nScope: bounded browser assertions. Proposals are not approved defects; preserve failure history.",
+    "preconditions": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+    "steps": [
+      {
+        "action": "Teacher tạo bài và nội dung kỹ năng qua UI, chọn maxSubmissions=2, lưu DRAFT.",
+        "expected_result": "Bài, module, câu hỏi/audio nguồn được lưu đúng; DRAFT vẫn riêng tư."
+      },
+      {
+        "action": "Student đúng lớp tìm bài rồi thử URL trực tiếp.",
+        "expected_result": "Không thấy bài nháp, API trả 403/404; không hiển thị nội dung."
+      },
+      {
+        "action": "Teacher công bố qua UI; Student đúng lớp mở bài, Student ngoài lớp thử URL.",
+        "expected_result": "Đúng lớp thấy đúng bài và cấu hình; ngoài lớp bị từ chối."
+      },
+      {
+        "action": "Student bắt đầu lượt 1; quan sát response câu hỏi trước chấm rồi làm/nộp qua UI.",
+        "expected_result": "Chưa trả đáp án chuẩn; lưu đúng câu trả lời/tệp và submittedAt của đúng submission."
+      },
+      {
+        "action": "Teacher mở đúng bài nộp; kiểm đáp án, tải tệp hoặc phát audio; chấm tay nếu Writing/Speaking.",
+        "expected_result": "Reading/Listening đáp án banana tự chấm 0; Writing tải đúng bytes, Speaking phát audio thật; điểm chấm tay 7.25/10, feedback chính xác."
+      },
+      {
+        "action": "Student xem kết quả, lời phê và đáp án sau chấm rồi reload.",
+        "expected_result": "Điểm chuẩn hóa 7.3/10 và điểm thô 7.25/10 đối với chấm tay; bài tự chấm 0/10; dữ liệu vẫn đúng."
+      },
+      {
+        "action": "Student khi còn lượt mở lượt 2; kiểm câu trả lời khởi tạo và nộp đáp án apple/bài khác.",
+        "expected_result": "Submission ID mới; không tự sao chép câu trả lời; nội dung/điểm lượt 1 giữ nguyên; ghi việc xem đáp án trước lượt 2 theo UC032/UC022."
+      },
+      {
+        "action": "Sau hai lượt, kiểm UI và gọi thử tạo lượt 3.",
+        "expected_result": "Không có hành động bắt đầu/làm lại hữu hiệu; API từ chối 4xx và không thêm bản ghi. Nút Xem kết quả có thể vẫn bật."
+      },
+      {
+        "action": "Teacher đóng bài qua UI; học viên khác cùng lớp chưa làm thử bắt đầu.",
+        "expected_result": "UI và server chặn do CLOSED, không tạo bản ghi dở."
+      },
+      {
+        "action": "Đối chiếu trạng thái parent submission, module và grading chính thức.",
+        "expected_result": "Grading COMPLETED phải nhất quán với trạng thái đã chấm; parent SUBMITTED còn lại phải FAIL, không che bởi các bước trước đạt."
+      }
+    ],
+    "automation": "automated",
+    "priority": "high"
+  },
+  {
+    "id": 8033,
+    "localId": "UI_E2E_SPEAKING",
+    "title": "[UI_E2E_SPEAKING] UI journey SPEAKING: teacher draft/publish → student submit → teacher grade → student result/retake",
+    "suite_id": 321,
+    "description": "Requirement: UC024\nDecisions: DEC-ASSIGN-DRAFT-HIDDEN, DEC-ATTEMPT-CONFIG, DEC-ANSWER-CAMELCASE, DEC-GRADING-FEEDBACK\nSource: test/selenium/common/flows/ui-audit.js\nRunner: node test/selenium/tools/run-ui-audit.mjs UI_E2E_SPEAKING\nScope: bounded browser assertions. Proposals are not approved defects; preserve failure history.",
+    "preconditions": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+    "steps": [
+      {
+        "action": "Teacher tạo bài và nội dung kỹ năng qua UI, chọn maxSubmissions=2, lưu DRAFT.",
+        "expected_result": "Bài, module, câu hỏi/audio nguồn được lưu đúng; DRAFT vẫn riêng tư."
+      },
+      {
+        "action": "Student đúng lớp tìm bài rồi thử URL trực tiếp.",
+        "expected_result": "Không thấy bài nháp, API trả 403/404; không hiển thị nội dung."
+      },
+      {
+        "action": "Teacher công bố qua UI; Student đúng lớp mở bài, Student ngoài lớp thử URL.",
+        "expected_result": "Đúng lớp thấy đúng bài và cấu hình; ngoài lớp bị từ chối."
+      },
+      {
+        "action": "Student bắt đầu lượt 1; quan sát response câu hỏi trước chấm rồi làm/nộp qua UI.",
+        "expected_result": "Chưa trả đáp án chuẩn; lưu đúng câu trả lời/tệp và submittedAt của đúng submission."
+      },
+      {
+        "action": "Teacher mở đúng bài nộp; kiểm đáp án, tải tệp hoặc phát audio; chấm tay nếu Writing/Speaking.",
+        "expected_result": "Reading/Listening đáp án banana tự chấm 0; Writing tải đúng bytes, Speaking phát audio thật; điểm chấm tay 7.25/10, feedback chính xác."
+      },
+      {
+        "action": "Student xem kết quả, lời phê và đáp án sau chấm rồi reload.",
+        "expected_result": "Điểm chuẩn hóa 7.3/10 và điểm thô 7.25/10 đối với chấm tay; bài tự chấm 0/10; dữ liệu vẫn đúng."
+      },
+      {
+        "action": "Student khi còn lượt mở lượt 2; kiểm câu trả lời khởi tạo và nộp đáp án apple/bài khác.",
+        "expected_result": "Submission ID mới; không tự sao chép câu trả lời; nội dung/điểm lượt 1 giữ nguyên; ghi việc xem đáp án trước lượt 2 theo UC032/UC022."
+      },
+      {
+        "action": "Sau hai lượt, kiểm UI và gọi thử tạo lượt 3.",
+        "expected_result": "Không có hành động bắt đầu/làm lại hữu hiệu; API từ chối 4xx và không thêm bản ghi. Nút Xem kết quả có thể vẫn bật."
+      },
+      {
+        "action": "Teacher đóng bài qua UI; học viên khác cùng lớp chưa làm thử bắt đầu.",
+        "expected_result": "UI và server chặn do CLOSED, không tạo bản ghi dở."
+      },
+      {
+        "action": "Đối chiếu trạng thái parent submission, module và grading chính thức.",
+        "expected_result": "Grading COMPLETED phải nhất quán với trạng thái đã chấm; parent SUBMITTED còn lại phải FAIL, không che bởi các bước trước đạt."
+      }
+    ],
+    "automation": "automated",
+    "priority": "high"
+  }
+]

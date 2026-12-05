@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { scenario } from '../../../common/ui/ui.js';
-import { start } from '../../../common/flows/support/student/attempts.js';
+import { start,attempts } from '../../../common/flows/support/student/attempts.js';
 
 export const cases = {
   UC017_EXT_SPEAKING_PROMPT_AND_CONTROLS_VISIBLE: scenario('student', async (ctx, ui, { item }) => {
@@ -14,14 +14,14 @@ export const cases = {
 
   UC017_EXT_SPEAKING_RELOAD_KEEPS_IN_PROGRESS: scenario('student', async (ctx, ui, { item }) => {
     await ctx.step('Tải lại trang khi đang làm bài Speaking vẫn giữ nguyên phiên IN_PROGRESS', async () => {
-      await start(ctx, ui, item);
+      const active=await start(ctx, ui, item);
       await ctx.driver.navigate().refresh();
       await ui.ready();
       await ui.visible('.speaking-btn-record');
-      const list = await ctx.pool.get('student', `/assignments/${item.id}/submissions`);
-      const rows = list.data || list;
-      assert.ok(rows.some(s => s.status === 'IN_PROGRESS'), 'Speaking reload must retain active IN_PROGRESS attempt');
-      await ctx.evidence('speaking-reload-in-progress', { rowsCount: rows.length });
+      const rows = await attempts(ctx,item);
+      assert.equal(rows.length,1,'Reload must not create an additional attempt');
+      assert.ok(rows.some(s => s.id===active.id&&s.status === 'IN_PROGRESS'&&!s.submittedAt), 'Speaking reload must retain this exact unfinished attempt');
+      await ctx.evidence('speaking-reload-in-progress', { before:active,after:rows });
     });
   }, async ctx => ({ item: await ctx.pool.assignment('SPEAKING') }))
 };

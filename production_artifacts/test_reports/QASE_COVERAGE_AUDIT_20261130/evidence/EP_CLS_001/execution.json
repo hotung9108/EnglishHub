@@ -1,0 +1,76 @@
+{
+  "id": "EP_CLS_001",
+  "addedInCampaign": "DEEP_TESTING_6_TECHNIQUES_2026-11-30",
+  "group": "Quản lý lớp học",
+  "requirement": "UC008",
+  "title": "Phân lớp tương đương EP: Tạo lớp với sĩ số âm (-5) hoặc bằng 0 bị từ chối inline",
+  "precondition": "Admin mở form /admin/classes/add",
+  "steps": "1. Nhập thông tin bước 1 và 2.\n2. Tại bước 3, nhập sĩ số 0 hoặc -5.\n3. Kiểm tra thông báo lỗi inline và trạng thái nút submit.",
+  "testData": "Sĩ số: 0, -5",
+  "expected": "Hiển thị lỗi: Sĩ số tối thiểu phải từ 1 học viên; nút tạo lớp bị vô hiệu hóa.",
+  "priority": "Cao",
+  "qaseSyncStatus": "SYNCHRONIZED",
+  "qaseCaseId": 8005,
+  "requirementDecisionIds": [
+    "SRS-UC008"
+  ],
+  "assertionReview": "Strict assertions revised by QASE_COVERAGE_AUDIT_20261130; execution status is separate",
+  "startedAt": "2026-11-30T13:03:14.154Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-30T13:03:14.154Z",
+      "status": "PASSED",
+      "durationMs": 394
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-30T13:03:14.550Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-30T13:03:14.551Z",
+      "status": "PASSED",
+      "durationMs": 2130
+    },
+    {
+      "phase": "Execution",
+      "description": "Phân lớp tương đương EP: Tạo lớp với sĩ số âm (-5) hoặc bằng 0 bị từ chối inline",
+      "at": "2026-11-30T13:03:16.780Z",
+      "status": "FAILED",
+      "error": "AssertionError: Must display inline error for zero capacity",
+      "stack": "AssertionError [ERR_ASSERTION]: Must display inline error for zero capacity\n    at file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/03-classes-members/uc008/deep.cases.js:18:14\n    at async Object.step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:76:25)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/03-classes-members/uc008/deep.cases.js:8:5\n    at async Object.run (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/ui/ui.js:117:7)\n    at async executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:103:5)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/cli.js:70:22",
+      "durationMs": 3964
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-30T13:03:20.889Z",
+      "status": "PASSED",
+      "durationMs": 35
+    }
+  ],
+  "screenshots": [
+    "EP_CLS_001/001-step.png",
+    "EP_CLS_001/002-failure.png",
+    "EP_CLS_001/003-final.png"
+  ],
+  "evidence": [
+    "EP_CLS_001/ep-cls-001-zero-rejected.json",
+    "EP_CLS_001/browser-network-and-loading.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "FAILED",
+  "reason": "AssertionError: Must display inline error for zero capacity",
+  "failureType": "ASSERTION_MISMATCH",
+  "durationMs": 6771,
+  "finishedAt": "2026-11-30T13:03:20.925Z"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "UI_MEMBER_001",
+  "title": "Teacher sees exact member email",
+  "requirement": "UC009",
+  "requirementDecisionIds": [
+    "SRS-UC009"
+  ],
+  "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+  "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+  "steps": "Teacher opens owned class → member list → locate dedicated student → compare email with source → reload.",
+  "expected": "Dedicated student row displays exact email, not blank or another account.",
+  "startedAt": "2026-11-30T13:46:58.141Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-30T13:46:58.142Z",
+      "status": "PASSED",
+      "durationMs": 417
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-30T13:46:58.560Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated teacher fixture",
+      "at": "2026-11-30T13:46:58.561Z",
+      "status": "PASSED",
+      "durationMs": 2152
+    },
+    {
+      "phase": "Execution",
+      "description": "Inspect member row and compare exact email",
+      "at": "2026-11-30T13:47:00.816Z",
+      "status": "FAILED",
+      "error": "AssertionError: Exact member email must be visible",
+      "stack": "AssertionError [ERR_ASSERTION]: Exact member email must be visible\n    at file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/ui-audit.js:94:406\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async Object.step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:76:25)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/ui-audit.js:94:113\n    at async Object.run (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/ui/ui.js:117:7)\n    at async executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:103:5)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/tools/run-ui-audit.mjs:33:16",
+      "durationMs": 2486
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-30T13:47:03.438Z",
+      "status": "PASSED",
+      "durationMs": 75
+    }
+  ],
+  "screenshots": [
+    "UI_MEMBER_001/001-step.png",
+    "UI_MEMBER_001/002-failure.png",
+    "UI_MEMBER_001/003-final.png"
+  ],
+  "evidence": [
+    "UI_MEMBER_001/teacher-member-list.json",
+    "UI_MEMBER_001/browser-network-and-loading.json"
+  ],
+  "actualData": {
+    "role": "teacher",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "FAILED",
+  "reason": "AssertionError: Exact member email must be visible",
+  "failureType": "ASSERTION_MISMATCH",
+  "durationMs": 5373,
+  "finishedAt": "2026-11-30T13:47:03.514Z"
+}

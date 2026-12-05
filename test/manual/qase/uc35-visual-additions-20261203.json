@@ -1,0 +1,433 @@
+{
+  "date": "2026-12-03",
+  "project": "EAM",
+  "scope": "Supplemental UC008/UC019 visual cases; each case has independent design/code/execution/acceptance state",
+  "sourceHashes": {
+    "test/selenium/cases/03-classes-members/uc008/visual-review.cases.js": "1548949838065d0eb969c20fbf539fd3b30855292b8721650d76782f7dfc6719",
+    "test/selenium/cases/05-attempts-submissions/uc019/visual-review.cases.js": "e11b9c6ab9bff11159aa43b46462211e25fbe1da49657f319dd267ee81a78f15"
+  },
+  "cases": [
+    {
+      "id": "VIS_UC008_TEACHER_CREATE_DENIED",
+      "title": "UC008 — Giáo viên không được tạo lớp của Quản lý",
+      "requirement": "UC008",
+      "priority": "Cao",
+      "technique": "Bảng quyết định",
+      "requirementDecisionIds": [
+        "SRS-UC008",
+        "SRS-UC005"
+      ],
+      "precondition": "Tài khoản kiểm thử ACTIVE; lớp đối chứng do Admin tạo, xác minh GET 200; phiên trình duyệt đúng vai trò.",
+      "testData": "Vai trò: Giáo viên (teacher); thao tác: tạo (create); dữ liệu hợp lệ theo lớp đối chứng; chỉ dùng dữ liệu thuộc lượt chạy.",
+      "steps": "1. Đăng nhập giao diện và kiểm đúng danh tính bằng token trình duyệt. 2. Mở URL quản trị lớp trực tiếp. 3. Chụp trang bị từ chối hoặc điều hướng. 4. Kiểm tra chéo thao tác thay đổi bằng đúng vai trò. 5. Đọc lại lớp đối chứng bằng Admin.",
+      "expected": "Phiên đúng người và vai trò. Không truy cập được màn quản trị lớp. Server trả 403 cho yêu cầu thay đổi hợp lệ của vai trò không được phép; lớp không đổi. Mỗi quy tắc vai trò × thao tác có kết quả riêng.",
+      "sourceReferences": {
+        "srs": "test/requirements/sources/final-srs-2026-11-21/text.txt",
+        "uc": "UC008 tác nhân Quản lý; UC005 phân quyền",
+        "gap": "UC008-PERMISSION"
+      },
+      "qaseId": 8049,
+      "designed": true,
+      "hasCode": true,
+      "executed": true,
+      "accepted": "PROCEDURE_SCOPE_PASSED; WHOLE_UC_AND_RELEASE_NOT_VERIFIED",
+      "procedurePassedProfiles": [
+        "pc",
+        "tablet",
+        "mobile"
+      ],
+      "executionEvidence": [
+        {
+          "device": "pc",
+          "qaseRunId": 44,
+          "qaseUrl": "https://app.qase.io/run/EAM/dashboard/44",
+          "verification": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/pc-visual-additions-canonical-publication/verification.json",
+          "readback": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/pc-visual-additions-canonical-publication/readback.json"
+        },
+        {
+          "device": "tablet",
+          "qaseRunId": 45,
+          "qaseUrl": "https://app.qase.io/run/EAM/dashboard/45",
+          "verification": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/tablet-2026-12-03T13-31-11-840Z/qase-publication/verification.json",
+          "readback": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/tablet-2026-12-03T13-31-11-840Z/qase-publication/readback.json"
+        },
+        {
+          "device": "mobile",
+          "qaseRunId": 46,
+          "qaseUrl": "https://app.qase.io/run/EAM/dashboard/46",
+          "verification": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/mobile-2026-12-03T13-33-24-825Z/qase-publication/verification.json",
+          "readback": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/mobile-2026-12-03T13-33-24-825Z/qase-publication/readback.json"
+        }
+      ]
+    },
+    {
+      "id": "VIS_UC008_TEACHER_EDIT_DENIED",
+      "title": "UC008 — Giáo viên không được chỉnh sửa lớp của Quản lý",
+      "requirement": "UC008",
+      "priority": "Cao",
+      "technique": "Bảng quyết định",
+      "requirementDecisionIds": [
+        "SRS-UC008",
+        "SRS-UC005"
+      ],
+      "precondition": "Tài khoản kiểm thử ACTIVE; lớp đối chứng do Admin tạo, xác minh GET 200; phiên trình duyệt đúng vai trò.",
+      "testData": "Vai trò: Giáo viên (teacher); thao tác: chỉnh sửa (edit); dữ liệu hợp lệ theo lớp đối chứng; chỉ dùng dữ liệu thuộc lượt chạy.",
+      "steps": "1. Đăng nhập giao diện và kiểm đúng danh tính bằng token trình duyệt. 2. Mở URL quản trị lớp trực tiếp. 3. Chụp trang bị từ chối hoặc điều hướng. 4. Kiểm tra chéo thao tác thay đổi bằng đúng vai trò. 5. Đọc lại lớp đối chứng bằng Admin.",
+      "expected": "Phiên đúng người và vai trò. Không truy cập được màn quản trị lớp. Server trả 403 cho yêu cầu thay đổi hợp lệ của vai trò không được phép; lớp không đổi. Mỗi quy tắc vai trò × thao tác có kết quả riêng.",
+      "sourceReferences": {
+        "srs": "test/requirements/sources/final-srs-2026-11-21/text.txt",
+        "uc": "UC008 tác nhân Quản lý; UC005 phân quyền",
+        "gap": "UC008-PERMISSION"
+      },
+      "qaseId": 8050,
+      "designed": true,
+      "hasCode": true,
+      "executed": true,
+      "accepted": "PROCEDURE_SCOPE_PASSED; WHOLE_UC_AND_RELEASE_NOT_VERIFIED",
+      "procedurePassedProfiles": [
+        "pc",
+        "tablet",
+        "mobile"
+      ],
+      "executionEvidence": [
+        {
+          "device": "pc",
+          "qaseRunId": 44,
+          "qaseUrl": "https://app.qase.io/run/EAM/dashboard/44",
+          "verification": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/pc-visual-additions-canonical-publication/verification.json",
+          "readback": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/pc-visual-additions-canonical-publication/readback.json"
+        },
+        {
+          "device": "tablet",
+          "qaseRunId": 45,
+          "qaseUrl": "https://app.qase.io/run/EAM/dashboard/45",
+          "verification": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/tablet-2026-12-03T13-31-11-840Z/qase-publication/verification.json",
+          "readback": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/tablet-2026-12-03T13-31-11-840Z/qase-publication/readback.json"
+        },
+        {
+          "device": "mobile",
+          "qaseRunId": 46,
+          "qaseUrl": "https://app.qase.io/run/EAM/dashboard/46",
+          "verification": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/mobile-2026-12-03T13-33-24-825Z/qase-publication/verification.json",
+          "readback": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/mobile-2026-12-03T13-33-24-825Z/qase-publication/readback.json"
+        }
+      ]
+    },
+    {
+      "id": "VIS_UC008_TEACHER_CLOSE_DENIED",
+      "title": "UC008 — Giáo viên không được đóng lớp của Quản lý",
+      "requirement": "UC008",
+      "priority": "Cao",
+      "technique": "Bảng quyết định",
+      "requirementDecisionIds": [
+        "SRS-UC008",
+        "SRS-UC005"
+      ],
+      "precondition": "Tài khoản kiểm thử ACTIVE; lớp đối chứng do Admin tạo, xác minh GET 200; phiên trình duyệt đúng vai trò.",
+      "testData": "Vai trò: Giáo viên (teacher); thao tác: đóng (close); dữ liệu hợp lệ theo lớp đối chứng; chỉ dùng dữ liệu thuộc lượt chạy.",
+      "steps": "1. Đăng nhập giao diện và kiểm đúng danh tính bằng token trình duyệt. 2. Mở URL quản trị lớp trực tiếp. 3. Chụp trang bị từ chối hoặc điều hướng. 4. Kiểm tra chéo thao tác thay đổi bằng đúng vai trò. 5. Đọc lại lớp đối chứng bằng Admin.",
+      "expected": "Phiên đúng người và vai trò. Không truy cập được màn quản trị lớp. Server trả 403 cho yêu cầu thay đổi hợp lệ của vai trò không được phép; lớp không đổi. Mỗi quy tắc vai trò × thao tác có kết quả riêng.",
+      "sourceReferences": {
+        "srs": "test/requirements/sources/final-srs-2026-11-21/text.txt",
+        "uc": "UC008 tác nhân Quản lý; UC005 phân quyền",
+        "gap": "UC008-PERMISSION"
+      },
+      "qaseId": 8051,
+      "designed": true,
+      "hasCode": true,
+      "executed": true,
+      "accepted": "PROCEDURE_SCOPE_PASSED; WHOLE_UC_AND_RELEASE_NOT_VERIFIED",
+      "procedurePassedProfiles": [
+        "pc",
+        "tablet",
+        "mobile"
+      ],
+      "executionEvidence": [
+        {
+          "device": "pc",
+          "qaseRunId": 44,
+          "qaseUrl": "https://app.qase.io/run/EAM/dashboard/44",
+          "verification": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/pc-visual-additions-canonical-publication/verification.json",
+          "readback": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/pc-visual-additions-canonical-publication/readback.json"
+        },
+        {
+          "device": "tablet",
+          "qaseRunId": 45,
+          "qaseUrl": "https://app.qase.io/run/EAM/dashboard/45",
+          "verification": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/tablet-2026-12-03T13-31-11-840Z/qase-publication/verification.json",
+          "readback": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/tablet-2026-12-03T13-31-11-840Z/qase-publication/readback.json"
+        },
+        {
+          "device": "mobile",
+          "qaseRunId": 46,
+          "qaseUrl": "https://app.qase.io/run/EAM/dashboard/46",
+          "verification": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/mobile-2026-12-03T13-33-24-825Z/qase-publication/verification.json",
+          "readback": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/mobile-2026-12-03T13-33-24-825Z/qase-publication/readback.json"
+        }
+      ]
+    },
+    {
+      "id": "VIS_UC008_STUDENT_CREATE_DENIED",
+      "title": "UC008 — Học viên không được tạo lớp của Quản lý",
+      "requirement": "UC008",
+      "priority": "Cao",
+      "technique": "Bảng quyết định",
+      "requirementDecisionIds": [
+        "SRS-UC008",
+        "SRS-UC005"
+      ],
+      "precondition": "Tài khoản kiểm thử ACTIVE; lớp đối chứng do Admin tạo, xác minh GET 200; phiên trình duyệt đúng vai trò.",
+      "testData": "Vai trò: Học viên (student); thao tác: tạo (create); dữ liệu hợp lệ theo lớp đối chứng; chỉ dùng dữ liệu thuộc lượt chạy.",
+      "steps": "1. Đăng nhập giao diện và kiểm đúng danh tính bằng token trình duyệt. 2. Mở URL quản trị lớp trực tiếp. 3. Chụp trang bị từ chối hoặc điều hướng. 4. Kiểm tra chéo thao tác thay đổi bằng đúng vai trò. 5. Đọc lại lớp đối chứng bằng Admin.",
+      "expected": "Phiên đúng người và vai trò. Không truy cập được màn quản trị lớp. Server trả 403 cho yêu cầu thay đổi hợp lệ của vai trò không được phép; lớp không đổi. Mỗi quy tắc vai trò × thao tác có kết quả riêng.",
+      "sourceReferences": {
+        "srs": "test/requirements/sources/final-srs-2026-11-21/text.txt",
+        "uc": "UC008 tác nhân Quản lý; UC005 phân quyền",
+        "gap": "UC008-PERMISSION"
+      },
+      "qaseId": 8052,
+      "designed": true,
+      "hasCode": true,
+      "executed": true,
+      "accepted": "PROCEDURE_SCOPE_PASSED; WHOLE_UC_AND_RELEASE_NOT_VERIFIED",
+      "procedurePassedProfiles": [
+        "pc",
+        "tablet",
+        "mobile"
+      ],
+      "executionEvidence": [
+        {
+          "device": "pc",
+          "qaseRunId": 44,
+          "qaseUrl": "https://app.qase.io/run/EAM/dashboard/44",
+          "verification": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/pc-visual-additions-canonical-publication/verification.json",
+          "readback": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/pc-visual-additions-canonical-publication/readback.json"
+        },
+        {
+          "device": "tablet",
+          "qaseRunId": 45,
+          "qaseUrl": "https://app.qase.io/run/EAM/dashboard/45",
+          "verification": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/tablet-2026-12-03T13-31-11-840Z/qase-publication/verification.json",
+          "readback": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/tablet-2026-12-03T13-31-11-840Z/qase-publication/readback.json"
+        },
+        {
+          "device": "mobile",
+          "qaseRunId": 46,
+          "qaseUrl": "https://app.qase.io/run/EAM/dashboard/46",
+          "verification": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/mobile-2026-12-03T13-33-24-825Z/qase-publication/verification.json",
+          "readback": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/mobile-2026-12-03T13-33-24-825Z/qase-publication/readback.json"
+        }
+      ]
+    },
+    {
+      "id": "VIS_UC008_STUDENT_EDIT_DENIED",
+      "title": "UC008 — Học viên không được chỉnh sửa lớp của Quản lý",
+      "requirement": "UC008",
+      "priority": "Cao",
+      "technique": "Bảng quyết định",
+      "requirementDecisionIds": [
+        "SRS-UC008",
+        "SRS-UC005"
+      ],
+      "precondition": "Tài khoản kiểm thử ACTIVE; lớp đối chứng do Admin tạo, xác minh GET 200; phiên trình duyệt đúng vai trò.",
+      "testData": "Vai trò: Học viên (student); thao tác: chỉnh sửa (edit); dữ liệu hợp lệ theo lớp đối chứng; chỉ dùng dữ liệu thuộc lượt chạy.",
+      "steps": "1. Đăng nhập giao diện và kiểm đúng danh tính bằng token trình duyệt. 2. Mở URL quản trị lớp trực tiếp. 3. Chụp trang bị từ chối hoặc điều hướng. 4. Kiểm tra chéo thao tác thay đổi bằng đúng vai trò. 5. Đọc lại lớp đối chứng bằng Admin.",
+      "expected": "Phiên đúng người và vai trò. Không truy cập được màn quản trị lớp. Server trả 403 cho yêu cầu thay đổi hợp lệ của vai trò không được phép; lớp không đổi. Mỗi quy tắc vai trò × thao tác có kết quả riêng.",
+      "sourceReferences": {
+        "srs": "test/requirements/sources/final-srs-2026-11-21/text.txt",
+        "uc": "UC008 tác nhân Quản lý; UC005 phân quyền",
+        "gap": "UC008-PERMISSION"
+      },
+      "qaseId": 8053,
+      "designed": true,
+      "hasCode": true,
+      "executed": true,
+      "accepted": "PROCEDURE_SCOPE_PASSED; WHOLE_UC_AND_RELEASE_NOT_VERIFIED",
+      "procedurePassedProfiles": [
+        "pc",
+        "tablet",
+        "mobile"
+      ],
+      "executionEvidence": [
+        {
+          "device": "pc",
+          "qaseRunId": 44,
+          "qaseUrl": "https://app.qase.io/run/EAM/dashboard/44",
+          "verification": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/pc-visual-additions-canonical-publication/verification.json",
+          "readback": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/pc-visual-additions-canonical-publication/readback.json"
+        },
+        {
+          "device": "tablet",
+          "qaseRunId": 45,
+          "qaseUrl": "https://app.qase.io/run/EAM/dashboard/45",
+          "verification": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/tablet-2026-12-03T13-31-11-840Z/qase-publication/verification.json",
+          "readback": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/tablet-2026-12-03T13-31-11-840Z/qase-publication/readback.json"
+        },
+        {
+          "device": "mobile",
+          "qaseRunId": 46,
+          "qaseUrl": "https://app.qase.io/run/EAM/dashboard/46",
+          "verification": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/mobile-2026-12-03T13-33-24-825Z/qase-publication/verification.json",
+          "readback": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/mobile-2026-12-03T13-33-24-825Z/qase-publication/readback.json"
+        }
+      ]
+    },
+    {
+      "id": "VIS_UC008_STUDENT_CLOSE_DENIED",
+      "title": "UC008 — Học viên không được đóng lớp của Quản lý",
+      "requirement": "UC008",
+      "priority": "Cao",
+      "technique": "Bảng quyết định",
+      "requirementDecisionIds": [
+        "SRS-UC008",
+        "SRS-UC005"
+      ],
+      "precondition": "Tài khoản kiểm thử ACTIVE; lớp đối chứng do Admin tạo, xác minh GET 200; phiên trình duyệt đúng vai trò.",
+      "testData": "Vai trò: Học viên (student); thao tác: đóng (close); dữ liệu hợp lệ theo lớp đối chứng; chỉ dùng dữ liệu thuộc lượt chạy.",
+      "steps": "1. Đăng nhập giao diện và kiểm đúng danh tính bằng token trình duyệt. 2. Mở URL quản trị lớp trực tiếp. 3. Chụp trang bị từ chối hoặc điều hướng. 4. Kiểm tra chéo thao tác thay đổi bằng đúng vai trò. 5. Đọc lại lớp đối chứng bằng Admin.",
+      "expected": "Phiên đúng người và vai trò. Không truy cập được màn quản trị lớp. Server trả 403 cho yêu cầu thay đổi hợp lệ của vai trò không được phép; lớp không đổi. Mỗi quy tắc vai trò × thao tác có kết quả riêng.",
+      "sourceReferences": {
+        "srs": "test/requirements/sources/final-srs-2026-11-21/text.txt",
+        "uc": "UC008 tác nhân Quản lý; UC005 phân quyền",
+        "gap": "UC008-PERMISSION"
+      },
+      "qaseId": 8054,
+      "designed": true,
+      "hasCode": true,
+      "executed": true,
+      "accepted": "PROCEDURE_SCOPE_PASSED; WHOLE_UC_AND_RELEASE_NOT_VERIFIED",
+      "procedurePassedProfiles": [
+        "pc",
+        "tablet",
+        "mobile"
+      ],
+      "executionEvidence": [
+        {
+          "device": "pc",
+          "qaseRunId": 44,
+          "qaseUrl": "https://app.qase.io/run/EAM/dashboard/44",
+          "verification": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/pc-visual-additions-canonical-publication/verification.json",
+          "readback": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/pc-visual-additions-canonical-publication/readback.json"
+        },
+        {
+          "device": "tablet",
+          "qaseRunId": 45,
+          "qaseUrl": "https://app.qase.io/run/EAM/dashboard/45",
+          "verification": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/tablet-2026-12-03T13-31-11-840Z/qase-publication/verification.json",
+          "readback": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/tablet-2026-12-03T13-31-11-840Z/qase-publication/readback.json"
+        },
+        {
+          "device": "mobile",
+          "qaseRunId": 46,
+          "qaseUrl": "https://app.qase.io/run/EAM/dashboard/46",
+          "verification": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/mobile-2026-12-03T13-33-24-825Z/qase-publication/verification.json",
+          "readback": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/mobile-2026-12-03T13-33-24-825Z/qase-publication/readback.json"
+        }
+      ]
+    },
+    {
+      "id": "VIS_UC019_WARNING_3_EMPTY",
+      "title": "UC019 — cảnh báo chính xác 3/4 câu Nghe còn trống; tiếp tục làm bài",
+      "requirement": "UC019",
+      "priority": "Cao",
+      "technique": "Phân lớp tương đương + Giá trị biên",
+      "requirementDecisionIds": [
+        "SRS-UC019"
+      ],
+      "precondition": "Student thuộc lớp; Listening PUBLISHED có audio hợp lệ và4câu; chưa có lượt nộp.",
+      "testData": "Tổng4câu, trả lời1, còn trống3; đáp án apple.",
+      "steps": "1. Mở phần Nghe qua UI. 2. Nhập các câu trả lời và chuyển câu bằng nút thật. 3. Bấm hoàn thành. 4. Chụp hộp cảnh báo. 5. Chọn tiếp tục làm bài. 6. Kiểm giữ câu trả lời và chưa nộp chính thức.",
+      "expected": "Modal nêu đúng3câu chưa trả lời, không lấy số câu đã trả lời. Chọn tiếp tục đóng modal, giữ câu trả lời đã nhập và không tạo bài nộp hoàn tất. Không áp expected này cho trường hợp bỏ trống toàn bộ.",
+      "sourceReferences": {
+        "srs": "test/requirements/sources/final-srs-2026-11-21/text.txt",
+        "uc": "UC019 dòng phụ cảnh báo số lượng câu còn trống",
+        "gap": "UC019-ALTERNATIVE"
+      },
+      "qaseId": 8055,
+      "designed": true,
+      "hasCode": true,
+      "executed": true,
+      "accepted": "PROCEDURE_SCOPE_PASSED; WHOLE_UC_AND_RELEASE_NOT_VERIFIED",
+      "procedurePassedProfiles": [
+        "pc",
+        "tablet",
+        "mobile"
+      ],
+      "executionEvidence": [
+        {
+          "device": "pc",
+          "qaseRunId": 44,
+          "qaseUrl": "https://app.qase.io/run/EAM/dashboard/44",
+          "verification": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/pc-visual-additions-canonical-publication/verification.json",
+          "readback": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/pc-visual-additions-canonical-publication/readback.json"
+        },
+        {
+          "device": "tablet",
+          "qaseRunId": 45,
+          "qaseUrl": "https://app.qase.io/run/EAM/dashboard/45",
+          "verification": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/tablet-2026-12-03T13-31-11-840Z/qase-publication/verification.json",
+          "readback": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/tablet-2026-12-03T13-31-11-840Z/qase-publication/readback.json"
+        },
+        {
+          "device": "mobile",
+          "qaseRunId": 46,
+          "qaseUrl": "https://app.qase.io/run/EAM/dashboard/46",
+          "verification": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/mobile-2026-12-03T13-33-24-825Z/qase-publication/verification.json",
+          "readback": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/mobile-2026-12-03T13-33-24-825Z/qase-publication/readback.json"
+        }
+      ]
+    },
+    {
+      "id": "VIS_UC019_WARNING_1_EMPTY",
+      "title": "UC019 — cảnh báo chính xác 1/4 câu Nghe còn trống; tiếp tục làm bài",
+      "requirement": "UC019",
+      "priority": "Cao",
+      "technique": "Phân lớp tương đương + Giá trị biên",
+      "requirementDecisionIds": [
+        "SRS-UC019"
+      ],
+      "precondition": "Student thuộc lớp; Listening PUBLISHED có audio hợp lệ và4câu; chưa có lượt nộp.",
+      "testData": "Tổng4câu, trả lời3, còn trống1; đáp án apple.",
+      "steps": "1. Mở phần Nghe qua UI. 2. Nhập các câu trả lời và chuyển câu bằng nút thật. 3. Bấm hoàn thành. 4. Chụp hộp cảnh báo. 5. Chọn tiếp tục làm bài. 6. Kiểm giữ câu trả lời và chưa nộp chính thức.",
+      "expected": "Modal nêu đúng1câu chưa trả lời, không lấy số câu đã trả lời. Chọn tiếp tục đóng modal, giữ câu trả lời đã nhập và không tạo bài nộp hoàn tất. Không áp expected này cho trường hợp bỏ trống toàn bộ.",
+      "sourceReferences": {
+        "srs": "test/requirements/sources/final-srs-2026-11-21/text.txt",
+        "uc": "UC019 dòng phụ cảnh báo số lượng câu còn trống",
+        "gap": "UC019-ALTERNATIVE"
+      },
+      "qaseId": 8056,
+      "designed": true,
+      "hasCode": true,
+      "executed": true,
+      "accepted": "PROCEDURE_SCOPE_PASSED; WHOLE_UC_AND_RELEASE_NOT_VERIFIED",
+      "procedurePassedProfiles": [
+        "pc",
+        "tablet",
+        "mobile"
+      ],
+      "executionEvidence": [
+        {
+          "device": "pc",
+          "qaseRunId": 44,
+          "qaseUrl": "https://app.qase.io/run/EAM/dashboard/44",
+          "verification": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/pc-visual-additions-canonical-publication/verification.json",
+          "readback": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/pc-visual-additions-canonical-publication/readback.json"
+        },
+        {
+          "device": "tablet",
+          "qaseRunId": 45,
+          "qaseUrl": "https://app.qase.io/run/EAM/dashboard/45",
+          "verification": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/tablet-2026-12-03T13-31-11-840Z/qase-publication/verification.json",
+          "readback": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/tablet-2026-12-03T13-31-11-840Z/qase-publication/readback.json"
+        },
+        {
+          "device": "mobile",
+          "qaseRunId": 46,
+          "qaseUrl": "https://app.qase.io/run/EAM/dashboard/46",
+          "verification": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/mobile-2026-12-03T13-33-24-825Z/qase-publication/verification.json",
+          "readback": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/mobile-2026-12-03T13-33-24-825Z/qase-publication/readback.json"
+        }
+      ]
+    }
+  ]
+}

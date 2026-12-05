@@ -1,15 +1,15 @@
 import assert from 'node:assert/strict';
 import { scenario } from '../../../common/ui/ui.js';
 import { assertForbiddenOrNotFound } from '../../../common/flows/comprehensive-support.js';
+import {classProgress} from '../../../common/flows/grading.js';
 
 export const cases = {
   UC034_EXT_CLASS_PROGRESS_API_AND_UI_SYNC: scenario('teacher', async (ctx, ui) => {
     await ctx.step('Màn Theo dõi tiến độ lớp học hiển thị đúng danh sách học viên từ API', async () => {
-      await ui.nav(`/teacher/classes/${ctx.pool.class.id}/progress`);
-      await ui.ready();
-      await ui.visible('.tcd-table, main table');
-      await ui.has(new RegExp(ctx.pool.users.student.fullName));
-      await ctx.evidence('teacher-class-progress-ui', { classId: ctx.pool.class.id });
+      await classProgress(ctx,ui);
+      const members=await ctx.pool.get('teacher',`/classes/${ctx.pool.class.id}/members`);
+      for(const user of [ctx.pool.users.student,ctx.pool.users.other])await ui.has(new RegExp(user.fullName));
+      await ctx.evidence('teacher-class-progress-ui', { classId: ctx.pool.class.id,members });
     });
   }),
 

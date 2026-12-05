@@ -1,0 +1,389 @@
+[
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium Filter cfdeddbbcg",
+      "email": "sel1796046340755031cf2-filter0-2f34ddb126@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 7099,
+        "email": "sel1796046340755031cf2-filter0-2f34ddb126@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 505,
+    "at": "2026-11-30T13:46:01.496Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium Filter echbehabaj",
+      "email": "sel1796046340755031cf2-filter1-ec7b4701a9@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 7100,
+        "email": "sel1796046340755031cf2-filter1-ec7b4701a9@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 528,
+    "at": "2026-11-30T13:46:02.026Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium Filter iadcffadej",
+      "email": "sel1796046340755031cf2-filter2-8ad2ffade9@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 7101,
+        "email": "sel1796046340755031cf2-filter2-8ad2ffade9@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 449,
+    "at": "2026-11-30T13:46:02.477Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium Filter ifheeicife",
+      "email": "sel1796046340755031cf2-filter3-857448c8f4@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 7102,
+        "email": "sel1796046340755031cf2-filter3-857448c8f4@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 532,
+    "at": "2026-11-30T13:46:03.011Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium Filter iefccbadej",
+      "email": "sel1796046340755031cf2-filter4-8ef2c103e9@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 7103,
+        "email": "sel1796046340755031cf2-filter4-8ef2c103e9@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 519,
+    "at": "2026-11-30T13:46:03.532Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium Filter aegfgbebff",
+      "email": "sel1796046340755031cf2-filter5-ae6f6beb5f@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 7104,
+        "email": "sel1796046340755031cf2-filter5-ae6f6beb5f@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 570,
+    "at": "2026-11-30T13:46:04.105Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium Filter ffahfechcf",
+      "email": "sel1796046340755031cf2-filter6-f5075e272f@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 7105,
+        "email": "sel1796046340755031cf2-filter6-f5075e272f@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 485,
+    "at": "2026-11-30T13:46:04.593Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium Filter ibhiaadcgc",
+      "email": "sel1796046340755031cf2-filter7-8178a03c6c@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 7106,
+        "email": "sel1796046340755031cf2-filter7-8178a03c6c@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 565,
+    "at": "2026-11-30T13:46:05.160Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium Filter fiagjejaeh",
+      "email": "sel1796046340755031cf2-filter8-f8069e90e7@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 7107,
+        "email": "sel1796046340755031cf2-filter8-f8069e90e7@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 515,
+    "at": "2026-11-30T13:46:05.677Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium Filter gcdhddgfae",
+      "email": "sel1796046340755031cf2-filter9-6c37dd6504@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 7108,
+        "email": "sel1796046340755031cf2-filter9-6c37dd6504@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 476,
+    "at": "2026-11-30T13:46:06.155Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium Filter bfchdeebbc",
+      "email": "sel1796046340755031cf2-filter10-15c73441b2@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 7109,
+        "email": "sel1796046340755031cf2-filter10-15c73441b2@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 438,
+    "at": "2026-11-30T13:46:06.595Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium Filter cabdbdccfd",
+      "email": "sel1796046340755031cf2-filter11-cabd1dc2fd@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 7110,
+        "email": "sel1796046340755031cf2-filter11-cabd1dc2fd@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 610,
+    "at": "2026-11-30T13:46:07.208Z"
+  },
+  {
+    "role": "admin",
+    "method": "POST",
+    "path": "/admin/users",
+    "request": {
+      "fullName": "Selenium FilterTarget fadehjjbcg",
+      "email": "sel1796046340755031cf2-filtertarget-f0d47991c6@example.invalid",
+      "password": "[REDACTED]",
+      "role": "STUDENT"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo tài khoản thành công.",
+      "user": {
+        "id": 7111,
+        "email": "sel1796046340755031cf2-filtertarget-f0d47991c6@example.invalid",
+        "role": "STUDENT"
+      }
+    },
+    "durationMs": 556,
+    "at": "2026-11-30T13:46:07.768Z"
+  },
+  {
+    "role": "admin",
+    "method": "PATCH",
+    "path": "/admin/users/7111/status",
+    "request": {
+      "status": "LOCKED"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã khoá tài khoản."
+    },
+    "durationMs": 296,
+    "at": "2026-11-30T13:46:08.066Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/admin/users?q=sel1796046340755031cf2&limit=10&page=1",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 7091,
+          "fullName": "Selenium teacher djeaghefbf",
+          "email": "sel1796046340755031cf2-teacher-394a674515@example.invalid",
+          "role": "TEACHER",
+          "status": "ACTIVE"
+        },
+        {
+          "id": 7092,
+          "fullName": "Selenium student fdfjfiahef",
+          "email": "sel1796046340755031cf2-student-5359580745@example.invalid",
+          "role": "STUDENT",
+          "status": "ACTIVE"
+        },
+        {
+          "id": 7093,
+          "fullName": "Selenium outsider bjjidfffbg",
+          "email": "sel1796046340755031cf2-outsider-199835ffb6@example.invalid",
+          "role": "TEACHER",
+          "status": "ACTIVE"
+        },
+        {
+          "id": 7094,
+          "fullName": "Selenium other cjbcfdhcfh",
+          "email": "sel1796046340755031cf2-other-c912f37c57@example.invalid",
+          "role": "STUDENT",
+          "status": "ACTIVE"
+        },
+        {
+          "id": 7095,
+          "fullName": "Selenium locked jciadaaeea",
+          "email": "sel1796046340755031cf2-locked-9c8adaa4e0@example.invalid",
+          "role": "STUDENT",
+          "status": "LOCKED"
+        },
+        {
+          "id": 7096,
+          "fullName": "Selenium profile ccafdcagbe",
+          "email": "sel1796046340755031cf2-profile-2c05dca61e@example.invalid",
+          "role": "ADMIN",
+          "status": "ACTIVE"
+        },
+        {
+          "id": 7097,
+          "fullName": "Selenium empty ffibibjdab",
+          "email": "sel1796046340755031cf2-empty-f58b819da1@example.invalid",
+          "role": "STUDENT",
+          "status": "ACTIVE"
+        },
+        {
+          "id": 7098,
+          "fullName": "Selenium UiAdmin fideaaceie",
+          "email": "sel1796046340755031cf2-uiadmin-f8de0ace84@example.invalid",
+          "role": "ADMIN",
+          "status": "ACTIVE"
+        },
+        {
+          "id": 7099,
+          "fullName": "Selenium Filter cfdeddbbcg",
+          "email": "sel1796046340755031cf2-filter0-2f34ddb126@example.invalid",
+          "role": "STUDENT",
+          "status": "ACTIVE"
+        },
+        {
+          "id": 7100,
+          "fullName": "Selenium Filter echbehabaj",
+          "email": "sel1796046340755031cf2-filter1-ec7b4701a9@example.invalid",
+          "role": "STUDENT",
+          "status": "ACTIVE"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 10,
+        "total": 21
+      }
+    },
+    "durationMs": 349,
+    "at": "2026-11-30T13:46:08.416Z"
+  }
+]

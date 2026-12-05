@@ -1,0 +1,155 @@
+{
+  "controls": [
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Đóng lớp",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Đổi GV",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Danh sách học viên\n0",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Bài tập & Điểm số\n0",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Cài đặt lớp học",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Chọn học viên có sẵn",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Thêm mới",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Chọn học viên đã có trong hệ thống",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Thêm học viên mới",
+      "type": "submit",
+      "value": ""
+    }
+  ],
+  "requestBodies": [],
+  "requests": [
+    {
+      "at": "2026-11-30T13:43:26.472Z",
+      "durationMs": 114,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1796046189435dc7431-uiadmin-2ce0535eda@example.invalid",
+        "fullName": "Selenium UiAdmin cceafdfeda",
+        "id": 7082,
+        "role": "ADMIN",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:43:27.131Z",
+      "durationMs": 343,
+      "method": "GET",
+      "path": "/api/v1/classes/790",
+      "query": "",
+      "response": {
+        "code": "ENG-790",
+        "description": "Sĩ số: 20 • T2 - T4 - T6 (18:00 - 20:00)",
+        "endDate": "2026-12-30",
+        "id": 790,
+        "level": "Trung cấp (B1-B2)",
+        "memberCount": 0,
+        "name": "SEL1796046189435dc7431-UIClass-1796046200647",
+        "startDate": "2026-11-30",
+        "status": "ACTIVE",
+        "teacher": {
+          "fullName": "Selenium teacher dchdehjabf",
+          "id": 7075
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:43:27.166Z",
+      "durationMs": 378,
+      "method": "GET",
+      "path": "/api/v1/classes/790/members",
+      "query": "",
+      "response": {
+        "data": []
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:43:27.166Z",
+      "durationMs": 379,
+      "method": "GET",
+      "path": "/api/v1/classes/790/assignments",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    }
+  ],
+  "text": "Admin\nQuản lý lớp học\nSEL1796046189435dc7431-UIClass-1796046200647\nENG-790\nACTIVE\nSEL1796046189435dc7431-UIClass-1796046200647\nĐóng lớp\nGIÁO VIÊN PHỤ TRÁCH\nSelenium teacher dchdehjabf\nSĩ số: 20 • T2 - T4 - T6 (18:00 - 20:00)\nĐổi GV\nSĨ SỐ HIỆN TẠI\n0/20\n0% lấp đầy\n(20 chỗ trống)\nBÀI TẬP ĐÃ GIAO\n0\n0 đang mở\nDanh sách học viên\n0\nBài tập & Điểm số\n0\nCài đặt lớp học\nDanh Sách Học Viên Đang Theo Học\nChọn học viên có sẵn\nThêm mới\nLớp học chưa có học viên nào\n\nHãy chọn học viên đã có trong hệ thống hoặc thêm học viên mới.\n\nChọn học viên đã có trong hệ thống\nThêm học viên mới",
+  "url": "https://staging.hotung9108.me/admin/classes/790"
+}

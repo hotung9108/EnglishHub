@@ -1,0 +1,527 @@
+{
+  "generatedAt": "2026-11-30T13:17:14.762444+00:00",
+  "localSha": "fb6c719d27aebb1607a098c497bd2de9cf845123",
+  "productWorkingTreeStatusAtCollection": "",
+  "deployedSha": "NOT_VERIFIED",
+  "nfrCatalogCount": 118,
+  "layoutCaseCount": 48,
+  "layoutForms": [
+    "accounts-table",
+    "assignment",
+    "class",
+    "class-step1",
+    "class-step2",
+    "grading",
+    "listening",
+    "login",
+    "reading",
+    "result",
+    "speaking",
+    "writing"
+  ],
+  "lighthouseTargets": 68,
+  "latestSnapshotCount": 7,
+  "latestBrowsers": [
+    "chrome"
+  ],
+  "sources": [
+    {
+      "path": "frontend\\coverage-full\\coverage-summary.json",
+      "sha256": "b725139c59ea8034a31e8e1afb7e125a468711defc6b8189ae1b3a96bfdc1fac",
+      "modifiedAt": "2026-11-30T12:51:54.809900+00:00"
+    },
+    {
+      "path": "frontend\\coverage\\coverage-summary.json",
+      "sha256": "b13bf0646af119829579afedf288bf9a2888cf2a189cb750a62b35a99a913219",
+      "modifiedAt": "2026-11-30T02:04:42.254465+00:00"
+    },
+    {
+      "path": "production_artifacts\\test_reports\\QASE_COVERAGE_AUDIT_20261130\\ai-coverage.json",
+      "sha256": "c8ace4296eb4b17975baf54173117ceb0dad2b2e74bd280aebc317df37c1a503",
+      "modifiedAt": "2026-11-30T12:55:12.873755+00:00"
+    },
+    {
+      "path": "backend\\build\\reports\\jacoco\\test\\jacocoTestReport.xml",
+      "sha256": "42d5254e5526805680b6c8b979c246f1a25cbc38955dd7d3856e544b746ddd44",
+      "modifiedAt": "2026-11-30T12:53:19.560067+00:00"
+    },
+    {
+      "path": "production_artifacts\\test_reports\\QASE_COVERAGE_AUDIT_20261130\\sonar-metrics.json",
+      "sha256": "cae6c60a8361ed37f1a206f9d59548c286b365f617c2066a31d72a6a3a3c30ff",
+      "modifiedAt": "2026-11-30T13:05:23.094823+00:00"
+    }
+  ],
+  "routeGroups": {
+    "roleComponentCount": 45,
+    "withPlannedSnapshot": 45,
+    "withFreshAuditedSnapshot": 45
+  },
+  "collectorAndProfileSources": [
+    {
+      "path": "test\\scripts\\audit-nfr-coverage.py",
+      "sha256": "cb328c57e7b12ba8e90c94c424381d0742a04ca38cf5c9a086656268e4360d06",
+      "modifiedAt": "2026-11-30T13:17:13.473722+00:00"
+    },
+    {
+      "path": "frontend\\vitest.config.ts",
+      "sha256": "c5cf4ddb8a574a8ffb1e2b8a9437ce6ea4f87002f1a773a8c4af4923aa0755d7",
+      "modifiedAt": "2026-11-29T13:13:26.265579+00:00"
+    },
+    {
+      "path": "frontend\\vitest.full-coverage.config.ts",
+      "sha256": "403a2f0ad58919fc8330298611a7f55cbfff5d15220e3dd80a922db218c6245b",
+      "modifiedAt": "2026-11-30T12:54:44.730357+00:00"
+    },
+    {
+      "path": "test\\lighthouse\\targets.mjs",
+      "sha256": "72d4d5ee24e180541e9876fc9aab201eb809747e939479fe9b390b685dfeda50",
+      "modifiedAt": "2026-11-30T12:50:17.109043+00:00"
+    },
+    {
+      "path": "test\\scripts\\collect-sonar-metrics.py",
+      "sha256": "f5d517263b3734cb5812342d54be08adfc42ddde3e35f6a1f3c875f98f4aca97",
+      "modifiedAt": "2026-11-30T13:05:18.526687+00:00"
+    }
+  ],
+  "sourceFingerprintAtCollection": {
+    "algorithm": "sha256",
+    "files": 1113,
+    "digest": "d6daa22626a9f57a03c602fe43d85bc7ea37593f70762b082a58b113117354a1",
+    "manifest": "nfr-source-manifest.json",
+    "note": "Collection-time working-tree fingerprint. Selenium assertion changes occurred after the Lighthouse run started; Lighthouse imports its own snapshot runner, not Selenium case procedures. This is not a claim that later Selenium edits were executed."
+  },
+  "frontendFull": {
+    "lines": {
+      "total": 13380,
+      "covered": 7694,
+      "skipped": 0,
+      "pct": 57.5
+    },
+    "statements": {
+      "total": 14711,
+      "covered": 8282,
+      "skipped": 0,
+      "pct": 56.29
+    },
+    "functions": {
+      "total": 3203,
+      "covered": 1537,
+      "skipped": 0,
+      "pct": 47.98
+    },
+    "branches": {
+      "total": 17368,
+      "covered": 8743,
+      "skipped": 0,
+      "pct": 50.33
+    },
+    "branchesTrue": {
+      "total": 0,
+      "covered": 0,
+      "skipped": 0,
+      "pct": 100
+    }
+  },
+  "frontendBaselineExisting": {
+    "lines": {
+      "total": 2554,
+      "covered": 2406,
+      "skipped": 0,
+      "pct": 94.2
+    },
+    "statements": {
+      "total": 2785,
+      "covered": 2586,
+      "skipped": 0,
+      "pct": 92.85
+    },
+    "functions": {
+      "total": 510,
+      "covered": 460,
+      "skipped": 0,
+      "pct": 90.19
+    },
+    "branches": {
+      "total": 3201,
+      "covered": 2652,
+      "skipped": 0,
+      "pct": 82.84
+    },
+    "branchesTrue": {
+      "total": 0,
+      "covered": 0,
+      "skipped": 0,
+      "pct": 100
+    }
+  },
+  "aiFull": {
+    "covered_lines": 1011,
+    "num_statements": 1353,
+    "percent_covered": 72.14161346488683,
+    "percent_covered_display": "72",
+    "missing_lines": 342,
+    "excluded_lines": 0,
+    "percent_statements_covered": 74.72283813747228,
+    "percent_statements_covered_display": "75",
+    "num_branches": 370,
+    "num_partial_branches": 52,
+    "covered_branches": 232,
+    "missing_branches": 138,
+    "percent_branches_covered": 62.7027027027027,
+    "percent_branches_covered_display": "63"
+  },
+  "backendJacoco": {
+    "INSTRUCTION": {
+      "missed": 18999,
+      "covered": 22294,
+      "pct": 53.99
+    },
+    "BRANCH": {
+      "missed": 1671,
+      "covered": 1724,
+      "pct": 50.78
+    },
+    "LINE": {
+      "missed": 3832,
+      "covered": 4627,
+      "pct": 54.7
+    },
+    "COMPLEXITY": {
+      "missed": 1805,
+      "covered": 1748,
+      "pct": 49.2
+    },
+    "METHOD": {
+      "missed": 758,
+      "covered": 1089,
+      "pct": 58.96
+    },
+    "CLASS": {
+      "missed": 127,
+      "covered": 349,
+      "pct": 73.32
+    }
+  },
+  "backendJUnitExisting": {
+    "tests": 1746,
+    "failures": 113,
+    "errors": 0,
+    "skipped": 56,
+    "note": "Read existing XML; consult current run metadata before claiming freshly executed."
+  },
+  "sonar": {
+    "collectedAt": "2026-11-30T13:05:18.945914+00:00",
+    "endpoint": "http://localhost:9000",
+    "status": "UNAVAILABLE",
+    "projects": [],
+    "reference": "https://docs.sonarsource.com/sonarqube-server/extension-guide/web-api",
+    "scope": "Read-only server analysis results; no scanner run or acceptance implied.",
+    "failure": {
+      "error": "URLError",
+      "endpoint": "/api/server/version",
+      "reason": "<urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+    },
+    "localSha": "fb6c719d27aebb1607a098c497bd2de9cf845123",
+    "revisionBinding": "Compare latestAnalysis revision and scope to candidate source manifest; do not inherit old analysis PASS.",
+    "reason": "<urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+  },
+  "freshLighthouse": {
+    "runId": "coverage-audit-20261130",
+    "startedAt": "2026-11-30T12:55:14.223Z",
+    "finishedAt": "2026-11-30T13:02:54.895Z",
+    "localSha": "fb6c719d27aebb1607a098c497bd2de9cf845123",
+    "deployedSha": "NOT_VERIFIED",
+    "browsers": [
+      "chrome",
+      "edge"
+    ],
+    "cleanup": {
+      "errors": [],
+      "remaining": [
+        {
+          "type": "class",
+          "id": 765,
+          "state": "ARCHIVED"
+        }
+      ]
+    },
+    "resultCount": 136,
+    "statuses": {
+      "AUDITED": 136
+    }
+  },
+  "backendFailureClassifications": {
+    "CONTEXT_FAILURE_THRESHOLD_UNREACHED": 84,
+    "DB_CONNECTION_REFUSED": 2,
+    "DOCKER_UNAVAILABLE": 27
+  },
+  "aiJUnit": {
+    "total": 194,
+    "failures": 0,
+    "skipped": [
+      {
+        "case": "test_webm_converts_to_pcm_wav",
+        "reason": "FFmpeg is not installed"
+      },
+      {
+        "case": "test_base64_without_mime_converts_to_wav",
+        "reason": "FFmpeg is not installed"
+      },
+      {
+        "case": "test_ffprobe_confirms_pcm_codec_and_duration",
+        "reason": "FFprobe is not installed"
+      },
+      {
+        "case": "test_other_formats_use_same_converter[mp3-candidates0]",
+        "reason": "FFmpeg is not installed"
+      },
+      {
+        "case": "test_other_formats_use_same_converter[ogg-candidates1]",
+        "reason": "FFmpeg is not installed"
+      },
+      {
+        "case": "test_other_formats_use_same_converter[wav-candidates2]",
+        "reason": "FFmpeg is not installed"
+      },
+      {
+        "case": "test_ops45_transcode_webm_and_ogg_audio_without_errors[webm-candidates0-audio/webm]",
+        "reason": "FFmpeg is not installed"
+      },
+      {
+        "case": "test_ops45_transcode_webm_and_ogg_audio_without_errors[ogg-candidates1-audio/ogg]",
+        "reason": "FFmpeg is not installed"
+      },
+      {
+        "case": "test_empty_file_returns_400_before_conversion",
+        "reason": "FFmpeg is not installed"
+      },
+      {
+        "case": "test_corrupt_bytes_return_422_without_partial_output",
+        "reason": "FFmpeg is not installed"
+      },
+      {
+        "case": "test_video_without_audio_returns_422_without_partial_output",
+        "reason": "FFmpeg is not installed"
+      },
+      {
+        "case": "test_filtergraph_has_one_explicit_resampler",
+        "reason": "FFmpeg is not installed"
+      },
+      {
+        "case": "test_conversion_preserves_input_hash",
+        "reason": "FFmpeg is not installed"
+      }
+    ]
+  },
+  "coveragePolicy": "Whole-source metrics are diagnostic; final SRS MAI-05 acceptance remains the four designated frontend files, each metric >=80%. Existing metrics are not proof of fresh execution or deployment.",
+  "frontendFullSourceFileCount": 178,
+  "frontendZeroCoveredLines": [
+    {
+      "path": "src/pages/TeacherAssignmentDetails.tsx",
+      "lines": 278
+    },
+    {
+      "path": "src/pages/TeacherDashboard.tsx",
+      "lines": 222
+    },
+    {
+      "path": "src/pages/TeacherAssignmentGrading.tsx",
+      "lines": 221
+    },
+    {
+      "path": "src/hooks/useSubmission.ts",
+      "lines": 204
+    },
+    {
+      "path": "src/hooks/useStudentEvaluation.ts",
+      "lines": 179
+    },
+    {
+      "path": "src/pages/StudentAssignments.tsx",
+      "lines": 165
+    },
+    {
+      "path": "src/pages/StudentWorkspace.tsx",
+      "lines": 147
+    },
+    {
+      "path": "src/pages/StudentGrades.tsx",
+      "lines": 137
+    },
+    {
+      "path": "src/pages/Settings.tsx",
+      "lines": 132
+    },
+    {
+      "path": "src/hooks/useAudioRecorder.ts",
+      "lines": 131
+    },
+    {
+      "path": "src/pages/StudentFeedback.tsx",
+      "lines": 127
+    },
+    {
+      "path": "src/hooks/useGrading.ts",
+      "lines": 126
+    },
+    {
+      "path": "src/pages/AdminClassArchive.tsx",
+      "lines": 105
+    },
+    {
+      "path": "src/pages/StudentClassDetails.tsx",
+      "lines": 105
+    },
+    {
+      "path": "src/pages/StudentDashboard.tsx",
+      "lines": 95
+    },
+    {
+      "path": "src/pages/Dashboard.tsx",
+      "lines": 91
+    },
+    {
+      "path": "src/hooks/core/usePagination.ts",
+      "lines": 85
+    },
+    {
+      "path": "src/hooks/core/useQuery.ts",
+      "lines": 79
+    },
+    {
+      "path": "src/pages/Students.tsx",
+      "lines": 55
+    },
+    {
+      "path": "src/pages/StudentAnalytics.tsx",
+      "lines": 51
+    },
+    {
+      "path": "src/hooks/useReports.ts",
+      "lines": 41
+    },
+    {
+      "path": "src/hooks/core/useAsync.ts",
+      "lines": 40
+    },
+    {
+      "path": "src/hooks/core/useCrud.ts",
+      "lines": 29
+    },
+    {
+      "path": "src/api/core/base-api.service.ts",
+      "lines": 16
+    },
+    {
+      "path": "src/pages/Roles.tsx",
+      "lines": 11
+    },
+    {
+      "path": "src/hooks/useStudentEvaluation.utils.ts",
+      "lines": 3
+    },
+    {
+      "path": "src/hooks/useCurrentUser.ts",
+      "lines": 2
+    },
+    {
+      "path": "src/hooks/core/useApi.ts",
+      "lines": 2
+    },
+    {
+      "path": "src/main.tsx",
+      "lines": 1
+    }
+  ],
+  "designatedFrontendFilesFromFullRun": {
+    "Login.tsx": {
+      "statements": 100,
+      "branches": 94.36,
+      "functions": 100,
+      "lines": 100
+    },
+    "TeacherCreateAssignment.tsx": {
+      "statements": 92.33,
+      "branches": 80.64,
+      "functions": 86.76,
+      "lines": 92.53
+    },
+    "StudentAssignmentWriting.tsx": {
+      "statements": 90.17,
+      "branches": 80.6,
+      "functions": 89.36,
+      "lines": 91.12
+    },
+    "TeacherSubmissionDetails.tsx": {
+      "statements": 93.33,
+      "branches": 80.06,
+      "functions": 94.28,
+      "lines": 95.47
+    }
+  },
+  "runs": {
+    "frontend": {
+      "source": {
+        "path": "frontend\\full-coverage-run.log",
+        "sha256": "046adf71d8ffd6e96e2c513d20fcb32340a606e2d678c797b3334d2fc952b2d0",
+        "modifiedAt": "2026-11-30T12:51:54.810903+00:00"
+      },
+      "log": "frontend-run.log",
+      "summaryLines": [
+        "Test Files  50 passed (50)",
+        "Tests  1665 passed | 1 todo (1666)"
+      ],
+      "note": "This is a local working-tree run, not staging acceptance."
+    },
+    "backend": {
+      "source": {
+        "path": "production_artifacts\\test_reports\\QASE_COVERAGE_AUDIT_20261130\\backend-run.log",
+        "sha256": "b4bd80b5bb62bf2d8804145ec712e3b94f182725721ed807d3846b16b93957d0",
+        "modifiedAt": "2026-11-30T13:10:29.114706+00:00"
+      },
+      "log": "backend-run.log",
+      "summaryLines": [
+        "1730 tests completed, 113 failed, 40 skipped",
+        "BUILD FAILED in 1m 4s"
+      ],
+      "note": "This is a local working-tree run, not staging acceptance."
+    },
+    "backendJacocoReport": {
+      "source": {
+        "path": "production_artifacts\\test_reports\\QASE_COVERAGE_AUDIT_20261130\\backendJacocoReport-run.log",
+        "sha256": "ccd243c41a3d40946522976c75ec030384f49d496b19e1ff89e4ce0fe14176c4",
+        "modifiedAt": "2026-11-30T13:10:29.116712+00:00"
+      },
+      "log": "backendJacocoReport-run.log",
+      "summaryLines": [
+        "BUILD SUCCESSFUL in 4s"
+      ],
+      "note": "This is a local working-tree run, not staging acceptance."
+    },
+    "ai": {
+      "source": {
+        "path": "ai-service\\nfr-coverage-run.log",
+        "sha256": "1ac4f79e3f42eaac00bbb91313e8fa88890f81f2ad55b73cbcb87755387ea749",
+        "modifiedAt": "2026-11-30T12:55:11.924238+00:00"
+      },
+      "log": "ai-run.log",
+      "summaryLines": [
+        "================ 181 passed, 13 skipped, 83 warnings in 5.65s ================="
+      ],
+      "note": "This is a local working-tree run, not staging acceptance."
+    }
+  },
+  "backendCurrentRunTotals": {
+    "total": 1730,
+    "failed": 113,
+    "skipped": 40
+  },
+  "backendMeasurementLimit": "Jacoco covers the partial local run. Failures include unavailable PostgreSQL/Flyway and Docker. JUnit XML directory can contain stale files; exact current-run totals are in backend-run.log. Do not infer product FAIL or complete regression PASS from this run.",
+  "releaseRequirementChecklist": {
+    "applicable": 12,
+    "verifiedPass": 0,
+    "verifiedFail": 0,
+    "notVerified": 12,
+    "reason": "Release SHA not verified and dynamic/regression prerequisites incomplete. Supporting evidence is reported separately; NOT_VERIFIED does not mean product FAIL."
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "id": "UI_E2E_WRITING",
+  "title": "UI journey WRITING: teacher draft/publish → student submit → teacher grade → student result/retake",
+  "requirement": "UC024",
+  "requirementDecisionIds": [
+    "DEC-ASSIGN-DRAFT-HIDDEN",
+    "DEC-ATTEMPT-CONFIG",
+    "DEC-ANSWER-CAMELCASE",
+    "DEC-GRADING-FEEDBACK"
+  ],
+  "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+  "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+  "steps": "Create draft via teacher UI → student list and direct URL denied → publish via UI → correct student sees exact assignment → outsider denied → student completes skill and submits → teacher verifies content and grades where manual → student exact result after reload → next attempt independent → cap prevents additional attempt.",
+  "expected": "Each lifecycle transition and exact cross-role data are verified. Answer exposure while retries remain is recorded separately against approved disclosure policy.",
+  "startedAt": "2026-11-30T13:50:17.025Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-30T13:50:17.025Z",
+      "status": "PASSED",
+      "durationMs": 369
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-30T13:50:17.395Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated teacher fixture",
+      "at": "2026-11-30T13:50:17.396Z",
+      "status": "PASSED",
+      "durationMs": 1891
+    },
+    {
+      "phase": "Execution",
+      "description": "Teacher creates WRITING DRAFT entirely through UI",
+      "at": "2026-11-30T13:50:19.374Z",
+      "status": "PASSED",
+      "durationMs": 8687
+    },
+    {
+      "phase": "Execution",
+      "description": "Mở form, nhập dữ liệu WRITING",
+      "at": "2026-11-30T13:50:19.375Z",
+      "status": "PASSED",
+      "durationMs": 2246
+    },
+    {
+      "phase": "Execution",
+      "description": "Lưu nháp, kiểm tra danh sách và API",
+      "at": "2026-11-30T13:50:21.701Z",
+      "status": "PASSED",
+      "durationMs": 5423
+    },
+    {
+      "phase": "Execution",
+      "description": "Student cannot list or read draft; check actual denial UI",
+      "at": "2026-11-30T13:50:28.103Z",
+      "status": "PASSED",
+      "durationMs": 5143
+    },
+    {
+      "phase": "Execution",
+      "description": "Teacher publishes draft through UI, student sees it and outsider cannot access",
+      "at": "2026-11-30T13:50:33.297Z",
+      "status": "PASSED",
+      "durationMs": 12355
+    },
+    {
+      "phase": "Execution",
+      "description": "Student completes actual WRITING controls and submits via UI",
+      "at": "2026-11-30T13:50:45.700Z",
+      "status": "PASSED",
+      "durationMs": 9530
+    },
+    {
+      "phase": "Execution",
+      "description": "Teacher verifies exact submission, publishes manual grade; student reads exact result",
+      "at": "2026-11-30T13:50:55.274Z",
+      "status": "PASSED",
+      "durationMs": 24014
+    },
+    {
+      "phase": "Execution",
+      "description": "Inspect answer exposure and new-attempt isolation while retries remain",
+      "at": "2026-11-30T13:51:19.333Z",
+      "status": "PASSED",
+      "durationMs": 16993
+    },
+    {
+      "phase": "Execution",
+      "description": "Cap reached: UI and server reject third attempt without creating data",
+      "at": "2026-11-30T13:51:36.377Z",
+      "status": "PASSED",
+      "durationMs": 4208
+    },
+    {
+      "phase": "Execution",
+      "description": "Closed assignment prevents another in-class student starting via UI and server",
+      "at": "2026-11-30T13:51:40.630Z",
+      "status": "PASSED",
+      "durationMs": 9407
+    },
+    {
+      "phase": "Execution",
+      "description": "Final consistency: published grading and submission status agree",
+      "at": "2026-11-30T13:51:50.101Z",
+      "status": "FAILED",
+      "error": "AssertionError: Parent status must agree with completed published grading\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+      "stack": "AssertionError [ERR_ASSERTION]: Parent status must agree with completed published grading\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n\n    at file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/ui-audit.js:187:11\n    at Object.step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:76:31)\n    at file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/ui-audit.js:186:13\n    at async Object.run (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/ui/ui.js:117:7)\n    at async executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:103:5)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/tools/run-ui-audit.mjs:33:16",
+      "durationMs": 0
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-30T13:51:50.191Z",
+      "status": "PASSED",
+      "durationMs": 63
+    }
+  ],
+  "screenshots": [
+    "UI_E2E_WRITING/001-step.png",
+    "UI_E2E_WRITING/002-step.png",
+    "UI_E2E_WRITING/003-step.png",
+    "UI_E2E_WRITING/004-step.png",
+    "UI_E2E_WRITING/005-step.png",
+    "UI_E2E_WRITING/006-step.png",
+    "UI_E2E_WRITING/007-step.png",
+    "UI_E2E_WRITING/008-step.png",
+    "UI_E2E_WRITING/009-step.png",
+    "UI_E2E_WRITING/010-step.png",
+    "UI_E2E_WRITING/011-step.png",
+    "UI_E2E_WRITING/012-failure.png",
+    "UI_E2E_WRITING/013-final.png"
+  ],
+  "evidence": [
+    "UI_E2E_WRITING/assignment-readback.json",
+    "UI_E2E_WRITING/module-readback.json",
+    "UI_E2E_WRITING/teacher-draft-created.json",
+    "UI_E2E_WRITING/draft-direct-denied.json",
+    "UI_E2E_WRITING/draft-readback.json",
+    "UI_E2E_WRITING/published.json",
+    "UI_E2E_WRITING/outsider-denied.json",
+    "UI_E2E_WRITING/student-published-overview.json",
+    "UI_E2E_WRITING/before-student-answer.json",
+    "UI_E2E_WRITING/answers-before-marking.json",
+    "UI_E2E_WRITING/writing-file-attached.json",
+    "UI_E2E_WRITING/submitted-readback.json",
+    "UI_E2E_WRITING/student-submitted.json",
+    "UI_E2E_WRITING/teacher-submission.json",
+    "UI_E2E_WRITING/teacher-submitted-content.json",
+    "UI_E2E_WRITING/ui-upload-download-integrity.json",
+    "UI_E2E_WRITING/final-grade.json",
+    "UI_E2E_WRITING/student-result-after-reload.json",
+    "UI_E2E_WRITING/parent-status-after-grade.json",
+    "UI_E2E_WRITING/answer-disclosure-before-retake.json",
+    "UI_E2E_WRITING/retake-initial-state.json",
+    "UI_E2E_WRITING/two-independent-attempts.json",
+    "UI_E2E_WRITING/attempt-cap-ui.json",
+    "UI_E2E_WRITING/attempt-cap-server.json",
+    "UI_E2E_WRITING/teacher-closed-assignment.json",
+    "UI_E2E_WRITING/closed-student-ui.json",
+    "UI_E2E_WRITING/closed-server-denial.json",
+    "UI_E2E_WRITING/browser-network-and-loading.json",
+    "UI_E2E_WRITING/api-responses.json"
+  ],
+  "actualData": {
+    "role": "teacher",
+    "isolation": "unique fixture per run/case"
+  },
+  "journey": {
+    "assignmentId": 2268,
+    "moduleId": 2346,
+    "skill": "WRITING",
+    "maxSubmissions": 2,
+    "firstSubmissionId": 1673,
+    "parentStatus": "SUBMITTED"
+  },
+  "status": "FAILED",
+  "reason": "AssertionError: Parent status must agree with completed published grading\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+  "failureType": "ASSERTION_MISMATCH",
+  "durationMs": 93231,
+  "finishedAt": "2026-11-30T13:51:50.256Z"
+}

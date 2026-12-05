@@ -1,0 +1,125 @@
+{
+  "controls": [
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Giao bài tập mới",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Tất cả bài tập",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Tất Cả\n0",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Writing\n0",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Speaking\n0",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Reading\n0",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Listening\n0",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Quản lý danh sách lớp",
+      "type": "button",
+      "value": ""
+    }
+  ],
+  "requestBodies": [
+    {
+      "at": "2026-11-30T13:46:47.341Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/users/me"
+    },
+    {
+      "at": "2026-11-30T13:46:47.767Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes?page=1&limit=50"
+    }
+  ],
+  "requests": [
+    {
+      "at": "2026-11-30T13:46:47.452Z",
+      "durationMs": 111,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1796046340755031cf2-ui-teachers-1796046401013@example.invalid",
+        "fullName": "Audit Teacher",
+        "id": 7113,
+        "role": "TEACHER",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:46:47.918Z",
+      "durationMs": 151,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    }
+  ],
+  "text": "Chào mừng trở lại, Audit Teacher!\n\nTất cả bài nộp đã được chấm hoàn tất.\n\nGiao bài tập mới\nĐang hoạt động\n0\nLớp giảng dạy\nTổng ghi danh\n0\nTổng số học viên\nĐã hoàn tất\n0\nBài nộp chờ chấm\nTất cả lớp\n0\nBài tập đã giao\nHàng đợi bài nộp cần chấm & đánh giá\nTất cả bài tập\nTất Cả\n0\nWriting\n0\nSpeaking\n0\nReading\n0\nListening\n0\nHiện không có bài nộp nào cần chấm trong danh mục này.\nBài tập đang mở & Tiến độ nộp\nKhông có bài tập nào đang mở.\nHiệu suất chấm điểm\n0\nTổng bài đã nộp\n0\nĐã hoàn tất chấm\nTiến độ hoàn tất chấm điểm\n100%\nLớp học đang phụ trách\nQuản lý danh sách lớp\nChưa có lớp học nào được phân công\n\nLiên hệ Quản trị viên để được xếp lớp giảng dạy.",
+  "url": "https://staging.hotung9108.me/teacher/dashboard"
+}

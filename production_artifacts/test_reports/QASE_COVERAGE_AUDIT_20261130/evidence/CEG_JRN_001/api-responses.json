@@ -1,0 +1,254 @@
+[
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/classes/776/assignments",
+    "request": {
+      "title": "SEL1796044470886bc70de-SPEAKING-bf1051b6d7",
+      "description": "Isolated SRS Selenium fixture",
+      "maxSubmissions": 2,
+      "openAt": "2026-11-29T13:14:40.805Z",
+      "closeAt": "2026-12-07T13:14:40.804Z"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo bài tập thành công.",
+      "id": 2247
+    },
+    "durationMs": 409,
+    "at": "2026-11-30T13:14:41.214Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/assignments/2247/modules",
+    "request": {
+      "skill": "SPEAKING",
+      "taskType": "RECORDING",
+      "orderIndex": 1,
+      "instructions": "SRS SPEAKING: describe daily practice in English.",
+      "maxScore": 10
+    },
+    "status": 201,
+    "response": {
+      "message": "Thêm module thành công.",
+      "id": 2325
+    },
+    "durationMs": 684,
+    "at": "2026-11-30T13:14:41.899Z"
+  },
+  {
+    "role": "teacher",
+    "method": "PATCH",
+    "path": "/assignments/2247/status",
+    "request": {
+      "status": "PUBLISHED"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã công bố bài tập."
+    },
+    "durationMs": 358,
+    "at": "2026-11-30T13:14:42.258Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/assignments/2247/submissions",
+    "status": 201,
+    "response": {
+      "id": 1650,
+      "assignmentId": 2247,
+      "attemptNumber": 1,
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-11-30T13:14:42.595856393Z",
+      "modules": [
+        {
+          "id": 1730,
+          "moduleId": 2325,
+          "skill": "SPEAKING",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    "durationMs": 859,
+    "at": "2026-11-30T13:14:43.118Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submission-modules/1730/audio-upload-url",
+    "request": {
+      "mimeType": "audio/wav"
+    },
+    "status": 200,
+    "response": {
+      "uploadUrl": "[REDACTED]",
+      "storageKey": "submissions/1650/module-1730/audio.wav",
+      "expiresAt": "2026-11-30T13:29:43.324673986Z"
+    },
+    "durationMs": 358,
+    "at": "2026-11-30T13:14:43.477Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submission-modules/1730/submit",
+    "request": {
+      "answers": [],
+      "audioStorageKey": "submissions/1650/module-1730/audio.wav"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã nộp phần làm bài.",
+      "submissionModuleId": 1730,
+      "status": "SUBMITTED",
+      "answers": [
+        {
+          "id": 1569,
+          "questionId": null,
+          "content": null,
+          "docStorageKey": null,
+          "docMimeType": null,
+          "docUploadStatus": null,
+          "audioStorageKey": "submissions/1650/module-1730/audio.wav",
+          "audioMimeType": "audio/wav",
+          "audioUploadStatus": "READY"
+        }
+      ]
+    },
+    "durationMs": 883,
+    "at": "2026-11-30T13:14:45.484Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submissions/1650/submit",
+    "status": 200,
+    "response": {
+      "message": "Nộp bài thành công.",
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:14:45.601025575Z"
+    },
+    "durationMs": 372,
+    "at": "2026-11-30T13:14:45.857Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1730/grading",
+    "status": 200,
+    "response": {
+      "id": 1730,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "finalScore": null
+    },
+    "durationMs": 669,
+    "at": "2026-11-30T13:14:46.527Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1730",
+    "status": 200,
+    "response": {
+      "id": 1730,
+      "submissionModuleId": 1730,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 833,
+    "at": "2026-11-30T13:15:01.159Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1730",
+    "status": 200,
+    "response": {
+      "id": 1730,
+      "submissionModuleId": 1730,
+      "method": "TEACHER_MANUAL",
+      "status": "COMPLETED",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": 8.5,
+      "finalFeedback": "Clear speech and natural intonation.",
+      "maxScoreSnapshot": 10,
+      "reviewedBy": 6992,
+      "reviewedAt": "2026-11-30T13:15:00.893743Z",
+      "gradedAt": "2026-11-30T13:15:00.893743Z",
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 561,
+    "at": "2026-11-30T13:15:01.924Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1730",
+    "status": 200,
+    "response": {
+      "id": 1730,
+      "submissionModuleId": 1730,
+      "method": "TEACHER_MANUAL",
+      "status": "COMPLETED",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": 8.5,
+      "finalFeedback": "Clear speech and natural intonation.",
+      "maxScoreSnapshot": 10,
+      "reviewedBy": 6992,
+      "reviewedAt": "2026-11-30T13:15:00.893743Z",
+      "gradedAt": "2026-11-30T13:15:00.893743Z",
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 407,
+    "at": "2026-11-30T13:15:02.333Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1650",
+    "status": 200,
+    "response": {
+      "id": 1650,
+      "assignmentId": 2247,
+      "studentId": 6993,
+      "attemptNumber": 1,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:14:45.601026Z",
+      "createdAt": "2026-11-30T13:14:42.595856Z",
+      "modules": [
+        {
+          "id": 1730,
+          "moduleId": 2325,
+          "skill": "SPEAKING",
+          "taskType": "RECORDING",
+          "status": "SUBMITTED",
+          "grading": {
+            "id": 1730,
+            "method": "TEACHER_MANUAL",
+            "status": "COMPLETED",
+            "finalScore": 8.5,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": "Clear speech and natural intonation."
+          }
+        }
+      ]
+    },
+    "durationMs": 597,
+    "at": "2026-11-30T13:15:07.844Z"
+  }
+]

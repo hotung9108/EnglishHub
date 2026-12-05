@@ -1,0 +1,99 @@
+{
+  "plan": "resume-20261204-plan-v3.json",
+  "startedAt": "2026-12-04T03:08:34.097964+00:00",
+  "status": "DEFERRED_NEEDS_REVIEW",
+  "tasks": [
+    {
+      "task": {
+        "id": "pc-deep-downstream-and-empty-draft-ui",
+        "device": "pc",
+        "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-20261204-deep-selection.json"
+      },
+      "startedAt": "2026-12-04T03:08:34.852361+00:00",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-pc-deep-downstream-and-empty-draft-ui-20261204-030834.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-pc-deep-downstream-and-empty-draft-ui-20261204-030834.stderr.log",
+      "status": "EXECUTION_RECORDED",
+      "pid": 43416,
+      "lastProcessPollAt": "2026-12-04T03:10:26.711536+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "pc-2026-12-04T03-08-35-302Z",
+      "counts": {
+        "PASSED": 0,
+        "FAILED": 2,
+        "BLOCKED": 1,
+        "SKIPPED": 0
+      },
+      "results": 3,
+      "total": 3,
+      "cleanupErrors": []
+    },
+    {
+      "task": {
+        "id": "pc-natural-expiry",
+        "device": "pc",
+        "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/natural-expiry-pending-selection.json"
+      },
+      "startedAt": "2026-12-04T03:10:32.290466+00:00",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-pc-natural-expiry-20261204-031032.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-pc-natural-expiry-20261204-031032.stderr.log",
+      "status": "EXECUTION_RECORDED",
+      "pid": 40036,
+      "lastProcessPollAt": "2026-12-04T03:25:56.310024+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "pc-2026-12-04T03-10-32-802Z",
+      "counts": {
+        "PASSED": 1,
+        "FAILED": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "results": 1,
+      "total": 1,
+      "cleanupErrors": []
+    },
+    {
+      "task": {
+        "id": "tablet-remaining",
+        "device": "tablet",
+        "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/serial-tablet-remaining-selection.json",
+        "reason": "Missing UI evidence"
+      },
+      "startedAt": "2026-12-04T03:26:01.949218+00:00",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-tablet-remaining-20261204-032601.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-tablet-remaining-20261204-032601.stderr.log",
+      "status": "EXECUTION_RECORDED",
+      "pid": 39592,
+      "lastProcessPollAt": "2026-12-04T03:58:30.480665+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "tablet-2026-12-04T03-26-02-529Z",
+      "counts": {
+        "PASSED": 96,
+        "FAILED": 13,
+        "BLOCKED": 2,
+        "SKIPPED": 0
+      },
+      "results": 111,
+      "total": 217,
+      "cleanupErrors": [
+        {
+          "resource": {
+            "type": "class",
+            "name": "SEL17963547653661dd85b-Editable-bc0546",
+            "teacherId": 9186,
+            "state": "CREATED",
+            "id": 1029
+          },
+          "error": "Identity changed; refuse cleanup\n+ actual - expected\n\n+ 'SEL17963547653661dd85b-Editable-bc0546-Edited'\n- 'SEL17963547653661dd85b-Editable-bc0546'\n"
+        }
+      ]
+    }
+  ],
+  "availableMemory": {
+    "physicalMiB": 4334,
+    "commitMiB": 7358
+  },
+  "endedAt": "2026-12-04T03:58:35.500593+00:00"
+}

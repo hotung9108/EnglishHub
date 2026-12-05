@@ -1,0 +1,14 @@
+{
+  "id": 2345,
+  "skill": "LISTENING",
+  "taskType": "QUIZ",
+  "orderIndex": 1,
+  "maxScore": 10,
+  "instructions": "SRS LISTENING content for daily practice",
+  "aiInstruction": null,
+  "sourceAudioStorageKey": "modules/2345/audio/8cfa02be-23ab-4493-a755-e2f132fefd7e.wav",
+  "sourceAudioDurationSeconds": null,
+  "sourceAudioMimeType": "audio/wav",
+  "sourceAudioUploadStatus": "READY",
+  "sourceAudioDownloadUrl": "[REDACTED]"
+}

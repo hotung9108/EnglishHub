@@ -1,0 +1,71 @@
+{
+  "id": "UI_CLASS_002",
+  "title": "Class settings expose editable training dates",
+  "requirement": "UC008",
+  "requirementDecisionIds": [
+    "SRS-UC008",
+    "DEC-CLASS-DATE-ORDER"
+  ],
+  "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+  "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+  "steps": "Open owned class → settings → inspect date controls → change and save → reload and compare API.",
+  "expected": "Training dates can be edited where required and persist; invalid order is rejected.",
+  "startedAt": "2026-11-30T13:46:10.915Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-30T13:46:10.916Z",
+      "status": "PASSED",
+      "durationMs": 374
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-30T13:46:11.291Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-30T13:46:11.292Z",
+      "status": "PASSED",
+      "durationMs": 1914
+    },
+    {
+      "phase": "Execution",
+      "description": "Inspect settings for training date controls",
+      "at": "2026-11-30T13:46:13.282Z",
+      "status": "FAILED",
+      "error": "AssertionError: Class settings must expose start and end dates for training-period editing\n\n0 !== 2\n",
+      "stack": "AssertionError [ERR_ASSERTION]: Class settings must expose start and end dates for training-period editing\n\n0 !== 2\n\n    at file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/ui-audit.js:76:292\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async Object.step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:76:25)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/ui-audit.js:76:2\n    at async Object.run (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/ui/ui.js:117:7)\n    at async executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:103:5)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/tools/run-ui-audit.mjs:33:16",
+      "durationMs": 2147
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-30T13:46:15.626Z",
+      "status": "PASSED",
+      "durationMs": 60
+    }
+  ],
+  "screenshots": [
+    "UI_CLASS_002/001-step.png",
+    "UI_CLASS_002/002-failure.png",
+    "UI_CLASS_002/003-final.png"
+  ],
+  "evidence": [
+    "UI_CLASS_002/class-settings.json",
+    "UI_CLASS_002/browser-network-and-loading.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "FAILED",
+  "reason": "AssertionError: Class settings must expose start and end dates for training-period editing\n\n0 !== 2\n",
+  "failureType": "ASSERTION_MISMATCH",
+  "durationMs": 4772,
+  "finishedAt": "2026-11-30T13:46:15.686Z"
+}

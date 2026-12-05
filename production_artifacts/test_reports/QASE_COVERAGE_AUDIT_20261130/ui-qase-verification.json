@@ -1,0 +1,318 @@
+{
+  "verifiedAt": "2026-11-30T14:44:53.274Z",
+  "project": "EAM",
+  "suiteId": 321,
+  "runId": 38,
+  "url": "https://app.qase.io/run/EAM/dashboard/38",
+  "run": {
+    "id": 38,
+    "title": "UI audit 30/11/2026 — latest per case across identified Selenium runs",
+    "status": 3,
+    "status_text": "failed",
+    "start_time": "2026-11-30T14:43:42+00:00",
+    "end_time": "2026-11-30T14:44:13+00:00",
+    "public": false,
+    "stats": {
+      "total": 17,
+      "statuses": {
+        "passed": 4,
+        "failed": 11,
+        "blocked": 2
+      },
+      "untested": 0,
+      "passed": 4,
+      "failed": 11,
+      "blocked": 2,
+      "skipped": 0,
+      "retest": 0,
+      "in_progress": 0,
+      "invalid": 0
+    },
+    "time_spent": 0,
+    "elapsed_time": 0,
+    "user_id": 1,
+    "environment": {
+      "title": "Staging Cloud Stack",
+      "description": "Môi trường tiền sản phẩm trên Cloud Server (staging.hotung9108.me), phục vụ kiểm thử tích hợp, demo và nghiệm thu.",
+      "slug": "staging-cloud",
+      "host": "https://staging.hotung9108.me"
+    }
+  },
+  "caseDefinitionMatches": 17,
+  "attachmentsVerified": 17,
+  "results": [
+    {
+      "id": "UI_NAV_001",
+      "caseId": 8017,
+      "status": "failed",
+      "resultHash": "f8a84b564ca3a5cc634a6d192f5c3885e9a81398",
+      "attachment": {
+        "filename": "UI_NAV_001.zip",
+        "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/04194bbef0220a0c441a703bc5fa823d98d3dabf/UI_NAV_001.zip",
+        "extension": "zip",
+        "hash": "04194bbef0220a0c441a703bc5fa823d98d3dabf",
+        "mime": "application/zip",
+        "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b",
+        "localSha256": "5f008d23773e66ec65c3cc18f5eede271f4c4a72a2305e4009c10016c5d23041",
+        "bytes": 263388
+      }
+    },
+    {
+      "id": "UI_ACC_001",
+      "caseId": 8018,
+      "status": "failed",
+      "resultHash": "e2c01385c6e06e277b6d6d7aac619b9ad2bccc59",
+      "attachment": {
+        "filename": "UI_ACC_001.zip",
+        "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/7bb565ffdbcebd685be768395a558ae155bd52f7/UI_ACC_001.zip",
+        "extension": "zip",
+        "hash": "7bb565ffdbcebd685be768395a558ae155bd52f7",
+        "mime": "application/zip",
+        "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b",
+        "localSha256": "24f8dc85380ce56145b254c20cdb66b0d1e03de76141aebd05fc8554569c3fc8",
+        "bytes": 273691
+      }
+    },
+    {
+      "id": "UI_ACC_002",
+      "caseId": 8019,
+      "status": "failed",
+      "resultHash": "a77bdc94ab61643e99f669cafe2175f428d2cb38",
+      "attachment": {
+        "filename": "UI_ACC_002.zip",
+        "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/b1b63f0466e15c0ade390572d333ccfe2443e1fd/UI_ACC_002.zip",
+        "extension": "zip",
+        "hash": "b1b63f0466e15c0ade390572d333ccfe2443e1fd",
+        "mime": "application/zip",
+        "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b",
+        "localSha256": "3707ff642803fe7fadf5a8358c76100633bcc4067c81b92e96528bd12c0d2620",
+        "bytes": 374812
+      }
+    },
+    {
+      "id": "UI_CLASS_001",
+      "caseId": 8020,
+      "status": "passed",
+      "resultHash": "24d8e92d7a265162cbfb4b8df9ecef185e0baded",
+      "attachment": {
+        "filename": "UI_CLASS_001.zip",
+        "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/62557d31b2c486bf4b4150dc933d2a468edddccb/UI_CLASS_001.zip",
+        "extension": "zip",
+        "hash": "62557d31b2c486bf4b4150dc933d2a468edddccb",
+        "mime": "application/zip",
+        "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b",
+        "localSha256": "de9408eb31e97e8eadcc66bf023b984f534aa9b87e8cfe6e6884cd076401866a",
+        "bytes": 225785
+      }
+    },
+    {
+      "id": "UI_CLASS_002",
+      "caseId": 8021,
+      "status": "failed",
+      "resultHash": "03f0f005ca53e3d80384327bb93e41ec05b0380d",
+      "attachment": {
+        "filename": "UI_CLASS_002.zip",
+        "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/b5eb8e3a7bb4ac0ae5b795125207e38a288a0368/UI_CLASS_002.zip",
+        "extension": "zip",
+        "hash": "b5eb8e3a7bb4ac0ae5b795125207e38a288a0368",
+        "mime": "application/zip",
+        "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b",
+        "localSha256": "e0f90d531fa07e607738a28be4b7b524baf9cc6fa22c4212a1865468fd7d20e0",
+        "bytes": 302697
+      }
+    },
+    {
+      "id": "UI_CLASS_003",
+      "caseId": 8022,
+      "status": "passed",
+      "resultHash": "2c1ae18665c0d0ca1466420d546d60b5403cd774",
+      "attachment": {
+        "filename": "UI_CLASS_003.zip",
+        "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/75b59e9068e1148b92227e92d9378c7e3d94a5de/UI_CLASS_003.zip",
+        "extension": "zip",
+        "hash": "75b59e9068e1148b92227e92d9378c7e3d94a5de",
+        "mime": "application/zip",
+        "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b",
+        "localSha256": "5405299825a1e75fc71a25f36ce5d6a3da93a19e85f9b40ce065f4dd98fb3efc",
+        "bytes": 322661
+      }
+    },
+    {
+      "id": "UI_TCHR_001",
+      "caseId": 8023,
+      "status": "passed",
+      "resultHash": "58a9de4fcb423f0a7e35ec564f0838c50e5d92c5",
+      "attachment": {
+        "filename": "UI_TCHR_001.zip",
+        "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/557c1a88a27fe9933779390a2bd70a79864ee5e4/UI_TCHR_001.zip",
+        "extension": "zip",
+        "hash": "557c1a88a27fe9933779390a2bd70a79864ee5e4",
+        "mime": "application/zip",
+        "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b",
+        "localSha256": "c00e56fa5a65fd5b68978d0afff3e67cb11e39df5e126ea9dc1390137d7ef5af",
+        "bytes": 309924
+      }
+    },
+    {
+      "id": "UI_TCHR_002",
+      "caseId": 8024,
+      "status": "blocked",
+      "resultHash": "22a83999faa63ba3f09211161f1a3288ff38ef6a",
+      "attachment": {
+        "filename": "UI_TCHR_002.zip",
+        "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/1e1f31c6960f5e971ad245e4aa2b8d83807d6784/UI_TCHR_002.zip",
+        "extension": "zip",
+        "hash": "1e1f31c6960f5e971ad245e4aa2b8d83807d6784",
+        "mime": "application/zip",
+        "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b",
+        "localSha256": "3ce78d67dbca279b5cfce9539ad94fc0b8949f5ace038d9fe2f9c022fda626a9",
+        "bytes": 252674
+      }
+    },
+    {
+      "id": "UI_STDT_001",
+      "caseId": 8025,
+      "status": "failed",
+      "resultHash": "761ea5e2094fbfa3bd53df63395a11a140ff8f54",
+      "attachment": {
+        "filename": "UI_STDT_001.zip",
+        "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/9c6a80d9f46c145d189a486b08a79319039f4de2/UI_STDT_001.zip",
+        "extension": "zip",
+        "hash": "9c6a80d9f46c145d189a486b08a79319039f4de2",
+        "mime": "application/zip",
+        "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b",
+        "localSha256": "0768a51db78a63f19c4a9ce311bd95cdd7cff2d77b1d7576a28b4dc2620327f4",
+        "bytes": 232404
+      }
+    },
+    {
+      "id": "UI_MEMBER_001",
+      "caseId": 8026,
+      "status": "failed",
+      "resultHash": "62a2dd08aef85606d36b36cc6559355aa46f6140",
+      "attachment": {
+        "filename": "UI_MEMBER_001.zip",
+        "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/8bb3ced74083256854d0293c24b5206023b5bf29/UI_MEMBER_001.zip",
+        "extension": "zip",
+        "hash": "8bb3ced74083256854d0293c24b5206023b5bf29",
+        "mime": "application/zip",
+        "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b",
+        "localSha256": "97746b5f03ce701ca111abe580edd781f6f220d5c893d9dd057556aca29f26af",
+        "bytes": 260615
+      }
+    },
+    {
+      "id": "UI_DRAFT_001",
+      "caseId": 8027,
+      "status": "failed",
+      "resultHash": "d19c051a219f704ddccd863cdd7ec31f69fd93c6",
+      "attachment": {
+        "filename": "UI_DRAFT_001.zip",
+        "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/c68eda8623ed9d107e43c350e9a6764161a000d9/UI_DRAFT_001.zip",
+        "extension": "zip",
+        "hash": "c68eda8623ed9d107e43c350e9a6764161a000d9",
+        "mime": "application/zip",
+        "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b",
+        "localSha256": "c03153bbd8e358a899c0024a187385f69073297bf99ae3b96afbe9ab709e63b5",
+        "bytes": 256591
+      }
+    },
+    {
+      "id": "UI_IDENT_001",
+      "caseId": 8028,
+      "status": "passed",
+      "resultHash": "252d77a124d48e2782cc4e4dbef6b235b700c81f",
+      "attachment": {
+        "filename": "UI_IDENT_001.zip",
+        "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/686ecd2edb2c0e3c05082e6a29eaf5c72977ce71/UI_IDENT_001.zip",
+        "extension": "zip",
+        "hash": "686ecd2edb2c0e3c05082e6a29eaf5c72977ce71",
+        "mime": "application/zip",
+        "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b",
+        "localSha256": "cfc820966616ebc467e0e6f6344d1803582941415611d513865c6c42c1ad8acb",
+        "bytes": 286796
+      }
+    },
+    {
+      "id": "UI_WINDOW_001",
+      "caseId": 8029,
+      "status": "blocked",
+      "resultHash": "d905a230abd9bdf79ab8ce419ea73e65dbc8ad14",
+      "attachment": {
+        "filename": "UI_WINDOW_001.zip",
+        "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/1c084107e7477b7747f2d5581b7df0db5ba54582/UI_WINDOW_001.zip",
+        "extension": "zip",
+        "hash": "1c084107e7477b7747f2d5581b7df0db5ba54582",
+        "mime": "application/zip",
+        "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b",
+        "localSha256": "82df03116954340c62a21e6742a1d6b37a231c7b9d0f9a8b710af697df92af28",
+        "bytes": 311735
+      }
+    },
+    {
+      "id": "UI_E2E_READING",
+      "caseId": 8030,
+      "status": "failed",
+      "resultHash": "2ca758a06f8654af53e39c895d34642f7456493d",
+      "attachment": {
+        "filename": "UI_E2E_READING.zip",
+        "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/03b329e47e9fa823bededc8dfb5b17db1a263096/UI_E2E_READING.zip",
+        "extension": "zip",
+        "hash": "03b329e47e9fa823bededc8dfb5b17db1a263096",
+        "mime": "application/zip",
+        "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b",
+        "localSha256": "def0dccf5b6988abe868a1e271cf799ae213b33a9442a5f9d503ac9d6f4748f8",
+        "bytes": 1295998
+      }
+    },
+    {
+      "id": "UI_E2E_LISTENING",
+      "caseId": 8031,
+      "status": "failed",
+      "resultHash": "4a20b653f4ec864331fbfcbfef6351eeb9a4ce0a",
+      "attachment": {
+        "filename": "UI_E2E_LISTENING.zip",
+        "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/3cc8aa6499e59ac4001294bbcee502c9c6d5946e/UI_E2E_LISTENING.zip",
+        "extension": "zip",
+        "hash": "3cc8aa6499e59ac4001294bbcee502c9c6d5946e",
+        "mime": "application/zip",
+        "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b",
+        "localSha256": "3f0e7cb352f3026a09f9d5a7f82e1a9fc37d60f69d9ee98e36e2505348e2865c",
+        "bytes": 1243379
+      }
+    },
+    {
+      "id": "UI_E2E_WRITING",
+      "caseId": 8032,
+      "status": "failed",
+      "resultHash": "3241ae0550ad65d3d3f3ef10dccd7f0c44649c94",
+      "attachment": {
+        "filename": "UI_E2E_WRITING.zip",
+        "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/6604e1784c6a9a14152660bfe06f2887a6d91c47/UI_E2E_WRITING.zip",
+        "extension": "zip",
+        "hash": "6604e1784c6a9a14152660bfe06f2887a6d91c47",
+        "mime": "application/zip",
+        "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b",
+        "localSha256": "ccf6700076cd8e6cb881640f95c15390472524c6aa9b4f4836cdeb02daa5e457",
+        "bytes": 1280742
+      }
+    },
+    {
+      "id": "UI_E2E_SPEAKING",
+      "caseId": 8033,
+      "status": "failed",
+      "resultHash": "77e7e2e50d3bc074873b8652a7c74804427c470b",
+      "attachment": {
+        "filename": "UI_E2E_SPEAKING.zip",
+        "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/462e914fd0a5594e61f2a17c92cec05c72165dc1/UI_E2E_SPEAKING.zip",
+        "extension": "zip",
+        "hash": "462e914fd0a5594e61f2a17c92cec05c72165dc1",
+        "mime": "application/zip",
+        "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b",
+        "localSha256": "4d9d578db7be54851533d1df6b3a6b69b328194ebb0edc65ede0e5b6938eab59",
+        "bytes": 1265458
+      }
+    }
+  ],
+  "writeVerification": "Initial qase_ci_report claimed completion, but raw GET showed in_progress with 17 untested and no results. After verifying that zero results existed, recorded all 17 once with qase_result_record and explicitly completed run38. Raw readback then matched 4 passed/11 failed/2 blocked, end_time and 17 attachments. No earlier result was overwritten."
+}

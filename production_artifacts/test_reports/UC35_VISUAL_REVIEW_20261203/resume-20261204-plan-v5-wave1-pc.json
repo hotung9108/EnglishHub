@@ -1,0 +1,11 @@
+{
+  "previousQueue": "resume-20261204-plan-v4.json",
+  "note": "Wave 1 PC checkpoint: targeted fixes + Q7 + Q9 + LOGOUT_005 viewport fix",
+  "tasks": [
+    {
+      "id": "pc-verified-fixes-and-q7q9",
+      "device": "pc",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-pc-fixes-selection.json"
+    }
+  ]
+}

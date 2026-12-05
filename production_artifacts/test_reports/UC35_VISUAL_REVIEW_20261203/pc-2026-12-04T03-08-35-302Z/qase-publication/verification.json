@@ -1,0 +1,42 @@
+{
+  "at": "2026-12-04T03:22:09.095Z",
+  "run": 51,
+  "cases": 3,
+  "uniqueCases": 3,
+  "attachments": 3,
+  "results": [
+    {
+      "filename": "UC35-pc-UC013-UC013_EXT_PUBLISH_EMPTY_DRAFT_REJECTED.zip",
+      "bytes": 1583962,
+      "sha256": "cd704a9523f804f798fe446794787a49970921b30c106c165a8cd5c9160f9e58",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-UC024-CEG_JRN_001.zip",
+      "bytes": 2449519,
+      "sha256": "06ee618f441a10400b16cd914888238981053f01f73cf169c829745642d74c23",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-UC030-JOURNEY_004.zip",
+      "bytes": 2675091,
+      "sha256": "63fd06c175cc46453028063328eb51b450eff92bc1f2a1949f6cab31b430982f",
+      "verified": true
+    }
+  ],
+  "runStats": {
+    "total": 3,
+    "statuses": {
+      "failed": 2,
+      "blocked": 1
+    },
+    "untested": 0,
+    "passed": 0,
+    "failed": 2,
+    "blocked": 1,
+    "skipped": 0,
+    "retest": 0,
+    "in_progress": 0,
+    "invalid": 0
+  }
+}

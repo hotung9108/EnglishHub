@@ -1,0 +1,26 @@
+[
+  {
+    "device": "pc",
+    "runId": 44,
+    "folder": "pc-visual-additions-canonical-publication",
+    "cases": 8,
+    "attachments": 106,
+    "note": "Same executions as technical runs42/43; count once"
+  },
+  {
+    "device": "tablet",
+    "dir": "tablet-2026-12-03T13-31-11-840Z",
+    "folder": "tablet-2026-12-03T13-31-11-840Z/qase-publication",
+    "runId": 45,
+    "cases": 8,
+    "attachments": 106
+  },
+  {
+    "device": "mobile",
+    "dir": "mobile-2026-12-03T13-33-24-825Z",
+    "folder": "mobile-2026-12-03T13-33-24-825Z/qase-publication",
+    "runId": 46,
+    "cases": 8,
+    "attachments": 106
+  }
+]

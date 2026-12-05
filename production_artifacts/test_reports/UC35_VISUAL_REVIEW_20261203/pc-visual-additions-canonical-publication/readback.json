@@ -1,0 +1,726 @@
+{
+  "at": "2026-12-03T13:47:41.939Z",
+  "run": {
+    "id": 44,
+    "title": "[03/12/2026][PC] 8 ca bổ sung UI — công bố chính, cùng execution với run42/43",
+    "stats": {
+      "total": 8,
+      "statuses": {
+        "passed": 8
+      },
+      "untested": 0,
+      "passed": 8,
+      "failed": 0,
+      "blocked": 0,
+      "skipped": 0,
+      "retest": 0,
+      "in_progress": 0,
+      "invalid": 0
+    },
+    "status": 1,
+    "start_time": "2026-12-03T13:44:19+00:00",
+    "end_time": "2026-12-03T13:45:57+00:00"
+  },
+  "items": [
+    {
+      "case_id": 8056,
+      "status": "passed",
+      "hash": "7bf17af84bb3ed22e034173155926cb4766d0142",
+      "attachments": [
+        {
+          "size": 2359413,
+          "mime": "application/zip",
+          "filename": "UC35-pc-UC019-VIS_UC019_WARNING_1_EMPTY.zip",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/d6d2ca411f16441eb25e4aa22ef9d19c66ac8509/UC35-pc-UC019-VIS_UC019_WARNING_1_EMPTY.zip"
+        },
+        {
+          "size": 73572,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_1_EMPTY-001-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/5391b43a60bb7a419b57c646565c38dd25beb217/UC35-pc-VIS_UC019_WARNING_1_EMPTY-001-step.png"
+        },
+        {
+          "size": 74180,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_1_EMPTY-002-settled-001.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/3c0fd1890cb5657d90de43e5e96ed9667ba378c9/UC35-pc-VIS_UC019_WARNING_1_EMPTY-002-settled-001.png"
+        },
+        {
+          "size": 74080,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_1_EMPTY-fullpage-001.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/e88130a09bc11261caeea47110106d7f3932dce2/UC35-pc-VIS_UC019_WARNING_1_EMPTY-fullpage-001.png"
+        },
+        {
+          "size": 114719,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_1_EMPTY-003-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/eddf8124a1e1136080d4a30a312e581afe8d16f1/UC35-pc-VIS_UC019_WARNING_1_EMPTY-003-step.png"
+        },
+        {
+          "size": 114729,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_1_EMPTY-004-settled-002.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/b47648c9c5e7daa8752bdb1b96c059ea42a5984d/UC35-pc-VIS_UC019_WARNING_1_EMPTY-004-settled-002.png"
+        },
+        {
+          "size": 114693,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_1_EMPTY-fullpage-002.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/e7c37b7c1e035d1998fa026047ce9c211a623e50/UC35-pc-VIS_UC019_WARNING_1_EMPTY-fullpage-002.png"
+        },
+        {
+          "size": 115776,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_1_EMPTY-005-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/4324cf846f770c001bff1f361e0d7203a10ca0de/UC35-pc-VIS_UC019_WARNING_1_EMPTY-005-step.png"
+        },
+        {
+          "size": 115225,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_1_EMPTY-006-settled-003.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/58d8e1413655b25dfef2d92c998ff8eb57b23462/UC35-pc-VIS_UC019_WARNING_1_EMPTY-006-settled-003.png"
+        },
+        {
+          "size": 115162,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_1_EMPTY-fullpage-003.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/f5f86eeb77532c498946f786db950ebe6b38957b/UC35-pc-VIS_UC019_WARNING_1_EMPTY-fullpage-003.png"
+        },
+        {
+          "size": 116371,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_1_EMPTY-007-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/66586705277333a2e0d3f8b8e2179fe4d3ef98f3/UC35-pc-VIS_UC019_WARNING_1_EMPTY-007-step.png"
+        },
+        {
+          "size": 115565,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_1_EMPTY-008-settled-004.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/8983d577eb49eac80205ba607a793f920d47f4c6/UC35-pc-VIS_UC019_WARNING_1_EMPTY-008-settled-004.png"
+        },
+        {
+          "size": 115510,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_1_EMPTY-fullpage-004.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/21f9a0efe0ef34ac37b1f1e5a14ec8fb1c6bb8fc/UC35-pc-VIS_UC019_WARNING_1_EMPTY-fullpage-004.png"
+        },
+        {
+          "size": 113409,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_1_EMPTY-009-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/1debf4b5a2b755edada85c88f9ceece0c86158d1/UC35-pc-VIS_UC019_WARNING_1_EMPTY-009-step.png"
+        },
+        {
+          "size": 113688,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_1_EMPTY-010-settled-005.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/f83ef4523d5684778b03f7729172448ea30fcada/UC35-pc-VIS_UC019_WARNING_1_EMPTY-010-settled-005.png"
+        },
+        {
+          "size": 113629,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_1_EMPTY-fullpage-005.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/7b1d94cdca6fd28b1a3f6f837dfd0eb4c36d2588/UC35-pc-VIS_UC019_WARNING_1_EMPTY-fullpage-005.png"
+        },
+        {
+          "size": 123519,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_1_EMPTY-011-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/daf92a034569cf28cd913e364abcc04648971cea/UC35-pc-VIS_UC019_WARNING_1_EMPTY-011-step.png"
+        },
+        {
+          "size": 123511,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_1_EMPTY-012-settled-006.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/092a1d185e99591367dbac93d566c775a502d548/UC35-pc-VIS_UC019_WARNING_1_EMPTY-012-settled-006.png"
+        },
+        {
+          "size": 123481,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_1_EMPTY-fullpage-006.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/f1816fd12525645ceeac1bde177b84fc5342cf60/UC35-pc-VIS_UC019_WARNING_1_EMPTY-fullpage-006.png"
+        },
+        {
+          "size": 112669,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_1_EMPTY-013-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/7cc42e33ecc95b051c655b170f012bf33f3f1d16/UC35-pc-VIS_UC019_WARNING_1_EMPTY-013-step.png"
+        },
+        {
+          "size": 112669,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_1_EMPTY-014-settled-007.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/894f934193b17d6cdbe7d013c19e48e195a44bbe/UC35-pc-VIS_UC019_WARNING_1_EMPTY-014-settled-007.png"
+        },
+        {
+          "size": 112637,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_1_EMPTY-fullpage-007.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/683e7f238e194323077915f09beeb46e1d7f3dd0/UC35-pc-VIS_UC019_WARNING_1_EMPTY-fullpage-007.png"
+        },
+        {
+          "size": 112681,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_1_EMPTY-015-final.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/2404eb37b85e98c9757ab216dd5e54d7a2d91837/UC35-pc-VIS_UC019_WARNING_1_EMPTY-015-final.png"
+        }
+      ],
+      "comment": "Bằng chứng giao diện thực tế — UC019 / VIS_UC019_WARNING_1_EMPTY / pc.\nThực thi: 2026-12-03T13:30:35.736Z → 2026-12-03T13:31:00.524Z.\nChrome: {'name': 'Chrome', 'version': '158.0.8127.89', 'headless': False}; viewport CSS: {'width': 1366, 'height': 768, 'mobile': False}.\nTriển khai: {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T13:30:06.971Z'}. SHA triển khai NOT_VERIFIED.\nProcedure SHA256: f1135672b8ad0c560b39a8ae4f907b9c9e6d45042104dadf3564ef6cb11141c4; commit local: fb6c719d27aebb1607a098c497bd2de9cf845123, dirty.\nRaw procedure: PASSED. Phân loại mới cho run này: passed.\nCác assertion đã triển khai hoàn tất trong phạm vi case; chưa nghiệm thu toàn bộ UC.\nActual: Các assertion được triển khai đã hoàn tất.\nẢnh: 22; ZIP có execution JSON, checkpoints, dữ liệu đã che bí mật và viewer HTML.\nCó ảnh checkpoint/settled/fullpage; settled chỉ chứng minh trạng thái quan sát ổn định, không thay assertion nghiệp vụ.\nPhạm vi mọi luồng của UC: NOT_VERIFIED. Lượt này gồm 2 case, không phải kiểm thử đầy đủ 35 UC hoặc ba thiết bị.\nKhông sửa kết quả lịch sử; không sửa sản phẩm.\nCÔNG BỐ LẠI KỸ THUẬT: cùng execution PC với run42/43, không phải chạy UI mới. Chỉ dùng run44 để tổng hợp; không đếm trùng lịch sử kỹ thuật. Hai nhóm case giữ procedure hash gốc riêng; FE asset/ETag khớp, backend SHA chưa xác minh."
+    },
+    {
+      "case_id": 8055,
+      "status": "passed",
+      "hash": "ee708db025788d23cc5d8aaca09c80038bdc8250",
+      "attachments": [
+        {
+          "size": 1673359,
+          "mime": "application/zip",
+          "filename": "UC35-pc-UC019-VIS_UC019_WARNING_3_EMPTY.zip",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/f90f4a7e77ef9021b714b8a5a2a8c83d358edf6a/UC35-pc-UC019-VIS_UC019_WARNING_3_EMPTY.zip"
+        },
+        {
+          "size": 73658,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_3_EMPTY-001-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/b7512ffa93d485134654c7487b99bacd47412f5e/UC35-pc-VIS_UC019_WARNING_3_EMPTY-001-step.png"
+        },
+        {
+          "size": 73728,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_3_EMPTY-002-settled-001.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/6504f7a08faa01f8714749b66c17fc4335ba30b8/UC35-pc-VIS_UC019_WARNING_3_EMPTY-002-settled-001.png"
+        },
+        {
+          "size": 73631,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_3_EMPTY-fullpage-001.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/12d93ed3b446238b40fbab71b5b7aaa4804aaea8/UC35-pc-VIS_UC019_WARNING_3_EMPTY-fullpage-001.png"
+        },
+        {
+          "size": 114520,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_3_EMPTY-003-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/9848a410699a195794db59dc0d5c9de791959871/UC35-pc-VIS_UC019_WARNING_3_EMPTY-003-step.png"
+        },
+        {
+          "size": 114521,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_3_EMPTY-004-settled-002.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/a51db3bf846faf73bf57527b9cc28f0c056899ee/UC35-pc-VIS_UC019_WARNING_3_EMPTY-004-settled-002.png"
+        },
+        {
+          "size": 114466,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_3_EMPTY-fullpage-002.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/d4c0a09d06c4d92f96011cffa8851c5e0d4eba0f/UC35-pc-VIS_UC019_WARNING_3_EMPTY-fullpage-002.png"
+        },
+        {
+          "size": 112248,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_3_EMPTY-005-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/ab1126b02075581d261adb71ac52dd76bb501d9d/UC35-pc-VIS_UC019_WARNING_3_EMPTY-005-step.png"
+        },
+        {
+          "size": 112537,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_3_EMPTY-006-settled-003.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/384142c9fe433b76e5c420b6e0dd824423ac9a7b/UC35-pc-VIS_UC019_WARNING_3_EMPTY-006-settled-003.png"
+        },
+        {
+          "size": 112491,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_3_EMPTY-fullpage-003.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/469ee9c5d8626dec27592937666d7fb1c8cee5a8/UC35-pc-VIS_UC019_WARNING_3_EMPTY-fullpage-003.png"
+        },
+        {
+          "size": 122321,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_3_EMPTY-007-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/b6d6fab9348bc3cd607768c44d6a08e8b2acc1b5/UC35-pc-VIS_UC019_WARNING_3_EMPTY-007-step.png"
+        },
+        {
+          "size": 122323,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_3_EMPTY-008-settled-004.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/217104fa3164be47eb40e9bca64cae374a884849/UC35-pc-VIS_UC019_WARNING_3_EMPTY-008-settled-004.png"
+        },
+        {
+          "size": 122281,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_3_EMPTY-fullpage-004.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/6b87940f62ef4b4a291c210d11e4446ce679d0b5/UC35-pc-VIS_UC019_WARNING_3_EMPTY-fullpage-004.png"
+        },
+        {
+          "size": 111999,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_3_EMPTY-009-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/581ffba37d30867bc1f61f4ae6e905543a2c1386/UC35-pc-VIS_UC019_WARNING_3_EMPTY-009-step.png"
+        },
+        {
+          "size": 111999,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_3_EMPTY-010-settled-005.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/c694d6a1a41210bd54f0b8e0467008a6eb29f6dc/UC35-pc-VIS_UC019_WARNING_3_EMPTY-010-settled-005.png"
+        },
+        {
+          "size": 111953,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_3_EMPTY-fullpage-005.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/be897b1ece5a5d108f8a61b4205c340fcff96009/UC35-pc-VIS_UC019_WARNING_3_EMPTY-fullpage-005.png"
+        },
+        {
+          "size": 111999,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC019_WARNING_3_EMPTY-011-final.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/9c3cd896c73a17a8260a60056bcc9a32fd91cb8d/UC35-pc-VIS_UC019_WARNING_3_EMPTY-011-final.png"
+        }
+      ],
+      "comment": "Bằng chứng giao diện thực tế — UC019 / VIS_UC019_WARNING_3_EMPTY / pc.\nThực thi: 2026-12-03T13:30:15.775Z → 2026-12-03T13:30:35.662Z.\nChrome: {'name': 'Chrome', 'version': '158.0.8127.89', 'headless': False}; viewport CSS: {'width': 1366, 'height': 768, 'mobile': False}.\nTriển khai: {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T13:30:06.971Z'}. SHA triển khai NOT_VERIFIED.\nProcedure SHA256: f1135672b8ad0c560b39a8ae4f907b9c9e6d45042104dadf3564ef6cb11141c4; commit local: fb6c719d27aebb1607a098c497bd2de9cf845123, dirty.\nRaw procedure: PASSED. Phân loại mới cho run này: passed.\nCác assertion đã triển khai hoàn tất trong phạm vi case; chưa nghiệm thu toàn bộ UC.\nActual: Các assertion được triển khai đã hoàn tất.\nẢnh: 16; ZIP có execution JSON, checkpoints, dữ liệu đã che bí mật và viewer HTML.\nCó ảnh checkpoint/settled/fullpage; settled chỉ chứng minh trạng thái quan sát ổn định, không thay assertion nghiệp vụ.\nPhạm vi mọi luồng của UC: NOT_VERIFIED. Lượt này gồm 2 case, không phải kiểm thử đầy đủ 35 UC hoặc ba thiết bị.\nKhông sửa kết quả lịch sử; không sửa sản phẩm.\nCÔNG BỐ LẠI KỸ THUẬT: cùng execution PC với run42/43, không phải chạy UI mới. Chỉ dùng run44 để tổng hợp; không đếm trùng lịch sử kỹ thuật. Hai nhóm case giữ procedure hash gốc riêng; FE asset/ETag khớp, backend SHA chưa xác minh."
+    },
+    {
+      "case_id": 8054,
+      "status": "passed",
+      "hash": "623420089f8fbe40c93faa85f0bfa89e87860d32",
+      "attachments": [
+        {
+          "size": 510820,
+          "mime": "application/zip",
+          "filename": "UC35-pc-UC008-VIS_UC008_STUDENT_CLOSE_DENIED.zip",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/9ac06b418ac8724eba8ff60253facca4c9ea9291/UC35-pc-UC008-VIS_UC008_STUDENT_CLOSE_DENIED.zip"
+        },
+        {
+          "size": 73121,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_CLOSE_DENIED-001-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/733b48cc807f403ca48fa8e82f3641c60a1affa5/UC35-pc-VIS_UC008_STUDENT_CLOSE_DENIED-001-step.png"
+        },
+        {
+          "size": 73645,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_CLOSE_DENIED-002-settled-001.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/1d66c0d9a6f41b5c832c0c11ad804f0e7985a54c/UC35-pc-VIS_UC008_STUDENT_CLOSE_DENIED-002-settled-001.png"
+        },
+        {
+          "size": 73552,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_CLOSE_DENIED-fullpage-001.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/be578d83871edff6c1c13fa1e2995a4c9b83a4b3/UC35-pc-VIS_UC008_STUDENT_CLOSE_DENIED-fullpage-001.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_CLOSE_DENIED-003-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/3c789cb58ef9b3531ac2bbdca6e686e1b85a0d24/UC35-pc-VIS_UC008_STUDENT_CLOSE_DENIED-003-step.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_CLOSE_DENIED-004-settled-002.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/b91fd1fed28d6bde77eb56bd53b91d43d7064d03/UC35-pc-VIS_UC008_STUDENT_CLOSE_DENIED-004-settled-002.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_CLOSE_DENIED-fullpage-002.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/306758c569ce94d3c579184b0571c4c2b89b39a6/UC35-pc-VIS_UC008_STUDENT_CLOSE_DENIED-fullpage-002.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_CLOSE_DENIED-005-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/d78859f50cbcf82c24b369234c5e07a68687f1d3/UC35-pc-VIS_UC008_STUDENT_CLOSE_DENIED-005-step.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_CLOSE_DENIED-006-settled-003.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/27ca5a1d27ef401ce384ee360bfa6b5c81e87075/UC35-pc-VIS_UC008_STUDENT_CLOSE_DENIED-006-settled-003.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_CLOSE_DENIED-fullpage-003.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/e934816fff698b4b98c0e4e4b104fe315c331f8f/UC35-pc-VIS_UC008_STUDENT_CLOSE_DENIED-fullpage-003.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_CLOSE_DENIED-007-final.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/ef85aa0c8cd2b39de13675cfdde1d606e7c4a492/UC35-pc-VIS_UC008_STUDENT_CLOSE_DENIED-007-final.png"
+        }
+      ],
+      "comment": "Bằng chứng giao diện thực tế — UC008 / VIS_UC008_STUDENT_CLOSE_DENIED / pc.\nThực thi: 2026-12-03T13:28:39.279Z → 2026-12-03T13:28:50.155Z.\nChrome: {'name': 'Chrome', 'version': '158.0.8127.89', 'headless': False}; viewport CSS: {'width': 1366, 'height': 768, 'mobile': False}.\nTriển khai: {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T13:26:44.959Z'}. SHA triển khai NOT_VERIFIED.\nProcedure SHA256: 76ad628e61655f83910da78a07bf31a4f41a2fc06923064aceac13cab0578317; commit local: fb6c719d27aebb1607a098c497bd2de9cf845123, dirty.\nRaw procedure: PASSED. Phân loại mới cho run này: passed.\nCác assertion đã triển khai hoàn tất trong phạm vi case; chưa nghiệm thu toàn bộ UC.\nActual: Các assertion được triển khai đã hoàn tất.\nẢnh: 10; ZIP có execution JSON, checkpoints, dữ liệu đã che bí mật và viewer HTML.\nCó ảnh checkpoint/settled/fullpage; settled chỉ chứng minh trạng thái quan sát ổn định, không thay assertion nghiệp vụ.\nPhạm vi mọi luồng của UC: NOT_VERIFIED. Lượt này gồm 8 case, không phải kiểm thử đầy đủ 35 UC hoặc ba thiết bị.\nKhông sửa kết quả lịch sử; không sửa sản phẩm.\nCÔNG BỐ LẠI KỸ THUẬT: cùng execution PC với run42/43, không phải chạy UI mới. Chỉ dùng run44 để tổng hợp; không đếm trùng lịch sử kỹ thuật. Hai nhóm case giữ procedure hash gốc riêng; FE asset/ETag khớp, backend SHA chưa xác minh."
+    },
+    {
+      "case_id": 8053,
+      "status": "passed",
+      "hash": "069932ec9c7246a24a2569a0dcd4de574039ad84",
+      "attachments": [
+        {
+          "size": 510888,
+          "mime": "application/zip",
+          "filename": "UC35-pc-UC008-VIS_UC008_STUDENT_EDIT_DENIED.zip",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/4001df0f7c1fc91a3e403f37bb1699d4a704042d/UC35-pc-UC008-VIS_UC008_STUDENT_EDIT_DENIED.zip"
+        },
+        {
+          "size": 73120,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_EDIT_DENIED-001-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/25426bfbb9926c01bb954710a76080e4cc300793/UC35-pc-VIS_UC008_STUDENT_EDIT_DENIED-001-step.png"
+        },
+        {
+          "size": 73645,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_EDIT_DENIED-002-settled-001.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/1bb6f939316bf903269d8334005fde0912a5e851/UC35-pc-VIS_UC008_STUDENT_EDIT_DENIED-002-settled-001.png"
+        },
+        {
+          "size": 73555,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_EDIT_DENIED-fullpage-001.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/208ac2e00cc50a3e44aa471e698882371898bed8/UC35-pc-VIS_UC008_STUDENT_EDIT_DENIED-fullpage-001.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_EDIT_DENIED-003-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/e660f73abb24f78d6e14feab0eb21af6e345e382/UC35-pc-VIS_UC008_STUDENT_EDIT_DENIED-003-step.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_EDIT_DENIED-004-settled-002.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/0b5c45a7481609fe165c9b8f0854e3ef67140c21/UC35-pc-VIS_UC008_STUDENT_EDIT_DENIED-004-settled-002.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_EDIT_DENIED-fullpage-002.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/87c1273f89b5dce474cf7958de91cf60b8db289e/UC35-pc-VIS_UC008_STUDENT_EDIT_DENIED-fullpage-002.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_EDIT_DENIED-005-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/c90a5a89855adcbeb5c94fdf8e9b04ab0772c80c/UC35-pc-VIS_UC008_STUDENT_EDIT_DENIED-005-step.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_EDIT_DENIED-006-settled-003.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/4313849efad253373e727a83ebb10d59d49a22ab/UC35-pc-VIS_UC008_STUDENT_EDIT_DENIED-006-settled-003.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_EDIT_DENIED-fullpage-003.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/c4a30703c7d4bf9b84f0730c7a48a11d8265a8ef/UC35-pc-VIS_UC008_STUDENT_EDIT_DENIED-fullpage-003.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_EDIT_DENIED-007-final.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/66192510ceb54b1e784eaa6d00b2aa7a2f05417a/UC35-pc-VIS_UC008_STUDENT_EDIT_DENIED-007-final.png"
+        }
+      ],
+      "comment": "Bằng chứng giao diện thực tế — UC008 / VIS_UC008_STUDENT_EDIT_DENIED / pc.\nThực thi: 2026-12-03T13:28:30.790Z → 2026-12-03T13:28:39.216Z.\nChrome: {'name': 'Chrome', 'version': '158.0.8127.89', 'headless': False}; viewport CSS: {'width': 1366, 'height': 768, 'mobile': False}.\nTriển khai: {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T13:26:44.959Z'}. SHA triển khai NOT_VERIFIED.\nProcedure SHA256: 76ad628e61655f83910da78a07bf31a4f41a2fc06923064aceac13cab0578317; commit local: fb6c719d27aebb1607a098c497bd2de9cf845123, dirty.\nRaw procedure: PASSED. Phân loại mới cho run này: passed.\nCác assertion đã triển khai hoàn tất trong phạm vi case; chưa nghiệm thu toàn bộ UC.\nActual: Các assertion được triển khai đã hoàn tất.\nẢnh: 10; ZIP có execution JSON, checkpoints, dữ liệu đã che bí mật và viewer HTML.\nCó ảnh checkpoint/settled/fullpage; settled chỉ chứng minh trạng thái quan sát ổn định, không thay assertion nghiệp vụ.\nPhạm vi mọi luồng của UC: NOT_VERIFIED. Lượt này gồm 8 case, không phải kiểm thử đầy đủ 35 UC hoặc ba thiết bị.\nKhông sửa kết quả lịch sử; không sửa sản phẩm.\nCÔNG BỐ LẠI KỸ THUẬT: cùng execution PC với run42/43, không phải chạy UI mới. Chỉ dùng run44 để tổng hợp; không đếm trùng lịch sử kỹ thuật. Hai nhóm case giữ procedure hash gốc riêng; FE asset/ETag khớp, backend SHA chưa xác minh."
+    },
+    {
+      "case_id": 8052,
+      "status": "passed",
+      "hash": "abb88445c794c739394b32f8795b78ee7dbe84dd",
+      "attachments": [
+        {
+          "size": 510767,
+          "mime": "application/zip",
+          "filename": "UC35-pc-UC008-VIS_UC008_STUDENT_CREATE_DENIED.zip",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/feb5d474210b72745fef44b932b2bd449aead7aa/UC35-pc-UC008-VIS_UC008_STUDENT_CREATE_DENIED.zip"
+        },
+        {
+          "size": 73121,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_CREATE_DENIED-001-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/615550619f9c134b8bb4d99484ba5357d8655bc7/UC35-pc-VIS_UC008_STUDENT_CREATE_DENIED-001-step.png"
+        },
+        {
+          "size": 73645,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_CREATE_DENIED-002-settled-001.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/536f0681321bebfcdae10b7d6b82f7af515ebdc1/UC35-pc-VIS_UC008_STUDENT_CREATE_DENIED-002-settled-001.png"
+        },
+        {
+          "size": 73553,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_CREATE_DENIED-fullpage-001.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/162c3a518e9cb36f92f1f1fb2e39f999dea84395/UC35-pc-VIS_UC008_STUDENT_CREATE_DENIED-fullpage-001.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_CREATE_DENIED-003-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/6eccd933c2cfffbb82721a97f29cf355fc4d1bb5/UC35-pc-VIS_UC008_STUDENT_CREATE_DENIED-003-step.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_CREATE_DENIED-004-settled-002.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/36f54ae64e4bf407aed9ae0b7ddd06a469cd8af5/UC35-pc-VIS_UC008_STUDENT_CREATE_DENIED-004-settled-002.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_CREATE_DENIED-fullpage-002.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/7178c1df4d0363430e7b69b671e8c5b225fbfa9a/UC35-pc-VIS_UC008_STUDENT_CREATE_DENIED-fullpage-002.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_CREATE_DENIED-005-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/f6a04d8a635eb27472ac1a5008ecb42e5a4b2fdf/UC35-pc-VIS_UC008_STUDENT_CREATE_DENIED-005-step.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_CREATE_DENIED-006-settled-003.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/18aaee35e5366689c9a2e61ddee53eb1a718bbce/UC35-pc-VIS_UC008_STUDENT_CREATE_DENIED-006-settled-003.png"
+        },
+        {
+          "size": 46325,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_CREATE_DENIED-fullpage-003.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/7ca7cd349af08a112b2977751e086048a4778261/UC35-pc-VIS_UC008_STUDENT_CREATE_DENIED-fullpage-003.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_STUDENT_CREATE_DENIED-007-final.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/c0b594142eb1faf389b5b99a5b4b70b6d9fae47c/UC35-pc-VIS_UC008_STUDENT_CREATE_DENIED-007-final.png"
+        }
+      ],
+      "comment": "Bằng chứng giao diện thực tế — UC008 / VIS_UC008_STUDENT_CREATE_DENIED / pc.\nThực thi: 2026-12-03T13:28:20.576Z → 2026-12-03T13:28:30.719Z.\nChrome: {'name': 'Chrome', 'version': '158.0.8127.89', 'headless': False}; viewport CSS: {'width': 1366, 'height': 768, 'mobile': False}.\nTriển khai: {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T13:26:44.959Z'}. SHA triển khai NOT_VERIFIED.\nProcedure SHA256: 76ad628e61655f83910da78a07bf31a4f41a2fc06923064aceac13cab0578317; commit local: fb6c719d27aebb1607a098c497bd2de9cf845123, dirty.\nRaw procedure: PASSED. Phân loại mới cho run này: passed.\nCác assertion đã triển khai hoàn tất trong phạm vi case; chưa nghiệm thu toàn bộ UC.\nActual: Các assertion được triển khai đã hoàn tất.\nẢnh: 10; ZIP có execution JSON, checkpoints, dữ liệu đã che bí mật và viewer HTML.\nCó ảnh checkpoint/settled/fullpage; settled chỉ chứng minh trạng thái quan sát ổn định, không thay assertion nghiệp vụ.\nPhạm vi mọi luồng của UC: NOT_VERIFIED. Lượt này gồm 8 case, không phải kiểm thử đầy đủ 35 UC hoặc ba thiết bị.\nKhông sửa kết quả lịch sử; không sửa sản phẩm.\nCÔNG BỐ LẠI KỸ THUẬT: cùng execution PC với run42/43, không phải chạy UI mới. Chỉ dùng run44 để tổng hợp; không đếm trùng lịch sử kỹ thuật. Hai nhóm case giữ procedure hash gốc riêng; FE asset/ETag khớp, backend SHA chưa xác minh."
+    },
+    {
+      "case_id": 8051,
+      "status": "passed",
+      "hash": "2b4233b4afdf9ea602817ff91bc5427951653987",
+      "attachments": [
+        {
+          "size": 736386,
+          "mime": "application/zip",
+          "filename": "UC35-pc-UC008-VIS_UC008_TEACHER_CLOSE_DENIED.zip",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/b7fc65aad199b744af63674a44afcdb59cda6508/UC35-pc-UC008-VIS_UC008_TEACHER_CLOSE_DENIED.zip"
+        },
+        {
+          "size": 57163,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_CLOSE_DENIED-001-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/bc039630773dd3e8a6d0366cd499d2c677f7ee2a/UC35-pc-VIS_UC008_TEACHER_CLOSE_DENIED-001-step.png"
+        },
+        {
+          "size": 147101,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_CLOSE_DENIED-002-settled-001.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/29e4a3554c373c4999a88c27c19160d48f5c2039/UC35-pc-VIS_UC008_TEACHER_CLOSE_DENIED-002-settled-001.png"
+        },
+        {
+          "size": 245625,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_CLOSE_DENIED-fullpage-001.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/095dc259fb0d4952a769cfb5a634942b135de955/UC35-pc-VIS_UC008_TEACHER_CLOSE_DENIED-fullpage-001.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_CLOSE_DENIED-003-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/2764a58342d85e51aa8c0a4a57ad224447895fb8/UC35-pc-VIS_UC008_TEACHER_CLOSE_DENIED-003-step.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_CLOSE_DENIED-004-settled-002.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/3172e1133dda44791c77e820fb005201e7dd89ed/UC35-pc-VIS_UC008_TEACHER_CLOSE_DENIED-004-settled-002.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_CLOSE_DENIED-fullpage-002.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/0480b788ea62a63c0eecc7abded9b9f6c64b5385/UC35-pc-VIS_UC008_TEACHER_CLOSE_DENIED-fullpage-002.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_CLOSE_DENIED-005-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/e186abbe24ee0fe7628b04932d351e94f54ae84f/UC35-pc-VIS_UC008_TEACHER_CLOSE_DENIED-005-step.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_CLOSE_DENIED-006-settled-003.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/c593f9c289289b2e75765ab0e819c11544281e0c/UC35-pc-VIS_UC008_TEACHER_CLOSE_DENIED-006-settled-003.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_CLOSE_DENIED-fullpage-003.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/950c809a408cd92556cc9e0581f79a460d9eb3cf/UC35-pc-VIS_UC008_TEACHER_CLOSE_DENIED-fullpage-003.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_CLOSE_DENIED-007-final.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/b35186363f333fe65aeab992d097be89b5b7cf48/UC35-pc-VIS_UC008_TEACHER_CLOSE_DENIED-007-final.png"
+        }
+      ],
+      "comment": "Bằng chứng giao diện thực tế — UC008 / VIS_UC008_TEACHER_CLOSE_DENIED / pc.\nThực thi: 2026-12-03T13:28:07.996Z → 2026-12-03T13:28:20.494Z.\nChrome: {'name': 'Chrome', 'version': '158.0.8127.89', 'headless': False}; viewport CSS: {'width': 1366, 'height': 768, 'mobile': False}.\nTriển khai: {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T13:26:44.959Z'}. SHA triển khai NOT_VERIFIED.\nProcedure SHA256: 76ad628e61655f83910da78a07bf31a4f41a2fc06923064aceac13cab0578317; commit local: fb6c719d27aebb1607a098c497bd2de9cf845123, dirty.\nRaw procedure: PASSED. Phân loại mới cho run này: passed.\nCác assertion đã triển khai hoàn tất trong phạm vi case; chưa nghiệm thu toàn bộ UC.\nActual: Các assertion được triển khai đã hoàn tất.\nẢnh: 10; ZIP có execution JSON, checkpoints, dữ liệu đã che bí mật và viewer HTML.\nCó ảnh checkpoint/settled/fullpage; settled chỉ chứng minh trạng thái quan sát ổn định, không thay assertion nghiệp vụ.\nPhạm vi mọi luồng của UC: NOT_VERIFIED. Lượt này gồm 8 case, không phải kiểm thử đầy đủ 35 UC hoặc ba thiết bị.\nKhông sửa kết quả lịch sử; không sửa sản phẩm.\nCÔNG BỐ LẠI KỸ THUẬT: cùng execution PC với run42/43, không phải chạy UI mới. Chỉ dùng run44 để tổng hợp; không đếm trùng lịch sử kỹ thuật. Hai nhóm case giữ procedure hash gốc riêng; FE asset/ETag khớp, backend SHA chưa xác minh."
+    },
+    {
+      "case_id": 8050,
+      "status": "passed",
+      "hash": "479d9c8323d369a820fb3e58d0fca559dbca557d",
+      "attachments": [
+        {
+          "size": 646936,
+          "mime": "application/zip",
+          "filename": "UC35-pc-UC008-VIS_UC008_TEACHER_EDIT_DENIED.zip",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/484e15edcca0f974735a0ef24758255688417e0a/UC35-pc-UC008-VIS_UC008_TEACHER_EDIT_DENIED.zip"
+        },
+        {
+          "size": 35059,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_EDIT_DENIED-001-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/8dd8f4a98f7505c01c5578fc676799eb49f62ec0/UC35-pc-VIS_UC008_TEACHER_EDIT_DENIED-001-step.png"
+        },
+        {
+          "size": 132351,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_EDIT_DENIED-002-settled-001.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fd9290aac84ec3d9f91a209c6ec5325a2db5ff9c/UC35-pc-VIS_UC008_TEACHER_EDIT_DENIED-002-settled-001.png"
+        },
+        {
+          "size": 192601,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_EDIT_DENIED-fullpage-001.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/759729b1934330ab7d5ee6cb91cc2307cb6f3801/UC35-pc-VIS_UC008_TEACHER_EDIT_DENIED-fullpage-001.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_EDIT_DENIED-003-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/ac68049d30771b8477798d358e58ddefc3e18e3b/UC35-pc-VIS_UC008_TEACHER_EDIT_DENIED-003-step.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_EDIT_DENIED-004-settled-002.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/2dbcb8508e198c972c424085e94ee88e4d982dcd/UC35-pc-VIS_UC008_TEACHER_EDIT_DENIED-004-settled-002.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_EDIT_DENIED-fullpage-002.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/e604a2ec1b704bdb3797be04646331200ad0edbf/UC35-pc-VIS_UC008_TEACHER_EDIT_DENIED-fullpage-002.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_EDIT_DENIED-005-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/30d71a3b58392f0f4ea0ea7e012388f647dee6bd/UC35-pc-VIS_UC008_TEACHER_EDIT_DENIED-005-step.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_EDIT_DENIED-006-settled-003.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/e7c87a790fa86171ef1bff944ce827ff4bc17de3/UC35-pc-VIS_UC008_TEACHER_EDIT_DENIED-006-settled-003.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_EDIT_DENIED-fullpage-003.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/6d34e0efc6cf6f50e09310fce19431bbe0f4b0ce/UC35-pc-VIS_UC008_TEACHER_EDIT_DENIED-fullpage-003.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_EDIT_DENIED-007-final.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/8718bcf3bb56b596eed719601e3a345f1104edd2/UC35-pc-VIS_UC008_TEACHER_EDIT_DENIED-007-final.png"
+        }
+      ],
+      "comment": "Bằng chứng giao diện thực tế — UC008 / VIS_UC008_TEACHER_EDIT_DENIED / pc.\nThực thi: 2026-12-03T13:27:30.389Z → 2026-12-03T13:27:41.840Z.\nChrome: {'name': 'Chrome', 'version': '158.0.8127.89', 'headless': False}; viewport CSS: {'width': 1366, 'height': 768, 'mobile': False}.\nTriển khai: {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T13:26:44.959Z'}. SHA triển khai NOT_VERIFIED.\nProcedure SHA256: 76ad628e61655f83910da78a07bf31a4f41a2fc06923064aceac13cab0578317; commit local: fb6c719d27aebb1607a098c497bd2de9cf845123, dirty.\nRaw procedure: PASSED. Phân loại mới cho run này: passed.\nCác assertion đã triển khai hoàn tất trong phạm vi case; chưa nghiệm thu toàn bộ UC.\nActual: Các assertion được triển khai đã hoàn tất.\nẢnh: 10; ZIP có execution JSON, checkpoints, dữ liệu đã che bí mật và viewer HTML.\nCó ảnh checkpoint/settled/fullpage; settled chỉ chứng minh trạng thái quan sát ổn định, không thay assertion nghiệp vụ.\nPhạm vi mọi luồng của UC: NOT_VERIFIED. Lượt này gồm 8 case, không phải kiểm thử đầy đủ 35 UC hoặc ba thiết bị.\nKhông sửa kết quả lịch sử; không sửa sản phẩm.\nCÔNG BỐ LẠI KỸ THUẬT: cùng execution PC với run42/43, không phải chạy UI mới. Chỉ dùng run44 để tổng hợp; không đếm trùng lịch sử kỹ thuật. Hai nhóm case giữ procedure hash gốc riêng; FE asset/ETag khớp, backend SHA chưa xác minh."
+    },
+    {
+      "case_id": 8049,
+      "status": "passed",
+      "hash": "afdb27eaf28c8c17cc9542a7b8d8853f0f2fd148",
+      "attachments": [
+        {
+          "size": 641136,
+          "mime": "application/zip",
+          "filename": "UC35-pc-UC008-VIS_UC008_TEACHER_CREATE_DENIED.zip",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/ede883ae24a373ca4588f8d294e8ed0f616604a1/UC35-pc-UC008-VIS_UC008_TEACHER_CREATE_DENIED.zip"
+        },
+        {
+          "size": 77998,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_CREATE_DENIED-001-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/9d58e5b7ff2e7b30f571b998c9bf790bbebddd37/UC35-pc-VIS_UC008_TEACHER_CREATE_DENIED-001-step.png"
+        },
+        {
+          "size": 112114,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_CREATE_DENIED-002-settled-001.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/5ca229b380ab4bb3388072baa4b087c7cb9a4f18/UC35-pc-VIS_UC008_TEACHER_CREATE_DENIED-002-settled-001.png"
+        },
+        {
+          "size": 162749,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_CREATE_DENIED-fullpage-001.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/cff3169c61ce24d4235a4cf502b6ccef306f4dc0/UC35-pc-VIS_UC008_TEACHER_CREATE_DENIED-fullpage-001.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_CREATE_DENIED-003-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/758e5a9400bd672cb1d9443711baac278da97e0b/UC35-pc-VIS_UC008_TEACHER_CREATE_DENIED-003-step.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_CREATE_DENIED-004-settled-002.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/acc640ebbdfaef753305152502d2552fec200974/UC35-pc-VIS_UC008_TEACHER_CREATE_DENIED-004-settled-002.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_CREATE_DENIED-fullpage-002.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/4f12ac21796ed6f6070aeb8d8c2ffd973bd55ae6/UC35-pc-VIS_UC008_TEACHER_CREATE_DENIED-fullpage-002.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_CREATE_DENIED-005-step.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/c1ff40a91bb0a39a26a3811bbdd3aabe41b0fb5e/UC35-pc-VIS_UC008_TEACHER_CREATE_DENIED-005-step.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_CREATE_DENIED-006-settled-003.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/2a5ebdecfca91c17e31f4235139099c84ad190cd/UC35-pc-VIS_UC008_TEACHER_CREATE_DENIED-006-settled-003.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_CREATE_DENIED-fullpage-003.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/636669cd0b40b93ed9c8c278213295835c4560f3/UC35-pc-VIS_UC008_TEACHER_CREATE_DENIED-fullpage-003.png"
+        },
+        {
+          "size": 46329,
+          "mime": "image/png",
+          "filename": "UC35-pc-VIS_UC008_TEACHER_CREATE_DENIED-007-final.png",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/ecfa40617521d9cc1898ebc8490770629bb13ec9/UC35-pc-VIS_UC008_TEACHER_CREATE_DENIED-007-final.png"
+        }
+      ],
+      "comment": "Bằng chứng giao diện thực tế — UC008 / VIS_UC008_TEACHER_CREATE_DENIED / pc.\nThực thi: 2026-12-03T13:26:54.796Z → 2026-12-03T13:27:04.905Z.\nChrome: {'name': 'Chrome', 'version': '158.0.8127.89', 'headless': False}; viewport CSS: {'width': 1366, 'height': 768, 'mobile': False}.\nTriển khai: {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T13:26:44.959Z'}. SHA triển khai NOT_VERIFIED.\nProcedure SHA256: 76ad628e61655f83910da78a07bf31a4f41a2fc06923064aceac13cab0578317; commit local: fb6c719d27aebb1607a098c497bd2de9cf845123, dirty.\nRaw procedure: PASSED. Phân loại mới cho run này: passed.\nCác assertion đã triển khai hoàn tất trong phạm vi case; chưa nghiệm thu toàn bộ UC.\nActual: Các assertion được triển khai đã hoàn tất.\nẢnh: 10; ZIP có execution JSON, checkpoints, dữ liệu đã che bí mật và viewer HTML.\nCó ảnh checkpoint/settled/fullpage; settled chỉ chứng minh trạng thái quan sát ổn định, không thay assertion nghiệp vụ.\nPhạm vi mọi luồng của UC: NOT_VERIFIED. Lượt này gồm 8 case, không phải kiểm thử đầy đủ 35 UC hoặc ba thiết bị.\nKhông sửa kết quả lịch sử; không sửa sản phẩm.\nCÔNG BỐ LẠI KỸ THUẬT: cùng execution PC với run42/43, không phải chạy UI mới. Chỉ dùng run44 để tổng hợp; không đếm trùng lịch sử kỹ thuật. Hai nhóm case giữ procedure hash gốc riêng; FE asset/ETag khớp, backend SHA chưa xác minh."
+    }
+  ]
+}

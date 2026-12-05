@@ -1,0 +1,255 @@
+{
+  "E2E_JOURNEY_LISTENING": {
+    "pc": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    },
+    "tablet": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    },
+    "mobile": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    }
+  },
+  "E2E_JOURNEY_READING": {
+    "pc": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    },
+    "tablet": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    },
+    "mobile": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    }
+  },
+  "E2E_JOURNEY_SPEAKING": {
+    "pc": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    },
+    "tablet": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    },
+    "mobile": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    }
+  },
+  "E2E_JOURNEY_WRITING": {
+    "pc": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    },
+    "tablet": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    },
+    "mobile": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    }
+  },
+  "UC020_EXT_RETURN_FROM_OVERVIEW_TO_WORKSPACE": {
+    "pc": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    },
+    "tablet": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    },
+    "mobile": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    }
+  },
+  "UI_ACC_001": {
+    "pc": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    },
+    "tablet": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    },
+    "mobile": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    }
+  },
+  "UI_ACC_002": {
+    "pc": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    },
+    "tablet": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    },
+    "mobile": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    }
+  },
+  "UI_CLASS_002": {
+    "pc": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    },
+    "tablet": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    },
+    "mobile": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    }
+  },
+  "UI_DRAFT_001": {
+    "pc": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    },
+    "tablet": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    },
+    "mobile": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    }
+  },
+  "UI_MEMBER_001": {
+    "pc": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    },
+    "tablet": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    },
+    "mobile": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    }
+  },
+  "UI_NAV_001": {
+    "pc": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    },
+    "tablet": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    },
+    "mobile": {
+      "status": null,
+      "run": null,
+      "images": null,
+      "asset": null,
+      "reason": null
+    }
+  }
+}

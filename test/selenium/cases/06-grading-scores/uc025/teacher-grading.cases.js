@@ -28,7 +28,9 @@ GRD_008:manual(async(ctx,ui,data)=>{ui.timeout=AI_UI_WAIT_MS;await ctx.step('Yê
     const actual=await ctx.pool.get('teacher',`/gradings/${data.grading.id}`);await ctx.evidence('ai-writing',actual);assert.ok(actual.aiFeedback);assert.notEqual(actual.status,'COMPLETED','AI suggestion must not finalize teacher grade');
     const suggestion=await aiSuggestion(ctx,data);await ctx.evidence('ai-suggestion',suggestion);
     assert.ok(Number.isFinite(suggestion.suggestedScore));
-    await ui.has(new RegExp(`(?:Điểm AI đề xuất|AI Suggested(?: Score)?)\\s*:?\\s*${escapeRegex(suggestion.suggestedScore)}\\s*\\/\\s*10`,'i'));
+    // Equivalent numeric formatting (3 vs 3.0) must not block the review flow.
+    // This fixture uses maxScore=10; retain the value and scale assertions.
+    await ui.has(new RegExp(`(?:Điểm AI đề xuất|AI Suggested(?: Score)?)\\s*:?\\s*${escapeRegex(suggestion.suggestedScore)}(?:[.,]0+)?\\s*\\/\\s*10(?:[.,]0+)?(?:\\s|$)`,'i'));
     const annotation=suggestion.annotations?.find(a=>a.source==='AI'&&a.reviewStatus==='PENDING');
     if(!annotation)throw new Blocked('AI không tạo annotation cần duyệt trong bài mẫu này; chưa kiểm được nhánh Duyệt/Từ chối, không coi thiếu dữ liệu AI là nút UI hỏng.');
     const review=async(pattern,state)=>{

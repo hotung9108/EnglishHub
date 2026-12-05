@@ -101,7 +101,10 @@ export async function customAssignment(ctx, {
   }
 
   if (status !== 'DRAFT') {
+    if(status==='CLOSED')await ctx.pool.request(owner,'PATCH',`/assignments/${created.id}/status`,{status:'PUBLISHED'});
     await ctx.pool.request(owner, 'PATCH', `/assignments/${created.id}/status`, { status });
+    const persisted=await ctx.pool.get(owner,`/assignments/${created.id}`);
+    assert.equal(persisted.status,status,'Fixture must persist the requested lifecycle state');
   }
 
   const first = createdModules[0];

@@ -1,0 +1,162 @@
+{
+  "verifiedAt": "2026-11-30T15:23:14.433052+00:00",
+  "repository": "hotung9108/EnglishHub",
+  "newIssues": 11,
+  "comments": 8,
+  "allVerified": true,
+  "transport": "GitHub CLI; MCP create returned403, no mutations through MCP",
+  "results": [
+    {
+      "kind": "issue",
+      "number": 472,
+      "url": "https://github.com/hotung9108/EnglishHub/issues/472",
+      "bodyMatches": true,
+      "state": "open",
+      "key": "nav"
+    },
+    {
+      "kind": "issue",
+      "number": 473,
+      "url": "https://github.com/hotung9108/EnglishHub/issues/473",
+      "bodyMatches": true,
+      "state": "open",
+      "key": "badges"
+    },
+    {
+      "kind": "issue",
+      "number": 474,
+      "url": "https://github.com/hotung9108/EnglishHub/issues/474",
+      "bodyMatches": true,
+      "state": "open",
+      "key": "filter"
+    },
+    {
+      "kind": "issue",
+      "number": 475,
+      "url": "https://github.com/hotung9108/EnglishHub/issues/475",
+      "bodyMatches": true,
+      "state": "open",
+      "key": "dates"
+    },
+    {
+      "kind": "issue",
+      "number": 476,
+      "url": "https://github.com/hotung9108/EnglishHub/issues/476",
+      "bodyMatches": true,
+      "state": "open",
+      "key": "email"
+    },
+    {
+      "kind": "issue",
+      "number": 477,
+      "url": "https://github.com/hotung9108/EnglishHub/issues/477",
+      "bodyMatches": true,
+      "state": "open",
+      "key": "draft"
+    },
+    {
+      "kind": "issue",
+      "number": 478,
+      "url": "https://github.com/hotung9108/EnglishHub/issues/478",
+      "bodyMatches": true,
+      "state": "open",
+      "key": "capacityUI"
+    },
+    {
+      "kind": "issue",
+      "number": 479,
+      "url": "https://github.com/hotung9108/EnglishHub/issues/479",
+      "bodyMatches": true,
+      "state": "open",
+      "key": "capacityBE"
+    },
+    {
+      "kind": "issue",
+      "number": 480,
+      "url": "https://github.com/hotung9108/EnglishHub/issues/480",
+      "bodyMatches": true,
+      "state": "open",
+      "key": "oracle"
+    },
+    {
+      "kind": "issue",
+      "number": 481,
+      "url": "https://github.com/hotung9108/EnglishHub/issues/481",
+      "bodyMatches": true,
+      "state": "open",
+      "key": "policy"
+    },
+    {
+      "kind": "issue",
+      "number": 482,
+      "url": "https://github.com/hotung9108/EnglishHub/issues/482",
+      "bodyMatches": true,
+      "state": "open",
+      "key": "aggregate"
+    },
+    {
+      "kind": "comment",
+      "issue": 340,
+      "url": "https://github.com/hotung9108/EnglishHub/issues/340#issuecomment-7282831524",
+      "bodyMatches": true,
+      "stateUnchanged": true,
+      "state": "closed"
+    },
+    {
+      "kind": "comment",
+      "issue": 343,
+      "url": "https://github.com/hotung9108/EnglishHub/issues/343#issuecomment-7282832228",
+      "bodyMatches": true,
+      "stateUnchanged": true,
+      "state": "closed"
+    },
+    {
+      "kind": "comment",
+      "issue": 441,
+      "url": "https://github.com/hotung9108/EnglishHub/issues/441#issuecomment-7282832925",
+      "bodyMatches": true,
+      "stateUnchanged": true,
+      "state": "open"
+    },
+    {
+      "kind": "comment",
+      "issue": 367,
+      "url": "https://github.com/hotung9108/EnglishHub/issues/367#issuecomment-7282833704",
+      "bodyMatches": true,
+      "stateUnchanged": true,
+      "state": "closed"
+    },
+    {
+      "kind": "comment",
+      "issue": 352,
+      "url": "https://github.com/hotung9108/EnglishHub/issues/352#issuecomment-7282834558",
+      "bodyMatches": true,
+      "stateUnchanged": true,
+      "state": "open"
+    },
+    {
+      "kind": "comment",
+      "issue": 358,
+      "url": "https://github.com/hotung9108/EnglishHub/issues/358#issuecomment-7282835341",
+      "bodyMatches": true,
+      "stateUnchanged": true,
+      "state": "open"
+    },
+    {
+      "kind": "comment",
+      "issue": 415,
+      "url": "https://github.com/hotung9108/EnglishHub/issues/415#issuecomment-7282836053",
+      "bodyMatches": true,
+      "stateUnchanged": true,
+      "state": "open"
+    },
+    {
+      "kind": "comment",
+      "issue": 416,
+      "url": "https://github.com/hotung9108/EnglishHub/issues/416#issuecomment-7282836921",
+      "bodyMatches": true,
+      "stateUnchanged": true,
+      "state": "open"
+    }
+  ]
+}

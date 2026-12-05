@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-03T14:33:00.270066+00:00",
+  "runs": [
+    {
+      "run": "pc-2026-12-03T13-09-10-421Z",
+      "results": 232,
+      "total": 272,
+      "terminal": false
+    },
+    {
+      "run": "tablet-2026-12-03T13-09-42-258Z",
+      "results": 201,
+      "total": 439,
+      "terminal": false
+    },
+    {
+      "run": "mobile-2026-12-03T13-09-52-445Z",
+      "results": 199,
+      "total": 439,
+      "terminal": false
+    }
+  ],
+  "gallery": {
+    "runs": 28,
+    "caseExecutions": 1320,
+    "images": 8735,
+    "ucWithImages": 35
+  }
+}

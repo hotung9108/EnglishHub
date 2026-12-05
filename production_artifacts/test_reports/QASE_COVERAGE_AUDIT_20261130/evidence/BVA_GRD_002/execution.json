@@ -1,0 +1,78 @@
+{
+  "id": "BVA_GRD_002",
+  "addedInCampaign": "DEEP_TESTING_6_TECHNIQUES_2026-11-30",
+  "group": "Chấm điểm",
+  "requirement": "UC024",
+  "title": "Phân tích giá trị biên BVA: Điểm âm (-0.1) và điểm vượt trần (10.1) bị từ chối",
+  "precondition": "Giáo viên mở màn hình chấm bài",
+  "steps": "1. Nhập điểm -0.1 -> thử lưu.\n2. Nhập điểm 10.1 -> thử lưu.\n3. Kiểm tra dữ liệu trong CSDL.",
+  "testData": "Điểm -0.1 và 10.1",
+  "expected": "Hệ thống từ chối lưu cả 2 giá trị vi phạm biên và không ghi đè điểm cũ.",
+  "priority": "Cao",
+  "qaseSyncStatus": "SYNCHRONIZED",
+  "qaseCaseId": 8010,
+  "requirementDecisionIds": [
+    "SRS-UC024",
+    "DEC-GRADING-PRECISION"
+  ],
+  "assertionReview": "Strict assertions revised by QASE_COVERAGE_AUDIT_20261130; execution status is separate",
+  "startedAt": "2026-11-30T13:15:47.595Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-30T13:15:47.596Z",
+      "status": "PASSED",
+      "durationMs": 409
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-30T13:15:48.006Z",
+      "status": "PASSED",
+      "durationMs": 4427
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated teacher fixture",
+      "at": "2026-11-30T13:15:52.433Z",
+      "status": "PASSED",
+      "durationMs": 1699
+    },
+    {
+      "phase": "Execution",
+      "description": "Reject each invalid score separately and preserve saved grade",
+      "at": "2026-11-30T13:15:54.196Z",
+      "status": "PASSED",
+      "durationMs": 11794
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-30T13:16:06.127Z",
+      "status": "PASSED",
+      "durationMs": 61
+    }
+  ],
+  "screenshots": [
+    "BVA_GRD_002/001-step.png",
+    "BVA_GRD_002/002-step.png",
+    "BVA_GRD_002/003-final.png"
+  ],
+  "evidence": [
+    "BVA_GRD_002/invalid-score--0_1.json",
+    "BVA_GRD_002/invalid-score-10_1.json",
+    "BVA_GRD_002/browser-network-and-loading.json",
+    "BVA_GRD_002/api-responses.json"
+  ],
+  "actualData": {
+    "assignmentId": 2249,
+    "title": "SEL1796044470886bc70de-WRITING-d449907dfe",
+    "submissionId": 1652,
+    "skill": "WRITING",
+    "maxScore": 10
+  },
+  "status": "PASSED",
+  "durationMs": 18594,
+  "finishedAt": "2026-11-30T13:16:06.189Z"
+}

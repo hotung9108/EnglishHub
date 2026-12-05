@@ -1,0 +1,659 @@
+{
+  "at": "2026-12-03T13:49:11.253Z",
+  "run": 46,
+  "cases": 8,
+  "uniqueCases": 8,
+  "attachments": 106,
+  "results": [
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_CREATE_DENIED-004-settled-002.png",
+      "bytes": 36950,
+      "sha256": "778fbbb01088b2c50bc2b1af402b2a56c56251860fd1463cef1dc1769afbe500",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_CREATE_DENIED-003-step.png",
+      "bytes": 36950,
+      "sha256": "778fbbb01088b2c50bc2b1af402b2a56c56251860fd1463cef1dc1769afbe500",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_CREATE_DENIED-001-step.png",
+      "bytes": 44799,
+      "sha256": "2216d16d00eea589cf9cc5b3e842cbd89c50603352a8b35715745d04928f35c1",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_CREATE_DENIED-005-step.png",
+      "bytes": 36950,
+      "sha256": "778fbbb01088b2c50bc2b1af402b2a56c56251860fd1463cef1dc1769afbe500",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_CREATE_DENIED-006-settled-003.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_CREATE_DENIED-fullpage-002.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_CREATE_DENIED-007-final.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_CREATE_DENIED-fullpage-003.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_3_EMPTY-001-step.png",
+      "bytes": 38174,
+      "sha256": "28656a1b3271d2674556da6867838498a0d26aad479817a4120efa44159eb7ea",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_3_EMPTY-002-settled-001.png",
+      "bytes": 38174,
+      "sha256": "28656a1b3271d2674556da6867838498a0d26aad479817a4120efa44159eb7ea",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_CREATE_DENIED-fullpage-001.png",
+      "bytes": 127377,
+      "sha256": "fc0cf95e036d36043ce0067c00fde955e68fd0c27c0aa78344bf8e5a734d8eaf",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_3_EMPTY-fullpage-001.png",
+      "bytes": 37634,
+      "sha256": "aa75fc035857ce2cb53469c134c0bcc4950fa9c2ac9342348da42197ec7ce54a",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_3_EMPTY-003-step.png",
+      "bytes": 53597,
+      "sha256": "2a4e34e5e2278c79729907db2a3cad6d9aad0eba69136be79b4e137a9007bc79",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_3_EMPTY-fullpage-002.png",
+      "bytes": 67252,
+      "sha256": "e288bd1a143823c539e6e339c35c1d8813d2b3facd38d587bc9212d9d22bef43",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_3_EMPTY-004-settled-002.png",
+      "bytes": 53584,
+      "sha256": "5a011f88eecbf33dc1d4701731e91dd1bb2188cea95602b1c1aebb4962a3f99a",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_CREATE_DENIED-002-settled-001.png",
+      "bytes": 41392,
+      "sha256": "bd42278a4a1c36449e4850c9aa87c51e5b82ec3b9cb367f54160ebebaf0ff0d5",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_3_EMPTY-005-step.png",
+      "bytes": 51405,
+      "sha256": "222115522d8dffa6d5fc8d6facd1d1d962dda156c2986559167d2dce44295e84",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_3_EMPTY-006-settled-003.png",
+      "bytes": 51405,
+      "sha256": "03dc4af2122e4d067c3dcaef6a388587cafc6b8a9d852f7f2ca2f921bd02700c",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_3_EMPTY-fullpage-003.png",
+      "bytes": 65013,
+      "sha256": "75a60b5087881fe58b68cce30544090f81d3449b261cdf66d3bdf5cf1f580752",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_3_EMPTY-008-settled-004.png",
+      "bytes": 53885,
+      "sha256": "d129d0c60f7de616ebbddf596659f8fe72b74b964f1ec86deb6eb8266a1f87c1",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_3_EMPTY-009-step.png",
+      "bytes": 47616,
+      "sha256": "31629d575dd470552f49d65e759fcdea3beb5fa4d95e7627771cce2839cb56b0",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-UC008-VIS_UC008_TEACHER_CREATE_DENIED.zip",
+      "bytes": 452469,
+      "sha256": "497ff5a1eab3bc19a9472a57cf7d9c139151e99f7ee774ce14fa2c9f3186825d",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_3_EMPTY-fullpage-004.png",
+      "bytes": 69492,
+      "sha256": "04c37e58b1a7e4fb8b498d73847eb9b7c60099248282ef74655ceaafe459310f",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_3_EMPTY-007-step.png",
+      "bytes": 53881,
+      "sha256": "4a3c04b39773073ca930013b479d29feede50a19e83d2231bc2b8871dee44bae",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_3_EMPTY-010-settled-005.png",
+      "bytes": 47610,
+      "sha256": "eb84780ebde79aa6cc166576bfe5df5a9acbbf76a1091b82384731fc271ac4c6",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_3_EMPTY-011-final.png",
+      "bytes": 46575,
+      "sha256": "5a1b4b01a25b30d337c238e4525d177d5d644b38aad9c470b416406a1cb67e5b",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_3_EMPTY-fullpage-005.png",
+      "bytes": 64588,
+      "sha256": "ab4a6b98558a16e418502ae9e8629556b81affaf1b97a769a0bf6558ca06a96e",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_EDIT_DENIED-002-settled-001.png",
+      "bytes": 40202,
+      "sha256": "e3d1e75369ee98f24629436ebe95174538aa19ab14ac466ca2ee0a93a09c4fbf",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_EDIT_DENIED-001-step.png",
+      "bytes": 24264,
+      "sha256": "d0dc8cd4a23cd479f0bcd1c21865867f6d7574522dca6746d74b17bf91f4d033",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-UC019-VIS_UC019_WARNING_3_EMPTY.zip",
+      "bytes": 825574,
+      "sha256": "6a676b28a77e84074d9918c2205ea63535bbbd5a5354f322a2389c15adde98b1",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_EDIT_DENIED-003-step.png",
+      "bytes": 36950,
+      "sha256": "778fbbb01088b2c50bc2b1af402b2a56c56251860fd1463cef1dc1769afbe500",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_EDIT_DENIED-fullpage-002.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_EDIT_DENIED-004-settled-002.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_EDIT_DENIED-005-step.png",
+      "bytes": 36950,
+      "sha256": "778fbbb01088b2c50bc2b1af402b2a56c56251860fd1463cef1dc1769afbe500",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_EDIT_DENIED-007-final.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_EDIT_DENIED-fullpage-001.png",
+      "bytes": 162675,
+      "sha256": "16f03aac74c6e234fc98d46403e97e097cceafbe04fe8b467c7d2744eff284c5",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_EDIT_DENIED-006-settled-003.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_EDIT_DENIED-fullpage-003.png",
+      "bytes": 36950,
+      "sha256": "778fbbb01088b2c50bc2b1af402b2a56c56251860fd1463cef1dc1769afbe500",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_1_EMPTY-fullpage-001.png",
+      "bytes": 37634,
+      "sha256": "aa75fc035857ce2cb53469c134c0bcc4950fa9c2ac9342348da42197ec7ce54a",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_1_EMPTY-001-step.png",
+      "bytes": 38174,
+      "sha256": "28656a1b3271d2674556da6867838498a0d26aad479817a4120efa44159eb7ea",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_1_EMPTY-002-settled-001.png",
+      "bytes": 38174,
+      "sha256": "28656a1b3271d2674556da6867838498a0d26aad479817a4120efa44159eb7ea",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-UC008-VIS_UC008_TEACHER_EDIT_DENIED.zip",
+      "bytes": 463595,
+      "sha256": "3e2b4f28e7c80361ab41d74276ec61aa99c10606da4466f690be96caa4e82438",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_1_EMPTY-003-step.png",
+      "bytes": 53597,
+      "sha256": "2a4e34e5e2278c79729907db2a3cad6d9aad0eba69136be79b4e137a9007bc79",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_1_EMPTY-004-settled-002.png",
+      "bytes": 53598,
+      "sha256": "a1af6eeb546fb1c2bf657d8b4849516194c632e5f39e3e52d63d236e114df8a0",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_1_EMPTY-006-settled-003.png",
+      "bytes": 50518,
+      "sha256": "f9848cfecc79b7b439bd9a75c88b6ff394b17a5f9b92e3039bd61cf7fa1eee4c",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_1_EMPTY-fullpage-002.png",
+      "bytes": 67258,
+      "sha256": "2f28ddafaf9de9ffe19fcd283aa4581d3a4eb8ebdcdd199b9effc6cc1cee9ba1",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_1_EMPTY-005-step.png",
+      "bytes": 50978,
+      "sha256": "52984c3de5b98de2644609701b227a29790a2d164dececd664eef87e50ef2200",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_1_EMPTY-007-step.png",
+      "bytes": 51119,
+      "sha256": "6ead53c04e58f5bfa8aef2d13df6905820f53e06d83ece5ae384fe4de2da700a",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_1_EMPTY-fullpage-003.png",
+      "bytes": 67803,
+      "sha256": "c0278f1b50b5ebf08caafac12f02248013887992aad44e7fe29f91eef3a5525e",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_1_EMPTY-008-settled-004.png",
+      "bytes": 50565,
+      "sha256": "f1a8583f1dc6baab5ea3606b60a610ef301c73ecdd5a29bc669b55200761f8ba",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_1_EMPTY-fullpage-004.png",
+      "bytes": 67852,
+      "sha256": "2e01fd7eeb7d0d20ea1795bb10627bffa10e4876b37b0a3024012299052208e3",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_1_EMPTY-010-settled-005.png",
+      "bytes": 48590,
+      "sha256": "a57a64de14d1cf5232175778ece580f7286779d0f23a302bcce78d3c7a0e1e46",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_1_EMPTY-009-step.png",
+      "bytes": 48796,
+      "sha256": "4ff7827d2ae1df9f769ec509fc7ba8e6cd7037b62bc3715d7fa3f7a03ebbfc2e",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-UC019-VIS_UC019_WARNING_1_EMPTY.zip",
+      "bytes": 1150878,
+      "sha256": "b3005c664b0dfcab2e9273edd7f4f24ed43b1a4a5876390e35695712dc7db898",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_1_EMPTY-011-step.png",
+      "bytes": 53629,
+      "sha256": "31557bf01eb643e30c5375b2f9660acef64066bfd59eb86eb46eedfb1ab9648d",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_1_EMPTY-fullpage-005.png",
+      "bytes": 65642,
+      "sha256": "1e60c1e8d4f7d4bf81ae38485f6eeb6a37f7029439de763c5816c654d7f190b3",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_1_EMPTY-012-settled-006.png",
+      "bytes": 53633,
+      "sha256": "4c088a1cf20c4dae5963d4698f9139d3816184e4df75eaad2934384b0bfdfede",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_1_EMPTY-013-step.png",
+      "bytes": 47657,
+      "sha256": "2f6e92c55a1209526284eebb7ab903814e448b1b44e0ccbdedb5ac9d1bc10773",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_CLOSE_DENIED-001-step.png",
+      "bytes": 40118,
+      "sha256": "719d11e52d6484d74341489edf23d101ffa4472bad1f98bac5cef681cc115c69",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_CLOSE_DENIED-002-settled-001.png",
+      "bytes": 40351,
+      "sha256": "c8fccdb30f0703dd2fd97dc452fa16c329cbdcfd3dfac8749ad2bd53769cb473",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_1_EMPTY-014-settled-007.png",
+      "bytes": 47673,
+      "sha256": "5b1cfeca9207b9ecb3477ec475da37fc1c8c8602e6cd93aed212e7eabf588704",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_1_EMPTY-015-final.png",
+      "bytes": 47078,
+      "sha256": "a4ab813b9cbeae4cbf36de830f7ef138f1ba5c7c56c98ff81f7dc352dd4257a4",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_1_EMPTY-fullpage-007.png",
+      "bytes": 65080,
+      "sha256": "70a15f5d4439ba8f74b90e44a7ab909f3b1e29f02e042c919e570ee7dd0e67d5",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC019_WARNING_1_EMPTY-fullpage-006.png",
+      "bytes": 68468,
+      "sha256": "1952b0e107967d9784a93fa77f878c42ea7a38d1e274d7c4cbb56172c39eb721",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_CLOSE_DENIED-003-step.png",
+      "bytes": 36950,
+      "sha256": "778fbbb01088b2c50bc2b1af402b2a56c56251860fd1463cef1dc1769afbe500",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_CLOSE_DENIED-004-settled-002.png",
+      "bytes": 36950,
+      "sha256": "778fbbb01088b2c50bc2b1af402b2a56c56251860fd1463cef1dc1769afbe500",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_CLOSE_DENIED-005-step.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_CLOSE_DENIED-006-settled-003.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_CLOSE_DENIED-fullpage-002.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_CLOSE_DENIED-007-final.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_CLOSE_DENIED-fullpage-003.png",
+      "bytes": 36950,
+      "sha256": "778fbbb01088b2c50bc2b1af402b2a56c56251860fd1463cef1dc1769afbe500",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_CREATE_DENIED-fullpage-001.png",
+      "bytes": 37634,
+      "sha256": "aa75fc035857ce2cb53469c134c0bcc4950fa9c2ac9342348da42197ec7ce54a",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_CREATE_DENIED-002-settled-001.png",
+      "bytes": 38245,
+      "sha256": "d7ce57aca8c8fdbfc218752f0d01b0938cb0d77a884bb1430c3137a8b251667e",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_CREATE_DENIED-001-step.png",
+      "bytes": 38197,
+      "sha256": "c150fa7cac73ed0ab00a15a4b67cc363ecc6fb3345b934076708a93cfaebdf24",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-UC008-VIS_UC008_STUDENT_CREATE_DENIED.zip",
+      "bytes": 357186,
+      "sha256": "4edeb7d94b2e3681aec16d11188af42fbc82a031b4520da6bd6915bb7632d59d",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_CREATE_DENIED-004-settled-002.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_CREATE_DENIED-003-step.png",
+      "bytes": 36950,
+      "sha256": "778fbbb01088b2c50bc2b1af402b2a56c56251860fd1463cef1dc1769afbe500",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_CREATE_DENIED-fullpage-002.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_TEACHER_CLOSE_DENIED-fullpage-001.png",
+      "bytes": 214238,
+      "sha256": "d9434da0c8275a01e82b1e3ec7d41de12812f215224b365661c5d39d08a61c8e",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_CREATE_DENIED-006-settled-003.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_CREATE_DENIED-fullpage-003.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_CREATE_DENIED-005-step.png",
+      "bytes": 36950,
+      "sha256": "778fbbb01088b2c50bc2b1af402b2a56c56251860fd1463cef1dc1769afbe500",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_EDIT_DENIED-002-settled-001.png",
+      "bytes": 38197,
+      "sha256": "c150fa7cac73ed0ab00a15a4b67cc363ecc6fb3345b934076708a93cfaebdf24",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_CREATE_DENIED-007-final.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_EDIT_DENIED-001-step.png",
+      "bytes": 38202,
+      "sha256": "5da97c6752d655233ad216779d4ebb10434b866b5c064345311441633671e00d",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_EDIT_DENIED-fullpage-001.png",
+      "bytes": 37634,
+      "sha256": "aa75fc035857ce2cb53469c134c0bcc4950fa9c2ac9342348da42197ec7ce54a",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_EDIT_DENIED-004-settled-002.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-UC008-VIS_UC008_STUDENT_EDIT_DENIED.zip",
+      "bytes": 357123,
+      "sha256": "e9568e1502d7a09ecc7c0aeed7aad9c86c3dc9e5f07cb0470dcca9f8f68084cc",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_EDIT_DENIED-fullpage-002.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_EDIT_DENIED-003-step.png",
+      "bytes": 36950,
+      "sha256": "778fbbb01088b2c50bc2b1af402b2a56c56251860fd1463cef1dc1769afbe500",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_EDIT_DENIED-005-step.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_EDIT_DENIED-fullpage-003.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-UC008-VIS_UC008_TEACHER_CLOSE_DENIED.zip",
+      "bytes": 524779,
+      "sha256": "d7c56face60a68590c4df1f236173e17161af956cb843c31a1d24d439f05b688",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_EDIT_DENIED-007-final.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_EDIT_DENIED-006-settled-003.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_CLOSE_DENIED-001-step.png",
+      "bytes": 38197,
+      "sha256": "c150fa7cac73ed0ab00a15a4b67cc363ecc6fb3345b934076708a93cfaebdf24",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_CLOSE_DENIED-fullpage-001.png",
+      "bytes": 37634,
+      "sha256": "aa75fc035857ce2cb53469c134c0bcc4950fa9c2ac9342348da42197ec7ce54a",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_CLOSE_DENIED-003-step.png",
+      "bytes": 36950,
+      "sha256": "778fbbb01088b2c50bc2b1af402b2a56c56251860fd1463cef1dc1769afbe500",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_CLOSE_DENIED-004-settled-002.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_CLOSE_DENIED-002-settled-001.png",
+      "bytes": 38247,
+      "sha256": "4bab4df82ba3b9d7388100b1c93f6c53c4ddee0bb8b39d9179c1d778c92422ab",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_CLOSE_DENIED-fullpage-002.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_CLOSE_DENIED-005-step.png",
+      "bytes": 36950,
+      "sha256": "778fbbb01088b2c50bc2b1af402b2a56c56251860fd1463cef1dc1769afbe500",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_CLOSE_DENIED-006-settled-003.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_CLOSE_DENIED-fullpage-003.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-VIS_UC008_STUDENT_CLOSE_DENIED-007-final.png",
+      "bytes": 36958,
+      "sha256": "17174c738fb1a7cd6d9831bb7de450d4fffd3e68c905031121fbb5d76cd76561",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-UC008-VIS_UC008_STUDENT_CLOSE_DENIED.zip",
+      "bytes": 357268,
+      "sha256": "0a67e2f645b122ef394f1274f3b4747ddba348ead851097347afb914a499ba76",
+      "verified": true
+    }
+  ],
+  "runStats": {
+    "total": 8,
+    "statuses": {
+      "passed": 8
+    },
+    "untested": 0,
+    "passed": 8,
+    "failed": 0,
+    "blocked": 0,
+    "skipped": 0,
+    "retest": 0,
+    "in_progress": 0,
+    "invalid": 0
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "UI_CLASS_003",
+  "title": "Class archive and lifecycle are assessed against requirements",
+  "requirement": "UC008",
+  "requirementDecisionIds": [
+    "SRS-UC008",
+    "DEC-CLASS-LIFECYCLE"
+  ],
+  "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+  "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+  "steps": "Inspect class list filters and archive → close owned class → reload → reopen → inspect student visibility.",
+  "expected": "Close/reopen persists; archive/cancel removal remains a proposed scope change.",
+  "startedAt": "2026-11-30T13:46:15.690Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-30T13:46:15.691Z",
+      "status": "PASSED",
+      "durationMs": 446
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-30T13:46:16.137Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-30T13:46:16.139Z",
+      "status": "PASSED",
+      "durationMs": 1760
+    },
+    {
+      "phase": "Execution",
+      "description": "Inspect list and archive, then close and reopen owned class",
+      "at": "2026-11-30T13:46:17.994Z",
+      "status": "PASSED",
+      "durationMs": 9488
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-30T13:46:27.576Z",
+      "status": "PASSED",
+      "durationMs": 38
+    }
+  ],
+  "screenshots": [
+    "UI_CLASS_003/001-step.png",
+    "UI_CLASS_003/002-step.png",
+    "UI_CLASS_003/003-final.png"
+  ],
+  "evidence": [
+    "UI_CLASS_003/class-filters.json",
+    "UI_CLASS_003/class-archive.json",
+    "UI_CLASS_003/class-completed.json",
+    "UI_CLASS_003/class-reopened.json",
+    "UI_CLASS_003/browser-network-and-loading.json",
+    "UI_CLASS_003/api-responses.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "PASSED",
+  "durationMs": 11924,
+  "finishedAt": "2026-11-30T13:46:27.615Z"
+}

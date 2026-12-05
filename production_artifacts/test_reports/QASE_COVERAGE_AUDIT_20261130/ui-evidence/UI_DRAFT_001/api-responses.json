@@ -1,0 +1,40 @@
+[
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/classes/793/assignments",
+    "request": {
+      "title": "SEL1796046340755031cf2-WRITING-ab35dad60a",
+      "description": "Isolated SRS Selenium fixture",
+      "maxSubmissions": 2,
+      "openAt": "2026-11-29T13:47:04.037Z",
+      "closeAt": "2026-12-07T13:47:04.036Z"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo bài tập thành công.",
+      "id": 2263
+    },
+    "durationMs": 259,
+    "at": "2026-11-30T13:47:04.296Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/assignments/2263/modules",
+    "request": {
+      "skill": "WRITING",
+      "taskType": "ESSAY",
+      "orderIndex": 1,
+      "instructions": "SRS WRITING: describe daily practice in English.",
+      "maxScore": 10
+    },
+    "status": 201,
+    "response": {
+      "message": "Thêm module thành công.",
+      "id": 2341
+    },
+    "durationMs": 536,
+    "at": "2026-11-30T13:47:04.834Z"
+  }
+]

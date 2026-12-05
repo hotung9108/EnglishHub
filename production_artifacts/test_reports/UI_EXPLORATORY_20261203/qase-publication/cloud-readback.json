@@ -1,0 +1,1706 @@
+{
+  "run": {
+    "id": 39,
+    "title": "Kiểm thử UI có reviewer 03/12/2026 — kết quả thực thi và giới hạn",
+    "status": 0,
+    "stats": {
+      "total": 19,
+      "statuses": {
+        "untested": 19
+      },
+      "untested": 19,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "skipped": 0,
+      "retest": 0,
+      "in_progress": 0,
+      "invalid": 0
+    },
+    "description": "Nhập bằng chứng đã thực thi ngày03/12, không phải chạy lại khi upload. Thời gian trên là UTC (14:10:56–15:09:56 Việt Nam). 19case=17procedure Selenium+2kiểm tra Reading rỗng/Play native. Dự kiến6PASS/7FAIL/6BLOCKED. Giữ kết quả procedure đóng băng:4E2E BLOCKED ở oracle parentGRADED/#480; TCHR002 oracle cũ và WINDOW đề xuất chưa chốt. Case definitions hiện được làm rõ nguồn; frozen procedure/expected/log trongZIP là căn cứ result này. Không nghiệm thu policy mới;13ca chưa chạy đầy đủ nằm trong plan11, không ghi result. Asset /assets/index-0EoMi4FA.js; deployed SHA NOT_VERIFIED; Chrome158.0.8127.89; CSS1352×619. Local dirty HEADfb6c719 không thay SHA triển khai. Run38 giữ nguyên. Cleanup0lỗi; lớp801/803 lưu trữ doAPI409 lịch sử.",
+    "start_time": "2026-12-03T07:10:56+00:00",
+    "end_time": "2026-12-03T08:09:56+00:00"
+  },
+  "previousRun": {
+    "id": 38,
+    "status": 3,
+    "stats": {
+      "total": 17,
+      "statuses": {
+        "passed": 4,
+        "failed": 11,
+        "blocked": 2
+      },
+      "untested": 0,
+      "passed": 4,
+      "failed": 11,
+      "blocked": 2,
+      "skipped": 0,
+      "retest": 0,
+      "in_progress": 0,
+      "invalid": 0
+    }
+  },
+  "plan": {
+    "id": 11,
+    "title": "Kiểm lại UI/E2E và các quyết định UX ngày03/12/2026",
+    "description": "32ca:17ca giữID8017–8033,12ca theo quyết định issue481 và3ca khám phá bổ sung. Dùng để tạo lượt kiểm mới sau triển khai. Có bước, expected, nguồn và bằng chứng. 13ca mới chưa chạy đầy đủ; không kế thừa PASS từ run cũ. Khi kiểm phải ghi asset/SHA, môi trường, viewport, actual và defect; giữ lịch sử. Mục OBS03-CLASS-TEACHER cần nguồn expected trước nghiệm thu.",
+    "cases_count": 32,
+    "created": "2026-12-03 08:23:55",
+    "updated": "2026-12-03 08:23:55",
+    "created_at": "2026-12-03T08:23:55+00:00",
+    "updated_at": "2026-12-03T08:23:55+00:00",
+    "average_time": 0,
+    "cases": [
+      {
+        "case_id": 8017
+      },
+      {
+        "case_id": 8018
+      },
+      {
+        "case_id": 8019
+      },
+      {
+        "case_id": 8020
+      },
+      {
+        "case_id": 8021
+      },
+      {
+        "case_id": 8022
+      },
+      {
+        "case_id": 8023
+      },
+      {
+        "case_id": 8024
+      },
+      {
+        "case_id": 8025
+      },
+      {
+        "case_id": 8026
+      },
+      {
+        "case_id": 8027
+      },
+      {
+        "case_id": 8028
+      },
+      {
+        "case_id": 8029
+      },
+      {
+        "case_id": 8030
+      },
+      {
+        "case_id": 8031
+      },
+      {
+        "case_id": 8032
+      },
+      {
+        "case_id": 8033
+      },
+      {
+        "case_id": 8034
+      },
+      {
+        "case_id": 8035
+      },
+      {
+        "case_id": 8036
+      },
+      {
+        "case_id": 8037
+      },
+      {
+        "case_id": 8038
+      },
+      {
+        "case_id": 8039
+      },
+      {
+        "case_id": 8040
+      },
+      {
+        "case_id": 8041
+      },
+      {
+        "case_id": 8042
+      },
+      {
+        "case_id": 8043
+      },
+      {
+        "case_id": 8044
+      },
+      {
+        "case_id": 8045
+      },
+      {
+        "case_id": 8046
+      },
+      {
+        "case_id": 8047
+      },
+      {
+        "case_id": 8048
+      }
+    ]
+  },
+  "cases": [
+    {
+      "id": 8017,
+      "data": {
+        "id": 8017,
+        "title": "[UI_NAV_001] Lối tắt Quản lý tài khoản mở đúng trang",
+        "description": "Yêu cầu: UC004\nNguồn: SRS cuối21/11/2026 và test/requirements/approved.json.\nMã nội bộ: UI_NAV_001\nCode: test/selenium/common/flows/ui-audit.js\nChạy có reviewer: node test/selenium/tools/run-exploratory-review.mjs UI_NAV_001\nBốn trạng thái: đã thiết kế=CÓ; có code=CÓ cho assertion ghi trong procedure; đã chạy=CÓ ngày03/12/2026; đã đạt=XEM RESULT, không dùng automation để suy PASS.\nKết quả03/12 dùng procedure/hash đóng băng và được nhập run riêng; giữ run38/30-11 và snapshot case trước cập nhật.\nNguồn quyết định mới: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402\nQuyết định ẩn đáp án, hộp thoại mật khẩu, bỏ teacherCode và gộp Kho có case retest riêng; procedure cũ chưa chứng minh các thay đổi mới đạt.\nBằng chứng local: 2026-12-03T07-47-11-552Z/UI_NAV_001/; EXECUTION_REVIEW.md; SHA triển khai NOT_VERIFIED.\nKhông suy lỗi chỉ từ HTTP2xx/toast/element; kiểm dữ liệu đúng người/bài/lượt, reload và hậu điều kiện. Chưa kiểm35UC toàn vẹn.",
+        "preconditions": "Staging; dữ liệu tổng hợp có prefix riêng; quyền Admin/Teacher/Student đúng lớp và ngoài lớp. Ghi build/SHA nếu biết, thời gian, Chrome và viewport thực. Chuẩn bị dữ liệu bằng API không thay hành động UI đang kiểm.",
+        "postconditions": "Đối chiếu dữ liệu lưu theo steps; cleanup chỉ fixture sở hữu; ghi lớp phải lưu trữ do409. Giữ mọi lịch sử FAIL/BLOCKED. Che mật khẩu/token/URL ký.",
+        "steps": [
+          {
+            "hash": "5fbced21628487e23f722c8a02290190652ee35d",
+            "position": 1,
+            "action": "Từ Dashboard bấm Tạo lớp học mới, Báo cáo thống kê, Kiểm toán bài thi, Xem tất cả lớp và bốn KPI; trở về Dashboard giữa mỗi lần.",
+            "expected_result": "Mỗi lối tắt tới đúng nhóm route hợp lệ, không NotFound; lưu tám actual URL. Kiểm đường đi này không tự chứng minh nút Tạo lớp đã mở wizard."
+          },
+          {
+            "hash": "2b4b494a78c06ede2de4b8f585614d2583759131",
+            "position": 2,
+            "action": "Đăng nhập Admin, mở Dashboard, bấm Quản lý tài khoản.",
+            "expected_result": "Đích hợp lệ /admin/accounts, có nội dung quản lý tài khoản."
+          },
+          {
+            "hash": "717ef94d841b7a9b9480f126529109ba96deb172",
+            "position": 3,
+            "action": "Reload trang đích.",
+            "expected_result": "Không hiển thị NotFound/404."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 98161,
+            "mime": "application/zip",
+            "filename": "UI_NAV_001_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/5f302a56cdf66b3d31f5f1a8fb084c0d5f4d5557/UI_NAV_001_20261203.zip"
+          },
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 2,
+        "suite_id": 321
+      }
+    },
+    {
+      "id": 8018,
+      "data": {
+        "id": 8018,
+        "title": "[UI_ACC_001] Badge vai trò khớp tổng tài khoản trên mọi trang",
+        "description": "Yêu cầu: UC004\nNguồn: SRS cuối21/11/2026 và test/requirements/approved.json.\nMã nội bộ: UI_ACC_001\nCode: test/selenium/common/flows/ui-audit.js\nChạy có reviewer: node test/selenium/tools/run-exploratory-review.mjs UI_ACC_001\nBốn trạng thái: đã thiết kế=CÓ; có code=CÓ cho assertion ghi trong procedure; đã chạy=CÓ ngày03/12/2026; đã đạt=XEM RESULT, không dùng automation để suy PASS.\nKết quả03/12 dùng procedure/hash đóng băng và được nhập run riêng; giữ run38/30-11 và snapshot case trước cập nhật.\nNguồn quyết định mới: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402\nQuyết định ẩn đáp án, hộp thoại mật khẩu, bỏ teacherCode và gộp Kho có case retest riêng; procedure cũ chưa chứng minh các thay đổi mới đạt.\nBằng chứng local: 2026-12-03T07-47-11-552Z/UI_ACC_001/; EXECUTION_REVIEW.md; SHA triển khai NOT_VERIFIED.\nKhông suy lỗi chỉ từ HTTP2xx/toast/element; kiểm dữ liệu đúng người/bài/lượt, reload và hậu điều kiện. Chưa kiểm35UC toàn vẹn.",
+        "preconditions": "Staging; dữ liệu tổng hợp có prefix riêng; quyền Admin/Teacher/Student đúng lớp và ngoài lớp. Ghi build/SHA nếu biết, thời gian, Chrome và viewport thực. Chuẩn bị dữ liệu bằng API không thay hành động UI đang kiểm.",
+        "postconditions": "Đối chiếu dữ liệu lưu theo steps; cleanup chỉ fixture sở hữu; ghi lớp phải lưu trữ do409. Giữ mọi lịch sử FAIL/BLOCKED. Che mật khẩu/token/URL ký.",
+        "steps": [
+          {
+            "hash": "b1eb57e3096b3ce452ea2f0c9154db1f9672a8e8",
+            "position": 1,
+            "action": "Mở tài khoản với dữ liệu vượt 10 bản ghi; ghi các badge vai trò trước khi lọc.",
+            "expected_result": "Mỗi badge biểu diễn tổng cùng phạm vi, không lấy số lượng trang hiện tại làm tổng."
+          },
+          {
+            "hash": "d3cebca293f944137325f3eb1b2bab1fe63232dc",
+            "position": 2,
+            "action": "Đối chiếu tổng Student/Teacher/Admin với API phân trang theo vai trò.",
+            "expected_result": "Các tổng khớp chính xác; lưu cả request và số liệu UI."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 153554,
+            "mime": "application/zip",
+            "filename": "UI_ACC_001_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/06d8cad8107a68b473e80db0ba12649b5d5a720a/UI_ACC_001_20261203.zip"
+          },
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 2,
+        "suite_id": 321
+      }
+    },
+    {
+      "id": 8019,
+      "data": {
+        "id": 8019,
+        "title": "[UI_ACC_002] Filter trạng thái tìm được tài khoản khớp ngoài trang đầu",
+        "description": "Yêu cầu: UC004\nNguồn: SRS cuối21/11/2026 và test/requirements/approved.json.\nMã nội bộ: UI_ACC_002\nCode: test/selenium/common/flows/ui-audit.js\nChạy có reviewer: node test/selenium/tools/run-exploratory-review.mjs UI_ACC_002\nBốn trạng thái: đã thiết kế=CÓ; có code=CÓ cho assertion ghi trong procedure; đã chạy=CÓ ngày03/12/2026; đã đạt=XEM RESULT, không dùng automation để suy PASS.\nKết quả03/12 dùng procedure/hash đóng băng và được nhập run riêng; giữ run38/30-11 và snapshot case trước cập nhật.\nNguồn quyết định mới: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402\nQuyết định ẩn đáp án, hộp thoại mật khẩu, bỏ teacherCode và gộp Kho có case retest riêng; procedure cũ chưa chứng minh các thay đổi mới đạt.\nBằng chứng local: 2026-12-03T07-47-11-552Z/UI_ACC_002/; EXECUTION_REVIEW.md; SHA triển khai NOT_VERIFIED.\nKhông suy lỗi chỉ từ HTTP2xx/toast/element; kiểm dữ liệu đúng người/bài/lượt, reload và hậu điều kiện. Chưa kiểm35UC toàn vẹn.",
+        "preconditions": "Staging; dữ liệu tổng hợp có prefix riêng; quyền Admin/Teacher/Student đúng lớp và ngoài lớp. Ghi build/SHA nếu biết, thời gian, Chrome và viewport thực. Chuẩn bị dữ liệu bằng API không thay hành động UI đang kiểm.",
+        "postconditions": "Đối chiếu dữ liệu lưu theo steps; cleanup chỉ fixture sở hữu; ghi lớp phải lưu trữ do409. Giữ mọi lịch sử FAIL/BLOCKED. Che mật khẩu/token/URL ký.",
+        "steps": [
+          {
+            "hash": "9ca903078814bf98db55e8056b1d2d529425825c",
+            "position": 1,
+            "action": "Chuẩn bị >10 tài khoản riêng; tài khoản LOCKED mục tiêu được chứng minh nằm ngoài trang đầu.",
+            "expected_result": "GET trang đầu và UI chưa chứa tài khoản mục tiêu."
+          },
+          {
+            "hash": "138c844971fe7fd4320cc0f7916ab505bf78c199",
+            "position": 2,
+            "action": "Tìm prefix riêng, bấm filter Khóa và quan sát request, hàng, tổng và phân trang.",
+            "expected_result": "Tìm được cả tài khoản LOCKED ngoài trang đầu; tổng chỉ tính bản ghi phù hợp, không phải toàn bộ 21 tài khoản."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 130720,
+            "mime": "application/zip",
+            "filename": "UI_ACC_002_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/2b9ba2653572040c3ed8f9fd73a9b6d9becec990/UI_ACC_002_20261203.zip"
+          },
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 2,
+        "suite_id": 321
+      }
+    },
+    {
+      "id": 8020,
+      "data": {
+        "id": 8020,
+        "title": "[UI_CLASS_001] Admin tạo lớp, gán giáo viên và thêm học viên qua UI",
+        "description": "Yêu cầu: UC008\nNguồn: SRS cuối21/11/2026 và test/requirements/approved.json.\nMã nội bộ: UI_CLASS_001\nCode: test/selenium/common/flows/ui-audit.js\nChạy có reviewer: node test/selenium/tools/run-exploratory-review.mjs UI_CLASS_001\nBốn trạng thái: đã thiết kế=CÓ; có code=CÓ cho assertion ghi trong procedure; đã chạy=CÓ ngày03/12/2026; đã đạt=XEM RESULT, không dùng automation để suy PASS.\nKết quả03/12 dùng procedure/hash đóng băng và được nhập run riêng; giữ run38/30-11 và snapshot case trước cập nhật.\nNguồn quyết định mới: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402\nQuyết định ẩn đáp án, hộp thoại mật khẩu, bỏ teacherCode và gộp Kho có case retest riêng; procedure cũ chưa chứng minh các thay đổi mới đạt.\nBằng chứng local: 2026-12-03T07-47-11-552Z/UI_CLASS_001/; EXECUTION_REVIEW.md; SHA triển khai NOT_VERIFIED.\nKhông suy lỗi chỉ từ HTTP2xx/toast/element; kiểm dữ liệu đúng người/bài/lượt, reload và hậu điều kiện. Chưa kiểm35UC toàn vẹn.",
+        "preconditions": "Staging; dữ liệu tổng hợp có prefix riêng; quyền Admin/Teacher/Student đúng lớp và ngoài lớp. Ghi build/SHA nếu biết, thời gian, Chrome và viewport thực. Chuẩn bị dữ liệu bằng API không thay hành động UI đang kiểm.",
+        "postconditions": "Đối chiếu dữ liệu lưu theo steps; cleanup chỉ fixture sở hữu; ghi lớp phải lưu trữ do409. Giữ mọi lịch sử FAIL/BLOCKED. Che mật khẩu/token/URL ký.",
+        "steps": [
+          {
+            "hash": "912adf64f33ba043c153ef008668f349665a6b2c",
+            "position": 1,
+            "action": "Admin tạo lớp bằng wizard: tên duy nhất, ngày bắt đầu/hết thúc, chọn đúng giáo viên.",
+            "expected_result": "Lưu duy nhất một lớp; teacherId và hai ngày đọc lại khớp dữ liệu nhập."
+          },
+          {
+            "hash": "b4f81abeb8755306b8e7a1014531cc901158db07",
+            "position": 2,
+            "action": "Chọn học viên có sẵn, tìm đúng email, tick checkbox và xác nhận thêm.",
+            "expected_result": "Roster lưu đúng studentId sau khi request hoàn tất."
+          },
+          {
+            "hash": "2f56f9f9e5cd03908c545158a6c319832c64d383",
+            "position": 3,
+            "action": "Đăng nhập sạch Teacher rồi Student đã thêm; mở danh sách lớp và reload.",
+            "expected_result": "Hai vai trò đều thấy đúng tên/ID lớp vừa tạo."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 128811,
+            "mime": "application/zip",
+            "filename": "UI_CLASS_001_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/c7c215941cd9cd200353d504b670d26472e43a9a/UI_CLASS_001_20261203.zip"
+          },
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 2,
+        "suite_id": 321
+      }
+    },
+    {
+      "id": 8021,
+      "data": {
+        "id": 8021,
+        "title": "[UI_CLASS_002] Sửa ngày bắt đầu/kết thúc lớp và kiểm dữ liệu lưu",
+        "description": "Yêu cầu: UC008\nNguồn: SRS cuối21/11/2026 và test/requirements/approved.json.\nMã nội bộ: UI_CLASS_002\nCode: test/selenium/common/flows/ui-audit.js\nChạy có reviewer: node test/selenium/tools/run-exploratory-review.mjs UI_CLASS_002\nBốn trạng thái: đã thiết kế=CÓ; có code=CÓ cho assertion ghi trong procedure; đã chạy=CÓ ngày03/12/2026; đã đạt=XEM RESULT, không dùng automation để suy PASS.\nKết quả03/12 dùng procedure/hash đóng băng và được nhập run riêng; giữ run38/30-11 và snapshot case trước cập nhật.\nNguồn quyết định mới: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402\nQuyết định ẩn đáp án, hộp thoại mật khẩu, bỏ teacherCode và gộp Kho có case retest riêng; procedure cũ chưa chứng minh các thay đổi mới đạt.\nBằng chứng local: 2026-12-03T07-47-11-552Z/UI_CLASS_002/; EXECUTION_REVIEW.md; SHA triển khai NOT_VERIFIED.\nKhông suy lỗi chỉ từ HTTP2xx/toast/element; kiểm dữ liệu đúng người/bài/lượt, reload và hậu điều kiện. Chưa kiểm35UC toàn vẹn.",
+        "preconditions": "Staging; dữ liệu tổng hợp có prefix riêng; quyền Admin/Teacher/Student đúng lớp và ngoài lớp. Ghi build/SHA nếu biết, thời gian, Chrome và viewport thực. Chuẩn bị dữ liệu bằng API không thay hành động UI đang kiểm.",
+        "postconditions": "Đối chiếu dữ liệu lưu theo steps; cleanup chỉ fixture sở hữu; ghi lớp phải lưu trữ do409. Giữ mọi lịch sử FAIL/BLOCKED. Che mật khẩu/token/URL ký.",
+        "steps": [
+          {
+            "hash": "f51e974131e7506d1e198134bf1d1db371c46ff1",
+            "position": 1,
+            "action": "Admin mở lớp sở hữu và tab Cài đặt lớp học.",
+            "expected_result": "Có điều khiển sửa thời gian đào tạo theo UC008."
+          },
+          {
+            "hash": "31a8bdf5f2dd7bc3e992a2d791ca7c629c6d8f98",
+            "position": 2,
+            "action": "Nếu có điều khiển, thay hai ngày hợp lệ, lưu và reload; thử ngày kết thúc trước bắt đầu.",
+            "expected_result": "Dữ liệu hợp lệ giữ đúng sau reload; dữ liệu sai thứ tự bị từ chối. Thiếu control phải báo FAIL/GAP, không bỏ qua."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 136544,
+            "mime": "application/zip",
+            "filename": "UI_CLASS_002_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/74168a85d0e864c827dd657816864558b7a8ca39/UI_CLASS_002_20261203.zip"
+          },
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 2,
+        "suite_id": 321
+      }
+    },
+    {
+      "id": 8022,
+      "data": {
+        "id": 8022,
+        "title": "[UI_CLASS_003] Đóng/mở lại lớp và kiểm lịch sử trạng thái",
+        "description": "Yêu cầu: UC008\nNguồn: SRS cuối21/11/2026 và test/requirements/approved.json.\nMã nội bộ: UI_CLASS_003\nCode: test/selenium/common/flows/ui-audit.js\nChạy có reviewer: node test/selenium/tools/run-exploratory-review.mjs UI_CLASS_003\nBốn trạng thái: đã thiết kế=CÓ; có code=CÓ cho assertion ghi trong procedure; đã chạy=CÓ ngày03/12/2026; đã đạt=XEM RESULT, không dùng automation để suy PASS.\nKết quả03/12 dùng procedure/hash đóng băng và được nhập run riêng; giữ run38/30-11 và snapshot case trước cập nhật.\nNguồn quyết định mới: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402\nQuyết định ẩn đáp án, hộp thoại mật khẩu, bỏ teacherCode và gộp Kho có case retest riêng; procedure cũ chưa chứng minh các thay đổi mới đạt.\nBằng chứng local: 2026-12-03T07-47-11-552Z/UI_CLASS_003/; EXECUTION_REVIEW.md; SHA triển khai NOT_VERIFIED.\nKhông suy lỗi chỉ từ HTTP2xx/toast/element; kiểm dữ liệu đúng người/bài/lượt, reload và hậu điều kiện. Chưa kiểm35UC toàn vẹn.",
+        "preconditions": "Staging; dữ liệu tổng hợp có prefix riêng; quyền Admin/Teacher/Student đúng lớp và ngoài lớp. Ghi build/SHA nếu biết, thời gian, Chrome và viewport thực. Chuẩn bị dữ liệu bằng API không thay hành động UI đang kiểm.",
+        "postconditions": "Đối chiếu dữ liệu lưu theo steps; cleanup chỉ fixture sở hữu; ghi lớp phải lưu trữ do409. Giữ mọi lịch sử FAIL/BLOCKED. Che mật khẩu/token/URL ký.",
+        "steps": [
+          {
+            "hash": "6e3a38c5a082cc48ac8d31fd6cecc2e7a382f5c3",
+            "position": 1,
+            "action": "Quan sát filter lớp và kho lưu trữ; ghi lại các nhãn.",
+            "expected_result": "Phân biệt hoàn thành, hủy, lưu trữ; đề xuất bỏ mục không tự thành yêu cầu."
+          },
+          {
+            "hash": "39ca331fb000d48669ff39d64420af8ea2c29397",
+            "position": 2,
+            "action": "Đóng lớp sở hữu, reload; mở lại rồi reload.",
+            "expected_result": "Trạng thái lưu COMPLETED rồi ACTIVE chính xác; không suy luận lưu trữ là xóa."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 154838,
+            "mime": "application/zip",
+            "filename": "UI_CLASS_003_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/b99487f1686ef725f3d101e4e09670732ea49860/UI_CLASS_003_20261203.zip"
+          },
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 2,
+        "suite_id": 321
+      }
+    },
+    {
+      "id": 8023,
+      "data": {
+        "id": 8023,
+        "title": "[UI_TCHR_001] Tạo giáo viên với mật khẩu nhập tay và đăng nhập đúng tài khoản",
+        "description": "Yêu cầu: UC006\nNguồn: SRS cuối21/11/2026 và test/requirements/approved.json.\nMã nội bộ: UI_TCHR_001\nCode: test/selenium/common/flows/ui-audit.js\nChạy có reviewer: node test/selenium/tools/run-exploratory-review.mjs UI_TCHR_001\nBốn trạng thái: đã thiết kế=CÓ; có code=CÓ cho assertion ghi trong procedure; đã chạy=CÓ ngày03/12/2026; đã đạt=XEM RESULT, không dùng automation để suy PASS.\nKết quả03/12 dùng procedure/hash đóng băng và được nhập run riêng; giữ run38/30-11 và snapshot case trước cập nhật.\nNguồn quyết định mới: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402\nQuyết định ẩn đáp án, hộp thoại mật khẩu, bỏ teacherCode và gộp Kho có case retest riêng; procedure cũ chưa chứng minh các thay đổi mới đạt.\nBằng chứng local: 2026-12-03T07-47-11-552Z/UI_TCHR_001/; EXECUTION_REVIEW.md; SHA triển khai NOT_VERIFIED.\nKhông suy lỗi chỉ từ HTTP2xx/toast/element; kiểm dữ liệu đúng người/bài/lượt, reload và hậu điều kiện. Chưa kiểm35UC toàn vẹn.",
+        "preconditions": "Staging; dữ liệu tổng hợp có prefix riêng; quyền Admin/Teacher/Student đúng lớp và ngoài lớp. Ghi build/SHA nếu biết, thời gian, Chrome và viewport thực. Chuẩn bị dữ liệu bằng API không thay hành động UI đang kiểm.",
+        "postconditions": "Đối chiếu dữ liệu lưu theo steps; cleanup chỉ fixture sở hữu; ghi lớp phải lưu trữ do409. Giữ mọi lịch sử FAIL/BLOCKED. Che mật khẩu/token/URL ký.",
+        "steps": [
+          {
+            "hash": "87dce4c29faba79b5ee0f95f2863cbc261da3778",
+            "position": 1,
+            "action": "Điền AUDIT-GV-CODE vào ô mã giáo viên trước khi tạo; lưu form, request body và GET chi tiết sau tạo.",
+            "expected_result": "Ghi chính xác field có được gửi và đọc lại hay không; không tự đặt chính sách teacherCode khi SRS chưa chốt. Phần đăng nhập vẫn phải đạt bằng đúng tài khoản vừa tạo."
+          },
+          {
+            "hash": "081842c38797e8d9e99d17854d55a9ec7e98a16c",
+            "position": 2,
+            "action": "Điền tên, email duy nhất và mật khẩu hợp lệ qua wizard tạo giáo viên.",
+            "expected_result": "Tạo đúng một tài khoản TEACHER; email và vai trò đọc lại khớp."
+          },
+          {
+            "hash": "78803fc12a3497cc10dce1d784aefdf44cee7a86",
+            "position": 3,
+            "action": "Đăng nhập phiên sạch bằng tài khoản mới rồi reload.",
+            "expected_result": "Đúng teacher dashboard và danh tính tài khoản vừa tạo, không chỉ kiểm toast."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 149465,
+            "mime": "application/zip",
+            "filename": "UI_TCHR_001_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/17d6988c908ca1f0d4d19d854627f30deaa29109/UI_TCHR_001_20261203.zip"
+          },
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 2,
+        "suite_id": 321
+      }
+    },
+    {
+      "id": 8024,
+      "data": {
+        "id": 8024,
+        "title": "[UI_TCHR_002] Tạo giáo viên với mật khẩu trống: quan sát cơ chế cấp và đăng nhập",
+        "description": "Yêu cầu: UC006\nNguồn: SRS cuối21/11/2026 và test/requirements/approved.json.\nMã nội bộ: UI_TCHR_002\nCode: test/selenium/common/flows/ui-audit.js\nChạy có reviewer: node test/selenium/tools/run-exploratory-review.mjs UI_TCHR_002\nBốn trạng thái: đã thiết kế=CÓ; có code=CÓ cho assertion ghi trong procedure; đã chạy=CÓ ngày03/12/2026; đã đạt=XEM RESULT, không dùng automation để suy PASS.\nKết quả03/12 dùng procedure/hash đóng băng và được nhập run riêng; giữ run38/30-11 và snapshot case trước cập nhật.\nNguồn quyết định mới: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402\nQuyết định ẩn đáp án, hộp thoại mật khẩu, bỏ teacherCode và gộp Kho có case retest riêng; procedure cũ chưa chứng minh các thay đổi mới đạt.\nBằng chứng local: 2026-12-03T07-47-11-552Z/UI_TCHR_002/; EXECUTION_REVIEW.md; SHA triển khai NOT_VERIFIED.\nKhông suy lỗi chỉ từ HTTP2xx/toast/element; kiểm dữ liệu đúng người/bài/lượt, reload và hậu điều kiện. Chưa kiểm35UC toàn vẹn.",
+        "preconditions": "Staging; dữ liệu tổng hợp có prefix riêng; quyền Admin/Teacher/Student đúng lớp và ngoài lớp. Ghi build/SHA nếu biết, thời gian, Chrome và viewport thực. Chuẩn bị dữ liệu bằng API không thay hành động UI đang kiểm.",
+        "postconditions": "Đối chiếu dữ liệu lưu theo steps; cleanup chỉ fixture sở hữu; ghi lớp phải lưu trữ do409. Giữ mọi lịch sử FAIL/BLOCKED. Che mật khẩu/token/URL ký.",
+        "steps": [
+          {
+            "hash": "b558011d460b4dedb9b237320c3eea290dc76086",
+            "position": 1,
+            "action": "Để trống mật khẩu khi tạo giáo viên; ghi hint, xác nhận và response đã che bí mật.",
+            "expected_result": "Phân biệt mật khẩu mặc định với ngẫu nhiên bằng dữ liệu quan sát."
+          },
+          {
+            "hash": "6928e07cc510b87f76973f11a0c4956a4dbfb707",
+            "position": 2,
+            "action": "Kiểm đăng nhập bằng giá trị được tài liệu/UI công bố.",
+            "expected_result": "Xác minh khả năng đăng nhập; kết luận về chính sách thông báo phải có nguồn đã duyệt, nếu thiếu ghi BLOCKED riêng."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 149905,
+            "mime": "application/zip",
+            "filename": "UI_TCHR_002_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/ceb8cb17ab1f412e775bf6a395b47e1b70c9fcc5/UI_TCHR_002_20261203.zip"
+          },
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 2,
+        "suite_id": 321
+      }
+    },
+    {
+      "id": 8025,
+      "data": {
+        "id": 8025,
+        "title": "[UI_STDT_001] Tạo học viên: lưu mã STD + 6 chữ số và đăng nhập",
+        "description": "Yêu cầu: UC007\nNguồn: SRS cuối21/11/2026 và test/requirements/approved.json.\nMã nội bộ: UI_STDT_001\nCode: test/selenium/common/flows/ui-audit.js\nChạy có reviewer: node test/selenium/tools/run-exploratory-review.mjs UI_STDT_001\nBốn trạng thái: đã thiết kế=CÓ; có code=CÓ cho assertion ghi trong procedure; đã chạy=CÓ ngày03/12/2026; đã đạt=XEM RESULT, không dùng automation để suy PASS.\nKết quả03/12 dùng procedure/hash đóng băng và được nhập run riêng; giữ run38/30-11 và snapshot case trước cập nhật.\nNguồn quyết định mới: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402\nQuyết định ẩn đáp án, hộp thoại mật khẩu, bỏ teacherCode và gộp Kho có case retest riêng; procedure cũ chưa chứng minh các thay đổi mới đạt.\nBằng chứng local: 2026-12-03T07-47-11-552Z/UI_STDT_001/; EXECUTION_REVIEW.md; SHA triển khai NOT_VERIFIED.\nKhông suy lỗi chỉ từ HTTP2xx/toast/element; kiểm dữ liệu đúng người/bài/lượt, reload và hậu điều kiện. Chưa kiểm35UC toàn vẹn.",
+        "preconditions": "Staging; dữ liệu tổng hợp có prefix riêng; quyền Admin/Teacher/Student đúng lớp và ngoài lớp. Ghi build/SHA nếu biết, thời gian, Chrome và viewport thực. Chuẩn bị dữ liệu bằng API không thay hành động UI đang kiểm.",
+        "postconditions": "Đối chiếu dữ liệu lưu theo steps; cleanup chỉ fixture sở hữu; ghi lớp phải lưu trữ do409. Giữ mọi lịch sử FAIL/BLOCKED. Che mật khẩu/token/URL ký.",
+        "steps": [
+          {
+            "hash": "eb7cca2c058e8c412e5b5d7f31bc3ac15a05a7ab",
+            "position": 1,
+            "action": "Tạo học viên qua UI; kiểm form, payload và GET /admin/users/{id}.",
+            "expected_result": "studentCode lưu được; mã phải là STD + 6 chữ số theo DEC-STUDENT-CODE-AUTO, không coi DTO list bỏ field là DB thiếu cột."
+          },
+          {
+            "hash": "9323295ea477cb55b3b817f0e5e92250a5355cd3",
+            "position": 2,
+            "action": "Đăng nhập Student mới và reload.",
+            "expected_result": "Danh tính đúng; giữ bằng chứng dữ liệu mã và sự khác biệt với mã giao diện tự ghép."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          },
+          {
+            "size": 98301,
+            "mime": "application/zip",
+            "filename": "UI_STDT_001_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fdfcc3a369fa0da4fe839828f2dbe5e931928a5a/UI_STDT_001_20261203.zip"
+          }
+        ],
+        "automation": 2,
+        "suite_id": 321
+      }
+    },
+    {
+      "id": 8026,
+      "data": {
+        "id": 8026,
+        "title": "[UI_MEMBER_001] Teacher xem đúng email của từng thành viên lớp",
+        "description": "Yêu cầu: UC009\nNguồn: SRS cuối21/11/2026 và test/requirements/approved.json.\nMã nội bộ: UI_MEMBER_001\nCode: test/selenium/common/flows/ui-audit.js\nChạy có reviewer: node test/selenium/tools/run-exploratory-review.mjs UI_MEMBER_001\nBốn trạng thái: đã thiết kế=CÓ; có code=CÓ cho assertion ghi trong procedure; đã chạy=CÓ ngày03/12/2026; đã đạt=XEM RESULT, không dùng automation để suy PASS.\nKết quả03/12 dùng procedure/hash đóng băng và được nhập run riêng; giữ run38/30-11 và snapshot case trước cập nhật.\nNguồn quyết định mới: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402\nQuyết định ẩn đáp án, hộp thoại mật khẩu, bỏ teacherCode và gộp Kho có case retest riêng; procedure cũ chưa chứng minh các thay đổi mới đạt.\nBằng chứng local: 2026-12-03T07-47-11-552Z/UI_MEMBER_001/; EXECUTION_REVIEW.md; SHA triển khai NOT_VERIFIED.\nKhông suy lỗi chỉ từ HTTP2xx/toast/element; kiểm dữ liệu đúng người/bài/lượt, reload và hậu điều kiện. Chưa kiểm35UC toàn vẹn.",
+        "preconditions": "Staging; dữ liệu tổng hợp có prefix riêng; quyền Admin/Teacher/Student đúng lớp và ngoài lớp. Ghi build/SHA nếu biết, thời gian, Chrome và viewport thực. Chuẩn bị dữ liệu bằng API không thay hành động UI đang kiểm.",
+        "postconditions": "Đối chiếu dữ liệu lưu theo steps; cleanup chỉ fixture sở hữu; ghi lớp phải lưu trữ do409. Giữ mọi lịch sử FAIL/BLOCKED. Che mật khẩu/token/URL ký.",
+        "steps": [
+          {
+            "hash": "befc6c72e4e0f70ab6ea39aa57a79804bf5ee8a1",
+            "position": 1,
+            "action": "Teacher mở lớp sở hữu → Quản lý thành viên → hàng học viên fixture.",
+            "expected_result": "Hàng đúng học viên chứa chính xác email của người đó."
+          },
+          {
+            "hash": "7d0adf044d23cb514370368d6c14f47dc0107641",
+            "position": 2,
+            "action": "Reload và mở lại danh sách.",
+            "expected_result": "Email không bị mất; phân biệt phản ánh Usability với yêu cầu trường cụ thể trong SRS."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          },
+          {
+            "size": 118865,
+            "mime": "application/zip",
+            "filename": "UI_MEMBER_001_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fc50e0b856dc1dca629c437f64bfeacc5f8e288d/UI_MEMBER_001_20261203.zip"
+          }
+        ],
+        "automation": 2,
+        "suite_id": 321
+      }
+    },
+    {
+      "id": 8027,
+      "data": {
+        "id": 8027,
+        "title": "[UI_DRAFT_001] Card DRAFT phân biệt rõ với bài đã đóng",
+        "description": "Yêu cầu: UC011\nNguồn: SRS cuối21/11/2026 và test/requirements/approved.json.\nMã nội bộ: UI_DRAFT_001\nCode: test/selenium/common/flows/ui-audit.js\nChạy có reviewer: node test/selenium/tools/run-exploratory-review.mjs UI_DRAFT_001\nBốn trạng thái: đã thiết kế=CÓ; có code=CÓ cho assertion ghi trong procedure; đã chạy=CÓ ngày03/12/2026; đã đạt=XEM RESULT, không dùng automation để suy PASS.\nKết quả03/12 dùng procedure/hash đóng băng và được nhập run riêng; giữ run38/30-11 và snapshot case trước cập nhật.\nNguồn quyết định mới: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402\nQuyết định ẩn đáp án, hộp thoại mật khẩu, bỏ teacherCode và gộp Kho có case retest riêng; procedure cũ chưa chứng minh các thay đổi mới đạt.\nBằng chứng local: 2026-12-03T07-47-11-552Z/UI_DRAFT_001/; EXECUTION_REVIEW.md; SHA triển khai NOT_VERIFIED.\nKhông suy lỗi chỉ từ HTTP2xx/toast/element; kiểm dữ liệu đúng người/bài/lượt, reload và hậu điều kiện. Chưa kiểm35UC toàn vẹn.",
+        "preconditions": "Staging; dữ liệu tổng hợp có prefix riêng; quyền Admin/Teacher/Student đúng lớp và ngoài lớp. Ghi build/SHA nếu biết, thời gian, Chrome và viewport thực. Chuẩn bị dữ liệu bằng API không thay hành động UI đang kiểm.",
+        "postconditions": "Đối chiếu dữ liệu lưu theo steps; cleanup chỉ fixture sở hữu; ghi lớp phải lưu trữ do409. Giữ mọi lịch sử FAIL/BLOCKED. Che mật khẩu/token/URL ký.",
+        "steps": [
+          {
+            "hash": "b7303bc64a1fa97747d142fed53e9ba3b0f76467",
+            "position": 1,
+            "action": "Chuẩn bị bài DRAFT; Teacher mở tab Danh sách Bài tập trong lớp.",
+            "expected_result": "Tìm đúng card theo tiêu đề/ID, không lấy chữ Bản nháp của bộ lọc làm kết quả."
+          },
+          {
+            "hash": "f93c0012fd8e7c13c9eb9c2f0bc02c264adae819",
+            "position": 2,
+            "action": "Đối chiếu badge card với trạng thái API.",
+            "expected_result": "Card DRAFT có nhãn Nháp/Bản nháp/Draft, phân biệt với Đã đóng."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 120747,
+            "mime": "application/zip",
+            "filename": "UI_DRAFT_001_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/a0c227d0efec2b69599d8c1f0d165211dad6df3b/UI_DRAFT_001_20261203.zip"
+          },
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 2,
+        "suite_id": 321
+      }
+    },
+    {
+      "id": 8028,
+      "data": {
+        "id": 8028,
+        "title": "[UI_IDENT_001] Phân biệt mã lưu thật, mã hiển thị và quyền nhập mã",
+        "description": "Yêu cầu: UC007\nNguồn: SRS cuối21/11/2026 và test/requirements/approved.json.\nMã nội bộ: UI_IDENT_001\nCode: test/selenium/common/flows/ui-audit.js\nChạy có reviewer: node test/selenium/tools/run-exploratory-review.mjs UI_IDENT_001\nBốn trạng thái: đã thiết kế=CÓ; có code=CÓ cho assertion ghi trong procedure; đã chạy=CÓ ngày03/12/2026; đã đạt=XEM RESULT, không dùng automation để suy PASS.\nKết quả03/12 dùng procedure/hash đóng băng và được nhập run riêng; giữ run38/30-11 và snapshot case trước cập nhật.\nNguồn quyết định mới: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402\nQuyết định ẩn đáp án, hộp thoại mật khẩu, bỏ teacherCode và gộp Kho có case retest riêng; procedure cũ chưa chứng minh các thay đổi mới đạt.\nBằng chứng local: 2026-12-03T07-47-11-552Z/UI_IDENT_001/; EXECUTION_REVIEW.md; SHA triển khai NOT_VERIFIED.\nKhông suy lỗi chỉ từ HTTP2xx/toast/element; kiểm dữ liệu đúng người/bài/lượt, reload và hậu điều kiện. Chưa kiểm35UC toàn vẹn.",
+        "preconditions": "Staging; dữ liệu tổng hợp có prefix riêng; quyền Admin/Teacher/Student đúng lớp và ngoài lớp. Ghi build/SHA nếu biết, thời gian, Chrome và viewport thực. Chuẩn bị dữ liệu bằng API không thay hành động UI đang kiểm.",
+        "postconditions": "Đối chiếu dữ liệu lưu theo steps; cleanup chỉ fixture sở hữu; ghi lớp phải lưu trữ do409. Giữ mọi lịch sử FAIL/BLOCKED. Che mật khẩu/token/URL ký.",
+        "steps": [
+          {
+            "hash": "d6ba29682a316117bb37b2e5b2c876883c44ae95",
+            "position": 1,
+            "action": "Mở form tạo lớp, giáo viên, học viên; chưa lưu; ghi điều khiển mã.",
+            "expected_result": "Phân biệt mã nhập tay, mã tự sinh và display ID; mã lớp được PM cho phép."
+          },
+          {
+            "hash": "13b9514e23f7a8976d85f86c22f99978a573d1cb",
+            "position": 2,
+            "action": "Kiểm mã học viên readonly/disabled; đối chiếu entity/migration và case tạo học viên.",
+            "expected_result": "Đúng quy tắc không nhập/sửa tay; quy ước mã thực tế được kiểm riêng ở UI_STDT_001."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 133099,
+            "mime": "application/zip",
+            "filename": "UI_IDENT_001_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/68d1246f87969a0e70c473a2f000d8797d536eda/UI_IDENT_001_20261203.zip"
+          },
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 2,
+        "suite_id": 321
+      }
+    },
+    {
+      "id": 8029,
+      "data": {
+        "id": 8029,
+        "title": "[UI_WINDOW_001] Đối chiếu điều khiển thời gian mở/hạn nộp với yêu cầu",
+        "description": "Yêu cầu: UC012\nNguồn: SRS cuối21/11/2026 và test/requirements/approved.json.\nMã nội bộ: UI_WINDOW_001\nCode: test/selenium/common/flows/ui-audit.js\nChạy có reviewer: node test/selenium/tools/run-exploratory-review.mjs UI_WINDOW_001\nBốn trạng thái: đã thiết kế=CÓ; có code=CÓ cho assertion ghi trong procedure; đã chạy=CÓ ngày03/12/2026; đã đạt=XEM RESULT, không dùng automation để suy PASS.\nKết quả03/12 dùng procedure/hash đóng băng và được nhập run riêng; giữ run38/30-11 và snapshot case trước cập nhật.\nNguồn quyết định mới: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402\nQuyết định ẩn đáp án, hộp thoại mật khẩu, bỏ teacherCode và gộp Kho có case retest riêng; procedure cũ chưa chứng minh các thay đổi mới đạt.\nBằng chứng local: 2026-12-03T07-47-11-552Z/UI_WINDOW_001/; EXECUTION_REVIEW.md; SHA triển khai NOT_VERIFIED.\nKhông suy lỗi chỉ từ HTTP2xx/toast/element; kiểm dữ liệu đúng người/bài/lượt, reload và hậu điều kiện. Chưa kiểm35UC toàn vẹn.",
+        "preconditions": "Staging; dữ liệu tổng hợp có prefix riêng; quyền Admin/Teacher/Student đúng lớp và ngoài lớp. Ghi build/SHA nếu biết, thời gian, Chrome và viewport thực. Chuẩn bị dữ liệu bằng API không thay hành động UI đang kiểm.",
+        "postconditions": "Đối chiếu dữ liệu lưu theo steps; cleanup chỉ fixture sở hữu; ghi lớp phải lưu trữ do409. Giữ mọi lịch sử FAIL/BLOCKED. Che mật khẩu/token/URL ký.",
+        "steps": [
+          {
+            "hash": "1e6a3c3942431bbe8e660868c89d4a1f6965469b",
+            "position": 1,
+            "action": "Teacher mở form tạo bài, chọn lớp, ghi hai điều khiển mở/hạn nộp.",
+            "expected_result": "Đối chiếu UC012/UC022 và DEC-ASSIGN-REOPEN; yêu cầu bỏ khoảng thời gian là đề xuất."
+          },
+          {
+            "hash": "68e77690bfd017c976410e376aeb26e24b6fe301",
+            "position": 2,
+            "action": "Dùng checkpoint E2E CLOSED để kiểm hiệu lực cửa sổ nộp.",
+            "expected_result": "Không kết luận trường thừa chỉ từ sở thích; chưa có quyết định xóa thì BLOCKED nghiệm thu đề xuất."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 153479,
+            "mime": "application/zip",
+            "filename": "UI_WINDOW_001_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/8956d419d2a54dfaf49dba92dae73d13f2171c34/UI_WINDOW_001_20261203.zip"
+          },
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 2,
+        "suite_id": 321
+      }
+    },
+    {
+      "id": 8030,
+      "data": {
+        "id": 8030,
+        "title": "[UI_E2E_READING] E2E Reading: tạo nháp, công bố, nộp, tự chấm, làm lại và giới hạn lượt",
+        "description": "Yêu cầu: UC012, UC013, UC014, UC015, UC018, UC021, UC022, UC027, UC029, UC032\nNguồn: SRS cuối21/11/2026 và test/requirements/approved.json.\nMã nội bộ: UI_E2E_READING\nCode: test/selenium/common/flows/ui-audit.js\nChạy có reviewer: node test/selenium/tools/run-exploratory-review.mjs UI_E2E_READING\nBốn trạng thái: đã thiết kế=CÓ; có code=CÓ cho assertion ghi trong procedure; đã chạy=CÓ ngày03/12/2026; đã đạt=XEM RESULT, không dùng automation để suy PASS.\nKết quả03/12 dùng procedure/hash đóng băng và được nhập run riêng; giữ run38/30-11 và snapshot case trước cập nhật.\nNguồn quyết định mới: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402\nQuyết định ẩn đáp án, hộp thoại mật khẩu, bỏ teacherCode và gộp Kho có case retest riêng; procedure cũ chưa chứng minh các thay đổi mới đạt.\nBằng chứng local: 2026-12-03T07-10-56-447Z/UI_E2E_READING/; EXECUTION_REVIEW.md; SHA triển khai NOT_VERIFIED.\nKhông suy lỗi chỉ từ HTTP2xx/toast/element; kiểm dữ liệu đúng người/bài/lượt, reload và hậu điều kiện. Chưa kiểm35UC toàn vẹn.",
+        "preconditions": "Staging; dữ liệu tổng hợp có prefix riêng; quyền Admin/Teacher/Student đúng lớp và ngoài lớp. Ghi build/SHA nếu biết, thời gian, Chrome và viewport thực. Chuẩn bị dữ liệu bằng API không thay hành động UI đang kiểm.",
+        "postconditions": "Đối chiếu dữ liệu lưu theo steps; cleanup chỉ fixture sở hữu; ghi lớp phải lưu trữ do409. Giữ mọi lịch sử FAIL/BLOCKED. Che mật khẩu/token/URL ký.",
+        "steps": [
+          {
+            "hash": "8b1b4844263cbaff09c554c2f84033fc5af83e44",
+            "position": 1,
+            "action": "Teacher tạo bài và nội dung kỹ năng qua UI, chọn maxSubmissions=2, lưu DRAFT.",
+            "expected_result": "Bài, module, câu hỏi/audio nguồn được lưu đúng; DRAFT vẫn riêng tư."
+          },
+          {
+            "hash": "f552684f8714bef899e89db3ebd336ac99bd0c6a",
+            "position": 2,
+            "action": "Student đúng lớp tìm bài rồi thử URL trực tiếp.",
+            "expected_result": "Không thấy bài nháp, API trả 403/404; không hiển thị nội dung."
+          },
+          {
+            "hash": "c43a31f62890226716bd7d18e43436c42b5b2803",
+            "position": 3,
+            "action": "Teacher công bố qua UI; Student đúng lớp mở bài, Student ngoài lớp thử URL.",
+            "expected_result": "Đúng lớp thấy đúng bài và cấu hình; ngoài lớp bị từ chối."
+          },
+          {
+            "hash": "3eeab3b5362fc1d10392beb2f74783b11074adcc",
+            "position": 4,
+            "action": "Student bắt đầu lượt 1; quan sát response câu hỏi trước chấm rồi làm/nộp qua UI.",
+            "expected_result": "Chưa trả đáp án chuẩn; lưu đúng câu trả lời/tệp và submittedAt của đúng submission."
+          },
+          {
+            "hash": "18b8821771b26783c4a237af3ebdd72b7e4ac5e9",
+            "position": 5,
+            "action": "Teacher mở đúng bài nộp; kiểm đáp án, tải tệp hoặc phát audio; chấm tay nếu Writing/Speaking.",
+            "expected_result": "Reading/Listening đáp án banana tự chấm 0; Writing tải đúng bytes, Speaking phát audio thật; điểm chấm tay 7.25/10, feedback chính xác."
+          },
+          {
+            "hash": "b51ac11948fbcd98e68287fd73679370073d1911",
+            "position": 6,
+            "action": "Student xem kết quả, lời phê và đáp án sau chấm rồi reload.",
+            "expected_result": "Điểm chuẩn hóa 7.3/10 và điểm thô 7.25/10 đối với chấm tay; bài tự chấm 0/10; dữ liệu vẫn đúng. Chính sách ẩn đáp án mới được kiểm riêng ở DEC03-ANS-01–05; kết quả cũ không chứng minh bản sửa đã đạt."
+          },
+          {
+            "hash": "ab4ac7cadaaf53225e8b0dd560dcbe45a4597c52",
+            "position": 7,
+            "action": "Student khi còn lượt mở lượt 2; kiểm câu trả lời khởi tạo và nộp đáp án apple/bài khác.",
+            "expected_result": "Submission ID mới; không tự sao chép câu trả lời; nội dung/điểm lượt 1 giữ nguyên; ghi việc xem đáp án trước lượt 2 theo UC032/UC022."
+          },
+          {
+            "hash": "a312442ad39c5b817d14e02f6d6a3b3d65976346",
+            "position": 8,
+            "action": "Sau hai lượt, kiểm UI và gọi thử tạo lượt 3.",
+            "expected_result": "Không có hành động bắt đầu/làm lại hữu hiệu; API từ chối 4xx và không thêm bản ghi. Nút Xem kết quả có thể vẫn bật."
+          },
+          {
+            "hash": "61c015cd73966f1498b2d2991a290ea5c2551755",
+            "position": 9,
+            "action": "Teacher đóng bài qua UI; học viên khác cùng lớp chưa làm thử bắt đầu.",
+            "expected_result": "UI và server chặn do CLOSED, không tạo bản ghi dở."
+          },
+          {
+            "hash": "cdf5ec4da8d388bc6a8969e195c115dd4610aeca",
+            "position": 10,
+            "action": "Đối chiếu parent submission, module và grading; kiểm nguồn contract liên quan issue480.",
+            "expected_result": "Không ép parent=GRADED khi chưa có contract. Ghi enum thật, module/điểm/lời phê/persistence; thiếu căn cứ oracle thì BLOCKED, không tự gọi lỗi sản phẩm.",
+            "data": "https://github.com/hotung9108/EnglishHub/issues/480"
+          }
+        ],
+        "attachments": [
+          {
+            "size": 742801,
+            "mime": "application/zip",
+            "filename": "UI_E2E_READING_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/30fe5855e2ebdf53113443f08729a2e9cbfef680/UI_E2E_READING_20261203.zip"
+          },
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 2,
+        "suite_id": 321
+      }
+    },
+    {
+      "id": 8031,
+      "data": {
+        "id": 8031,
+        "title": "[UI_E2E_LISTENING] E2E Listening: audio, công bố, nộp, tự chấm, làm lại và giới hạn lượt",
+        "description": "Yêu cầu: UC012, UC013, UC014, UC015, UC019, UC021, UC022, UC028, UC029, UC032\nNguồn: SRS cuối21/11/2026 và test/requirements/approved.json.\nMã nội bộ: UI_E2E_LISTENING\nCode: test/selenium/common/flows/ui-audit.js\nChạy có reviewer: node test/selenium/tools/run-exploratory-review.mjs UI_E2E_LISTENING\nBốn trạng thái: đã thiết kế=CÓ; có code=CÓ cho assertion ghi trong procedure; đã chạy=CÓ ngày03/12/2026; đã đạt=XEM RESULT, không dùng automation để suy PASS.\nKết quả03/12 dùng procedure/hash đóng băng và được nhập run riêng; giữ run38/30-11 và snapshot case trước cập nhật.\nNguồn quyết định mới: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402\nQuyết định ẩn đáp án, hộp thoại mật khẩu, bỏ teacherCode và gộp Kho có case retest riêng; procedure cũ chưa chứng minh các thay đổi mới đạt.\nBằng chứng local: 2026-12-03T07-47-11-552Z/UI_E2E_LISTENING/; EXECUTION_REVIEW.md; SHA triển khai NOT_VERIFIED.\nKhông suy lỗi chỉ từ HTTP2xx/toast/element; kiểm dữ liệu đúng người/bài/lượt, reload và hậu điều kiện. Chưa kiểm35UC toàn vẹn.",
+        "preconditions": "Staging; dữ liệu tổng hợp có prefix riêng; quyền Admin/Teacher/Student đúng lớp và ngoài lớp. Ghi build/SHA nếu biết, thời gian, Chrome và viewport thực. Chuẩn bị dữ liệu bằng API không thay hành động UI đang kiểm.",
+        "postconditions": "Đối chiếu dữ liệu lưu theo steps; cleanup chỉ fixture sở hữu; ghi lớp phải lưu trữ do409. Giữ mọi lịch sử FAIL/BLOCKED. Che mật khẩu/token/URL ký.",
+        "steps": [
+          {
+            "hash": "6105628d5d8ec05c4a0eaa1aacf538394542a82a",
+            "position": 1,
+            "action": "Teacher tạo bài và nội dung kỹ năng qua UI, chọn maxSubmissions=2, lưu DRAFT.",
+            "expected_result": "Bài, module, câu hỏi/audio nguồn được lưu đúng; DRAFT vẫn riêng tư."
+          },
+          {
+            "hash": "df8549effdb18fafd9de415b4d17a251dd89fcfa",
+            "position": 2,
+            "action": "Student đúng lớp tìm bài rồi thử URL trực tiếp.",
+            "expected_result": "Không thấy bài nháp, API trả 403/404; không hiển thị nội dung."
+          },
+          {
+            "hash": "7ed89d8964dfa0460b71c3b1d686c919b1d1b4dd",
+            "position": 3,
+            "action": "Teacher công bố qua UI; Student đúng lớp mở bài, Student ngoài lớp thử URL.",
+            "expected_result": "Đúng lớp thấy đúng bài và cấu hình; ngoài lớp bị từ chối."
+          },
+          {
+            "hash": "28d3300c24f6729072a9feee9eff7091267a486f",
+            "position": 4,
+            "action": "Student bắt đầu lượt 1; quan sát response câu hỏi trước chấm rồi làm/nộp qua UI.",
+            "expected_result": "Chưa trả đáp án chuẩn; lưu đúng câu trả lời/tệp và submittedAt của đúng submission."
+          },
+          {
+            "hash": "64cb6bea3d1c8c4df6b8d6959874571c640317e1",
+            "position": 5,
+            "action": "Teacher mở đúng bài nộp; kiểm đáp án, tải tệp hoặc phát audio; chấm tay nếu Writing/Speaking.",
+            "expected_result": "Reading/Listening đáp án banana tự chấm 0; Writing tải đúng bytes, Speaking phát audio thật; điểm chấm tay 7.25/10, feedback chính xác."
+          },
+          {
+            "hash": "48207ea907160ed25d4003a36ce69fd447477ddc",
+            "position": 6,
+            "action": "Student xem kết quả, lời phê và đáp án sau chấm rồi reload.",
+            "expected_result": "Điểm chuẩn hóa 7.3/10 và điểm thô 7.25/10 đối với chấm tay; bài tự chấm 0/10; dữ liệu vẫn đúng. Chính sách ẩn đáp án mới được kiểm riêng ở DEC03-ANS-01–05; kết quả cũ không chứng minh bản sửa đã đạt."
+          },
+          {
+            "hash": "ebc35bff813cec6dd7e33b8c321c57a9e45ff0ce",
+            "position": 7,
+            "action": "Student khi còn lượt mở lượt 2; kiểm câu trả lời khởi tạo và nộp đáp án apple/bài khác.",
+            "expected_result": "Submission ID mới; không tự sao chép câu trả lời; nội dung/điểm lượt 1 giữ nguyên; ghi việc xem đáp án trước lượt 2 theo UC032/UC022."
+          },
+          {
+            "hash": "c085cdbc43de397b691c9581a321130e491216e0",
+            "position": 8,
+            "action": "Sau hai lượt, kiểm UI và gọi thử tạo lượt 3.",
+            "expected_result": "Không có hành động bắt đầu/làm lại hữu hiệu; API từ chối 4xx và không thêm bản ghi. Nút Xem kết quả có thể vẫn bật."
+          },
+          {
+            "hash": "70f0a4eb20939da0ee7a7a3522f29b97dd4d88cd",
+            "position": 9,
+            "action": "Teacher đóng bài qua UI; học viên khác cùng lớp chưa làm thử bắt đầu.",
+            "expected_result": "UI và server chặn do CLOSED, không tạo bản ghi dở."
+          },
+          {
+            "hash": "565e36b532853e246f3be7ee28b3f061deb4caf8",
+            "position": 10,
+            "action": "Đối chiếu parent submission, module và grading; kiểm nguồn contract liên quan issue480.",
+            "expected_result": "Không ép parent=GRADED khi chưa có contract. Ghi enum thật, module/điểm/lời phê/persistence; thiếu căn cứ oracle thì BLOCKED, không tự gọi lỗi sản phẩm.",
+            "data": "https://github.com/hotung9108/EnglishHub/issues/480"
+          }
+        ],
+        "attachments": [
+          {
+            "size": 312296,
+            "mime": "application/zip",
+            "filename": "UI_E2E_LISTENING_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/00413e218843217ad6e722e16bfb565a013dc8bc/UI_E2E_LISTENING_20261203.zip"
+          },
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 2,
+        "suite_id": 321
+      }
+    },
+    {
+      "id": 8032,
+      "data": {
+        "id": 8032,
+        "title": "[UI_E2E_WRITING] E2E Writing: nộp tệp, chấm tay, điểm/lời phê và lượt độc lập",
+        "description": "Yêu cầu: UC012, UC013, UC014, UC015, UC016, UC021, UC022, UC024, UC029, UC032\nNguồn: SRS cuối21/11/2026 và test/requirements/approved.json.\nMã nội bộ: UI_E2E_WRITING\nCode: test/selenium/common/flows/ui-audit.js\nChạy có reviewer: node test/selenium/tools/run-exploratory-review.mjs UI_E2E_WRITING\nBốn trạng thái: đã thiết kế=CÓ; có code=CÓ cho assertion ghi trong procedure; đã chạy=CÓ ngày03/12/2026; đã đạt=XEM RESULT, không dùng automation để suy PASS.\nKết quả03/12 dùng procedure/hash đóng băng và được nhập run riêng; giữ run38/30-11 và snapshot case trước cập nhật.\nNguồn quyết định mới: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402\nQuyết định ẩn đáp án, hộp thoại mật khẩu, bỏ teacherCode và gộp Kho có case retest riêng; procedure cũ chưa chứng minh các thay đổi mới đạt.\nBằng chứng local: 2026-12-03T07-47-11-552Z/UI_E2E_WRITING/; EXECUTION_REVIEW.md; SHA triển khai NOT_VERIFIED.\nKhông suy lỗi chỉ từ HTTP2xx/toast/element; kiểm dữ liệu đúng người/bài/lượt, reload và hậu điều kiện. Chưa kiểm35UC toàn vẹn.",
+        "preconditions": "Staging; dữ liệu tổng hợp có prefix riêng; quyền Admin/Teacher/Student đúng lớp và ngoài lớp. Ghi build/SHA nếu biết, thời gian, Chrome và viewport thực. Chuẩn bị dữ liệu bằng API không thay hành động UI đang kiểm.",
+        "postconditions": "Đối chiếu dữ liệu lưu theo steps; cleanup chỉ fixture sở hữu; ghi lớp phải lưu trữ do409. Giữ mọi lịch sử FAIL/BLOCKED. Che mật khẩu/token/URL ký.",
+        "steps": [
+          {
+            "hash": "3f67e84b0318c8cab4b46bef7d53febb59f24402",
+            "position": 1,
+            "action": "Teacher tạo bài và nội dung kỹ năng qua UI, chọn maxSubmissions=2, lưu DRAFT.",
+            "expected_result": "Bài, module, câu hỏi/audio nguồn được lưu đúng; DRAFT vẫn riêng tư."
+          },
+          {
+            "hash": "c55a5a0b9609efd4b880309f6c203b13838ed74a",
+            "position": 2,
+            "action": "Student đúng lớp tìm bài rồi thử URL trực tiếp.",
+            "expected_result": "Không thấy bài nháp, API trả 403/404; không hiển thị nội dung."
+          },
+          {
+            "hash": "9f3d5803e091422c65ecbf5471d91b15f22cd72e",
+            "position": 3,
+            "action": "Teacher công bố qua UI; Student đúng lớp mở bài, Student ngoài lớp thử URL.",
+            "expected_result": "Đúng lớp thấy đúng bài và cấu hình; ngoài lớp bị từ chối."
+          },
+          {
+            "hash": "078600b8c3cf01bb7f03e91d87305440b491a224",
+            "position": 4,
+            "action": "Student bắt đầu lượt 1; quan sát response câu hỏi trước chấm rồi làm/nộp qua UI.",
+            "expected_result": "Chưa trả đáp án chuẩn; lưu đúng câu trả lời/tệp và submittedAt của đúng submission."
+          },
+          {
+            "hash": "9f81429ea830a707e3212351c8d63150e00e2dca",
+            "position": 5,
+            "action": "Teacher mở đúng bài nộp; kiểm đáp án, tải tệp hoặc phát audio; chấm tay nếu Writing/Speaking.",
+            "expected_result": "Reading/Listening đáp án banana tự chấm 0; Writing tải đúng bytes, Speaking phát audio thật; điểm chấm tay 7.25/10, feedback chính xác."
+          },
+          {
+            "hash": "29298233a73fe28e2033c9126090fb876509519b",
+            "position": 6,
+            "action": "Student xem kết quả, lời phê và đáp án sau chấm rồi reload.",
+            "expected_result": "Điểm chuẩn hóa 7.3/10 và điểm thô 7.25/10 đối với chấm tay; bài tự chấm 0/10; dữ liệu vẫn đúng. Chính sách ẩn đáp án mới được kiểm riêng ở DEC03-ANS-01–05; kết quả cũ không chứng minh bản sửa đã đạt."
+          },
+          {
+            "hash": "57a604b122d345e140af84d7b22d7d3dff5596b8",
+            "position": 7,
+            "action": "Student khi còn lượt mở lượt 2; kiểm câu trả lời khởi tạo và nộp đáp án apple/bài khác.",
+            "expected_result": "Submission ID mới; không tự sao chép câu trả lời; nội dung/điểm lượt 1 giữ nguyên; ghi việc xem đáp án trước lượt 2 theo UC032/UC022."
+          },
+          {
+            "hash": "6b2e0ee0fd293fe81bdbbff0e87874b07e552de3",
+            "position": 8,
+            "action": "Sau hai lượt, kiểm UI và gọi thử tạo lượt 3.",
+            "expected_result": "Không có hành động bắt đầu/làm lại hữu hiệu; API từ chối 4xx và không thêm bản ghi. Nút Xem kết quả có thể vẫn bật."
+          },
+          {
+            "hash": "acb76508cedacc1ed4ca4a8ffaf2de1486df97ef",
+            "position": 9,
+            "action": "Teacher đóng bài qua UI; học viên khác cùng lớp chưa làm thử bắt đầu.",
+            "expected_result": "UI và server chặn do CLOSED, không tạo bản ghi dở."
+          },
+          {
+            "hash": "dd7364685fa68cfde0d13b12469891419a070988",
+            "position": 10,
+            "action": "Đối chiếu parent submission, module và grading; kiểm nguồn contract liên quan issue480.",
+            "expected_result": "Không ép parent=GRADED khi chưa có contract. Ghi enum thật, module/điểm/lời phê/persistence; thiếu căn cứ oracle thì BLOCKED, không tự gọi lỗi sản phẩm.",
+            "data": "https://github.com/hotung9108/EnglishHub/issues/480"
+          }
+        ],
+        "attachments": [
+          {
+            "size": 340825,
+            "mime": "application/zip",
+            "filename": "UI_E2E_WRITING_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/1055c05d034d71c226c2899c18c7127985642791/UI_E2E_WRITING_20261203.zip"
+          },
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 2,
+        "suite_id": 321
+      }
+    },
+    {
+      "id": 8033,
+      "data": {
+        "id": 8033,
+        "title": "[UI_E2E_SPEAKING] E2E Speaking: nộp audio, chấm tay, điểm/lời phê và lượt độc lập",
+        "description": "Yêu cầu: UC012, UC013, UC014, UC015, UC017, UC021, UC022, UC024, UC029, UC032\nNguồn: SRS cuối21/11/2026 và test/requirements/approved.json.\nMã nội bộ: UI_E2E_SPEAKING\nCode: test/selenium/common/flows/ui-audit.js\nChạy có reviewer: node test/selenium/tools/run-exploratory-review.mjs UI_E2E_SPEAKING\nBốn trạng thái: đã thiết kế=CÓ; có code=CÓ cho assertion ghi trong procedure; đã chạy=CÓ ngày03/12/2026; đã đạt=XEM RESULT, không dùng automation để suy PASS.\nKết quả03/12 dùng procedure/hash đóng băng và được nhập run riêng; giữ run38/30-11 và snapshot case trước cập nhật.\nNguồn quyết định mới: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894, https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402\nQuyết định ẩn đáp án, hộp thoại mật khẩu, bỏ teacherCode và gộp Kho có case retest riêng; procedure cũ chưa chứng minh các thay đổi mới đạt.\nBằng chứng local: 2026-12-03T07-47-11-552Z/UI_E2E_SPEAKING/; EXECUTION_REVIEW.md; SHA triển khai NOT_VERIFIED.\nKhông suy lỗi chỉ từ HTTP2xx/toast/element; kiểm dữ liệu đúng người/bài/lượt, reload và hậu điều kiện. Chưa kiểm35UC toàn vẹn.",
+        "preconditions": "Staging; dữ liệu tổng hợp có prefix riêng; quyền Admin/Teacher/Student đúng lớp và ngoài lớp. Ghi build/SHA nếu biết, thời gian, Chrome và viewport thực. Chuẩn bị dữ liệu bằng API không thay hành động UI đang kiểm.",
+        "postconditions": "Đối chiếu dữ liệu lưu theo steps; cleanup chỉ fixture sở hữu; ghi lớp phải lưu trữ do409. Giữ mọi lịch sử FAIL/BLOCKED. Che mật khẩu/token/URL ký.",
+        "steps": [
+          {
+            "hash": "44e3785cb6f4321dda94eab6ff50d911310d975a",
+            "position": 1,
+            "action": "Teacher tạo bài và nội dung kỹ năng qua UI, chọn maxSubmissions=2, lưu DRAFT.",
+            "expected_result": "Bài, module, câu hỏi/audio nguồn được lưu đúng; DRAFT vẫn riêng tư."
+          },
+          {
+            "hash": "44655ecc14eb3f75670fc9eaec832a432562e82c",
+            "position": 2,
+            "action": "Student đúng lớp tìm bài rồi thử URL trực tiếp.",
+            "expected_result": "Không thấy bài nháp, API trả 403/404; không hiển thị nội dung."
+          },
+          {
+            "hash": "3a410f5049ee471a4a062f13ff1833b07992ae79",
+            "position": 3,
+            "action": "Teacher công bố qua UI; Student đúng lớp mở bài, Student ngoài lớp thử URL.",
+            "expected_result": "Đúng lớp thấy đúng bài và cấu hình; ngoài lớp bị từ chối."
+          },
+          {
+            "hash": "18269101eba5694ff6bd719a1427166660731b02",
+            "position": 4,
+            "action": "Student bắt đầu lượt 1; quan sát response câu hỏi trước chấm rồi làm/nộp qua UI.",
+            "expected_result": "Chưa trả đáp án chuẩn; lưu đúng câu trả lời/tệp và submittedAt của đúng submission."
+          },
+          {
+            "hash": "2de0691414016d3e91bcb79cf06f2afc312d4119",
+            "position": 5,
+            "action": "Teacher mở đúng bài nộp; kiểm đáp án, tải tệp hoặc phát audio; chấm tay nếu Writing/Speaking.",
+            "expected_result": "Reading/Listening đáp án banana tự chấm 0; Writing tải đúng bytes, Speaking phát audio thật; điểm chấm tay 7.25/10, feedback chính xác."
+          },
+          {
+            "hash": "010ea7729ca765559b55689f507133c39b8063a8",
+            "position": 6,
+            "action": "Student xem kết quả, lời phê và đáp án sau chấm rồi reload.",
+            "expected_result": "Điểm chuẩn hóa 7.3/10 và điểm thô 7.25/10 đối với chấm tay; bài tự chấm 0/10; dữ liệu vẫn đúng. Chính sách ẩn đáp án mới được kiểm riêng ở DEC03-ANS-01–05; kết quả cũ không chứng minh bản sửa đã đạt."
+          },
+          {
+            "hash": "15ba7e6127eb751165fc0dbd9340ea508b8b95de",
+            "position": 7,
+            "action": "Student khi còn lượt mở lượt 2; kiểm câu trả lời khởi tạo và nộp đáp án apple/bài khác.",
+            "expected_result": "Submission ID mới; không tự sao chép câu trả lời; nội dung/điểm lượt 1 giữ nguyên; ghi việc xem đáp án trước lượt 2 theo UC032/UC022."
+          },
+          {
+            "hash": "07112f021adbac697397791881e80905bf3bbf28",
+            "position": 8,
+            "action": "Sau hai lượt, kiểm UI và gọi thử tạo lượt 3.",
+            "expected_result": "Không có hành động bắt đầu/làm lại hữu hiệu; API từ chối 4xx và không thêm bản ghi. Nút Xem kết quả có thể vẫn bật."
+          },
+          {
+            "hash": "853a4a40b4cb6118459717e7cff38e97c7392560",
+            "position": 9,
+            "action": "Teacher đóng bài qua UI; học viên khác cùng lớp chưa làm thử bắt đầu.",
+            "expected_result": "UI và server chặn do CLOSED, không tạo bản ghi dở."
+          },
+          {
+            "hash": "478f1792f95048f4da6091886b8f4b78ed2e61dd",
+            "position": 10,
+            "action": "Đối chiếu parent submission, module và grading; kiểm nguồn contract liên quan issue480.",
+            "expected_result": "Không ép parent=GRADED khi chưa có contract. Ghi enum thật, module/điểm/lời phê/persistence; thiếu căn cứ oracle thì BLOCKED, không tự gọi lỗi sản phẩm.",
+            "data": "https://github.com/hotung9108/EnglishHub/issues/480"
+          }
+        ],
+        "attachments": [
+          {
+            "size": 301504,
+            "mime": "application/zip",
+            "filename": "UI_E2E_SPEAKING_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/cb3c3011468f0db97c04c0b42f620da1c4152a59/UI_E2E_SPEAKING_20261203.zip"
+          },
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 2,
+        "suite_id": 321
+      }
+    },
+    {
+      "id": 8034,
+      "data": {
+        "id": 8034,
+        "title": "[DEC03-ANS-01] Ẩn đáp án chuẩn trên mọi màn kết quả khi còn làm lại",
+        "description": "Mã nội bộ: DEC03-ANS-01\nYêu cầu: UC022, UC027, UC028, UC032\nNguồn: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+        "preconditions": "Dữ liệu tổng hợp riêng; Student được phép xem kết quả đã chấm; Teacher quản lý đúng lớp. Chạy riêng Reading/Listening và MCQ/điền từ, ghi kết quả từng biến thể; không dùng một biến thể đạt thay cả nhóm. BàiPUBLISHED, chưa hết hạn, cap2, used1; câu trả lời sai và có lời phê.",
+        "postconditions": "Bài/điểm/lịch sử không đổi; cleanup fixture. Chưa triển khai procedure riêng, không gán PASS từ quan sát bản cũ.",
+        "steps": [
+          {
+            "hash": "f51291bd7dc5011a8ff23df2051ff13af9009eed",
+            "position": 1,
+            "action": "Mở kết quả lượt1, kiểm điểm, bài đã nộp và lời phê.",
+            "expected_result": "Điểm/lời phê/bài của đúng Student, đúng submission và thang điểm hiển thị chính xác."
+          },
+          {
+            "hash": "c6bc0b3159a18a60f184655d7b69d41f0939c07f",
+            "position": 2,
+            "action": "Mở từng tab/filter/review Reading hoặc Listening; kiểm DOM và màn hình.",
+            "expected_result": "Không render đáp án chuẩn, giải thích chứa đáp án hoặc đánh dấu phương án đúng; không chỉ ẩn một dòng bằng CSS."
+          },
+          {
+            "hash": "5ce341e04438fbf9d3f9986880753c31f3048b24",
+            "position": 3,
+            "action": "Reload rồi đăng nhập bằng phiên Student độc lập, mở lại cùng kết quả.",
+            "expected_result": "Vẫn ẩn đáp án chuẩn khi còn được làm lại; không thoáng hiện trong lúc tải."
+          },
+          {
+            "hash": "9d98e628f7d3c7560e2dee191c55ddef1eaf6052",
+            "position": 4,
+            "action": "Đọc network để ghi giới hạn phương án frontend.",
+            "expected_result": "API có thể còn chứa đáp án: ghi giới hạn đã được chấp nhận, không đặt expected backend phải lọc."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 0,
+        "suite_id": 322
+      }
+    },
+    {
+      "id": 8035,
+      "data": {
+        "id": 8035,
+        "title": "[DEC03-ANS-02] Hết lượt thì hiện đáp án và chặn lượt mới, giữ lịch sử",
+        "description": "Mã nội bộ: DEC03-ANS-02\nYêu cầu: UC022, UC032\nNguồn: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816; DEC-ATTEMPT-CONFIG\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+        "preconditions": "Dữ liệu tổng hợp riêng; Student được phép xem kết quả đã chấm; Teacher quản lý đúng lớp. Chạy riêng Reading/Listening và MCQ/điền từ, ghi kết quả từng biến thể; không dùng một biến thể đạt thay cả nhóm. cap2, used1, bài mở.",
+        "postconditions": "Giữ hai lượt và dữ liệu cũ đúng trước cleanup; ghi từng biênused=cap−1/cap/cap+1.",
+        "steps": [
+          {
+            "hash": "723a148ca93dda346f4bc3feb2b094b214761213",
+            "position": 1,
+            "action": "Mở kết quả khiused1, bấm làm lại từUI.",
+            "expected_result": "Đáp án chuẩn còn ẩn; tạo đúng1submission mới, ô trả lời trống, không sao bài cũ."
+          },
+          {
+            "hash": "223be80c4dbb0a9cf4d6eee0e1ee7cd8f3e2181c",
+            "position": 2,
+            "action": "Nhập câu trả lời khác, nộp và mở lại kết quả sau chấm.",
+            "expected_result": "used2=cap2; được xem đáp án chuẩn của đúng bài."
+          },
+          {
+            "hash": "7b344f9fd51d5c775ec3291ed4075191e533ae7b",
+            "position": 3,
+            "action": "Mở cả hai lượt và reload.",
+            "expected_result": "ID, câu trả lời, điểm/lời phê và thời điểm lượt1 giữ nguyên; dữ liệu hai lượt độc lập."
+          },
+          {
+            "hash": "43f0e29ef71701a598202d2157caf919ef98813f",
+            "position": 4,
+            "action": "Kiểm nút tạo lượt3; gọi kiểm tra chéo server và đọc lại lịch sử.",
+            "expected_result": "UI chặn; server từ chối4xx; không tạo bản ghi dở hoặc thay tậpID lịch sử."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 0,
+        "suite_id": 322
+      }
+    },
+    {
+      "id": 8036,
+      "data": {
+        "id": 8036,
+        "title": "[DEC03-ANS-03] Đóng/hết hạn và mở lại bài thay đổi quyền xem đáp án trênUI",
+        "description": "Mã nội bộ: DEC03-ANS-03\nYêu cầu: UC013, UC014, UC022, UC032\nNguồn: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816; DEC-ASSIGN-REOPEN\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+        "preconditions": "Dữ liệu tổng hợp riêng; Student được phép xem kết quả đã chấm; Teacher quản lý đúng lớp. Chạy riêng Reading/Listening và MCQ/điền từ, ghi kết quả từng biến thể; không dùng một biến thể đạt thay cả nhóm. còn lượt; lượt1 đã chấm. Có fixture riêng choCLOSED vàcloseAt đã qua; không đổi đồng hồ hệ thống dùng chung.",
+        "postconditions": "Lịch sử và điểm cũ còn nguyên; thiếu nhánhCLOSED/deadline/reopen ghi phần chưa chạy, không PASS cả case.",
+        "steps": [
+          {
+            "hash": "d39c6d3707f1ac723ab9c3505ee267716b8f93f2",
+            "position": 1,
+            "action": "Teacher đóng bài quaUI; Student reload kết quả.",
+            "expected_result": "Trạng tháiCLOSED lưu đúng; Student được xem đáp án, không tạo lượt mới."
+          },
+          {
+            "hash": "4dcfdd47639ec1c373c0450c2b51b60738e663dd",
+            "position": 2,
+            "action": "Teacher mở lại bài, đặt hạn hợp lệ trong tương lai quaUI; Student reload.",
+            "expected_result": "Bài còn lượt và đang mở thì ẩn đáp án chuẩn trở lại, đúng điều kiện hiện tại."
+          },
+          {
+            "hash": "044d36ca252dc5dc729e95216878f1e024316230",
+            "position": 3,
+            "action": "Dùng bài riêng cócloseAt đã qua, mở kết quả và thử bắt đầu.",
+            "expected_result": "Được xem đáp án sau chấm; hết hạn thì UI/server không tạo lượt mới. Lưu giờserver/client vàcloseAt để chứng minh."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 0,
+        "suite_id": 322
+      }
+    },
+    {
+      "id": 8037,
+      "data": {
+        "id": 8037,
+        "title": "[DEC03-ANS-04] Lượt không giới hạn không bị hiểu thành hết lượt",
+        "description": "Mã nội bộ: DEC03-ANS-04\nYêu cầu: UC022, UC032\nNguồn: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+        "preconditions": "Dữ liệu tổng hợp riêng; Student được phép xem kết quả đã chấm; Teacher quản lý đúng lớp. Chạy riêng Reading/Listening và MCQ/điền từ, ghi kết quả từng biến thể; không dùng một biến thể đạt thay cả nhóm. maxSubmissions=null, bài mở/chưa hết hạn, đã chấm ít nhất1lượt.",
+        "postconditions": "Giữ sốlượt và nội dung thực tế; công bố phạm vi những lượt đã kiểm.",
+        "steps": [
+          {
+            "hash": "3a164a4110828e413a7bc02af106fc8147fa3b58",
+            "position": 1,
+            "action": "Mở kết quả nhiều lượt và reload.",
+            "expected_result": "Không épnull thành0/1/3; còn làm lại không giới hạn nên chưa hiện đáp án chuẩn."
+          },
+          {
+            "hash": "8fe482948b0c99e33c82afcc59f212c4fecd4fe9",
+            "position": 2,
+            "action": "Tạo lượt mới quaUI, nộp/chấm bằng dữ liệu riêng.",
+            "expected_result": "Lượt mới độc lập, lịch sử không mất; vẫn ẩn đáp án khi bài còn mở."
+          },
+          {
+            "hash": "001b5b15370d1acdb140921127faa7acd658517c",
+            "position": 3,
+            "action": "Teacher đóng bài; Student mở lại kết quả.",
+            "expected_result": "Được xem đáp án chuẩn theo nhánhCLOSED; không tạo lượt mới."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 0,
+        "suite_id": 322
+      }
+    },
+    {
+      "id": 8038,
+      "data": {
+        "id": 8038,
+        "title": "[DEC03-ANS-05] Dữ liệu điều kiện chưa tải hoặc lỗi không làm hiện đáp án sớm",
+        "description": "Mã nội bộ: DEC03-ANS-05\nYêu cầu: UC022, UC032, USA-02\nNguồn: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+        "preconditions": "Dữ liệu tổng hợp riêng; Student được phép xem kết quả đã chấm; Teacher quản lý đúng lớp. Chạy riêng Reading/Listening và MCQ/điền từ, ghi kết quả từng biến thể; không dùng một biến thể đạt thay cả nhóm. Dùng môi trường kiểm soát để trì hoãn/làm lỗi request assignment hoặc lịch sử; không phá staging dùng chung.",
+        "postconditions": "Không thay dữ liệu người dùng; lưu cấu hình mô phỏng, request, ảnh và từng nhánh.",
+        "steps": [
+          {
+            "hash": "e6413a5591956b34ab89cfd8a5b3f4e60e7c3543",
+            "position": 1,
+            "action": "Mở kết quả với request điều kiện chưa hoàn tất.",
+            "expected_result": "Trạng thái tải rõ; chưa render đáp án chuẩn, không mặc định sốlượtthiếu=0."
+          },
+          {
+            "hash": "32f126722470951e014b9116dee39d8390453fe9",
+            "position": 2,
+            "action": "Cho request thất bại, kiểm UI và DOM.",
+            "expected_result": "Thông báo lỗi/khôi phục phù hợp; không hiện đáp án vì suy hết lượt từ dữ liệu thiếu."
+          },
+          {
+            "hash": "23dbc890f18e19b50bf65a8d4177899acf4ed303",
+            "position": 3,
+            "action": "Khôi phụcrequest và dùng thao tác thử lại/reload.",
+            "expected_result": "Tính lại theo dữ liệu thật: bài mở/còn lượt ẩn; hết lượt/đóng/hết hạn hiện, không giữ stale state."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 0,
+        "suite_id": 322
+      }
+    },
+    {
+      "id": 8039,
+      "data": {
+        "id": 8039,
+        "title": "[DEC03-PWD-01] Tạo Teacher mật khẩu nhập tay và thông báo cấp tài khoản",
+        "description": "Mã nội bộ: DEC03-PWD-01\nYêu cầu: UC004, UC006, USA-02\nNguồn: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399; https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+        "preconditions": "Admin; email tổng hợp duy nhất, tên hợp lệ; biết cơ chế mật khẩu mặc định của bản kiểm. Không ghi giá trị mật khẩu rõ vào artifact.",
+        "postconditions": "Cleanup đúng tài khoản sở hữu; phân biệt tạo/login đạt với hộp thoại/copy đạt; không ép đổi mật khẩu lần đầu khi chưa có yêu cầu.",
+        "steps": [
+          {
+            "hash": "910147afd112d52ab9fa08bf310c3d89cb55bd95",
+            "position": 1,
+            "action": "Mở wizard tạo giáo viên, nhập thông tin hợp lệ; nhập mật khẩu hợp lệ theo contract.",
+            "expected_result": "Form nhận dữ liệu đúng; không tự yêu cầu trườngteacherCode đã bỏ."
+          },
+          {
+            "hash": "5b9c090eb5c0b5d07edfe06be09b96d6a49d961f",
+            "position": 2,
+            "action": "Hoàn tất wizard và lưu quaUI.",
+            "expected_result": "Tạo đúng1Teacher; sau thành công hiện hộp thoại email và đúng mật khẩu đã nhập."
+          },
+          {
+            "hash": "90cca2c3716751d4659db86113c4d0545f3eba46",
+            "position": 3,
+            "action": "Bấm sao chép và so sánh nội dung clipboard trong bộ nhớ.",
+            "expected_result": "Khớp thông tin tài khoản mới; artifact chỉ lưuboolean khớp, không lưu clipboard/mật khẩu rõ."
+          },
+          {
+            "hash": "96b3306466085e473656de316e46c3c640b29419",
+            "position": 4,
+            "action": "Đăng nhập bằng thông tin vừa nhận trong phiên độc lập rồi reload.",
+            "expected_result": "ĐúngTeacher dashboard, email/role/ID của tài khoản mới; không chỉtoast/HTTP2xx."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 0,
+        "suite_id": 322
+      }
+    },
+    {
+      "id": 8040,
+      "data": {
+        "id": 8040,
+        "title": "[DEC03-PWD-02] Tạo Teacher mật khẩu trống dùng mặc định và thông báo cấp tài khoản",
+        "description": "Mã nội bộ: DEC03-PWD-02\nYêu cầu: UC004, UC006, USA-02\nNguồn: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399; https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+        "preconditions": "Admin; email tổng hợp duy nhất, tên hợp lệ; biết cơ chế mật khẩu mặc định của bản kiểm. Không ghi giá trị mật khẩu rõ vào artifact.",
+        "postconditions": "Cleanup đúng tài khoản sở hữu; phân biệt tạo/login đạt với hộp thoại/copy đạt; không ép đổi mật khẩu lần đầu khi chưa có yêu cầu.",
+        "steps": [
+          {
+            "hash": "d8f563c488033e6534ea7a5bae724e1ac621ca3f",
+            "position": 1,
+            "action": "Mở wizard tạo giáo viên, nhập thông tin hợp lệ; để mật khẩu rỗng.",
+            "expected_result": "Form nhận dữ liệu đúng; không tự yêu cầu trườngteacherCode đã bỏ."
+          },
+          {
+            "hash": "fc763923d1241dab3e103a3fc7e87e3506ece28a",
+            "position": 2,
+            "action": "Hoàn tất wizard và lưu quaUI.",
+            "expected_result": "Tạo đúng1Teacher; sau thành công hiện hộp thoại email và đúng mật khẩu mặc định đã cấp."
+          },
+          {
+            "hash": "28ee7d4931a3a3a27e14f621c1cad1627df911b4",
+            "position": 3,
+            "action": "Bấm sao chép và so sánh nội dung clipboard trong bộ nhớ.",
+            "expected_result": "Khớp thông tin tài khoản mới; artifact chỉ lưuboolean khớp, không lưu clipboard/mật khẩu rõ."
+          },
+          {
+            "hash": "c83a51c0e4f65e1084874da7ab9d23583c51a726",
+            "position": 4,
+            "action": "Đăng nhập bằng thông tin vừa nhận trong phiên độc lập rồi reload.",
+            "expected_result": "ĐúngTeacher dashboard, email/role/ID của tài khoản mới; không chỉtoast/HTTP2xx."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 0,
+        "suite_id": 322
+      }
+    },
+    {
+      "id": 8041,
+      "data": {
+        "id": 8041,
+        "title": "[DEC03-PWD-03] Tạo Teacher thất bại không báo đã cấp tài khoản mới",
+        "description": "Mã nội bộ: DEC03-PWD-03\nYêu cầu: UC004, UC006, USA-01, USA-02\nNguồn: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402; SRS-UC004/006\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+        "preconditions": "Admin, một emailfixture đã tồn tại; chuẩn bị riêng dữ liệu sai theo contract hiện hành, không tự đặt ngưỡng mật khẩu.",
+        "postconditions": "Đối chiếu số bản ghi/ID trước sau, chỉ cleanup dữ liệu sở hữu.",
+        "steps": [
+          {
+            "hash": "e8294d01ffca31778a8c390d9e0ade7286790ac1",
+            "position": 1,
+            "action": "Tạo giáo viên bằng email đã tồn tại; kiểm riêng từng dữ liệu thiếu/sai theo contract.",
+            "expected_result": "Hiện lỗi đúng trường/nguyên nhân; không tạo tài khoản trùng."
+          },
+          {
+            "hash": "9649345ada5bc9bcef954f66ecce580a251608e7",
+            "position": 2,
+            "action": "Kiểm hộp thoại và nút sao chép sau lỗi.",
+            "expected_result": "Không báo đã cấp tài khoản mới và không dùng thông tin của tài khoản trước."
+          },
+          {
+            "hash": "a4622d061a2cb129cd41263332e7bd2a78c02a51",
+            "position": 3,
+            "action": "Sửa thành email mới, dữ liệu hợp lệ rồi lưu.",
+            "expected_result": "Tạo đúng một tài khoản; hộp thoại đúng danh tính mới; không giữ lỗi hoặc thông tin cũ."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 0,
+        "suite_id": 322
+      }
+    },
+    {
+      "id": 8042,
+      "data": {
+        "id": 8042,
+        "title": "[DEC03-TCODE-01] Bỏ trường mã giáo viên khỏi các bước tạo tài khoản",
+        "description": "Mã nội bộ: DEC03-TCODE-01\nYêu cầu: UC004, UC006\nNguồn: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+        "preconditions": "Admin, emailTeacher mới, dữ liệu hợp lệ; có quyền đọc payload/readback của fixture.",
+        "postconditions": "Cleanupfixture, giữ nguồn thay đổi và bằng chứngform/payload/readback.",
+        "steps": [
+          {
+            "hash": "a22b97215180d66c1b10c0c06f7d5bc585b1dbd6",
+            "position": 1,
+            "action": "Mở form tạo giáo viên, đi qua từng bước và màn xác nhận.",
+            "expected_result": "Không còn control, nhãn hoặc validation yêu cầu nhập mã giáo viên."
+          },
+          {
+            "hash": "ee11a14f4996f37654fb1688e2aeb4e21cfda5d5",
+            "position": 2,
+            "action": "Lưu qua UI, đối chiếu payload và dữ liệu đọc lại.",
+            "expected_result": "Không yêu cầu teacherCode; đúng email/role; ID nội bộ vẫn giữ ý nghĩa."
+          },
+          {
+            "hash": "441164f082e016907c5f926e56e46c9e6ca6e3b0",
+            "position": 3,
+            "action": "Đăng nhập giáo viên mới và reload; kiểm form học viên/lớp riêng.",
+            "expected_result": "Tài khoản hoạt động đúng; không tự bỏ studentCode hoặc classCode theo quyết định khác."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 0,
+        "suite_id": 322
+      }
+    },
+    {
+      "id": 8043,
+      "data": {
+        "id": 8043,
+        "title": "[DEC03-ARCH-01] Gộp Kho lớp vào Quản lý lớp và xem lớp hoàn thành bằngfilter",
+        "description": "Mã nội bộ: DEC03-ARCH-01\nYêu cầu: UC008, USA-03, USA-06\nNguồn: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+        "preconditions": "Admin có lớp ACTIVE và COMPLETED sở hữu, dữ liệu nhiều trang, có bài/nộp/điểm lịch sử.",
+        "postconditions": "Không xóa dữ liệu ARCHIVED; đối chiếu dữ liệu trước/sau.",
+        "steps": [
+          {
+            "hash": "04e589abb27b4f58ae82141cc9bba17fa98c2561",
+            "position": 1,
+            "action": "Mở Quản lý lớp, kiểm menu/nút và bấm bộ lọc Đã hoàn thành.",
+            "expected_result": "Không dẫn tới màn Kho riêng; tìm được đúng lớp COMPLETED, không lẫn ACTIVE."
+          },
+          {
+            "hash": "7e9d9f3957d5dfea5328c56807c310f2f7865e82",
+            "position": 2,
+            "action": "Tìm kiếm, đổi trang, reset filter rồi lọc lại.",
+            "expected_result": "Tổng số, phân trang và danh sách khớp toàn bộ dữ liệu phù hợp, không chỉ trang hiện tại."
+          },
+          {
+            "hash": "31156f87307ffff8dd83431a693e3b6672976eeb",
+            "position": 3,
+            "action": "Mở chi tiết lớp hoàn thành, xem lịch sử rồi quay lại danh sách và reload.",
+            "expected_result": "Đúng quyền, lịch sử còn nguyên; điều hướng không 404 hoặc dẫn tới màn Kho đã bỏ."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 0,
+        "suite_id": 322
+      }
+    },
+    {
+      "id": 8044,
+      "data": {
+        "id": 8044,
+        "title": "[DEC03-ARCH-02] Đóng/mở lớp sau gộpKho giữ dữ liệu và quyền truy cập",
+        "description": "Mã nội bộ: DEC03-ARCH-02\nYêu cầu: UC008, UC009, UC010, USA-03\nNguồn: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894; issue367/DEC-CLASS-LIFECYCLE\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+        "preconditions": "Lớp fixture ACTIVE có Teacher/Student và bài/nộp/điểm cũ; phiên độc lập từng vai trò.",
+        "postconditions": "Lưu baseline/readback và ngoại lệ quyền; việc gộp UI không tự thay đổi trạng thái backend.",
+        "steps": [
+          {
+            "hash": "aad31d73ba50d8f5326d623986f2ce1fcaef46ae",
+            "position": 1,
+            "action": "Admin đóng lớp qua UI, reload và lọc COMPLETED.",
+            "expected_result": "Trạng thái COMPLETED lưu đúng; lớp tìm được trong Quản lý lớp."
+          },
+          {
+            "hash": "eb131b77a0e651e9181cbbc9e8d0da4a7b7ea98a",
+            "position": 2,
+            "action": "Admin, Teacher, Student mở lớp/lịch sử theo quyền đã duyệt; đối chiếu baseline.",
+            "expected_result": "Đúng lớp, thành viên, bài, tệp và điểm cũ; không mất dữ liệu."
+          },
+          {
+            "hash": "581ac97b20e9d4f2aaed1ab145ab2b16598f83c7",
+            "position": 3,
+            "action": "Admin mở lại lớp rồi reload ở cả ba vai trò.",
+            "expected_result": "Trạng thái ACTIVE lưu đúng; thao tác theo contract; giữ ID và lịch sử."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 0,
+        "suite_id": 322
+      }
+    },
+    {
+      "id": 8045,
+      "data": {
+        "id": 8045,
+        "title": "[DEC03-ERR-01] Lỗi quyền/ID bài không được tạo tổng quan thành công giả",
+        "description": "Mã nội bộ: DEC03-ERR-01\nYêu cầu: UC015, UC022, USA-02, USA-03\nNguồn: DEC-ASSIGN-DRAFT-HIDDEN / PR322; issue192/213; EXP-001\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+        "preconditions": "Teacher có bài DRAFT; Student trong lớp và ngoài lớp; ID không tồn tại đã xác minh. Phiên vai trò độc lập; 403/404 ghi riêng.",
+        "postconditions": "03/12 mới quan sát 403 và Reading click400; chưa đủ nhánh404/reload403. Chưa chạy đầy đủ case, không suy PASS/FAIL toàn case từ một phần.",
+        "steps": [
+          {
+            "hash": "2914b10cc73e8ad70bee3190cf9fb3ea81471e55",
+            "position": 1,
+            "action": "Student tìm bài nháp trong danh sách, mở URL trực tiếp rồi reload.",
+            "expected_result": "Không liệt kê nháp hoặc lộ nội dung thật; API từ chối 403/404, UI hiện lỗi/quyền phù hợp."
+          },
+          {
+            "hash": "01dc15417da10444312def986e1fa442a7c1ea37",
+            "position": 2,
+            "action": "Teacher công bố bài; Student ngoài lớp mở URL bằng phiên độc lập.",
+            "expected_result": "Bị từ chối; không dựng title Bài tập<ID>, skill WRITING, status PUBLISHED, cap1 giả hoặc CTA bắt đầu hữu hiệu."
+          },
+          {
+            "hash": "7a49aca4586af3acb19b12704e02400a581f55f4",
+            "position": 3,
+            "action": "Bấm thử lại; nếu bản lỗi còn CTA thì click và đối chiếu lịch sử.",
+            "expected_result": "Không tạo submission/bản dở; lỗi không biến thành tổng quan thành công giả."
+          },
+          {
+            "hash": "3a7461b6bb61d80afcc8d988a2ff6567c249004b",
+            "position": 4,
+            "action": "Mở ID không tồn tại đã được xác minh và reload.",
+            "expected_result": "Thông báo không tồn tại phù hợp; kiểm riêng 403 với 404, không fallback sang bài khác."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 0,
+        "suite_id": 322
+      }
+    },
+    {
+      "id": 8046,
+      "data": {
+        "id": 8046,
+        "title": "[EXP03-READ-EMPTY] Reading một câu: chặn nộp khi toàn bộ câu trả lời rỗng",
+        "description": "Mã nội bộ: EXP03-READ-EMPTY\nYêu cầu: UC018, UC021, USA-01\nNguồn: SRS-UC018/021; validationđangquan sát; đối chiếuquytắcít nhấtmộtcâutrảlời\nĐã thiết kế=CÓ; đã chạy=CÓ, xem result03/12; đã đạt=XEM RESULT.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+        "preconditions": "Reading PUBLISHED có một câu điền từ; Student đúng lớp còn lượt; ô trả lời trống. Đây là kiểm khám phá hành vi validation, không tự đặt yêu cầu phải trả lời hết mọi câu.",
+        "postconditions": "Chỉ chứng minh một câu và tất cả rỗng; review-click-14.json/png. Không đại diện bài nhiều câu hoặc chỉ bỏ trống một phần.",
+        "steps": [
+          {
+            "hash": "6230200cb0858820f5ba7ffca7e0a8d4499c8b6a",
+            "position": 1,
+            "action": "Student bắt đầu lượt Reading qua UI, kiểm đúng bài một câu và ô trả lời trống.",
+            "expected_result": "Đúng một lượt hiện hành; dữ liệu rỗng đúng tiền điều kiện."
+          },
+          {
+            "hash": "2d2da38ae4f6c6fa3f3831c7c7519fbb321b604f",
+            "position": 2,
+            "action": "Bấm Hoàn thành & Nộp phần Đọc.",
+            "expected_result": "Hiện thông báo: Vui lòng trả lời ít nhất một câu hỏi trước khi nộp phần thi này; không POST nộp module."
+          },
+          {
+            "hash": "75f9d32dcecaf20342af02202a63631e8a3f221a",
+            "position": 3,
+            "action": "Đối chiếu network và trạng thái lượt trước/sau.",
+            "expected_result": "Chưa nộp hoặc tính điểm; không tạo thêm lượt; có thể tiếp tục nhập đáp án."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 742801,
+            "mime": "application/zip",
+            "filename": "UI_E2E_READING_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/30fe5855e2ebdf53113443f08729a2e9cbfef680/UI_E2E_READING_20261203.zip"
+          },
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 0,
+        "suite_id": 322
+      }
+    },
+    {
+      "id": 8047,
+      "data": {
+        "id": 8047,
+        "title": "[EXP03-AUDIO-PLAY] Student phát audio Speaking bằng nút Play native",
+        "description": "Mã nội bộ: EXP03-AUDIO-PLAY\nYêu cầu: UC017, UC032, USA-02\nNguồn: SRS-UC017/032; filefixtureWAV3giây\nĐã thiết kế=CÓ; đã chạy=CÓ, xem result03/12; đã đạt=XEM RESULT.\nCó code riêng: test/selenium/tools/probe-native-audio.mjs\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+        "preconditions": "Student được xem kết quả Speaking có audio WAV3giây. Trình phát paused, currentTime0, duration>0, error=null; dùng fixture mới tương đương khi chạy lại.",
+        "postconditions": "Code: test/selenium/tools/probe-native-audio.mjs; artifact student-native-audio-playback.json. Helper Teacher có JS.play(), không dùng làm bằng chứng nút Play native.",
+        "steps": [
+          {
+            "hash": "6c0500597287b026360abba94334c16bd67f6987",
+            "position": 1,
+            "action": "Mở kết quả; chờ metadata audio hợp lệ; đọc geometry và viewport.",
+            "expected_result": "Audio trong viewport, native controls=true, duration>0, error=null, paused=true."
+          },
+          {
+            "hash": "4f6d42bbde80cd789feecdc17bbfc162c6a34fa9",
+            "position": 2,
+            "action": "Dùng W3C pointer click nút Play native của audio, không gọi JS.play().",
+            "expected_result": "paused=false; currentTime tăng so với trước trong timeout8giây; chờ theo trạng thái."
+          },
+          {
+            "hash": "e7c64c6624c17a0c5aaa7a136a40e5fe314a3585",
+            "position": 3,
+            "action": "Lưu thời gian/metadata/ảnh và kiểm đúng kết quả bài nộp.",
+            "expected_result": "Đúng submission và tệp; không suy chất lượng giọng nói, AI hoặc micro vật lý từ âm thanh mẫu."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 301504,
+            "mime": "application/zip",
+            "filename": "UI_E2E_SPEAKING_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/cb3c3011468f0db97c04c0b42f620da1c4152a59/UI_E2E_SPEAKING_20261203.zip"
+          },
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 2,
+        "suite_id": 322
+      }
+    },
+    {
+      "id": 8048,
+      "data": {
+        "id": 8048,
+        "title": "[OBS03-CLASS-TEACHER] Khám phá: đối chiếu tên giáo viên giữa card và chi tiết lớp Student",
+        "description": "Mã nội bộ: OBS03-CLASS-TEACHER\nYêu cầu: UC015, USA-04\nNguồn: Quan sát lớp805ngày03/12; cầnđốichiếunguồn trườngtêngiáoviên ởcard trước nghiệmthu\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+        "preconditions": "Lớp fixture có TeacherID đã biết và Student thành viên; cần contract xác định card phải hiện tên thật hay nhãn chung.",
+        "postconditions": "03/12 quan sát card ghi Giáo viên phụ trách; chi tiết đúng Selenium teacher. Chưa đủ nguồn expected cho card, chưa ghi result đầy đủ case.",
+        "steps": [
+          {
+            "hash": "76155812d82a55e0411b633a4d36ce062b3d3fc0",
+            "position": 1,
+            "action": "Student mở danh sách lớp và reload; ghi tên giáo viên trên card đúng lớp.",
+            "expected_result": "Ghi actual nguyên văn và đúng ID; chưa tự kết luận FAIL khi expected chưa có nguồn."
+          },
+          {
+            "hash": "7ded0821cf4b3360a1f80bacaeb5722ab490430b",
+            "position": 2,
+            "action": "Bấm Xem lớp học, đối chiếu tên trên chi tiết với teacherId/readback.",
+            "expected_result": "Chi tiết đúng giáo viên được phân công; ghi khác biệt giữa danh sách và chi tiết."
+          },
+          {
+            "hash": "e85e9a129fd6c1bbf8d9ef34792194557e251d19",
+            "position": 3,
+            "action": "Đọc yêu cầu/contract và ghi kết luận từng tiêu chí.",
+            "expected_result": "Thiếu nguồn cho card thì NOT_VERIFIED/BLOCKED; không PASS cả case chỉ vì trang chi tiết đúng."
+          }
+        ],
+        "attachments": [
+          {
+            "size": 128811,
+            "mime": "application/zip",
+            "filename": "UI_CLASS_001_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/c7c215941cd9cd200353d504b670d26472e43a9a/UI_CLASS_001_20261203.zip"
+          },
+          {
+            "size": 58799,
+            "mime": "application/zip",
+            "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+            "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb1eda765bfb6e92913fea1e279e08895413c12b/KE_HOACH_VA_DOI_SOAT_20261203.zip"
+          }
+        ],
+        "automation": 0,
+        "suite_id": 322
+      }
+    }
+  ],
+  "results": {
+    "entity": "result",
+    "total": 0,
+    "count": 0,
+    "offset": 0,
+    "order": "oldest",
+    "next_offset": null,
+    "items": []
+  }
+}

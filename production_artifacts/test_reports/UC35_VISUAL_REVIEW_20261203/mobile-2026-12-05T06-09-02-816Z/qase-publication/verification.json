@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-05T06:29:39.621Z",
+  "run": 55,
+  "cases": 1,
+  "uniqueCases": 1,
+  "attachments": 1,
+  "results": [
+    {
+      "filename": "UC35-mobile-UC002-LOGOUT_004.zip",
+      "bytes": 1249335,
+      "sha256": "715e0e5e84f43e06ad03095fb7fd77c15c366ce25d8da1836bc9cef78ea6f3e9",
+      "verified": true
+    }
+  ],
+  "runStats": {
+    "total": 1,
+    "statuses": {
+      "passed": 1
+    },
+    "untested": 0,
+    "passed": 1,
+    "failed": 0,
+    "blocked": 0,
+    "skipped": 0,
+    "retest": 0,
+    "in_progress": 0,
+    "invalid": 0
+  }
+}

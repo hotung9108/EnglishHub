@@ -1,0 +1,75 @@
+{
+  "id": "UI_TCHR_002",
+  "title": "Blank teacher password: observe actual provisioning and communication",
+  "requirement": "UC006",
+  "requirementDecisionIds": [
+    "SRS-UC006"
+  ],
+  "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+  "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+  "steps": "Leave password blank → inspect hint and confirmation → save → inspect response securely → test documented fallback login.",
+  "expected": "Record whether random/default password is used and whether operator is informed; do not invent provisioning policy.",
+  "startedAt": "2026-11-30T13:46:38.045Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-30T13:46:38.046Z",
+      "status": "PASSED",
+      "durationMs": 396
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-30T13:46:38.442Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-30T13:46:38.444Z",
+      "status": "PASSED",
+      "durationMs": 2511
+    },
+    {
+      "phase": "Execution",
+      "description": "Observe blank-password creation and login with UI documented default",
+      "at": "2026-11-30T13:46:41.013Z",
+      "status": "BLOCKED",
+      "error": "Blocked: Provisioning behavior captured; approval source for blank-password communication/security policy must be resolved before acceptance.",
+      "stack": "Blocked: Provisioning behavior captured; approval source for blank-password communication/security policy must be resolved before acceptance.\n    at file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/ui-audit.js:88:289\n    at async Object.step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:76:25)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/ui-audit.js:88:142\n    at async Object.run (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/ui/ui.js:117:7)\n    at async executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:103:5)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/tools/run-ui-audit.mjs:33:16",
+      "durationMs": 7604
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-30T13:46:48.726Z",
+      "status": "PASSED",
+      "durationMs": 50
+    }
+  ],
+  "screenshots": [
+    "UI_TCHR_002/001-step.png",
+    "UI_TCHR_002/002-failure.png",
+    "UI_TCHR_002/003-final.png"
+  ],
+  "evidence": [
+    "UI_TCHR_002/person-form-before.json",
+    "UI_TCHR_002/person-confirmation.json",
+    "UI_TCHR_002/created-person-readback.json",
+    "UI_TCHR_002/new-account-login-after-reload.json",
+    "UI_TCHR_002/created-person-detail.json",
+    "UI_TCHR_002/browser-network-and-loading.json",
+    "UI_TCHR_002/api-responses.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "BLOCKED",
+  "reason": "Blocked: Provisioning behavior captured; approval source for blank-password communication/security policy must be resolved before acceptance.",
+  "failureType": "PREREQUISITE_OR_ORACLE",
+  "durationMs": 10733,
+  "finishedAt": "2026-11-30T13:46:48.778Z"
+}

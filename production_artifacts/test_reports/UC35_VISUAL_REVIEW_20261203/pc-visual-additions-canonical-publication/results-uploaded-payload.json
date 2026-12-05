@@ -1,0 +1,174 @@
+{
+  "results": [
+    {
+      "case_id": 8049,
+      "status": "passed",
+      "comment": "Bằng chứng giao diện thực tế — UC008 / VIS_UC008_TEACHER_CREATE_DENIED / pc.\nThực thi: 2026-12-03T13:26:54.796Z → 2026-12-03T13:27:04.905Z.\nChrome: {'name': 'Chrome', 'version': '158.0.8127.89', 'headless': False}; viewport CSS: {'width': 1366, 'height': 768, 'mobile': False}.\nTriển khai: {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T13:26:44.959Z'}. SHA triển khai NOT_VERIFIED.\nProcedure SHA256: 76ad628e61655f83910da78a07bf31a4f41a2fc06923064aceac13cab0578317; commit local: fb6c719d27aebb1607a098c497bd2de9cf845123, dirty.\nRaw procedure: PASSED. Phân loại mới cho run này: passed.\nCác assertion đã triển khai hoàn tất trong phạm vi case; chưa nghiệm thu toàn bộ UC.\nActual: Các assertion được triển khai đã hoàn tất.\nẢnh: 10; ZIP có execution JSON, checkpoints, dữ liệu đã che bí mật và viewer HTML.\nCó ảnh checkpoint/settled/fullpage; settled chỉ chứng minh trạng thái quan sát ổn định, không thay assertion nghiệp vụ.\nPhạm vi mọi luồng của UC: NOT_VERIFIED. Lượt này gồm 8 case, không phải kiểm thử đầy đủ 35 UC hoặc ba thiết bị.\nKhông sửa kết quả lịch sử; không sửa sản phẩm.\nCÔNG BỐ LẠI KỸ THUẬT: cùng execution PC với run42/43, không phải chạy UI mới. Chỉ dùng run44 để tổng hợp; không đếm trùng lịch sử kỹ thuật. Hai nhóm case giữ procedure hash gốc riêng; FE asset/ETag khớp, backend SHA chưa xác minh.",
+      "time_ms": 10109,
+      "attachments": [
+        "ede883ae24a373ca4588f8d294e8ed0f616604a1",
+        "9d58e5b7ff2e7b30f571b998c9bf790bbebddd37",
+        "5ca229b380ab4bb3388072baa4b087c7cb9a4f18",
+        "cff3169c61ce24d4235a4cf502b6ccef306f4dc0",
+        "758e5a9400bd672cb1d9443711baac278da97e0b",
+        "acc640ebbdfaef753305152502d2552fec200974",
+        "4f12ac21796ed6f6070aeb8d8c2ffd973bd55ae6",
+        "c1ff40a91bb0a39a26a3811bbdd3aabe41b0fb5e",
+        "2a5ebdecfca91c17e31f4235139099c84ad190cd",
+        "636669cd0b40b93ed9c8c278213295835c4560f3",
+        "ecfa40617521d9cc1898ebc8490770629bb13ec9"
+      ]
+    },
+    {
+      "case_id": 8050,
+      "status": "passed",
+      "comment": "Bằng chứng giao diện thực tế — UC008 / VIS_UC008_TEACHER_EDIT_DENIED / pc.\nThực thi: 2026-12-03T13:27:30.389Z → 2026-12-03T13:27:41.840Z.\nChrome: {'name': 'Chrome', 'version': '158.0.8127.89', 'headless': False}; viewport CSS: {'width': 1366, 'height': 768, 'mobile': False}.\nTriển khai: {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T13:26:44.959Z'}. SHA triển khai NOT_VERIFIED.\nProcedure SHA256: 76ad628e61655f83910da78a07bf31a4f41a2fc06923064aceac13cab0578317; commit local: fb6c719d27aebb1607a098c497bd2de9cf845123, dirty.\nRaw procedure: PASSED. Phân loại mới cho run này: passed.\nCác assertion đã triển khai hoàn tất trong phạm vi case; chưa nghiệm thu toàn bộ UC.\nActual: Các assertion được triển khai đã hoàn tất.\nẢnh: 10; ZIP có execution JSON, checkpoints, dữ liệu đã che bí mật và viewer HTML.\nCó ảnh checkpoint/settled/fullpage; settled chỉ chứng minh trạng thái quan sát ổn định, không thay assertion nghiệp vụ.\nPhạm vi mọi luồng của UC: NOT_VERIFIED. Lượt này gồm 8 case, không phải kiểm thử đầy đủ 35 UC hoặc ba thiết bị.\nKhông sửa kết quả lịch sử; không sửa sản phẩm.\nCÔNG BỐ LẠI KỸ THUẬT: cùng execution PC với run42/43, không phải chạy UI mới. Chỉ dùng run44 để tổng hợp; không đếm trùng lịch sử kỹ thuật. Hai nhóm case giữ procedure hash gốc riêng; FE asset/ETag khớp, backend SHA chưa xác minh.",
+      "time_ms": 11452,
+      "attachments": [
+        "484e15edcca0f974735a0ef24758255688417e0a",
+        "8dd8f4a98f7505c01c5578fc676799eb49f62ec0",
+        "fd9290aac84ec3d9f91a209c6ec5325a2db5ff9c",
+        "759729b1934330ab7d5ee6cb91cc2307cb6f3801",
+        "ac68049d30771b8477798d358e58ddefc3e18e3b",
+        "2dbcb8508e198c972c424085e94ee88e4d982dcd",
+        "e604a2ec1b704bdb3797be04646331200ad0edbf",
+        "30d71a3b58392f0f4ea0ea7e012388f647dee6bd",
+        "e7c87a790fa86171ef1bff944ce827ff4bc17de3",
+        "6d34e0efc6cf6f50e09310fce19431bbe0f4b0ce",
+        "8718bcf3bb56b596eed719601e3a345f1104edd2"
+      ]
+    },
+    {
+      "case_id": 8051,
+      "status": "passed",
+      "comment": "Bằng chứng giao diện thực tế — UC008 / VIS_UC008_TEACHER_CLOSE_DENIED / pc.\nThực thi: 2026-12-03T13:28:07.996Z → 2026-12-03T13:28:20.494Z.\nChrome: {'name': 'Chrome', 'version': '158.0.8127.89', 'headless': False}; viewport CSS: {'width': 1366, 'height': 768, 'mobile': False}.\nTriển khai: {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T13:26:44.959Z'}. SHA triển khai NOT_VERIFIED.\nProcedure SHA256: 76ad628e61655f83910da78a07bf31a4f41a2fc06923064aceac13cab0578317; commit local: fb6c719d27aebb1607a098c497bd2de9cf845123, dirty.\nRaw procedure: PASSED. Phân loại mới cho run này: passed.\nCác assertion đã triển khai hoàn tất trong phạm vi case; chưa nghiệm thu toàn bộ UC.\nActual: Các assertion được triển khai đã hoàn tất.\nẢnh: 10; ZIP có execution JSON, checkpoints, dữ liệu đã che bí mật và viewer HTML.\nCó ảnh checkpoint/settled/fullpage; settled chỉ chứng minh trạng thái quan sát ổn định, không thay assertion nghiệp vụ.\nPhạm vi mọi luồng của UC: NOT_VERIFIED. Lượt này gồm 8 case, không phải kiểm thử đầy đủ 35 UC hoặc ba thiết bị.\nKhông sửa kết quả lịch sử; không sửa sản phẩm.\nCÔNG BỐ LẠI KỸ THUẬT: cùng execution PC với run42/43, không phải chạy UI mới. Chỉ dùng run44 để tổng hợp; không đếm trùng lịch sử kỹ thuật. Hai nhóm case giữ procedure hash gốc riêng; FE asset/ETag khớp, backend SHA chưa xác minh.",
+      "time_ms": 12498,
+      "attachments": [
+        "b7fc65aad199b744af63674a44afcdb59cda6508",
+        "bc039630773dd3e8a6d0366cd499d2c677f7ee2a",
+        "29e4a3554c373c4999a88c27c19160d48f5c2039",
+        "095dc259fb0d4952a769cfb5a634942b135de955",
+        "2764a58342d85e51aa8c0a4a57ad224447895fb8",
+        "3172e1133dda44791c77e820fb005201e7dd89ed",
+        "0480b788ea62a63c0eecc7abded9b9f6c64b5385",
+        "e186abbe24ee0fe7628b04932d351e94f54ae84f",
+        "c593f9c289289b2e75765ab0e819c11544281e0c",
+        "950c809a408cd92556cc9e0581f79a460d9eb3cf",
+        "b35186363f333fe65aeab992d097be89b5b7cf48"
+      ]
+    },
+    {
+      "case_id": 8052,
+      "status": "passed",
+      "comment": "Bằng chứng giao diện thực tế — UC008 / VIS_UC008_STUDENT_CREATE_DENIED / pc.\nThực thi: 2026-12-03T13:28:20.576Z → 2026-12-03T13:28:30.719Z.\nChrome: {'name': 'Chrome', 'version': '158.0.8127.89', 'headless': False}; viewport CSS: {'width': 1366, 'height': 768, 'mobile': False}.\nTriển khai: {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T13:26:44.959Z'}. SHA triển khai NOT_VERIFIED.\nProcedure SHA256: 76ad628e61655f83910da78a07bf31a4f41a2fc06923064aceac13cab0578317; commit local: fb6c719d27aebb1607a098c497bd2de9cf845123, dirty.\nRaw procedure: PASSED. Phân loại mới cho run này: passed.\nCác assertion đã triển khai hoàn tất trong phạm vi case; chưa nghiệm thu toàn bộ UC.\nActual: Các assertion được triển khai đã hoàn tất.\nẢnh: 10; ZIP có execution JSON, checkpoints, dữ liệu đã che bí mật và viewer HTML.\nCó ảnh checkpoint/settled/fullpage; settled chỉ chứng minh trạng thái quan sát ổn định, không thay assertion nghiệp vụ.\nPhạm vi mọi luồng của UC: NOT_VERIFIED. Lượt này gồm 8 case, không phải kiểm thử đầy đủ 35 UC hoặc ba thiết bị.\nKhông sửa kết quả lịch sử; không sửa sản phẩm.\nCÔNG BỐ LẠI KỸ THUẬT: cùng execution PC với run42/43, không phải chạy UI mới. Chỉ dùng run44 để tổng hợp; không đếm trùng lịch sử kỹ thuật. Hai nhóm case giữ procedure hash gốc riêng; FE asset/ETag khớp, backend SHA chưa xác minh.",
+      "time_ms": 10143,
+      "attachments": [
+        "feb5d474210b72745fef44b932b2bd449aead7aa",
+        "615550619f9c134b8bb4d99484ba5357d8655bc7",
+        "536f0681321bebfcdae10b7d6b82f7af515ebdc1",
+        "162c3a518e9cb36f92f1f1fb2e39f999dea84395",
+        "6eccd933c2cfffbb82721a97f29cf355fc4d1bb5",
+        "36f54ae64e4bf407aed9ae0b7ddd06a469cd8af5",
+        "7178c1df4d0363430e7b69b671e8c5b225fbfa9a",
+        "f6a04d8a635eb27472ac1a5008ecb42e5a4b2fdf",
+        "18aaee35e5366689c9a2e61ddee53eb1a718bbce",
+        "7ca7cd349af08a112b2977751e086048a4778261",
+        "c0b594142eb1faf389b5b99a5b4b70b6d9fae47c"
+      ]
+    },
+    {
+      "case_id": 8053,
+      "status": "passed",
+      "comment": "Bằng chứng giao diện thực tế — UC008 / VIS_UC008_STUDENT_EDIT_DENIED / pc.\nThực thi: 2026-12-03T13:28:30.790Z → 2026-12-03T13:28:39.216Z.\nChrome: {'name': 'Chrome', 'version': '158.0.8127.89', 'headless': False}; viewport CSS: {'width': 1366, 'height': 768, 'mobile': False}.\nTriển khai: {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T13:26:44.959Z'}. SHA triển khai NOT_VERIFIED.\nProcedure SHA256: 76ad628e61655f83910da78a07bf31a4f41a2fc06923064aceac13cab0578317; commit local: fb6c719d27aebb1607a098c497bd2de9cf845123, dirty.\nRaw procedure: PASSED. Phân loại mới cho run này: passed.\nCác assertion đã triển khai hoàn tất trong phạm vi case; chưa nghiệm thu toàn bộ UC.\nActual: Các assertion được triển khai đã hoàn tất.\nẢnh: 10; ZIP có execution JSON, checkpoints, dữ liệu đã che bí mật và viewer HTML.\nCó ảnh checkpoint/settled/fullpage; settled chỉ chứng minh trạng thái quan sát ổn định, không thay assertion nghiệp vụ.\nPhạm vi mọi luồng của UC: NOT_VERIFIED. Lượt này gồm 8 case, không phải kiểm thử đầy đủ 35 UC hoặc ba thiết bị.\nKhông sửa kết quả lịch sử; không sửa sản phẩm.\nCÔNG BỐ LẠI KỸ THUẬT: cùng execution PC với run42/43, không phải chạy UI mới. Chỉ dùng run44 để tổng hợp; không đếm trùng lịch sử kỹ thuật. Hai nhóm case giữ procedure hash gốc riêng; FE asset/ETag khớp, backend SHA chưa xác minh.",
+      "time_ms": 8426,
+      "attachments": [
+        "4001df0f7c1fc91a3e403f37bb1699d4a704042d",
+        "25426bfbb9926c01bb954710a76080e4cc300793",
+        "1bb6f939316bf903269d8334005fde0912a5e851",
+        "208ac2e00cc50a3e44aa471e698882371898bed8",
+        "e660f73abb24f78d6e14feab0eb21af6e345e382",
+        "0b5c45a7481609fe165c9b8f0854e3ef67140c21",
+        "87c1273f89b5dce474cf7958de91cf60b8db289e",
+        "c90a5a89855adcbeb5c94fdf8e9b04ab0772c80c",
+        "4313849efad253373e727a83ebb10d59d49a22ab",
+        "c4a30703c7d4bf9b84f0730c7a48a11d8265a8ef",
+        "66192510ceb54b1e784eaa6d00b2aa7a2f05417a"
+      ]
+    },
+    {
+      "case_id": 8054,
+      "status": "passed",
+      "comment": "Bằng chứng giao diện thực tế — UC008 / VIS_UC008_STUDENT_CLOSE_DENIED / pc.\nThực thi: 2026-12-03T13:28:39.279Z → 2026-12-03T13:28:50.155Z.\nChrome: {'name': 'Chrome', 'version': '158.0.8127.89', 'headless': False}; viewport CSS: {'width': 1366, 'height': 768, 'mobile': False}.\nTriển khai: {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T13:26:44.959Z'}. SHA triển khai NOT_VERIFIED.\nProcedure SHA256: 76ad628e61655f83910da78a07bf31a4f41a2fc06923064aceac13cab0578317; commit local: fb6c719d27aebb1607a098c497bd2de9cf845123, dirty.\nRaw procedure: PASSED. Phân loại mới cho run này: passed.\nCác assertion đã triển khai hoàn tất trong phạm vi case; chưa nghiệm thu toàn bộ UC.\nActual: Các assertion được triển khai đã hoàn tất.\nẢnh: 10; ZIP có execution JSON, checkpoints, dữ liệu đã che bí mật và viewer HTML.\nCó ảnh checkpoint/settled/fullpage; settled chỉ chứng minh trạng thái quan sát ổn định, không thay assertion nghiệp vụ.\nPhạm vi mọi luồng của UC: NOT_VERIFIED. Lượt này gồm 8 case, không phải kiểm thử đầy đủ 35 UC hoặc ba thiết bị.\nKhông sửa kết quả lịch sử; không sửa sản phẩm.\nCÔNG BỐ LẠI KỸ THUẬT: cùng execution PC với run42/43, không phải chạy UI mới. Chỉ dùng run44 để tổng hợp; không đếm trùng lịch sử kỹ thuật. Hai nhóm case giữ procedure hash gốc riêng; FE asset/ETag khớp, backend SHA chưa xác minh.",
+      "time_ms": 10877,
+      "attachments": [
+        "9ac06b418ac8724eba8ff60253facca4c9ea9291",
+        "733b48cc807f403ca48fa8e82f3641c60a1affa5",
+        "1d66c0d9a6f41b5c832c0c11ad804f0e7985a54c",
+        "be578d83871edff6c1c13fa1e2995a4c9b83a4b3",
+        "3c789cb58ef9b3531ac2bbdca6e686e1b85a0d24",
+        "b91fd1fed28d6bde77eb56bd53b91d43d7064d03",
+        "306758c569ce94d3c579184b0571c4c2b89b39a6",
+        "d78859f50cbcf82c24b369234c5e07a68687f1d3",
+        "27ca5a1d27ef401ce384ee360bfa6b5c81e87075",
+        "e934816fff698b4b98c0e4e4b104fe315c331f8f",
+        "ef85aa0c8cd2b39de13675cfdde1d606e7c4a492"
+      ]
+    },
+    {
+      "case_id": 8055,
+      "status": "passed",
+      "comment": "Bằng chứng giao diện thực tế — UC019 / VIS_UC019_WARNING_3_EMPTY / pc.\nThực thi: 2026-12-03T13:30:15.775Z → 2026-12-03T13:30:35.662Z.\nChrome: {'name': 'Chrome', 'version': '158.0.8127.89', 'headless': False}; viewport CSS: {'width': 1366, 'height': 768, 'mobile': False}.\nTriển khai: {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T13:30:06.971Z'}. SHA triển khai NOT_VERIFIED.\nProcedure SHA256: f1135672b8ad0c560b39a8ae4f907b9c9e6d45042104dadf3564ef6cb11141c4; commit local: fb6c719d27aebb1607a098c497bd2de9cf845123, dirty.\nRaw procedure: PASSED. Phân loại mới cho run này: passed.\nCác assertion đã triển khai hoàn tất trong phạm vi case; chưa nghiệm thu toàn bộ UC.\nActual: Các assertion được triển khai đã hoàn tất.\nẢnh: 16; ZIP có execution JSON, checkpoints, dữ liệu đã che bí mật và viewer HTML.\nCó ảnh checkpoint/settled/fullpage; settled chỉ chứng minh trạng thái quan sát ổn định, không thay assertion nghiệp vụ.\nPhạm vi mọi luồng của UC: NOT_VERIFIED. Lượt này gồm 2 case, không phải kiểm thử đầy đủ 35 UC hoặc ba thiết bị.\nKhông sửa kết quả lịch sử; không sửa sản phẩm.\nCÔNG BỐ LẠI KỸ THUẬT: cùng execution PC với run42/43, không phải chạy UI mới. Chỉ dùng run44 để tổng hợp; không đếm trùng lịch sử kỹ thuật. Hai nhóm case giữ procedure hash gốc riêng; FE asset/ETag khớp, backend SHA chưa xác minh.",
+      "time_ms": 19887,
+      "attachments": [
+        "f90f4a7e77ef9021b714b8a5a2a8c83d358edf6a",
+        "b7512ffa93d485134654c7487b99bacd47412f5e",
+        "6504f7a08faa01f8714749b66c17fc4335ba30b8",
+        "12d93ed3b446238b40fbab71b5b7aaa4804aaea8",
+        "9848a410699a195794db59dc0d5c9de791959871",
+        "a51db3bf846faf73bf57527b9cc28f0c056899ee",
+        "d4c0a09d06c4d92f96011cffa8851c5e0d4eba0f",
+        "ab1126b02075581d261adb71ac52dd76bb501d9d",
+        "384142c9fe433b76e5c420b6e0dd824423ac9a7b",
+        "469ee9c5d8626dec27592937666d7fb1c8cee5a8",
+        "b6d6fab9348bc3cd607768c44d6a08e8b2acc1b5",
+        "217104fa3164be47eb40e9bca64cae374a884849",
+        "6b87940f62ef4b4a291c210d11e4446ce679d0b5",
+        "581ffba37d30867bc1f61f4ae6e905543a2c1386",
+        "c694d6a1a41210bd54f0b8e0467008a6eb29f6dc",
+        "be897b1ece5a5d108f8a61b4205c340fcff96009",
+        "9c3cd896c73a17a8260a60056bcc9a32fd91cb8d"
+      ]
+    },
+    {
+      "case_id": 8056,
+      "status": "passed",
+      "comment": "Bằng chứng giao diện thực tế — UC019 / VIS_UC019_WARNING_1_EMPTY / pc.\nThực thi: 2026-12-03T13:30:35.736Z → 2026-12-03T13:31:00.524Z.\nChrome: {'name': 'Chrome', 'version': '158.0.8127.89', 'headless': False}; viewport CSS: {'width': 1366, 'height': 768, 'mobile': False}.\nTriển khai: {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T13:30:06.971Z'}. SHA triển khai NOT_VERIFIED.\nProcedure SHA256: f1135672b8ad0c560b39a8ae4f907b9c9e6d45042104dadf3564ef6cb11141c4; commit local: fb6c719d27aebb1607a098c497bd2de9cf845123, dirty.\nRaw procedure: PASSED. Phân loại mới cho run này: passed.\nCác assertion đã triển khai hoàn tất trong phạm vi case; chưa nghiệm thu toàn bộ UC.\nActual: Các assertion được triển khai đã hoàn tất.\nẢnh: 22; ZIP có execution JSON, checkpoints, dữ liệu đã che bí mật và viewer HTML.\nCó ảnh checkpoint/settled/fullpage; settled chỉ chứng minh trạng thái quan sát ổn định, không thay assertion nghiệp vụ.\nPhạm vi mọi luồng của UC: NOT_VERIFIED. Lượt này gồm 2 case, không phải kiểm thử đầy đủ 35 UC hoặc ba thiết bị.\nKhông sửa kết quả lịch sử; không sửa sản phẩm.\nCÔNG BỐ LẠI KỸ THUẬT: cùng execution PC với run42/43, không phải chạy UI mới. Chỉ dùng run44 để tổng hợp; không đếm trùng lịch sử kỹ thuật. Hai nhóm case giữ procedure hash gốc riêng; FE asset/ETag khớp, backend SHA chưa xác minh.",
+      "time_ms": 24787,
+      "attachments": [
+        "d6d2ca411f16441eb25e4aa22ef9d19c66ac8509",
+        "5391b43a60bb7a419b57c646565c38dd25beb217",
+        "3c0fd1890cb5657d90de43e5e96ed9667ba378c9",
+        "e88130a09bc11261caeea47110106d7f3932dce2",
+        "eddf8124a1e1136080d4a30a312e581afe8d16f1",
+        "b47648c9c5e7daa8752bdb1b96c059ea42a5984d",
+        "e7c37b7c1e035d1998fa026047ce9c211a623e50",
+        "4324cf846f770c001bff1f361e0d7203a10ca0de",
+        "58d8e1413655b25dfef2d92c998ff8eb57b23462",
+        "f5f86eeb77532c498946f786db950ebe6b38957b",
+        "66586705277333a2e0d3f8b8e2179fe4d3ef98f3",
+        "8983d577eb49eac80205ba607a793f920d47f4c6",
+        "21f9a0efe0ef34ac37b1f1e5a14ec8fb1c6bb8fc",
+        "1debf4b5a2b755edada85c88f9ceece0c86158d1",
+        "f83ef4523d5684778b03f7729172448ea30fcada",
+        "7b1d94cdca6fd28b1a3f6f837dfd0eb4c36d2588",
+        "daf92a034569cf28cd913e364abcc04648971cea",
+        "092a1d185e99591367dbac93d566c775a502d548",
+        "f1816fd12525645ceeac1bde177b84fc5342cf60",
+        "7cc42e33ecc95b051c655b170f012bf33f3f1d16",
+        "894f934193b17d6cdbe7d013c19e48e195a44bbe",
+        "683e7f238e194323077915f09beeb46e1d7f3dd0",
+        "2404eb37b85e98c9757ab216dd5e54d7a2d91837"
+      ]
+    }
+  ]
+}

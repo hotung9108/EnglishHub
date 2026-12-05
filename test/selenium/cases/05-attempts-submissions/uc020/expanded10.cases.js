@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { By } from 'selenium-webdriver';
 import { scenario } from '../../../common/ui/ui.js';
 import { start, answer } from '../../../common/flows/support/student/attempts.js';
 
@@ -19,7 +20,11 @@ export const cases = {
       await answer(ctx, ui, item, 'keep-on-return');
       await ctx.driver.sleep(1000);
       await ui.open(`/student/assignments/${item.id}/overview`);
-      await ui.button(/Tiếp tục làm bài|Làm tiếp|Continue/i);
+      await ui.button(/^Tiếp tục làm bài\s*\(|^Continue\s*\(/i);
+      const tabs = await ctx.driver.findElements(By.css('.exam-mobile-tab-btn'));
+      if (await Promise.all(tabs.map(e => e.isDisplayed())).then(a => a.some(Boolean))) {
+        await ui.button(/^Câu hỏi\s*\(/i);
+      }
       const val = await (await ui.visible('.exam-short-answer-input')).getAttribute('value');
       assert.equal(val, 'keep-on-return');
       await ctx.evidence('return-overview-retains', { val });
