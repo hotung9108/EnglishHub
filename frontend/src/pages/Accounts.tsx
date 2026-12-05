@@ -10,6 +10,7 @@ import { useAuth } from '../hooks/useAuth';
 import { validateFullName } from '../utils/nameValidation';
 import { useUsers } from '../hooks/useUsers';
 import { useDebounce } from '../hooks/useDebounce';
+import { useSubmitGuard } from '../hooks/useSubmitGuard';
 import { userService } from '../api/services/user.service';
 import type { UserListItem } from '../api/services/user.service';
 import { Button, EmptyState, Pagination, ConfirmModal } from '../components/common';
@@ -28,8 +29,28 @@ export const Accounts: React.FC = () => {
   const [isUpdatingStatus, setIsUpdatingStatus] = useState<boolean>(false);
   const [resetPasswordUser, setResetPasswordUser] = useState<UserListItem | null>(null);
   const [isResettingPassword, setIsResettingPassword] = useState<boolean>(false);
-  const [resetPasswordResult, setResetPasswordResult] = useState<{ user: UserListItem; newPassword: string } | null>(null);
+  const [passwordModalResult, setPasswordModalResult] = useState<{
+    user: { fullName: string; email: string };
+    password: string;
+    mode: 'create' | 'reset';
+  } | null>(null);
   const [copied, setCopied] = useState<boolean>(false);
+  const [refreshTick, setRefreshTick] = useState(0);
+
+  // Full-dataset state when filtering by status (since GET /admin/users does not filter by status server-side)
+  const [statusAllUsers, setStatusAllUsers] = useState<UserListItem[]>([]);
+  const [statusLoading, setStatusLoading] = useState(false);
+  const [statusError, setStatusError] = useState<Error | null>(null);
+  const [statusPage, setStatusPage] = useState(1);
+  const [statusLimit, setStatusLimit] = useState(10);
+
+  // Global role totals across all pages (scoped by current search query & status filter)
+  const [roleCounts, setRoleCounts] = useState<Record<'All' | 'STUDENT' | 'TEACHER' | 'ADMIN', number | null>>({
+    All: null,
+    STUDENT: null,
+    TEACHER: null,
+    ADMIN: null,
+  });
 
   const {
     users,
@@ -75,27 +96,176 @@ export const Accounts: React.FC = () => {
   const [emailError, setEmailError] = useState('');
   const [actionLoading, setActionLoading] = useState(false);
   const [actionError, setActionError] = useState('');
+  const saveGuard = useSubmitGuard();
+
+  const trimmedSearch = debouncedSearchQuery.trim();
+
+  // Fetch global role totals when statusFilter === 'All'
+  useEffect(() => {
+    if (statusFilter !== 'All') return;
+    const controller = new AbortController();
+    let active = true;
+
+    const loadRoleCounts = async () => {
+      try {
+        const qParam = trimmedSearch || undefined;
+        const [allRes, studentRes, teacherRes, adminRes] = await Promise.all([
+          userService.listUsers({ page: 1, limit: 1, q: qParam }, { signal: controller.signal }),
+          userService.listUsers({ page: 1, limit: 1, role: 'STUDENT', q: qParam }, { signal: controller.signal }),
+          userService.listUsers({ page: 1, limit: 1, role: 'TEACHER', q: qParam }, { signal: controller.signal }),
+          userService.listUsers({ page: 1, limit: 1, role: 'ADMIN', q: qParam }, { signal: controller.signal }),
+        ]);
+        if (!active) return;
+        setRoleCounts({
+          All: allRes.pagination.total,
+          STUDENT: studentRes.pagination.total,
+          TEACHER: teacherRes.pagination.total,
+          ADMIN: adminRes.pagination.total,
+        });
+      } catch {
+        // Ignore aborted or transient count errors; fallback handled in render
+      }
+    };
+
+    void loadRoleCounts();
+    return () => {
+      active = false;
+      controller.abort();
+    };
+  }, [statusFilter, trimmedSearch, refreshTick]);
+
+  // Fetch all matching pages when statusFilter !== 'All' so accounts outside page 1 are never missed
+  useEffect(() => {
+    if (statusFilter === 'All') return;
+
+    const controller = new AbortController();
+    let active = true;
+
+    const loadAllForStatus = async () => {
+      try {
+        const qParam = trimmedSearch || undefined;
+        const first = await userService.listUsers({ page: 1, limit: 100, q: qParam }, { signal: controller.signal });
+        let collected = [...first.data];
+        const total = first.pagination?.total ?? collected.length;
+        const pageLimit = first.pagination?.limit || 100;
+        const totalPages = Math.ceil(total / pageLimit);
+        if (totalPages > 1) {
+          const restPages = Array.from({ length: totalPages - 1 }, (_, i) => i + 2);
+          const restResults = await Promise.all(
+            restPages.map((p) =>
+              userService.listUsers({ page: p, limit: 100, q: qParam }, { signal: controller.signal })
+            )
+          );
+          for (const res of restResults) {
+            collected = collected.concat(res.data);
+          }
+        }
+        if (!active) return;
+        setStatusAllUsers(collected);
+        setStatusError(null);
+      } catch (err) {
+        if (!active || controller.signal.aborted) return;
+        setStatusError(err instanceof Error ? err : new Error('Failed to load users'));
+      } finally {
+        if (active) setStatusLoading(false);
+      }
+    };
+
+    void loadAllForStatus();
+    return () => {
+      active = false;
+      controller.abort();
+    };
+  }, [statusFilter, trimmedSearch, refreshTick]);
+
+  const statusFilteredByStatus = useMemo(() => {
+    if (statusFilter === 'All') return [];
+    return statusAllUsers.filter((u) => u.status === statusFilter);
+  }, [statusAllUsers, statusFilter]);
+
+  const statusFilteredByRole = useMemo(() => {
+    if (statusFilter === 'All') return [];
+    if (roleFilter === 'All') return statusFilteredByStatus;
+    return statusFilteredByStatus.filter((u) => u.role === roleFilter);
+  }, [statusFilter, statusFilteredByStatus, roleFilter]);
+
+  const effectiveRoleCounts = useMemo(() => {
+    if (statusFilter !== 'All') {
+      return {
+        All: statusFilteredByStatus.length,
+        STUDENT: statusFilteredByStatus.filter((u) => u.role === 'STUDENT').length,
+        TEACHER: statusFilteredByStatus.filter((u) => u.role === 'TEACHER').length,
+        ADMIN: statusFilteredByStatus.filter((u) => u.role === 'ADMIN').length,
+      };
+    }
+    return {
+      All: roleCounts.All ?? (roleFilter === 'All' ? pagination.total : 0),
+      STUDENT: roleCounts.STUDENT ?? (roleFilter === 'STUDENT' ? pagination.total : 0),
+      TEACHER: roleCounts.TEACHER ?? (roleFilter === 'TEACHER' ? pagination.total : 0),
+      ADMIN: roleCounts.ADMIN ?? (roleFilter === 'ADMIN' ? pagination.total : 0),
+    };
+  }, [statusFilter, statusFilteredByStatus, roleCounts, roleFilter, pagination.total]);
+
+  const effectiveTotalPages = useMemo(() => {
+    if (statusFilter === 'All') return pagination.totalPages;
+    return Math.max(1, Math.ceil(statusFilteredByRole.length / statusLimit));
+  }, [statusFilter, pagination.totalPages, statusFilteredByRole.length, statusLimit]);
+
+  const safeStatusPage = Math.min(statusPage, effectiveTotalPages);
 
   const displayedUsers = useMemo(() => {
     if (statusFilter === 'All') return users;
-    return users.filter(user => user.status === statusFilter);
-  }, [users, statusFilter]);
+    const start = (safeStatusPage - 1) * statusLimit;
+    return statusFilteredByRole.slice(start, start + statusLimit);
+  }, [statusFilter, users, statusFilteredByRole, safeStatusPage, statusLimit]);
+
+  const effectivePagination = useMemo(() => {
+    if (statusFilter === 'All') return pagination;
+    return {
+      page: safeStatusPage,
+      limit: statusLimit,
+      total: statusFilteredByRole.length,
+      totalPages: effectiveTotalPages,
+    };
+  }, [statusFilter, pagination, safeStatusPage, statusLimit, statusFilteredByRole.length, effectiveTotalPages]);
+
+  const effectiveIsLoading = statusFilter === 'All' ? isLoading : statusLoading;
+  const effectiveError = statusFilter === 'All' ? error : statusError;
 
   const handleRoleFilterChange = (role: 'All' | 'STUDENT' | 'TEACHER' | 'ADMIN') => {
     setRoleFilter(role);
     setRole(role === 'All' ? undefined : role);
+    setStatusPage(1);
   };
 
   const handleStatusFilterChange = (status: 'All' | 'ACTIVE' | 'LOCKED') => {
     setStatusFilter(status);
+    setStatusPage(1);
+    setStatusError(null);
+    if (status === 'All') {
+      setStatusAllUsers([]);
+      setStatusLoading(false);
+    } else {
+      setStatusLoading(true);
+    }
   };
 
   const handleSearchChange = (query: string) => {
     setSearchQuery(query);
+    setStatusPage(1);
+    if (statusFilter !== 'All') {
+      setStatusLoading(true);
+      setStatusError(null);
+    }
   };
 
   const handlePageSizeChange = (newSize: number) => {
-    setLimit(newSize);
+    if (statusFilter === 'All') {
+      setLimit(newSize);
+    } else {
+      setStatusLimit(newSize);
+      setStatusPage(1);
+    }
   };
 
   function formatUserCode(id: number, role: string) {
@@ -162,9 +332,11 @@ export const Accounts: React.FC = () => {
     setNameError('');
     setActionError('');
     const cleanName = valResult.normalized;
+    if (!saveGuard.tryAcquire()) return;
 
     try {
       setActionLoading(true);
+      let createdPassword: string | null = null;
       if (editingUser) {
         const isEditingSelf = Boolean(currentUser && editingUser.id === currentUser.id);
         await updateUser(editingUser.id, {
@@ -182,6 +354,7 @@ export const Accounts: React.FC = () => {
             ? 'Teacher123!' 
             : 'Student123!';
         const password = formData.password.trim() || defaultPassword;
+        createdPassword = password;
         if (formData.role === 'ADMIN') {
           await createUser({
             role: 'ADMIN',
@@ -207,7 +380,15 @@ export const Accounts: React.FC = () => {
         }
       }
       await refetch();
+      setRefreshTick((t) => t + 1);
       setIsDrawerOpen(false);
+      if (!editingUser && createdPassword) {
+        setPasswordModalResult({
+          user: { fullName: cleanName, email: formData.email.trim() },
+          password: createdPassword,
+          mode: 'create',
+        });
+      }
       toastSuccess(
         editingUser
           ? (isVi ? 'Cập nhật tài khoản thành công!' : 'Account updated successfully!')
@@ -218,6 +399,7 @@ export const Accounts: React.FC = () => {
       setActionError(msg);
       toastError(msg);
     } finally {
+      saveGuard.release();
       setActionLoading(false);
     }
   };
@@ -227,6 +409,7 @@ export const Accounts: React.FC = () => {
     try {
       await userService.updateStatus(user.id, nextStatus);
       await refetch();
+      setRefreshTick((t) => t + 1);
       toastSuccess(
         isVi
           ? `Đã ${nextStatus === 'ACTIVE' ? 'mở khóa' : 'khóa'} tài khoản ${user.email} thành công.`
@@ -244,9 +427,10 @@ export const Accounts: React.FC = () => {
       const res = await userService.resetPassword(resetPasswordUser.id);
       const targetUser = resetPasswordUser;
       setResetPasswordUser(null);
-      setResetPasswordResult({
-        user: targetUser,
-        newPassword: res.newPassword,
+      setPasswordModalResult({
+        user: { fullName: targetUser.fullName, email: targetUser.email },
+        password: res.newPassword,
+        mode: 'reset',
       });
       toastSuccess(
         isVi 
@@ -262,13 +446,13 @@ export const Accounts: React.FC = () => {
   };
 
   const handleCopyPassword = async () => {
-    if (!resetPasswordResult?.newPassword) return;
+    if (!passwordModalResult?.password) return;
     try {
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        await navigator.clipboard.writeText(resetPasswordResult.newPassword);
+        await navigator.clipboard.writeText(passwordModalResult.password);
       } else {
         const textarea = document.createElement('textarea');
-        textarea.value = resetPasswordResult.newPassword;
+        textarea.value = passwordModalResult.password;
         document.body.appendChild(textarea);
         textarea.select();
         document.execCommand('copy');
@@ -324,9 +508,7 @@ export const Accounts: React.FC = () => {
               >
                 <span>{role === 'All' ? (isVi ? 'Tất cả' : 'All') : role === 'STUDENT' ? 'Student' : role === 'TEACHER' ? 'Teacher' : 'Admin'}</span>
                 <span className="adm-pill-badge">
-                  {role === 'All' 
-                    ? pagination.total 
-                    : (roleFilter === role ? pagination.total : users.filter(u => u.role === role).length)}
+                  {effectiveRoleCounts[role]}
                 </span>
               </button>
             ))}
@@ -360,16 +542,16 @@ export const Accounts: React.FC = () => {
       </div>
 
       {/* Error notification if load failed */}
-      {error && (
+      {effectiveError && (
         <div className="adm-alert-error">
           <AlertCircle size={18} />
-          <span>{error.message || (isVi ? 'Không thể tải danh sách tài khoản từ hệ thống.' : 'Failed to load users from server.')}</span>
+          <span>{effectiveError.message || (isVi ? 'Không thể tải danh sách tài khoản từ hệ thống.' : 'Failed to load users from server.')}</span>
         </div>
       )}
 
       {/* Modern Data Table */}
       <div className="adm-table-card">
-        {isLoading ? (
+        {effectiveIsLoading ? (
           <div className="p-8 text-center text-muted">
             <Loader2 size={32} className="animate-spin mx-auto mb-3" />
             <div>{isVi ? 'Đang tải danh sách tài khoản...' : 'Loading accounts...'}</div>
@@ -474,12 +656,18 @@ export const Accounts: React.FC = () => {
             </div>
 
             <Pagination
-              currentPage={pagination.page}
-              totalPages={pagination.totalPages}
-              totalItems={pagination.total}
-              pageSize={pagination.limit}
+              currentPage={effectivePagination.page}
+              totalPages={effectivePagination.totalPages}
+              totalItems={effectivePagination.total}
+              pageSize={effectivePagination.limit}
               pageSizeOptions={[10, 20, 50, 100]}
-              onPageChange={(page) => setPage(page)}
+              onPageChange={(page) => {
+                if (statusFilter === 'All') {
+                  setPage(page);
+                } else {
+                  setStatusPage(page);
+                }
+              }}
               onPageSizeChange={handlePageSizeChange}
               itemLabel={isVi ? 'tài khoản' : 'accounts'}
               isVi={isVi}
@@ -747,8 +935,8 @@ export const Accounts: React.FC = () => {
         />
       )}
 
-      {/* Success Modal Showing Generated Temporary Password */}
-      {resetPasswordResult && (
+      {/* Success Modal Showing Created Initial or Reset Temporary Password */}
+      {passwordModalResult && (
         <div 
           role="dialog"
           aria-modal="true"
@@ -766,7 +954,7 @@ export const Accounts: React.FC = () => {
             animation: 'fadeIn 0.2s cubic-bezier(0.16, 1, 0.3, 1)',
           }}
           onClick={() => {
-            setResetPasswordResult(null);
+            setPasswordModalResult(null);
             setCopied(false);
           }}
         >
@@ -791,13 +979,15 @@ export const Accounts: React.FC = () => {
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: 'var(--color-success, #16A34A)' }}>
                 <CheckCircle2 size={20} />
                 <h3 id="reset-password-success-title" style={{ margin: 0, fontSize: '16px', fontWeight: 600, color: 'var(--text-primary, #171412)' }}>
-                  {t('accounts.resetPasswordSuccessTitle')}
+                  {passwordModalResult.mode === 'create'
+                    ? (isVi ? 'Thông tin mật khẩu khởi tạo' : 'Initial Account Password')
+                    : t('accounts.resetPasswordSuccessTitle')}
                 </h3>
               </div>
               <button
                 type="button"
                 onClick={() => {
-                  setResetPasswordResult(null);
+                  setPasswordModalResult(null);
                   setCopied(false);
                 }}
                 className="btn-ghost"
@@ -810,16 +1000,20 @@ export const Accounts: React.FC = () => {
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
               <p style={{ margin: 0, fontSize: '13px', color: 'var(--text-secondary, #736B63)', lineHeight: 1.5 }}>
-                {t('accounts.resetPasswordSuccessDesc')}
+                {passwordModalResult.mode === 'create'
+                  ? (isVi
+                      ? 'Vui lòng sao chép và gửi mật khẩu khởi tạo lần đầu này cho người dùng để đăng nhập.'
+                      : 'Please copy and share this initial password with the user for first-time login.')
+                  : t('accounts.resetPasswordSuccessDesc')}
               </p>
 
               <div style={{ padding: '12px', background: 'var(--surface-dim, #F5F5F4)', borderRadius: '8px', border: '1px solid var(--border-color, #EAE6DF)' }}>
                 <div style={{ fontSize: '12px', color: 'var(--text-secondary, #736B63)', marginBottom: '8px', fontWeight: 500 }}>
-                  {isVi ? 'Tài khoản:' : 'Account:'} {resetPasswordResult.user.fullName} ({resetPasswordResult.user.email})
+                  {isVi ? 'Tài khoản:' : 'Account:'} {passwordModalResult.user.fullName} ({passwordModalResult.user.email})
                 </div>
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '8px', background: 'var(--surface, #FFFFFF)', padding: '10px 12px', borderRadius: '6px', border: '1px solid var(--border-color, #EAE6DF)' }}>
                   <code style={{ fontFamily: 'monospace', fontSize: '16px', fontWeight: 600, color: 'var(--color-primary, #0284C7)', userSelect: 'all', letterSpacing: '0.5px' }}>
-                    {resetPasswordResult.newPassword}
+                    {passwordModalResult.password}
                   </code>
                   <Button
                     variant={copied ? 'primary' : 'secondary'}
@@ -847,7 +1041,7 @@ export const Accounts: React.FC = () => {
               <Button
                 variant="primary"
                 onClick={() => {
-                  setResetPasswordResult(null);
+                  setPasswordModalResult(null);
                   setCopied(false);
                 }}
               >

@@ -31,6 +31,21 @@ export default defineConfig({
             if (id.includes('lucide-react')) {
               return 'vendor-icons';
             }
+            if (id.includes('axios')) {
+              return 'vendor-http';
+            }
+            if (
+              id.includes('react-markdown') ||
+              id.includes('remark-') ||
+              id.includes('rehype-') ||
+              id.includes('unified') ||
+              id.includes('micromark') ||
+              id.includes('mdast-') ||
+              id.includes('hast-') ||
+              id.includes('unist-')
+            ) {
+              return 'vendor-markdown';
+            }
           }
         },
       },

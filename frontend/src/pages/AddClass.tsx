@@ -9,6 +9,7 @@ import { useToast } from '../components/common/ToastContext';
 import { classService } from '../api/services/class.service';
 import { userService } from '../api/services/user.service';
 import type { UserListItem } from '../api/services/user.service';
+import { useSubmitGuard } from '../hooks/useSubmitGuard';
 import { TeacherPicker } from '../components/classes/TeacherPicker';
 import { ScheduleBuilder } from '../components/classes/ScheduleBuilder';
 
@@ -22,10 +23,11 @@ export const AddClass: React.FC = () => {
   const [teachers, setTeachers] = useState<UserListItem[]>([]);
   const [loadingTeachers, setLoadingTeachers] = useState(false);
   const [submitting, setSubmitting] = useState(false);
+  const submitGuard = useSubmitGuard();
   const [submitError, setSubmitError] = useState<string | null>(null);
   const [nameError, setNameError] = useState(false);
   const [teacherError, setTeacherError] = useState(false);
-  const [capacityError, setCapacityError] = useState<string | null>(null);
+  const [maxStudentsError, setMaxStudentsError] = useState<string | null>(null);
 
   const [suggestedClassCode] = useState(() => `ENG-2026-${Math.floor(1000 + Math.random() * 9000)}`);
   const [formData, setFormData] = useState({
@@ -38,7 +40,7 @@ export const AddClass: React.FC = () => {
     teacherId: '',
     teacherName: '',
     schedule: 'T2 - T4 - T6 (18:00 - 20:00)',
-    maxStudents: 20,
+    maxStudents: '20',
     notes: ''
   });
 
@@ -90,12 +92,14 @@ export const AddClass: React.FC = () => {
     return hasTeacher;
   };
 
-  const validateCapacity = (val: number): string | null => {
-    if (isNaN(val) || val < 1) {
-      return isVi ? 'Sĩ số tối thiểu phải từ 1 học viên.' : 'Minimum capacity must be at least 1 student.';
+  const validateMaxStudents = (rawValue: string): string | null => {
+    const trimmed = rawValue.trim();
+    if (!trimmed || !/^-?\d+$/.test(trimmed)) {
+      return isVi ? 'Sĩ số tối đa phải là số nguyên từ 1 đến 150.' : 'Maximum capacity must be an integer between 1 and 150.';
     }
-    if (val > 150) {
-      return isVi ? 'Sĩ số lớp không được vượt quá 150 học viên.' : 'Maximum capacity cannot exceed 150 students.';
+    const num = Number(trimmed);
+    if (!Number.isInteger(num) || num < 1 || num > 150) {
+      return isVi ? 'Sĩ số tối đa phải nằm trong khoảng từ 1 đến 150 học viên.' : 'Maximum capacity must be between 1 and 150 students.';
     }
     return null;
   };
@@ -125,19 +129,21 @@ export const AddClass: React.FC = () => {
       toast.warning(isVi ? 'Vui lòng phân công giảng viên cho lớp.' : 'Please assign a teacher.');
       return;
     }
-    const capErr = validateCapacity(formData.maxStudents);
-    if (capErr) {
-      setCapacityError(capErr);
+    const capacityErr = validateMaxStudents(formData.maxStudents);
+    if (capacityErr) {
+      setMaxStudentsError(capacityErr);
       setCurrentStep(3);
-      toast.warning(capErr);
       return;
     }
+    setMaxStudentsError(null);
+
+    if (!submitGuard.tryAcquire()) return;
 
     try {
       setSubmitting(true);
       setSubmitError(null);
 
-      const description = `Sĩ số: ${formData.maxStudents || 25} • ${formData.schedule}${formData.room ? ` • ${formData.room}` : ''}${formData.notes ? ` • ${formData.notes}` : ''}`;
+      const description = `Sĩ số: ${Number(formData.maxStudents)} • ${formData.schedule}${formData.room ? ` • ${formData.room}` : ''}${formData.notes ? ` • ${formData.notes}` : ''}`;
 
       await classService.create({
         name: formData.name.trim(),
@@ -156,6 +162,7 @@ export const AddClass: React.FC = () => {
       setSubmitError(msg);
       toast.error(msg);
     } finally {
+      submitGuard.release();
       setSubmitting(false);
     }
   };
@@ -419,25 +426,29 @@ export const AddClass: React.FC = () => {
             {currentStep === 3 && (
               <div style={{ display: 'flex', flexDirection: 'column', gap: '18px' }}>
                 <div className="adm-form-group">
-                  <label className="adm-form-label">{isVi ? 'Sĩ số tối đa' : 'Maximum Capacity'}</label>
+                  <label className="adm-form-label" htmlFor="add-class-max-students">
+                    {isVi ? 'Sĩ số tối đa (1–150)' : 'Maximum Capacity (1–150)'}
+                  </label>
                   <input 
+                    id="add-class-max-students"
                     type="number"
-                    min="1"
-                    max="150"
-                    aria-label={isVi ? 'Sĩ số tối đa' : 'Maximum Capacity'}
-                    className={`input ${capacityError ? 'input-error' : ''}`}
+                    min={1}
+                    max={150}
+                    className={`input ${maxStudentsError ? 'adm-input-error' : ''}`}
                     value={formData.maxStudents}
+                    aria-invalid={Boolean(maxStudentsError)}
+                    aria-describedby={maxStudentsError ? 'class-max-students-error' : undefined}
                     onChange={(e) => {
-                      const val = parseInt(e.target.value, 10);
-                      const num = isNaN(val) ? 0 : val;
-                      setFormData({ ...formData, maxStudents: num });
-                      setCapacityError(validateCapacity(num));
+                      const nextVal = e.target.value;
+                      setFormData({ ...formData, maxStudents: nextVal });
+                      setMaxStudentsError(validateMaxStudents(nextVal));
                     }}
+                    onBlur={() => setMaxStudentsError(validateMaxStudents(formData.maxStudents))}
                   />
-                  {capacityError && (
-                    <div className="error-text" role="alert" style={{ color: 'var(--error, #ef4444)', fontSize: '12px', marginTop: '4px' }}>
-                      {capacityError}
-                    </div>
+                  {maxStudentsError && (
+                    <span id="class-max-students-error" className="adm-form-field-error" role="alert">
+                      {maxStudentsError}
+                    </span>
                   )}
                 </div>
 
@@ -464,7 +475,7 @@ export const AddClass: React.FC = () => {
                   <button 
                     type="submit" 
                     className="btn btn-primary"
-                    disabled={submitting || !formData.name.trim() || !formData.startDate || !!capacityError}
+                    disabled={submitting || !formData.name.trim() || !formData.startDate}
                     style={{ display: 'flex', alignItems: 'center', gap: '6px' }}
                   >
                     {submitting ? <Loader2 size={16} className="animate-spin" /> : <Check size={16} />}
