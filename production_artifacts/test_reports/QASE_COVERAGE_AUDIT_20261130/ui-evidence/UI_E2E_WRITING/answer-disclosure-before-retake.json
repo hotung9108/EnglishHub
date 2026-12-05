@@ -1,0 +1,36 @@
+{
+  "maxSubmissions": 2,
+  "attempts": 1,
+  "module": {
+    "id": 1753,
+    "moduleId": 2346,
+    "skill": "WRITING",
+    "taskType": "ESSAY",
+    "status": "SUBMITTED",
+    "grading": {
+      "id": 1753,
+      "method": "TEACHER_MANUAL",
+      "status": "COMPLETED",
+      "finalScore": 7.25,
+      "maxScoreSnapshot": 10,
+      "aiFeedback": null,
+      "finalFeedback": "UI audit WRITING reviewed."
+    },
+    "questions": [],
+    "answers": [
+      {
+        "id": 1587,
+        "questionId": null,
+        "content": null,
+        "docStorageKey": "submissions/1673/module-1753/essay.txt",
+        "docMimeType": "text/plain",
+        "docUploadStatus": "READY",
+        "audioStorageKey": null,
+        "audioMimeType": null,
+        "audioUploadStatus": null,
+        "audioDownloadUrl": "[REDACTED]",
+        "docDownloadUrl": "[REDACTED]"
+      }
+    ]
+  }
+}

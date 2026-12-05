@@ -1,0 +1,39 @@
+{
+  "plan": "resume-20261204-plan-v5.json",
+  "startedAt": "2026-12-04T08:59:27.476945+00:00",
+  "status": "DEFERRED_MEMORY",
+  "tasks": [
+    {
+      "task": {
+        "id": "tablet-verified-fixes-and-q7",
+        "device": "tablet",
+        "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-tablet-fixes-selection.json"
+      },
+      "startedAt": "2026-12-04T08:59:28.292996+00:00",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-tablet-verified-fixes-and-q7-20261204-085928.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-tablet-verified-fixes-and-q7-20261204-085928.stderr.log",
+      "status": "EXECUTION_RECORDED",
+      "pid": 47712,
+      "lastProcessPollAt": "2026-12-04T09:02:15.008476+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "tablet-2026-12-04T08-59-28-949Z",
+      "counts": {
+        "PASSED": 7,
+        "FAILED": 2,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "results": 9,
+      "total": 9,
+      "cleanupErrors": []
+    }
+  ],
+  "availableMemory": {
+    "physicalMiB": 638,
+    "commitMiB": 804,
+    "cFreeMiB": 453,
+    "effectiveCommitMiB": 1001
+  },
+  "endedAt": "2026-12-04T09:02:22.046637+00:00"
+}

@@ -1,0 +1,26 @@
+{
+  "projectCode": "EAM",
+  "suiteId": 323,
+  "createdAt": "2026-12-03T13:33:46.907Z",
+  "cases": {
+    "VIS_UC008_TEACHER_CREATE_DENIED": 8049,
+    "VIS_UC008_TEACHER_EDIT_DENIED": 8050,
+    "VIS_UC008_TEACHER_CLOSE_DENIED": 8051,
+    "VIS_UC008_STUDENT_CREATE_DENIED": 8052,
+    "VIS_UC008_STUDENT_EDIT_DENIED": 8053,
+    "VIS_UC008_STUDENT_CLOSE_DENIED": 8054,
+    "VIS_UC019_WARNING_3_EMPTY": 8055,
+    "VIS_UC019_WARNING_1_EMPTY": 8056,
+    "VIS_UC019_ALL_BLANK_BLOCKED": 8057,
+    "VIS_UC006_PROFILE_EDIT": 31
+  },
+  "suiteIdScope": "Original eight created cases; reused case31 remains in its existing suite198",
+  "reusedCases": {
+    "VIS_UC006_PROFILE_EDIT": {
+      "caseId": 31,
+      "suiteId": 198,
+      "reason": "Existing active case TC_UC06_31 covers the same teacher profile edit operation"
+    }
+  },
+  "updatedAt": "2026-12-04T08:22:15.000000+00:00"
+}

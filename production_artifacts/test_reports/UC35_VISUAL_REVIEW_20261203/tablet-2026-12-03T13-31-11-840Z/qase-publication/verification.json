@@ -1,0 +1,659 @@
+{
+  "at": "2026-12-03T13:48:47.490Z",
+  "run": 45,
+  "cases": 8,
+  "uniqueCases": 8,
+  "attachments": 106,
+  "results": [
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_CREATE_DENIED-003-step.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_CREATE_DENIED-001-step.png",
+      "bytes": 79272,
+      "sha256": "a366ca538fb16861be72721b7ca5656f6d486cbf3c82ad11892ba9b2ac41e99f",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_CREATE_DENIED-004-settled-002.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_CREATE_DENIED-002-settled-001.png",
+      "bytes": 102927,
+      "sha256": "6f1624efc274a471e5fe1d11d90f646c34b53029ab034c87a6bd96ac83d4c158",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_CREATE_DENIED-fullpage-001.png",
+      "bytes": 167198,
+      "sha256": "736a5b0bc50996292610dfe7492dbe3bed0e2bf09fe90e2db493fc5ecdcbcf72",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_CREATE_DENIED-fullpage-002.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_CREATE_DENIED-006-settled-003.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_CREATE_DENIED-005-step.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_CREATE_DENIED-fullpage-003.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_CREATE_DENIED-007-final.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_3_EMPTY-002-settled-001.png",
+      "bytes": 75912,
+      "sha256": "90610b05c6ff5e5f4986831251122524179a6a7aacfb6c2c9f9b4f595510b837",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_3_EMPTY-fullpage-001.png",
+      "bytes": 75913,
+      "sha256": "f56f1241ef7ca6527dc8de7d0480604be40e9736f7c4b7b4aff9fe1f72e53254",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_3_EMPTY-004-settled-002.png",
+      "bytes": 112373,
+      "sha256": "a93ac515df28b1895cccba05e421b99504bcbd8f4c78fc4e500b1966b77bce46",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-UC008-VIS_UC008_TEACHER_CREATE_DENIED.zip",
+      "bytes": 616327,
+      "sha256": "17c5701ccce54bb291a0859682cf99dd9c41905aad24629637a61bb9a2ba9462",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_3_EMPTY-001-step.png",
+      "bytes": 75576,
+      "sha256": "dce713a6177a85a696cecd60978f2f03f781f3f678b85365aff3d2396335b3ba",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_3_EMPTY-003-step.png",
+      "bytes": 112372,
+      "sha256": "0b990db056bb586c8df2dd6c0ec967510924d08192665fbd7d74853e55b9c83f",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-UC019-VIS_UC019_WARNING_3_EMPTY.zip",
+      "bytes": 1639309,
+      "sha256": "f0e46d1524ccbefa30e76b9d3257451ac6c9442d99f7017e93e0eb4fc9c581fb",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_3_EMPTY-006-settled-003.png",
+      "bytes": 109932,
+      "sha256": "a21a1c9893c4afa7564aa8b3ed5666f2556d325e311e2843f80157079432739b",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_3_EMPTY-005-step.png",
+      "bytes": 109924,
+      "sha256": "e43a4c9ec3407ef1c82dcb4d3ab8abee066ac967145e6fbfd7b39528b72f73a8",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_3_EMPTY-fullpage-002.png",
+      "bytes": 112587,
+      "sha256": "e9b541435d3089ee9961a9eb5ac846e7e3b7eedcfe6b8bee1f1527bd919d097d",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_3_EMPTY-fullpage-003.png",
+      "bytes": 110250,
+      "sha256": "3ed9aefa61716f561b6308ecb2eea097d21fedbb246efaec729df3bebdc46d82",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_3_EMPTY-008-settled-004.png",
+      "bytes": 117782,
+      "sha256": "ff7826bd6bcde5f7cbd34b7ceaf787fed635bd252036fbd3c83302ac51485284",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_3_EMPTY-010-settled-005.png",
+      "bytes": 109568,
+      "sha256": "e020b89419441fd78342d1d8321a5dc1d7810aff93ea2d173110eb5e85d7ecaf",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_3_EMPTY-009-step.png",
+      "bytes": 109665,
+      "sha256": "e18056ed4cf79931dc9d23444e2401505da7d58342b71a4ce17cc009b1dabd3e",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_3_EMPTY-007-step.png",
+      "bytes": 117817,
+      "sha256": "56e143d355c0debb44bcea64dcddb6eaa4b508ff892825f0db71927f31ae51ef",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_3_EMPTY-011-final.png",
+      "bytes": 108373,
+      "sha256": "87d1c75a9188c877bfdfe7a1439b03ae36719f9ce234b46549a6907a8388b65a",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_3_EMPTY-fullpage-004.png",
+      "bytes": 117830,
+      "sha256": "66953342a3b434e2241739f80c735a44d132447bae325b434e4ea963001b2cdc",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_EDIT_DENIED-003-step.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_3_EMPTY-fullpage-005.png",
+      "bytes": 109839,
+      "sha256": "cb01e0881f2920b61585875b525ac30979b2a525d125272534f03b20183933fe",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_EDIT_DENIED-002-settled-001.png",
+      "bytes": 116632,
+      "sha256": "580b6ff9dc161f0d43e5a41c4404db384abad96978714c507b7b36c77b97990c",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_EDIT_DENIED-001-step.png",
+      "bytes": 79145,
+      "sha256": "1328ba12aaf3de7c4661ce38412a823031455eafce01a1b10aa7b68289f7c753",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_EDIT_DENIED-fullpage-002.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_EDIT_DENIED-fullpage-001.png",
+      "bytes": 206844,
+      "sha256": "2679535375348a196b572c711c13213320be202653ec222c0f229c623ce370b1",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_EDIT_DENIED-007-final.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_EDIT_DENIED-fullpage-003.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_EDIT_DENIED-006-settled-003.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_EDIT_DENIED-004-settled-002.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_EDIT_DENIED-005-step.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_1_EMPTY-001-step.png",
+      "bytes": 75317,
+      "sha256": "425d1835c2ff1beda004fc2e8823397f3288c58c66a5cdda4d5ad6b3d673b049",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_1_EMPTY-fullpage-001.png",
+      "bytes": 75826,
+      "sha256": "887988e19c102be891ea7a4410d202c361f8a203e49def9be81a8da0adaaf5d2",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_1_EMPTY-003-step.png",
+      "bytes": 112017,
+      "sha256": "f4c8aee70d9acc484933ac6c2081ef0ad41549095d5f39afb329c7f6f30347fa",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-UC008-VIS_UC008_TEACHER_EDIT_DENIED.zip",
+      "bytes": 667632,
+      "sha256": "943d4a4b4e73ddaef9e87127f630df0d0a10954ed0682962204c8e0a0e892749",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_1_EMPTY-002-settled-001.png",
+      "bytes": 75825,
+      "sha256": "d6057e796746b7ed14dd908825164e7b2305ed629d29a1f3eadb90529b01e0c3",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_1_EMPTY-004-settled-002.png",
+      "bytes": 112016,
+      "sha256": "0310129c232b881f60b143b865fde298310f8645bd4bd7c94f9ca6b0a7a7d0b4",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_1_EMPTY-fullpage-002.png",
+      "bytes": 112232,
+      "sha256": "2900dbc56a3ca0a36e3b6df38eec2ca70151a5e20200507807aa2dbe793a3d35",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_1_EMPTY-006-settled-003.png",
+      "bytes": 114746,
+      "sha256": "654d85000bb554326a3c277f818cdc48c2659f7e358ec4c177b139da792bb8c8",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_1_EMPTY-fullpage-003.png",
+      "bytes": 113003,
+      "sha256": "55178d782460fee7967ba630f72f9983d07bc0692bf821c4c3872030cae165b1",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_1_EMPTY-005-step.png",
+      "bytes": 115118,
+      "sha256": "dfad09cefa3ab51c1a89d4b090c1a1ff353aa954e4af91044f11bfdaf36720f0",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_1_EMPTY-008-settled-004.png",
+      "bytes": 114810,
+      "sha256": "8ae4e96f3617435ef95d3c50ea93a8fbbdffe9274b1f5631eeec7587967fed49",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_1_EMPTY-007-step.png",
+      "bytes": 115268,
+      "sha256": "2fe629896f90dcd1d02741963febbb34e151c1443547dfd4434d19a34c749942",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_1_EMPTY-010-settled-005.png",
+      "bytes": 110506,
+      "sha256": "92c214bf141eed10f83f050760fa27b4529a88133ca508e67f3ad2b9afd5c9ef",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_1_EMPTY-fullpage-004.png",
+      "bytes": 113052,
+      "sha256": "745726b987bdc0fc7b8b78e93ddb98d45a67d6580d8285a7278bee600b6420de",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_1_EMPTY-fullpage-005.png",
+      "bytes": 110830,
+      "sha256": "0d5bdde8eac15accd3d3d48383863dfa9f13391a0d0e8a001b57d6d617fdc5f7",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_1_EMPTY-009-step.png",
+      "bytes": 110491,
+      "sha256": "c0a7fe5fff7b0261046369cb2bc0e7375740e0b2a82fbb9721db2c697b9d5c21",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_1_EMPTY-012-settled-006.png",
+      "bytes": 118421,
+      "sha256": "1ad1e485189f7c84bd2ca66a748bad9be6cf361751c0c3cf0e75ec134290a6fd",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_1_EMPTY-011-step.png",
+      "bytes": 118424,
+      "sha256": "2575428ef87be26beda68edaa11b2525de81ac4029959a59e79154d41791637c",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_1_EMPTY-013-step.png",
+      "bytes": 109977,
+      "sha256": "0279e19674eb768f7ace3c4feaba7445b3f688ceea59eceeba5e2bb06b69c27c",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_1_EMPTY-fullpage-006.png",
+      "bytes": 118287,
+      "sha256": "0c2df81d6cb47398355d384566c3806775d68d73687bb2d0291eed5cf1e7378c",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_1_EMPTY-fullpage-007.png",
+      "bytes": 109956,
+      "sha256": "90ca29db6777ed1f2650b9d70ef7c64525ffa62bca084a2ec899d3213a389ace",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_1_EMPTY-015-final.png",
+      "bytes": 108326,
+      "sha256": "1715416a068098fdfe16dde08b566f7168b2fab7a6e3efefc87ebeeb65db3d03",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC019_WARNING_1_EMPTY-014-settled-007.png",
+      "bytes": 109977,
+      "sha256": "0279e19674eb768f7ace3c4feaba7445b3f688ceea59eceeba5e2bb06b69c27c",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_CLOSE_DENIED-001-step.png",
+      "bytes": 38849,
+      "sha256": "df08a64a7872323db11a67d29007959c653db8f596705852b2fc0ecbba3c6a25",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_CLOSE_DENIED-002-settled-001.png",
+      "bytes": 120602,
+      "sha256": "55e6f56cc97cdae96c7d68df088acc6811d82bd6748cc82bc3401a4b6b775e06",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_CLOSE_DENIED-003-step.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_CLOSE_DENIED-004-settled-002.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_CLOSE_DENIED-fullpage-002.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_CLOSE_DENIED-005-step.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_CLOSE_DENIED-006-settled-003.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_CLOSE_DENIED-fullpage-003.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_CLOSE_DENIED-fullpage-001.png",
+      "bytes": 265360,
+      "sha256": "59ab43b732943b93211fe6dcfa34e21207a2b71609cf5b68a0525bc298243887",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_TEACHER_CLOSE_DENIED-007-final.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_CREATE_DENIED-002-settled-001.png",
+      "bytes": 76092,
+      "sha256": "588c2a355b5e4d936554911ad71bb86bacc3af7f9a7f24827907c7d3720a4b8a",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_CREATE_DENIED-001-step.png",
+      "bytes": 75063,
+      "sha256": "77c98d5a3c8f11c38264dc5c273c15f8bfaa30c1e91c888d9c510d0f38b032f5",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-UC008-VIS_UC008_TEACHER_CLOSE_DENIED.zip",
+      "bytes": 686008,
+      "sha256": "cb6e7eeffd853a8dace4647e3a3ef23c4efc7436b546c83fb1f6ab9adb40b621",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_CREATE_DENIED-003-step.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_CREATE_DENIED-004-settled-002.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_CREATE_DENIED-fullpage-001.png",
+      "bytes": 76091,
+      "sha256": "dd8da968450e40078d03bb2561ab3a5ea002ca8d5b4097a02eca26ba10c79dcb",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_CREATE_DENIED-fullpage-002.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_CREATE_DENIED-005-step.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_CREATE_DENIED-006-settled-003.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-UC019-VIS_UC019_WARNING_1_EMPTY.zip",
+      "bytes": 2307305,
+      "sha256": "fa0c7eff0e9ae4c8a76a30585ff37a5b91dccb4b9bf95e836bd2be2faf49cdba",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_CREATE_DENIED-007-final.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_EDIT_DENIED-001-step.png",
+      "bytes": 43532,
+      "sha256": "d8e2cbd9e8b77951d2c6ed5c420508ba63e3144b153e04d47f0fd434625845b9",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-UC008-VIS_UC008_STUDENT_CREATE_DENIED.zip",
+      "bytes": 497957,
+      "sha256": "073764d97a283f35329b4aba656b3ed5ec268ec9d6ae5b1690d0c34fbac5dcc5",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_CREATE_DENIED-fullpage-003.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_EDIT_DENIED-002-settled-001.png",
+      "bytes": 75825,
+      "sha256": "62b6df689d58338af32be9479ba3f0c62de070128cd97d70dd160c95a8d67216",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_EDIT_DENIED-fullpage-001.png",
+      "bytes": 75824,
+      "sha256": "cebb71f1614c1587819fd0d6fb1cb1f76b01725595867c58cf3cb7127ac6c6a1",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_EDIT_DENIED-003-step.png",
+      "bytes": 44638,
+      "sha256": "87c5629de1bda16eabef2490cb71ae1f68462eadfe82aa963a9e1ff094a9c932",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_EDIT_DENIED-004-settled-002.png",
+      "bytes": 44638,
+      "sha256": "87c5629de1bda16eabef2490cb71ae1f68462eadfe82aa963a9e1ff094a9c932",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_EDIT_DENIED-fullpage-002.png",
+      "bytes": 44638,
+      "sha256": "87c5629de1bda16eabef2490cb71ae1f68462eadfe82aa963a9e1ff094a9c932",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_EDIT_DENIED-005-step.png",
+      "bytes": 44638,
+      "sha256": "87c5629de1bda16eabef2490cb71ae1f68462eadfe82aa963a9e1ff094a9c932",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_EDIT_DENIED-006-settled-003.png",
+      "bytes": 44638,
+      "sha256": "87c5629de1bda16eabef2490cb71ae1f68462eadfe82aa963a9e1ff094a9c932",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_EDIT_DENIED-fullpage-003.png",
+      "bytes": 44638,
+      "sha256": "87c5629de1bda16eabef2490cb71ae1f68462eadfe82aa963a9e1ff094a9c932",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_EDIT_DENIED-007-final.png",
+      "bytes": 44638,
+      "sha256": "87c5629de1bda16eabef2490cb71ae1f68462eadfe82aa963a9e1ff094a9c932",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_CLOSE_DENIED-001-step.png",
+      "bytes": 75576,
+      "sha256": "dce713a6177a85a696cecd60978f2f03f781f3f678b85365aff3d2396335b3ba",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-UC008-VIS_UC008_STUDENT_EDIT_DENIED.zip",
+      "bytes": 465125,
+      "sha256": "1854dc08ab6ac59df3587a4e4181ec9821b03c9ed6f7b729d15c276e63fd8ca8",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_CLOSE_DENIED-004-settled-002.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_CLOSE_DENIED-005-step.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-UC008-VIS_UC008_STUDENT_CLOSE_DENIED.zip",
+      "bytes": 498731,
+      "sha256": "0630cf4e6006269b1a0259c321c000c61e8a4ab037c90b7e9239c31ca4178b79",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_CLOSE_DENIED-fullpage-001.png",
+      "bytes": 76093,
+      "sha256": "a1c6e70686261ee4f5b201beb06559a254076ef13c06264b1b8d0e3bf1404948",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_CLOSE_DENIED-fullpage-002.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_CLOSE_DENIED-003-step.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_CLOSE_DENIED-fullpage-003.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_CLOSE_DENIED-002-settled-001.png",
+      "bytes": 76092,
+      "sha256": "588c2a355b5e4d936554911ad71bb86bacc3af7f9a7f24827907c7d3720a4b8a",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_CLOSE_DENIED-007-final.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-VIS_UC008_STUDENT_CLOSE_DENIED-006-settled-003.png",
+      "bytes": 44638,
+      "sha256": "5300ff0bf620f9140c06fa84973a1199bbbb0c4f0f03418d15c0dcc7d26b4c10",
+      "verified": true
+    }
+  ],
+  "runStats": {
+    "total": 8,
+    "statuses": {
+      "passed": 8
+    },
+    "untested": 0,
+    "passed": 8,
+    "failed": 0,
+    "blocked": 0,
+    "skipped": 0,
+    "retest": 0,
+    "in_progress": 0,
+    "invalid": 0
+  }
+}

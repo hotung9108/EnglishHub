@@ -1,0 +1,11 @@
+{
+  "plan": "resume-20261204-plan-v4.json",
+  "startedAt": "2026-12-04T04:02:16.893363+00:00",
+  "status": "DEFERRED_MEMORY",
+  "tasks": [],
+  "availableMemory": {
+    "physicalMiB": 1411,
+    "commitMiB": 3625
+  },
+  "endedAt": "2026-12-04T04:02:17.742071+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "previousQueue": "resume-20261204-state-v5-cont1.json",
+  "note": "Final 3 tasks of V5 queue (mobile-retest-deduped, natural-expiry-tablet, natural-expiry-mobile)",
+  "tasks": [
+    {
+      "id": "mobile-retest-deduped",
+      "device": "mobile",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-mobile-retest-selection.json"
+    },
+    {
+      "id": "natural-expiry-tablet",
+      "device": "tablet",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/natural-expiry-pending-selection.json"
+    },
+    {
+      "id": "natural-expiry-mobile",
+      "device": "mobile",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/natural-expiry-pending-selection.json"
+    }
+  ]
+}

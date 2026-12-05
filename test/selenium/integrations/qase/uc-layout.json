@@ -2599,6 +2599,114 @@
     "UC025_EXT_AI_STATUS_VISIBLE_ON_GRADING_EDITOR": {
       "qaseCaseId": 5675,
       "suiteId": 299
+    },
+    "CEG_JRN_001": {
+      "qaseCaseId": 8001,
+      "suiteId": 320,
+      "pendingSuiteMove": {
+        "from": 320,
+        "to": 298,
+        "reason": "Dedicated suite 320 for 6 Black-box techniques"
+      }
+    },
+    "CEG_JRN_002": {
+      "qaseCaseId": 8002,
+      "suiteId": 320,
+      "pendingSuiteMove": {
+        "from": 320,
+        "to": 298,
+        "reason": "Dedicated suite 320 for 6 Black-box techniques"
+      }
+    },
+    "ST_SUB_001": {
+      "qaseCaseId": 8003,
+      "suiteId": 320,
+      "pendingSuiteMove": {
+        "from": 320,
+        "to": 295,
+        "reason": "Dedicated suite 320 for 6 Black-box techniques"
+      }
+    },
+    "JOURNEY_004": {
+      "qaseCaseId": 8004,
+      "suiteId": 320,
+      "pendingSuiteMove": {
+        "from": 320,
+        "to": 304,
+        "reason": "Dedicated suite 320 for 6 Black-box techniques"
+      }
+    },
+    "EP_CLS_001": {
+      "qaseCaseId": 8005,
+      "suiteId": 320,
+      "pendingSuiteMove": {
+        "from": 320,
+        "to": 282,
+        "reason": "Dedicated suite 320 for 6 Black-box techniques"
+      }
+    },
+    "EP_CLS_002": {
+      "qaseCaseId": 8006,
+      "suiteId": 320,
+      "pendingSuiteMove": {
+        "from": 320,
+        "to": 282,
+        "reason": "Dedicated suite 320 for 6 Black-box techniques"
+      }
+    },
+    "BVA_CLS_001": {
+      "qaseCaseId": 8007,
+      "suiteId": 320,
+      "pendingSuiteMove": {
+        "from": 320,
+        "to": 282,
+        "reason": "Dedicated suite 320 for 6 Black-box techniques"
+      }
+    },
+    "DT_CLS_001": {
+      "qaseCaseId": 8008,
+      "suiteId": 320,
+      "pendingSuiteMove": {
+        "from": 320,
+        "to": 283,
+        "reason": "Dedicated suite 320 for 6 Black-box techniques"
+      }
+    },
+    "BVA_GRD_001": {
+      "qaseCaseId": 8009,
+      "suiteId": 320,
+      "pendingSuiteMove": {
+        "from": 320,
+        "to": 298,
+        "reason": "Dedicated suite 320 for 6 Black-box techniques"
+      }
+    },
+    "BVA_GRD_002": {
+      "qaseCaseId": 8010,
+      "suiteId": 320,
+      "pendingSuiteMove": {
+        "from": 320,
+        "to": 298,
+        "reason": "Dedicated suite 320 for 6 Black-box techniques"
+      }
+    },
+    "DT_GRD_001": {
+      "qaseCaseId": 8011,
+      "suiteId": 320,
+      "pendingSuiteMove": {
+        "from": 320,
+        "to": 304,
+        "reason": "Dedicated suite 320 for 6 Black-box techniques"
+      }
+    },
+    "BVA_UPL_001": {
+      "qaseCaseId": 8012,
+      "suiteId": 320,
+      "pendingSuiteMove": {
+        "from": 320,
+        "to": 295,
+        "reason": "Dedicated suite 320 for 6 Black-box techniques"
+      }
     }
   },
   "verification": {

@@ -1,0 +1,32 @@
+{
+  "id": 1755,
+  "moduleId": 2347,
+  "skill": "SPEAKING",
+  "taskType": "RECORDING",
+  "status": "SUBMITTED",
+  "grading": {
+    "id": 1755,
+    "method": "TEACHER_MANUAL",
+    "status": "PENDING",
+    "finalScore": null,
+    "maxScoreSnapshot": 10,
+    "aiFeedback": null,
+    "finalFeedback": null
+  },
+  "questions": [],
+  "answers": [
+    {
+      "id": 1589,
+      "questionId": null,
+      "content": null,
+      "docStorageKey": null,
+      "docMimeType": null,
+      "docUploadStatus": null,
+      "audioStorageKey": "submissions/1675/module-1755/audio.wav",
+      "audioMimeType": "audio/wav",
+      "audioUploadStatus": "READY",
+      "audioDownloadUrl": "[REDACTED]",
+      "docDownloadUrl": "[REDACTED]"
+    }
+  ]
+}

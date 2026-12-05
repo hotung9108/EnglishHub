@@ -1,0 +1,82 @@
+{
+  "id": "BVA_GRD_001",
+  "addedInCampaign": "DEEP_TESTING_6_TECHNIQUES_2026-11-30",
+  "group": "Chấm điểm",
+  "requirement": "UC024",
+  "title": "Phân tích giá trị biên BVA: Chấm điểm biên sàn 0.0 và biên trần 10.0 hợp lệ",
+  "precondition": "Giáo viên mở màn hình chấm bài",
+  "steps": "1. Chấm điểm 0.0 -> lưu thành công.\n2. Chấm điểm 10.0 -> lưu thành công.",
+  "testData": "Điểm 0.0 và 10.0",
+  "expected": "Lưu thành công cả 2 mốc biên sàn và biên trần thang điểm 10.",
+  "priority": "Cao",
+  "qaseSyncStatus": "SYNCHRONIZED",
+  "qaseCaseId": 8009,
+  "requirementDecisionIds": [
+    "SRS-UC024",
+    "DEC-GRADING-PRECISION"
+  ],
+  "assertionReview": "Strict assertions revised by QASE_COVERAGE_AUDIT_20261130; execution status is separate",
+  "startedAt": "2026-11-30T13:15:08.048Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-30T13:15:08.048Z",
+      "status": "PASSED",
+      "durationMs": 424
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-30T13:15:08.474Z",
+      "status": "PASSED",
+      "durationMs": 4352
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated teacher fixture",
+      "at": "2026-11-30T13:15:12.826Z",
+      "status": "PASSED",
+      "durationMs": 3357
+    },
+    {
+      "phase": "Execution",
+      "description": "Persist floor 0 and ceiling 10 with exact readback",
+      "at": "2026-11-30T13:15:16.270Z",
+      "status": "FAILED",
+      "error": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+      "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n\n    at exactStudentResult (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/deep-evidence.js:10:10)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/06-grading-scores/uc024/deep.cases.js:48:4\n    at async Object.step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:76:25)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/06-grading-scores/uc024/deep.cases.js:45:3\n    at async Object.run (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/ui/ui.js:117:7)\n    at async executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:103:5)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/cli.js:70:22",
+      "durationMs": 31144
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-30T13:15:47.529Z",
+      "status": "PASSED",
+      "durationMs": 61
+    }
+  ],
+  "screenshots": [
+    "BVA_GRD_001/001-step.png",
+    "BVA_GRD_001/002-failure.png",
+    "BVA_GRD_001/003-final.png"
+  ],
+  "evidence": [
+    "BVA_GRD_001/final-grade.json",
+    "BVA_GRD_001/adjustment-history.json",
+    "BVA_GRD_001/browser-network-and-loading.json",
+    "BVA_GRD_001/api-responses.json"
+  ],
+  "actualData": {
+    "assignmentId": 2248,
+    "title": "SEL1796044470886bc70de-WRITING-3951d814ea",
+    "submissionId": 1651,
+    "skill": "WRITING",
+    "maxScore": 10
+  },
+  "status": "FAILED",
+  "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+  "failureType": "ASSERTION_MISMATCH",
+  "durationMs": 39544,
+  "finishedAt": "2026-11-30T13:15:47.591Z"
+}

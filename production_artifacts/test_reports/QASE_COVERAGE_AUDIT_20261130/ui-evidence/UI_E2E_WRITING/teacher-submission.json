@@ -1,0 +1,1446 @@
+{
+  "controls": [
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Quay lại danh sách bài nộp",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Trước",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Tiếp",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Xem",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Tải xuống",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "0.0",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "number",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Chấm bài bằng AI",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Thêm chú thích",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Hướng dẫn nhận xét",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Chèn mẫu",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Soạn thảo",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Xem trước (MD)",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "Nhập nhận xét chi tiết, lời khuyên và hướng khắc phục cho bài viết...",
+      "readOnly": false,
+      "tag": "TEXTAREA",
+      "text": "",
+      "type": "textarea",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Quay lại",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Lưu bản nháp nhận xét",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Lưu & Gửi điểm cho học sinh",
+      "type": "submit",
+      "value": ""
+    }
+  ],
+  "requestBodies": [
+    {
+      "at": "2026-11-30T13:50:56.369Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/users/me"
+    },
+    {
+      "at": "2026-11-30T13:50:56.558Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes?page=1&limit=50"
+    },
+    {
+      "at": "2026-11-30T13:50:56.730Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes?page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:50:56.779Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/795/members"
+    },
+    {
+      "at": "2026-11-30T13:50:56.780Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/795/assignments?page=1&limit=50"
+    },
+    {
+      "at": "2026-11-30T13:50:56.780Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions?classId=795&page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:50:56.959Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/795/members"
+    },
+    {
+      "at": "2026-11-30T13:50:56.959Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/795/assignments?page=1&limit=50"
+    },
+    {
+      "at": "2026-11-30T13:50:57.413Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions?assignmentId=2268&page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:50:57.413Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions?assignmentId=2267&page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:50:57.413Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions?assignmentId=2265&page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:50:58.005Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/assignments/2268"
+    },
+    {
+      "at": "2026-11-30T13:50:58.005Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/assignments/2268/modules"
+    },
+    {
+      "at": "2026-11-30T13:50:58.005Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes?page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:50:58.005Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions?assignmentId=2268&page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:50:58.494Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/modules/2346"
+    },
+    {
+      "at": "2026-11-30T13:50:58.494Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/795/assignments?page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:50:58.790Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/795/members"
+    },
+    {
+      "at": "2026-11-30T13:50:59.476Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/assignments/2268"
+    },
+    {
+      "at": "2026-11-30T13:50:59.476Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes?page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:50:59.476Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions?assignmentId=2268&page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:50:59.872Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/795/assignments?page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:51:00.109Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/795/members"
+    },
+    {
+      "at": "2026-11-30T13:51:00.906Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/assignments/2268"
+    },
+    {
+      "at": "2026-11-30T13:51:00.906Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions?assignmentId=2268&page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:51:01.367Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions/1673"
+    },
+    {
+      "at": "2026-11-30T13:51:01.832Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submission-modules/1753"
+    },
+    {
+      "at": "2026-11-30T13:51:02.344Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/modules/2346"
+    },
+    {
+      "at": "2026-11-30T13:51:02.344Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submission-modules/1753/grading"
+    },
+    {
+      "at": "2026-11-30T13:51:02.345Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submission-modules/1753/document-download-url"
+    },
+    {
+      "at": "2026-11-30T13:51:02.800Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/gradings/1753"
+    },
+    {
+      "at": "2026-11-30T13:51:03.462Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submission-modules/1753/grading/ai-suggestion"
+    },
+    {
+      "at": "2026-11-30T13:51:04.167Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/answers/1587/annotations"
+    }
+  ],
+  "requests": [
+    {
+      "at": "2026-11-30T13:50:56.369Z",
+      "durationMs": 355,
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "query": "",
+      "response": {
+        "accessToken": "[REDACTED]",
+        "message": "Đăng nhập thành công.",
+        "refreshToken": "[REDACTED]",
+        "user": {
+          "email": "sel1796046423507e079ee-teacher-a8b8033874@example.invalid",
+          "fullName": "Selenium teacher aibiaddihe",
+          "id": 7115,
+          "role": "TEACHER"
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:50:56.506Z",
+      "durationMs": 137,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1796046423507e079ee-teacher-a8b8033874@example.invalid",
+        "fullName": "Selenium teacher aibiaddihe",
+        "id": 7115,
+        "role": "TEACHER",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:50:56.780Z",
+      "durationMs": 222,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-795",
+            "id": 795,
+            "name": "SEL1796046423507e079ee-Main-6d6caf",
+            "status": "ACTIVE",
+            "teacherId": 7115
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:50:56.958Z",
+      "durationMs": 227,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-795",
+            "id": 795,
+            "name": "SEL1796046423507e079ee-Main-6d6caf",
+            "status": "ACTIVE",
+            "teacherId": 7115
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:50:57.023Z",
+      "durationMs": 244,
+      "method": "GET",
+      "path": "/api/v1/classes/795/assignments",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-12-07T13:50:00Z",
+            "id": 2268,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL1796046423507e079ee-UI-1796046619374"
+          },
+          {
+            "closeAt": "2026-12-07T13:49:00Z",
+            "id": 2267,
+            "skills": [
+              "LISTENING"
+            ],
+            "status": "CLOSED",
+            "title": "SEL1796046423507e079ee-UI-1796046529120"
+          },
+          {
+            "closeAt": "2026-12-07T13:47:00Z",
+            "id": 2265,
+            "skills": [
+              "READING"
+            ],
+            "status": "CLOSED",
+            "title": "SEL1796046423507e079ee-UI-1796046449414"
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 3
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:50:57.061Z",
+      "durationMs": 282,
+      "method": "GET",
+      "path": "/api/v1/classes/795/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student fchbbfbafj",
+            "memberId": 3480,
+            "studentCode": null,
+            "studentId": 7116
+          },
+          {
+            "fullName": "Selenium other jiiajejadi",
+            "memberId": 3481,
+            "studentCode": null,
+            "studentId": 7118
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:50:57.202Z",
+      "durationMs": 422,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?classId=795&page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "assignmentId": 2268,
+            "attemptNumber": 1,
+            "id": 1673,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": null,
+                  "maxScoreSnapshot": 10,
+                  "status": "PENDING"
+                },
+                "id": 1753,
+                "moduleId": 2346,
+                "skill": "WRITING",
+                "status": "SUBMITTED",
+                "taskType": "ESSAY"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 7116,
+            "submittedAt": "2026-11-30T13:50:54.01054Z"
+          },
+          {
+            "assignmentId": 2267,
+            "attemptNumber": 2,
+            "id": 1672,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 10,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                },
+                "id": 1752,
+                "moduleId": 2345,
+                "skill": "LISTENING",
+                "status": "GRADED",
+                "taskType": "QUIZ"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 7116,
+            "submittedAt": "2026-11-30T13:49:59.11544Z"
+          },
+          {
+            "assignmentId": 2267,
+            "attemptNumber": 1,
+            "id": 1671,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 0,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                },
+                "id": 1751,
+                "moduleId": 2345,
+                "skill": "LISTENING",
+                "status": "GRADED",
+                "taskType": "QUIZ"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 7116,
+            "submittedAt": "2026-11-30T13:49:28.495012Z"
+          },
+          {
+            "assignmentId": 2265,
+            "attemptNumber": 2,
+            "id": 1669,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 10,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                },
+                "id": 1749,
+                "moduleId": 2343,
+                "skill": "READING",
+                "status": "GRADED",
+                "taskType": "QUIZ"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 7116,
+            "submittedAt": "2026-11-30T13:48:31.281337Z"
+          },
+          {
+            "assignmentId": 2265,
+            "attemptNumber": 1,
+            "id": 1667,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 0,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                },
+                "id": 1747,
+                "moduleId": 2343,
+                "skill": "READING",
+                "status": "GRADED",
+                "taskType": "QUIZ"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 7116,
+            "submittedAt": "2026-11-30T13:48:02.832145Z"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 5
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:50:57.246Z",
+      "durationMs": 287,
+      "method": "GET",
+      "path": "/api/v1/classes/795/assignments",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-12-07T13:50:00Z",
+            "id": 2268,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL1796046423507e079ee-UI-1796046619374"
+          },
+          {
+            "closeAt": "2026-12-07T13:49:00Z",
+            "id": 2267,
+            "skills": [
+              "LISTENING"
+            ],
+            "status": "CLOSED",
+            "title": "SEL1796046423507e079ee-UI-1796046529120"
+          },
+          {
+            "closeAt": "2026-12-07T13:47:00Z",
+            "id": 2265,
+            "skills": [
+              "READING"
+            ],
+            "status": "CLOSED",
+            "title": "SEL1796046423507e079ee-UI-1796046449414"
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 3
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:50:57.413Z",
+      "durationMs": 454,
+      "method": "GET",
+      "path": "/api/v1/classes/795/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student fchbbfbafj",
+            "memberId": 3480,
+            "studentCode": null,
+            "studentId": 7116
+          },
+          {
+            "fullName": "Selenium other jiiajejadi",
+            "memberId": 3481,
+            "studentCode": null,
+            "studentId": 7118
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:50:57.771Z",
+      "durationMs": 358,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?assignmentId=2265&page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "assignmentId": 2265,
+            "attemptNumber": 2,
+            "id": 1669,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 10,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                },
+                "id": 1749,
+                "moduleId": 2343,
+                "skill": "READING",
+                "status": "GRADED",
+                "taskType": "QUIZ"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 7116,
+            "submittedAt": "2026-11-30T13:48:31.281337Z"
+          },
+          {
+            "assignmentId": 2265,
+            "attemptNumber": 1,
+            "id": 1667,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 0,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                },
+                "id": 1747,
+                "moduleId": 2343,
+                "skill": "READING",
+                "status": "GRADED",
+                "taskType": "QUIZ"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 7116,
+            "submittedAt": "2026-11-30T13:48:02.832145Z"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 2
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:50:57.846Z",
+      "durationMs": 433,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?assignmentId=2268&page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "assignmentId": 2268,
+            "attemptNumber": 1,
+            "id": 1673,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": null,
+                  "maxScoreSnapshot": 10,
+                  "status": "PENDING"
+                },
+                "id": 1753,
+                "moduleId": 2346,
+                "skill": "WRITING",
+                "status": "SUBMITTED",
+                "taskType": "ESSAY"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 7116,
+            "submittedAt": "2026-11-30T13:50:54.01054Z"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:50:57.847Z",
+      "durationMs": 434,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?assignmentId=2267&page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "assignmentId": 2267,
+            "attemptNumber": 2,
+            "id": 1672,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 10,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                },
+                "id": 1752,
+                "moduleId": 2345,
+                "skill": "LISTENING",
+                "status": "GRADED",
+                "taskType": "QUIZ"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 7116,
+            "submittedAt": "2026-11-30T13:49:59.11544Z"
+          },
+          {
+            "assignmentId": 2267,
+            "attemptNumber": 1,
+            "id": 1671,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 0,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                },
+                "id": 1751,
+                "moduleId": 2345,
+                "skill": "LISTENING",
+                "status": "GRADED",
+                "taskType": "QUIZ"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 7116,
+            "submittedAt": "2026-11-30T13:49:28.495012Z"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 2
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:50:58.280Z",
+      "durationMs": 274,
+      "method": "GET",
+      "path": "/api/v1/assignments/2268",
+      "query": "",
+      "response": {
+        "id": 2268,
+        "maxSubmissions": 2,
+        "modules": [
+          {
+            "id": 2346,
+            "skill": "WRITING"
+          }
+        ],
+        "status": "PUBLISHED",
+        "title": "SEL1796046423507e079ee-UI-1796046619374"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:50:58.280Z",
+      "durationMs": 274,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-795",
+            "id": 795,
+            "name": "SEL1796046423507e079ee-Main-6d6caf",
+            "status": "ACTIVE",
+            "teacherId": 7115
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:50:58.434Z",
+      "durationMs": 429,
+      "method": "GET",
+      "path": "/api/v1/assignments/2268/modules",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "id": 2346,
+            "maxScore": 10,
+            "orderIndex": 1,
+            "skill": "WRITING"
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:50:58.494Z",
+      "durationMs": 489,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?assignmentId=2268&page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "assignmentId": 2268,
+            "attemptNumber": 1,
+            "id": 1673,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": null,
+                  "maxScoreSnapshot": 10,
+                  "status": "PENDING"
+                },
+                "id": 1753,
+                "moduleId": 2346,
+                "skill": "WRITING",
+                "status": "SUBMITTED",
+                "taskType": "ESSAY"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 7116,
+            "submittedAt": "2026-11-30T13:50:54.01054Z"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:50:58.724Z",
+      "durationMs": 230,
+      "method": "GET",
+      "path": "/api/v1/classes/795/assignments",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-12-07T13:50:00Z",
+            "id": 2268,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL1796046423507e079ee-UI-1796046619374"
+          },
+          {
+            "closeAt": "2026-12-07T13:49:00Z",
+            "id": 2267,
+            "skills": [
+              "LISTENING"
+            ],
+            "status": "CLOSED",
+            "title": "SEL1796046423507e079ee-UI-1796046529120"
+          },
+          {
+            "closeAt": "2026-12-07T13:47:00Z",
+            "id": 2265,
+            "skills": [
+              "READING"
+            ],
+            "status": "CLOSED",
+            "title": "SEL1796046423507e079ee-UI-1796046449414"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 3
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:50:58.790Z",
+      "durationMs": 296,
+      "method": "GET",
+      "path": "/api/v1/modules/2346",
+      "query": "",
+      "response": {
+        "aiInstruction": null,
+        "id": 2346,
+        "instructions": "SRS WRITING content for daily practice",
+        "maxScore": 10,
+        "orderIndex": 1,
+        "skill": "WRITING",
+        "sourceAudioDownloadUrl": "[REDACTED]",
+        "sourceAudioDurationSeconds": null,
+        "sourceAudioMimeType": null,
+        "sourceAudioStorageKey": null,
+        "sourceAudioUploadStatus": null,
+        "taskType": "ESSAY"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:50:59.114Z",
+      "durationMs": 325,
+      "method": "GET",
+      "path": "/api/v1/classes/795/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student fchbbfbafj",
+            "memberId": 3480,
+            "studentCode": null,
+            "studentId": 7116
+          },
+          {
+            "fullName": "Selenium other jiiajejadi",
+            "memberId": 3481,
+            "studentCode": null,
+            "studentId": 7118
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:50:59.663Z",
+      "durationMs": 187,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-795",
+            "id": 795,
+            "name": "SEL1796046423507e079ee-Main-6d6caf",
+            "status": "ACTIVE",
+            "teacherId": 7115
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:50:59.751Z",
+      "durationMs": 275,
+      "method": "GET",
+      "path": "/api/v1/assignments/2268",
+      "query": "",
+      "response": {
+        "id": 2268,
+        "maxSubmissions": 2,
+        "modules": [
+          {
+            "id": 2346,
+            "skill": "WRITING"
+          }
+        ],
+        "status": "PUBLISHED",
+        "title": "SEL1796046423507e079ee-UI-1796046619374"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:50:59.872Z",
+      "durationMs": 396,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?assignmentId=2268&page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "assignmentId": 2268,
+            "attemptNumber": 1,
+            "id": 1673,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": null,
+                  "maxScoreSnapshot": 10,
+                  "status": "PENDING"
+                },
+                "id": 1753,
+                "moduleId": 2346,
+                "skill": "WRITING",
+                "status": "SUBMITTED",
+                "taskType": "ESSAY"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 7116,
+            "submittedAt": "2026-11-30T13:50:54.01054Z"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:51:00.109Z",
+      "durationMs": 237,
+      "method": "GET",
+      "path": "/api/v1/classes/795/assignments",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-12-07T13:50:00Z",
+            "id": 2268,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL1796046423507e079ee-UI-1796046619374"
+          },
+          {
+            "closeAt": "2026-12-07T13:49:00Z",
+            "id": 2267,
+            "skills": [
+              "LISTENING"
+            ],
+            "status": "CLOSED",
+            "title": "SEL1796046423507e079ee-UI-1796046529120"
+          },
+          {
+            "closeAt": "2026-12-07T13:47:00Z",
+            "id": 2265,
+            "skills": [
+              "READING"
+            ],
+            "status": "CLOSED",
+            "title": "SEL1796046423507e079ee-UI-1796046449414"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 3
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:51:00.357Z",
+      "durationMs": 248,
+      "method": "GET",
+      "path": "/api/v1/classes/795/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student fchbbfbafj",
+            "memberId": 3480,
+            "studentCode": null,
+            "studentId": 7116
+          },
+          {
+            "fullName": "Selenium other jiiajejadi",
+            "memberId": 3481,
+            "studentCode": null,
+            "studentId": 7118
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:51:01.183Z",
+      "durationMs": 277,
+      "method": "GET",
+      "path": "/api/v1/assignments/2268",
+      "query": "",
+      "response": {
+        "id": 2268,
+        "maxSubmissions": 2,
+        "modules": [
+          {
+            "id": 2346,
+            "skill": "WRITING"
+          }
+        ],
+        "status": "PUBLISHED",
+        "title": "SEL1796046423507e079ee-UI-1796046619374"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:51:01.367Z",
+      "durationMs": 461,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?assignmentId=2268&page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "assignmentId": 2268,
+            "attemptNumber": 1,
+            "id": 1673,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": null,
+                  "maxScoreSnapshot": 10,
+                  "status": "PENDING"
+                },
+                "id": 1753,
+                "moduleId": 2346,
+                "skill": "WRITING",
+                "status": "SUBMITTED",
+                "taskType": "ESSAY"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 7116,
+            "submittedAt": "2026-11-30T13:50:54.01054Z"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:51:01.833Z",
+      "durationMs": 466,
+      "method": "GET",
+      "path": "/api/v1/submissions/1673",
+      "query": "",
+      "response": {
+        "assignmentId": 2268,
+        "attemptNumber": 1,
+        "createdAt": "2026-11-30T13:50:48.498596Z",
+        "id": 1673,
+        "modules": [
+          {
+            "grading": {
+              "aiFeedback": null,
+              "finalFeedback": null,
+              "finalScore": null,
+              "id": 1753,
+              "maxScoreSnapshot": 10,
+              "method": "TEACHER_MANUAL",
+              "status": "PENDING"
+            },
+            "id": 1753,
+            "moduleId": 2346,
+            "skill": "WRITING",
+            "status": "SUBMITTED",
+            "taskType": "ESSAY"
+          }
+        ],
+        "status": "SUBMITTED",
+        "studentId": 7116,
+        "submittedAt": "2026-11-30T13:50:54.01054Z"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:51:02.345Z",
+      "durationMs": 512,
+      "method": "GET",
+      "path": "/api/v1/submission-modules/1753",
+      "query": "",
+      "response": {
+        "answers": [
+          {
+            "audioDownloadUrl": "[REDACTED]",
+            "audioMimeType": null,
+            "audioStorageKey": null,
+            "audioUploadStatus": null,
+            "content": null,
+            "docDownloadUrl": "[REDACTED]",
+            "docMimeType": "text/plain",
+            "docStorageKey": "submissions/1673/module-1753/essay.txt",
+            "docUploadStatus": "READY",
+            "id": 1587,
+            "questionId": null
+          }
+        ],
+        "grading": {
+          "aiFeedback": null,
+          "finalFeedback": null,
+          "finalScore": null,
+          "id": 1753,
+          "maxScoreSnapshot": 10,
+          "method": "TEACHER_MANUAL",
+          "status": "PENDING"
+        },
+        "id": 1753,
+        "moduleId": 2346,
+        "questions": [],
+        "skill": "WRITING",
+        "status": "SUBMITTED",
+        "taskType": "ESSAY"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:51:02.662Z",
+      "durationMs": 317,
+      "method": "GET",
+      "path": "/api/v1/modules/2346",
+      "query": "",
+      "response": {
+        "aiInstruction": null,
+        "id": 2346,
+        "instructions": "SRS WRITING content for daily practice",
+        "maxScore": 10,
+        "orderIndex": 1,
+        "skill": "WRITING",
+        "sourceAudioDownloadUrl": "[REDACTED]",
+        "sourceAudioDurationSeconds": null,
+        "sourceAudioMimeType": null,
+        "sourceAudioStorageKey": null,
+        "sourceAudioUploadStatus": null,
+        "taskType": "ESSAY"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:51:02.772Z",
+      "durationMs": 427,
+      "method": "GET",
+      "path": "/api/v1/submission-modules/1753/document-download-url",
+      "query": "",
+      "response": {
+        "downloadUrl": "[REDACTED]",
+        "expiresAt": "2026-11-30T14:21:02.638080086Z",
+        "fileName": "essay.txt",
+        "mimeType": "text/plain",
+        "storageKey": "submissions/1673/module-1753/essay.txt",
+        "submissionModuleId": 1753
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:51:02.800Z",
+      "durationMs": 456,
+      "method": "GET",
+      "path": "/api/v1/submission-modules/1753/grading",
+      "query": "",
+      "response": {
+        "finalScore": null,
+        "id": 1753,
+        "method": "TEACHER_MANUAL",
+        "status": "PENDING"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:51:03.462Z",
+      "durationMs": 662,
+      "method": "GET",
+      "path": "/api/v1/gradings/1753",
+      "query": "",
+      "response": {
+        "aiFeedback": null,
+        "aiInstructionSnapshot": null,
+        "aiTranscript": null,
+        "finalFeedback": null,
+        "finalScore": null,
+        "gradedAt": null,
+        "id": 1753,
+        "maxScoreSnapshot": 10,
+        "method": "TEACHER_MANUAL",
+        "reviewedAt": null,
+        "reviewedBy": null,
+        "status": "PENDING",
+        "submissionModuleId": 1753
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:51:04.167Z",
+      "durationMs": 705,
+      "method": "GET",
+      "path": "/api/v1/submission-modules/1753/grading/ai-suggestion",
+      "query": "",
+      "response": {
+        "aiFeedback": null,
+        "annotations": [],
+        "canTriggerAi": true,
+        "criteriaScores": null,
+        "fallbackManualGradingAvailable": true,
+        "fallbackMessage": "AI đang xử lý hoặc chưa được phân tích. Giáo viên có thể chờ AI hoàn tất hoặc chủ động chấm thủ công ngay lập tức theo PP R6.",
+        "gradingId": 1753,
+        "maxScore": 10,
+        "metrics": null,
+        "modelUsed": null,
+        "providerUsed": null,
+        "skill": "WRITING",
+        "status": "PENDING",
+        "submissionModuleId": 1753,
+        "suggestedScore": null,
+        "transcript": null
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:51:04.880Z",
+      "durationMs": 713,
+      "method": "GET",
+      "path": "/api/v1/answers/1587/annotations",
+      "query": "",
+      "response": {
+        "data": []
+      },
+      "status": 200
+    }
+  ],
+  "text": "Quay lại danh sách bài nộp\nTrước\n1 / 1\nTiếp\nSEL1796046423507e079ee-UI-1796046619374\nSelenium student fchbbfbafj\nĐã nộp bài (On-time)\nHV-7116\nThời gian nộp bài:\n20:50:54 30/11/2026\nĐúng thời hạn\nĐiểm AI đề xuất\n--\nNội dung bài làm học viên\n464 từ\nSEL1796046423507E079EE-UI-1796046619374\nĐề bài / Hướng dẫn:\n\nSRS WRITING content for daily practice\n\nTệp bài làm của học viên:\nTXT\nessay.txt\nTệp bài làm\n•\nNộp ngày\nXem\nTải xuống\n\nDaily English practice develops vocabulary and confidence. Students read articles, listen carefully, write reflections and discuss ideas with teachers. Constructive feedback supports learning and helps learners improve their skills. Daily English practice develops vocabulary and confidence. Students read articles, listen carefully, write reflections and discuss ideas with teachers. Constructive feedback supports learning and helps learners improve their skills. Daily English practice develops vocabulary and confidence. Students read articles, listen carefully, write reflections and discuss ideas with teachers. Constructive feedback supports learning and helps learners improve their skills. Daily English practice develops vocabulary and confidence. Students read articles, listen carefully, write reflections and discuss ideas with teachers. Constructive feedback supports learning and helps learners improve their skills. Daily English practice develops vocabulary and confidence. Students read articles, listen carefully, write reflections and discuss ideas with teachers. Constructive feedback supports learning and helps learners improve their skills. Daily English practice develops vocabulary and confidence. Students read articles, listen carefully, write reflections and discuss ideas with teachers. Constructive feedback supports learning and helps learners improve their skills. Daily English practice develops vocabulary and confidence. Students read articles, listen carefully, write reflections and discuss ideas with teachers. Constructive feedback supports learning and helps learners improve their skills. Daily English practice develops vocabulary and confidence. Students read articles, listen carefully, write reflections and discuss ideas with teachers. Constructive feedback supports learning and helps learners improve their skills. Daily English practice develops vocabulary and confidence. Students read articles, listen carefully, write reflections and discuss ideas with teachers. Constructive feedback supports learning and helps learners improve their skills. Daily English practice develops vocabulary and confidence. Students read articles, listen carefully, write reflections and discuss ideas with teachers. Constructive feedback supports learning and helps learners improve their skills. Daily English practice develops vocabulary and confidence. Students read articles, listen carefully, write reflections and discuss ideas with teachers. Constructive feedback supports learning and helps learners improve their skills. Daily English practice develops vocabulary and confidence. Students read articles, listen carefully, write reflections and discuss ideas with teachers. Constructive feedback supports learning and helps learners improve their skills. Daily English practice develops vocabulary and confidence. Students read articles, listen carefully, write reflections and discuss ideas with teachers. Constructive feedback supports learning and helps learners improve their skills. Daily English practice develops vocabulary and confidence. Students read articles, listen carefully, write reflections and discuss ideas with teachers. Constructive feedback supports learning and helps learners improve their skills. Daily English practice develops vocabulary and confidence. Students read articles, listen carefully, write reflections and discuss ideas with teachers. Constructive feedback supports learning and helps learners improve their skills. Daily English practice develops vocabulary and confidence. Students read articles, listen carefully, write reflections and discuss ideas with teachers. Constructive feedback supports learning and helps learners improve their skills.\n\nSố từ: 464 từ\nĐiểm chấm chính thức\n/ 10\nNhận xét từ AI\nChấm bài bằng AI\nChưa có nhận xét từ AI. Hãy bấm nút \"Chấm bài bằng AI\" để hệ thống phân tích và đề xuất nhận xét.\nGợi ý sửa lỗi theo đoạn\n0\nThêm chú thích\nChưa có gợi ý sửa lỗi từ AI\n\nAI chưa phát hiện lỗi cần chú thích hoặc bài làm chưa được phân tích bằng AI.\n\nFeedback / Nhận xét của Giáo viên\nHướng dẫn nhận xét\nChèn mẫu\nSoạn thảo\nXem trước (MD)\nQuay lại\nLưu bản nháp nhận xét\nLưu & Gửi điểm cho học sinh",
+  "url": "https://staging.hotung9108.me/teacher/assignments/2268/submissions/7116"
+}

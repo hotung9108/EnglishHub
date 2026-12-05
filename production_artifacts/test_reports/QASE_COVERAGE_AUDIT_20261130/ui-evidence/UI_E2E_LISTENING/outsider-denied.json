@@ -1,0 +1,110 @@
+{
+  "controls": [
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Quay lại danh sách bài tập",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Bắt đầu làm bài (Lần 1)",
+      "type": "button",
+      "value": ""
+    }
+  ],
+  "requestBodies": [
+    {
+      "at": "2026-11-30T13:49:15.734Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/users/me"
+    },
+    {
+      "at": "2026-11-30T13:49:16.186Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/assignments/2267"
+    },
+    {
+      "at": "2026-11-30T13:49:16.187Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions?assignmentId=2267&studentId=7121&page=1&limit=20"
+    },
+    {
+      "at": "2026-11-30T13:49:16.187Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes?page=1&limit=50"
+    }
+  ],
+  "requests": [
+    {
+      "at": "2026-11-30T13:49:15.877Z",
+      "durationMs": 143,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1796046423507e079ee-empty-f05327d054@example.invalid",
+        "fullName": "Selenium empty fafdchdafe",
+        "id": 7121,
+        "role": "STUDENT",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:49:16.442Z",
+      "durationMs": 256,
+      "method": "GET",
+      "path": "/api/v1/assignments/2267",
+      "query": "",
+      "response": {
+        "error": "Bạn không có quyền thực hiện thao tác này."
+      },
+      "status": 403
+    },
+    {
+      "at": "2026-11-30T13:49:16.463Z",
+      "durationMs": 276,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:49:16.719Z",
+      "durationMs": 532,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?assignmentId=2267&studentId=7121&page=1&limit=20",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 20,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    }
+  ],
+  "text": "Quay lại danh sách bài tập\n/\nBài tập 2267\nBài tập 2267\nMã bài tập: #2267\n•\nKỹ năng: Writing\n•\nĐang mở nhận bài\nĐiểm cao nhất\nChưa có điểm\nTHỜI HẠN NỘP\nMở trực tuyến\nSỐ LƯỢT NỘP CHO PHÉP\nTối đa 1 lần (Đã dùng 0 lượt)\nLịch sử các lần làm bài\nĐã làm 0 lần\nLần nộp\tThời gian nộp\tĐiểm số (Thang 10)\tTrạng thái\tThao tác\nChưa có lần nộp bài nào. Nhấn \"Bắt đầu làm bài\" bên dưới để làm lần đầu tiên.\nBạn còn 1 lượt nộp bài nữa cho đề thi này.\nĐiểm số tổng kết môn học sẽ ghi nhận lần làm bài có kết quả tốt nhất của bạn.\nBắt đầu làm bài (Lần 1)",
+  "url": "https://staging.hotung9108.me/student/assignments/2267/overview"
+}

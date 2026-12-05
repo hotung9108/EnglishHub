@@ -1,0 +1,771 @@
+[
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes?limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 790,
+          "code": "ENG-790",
+          "name": "SEL1796046189435dc7431-UIClass-1796046200647",
+          "status": "ACTIVE",
+          "teacherId": 7075
+        },
+        {
+          "id": 789,
+          "code": "ENG-789",
+          "name": "SEL1796046189435dc7431-Foreign-6c0c0c",
+          "status": "ACTIVE",
+          "teacherId": 7077
+        },
+        {
+          "id": 788,
+          "code": "ENG-788",
+          "name": "SEL1796046189435dc7431-Main-85492b",
+          "status": "ACTIVE",
+          "teacherId": 7075
+        },
+        {
+          "id": 786,
+          "code": "ENG-786",
+          "name": "SEL17960460825151ef97b-Main-cff6cc",
+          "status": "COMPLETED",
+          "teacherId": 7067
+        },
+        {
+          "id": 783,
+          "code": "ENG-783",
+          "name": "SEL1796045962198bf8818-Main-2cbdc6",
+          "status": "COMPLETED",
+          "teacherId": 7043
+        },
+        {
+          "id": 780,
+          "code": "ENG-780",
+          "name": "SEL1796045787966747e4b-Main-01ef43",
+          "status": "COMPLETED",
+          "teacherId": 7020
+        },
+        {
+          "id": 778,
+          "code": "ENG-778",
+          "name": "SEL179604566338543ad6c-Main-a4dcc5",
+          "status": "COMPLETED",
+          "teacherId": 7000
+        },
+        {
+          "id": 776,
+          "code": "ENG-776",
+          "name": "SEL1796044470886bc70de-Main-8dd26b",
+          "status": "COMPLETED",
+          "teacherId": 6992
+        },
+        {
+          "id": 769,
+          "code": "ENG-769",
+          "name": "SEL179604363611870428e-Main-a710f9",
+          "status": "COMPLETED",
+          "teacherId": 6779
+        },
+        {
+          "id": 766,
+          "code": "ENG-766",
+          "name": "SEL1796043351679a5788c-Main-4718da",
+          "status": "COMPLETED",
+          "teacherId": 6660
+        },
+        {
+          "id": 765,
+          "code": "ENG-765",
+          "name": "SEL17960433142234dbd14-Lighthouse-3f6213",
+          "status": "COMPLETED",
+          "teacherId": 6656
+        },
+        {
+          "id": 764,
+          "code": "ENG-764",
+          "name": "SEL1796027025668b1c06c-Lighthouse-4713c8",
+          "status": "COMPLETED",
+          "teacherId": 6651
+        },
+        {
+          "id": 762,
+          "code": "ENG-762",
+          "name": "SEL1796026949934ddcc0a-Main-aec07d",
+          "status": "COMPLETED",
+          "teacherId": 6642
+        },
+        {
+          "id": 760,
+          "code": "ENG-760",
+          "name": "SEL1796026823710ef83b9-Main-83d27c",
+          "status": "COMPLETED",
+          "teacherId": 6634
+        },
+        {
+          "id": 759,
+          "code": "ENG-759",
+          "name": "SEL17960267464702d0613-Foreign-4c0ddd",
+          "status": "ACTIVE",
+          "teacherId": 6628
+        },
+        {
+          "id": 758,
+          "code": "ENG-758",
+          "name": "SEL17960267464702d0613-Main-71b990",
+          "status": "ACTIVE",
+          "teacherId": 6626
+        },
+        {
+          "id": 757,
+          "code": "ENG-757",
+          "name": "SEL1795961247071fff585-Foreign-36b083",
+          "status": "ACTIVE",
+          "teacherId": 6618
+        },
+        {
+          "id": 756,
+          "code": "ENG-756",
+          "name": "SEL1795961247071fff585-Main-daa4a8",
+          "status": "ACTIVE",
+          "teacherId": 6616
+        },
+        {
+          "id": 755,
+          "code": "ENG-755",
+          "name": "SEL17959612075714f0410-Foreign-bbb313",
+          "status": "ACTIVE",
+          "teacherId": 6610
+        },
+        {
+          "id": 754,
+          "code": "ENG-754",
+          "name": "SEL17959612075714f0410-Main-48b491",
+          "status": "ACTIVE",
+          "teacherId": 6608
+        },
+        {
+          "id": 753,
+          "code": "ENG-753",
+          "name": "SEL179596107317150e3c7-CustomClassTest-603c14",
+          "status": "ACTIVE",
+          "teacherId": 6600
+        },
+        {
+          "id": 752,
+          "code": "ENG-752",
+          "name": "SEL179596107317150e3c7-AutoClassB-b4c417",
+          "status": "ACTIVE",
+          "teacherId": 6600
+        },
+        {
+          "id": 751,
+          "code": "ENG-751",
+          "name": "SEL179596107317150e3c7-AutoClassA-1a4391",
+          "status": "ACTIVE",
+          "teacherId": 6600
+        },
+        {
+          "id": 750,
+          "code": "ENG-750",
+          "name": "SEL179596107317150e3c7-Foreign-8a38dc",
+          "status": "ACTIVE",
+          "teacherId": 6602
+        },
+        {
+          "id": 749,
+          "code": "ENG-749",
+          "name": "SEL179596107317150e3c7-Main-3e8743",
+          "status": "ACTIVE",
+          "teacherId": 6600
+        },
+        {
+          "id": 748,
+          "code": "ENG-748",
+          "name": "Lớp học của Tuấn 100",
+          "status": "ACTIVE",
+          "teacherId": 2
+        },
+        {
+          "id": 747,
+          "code": "ENG-747",
+          "name": "SEL1795960928768ddbd13-Foreign-24da88",
+          "status": "ACTIVE",
+          "teacherId": 6594
+        },
+        {
+          "id": 746,
+          "code": "ENG-746",
+          "name": "SEL1795960928768ddbd13-Main-a9fc20",
+          "status": "ACTIVE",
+          "teacherId": 6592
+        },
+        {
+          "id": 744,
+          "code": "ENG-744",
+          "name": "SEL1795883263132899151-Main-045674",
+          "status": "ACTIVE",
+          "teacherId": 6583
+        },
+        {
+          "id": 742,
+          "code": "ENG-742",
+          "name": "SEL1795883198046a6e25c-Main-78aa9b",
+          "status": "COMPLETED",
+          "teacherId": 6574
+        },
+        {
+          "id": 740,
+          "code": "ENG-740",
+          "name": "SEL1795883171798e14003-Main-2927c1",
+          "status": "COMPLETED",
+          "teacherId": 6566
+        },
+        {
+          "id": 735,
+          "code": "ENG-735",
+          "name": "SEL179588311375374ff4b-Main-55f6eb",
+          "status": "COMPLETED",
+          "teacherId": 6557
+        },
+        {
+          "id": 733,
+          "code": "ENG-733",
+          "name": "SEL1795882826281a63f0a-Main-2c6831",
+          "status": "COMPLETED",
+          "teacherId": 6549
+        },
+        {
+          "id": 731,
+          "code": "ENG-731",
+          "name": "SEL17958825438915769ea-Main-1e200f",
+          "status": "COMPLETED",
+          "teacherId": 6539
+        },
+        {
+          "id": 729,
+          "code": "ENG-729",
+          "name": "SEL1795882241972f67a74-Main-317cc0",
+          "status": "COMPLETED",
+          "teacherId": 6531
+        },
+        {
+          "id": 727,
+          "code": "ENG-727",
+          "name": "SEL1795882186154480c12-Main-a2da39",
+          "status": "COMPLETED",
+          "teacherId": 6523
+        },
+        {
+          "id": 725,
+          "code": "ENG-725",
+          "name": "SEL17958821431218f020e-Main-8ca368",
+          "status": "COMPLETED",
+          "teacherId": 6515
+        },
+        {
+          "id": 721,
+          "code": "ENG-721",
+          "name": "SEL17958820346075d278a-Main-a54830",
+          "status": "COMPLETED",
+          "teacherId": 6496
+        },
+        {
+          "id": 719,
+          "code": "ENG-719",
+          "name": "SEL1795881914292321be6-Main-2d85d2",
+          "status": "COMPLETED",
+          "teacherId": 6548
+        },
+        {
+          "id": 717,
+          "code": "ENG-717",
+          "name": "SEL1795881913654e67a92-Main-14da66",
+          "status": "COMPLETED",
+          "teacherId": 6479
+        },
+        {
+          "id": 715,
+          "code": "ENG-715",
+          "name": "SEL1795880878844201396-Main-1abda1",
+          "status": "COMPLETED",
+          "teacherId": 6469
+        },
+        {
+          "id": 713,
+          "code": "ENG-713",
+          "name": "SEL1795880868722cf1f7c-Main-f0f867",
+          "status": "COMPLETED",
+          "teacherId": 6547
+        },
+        {
+          "id": 711,
+          "code": "ENG-711",
+          "name": "SEL1795880621294396635-Main-c8980c",
+          "status": "COMPLETED",
+          "teacherId": 6454
+        },
+        {
+          "id": 709,
+          "code": "ENG-709",
+          "name": "SEL1795880482070f2fabf-Main-1b5e0a",
+          "status": "COMPLETED",
+          "teacherId": 6446
+        },
+        {
+          "id": 707,
+          "code": "ENG-707",
+          "name": "SEL1795793462091a68b4a-Main-88a40d",
+          "status": "COMPLETED",
+          "teacherId": 6436
+        },
+        {
+          "id": 705,
+          "code": "ENG-705",
+          "name": "SEL1795793416082718b97-Main-fcd6fa",
+          "status": "COMPLETED",
+          "teacherId": 6426
+        },
+        {
+          "id": 703,
+          "code": "ENG-703",
+          "name": "SEL1795793368341d74182-Main-cde3f6",
+          "status": "COMPLETED",
+          "teacherId": 6416
+        },
+        {
+          "id": 701,
+          "code": "ENG-701",
+          "name": "SEL1795793323281493aa9-Main-dc489a",
+          "status": "COMPLETED",
+          "teacherId": 6406
+        },
+        {
+          "id": 699,
+          "code": "ENG-699",
+          "name": "SEL17957932811188d0f1a-Main-ffd00e",
+          "status": "COMPLETED",
+          "teacherId": 6396
+        },
+        {
+          "id": 697,
+          "code": "ENG-697",
+          "name": "SEL1795793179091631b13-Main-eecaa5",
+          "status": "COMPLETED",
+          "teacherId": 6386
+        },
+        {
+          "id": 695,
+          "code": "ENG-695",
+          "name": "SEL1795793009907fc85cd-Main-1ca8d1",
+          "status": "COMPLETED",
+          "teacherId": 6375
+        },
+        {
+          "id": 693,
+          "code": "ENG-693",
+          "name": "SEL1795619004450add929-Main-36fa1c",
+          "status": "COMPLETED",
+          "teacherId": 6367
+        },
+        {
+          "id": 691,
+          "code": "ENG-691",
+          "name": "SEL17956189228764616a0-Main-0e3661",
+          "status": "COMPLETED",
+          "teacherId": 6359
+        },
+        {
+          "id": 688,
+          "code": "ENG-688",
+          "name": "SEL17956185954687f0cb1-Main-472978",
+          "status": "COMPLETED",
+          "teacherId": 6350
+        },
+        {
+          "id": 687,
+          "code": "ENG-687",
+          "name": "SEL1795617841064cbc3ee-UC031ExtClass-e98ec6",
+          "status": "COMPLETED",
+          "teacherId": 6339
+        },
+        {
+          "id": 686,
+          "code": "ENG-686",
+          "name": "SEL1795617841064cbc3ee-UC031ExtClass-8cab49",
+          "status": "COMPLETED",
+          "teacherId": 6339
+        },
+        {
+          "id": 685,
+          "code": "ENG-685",
+          "name": "SEL1795617841064cbc3ee-UC031ExtClass-8acf71",
+          "status": "COMPLETED",
+          "teacherId": 6339
+        },
+        {
+          "id": 683,
+          "code": "ENG-683",
+          "name": "SEL1795617841064cbc3ee-Main-934d36",
+          "status": "COMPLETED",
+          "teacherId": 6339
+        },
+        {
+          "id": 681,
+          "code": "ENG-681",
+          "name": "SEL1795617354281b2f529-Main-a8f663",
+          "status": "COMPLETED",
+          "teacherId": 6331
+        },
+        {
+          "id": 674,
+          "code": "ENG-674",
+          "name": "SEL179561695639183d4eb-RES_007-7d1cf6",
+          "status": "COMPLETED",
+          "teacherId": 6320
+        },
+        {
+          "id": 672,
+          "code": "ENG-672",
+          "name": "SEL179561695639183d4eb-Main-06a343",
+          "status": "COMPLETED",
+          "teacherId": 6320
+        },
+        {
+          "id": 670,
+          "code": "ENG-670",
+          "name": "SEL1795616717483bbd5a7-Main-7ade14",
+          "status": "COMPLETED",
+          "teacherId": 6312
+        },
+        {
+          "id": 668,
+          "code": "ENG-668",
+          "name": "SEL1795616409554273858-Main-b3d71d",
+          "status": "COMPLETED",
+          "teacherId": 6304
+        },
+        {
+          "id": 666,
+          "code": "ENG-666",
+          "name": "SEL17955378392946cd27c-Main-43669f",
+          "status": "COMPLETED",
+          "teacherId": 6296
+        },
+        {
+          "id": 662,
+          "code": "ENG-662",
+          "name": "SEL17955359857888d58e5-Main-c1cfed",
+          "status": "COMPLETED",
+          "teacherId": 6279
+        },
+        {
+          "id": 660,
+          "code": "ENG-660",
+          "name": "SEL1795535891138f5bbfd-Main-a4db68",
+          "status": "COMPLETED",
+          "teacherId": 6270
+        },
+        {
+          "id": 656,
+          "code": "ENG-656",
+          "name": "SEL1795535786826c297dd-Main-1c973e",
+          "status": "COMPLETED",
+          "teacherId": 6254
+        },
+        {
+          "id": 652,
+          "code": "ENG-652",
+          "name": "SEL17955357160083f12bd-Main-bb3666",
+          "status": "COMPLETED",
+          "teacherId": 6235
+        },
+        {
+          "id": 650,
+          "code": "ENG-650",
+          "name": "SEL179553571144566465b-Main-3d8412",
+          "status": "COMPLETED",
+          "teacherId": 6230
+        },
+        {
+          "id": 649,
+          "code": "ENG-649",
+          "name": "SEL1795535582836a0213a-Analytics-d9cc11",
+          "status": "COMPLETED",
+          "teacherId": 6220
+        },
+        {
+          "id": 647,
+          "code": "ENG-647",
+          "name": "SEL1795535582836a0213a-Main-f914e7",
+          "status": "COMPLETED",
+          "teacherId": 6220
+        },
+        {
+          "id": 645,
+          "code": "ENG-645",
+          "name": "SEL1795535575743836c9c-Main-2a869f",
+          "status": "COMPLETED",
+          "teacherId": 6213
+        },
+        {
+          "id": 643,
+          "code": "ENG-643",
+          "name": "SEL1795535481217548c93-Main-5ee4d2",
+          "status": "COMPLETED",
+          "teacherId": 6193
+        },
+        {
+          "id": 641,
+          "code": "ENG-641",
+          "name": "SEL179553548120922497d-Main-a7a15f",
+          "status": "COMPLETED",
+          "teacherId": 6194
+        },
+        {
+          "id": 639,
+          "code": "ENG-639",
+          "name": "SEL1795534508428cfb162-Main-7882a8",
+          "status": "COMPLETED",
+          "teacherId": 6185
+        },
+        {
+          "id": 637,
+          "code": "ENG-637",
+          "name": "SEL17955344450567cfe7f-Main-14e1a9",
+          "status": "COMPLETED",
+          "teacherId": 6177
+        },
+        {
+          "id": 635,
+          "code": "ENG-635",
+          "name": "SEL1795534413771ce31a8-Main-e588c6",
+          "status": "COMPLETED",
+          "teacherId": 6169
+        },
+        {
+          "id": 633,
+          "code": "ENG-633",
+          "name": "SEL17955343275498a4949-Main-19bf95",
+          "status": "COMPLETED",
+          "teacherId": 6160
+        },
+        {
+          "id": 631,
+          "code": "ENG-631",
+          "name": "SEL1795534201642914da8-Main-336f77",
+          "status": "COMPLETED",
+          "teacherId": 6152
+        },
+        {
+          "id": 629,
+          "code": "ENG-629",
+          "name": "SEL1795534156297616520-Main-88a0e2",
+          "status": "COMPLETED",
+          "teacherId": 6144
+        },
+        {
+          "id": 627,
+          "code": "ENG-627",
+          "name": "SEL17955340824623a5ab7-Main-e04a88",
+          "status": "COMPLETED",
+          "teacherId": 6135
+        },
+        {
+          "id": 625,
+          "code": "ENG-625",
+          "name": "SEL1795533871417b9009e-Main-4be09c",
+          "status": "COMPLETED",
+          "teacherId": 6124
+        },
+        {
+          "id": 623,
+          "code": "ENG-623",
+          "name": "SEL1795533705597cc5a47-Main-a4ae26",
+          "status": "COMPLETED",
+          "teacherId": 6115
+        },
+        {
+          "id": 621,
+          "code": "ENG-621",
+          "name": "SEL17955322775507f319d-Main-a35597",
+          "status": "COMPLETED",
+          "teacherId": 6107
+        },
+        {
+          "id": 619,
+          "code": "ENG-619",
+          "name": "SEL17955320002849e5e27-Main-dfa6df",
+          "status": "COMPLETED",
+          "teacherId": 6099
+        },
+        {
+          "id": 615,
+          "code": "ENG-615",
+          "name": "SEL17955311749651f5da5-Analytics-c0c1b3",
+          "status": "COMPLETED",
+          "teacherId": 6088
+        },
+        {
+          "id": 614,
+          "code": "ENG-614",
+          "name": "SEL17955311749651f5da5-Analytics-cbdcbd",
+          "status": "COMPLETED",
+          "teacherId": 6088
+        },
+        {
+          "id": 613,
+          "code": "ENG-613",
+          "name": "SEL17955311749651f5da5-Analytics-d987b7",
+          "status": "COMPLETED",
+          "teacherId": 6088
+        },
+        {
+          "id": 612,
+          "code": "ENG-612",
+          "name": "SEL17955311749651f5da5-Foreign-4b96e0",
+          "status": "COMPLETED",
+          "teacherId": 6090
+        },
+        {
+          "id": 611,
+          "code": "ENG-611",
+          "name": "SEL17955311749651f5da5-Main-6cef95",
+          "status": "COMPLETED",
+          "teacherId": 6088
+        },
+        {
+          "id": 610,
+          "code": "ENG-610",
+          "name": "SEL1795350401459e08c6a-Lighthouse-f6d87f",
+          "status": "COMPLETED",
+          "teacherId": 6059
+        },
+        {
+          "id": 604,
+          "code": "ENG-604",
+          "name": "SEL1795350099729c06519-Main-a5d463",
+          "status": "COMPLETED",
+          "teacherId": 5593
+        },
+        {
+          "id": 589,
+          "code": "ENG-589",
+          "name": "SEL1795349738101d97e33-Main-4f3e10",
+          "status": "COMPLETED",
+          "teacherId": 5272
+        },
+        {
+          "id": 587,
+          "code": "ENG-587",
+          "name": "SEL1795349455467c91cc3-Main-6c5349",
+          "status": "COMPLETED",
+          "teacherId": 5228
+        },
+        {
+          "id": 584,
+          "code": "ENG-584",
+          "name": "SEL1795349294191977819-Main-7abc34",
+          "status": "COMPLETED",
+          "teacherId": 5220
+        },
+        {
+          "id": 582,
+          "code": "ENG-582",
+          "name": "SEL1795348531150eef916-Main-52bc8c",
+          "status": "COMPLETED",
+          "teacherId": 5212
+        },
+        {
+          "id": 580,
+          "code": "ENG-580",
+          "name": "SEL17953483456885e0706-Main-2eceb8",
+          "status": "COMPLETED",
+          "teacherId": 5201
+        },
+        {
+          "id": 578,
+          "code": "ENG-578",
+          "name": "SEL17953479713761627ab-Main-ad4718",
+          "status": "COMPLETED",
+          "teacherId": 5193
+        },
+        {
+          "id": 574,
+          "code": "ENG-574",
+          "name": "SEL1795347622417c9fa6d-Main-2acafc",
+          "status": "COMPLETED",
+          "teacherId": 5155
+        },
+        {
+          "id": 572,
+          "code": "ENG-572",
+          "name": "SEL1795347426770620735-Main-34424e",
+          "status": "COMPLETED",
+          "teacherId": 5147
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 276
+      }
+    },
+    "durationMs": 370,
+    "at": "2026-11-30T13:43:25.900Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/790",
+    "status": 200,
+    "response": {
+      "id": 790,
+      "code": "ENG-790",
+      "name": "SEL1796046189435dc7431-UIClass-1796046200647",
+      "level": "Trung cấp (B1-B2)",
+      "description": "Sĩ số: 20 • T2 - T4 - T6 (18:00 - 20:00)",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-30",
+      "status": "ACTIVE",
+      "teacher": {
+        "id": 7075,
+        "fullName": "Selenium teacher dchdehjabf"
+      },
+      "memberCount": 0
+    },
+    "durationMs": 342,
+    "at": "2026-11-30T13:43:26.245Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/790/members",
+    "status": 200,
+    "response": {
+      "data": []
+    },
+    "durationMs": 332,
+    "at": "2026-11-30T13:43:29.694Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/790/members",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "memberId": 3473,
+          "studentId": 7081,
+          "fullName": "Selenium empty cedfddijad",
+          "studentCode": null
+        }
+      ]
+    },
+    "durationMs": 262,
+    "at": "2026-11-30T13:43:30.169Z"
+  }
+]

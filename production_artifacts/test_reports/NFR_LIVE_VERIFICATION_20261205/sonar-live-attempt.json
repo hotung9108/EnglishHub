@@ -1,0 +1,14 @@
+{
+  "attemptedAt": "2026-12-05T21:10:12+07:00",
+  "dockerExePath": "C:\\Program Files\\Docker\\Docker\\Docker Desktop.exe",
+  "dockerExeExists": true,
+  "freePhysicalMemoryKb": 1939808,
+  "totalVisibleMemoryKb": 16388972,
+  "qa22ContainersPresent": [
+    "qa22-sonarqube",
+    "qa22-postgres"
+  ],
+  "sonarUp": false,
+  "sonarCollectorStatus": "UNAVAILABLE",
+  "failureReason": "WSL2 dockerDesktopLinuxEngine pipe closed under low free RAM (~1.94 GB / 16 GB); http://localhost:19000/api/server/version refused connection (WinError 10061). Historical 2026-11-20 SonarQube report preserved in sonar-historical-20261120.json."
+}

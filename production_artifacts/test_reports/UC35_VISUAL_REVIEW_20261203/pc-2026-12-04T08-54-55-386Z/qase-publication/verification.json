@@ -1,0 +1,41 @@
+{
+  "at": "2026-12-05T06:29:29.711Z",
+  "run": 53,
+  "cases": 3,
+  "uniqueCases": 3,
+  "attachments": 3,
+  "results": [
+    {
+      "filename": "UC35-pc-UC008-CLS_008.zip",
+      "bytes": 1011170,
+      "sha256": "2ec681306d647dfcf72e33472b2403214564f471e80d48d80431967961f894c2",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-UC009-MEM_009_DUPLICATE_ADD_GUARD.zip",
+      "bytes": 1847241,
+      "sha256": "af77acd63a5a8362d863cca8b0f60db03d865bd0201c614b4e7b2958d91f3929",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-UC019-VIS_UC019_ALL_BLANK_BLOCKED.zip",
+      "bytes": 1404500,
+      "sha256": "2abca5a0694cebd4252d21ad0ae9bf3430af147bbc7bdfaa0295a0efa5e77f68",
+      "verified": true
+    }
+  ],
+  "runStats": {
+    "total": 3,
+    "statuses": {
+      "passed": 3
+    },
+    "untested": 0,
+    "passed": 3,
+    "failed": 0,
+    "blocked": 0,
+    "skipped": 0,
+    "retest": 0,
+    "in_progress": 0,
+    "invalid": 0
+  }
+}

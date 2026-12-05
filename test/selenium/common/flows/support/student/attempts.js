@@ -33,7 +33,16 @@ async function start(ctx,ui,item){
   if(previous.some(s=>s.status==='IN_PROGRESS')){const card=await assignmentCard(ctx,ui,item);await card.click();await ctx.driver.wait(async()=>new URL(await ctx.driver.getCurrentUrl()).pathname!=='/student/assignments',10000);}
   else await overview(ctx,ui,item);
   if(new URL(await ctx.driver.getCurrentUrl()).pathname.endsWith('/overview')){const cta=await ui.visible('.overview-cta-btn');assert.equal(await cta.isEnabled(),true);await cta.click();}
-  const selector=item.skill==='WRITING'?'.writing-textarea':item.skill==='SPEAKING'?'.speaking-btn-record':'.exam-short-answer-input';await ui.visible(selector);await ui.has(new RegExp(item.instructions));
+  if(item.skill==='READING')await ctx.driver.wait(async()=>
+    (await ctx.driver.findElements(By.css('.exam-mobile-tab-btn,.exam-short-answer-input'))).length>0,
+    ui.timeout,'Reading screen must render before deciding whether its mobile tabs apply');
+  const tabs=await ctx.driver.findElements(By.css('.exam-mobile-tab-btn'));
+  const mobileReading=item.skill==='READING'&&await Promise.all(tabs.map(e=>e.isDisplayed())).then(a=>a.some(Boolean));
+  if(mobileReading){
+    await ctx.step('Mobile Reading: mở tab Bài đọc và đối chiếu đề bài',async()=>{await ui.button(/^Bài đọc$/i);await ui.has(new RegExp(item.instructions));});
+    await ctx.step('Mobile Reading: bấm tab Câu hỏi trước khi nhập đáp án',async()=>{await ui.button(/^Câu hỏi\s*\(/i);await ui.visible('.exam-short-answer-input');});
+  }
+  const selector=item.skill==='WRITING'?'.writing-textarea':item.skill==='SPEAKING'?'.speaking-btn-record':'.exam-short-answer-input';await ui.visible(selector);if(!mobileReading)await ui.has(new RegExp(item.instructions));
   const list=await attempts(ctx,item);const running=list.filter(s=>s.status==='IN_PROGRESS');assert.equal(running.length,1);return running[0];
 }
 
@@ -41,9 +50,9 @@ async function answer(ctx,ui,item,value='apple'){
   const input=await ui.visible(item.skill==='WRITING'?'.writing-textarea':'.exam-short-answer-input');await input.sendKeys(value);
 }
 
-async function submit(ctx,ui,item,{confirm='if-present'}={}){
+async function submit(ctx,ui,item,{confirm='if-present',actionAlreadyClicked=false}={}){
   const active=(await attempts(ctx,item)).find(s=>s.status==='IN_PROGRESS');
-  await ui.button(item.skill==='WRITING'?/^Nộp bài(?:\s*\((?:Submit|Submit Writing)\))?$/i:item.skill==='SPEAKING'?/^Nộp bài(?: Nói)?(?:\s*\(Submit Speaking\))?$/i:/^Hoàn thành & Nộp.*$/i);
+  if(!actionAlreadyClicked)await ui.button(item.skill==='WRITING'?/^Nộp bài(?:\s*\((?:Submit|Submit Writing)\))?$/i:item.skill==='SPEAKING'?/^Nộp bài(?: Nói)?(?:\s*\(Submit Speaking\))?$/i:/^Hoàn thành & Nộp.*$/i);
   if(confirm===true){await ui.confirm(true);return;}
   if(confirm===false)return;
   const dialog=async()=>{

@@ -1,0 +1,13 @@
+﻿requirement,applicable,releaseVerdict,acceptanceCriterion,evidenceLimit
+USA-01,True,NOT_VERIFIED,Nhãn + required + valid/empty/invalid trên 4 form,Snapshot có; chưa thực thi lại toàn validation matrix sau sửa assertion
+USA-02,True,NOT_VERIFIED,"Loading, success/failure, disabled và chống gửi lặp",Chưa chạy lại dynamic Selenium trên release chọn
+USA-03,True,NOT_VERIFIED,"Menu đúng vai trò, đường đi và quay lại",Snapshot direct URL không thay click/back/alias
+USA-04,True,NOT_VERIFIED,Tên/icon/trạng thái nhất quán và có chữ,Checklist mới là mẫu; findings lịch sử chưa retest
+USA-05,True,NOT_VERIFIED,Không che khuất controls trên Chrome và Edge,Có snapshot mới; chưa lặp layout geometry tất cả trang
+USA-06,True,NOT_VERIFIED,Empty/filter/reset khôi phục danh sách,Snapshot empty có; assertion audit reset mới chưa chạy live
+MAI-01,True,NOT_VERIFIED,Trách nhiệm module và review thay đổi,Chưa review đầy đủ diff release được chốt
+MAI-02,True,NOT_VERIFIED,Flyway có phiên bản và migration trên DB sạch,Run mới bị chặn DB/Docker
+MAI-03,True,NOT_VERIFIED,Commit/PR/task/review truy vết release,Chưa xác minh quy trình trên SHA release chốt
+MAI-04,True,NOT_VERIFIED,Thành viên mới thiết lập hệ thống theo hướng dẫn,Chưa fresh-member setup lại
+MAI-05,True,NOT_VERIFIED,Hồi quy trọng yếu PASS + 16 chỉ số coverage >=80,16/16 coverage đạt; regression BE chưa PASS và AI có skip
+MAI-06,True,NOT_VERIFIED,CI test/lint/typecheck/build thành công đúng commit,Chưa kiểm CI/deployed SHA nghiệm thu

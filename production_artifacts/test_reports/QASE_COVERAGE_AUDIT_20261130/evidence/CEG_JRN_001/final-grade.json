@@ -1,0 +1,15 @@
+{
+  "id": 1730,
+  "submissionModuleId": 1730,
+  "method": "TEACHER_MANUAL",
+  "status": "COMPLETED",
+  "aiFeedback": null,
+  "aiTranscript": null,
+  "finalScore": 8.5,
+  "finalFeedback": "Clear speech and natural intonation.",
+  "maxScoreSnapshot": 10,
+  "reviewedBy": 6992,
+  "reviewedAt": "2026-11-30T13:15:00.893743Z",
+  "gradedAt": "2026-11-30T13:15:00.893743Z",
+  "aiInstructionSnapshot": null
+}

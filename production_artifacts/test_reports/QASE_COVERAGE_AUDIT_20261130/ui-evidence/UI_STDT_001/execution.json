@@ -1,0 +1,77 @@
+{
+  "id": "UI_STDT_001",
+  "title": "Student code control and UI creation persistence",
+  "requirement": "UC007",
+  "requirementDecisionIds": [
+    "SRS-UC007",
+    "DEC-STUDENT-CODE-AUTO"
+  ],
+  "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+  "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+  "steps": "Inspect student-code field → create student through UI → verify studentCode/userCode → login and reload.",
+  "expected": "Code follows approved read-only/generated policy; recorded API values distinguished from display IDs.",
+  "startedAt": "2026-11-30T13:47:13.061Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-30T13:47:13.062Z",
+      "status": "PASSED",
+      "durationMs": 475
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-30T13:47:13.539Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-30T13:47:13.540Z",
+      "status": "PASSED",
+      "durationMs": 2287
+    },
+    {
+      "phase": "Execution",
+      "description": "Create student and inspect persisted code",
+      "at": "2026-11-30T13:47:15.939Z",
+      "status": "FAILED",
+      "error": "AssertionError: The input did not match the regular expression /^STD\\d{6}$/. Input:\n\n'STU20261128'\n",
+      "stack": "AssertionError [ERR_ASSERTION]: The input did not match the regular expression /^STD\\d{6}$/. Input:\n\n'STU20261128'\n\n    at file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/ui-audit.js:91:536\n    at async Object.step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:76:25)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/ui-audit.js:91:128\n    at async Object.run (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/ui/ui.js:117:7)\n    at async executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:103:5)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/tools/run-ui-audit.mjs:33:16",
+      "durationMs": 6436
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-30T13:47:22.475Z",
+      "status": "PASSED",
+      "durationMs": 60
+    }
+  ],
+  "screenshots": [
+    "UI_STDT_001/001-step.png",
+    "UI_STDT_001/002-failure.png",
+    "UI_STDT_001/003-final.png"
+  ],
+  "evidence": [
+    "UI_STDT_001/person-form-before.json",
+    "UI_STDT_001/person-confirmation.json",
+    "UI_STDT_001/created-person-readback.json",
+    "UI_STDT_001/new-account-login-after-reload.json",
+    "UI_STDT_001/created-person-detail.json",
+    "UI_STDT_001/student-code-storage.json",
+    "UI_STDT_001/browser-network-and-loading.json",
+    "UI_STDT_001/api-responses.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "FAILED",
+  "reason": "AssertionError: The input did not match the regular expression /^STD\\d{6}$/. Input:\n\n'STU20261128'\n",
+  "failureType": "ASSERTION_MISMATCH",
+  "durationMs": 9474,
+  "finishedAt": "2026-11-30T13:47:22.535Z"
+}

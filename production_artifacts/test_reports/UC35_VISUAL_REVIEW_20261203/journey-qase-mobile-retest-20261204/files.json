@@ -1,0 +1,34 @@
+[
+  {
+    "caseId": 8030,
+    "device": "mobile",
+    "filename": "mobile-UI_E2E_READING-all-evidence.zip",
+    "file_path": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\journey-qase-mobile-retest-20261204\\mobile-UI_E2E_READING-all-evidence.zip",
+    "bytes": 5568546,
+    "sha256": "f75fd0673a33f7ef96c5c628d250d15b3f9c6979d8c39c8610a3bbbeb6445c0c"
+  },
+  {
+    "caseId": 8031,
+    "device": "mobile",
+    "filename": "mobile-UI_E2E_LISTENING-all-evidence.zip",
+    "file_path": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\journey-qase-mobile-retest-20261204\\mobile-UI_E2E_LISTENING-all-evidence.zip",
+    "bytes": 5242620,
+    "sha256": "10d4267d796b2ac5fcb7b2367dda9350802712cabaad51fc69a79153b460ea49"
+  },
+  {
+    "caseId": 8032,
+    "device": "mobile",
+    "filename": "mobile-UI_E2E_WRITING-all-evidence.zip",
+    "file_path": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\journey-qase-mobile-retest-20261204\\mobile-UI_E2E_WRITING-all-evidence.zip",
+    "bytes": 7033346,
+    "sha256": "1769349295f2d07ffb7ec212ed5cac9fa9e3a0bbf7b8e79ba685034643737978"
+  },
+  {
+    "caseId": 8033,
+    "device": "mobile",
+    "filename": "mobile-UI_E2E_SPEAKING-all-evidence.zip",
+    "file_path": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\journey-qase-mobile-retest-20261204\\mobile-UI_E2E_SPEAKING-all-evidence.zip",
+    "bytes": 5663537,
+    "sha256": "27a9cd824df9690997431d09d67a87c1cbfc6808afdfef13e8a4cb3e1da730bf"
+  }
+]

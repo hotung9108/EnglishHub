@@ -1,0 +1,56 @@
+{
+  "first": {
+    "id": 1671,
+    "assignmentId": 2267,
+    "studentId": 7116,
+    "attemptNumber": 1,
+    "status": "SUBMITTED",
+    "submittedAt": "2026-11-30T13:49:28.495012Z",
+    "createdAt": "2026-11-30T13:49:23.550662Z",
+    "modules": [
+      {
+        "id": 1751,
+        "moduleId": 2345,
+        "skill": "LISTENING",
+        "taskType": "QUIZ",
+        "status": "GRADED",
+        "grading": {
+          "id": 1751,
+          "method": "AUTO",
+          "status": "COMPLETED",
+          "finalScore": 0,
+          "maxScoreSnapshot": 10,
+          "aiFeedback": null,
+          "finalFeedback": null
+        }
+      }
+    ]
+  },
+  "second": {
+    "id": 1672,
+    "assignmentId": 2267,
+    "studentId": 7116,
+    "attemptNumber": 2,
+    "status": "SUBMITTED",
+    "submittedAt": "2026-11-30T13:49:59.11544Z",
+    "createdAt": "2026-11-30T13:49:54.211808Z",
+    "modules": [
+      {
+        "id": 1752,
+        "moduleId": 2345,
+        "skill": "LISTENING",
+        "taskType": "QUIZ",
+        "status": "GRADED",
+        "grading": {
+          "id": 1752,
+          "method": "AUTO",
+          "status": "COMPLETED",
+          "finalScore": 10,
+          "maxScoreSnapshot": 10,
+          "aiFeedback": null,
+          "finalFeedback": null
+        }
+      }
+    ]
+  }
+}

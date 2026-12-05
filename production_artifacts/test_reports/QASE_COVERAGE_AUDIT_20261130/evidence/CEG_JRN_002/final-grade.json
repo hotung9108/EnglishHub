@@ -1,0 +1,15 @@
+{
+  "id": 1725,
+  "submissionModuleId": 1725,
+  "method": "TEACHER_MANUAL",
+  "status": "COMPLETED",
+  "aiFeedback": null,
+  "aiTranscript": null,
+  "finalScore": 9,
+  "finalFeedback": "Document reviewed and verified.",
+  "maxScoreSnapshot": 10,
+  "reviewedBy": 6779,
+  "reviewedAt": "2026-11-30T13:01:08.281468Z",
+  "gradedAt": "2026-11-30T13:01:08.281468Z",
+  "aiInstructionSnapshot": null
+}

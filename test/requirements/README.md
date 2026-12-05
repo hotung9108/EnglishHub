@@ -738,3 +738,17 @@ Bàn giao cập nhật theo PM ngày 21/11/2026: [báo cáo và hướng dẫn](
 ## Lượt đầy đủ đã hoàn tất
 
 [361/361mã theo SRS cuối](../../production_artifacts/test_reports/FINAL_SRS_STAGING_2026-11-21/index.html):301PASS,53FAILED,3BLOCKED,4SKIPPED. SCR_002 kiểm lại sau sửa locator; chỉ một file procedure đổi so lượt đầy đủ.41/41kiểm tra nội bộ đạt. Cleanup1203DELETEDquaAPI/4ARCHIVED,0lỗi. [Lý do BLOCKED/SKIPPED hiện hành](BLOCKED-STATUS.md).
+
+## Quyết định bổ sung ngày 04/12/2026 (Q8, Q9, Q7)
+
+### DEC-EMPTY-DRAFT-UI-ONLY — Q8: Chỉ UI chặn xuất bản bài nháp rỗng
+
+UI phải chặn công bố bài nháp chưa có module và giữ trạng thái `DRAFT` sau reload; API riêng cho phép `PUBLISHED` được ghi rõ là giới hạn đã chấp nhận. Nguồn: [issue:481#issuecomment-7399880481](https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7399880481).
+
+### DEC-PARENT-SUBMISSION-STATUS-OBSERVATIONAL — Q9: Trạng thái submission cha chỉ quan sát
+
+Không bắt buộc ép `submission.status` của bản ghi cha sang `GRADED` sau khi giáo viên hoàn tất chấm điểm. Ca kiểm thử đạt khi `module.grading.status === 'COMPLETED'`, đúng định danh, điểm và nhận xét hiển thị chính xác sau reload; giá trị `submission.status` (`SUBMITTED` hoặc `GRADED`) được lưu làm bằng chứng quan sát (`parent-status-observation-480`). Giữ nguyên lịch sử FAIL/BLOCKED cũ. Nguồn: [issue:480#issuecomment-7405796391](https://github.com/hotung9108/EnglishHub/issues/480#issuecomment-7405796391).
+
+### DEC-LISTENING-ALL-BLANK-NO-SUBMIT — Q7: Bỏ trống toàn bộ Listening chỉ cảnh báo, không cho nộp
+
+Khi học viên chưa trả lời bất kỳ câu nào (`0/N`) ở phần Nghe (`UC019`), hệ thống chỉ hiển thị hộp thoại cảnh báo và **không cho phép nộp bài** (`IN_PROGRESS`, `submittedAt = null`). Nguồn: [issue:481#issuecomment-7405796929](https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7405796929).

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 
-import { By } from 'selenium-webdriver';
+import { By, Key } from 'selenium-webdriver';
 
 import { scenario, UI } from "../../../ui/ui.js";
 
@@ -68,7 +68,22 @@ async function openDeleteDialog(ctx,ui,item){
 }
 
 async function publishDraft(ctx,ui,item){
-  await openAssignment(ctx,ui,item);await ui.button(/^(Chỉnh sửa bài tập|Edit Assignment)$/i);await ui.visible('.assignment-edit-title-input');await ui.button(/^(Xuất bản bài tập|Publish)$/i);
+  await openAssignment(ctx,ui,item);await ui.button(/^(Chỉnh sửa bài tập|Edit Assignment)$/i);await ui.visible('.assignment-edit-title-input');
+  // getText()/isDisplayed() can omit a control clipped by the mobile sticky bar.
+  // Read its DOM label to locate it, then require ordinary scroll + hit testing
+  // and a native WebDriver click. Never force-click a hidden product control.
+  let publish;
+  await ctx.driver.wait(async()=>{
+    const matches=[];
+    for(const b of await ctx.driver.findElements(By.css('main button')))
+      if(/^(Xuất bản bài tập|Publish)$/i.test((await b.getAttribute('textContent')).trim()))matches.push(b);
+    assert.ok(matches.length<=1,'Publish action must be unique');publish=matches[0];return !!publish;
+  },ui.timeout,'Publish action must exist in the draft editor');
+  const geometry=()=>ctx.driver.executeScript(`const e=arguments[0],r=e.getBoundingClientRect();return {viewport:{width:innerWidth,height:innerHeight},rect:{left:r.left,right:r.right,top:r.top,bottom:r.bottom,width:r.width,height:r.height},fullyWithinViewport:r.left>=0&&r.top>=0&&r.right<=innerWidth&&r.bottom<=innerHeight,scrollX,scrollY};`,publish);
+  await ctx.evidence('publish-control-geometry-before-scroll',await geometry());
+  if(ctx.captureState)await ctx.captureState('publish-control-before-scroll');
+  await ui.click(publish);
+  await ctx.evidence('publish-control-after-native-click',await geometry().catch(e=>({state:'CONTROL_REPLACED_AFTER_ACTION',reason:e.name})));
 }
 
 const teacher=(run,prepare)=>scenario('teacher',run,prepare);
@@ -79,6 +94,7 @@ const creation=(skill,publish=false,options={})=>Object.assign(teacher(async(ctx
   const resource=await reserve(ctx);
   await ctx.step(`Mở form, nhập dữ liệu ${skill}`,async()=>{
     await form(ctx,ui,resource,skill);
+    if(options.maxSubmissions!==undefined)await ui.fill('input.tae-stepper-input',options.maxSubmissions);
     if(skill==='READING'){
       const paragraphs=await ctx.driver.findElements(By.css('textarea[placeholder^="Dán hoặc gõ nội dung bài đọc"],textarea[placeholder^="Paste or type reading"],textarea[placeholder^="Nhập nội dung văn bản"],textarea[placeholder^="Enter text for Paragraph"],textarea[placeholder^="Nhập nội dung bài đọc"],textarea[placeholder^="Enter reading"]'));
       if(!paragraphs.length)await ui.button(/^(Thêm đoạn văn mới|Add Paragraph)$/i);
@@ -134,7 +150,20 @@ const requiredTitle=()=>withCoverage({objective:'required-title'},teacher(async(
 const attemptLimit=value=>withCoverage({objective:'attempt-limit',value},teacher(async(ctx,ui)=>{
   const resource=await reserve(ctx);
   await ctx.step(`Nhập số lần làm tối đa ${value}, bấm Lưu và kiểm lỗi số nguyên ≥1`,async()=>{
-    await form(ctx,ui,resource);const field=await ui.fill('input[type=number][placeholder="1"]',value);const actual=await field.getAttribute('value');await ctx.evidence('attempt-input',{requested:value,actual});
+    await form(ctx,ui,resource);
+    const field=await ui.visible('input[type=number][placeholder="1"]');
+    const beforeScroll=await ctx.driver.executeScript('return {x:scrollX,y:scrollY}');
+    // Reposition the page as a reviewer scrolling back to the left would. A
+    // previous wide field can leave a narrow control behind the fixed sidebar.
+    if(beforeScroll.x>0)await ctx.driver.executeScript('window.scrollTo({left:0,top:scrollY})');
+    try{await ui.click(field);}finally{
+      const clickGeometry=await ctx.driver.executeScript('const r=arguments[0].getBoundingClientRect();const x=(Math.max(0,r.left)+Math.min(innerWidth,r.right))/2,y=(Math.max(0,r.top)+Math.min(innerHeight,r.bottom))/2;const hit=document.elementFromPoint(x,y);return {scrollX,scrollY,viewport:{width:innerWidth,height:innerHeight},rect:{left:r.left,right:r.right,top:r.top,bottom:r.bottom},hit:hit?{tag:hit.tagName,className:hit.className}:null}',field);
+      await ctx.evidence('attempt-control-click-geometry',clickGeometry);
+    }
+    await field.sendKeys(Key.chord(Key.CONTROL,'a'),String(value),Key.TAB);
+    const actual=await field.getAttribute('value');
+    const geometry=await ctx.driver.executeScript('const r=arguments[0].getBoundingClientRect();return {scrollX,scrollY,left:r.left,right:r.right,top:r.top,bottom:r.bottom}',field);
+    await ctx.evidence('attempt-input',{requested:value,actual,entry:'NATIVE_WEBDRIVER_KEYS',beforeScroll,geometry});
     if(actual!==String(value)){
       assert.equal(Number(actual),1,'UI may clamp invalid attempts to the documented minimum 1');
       const response=await ctx.pool.request('teacher','POST',`/classes/${ctx.pool.class.id}/assignments`,{title:resource.title,description:'Invalid attempt limit',maxSubmissions:value,openAt:new Date(Date.now()-86400000).toISOString(),closeAt:new Date(Date.now()+86400000).toISOString()},{allowError:true});

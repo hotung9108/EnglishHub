@@ -1,0 +1,37 @@
+{
+  "plan": "resume-20261204-plan-v5-wave1-pc.json",
+  "startedAt": "2026-12-04T08:23:17.152834+00:00",
+  "status": "DEFERRED_NEEDS_REVIEW",
+  "tasks": [
+    {
+      "task": {
+        "id": "pc-verified-fixes-and-q7q9",
+        "device": "pc",
+        "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-pc-fixes-selection.json"
+      },
+      "startedAt": "2026-12-04T08:23:17.665741+00:00",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-pc-verified-fixes-and-q7q9-20261204-082317.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-pc-verified-fixes-and-q7q9-20261204-082317.stderr.log",
+      "status": "EXECUTION_RECORDED",
+      "pid": 44916,
+      "lastProcessPollAt": "2026-12-04T08:23:17.735619+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "pc-2026-12-04T08-23-18-169Z",
+      "counts": {
+        "PASSED": 0,
+        "FAILED": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "results": 0,
+      "total": 17,
+      "cleanupErrors": []
+    }
+  ],
+  "availableMemory": {
+    "physicalMiB": 3315,
+    "commitMiB": 6558
+  },
+  "endedAt": "2026-12-04T08:23:33.838592+00:00"
+}

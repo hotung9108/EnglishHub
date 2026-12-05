@@ -7,6 +7,9 @@
     "node": ">=22.0.0"
   },
   "scripts": {
+    "ui:audit": "node tools/run-ui-audit.mjs",
+    "ui:audit:list": "node tools/run-ui-audit.mjs --list",
+    "ui:audit:report": "python tools/finalize-ui-audit.py",
     "review:list": "node tools/run-uc-review.js --list",
     "review:run": "node tools/run-uc-review.js",
     "review:watch": "node tools/watch-uc-review.js",

@@ -1,0 +1,73 @@
+{
+  "id": "ST_SUB_001",
+  "addedInCampaign": "DEEP_TESTING_6_TECHNIQUES_2026-11-30",
+  "group": "Vòng đời bài làm",
+  "requirement": "UC021",
+  "title": "Máy trạng thái ST: Kiểm thử chuyển trạng thái chuẩn NOT_STARTED -> IN_PROGRESS -> SUBMITTED -> GRADED",
+  "precondition": "Bài tập đang OPEN trong lớp",
+  "steps": "1. Bắt đầu bài làm (NOT_STARTED -> IN_PROGRESS).\n2. Trả lời câu hỏi và submit module.\n3. Nộp toàn bộ bài thi (IN_PROGRESS -> SUBMITTED).\n4. Giáo viên chấm điểm (SUBMITTED -> GRADED).",
+  "testData": "Reading submission",
+  "expected": "Toàn bộ chuỗi chuyển trạng thái diễn ra hợp lệ và không thể đảo ngược sai quy tắc.",
+  "priority": "Cao",
+  "qaseSyncStatus": "SYNCHRONIZED",
+  "qaseCaseId": 8003,
+  "startedAt": "2026-11-30T12:56:57.136Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-30T12:56:57.137Z",
+      "status": "PASSED",
+      "durationMs": 511
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-30T12:56:57.648Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated teacher fixture",
+      "at": "2026-11-30T12:56:57.649Z",
+      "status": "PASSED",
+      "durationMs": 2437
+    },
+    {
+      "phase": "Execution",
+      "description": "Observe no attempt, IN_PROGRESS, SUBMITTED, GRADED and a forbidden module edit",
+      "at": "2026-11-30T12:57:00.160Z",
+      "status": "FAILED",
+      "error": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+      "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n\n    at exactStudentResult (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/deep-evidence.js:10:10)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/05-attempts-submissions/uc021/deep.cases.js:25:4\n    at async Object.step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:76:25)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/05-attempts-submissions/uc021/deep.cases.js:8:3\n    at async Object.run (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/ui/ui.js:117:7)\n    at async executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:103:5)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/cli.js:70:22",
+      "durationMs": 22174
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-30T12:57:22.486Z",
+      "status": "PASSED",
+      "durationMs": 83
+    }
+  ],
+  "screenshots": [
+    "ST_SUB_001/001-step.png",
+    "ST_SUB_001/002-failure.png",
+    "ST_SUB_001/003-final.png"
+  ],
+  "evidence": [
+    "ST_SUB_001/final-grade.json",
+    "ST_SUB_001/browser-network-and-loading.json",
+    "ST_SUB_001/api-responses.json"
+  ],
+  "actualData": {
+    "role": "teacher",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "FAILED",
+  "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+  "failureType": "ASSERTION_MISMATCH",
+  "durationMs": 25434,
+  "finishedAt": "2026-11-30T12:57:22.570Z"
+}

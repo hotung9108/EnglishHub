@@ -1,0 +1,163 @@
+{
+  "total": 2,
+  "entities": [
+    {
+      "id": 5207,
+      "test_case_id": 5207,
+      "position": 9,
+      "title": "[STDT_007_CODE_EDIT] Không cho phép chỉnh sửa tay Mã học viên trên biểu mẫu cập nhật",
+      "description": "UC007; SRS-UC007, DEC-STUDENT-CODE-AUTO. Kiểm khả năng chỉnh sửa mã trong hồ sơ học viên; chấp nhận input readonly/disabled hoặc văn bản chỉ đọc. Định dạng STD+6 và sinh mã được kiểm ở case riêng. Code: test/selenium/cases/02-users-permissions/uc007/pm-decisions.cases.js — STDT_007_CODE_EDIT. Procedure đã bổ sung, chưa có kết quả chạy mới trên ba viewport; giữ nguyên lịch sử.",
+      "preconditions": "Admin ACTIVE; học viên fixture riêng có email, ID và mã đọc từ dữ liệu lưu. Ghi build, trình duyệt, viewport. Không sử dụng tài khoản thật.",
+      "postconditions": null,
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 281,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "bc92180f0e2a228903800c8fcdd4276efdc66739",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Đăng nhập Admin; mở /admin/students, tìm đúng email và mở hồ sơ học viên.",
+          "expected_result": "Hồ sơ đúng ID/email của fixture; không mở drawer tài khoản chung thay cho hồ sơ học viên.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "19a5008a8ac1e7602dfebb99cc9c84c56f78b48a",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Bấm Sửa trong hồ sơ; ghi giá trị mã và cách UI hiển thị.",
+          "expected_result": "Drawer hồ sơ hiển thị đúng mã. Nếu là input phải readonly hoặc disabled; nếu văn bản phải không có control chỉnh sửa hoặc contenteditable.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "8230fd80054d197d99f31b2729ec359f5137abec",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Kiểm khả năng chỉnh sửa qua thao tác UI phù hợp; chụp drawer và ghi loại phần tử.",
+          "expected_result": "Người dùng không thể sửa mã qua giao diện. Không yêu cầu loại HTML cụ thể; không kết luận mã đúng định dạng chỉ từ tính chỉ đọc.",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC007",
+          "internal_id": 476
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-22T04:56:23+00:00",
+      "updated_at": "2026-12-04T04:07:11+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 5619,
+      "test_case_id": 5619,
+      "position": 11,
+      "title": "[MEM_009_DUPLICATE_ADD_GUARD] Ngăn thêm trùng học viên đã thuộc danh sách thành viên lớp",
+      "description": "UC009. Kiểm UI ngăn chọn lại thành viên đã thuộc lớp, sau đó dùng API bổ sung và đọc roster để kiểm toàn vẹn. Code: test/selenium/cases/03-classes-members/uc009/expanded10.cases.js — MEM_009_DUPLICATE_ADD_GUARD. Procedure mới chờ candidates và đếm studentId thay cho memberId; chưa có kết quả chạy lại, giữ lịch sử.",
+      "preconditions": "Admin ACTIVE; lớp fixture riêng đã có một học viên thử nghiệm; biết classId, studentId, email và baseline roster. Ghi build, browser và viewport.",
+      "postconditions": null,
+      "severity": 3,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 283,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "29a72ca7292a12e7f7fcd54011623d9ee226a985",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Mở lớp qua UI, mở hộp thêm học viên và tìm email học viên đã ghi danh; chờ request candidates với đúng query hoàn tất.",
+          "expected_result": "Danh sách ứng viên cập nhật theo email; không kết luận khi request còn chạy.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "6a2aea521d21b3a89f943bd1e71bad17517f792e",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Kiểm danh sách ứng viên và nút thêm trong chính hộp chọn; chụp ảnh trạng thái.",
+          "expected_result": "Học viên đã thuộc lớp không thể chọn để thêm lần hai; không có ứng viên khớp, nút thêm khi chọn 0 học viên bị khóa.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "970b48f36cc6866ab77c01aca87c3c6b01ff9fb8",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Thực hiện probe API bổ sung để thêm lại cùng studentId vào lớp.",
+          "expected_result": "Server từ chối HTTP 400 hoặc 409; ghi actual response đã che dữ liệu nhạy cảm. Đây là kiểm API bổ sung, không thay bước UI.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "986ad7fa14780c509c9d94f19f3416508f735a27",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 4,
+          "action": "GET lại roster, lọc theo studentId mục tiêu và đối chiếu baseline.",
+          "expected_result": "Có đúng một bản ghi với studentId mục tiêu, không sinh bản ghi trùng. Không dùng ID bản ghi thành viên thay studentId.",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC009",
+          "internal_id": 490
+        },
+        {
+          "title": "Selenium",
+          "internal_id": 166
+        },
+        {
+          "title": "Expanded10",
+          "internal_id": 1239
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-29T15:20:40+00:00",
+      "updated_at": "2026-12-04T04:07:11+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    }
+  ]
+}

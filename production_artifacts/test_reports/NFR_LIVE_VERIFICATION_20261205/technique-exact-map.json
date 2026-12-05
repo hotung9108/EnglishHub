@@ -1,0 +1,1172 @@
+{
+  "EP_CLS_001": {
+    "mobile": {
+      "status": "FAILED",
+      "qaseId": 8005,
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 7,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC008"
+    },
+    "pc": {
+      "status": "BLOCKED",
+      "qaseId": 8005,
+      "run": "pc-2026-12-03T13-09-10-421Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC008"
+    },
+    "tablet": {
+      "status": "FAILED",
+      "qaseId": 8005,
+      "run": "tablet-2026-12-05T03-19-38-283Z",
+      "images": 7,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC008"
+    }
+  },
+  "EP_CLS_002": {
+    "mobile": {
+      "status": "FAILED",
+      "qaseId": 8006,
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 7,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC008"
+    },
+    "pc": {
+      "status": "FAILED",
+      "qaseId": 8006,
+      "run": "pc-2026-12-03T16-26-47-260Z",
+      "images": 4,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC008"
+    },
+    "tablet": {
+      "status": "FAILED",
+      "qaseId": 8006,
+      "run": "tablet-2026-12-05T03-19-38-283Z",
+      "images": 7,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC008"
+    }
+  },
+  "BVA_CLS_001": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 8007,
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 7,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC008"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 8007,
+      "run": "pc-2026-12-05T03-14-18-235Z",
+      "images": 7,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC008"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 8007,
+      "run": "tablet-2026-12-05T03-19-38-283Z",
+      "images": 7,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC008"
+    }
+  },
+  "MEM_001": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 4896,
+      "run": "mobile-2026-12-03T13-09-52-445Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC009"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 4896,
+      "run": "pc-2026-12-03T09-52-10-108Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC009"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 4896,
+      "run": "tablet-2026-12-03T13-09-42-258Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC009"
+    }
+  },
+  "MEM_002": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 4897,
+      "run": "mobile-2026-12-03T13-09-52-445Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC009"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 4897,
+      "run": "pc-2026-12-03T09-52-10-108Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC009"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 4897,
+      "run": "tablet-2026-12-03T13-09-42-258Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC009"
+    }
+  },
+  "MEM_004_BELOW": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 5024,
+      "run": "mobile-2026-12-03T13-09-52-445Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC009"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 5024,
+      "run": "pc-2026-12-03T09-52-10-108Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC009"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 5024,
+      "run": "tablet-2026-12-03T13-09-42-258Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC009"
+    }
+  },
+  "MEM_004_AT": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 5025,
+      "run": "mobile-2026-12-03T13-09-52-445Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC009"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 5025,
+      "run": "pc-2026-12-03T13-09-10-421Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC009"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 5025,
+      "run": "tablet-2026-12-03T13-09-42-258Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC009"
+    }
+  },
+  "MEM_004_ABOVE": {
+    "mobile": {
+      "status": "FAILED",
+      "qaseId": 5026,
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 7,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC009"
+    },
+    "pc": {
+      "status": "FAILED",
+      "qaseId": 5026,
+      "run": "pc-2026-12-05T03-14-18-235Z",
+      "images": 7,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC009"
+    },
+    "tablet": {
+      "status": "FAILED",
+      "qaseId": 5026,
+      "run": "tablet-2026-12-05T03-54-39-029Z",
+      "images": 7,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC009"
+    }
+  },
+  "MEM_009_DUPLICATE_ADD_GUARD": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 5619,
+      "run": "mobile-2026-12-05T02-16-03-104Z",
+      "images": 12,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC009"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 5619,
+      "run": "pc-2026-12-04T08-54-55-386Z",
+      "images": 12,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC009"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 5619,
+      "run": "tablet-2026-12-04T08-59-28-949Z",
+      "images": 12,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC009"
+    }
+  },
+  "DT_CLS_001": {
+    "mobile": {
+      "status": "FAILED",
+      "qaseId": 8008,
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 7,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC009"
+    },
+    "pc": {
+      "status": "FAILED",
+      "qaseId": 8008,
+      "run": "pc-2026-12-03T16-26-47-260Z",
+      "images": 4,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC009"
+    },
+    "tablet": {
+      "status": "FAILED",
+      "qaseId": 8008,
+      "run": "tablet-2026-12-04T03-26-02-529Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC009"
+    }
+  },
+  "BVA_GRD_001": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 8009,
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 13,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC024"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 8009,
+      "run": "pc-2026-12-04T08-39-27-744Z",
+      "images": 13,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC024"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 8009,
+      "run": "tablet-2026-12-05T03-19-38-283Z",
+      "images": 13,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC024"
+    }
+  },
+  "BVA_GRD_002": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 8010,
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 7,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC024"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 8010,
+      "run": "pc-2026-12-03T13-09-10-421Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC024"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 8010,
+      "run": "tablet-2026-12-05T03-19-38-283Z",
+      "images": 7,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC024"
+    }
+  },
+  "DT_GRD_001": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 8011,
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 13,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC030"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 8011,
+      "run": "pc-2026-12-04T08-39-27-744Z",
+      "images": 13,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC030"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 8011,
+      "run": "tablet-2026-12-05T03-19-38-283Z",
+      "images": 13,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC030"
+    }
+  },
+  "SCR_005_OUT_OF_RANGE": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 5065,
+      "run": "mobile-2026-12-03T13-09-52-445Z",
+      "images": 10,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC030"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 5065,
+      "run": "pc-2026-12-03T09-52-10-108Z",
+      "images": 10,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC030"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 5065,
+      "run": "tablet-2026-12-03T13-09-42-258Z",
+      "images": 10,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC030"
+    }
+  },
+  "GRD_016": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 4964,
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 7,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC024"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 4964,
+      "run": "pc-2026-12-03T13-09-10-421Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC024"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 4964,
+      "run": "tablet-2026-12-04T03-26-02-529Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC024"
+    }
+  },
+  "BVA_UPL_001": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 8012,
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 7,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC021"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 8012,
+      "run": "pc-2026-12-03T13-09-10-421Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC021"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 8012,
+      "run": "tablet-2026-12-05T03-19-38-283Z",
+      "images": 7,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC021"
+    }
+  },
+  "ASG_008_BELOW": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 5033,
+      "run": "mobile-2026-12-03T13-09-52-445Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC012"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 5033,
+      "run": "pc-2026-12-03T13-13-50-227Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC012"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 5033,
+      "run": "tablet-2026-12-03T13-09-42-258Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC012"
+    }
+  },
+  "ASG_008_AT": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 5034,
+      "run": "mobile-2026-12-03T13-09-52-445Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC012"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 5034,
+      "run": "pc-2026-12-03T13-09-10-421Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC012"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 5034,
+      "run": "tablet-2026-12-03T13-09-42-258Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC012"
+    }
+  },
+  "ASG_008_ABOVE": {
+    "mobile": {
+      "status": "FAILED",
+      "qaseId": 5035,
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 7,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC012"
+    },
+    "pc": {
+      "status": "FAILED",
+      "qaseId": 5035,
+      "run": "pc-2026-12-03T16-26-47-260Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC012"
+    },
+    "tablet": {
+      "status": "FAILED",
+      "qaseId": 5035,
+      "run": "tablet-2026-12-05T03-54-39-029Z",
+      "images": 7,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC012"
+    }
+  },
+  "ASG_010": {
+    "mobile": {
+      "status": "FAILED",
+      "qaseId": 4913,
+      "run": "mobile-2026-12-05T02-16-03-104Z",
+      "images": 7,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC012"
+    },
+    "pc": {
+      "status": "FAILED",
+      "qaseId": 4913,
+      "run": "pc-2026-12-04T08-39-27-744Z",
+      "images": 7,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC012"
+    },
+    "tablet": {
+      "status": "FAILED",
+      "qaseId": 4913,
+      "run": "tablet-2026-12-04T08-59-28-949Z",
+      "images": 7,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC012"
+    }
+  },
+  "PROF_004_BELOW": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 5000,
+      "run": "mobile-2026-12-05T05-41-43-163Z",
+      "images": 10,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC003"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 5000,
+      "run": "pc-2026-12-03T13-13-50-227Z",
+      "images": 10,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC003"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 5000,
+      "run": "tablet-2026-12-05T03-54-39-029Z",
+      "images": 10,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC003"
+    }
+  },
+  "PROF_004_AT": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 5001,
+      "run": "mobile-2026-12-03T15-20-06-158Z",
+      "images": 10,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC003"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 5001,
+      "run": "pc-2026-12-03T16-26-47-260Z",
+      "images": 10,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC003"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 5001,
+      "run": "tablet-2026-12-03T15-20-06-161Z",
+      "images": 10,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC003"
+    }
+  },
+  "PROF_004_ABOVE": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 5002,
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 10,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC003"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 5002,
+      "run": "pc-2026-12-03T13-09-10-421Z",
+      "images": 10,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC003"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 5002,
+      "run": "tablet-2026-12-04T03-26-02-529Z",
+      "images": 10,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC003"
+    }
+  },
+  "DO_004_MIN_BELOW": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 5044,
+      "run": "mobile-2026-12-03T14-16-13-734Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC016"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 5044,
+      "run": "pc-2026-12-03T14-12-04-750Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC016"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 5044,
+      "run": "tablet-2026-12-03T14-14-00-831Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC016"
+    }
+  },
+  "DO_004_MIN_AT": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 5045,
+      "run": "mobile-2026-12-03T13-09-52-445Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC016"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 5045,
+      "run": "pc-2026-12-03T09-52-10-108Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC016"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 5045,
+      "run": "tablet-2026-12-03T13-09-42-258Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC016"
+    }
+  },
+  "DO_012_FIRST": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 5048,
+      "run": "mobile-2026-12-03T13-09-52-445Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC019"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 5048,
+      "run": "pc-2026-12-03T09-52-10-108Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC019"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 5048,
+      "run": "tablet-2026-12-03T13-09-42-258Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC019"
+    }
+  },
+  "DO_012_LAST": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 5049,
+      "run": "mobile-2026-12-03T13-09-52-445Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC019"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 5049,
+      "run": "pc-2026-12-03T09-52-10-108Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC019"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 5049,
+      "run": "tablet-2026-12-03T13-09-42-258Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC019"
+    }
+  },
+  "DO_012_EXCEEDED": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 5050,
+      "run": "mobile-2026-12-03T13-09-52-445Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC019"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 5050,
+      "run": "pc-2026-12-03T09-52-10-108Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC019"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 5050,
+      "run": "tablet-2026-12-03T13-09-42-258Z",
+      "images": 7,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC019"
+    }
+  },
+  "ST_SUB_001": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 8003,
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 13,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC021"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 8003,
+      "run": "pc-2026-12-04T08-39-27-744Z",
+      "images": 13,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC021"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 8003,
+      "run": "tablet-2026-12-05T03-19-38-283Z",
+      "images": 13,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC021"
+    }
+  },
+  "VIS_UC019_ALL_BLANK_BLOCKED": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 8057,
+      "run": "mobile-2026-12-05T02-16-03-104Z",
+      "images": 13,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC019"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 8057,
+      "run": "pc-2026-12-04T08-54-55-386Z",
+      "images": 13,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC019"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 8057,
+      "run": "tablet-2026-12-04T08-59-28-949Z",
+      "images": 13,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC019"
+    }
+  },
+  "LOGOUT_004": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 4847,
+      "run": "mobile-2026-12-05T06-09-02-816Z",
+      "images": 25,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC002"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 4847,
+      "run": "pc-2026-12-04T03-10-32-802Z",
+      "images": 25,
+      "buildLabel": "Pre-PR#490 · index-0EoMi4FA.js",
+      "uc": "UC002"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 4847,
+      "run": "tablet-2026-12-05T05-53-20-772Z",
+      "images": 25,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC002"
+    }
+  },
+  "CEG_JRN_001": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 8001,
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 17,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC024"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 8001,
+      "run": "pc-2026-12-04T08-39-27-744Z",
+      "images": 17,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC024"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 8001,
+      "run": "tablet-2026-12-05T03-19-38-283Z",
+      "images": 17,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC024"
+    }
+  },
+  "CEG_JRN_002": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 8002,
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 13,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC024"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 8002,
+      "run": "pc-2026-12-04T08-39-27-744Z",
+      "images": 13,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC024"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 8002,
+      "run": "tablet-2026-12-05T03-19-38-283Z",
+      "images": 13,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC024"
+    }
+  },
+  "JOURNEY_004": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 8004,
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 17,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC030"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 8004,
+      "run": "pc-2026-12-04T08-39-27-744Z",
+      "images": 17,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC030"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 8004,
+      "run": "tablet-2026-12-05T03-19-38-283Z",
+      "images": 17,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC030"
+    }
+  },
+  "UI_E2E_READING": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 8030,
+      "run": "mobile-2026-12-05T02-55-01-976Z",
+      "images": 94,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC027"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 8030,
+      "run": "pc-2026-12-05T02-21-22-631Z",
+      "images": 82,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC027"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 8030,
+      "run": "tablet-2026-12-05T02-38-47-455Z",
+      "images": 82,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC027"
+    }
+  },
+  "UI_E2E_LISTENING": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 8031,
+      "run": "mobile-2026-12-05T02-55-01-976Z",
+      "images": 84,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC028"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 8031,
+      "run": "pc-2026-12-05T02-21-22-631Z",
+      "images": 84,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC028"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 8031,
+      "run": "tablet-2026-12-05T02-38-47-455Z",
+      "images": 84,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC028"
+    }
+  },
+  "UI_E2E_WRITING": {
+    "mobile": {
+      "status": "FAILED",
+      "qaseId": 8032,
+      "run": "mobile-2026-12-05T02-55-01-976Z",
+      "images": 4,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC024"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 8032,
+      "run": "pc-2026-12-05T02-21-22-631Z",
+      "images": 88,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC024"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 8032,
+      "run": "tablet-2026-12-05T02-38-47-455Z",
+      "images": 88,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC024"
+    }
+  },
+  "UI_E2E_SPEAKING": {
+    "mobile": {
+      "status": "FAILED",
+      "qaseId": 8033,
+      "run": "mobile-2026-12-05T02-55-01-976Z",
+      "images": 53,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC024"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 8033,
+      "run": "pc-2026-12-05T02-21-22-631Z",
+      "images": 90,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC024"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 8033,
+      "run": "tablet-2026-12-05T02-38-47-455Z",
+      "images": 90,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC024"
+    }
+  },
+  "UI_NAV_001": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 8017,
+      "run": "mobile-2026-12-05T13-41-27-373Z",
+      "images": 28,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC004"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 8017,
+      "run": "pc-2026-12-05T13-38-46-994Z",
+      "images": 28,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC004"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 8017,
+      "run": "tablet-2026-12-05T13-39-59-734Z",
+      "images": 28,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC004"
+    }
+  },
+  "UI_CLASS_002": {
+    "mobile": {
+      "status": "FAILED",
+      "qaseId": 8021,
+      "run": "mobile-2026-12-05T13-41-27-373Z",
+      "images": 9,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC008"
+    },
+    "pc": {
+      "status": "FAILED",
+      "qaseId": 8021,
+      "run": "pc-2026-12-05T13-38-46-994Z",
+      "images": 9,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC008"
+    },
+    "tablet": {
+      "status": "FAILED",
+      "qaseId": 8021,
+      "run": "tablet-2026-12-05T13-39-59-734Z",
+      "images": 9,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC008"
+    }
+  },
+  "UI_MEMBER_001": {
+    "mobile": {
+      "status": "FAILED",
+      "qaseId": 8026,
+      "run": "mobile-2026-12-05T03-11-27-449Z",
+      "images": 9,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC009"
+    },
+    "pc": {
+      "status": "FAILED",
+      "qaseId": 8026,
+      "run": "pc-2026-12-05T03-05-09-663Z",
+      "images": 9,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC009"
+    },
+    "tablet": {
+      "status": "FAILED",
+      "qaseId": 8026,
+      "run": "tablet-2026-12-05T03-08-18-622Z",
+      "images": 9,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC009"
+    }
+  },
+  "UI_ACC_001": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 8018,
+      "run": "mobile-2026-12-05T03-11-27-449Z",
+      "images": 9,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC004"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 8018,
+      "run": "pc-2026-12-05T03-05-09-663Z",
+      "images": 9,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC004"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 8018,
+      "run": "tablet-2026-12-05T03-08-18-622Z",
+      "images": 9,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC004"
+    }
+  },
+  "UI_ACC_002": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 8019,
+      "run": "mobile-2026-12-05T03-11-27-449Z",
+      "images": 16,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC004"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 8019,
+      "run": "pc-2026-12-05T03-05-09-663Z",
+      "images": 16,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC004"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 8019,
+      "run": "tablet-2026-12-05T03-08-18-622Z",
+      "images": 16,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC004"
+    }
+  },
+  "UI_DRAFT_001": {
+    "mobile": {
+      "status": "PASSED",
+      "qaseId": 8027,
+      "run": "mobile-2026-12-05T03-11-27-449Z",
+      "images": 9,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC011"
+    },
+    "pc": {
+      "status": "PASSED",
+      "qaseId": 8027,
+      "run": "pc-2026-12-05T03-05-09-663Z",
+      "images": 9,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC011"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "qaseId": 8027,
+      "run": "tablet-2026-12-05T03-08-18-622Z",
+      "images": 9,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC011"
+    }
+  },
+  "UC020_EXT_RETURN_FROM_OVERVIEW_TO_WORKSPACE": {
+    "mobile": {
+      "status": "FAILED",
+      "qaseId": 5634,
+      "run": "mobile-2026-12-05T13-48-18-477Z",
+      "images": 13,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC020"
+    },
+    "pc": {
+      "status": "FAILED",
+      "qaseId": 5634,
+      "run": "pc-2026-12-05T13-47-01-574Z",
+      "images": 7,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC020"
+    },
+    "tablet": {
+      "status": "FAILED",
+      "qaseId": 5634,
+      "run": "tablet-2026-12-05T13-47-39-730Z",
+      "images": 7,
+      "buildLabel": "PR#490 (2d9ce2d) · index-QPrIUpo4.js",
+      "uc": "UC020"
+    }
+  }
+}

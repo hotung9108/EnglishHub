@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-03T09:58:07.079Z",
+  "issue": {
+    "issue": {
+      "id": 6699643612,
+      "url": "https://github.com/hotung9108/EnglishHub/issues/481",
+      "title": "[Đặc tả/UX][QA] Chốt các kiến nghị mã giáo viên, mật khẩu khởi tạo, kho lớp và đáp án khi làm lại",
+      "issue_number": 481,
+      "body": "### Mục đích\nTách đề xuất nghiệp vụ khỏi lỗi sản phẩm. Các mục dưới chưa tự động trở thành yêu cầu xóa hoặc lỗi bảo mật.\n\n| Nội dung | Quan sát đã kiểm | Căn cứ / việc cần chốt |\n|---|---|---|\n| Mã giáo viên | Nhập AUDIT-GV-CODE nhưng POST create không có field mã và GET detail không trả mã | Chọn bỏ control/ghi rõ chỉ preview hoặc quy định hợp đồng lưu; chưa có căn cứ bắt buộc DB phải có teacherCode |\n| Mật khẩu trống khi tạo giáo viên | Tạo được và đăng nhập đúng tài khoản; bản kiểm dùng mật khẩu mặc định đã ghi ở placeholder, chưa chứng minh random | Chốt cơ chế cấp/thông báo, yêu cầu đổi lần đầu; không đăng mật khẩu lên issue. Khác reset mật khẩu #336/DEC-ADMIN-RESET |\n| Mã học viên | Có studentCode ở GET detail và local migration/entity; readonly | Không kết luận không có DB. Định dạng STD+6 đã chốt tại #340; sai định dạng theo dõi ở đó |\n| Mã lớp | #343 cho nhập tay hoặc để tự sinh | Đề xuất xóa cần quyết định mới; lưu classCode theo dõi #441/PR446 |\n| Kho lớp, Hủy, Hoàn thành | Close→COMPLETED→reopen→ACTIVE chạy đạt sau reload | #367 có yêu cầu đóng/mở; cần định nghĩa trạng thái/retention và ảnh hưởng lịch sử trước khi bỏ mục |\n| Khoảng thời gian nộp | Có control mở/đóng; bài đóng chặn lượt mới | UC022/DEC-ASSIGN-REOPEN có điều kiện bài đang mở; chưa chấp thuận bỏ hai control |\n| Xem đáp án rồi làm lại | Quiz lần1 trả lời banana đạt0; sau chấm nhìn thấy apple; lần2 trả lời apple đạt10 | UC032 cho xem đáp án sau chấm; UC022 cho làm lại còn lượt và đang mở. Nếu muốn giấu tới hết lượt/hết hạn cần chốt thay đổi, không tự gọi là lộ đáp án trái phép |\n\n### Nghiệm thu sau khi chốt\n- [ ] Mỗi quyết định ghi nguồn, ngày hiệu lực và phạm vi SRS/mở rộng.\n- [ ] Cập nhật case/Qase/code cùng hợp đồng; kiểm cả form→payload→readback→reload.\n- [ ] Retry: ID/lưu bài độc lập, không tự sao đáp án, giữ lịch sử và quy tắc chọn điểm theo yêu cầu.\n- [ ] Chính sách xem đáp án: DT theo trạng thái chấm, công bố, thành viên lớp, lượt còn lại, cửa sổ nộp.\n\n### Bằng chứng\n[EAM-8023](https://app.qase.io/case/EAM-8023) · [ZIP bằng chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/557c1a88a27fe9933779390a2bd70a79864ee5e4/UI_TCHR_001.zip)\n\n[EAM-8024](https://app.qase.io/case/EAM-8024) · [ZIP bằng chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/1e1f31c6960f5e971ad245e4aa2b8d83807d6784/UI_TCHR_002.zip)\n\n[EAM-8022](https://app.qase.io/case/EAM-8022) · [ZIP bằng chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/75b59e9068e1148b92227e92d9378c7e3d94a5de/UI_CLASS_003.zip)\n\n[EAM-8029](https://app.qase.io/case/EAM-8029) · [ZIP bằng chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/1c084107e7477b7747f2d5581b7df0db5ba54582/UI_WINDOW_001.zip)\n\n[EAM-8030](https://app.qase.io/case/EAM-8030) · [ZIP bằng chứng](https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/03b329e47e9fa823bededc8dfb5b17db1a263096/UI_E2E_READING.zip)\n\nUI_TCHR_001 PASS chỉ chứng minh tạo với mật khẩu nhập tay và đăng nhập đúng identity; không có nghĩa teacherCode được lưu. Hai case mật khẩu trống và đề xuất bỏ thời gian nộp vẫn BLOCKED về tiêu chí nghiệm thu.\n\n### Môi trường và giới hạn bằng chứng\nĐo ngày 30/11/2026 trên https://staging.hotung9108.me; API https://api-staging.hotung9108.me/api/v1. Selenium điều khiển Chrome 158.0.8127.38, cửa sổ cấu hình 1366×768. API chỉ chuẩn bị/dọn fixture và đối chiếu dữ liệu, không thay hành động UI. Đã đối chiếu sau tải lại/phiên độc lập ở checkpoint liên quan.\n\nLocal HEAD `fb6c719d27aebb1607a098c497bd2de9cf845123` có thay đổi chưa commit; FE asset `/assets/index-0EoMi4FA.js`, Last-Modified 29/11/2026 13:56:10 UTC. **Chưa xác minh SHA triển khai**; không coi đây là nghiệm thu bản sau mọi PR. Bằng chứng thuộc [Qase run 38](https://app.qase.io/run/EAM/dashboard/38), kết quả lịch sử giữ nguyên. Fixture có thể đã được cleanup/lưu trữ, cần tạo lại dữ liệu tương đương; không dùng dữ liệu người học thật.\n",
+      "state": "open",
+      "user": {
+        "login": "Zawn-Tsu",
+        "name": "Zawn-Tsu",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/187962341?v=4",
+        "id": 187962341
+      },
+      "assignees": null,
+      "labels": null,
+      "milestone": null,
+      "state_reason": null,
+      "comments": 4,
+      "created_at": "2026-11-30T15:19:39Z",
+      "updated_at": "2026-12-03T08:08:09Z",
+      "closed_at": null,
+      "display_url": "https://github.com/hotung9108/EnglishHub/issues/481",
+      "display_title": "[Đặc tả/UX][QA] Chốt các kiến nghị mã giáo viên, mật khẩu khởi tạo, kho lớp và đáp án khi làm lại"
+    },
+    "url": "https://github.com/hotung9108/EnglishHub/issues/481",
+    "title": "[Đặc tả/UX][QA] Chốt các kiến nghị mã giáo viên, mật khẩu khởi tạo, kho lớp và đáp án khi làm lại",
+    "display_url": "https://github.com/hotung9108/EnglishHub/issues/481",
+    "display_title": "[Đặc tả/UX][QA] Chốt các kiến nghị mã giáo viên, mật khẩu khởi tạo, kho lớp và đáp án khi làm lại"
+  },
+  "comments": {
+    "comments": [
+      {
+        "url": "https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816",
+        "body": "### Quyết định bổ sung ngày 03/12/2026 — hiển thị đáp án khi còn lượt làm lại\n\nNgười dùng đã xác nhận trong phiên kiểm thử: **chấp nhận xử lý riêng frontend để ẩn đáp án trên giao diện**, đồng thời chấp nhận giới hạn API vẫn có thể trả đáp án và người biết dùng DevTools có thể đọc response. Đây là quyết định về UX, không phải cam kết chống truy xuất đáp án ở server.\n\nPhạm vi đã thống nhất:\n- Vẫn hiển thị điểm và lời phê sau chấm.\n- Khi học viên còn được làm lại, không hiển thị đáp án chuẩn; rà cả giải thích chứa đáp án và đánh dấu phương án đúng trên các màn hình kết quả/Reading/Listening, không chỉ ẩn một dòng chữ bằng CSS.\n- Cho hiển thị đáp án khi hết lượt hoặc bài đã đóng/hết hạn theo chính sách đã thảo luận.\n- Không yêu cầu sửa backend trong phạm vi quyết định này. Giới hạn response API phải được công bố trong báo cáo.\n\nBằng chứng tái hiện mới bằng Selenium điều khiển Chrome trên staging ngày 03/12:\n- Teacher tạo Reading bằng UI: assignment 2270, module 2348, tối đa 2 lượt, thang 10.\n- Student lượt 1 (submission 1677) trả lời banana, nhận 0/10; trang kết quả hiện đáp án chuẩn apple và nút Làm lại bài vẫn bật, kể cả sau reload.\n- Local artifacts: production_artifacts/test_reports/UI_EXPLORATORY_20261203/2026-12-03T07-10-56-447Z/review-extra-16.json và .png; checkpoint UI_E2E_READING-review-017.\n- FE asset /assets/index-0EoMi4FA.js; chưa xác minh SHA triển khai. Artifact mới chưa upload công khai; không thay thế bằng chứng run 38.\n\nTiêu chí retest bổ sung: còn lượt + bài mở thì không hiện đáp án chuẩn trên mọi bề mặt UI; hết lượt/đóng/hết hạn thì hiện theo chính sách; kiểm reload, chuyển lượt, Reading/Listening và lịch sử lượt độc lập. Không dùng việc frontend ẩn thành công để kết luận API đã bảo vệ đáp án.\n\n**Chưa sửa sản phẩm, chưa retest bản sửa, chưa cập nhật kết quả Qase.** Lịch sử FAIL/BLOCKED giữ nguyên. Tiếp tục E2E để kiểm lượt 2, giới hạn lượt và đóng bài.\n",
+        "user": {
+          "login": "Zawn-Tsu",
+          "name": "Zawn-Tsu",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/187962341?v=4",
+          "id": 187962341
+        },
+        "id": 7371382816,
+        "pull_request_review_id": null,
+        "in_reply_to_id": null,
+        "created_at": null,
+        "updated_at": null,
+        "review": null,
+        "side": null,
+        "line": null,
+        "start_line": null,
+        "path": null,
+        "body_html": "<h3 dir=\"auto\">Quyết định bổ sung ngày 03/12/2026 — hiển thị đáp án khi còn lượt làm lại</h3>\n<p dir=\"auto\">Người dùng đã xác nhận trong phiên kiểm thử: <strong>chấp nhận xử lý riêng frontend để ẩn đáp án trên giao diện</strong>, đồng thời chấp nhận giới hạn API vẫn có thể trả đáp án và người biết dùng DevTools có thể đọc response. Đây là quyết định về UX, không phải cam kết chống truy xuất đáp án ở server.</p>\n<p dir=\"auto\">Phạm vi đã thống nhất:</p>\n<ul dir=\"auto\">\n<li>Vẫn hiển thị điểm và lời phê sau chấm.</li>\n<li>Khi học viên còn được làm lại, không hiển thị đáp án chuẩn; rà cả giải thích chứa đáp án và đánh dấu phương án đúng trên các màn hình kết quả/Reading/Listening, không chỉ ẩn một dòng chữ bằng CSS.</li>\n<li>Cho hiển thị đáp án khi hết lượt hoặc bài đã đóng/hết hạn theo chính sách đã thảo luận.</li>\n<li>Không yêu cầu sửa backend trong phạm vi quyết định này. Giới hạn response API phải được công bố trong báo cáo.</li>\n</ul>\n<p dir=\"auto\">Bằng chứng tái hiện mới bằng Selenium điều khiển Chrome trên staging ngày 03/12:</p>\n<ul dir=\"auto\">\n<li>Teacher tạo Reading bằng UI: assignment 2270, module 2348, tối đa 2 lượt, thang 10.</li>\n<li>Student lượt 1 (submission 1677) trả lời banana, nhận 0/10; trang kết quả hiện đáp án chuẩn apple và nút Làm lại bài vẫn bật, kể cả sau reload.</li>\n<li>Local artifacts: production_artifacts/test_reports/UI_EXPLORATORY_20261203/2026-12-03T07-10-56-447Z/review-extra-16.json và .png; checkpoint UI_E2E_READING-review-017.</li>\n<li>FE asset /assets/index-0EoMi4FA.js; chưa xác minh SHA triển khai. Artifact mới chưa upload công khai; không thay thế bằng chứng run 38.</li>\n</ul>\n<p dir=\"auto\">Tiêu chí retest bổ sung: còn lượt + bài mở thì không hiện đáp án chuẩn trên mọi bề mặt UI; hết lượt/đóng/hết hạn thì hiện theo chính sách; kiểm reload, chuyển lượt, Reading/Listening và lịch sử lượt độc lập. Không dùng việc frontend ẩn thành công để kết luận API đã bảo vệ đáp án.</p>\n<p dir=\"auto\"><strong>Chưa sửa sản phẩm, chưa retest bản sửa, chưa cập nhật kết quả Qase.</strong> Lịch sử FAIL/BLOCKED giữ nguyên. Tiếp tục E2E để kiểm lượt 2, giới hạn lượt và đóng bài.</p>"
+      },
+      {
+        "url": "https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399",
+        "body": "### Quyết định bổ sung ngày 03/12/2026 — mật khẩu trống khi tạo giáo viên\n\nNgười dùng đã chốt Q3: **cho phép để trống mật khẩu, dùng mật khẩu mặc định và thông báo rõ cho Admin**.\n\nKhông áp dụng quy tắc sinh mật khẩu ngẫu nhiên của thao tác reset cho thao tác tạo mới. Chưa có quyết định mới về bắt buộc đổi mật khẩu lần đầu.\n\nTiêu chí kiểm chứng: nhập tay thì tài khoản đăng nhập bằng đúng mật khẩu đã nhập; để trống thì dùng đúng cơ chế mặc định và Admin nhận được thông tin cấp tài khoản rõ ràng; kiểm đúng identity sau đăng nhập/reload. Không đăng mật khẩu thật lên issue hoặc artifact công khai. Chưa coi việc tạo thành công/toast thành công là đủ bằng chứng về thông báo mật khẩu.\n\nĐây là chốt yêu cầu trong phiên kiểm thử, **chưa sửa sản phẩm hoặc nghiệm thu PR484**. Hai câu hỏi mã giáo viên và Kho lớp đang chờ người dùng trả lời.\n",
+        "user": {
+          "login": "Zawn-Tsu",
+          "name": "Zawn-Tsu",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/187962341?v=4",
+          "id": 187962341
+        },
+        "id": 7371591399,
+        "pull_request_review_id": null,
+        "in_reply_to_id": null,
+        "created_at": null,
+        "updated_at": null,
+        "review": null,
+        "side": null,
+        "line": null,
+        "start_line": null,
+        "path": null,
+        "body_html": "<h3 dir=\"auto\">Quyết định bổ sung ngày 03/12/2026 — mật khẩu trống khi tạo giáo viên</h3>\n<p dir=\"auto\">Người dùng đã chốt Q3: <strong>cho phép để trống mật khẩu, dùng mật khẩu mặc định và thông báo rõ cho Admin</strong>.</p>\n<p dir=\"auto\">Không áp dụng quy tắc sinh mật khẩu ngẫu nhiên của thao tác reset cho thao tác tạo mới. Chưa có quyết định mới về bắt buộc đổi mật khẩu lần đầu.</p>\n<p dir=\"auto\">Tiêu chí kiểm chứng: nhập tay thì tài khoản đăng nhập bằng đúng mật khẩu đã nhập; để trống thì dùng đúng cơ chế mặc định và Admin nhận được thông tin cấp tài khoản rõ ràng; kiểm đúng identity sau đăng nhập/reload. Không đăng mật khẩu thật lên issue hoặc artifact công khai. Chưa coi việc tạo thành công/toast thành công là đủ bằng chứng về thông báo mật khẩu.</p>\n<p dir=\"auto\">Đây là chốt yêu cầu trong phiên kiểm thử, <strong>chưa sửa sản phẩm hoặc nghiệm thu PR484</strong>. Hai câu hỏi mã giáo viên và Kho lớp đang chờ người dùng trả lời.</p>"
+      },
+      {
+        "url": "https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894",
+        "body": "### Quyết định bổ sung ngày 03/12/2026 — mã giáo viên và Kho lớp\n\nNgười dùng đã xác nhận:\n\n1. **Q4: Bỏ trường mã giáo viên khỏi form tạo giáo viên.** Giữ ID tài khoản nội bộ; không bổ sung field/hợp đồng lưu teacherCode chỉ để phục vụ control này. Phạm vi không bao gồm bỏ mã học viên hoặc mã lớp đã có quyết định riêng.\n2. **Q5: Gộp Kho lớp vào Quản lý lớp.** Bỏ màn/menu Kho lớp riêng, truy xuất lớp hoàn thành bằng filter trong Quản lý lớp. Giữ dữ liệu lịch sử và thao tác Đóng → COMPLETED / Mở lại → ACTIVE đã được duyệt. Không xóa dữ liệu ARCHIVED và không tự đổi trạng thái backend.\n\nTiêu chí retest: form/confirmation/payload không còn yêu cầu mã giáo viên; tạo tài khoản và đăng nhập vẫn đúng. Quản lý lớp truy cập được lớp hoàn thành và lịch sử đúng quyền, điều hướng không còn dẫn tới màn riêng đã bỏ; đóng/mở và quyền nhìn thấy lớp được kiểm lại sau reload bằng phiên Teacher/Student.\n\nĐây là quyết định yêu cầu, **chưa sửa sản phẩm, chưa nghiệm thu PR484**. Các kết quả lịch sử giữ nguyên; test mới phải tham chiếu comment này.\n",
+        "user": {
+          "login": "Zawn-Tsu",
+          "name": "Zawn-Tsu",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/187962341?v=4",
+          "id": 187962341
+        },
+        "id": 7371601894,
+        "pull_request_review_id": null,
+        "in_reply_to_id": null,
+        "created_at": null,
+        "updated_at": null,
+        "review": null,
+        "side": null,
+        "line": null,
+        "start_line": null,
+        "path": null,
+        "body_html": "<h3 dir=\"auto\">Quyết định bổ sung ngày 03/12/2026 — mã giáo viên và Kho lớp</h3>\n<p dir=\"auto\">Người dùng đã xác nhận:</p>\n<ol dir=\"auto\">\n<li><strong>Q4: Bỏ trường mã giáo viên khỏi form tạo giáo viên.</strong> Giữ ID tài khoản nội bộ; không bổ sung field/hợp đồng lưu teacherCode chỉ để phục vụ control này. Phạm vi không bao gồm bỏ mã học viên hoặc mã lớp đã có quyết định riêng.</li>\n<li><strong>Q5: Gộp Kho lớp vào Quản lý lớp.</strong> Bỏ màn/menu Kho lớp riêng, truy xuất lớp hoàn thành bằng filter trong Quản lý lớp. Giữ dữ liệu lịch sử và thao tác Đóng → COMPLETED / Mở lại → ACTIVE đã được duyệt. Không xóa dữ liệu ARCHIVED và không tự đổi trạng thái backend.</li>\n</ol>\n<p dir=\"auto\">Tiêu chí retest: form/confirmation/payload không còn yêu cầu mã giáo viên; tạo tài khoản và đăng nhập vẫn đúng. Quản lý lớp truy cập được lớp hoàn thành và lịch sử đúng quyền, điều hướng không còn dẫn tới màn riêng đã bỏ; đóng/mở và quyền nhìn thấy lớp được kiểm lại sau reload bằng phiên Teacher/Student.</p>\n<p dir=\"auto\">Đây là quyết định yêu cầu, <strong>chưa sửa sản phẩm, chưa nghiệm thu PR484</strong>. Các kết quả lịch sử giữ nguyên; test mới phải tham chiếu comment này.</p>"
+      },
+      {
+        "url": "https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402",
+        "body": "### Chốt tiêu chí thông báo mật khẩu ngày 03/12/2026 — Q6\n\nSau khi đã đồng ý cho phép để trống và dùng mật khẩu mặc định, người dùng xác nhận thêm: **khi tạo giáo viên thành công phải hiện hộp thoại có email + mật khẩu đã cấp, kèm nút sao chép. Placeholder ghi mật khẩu mặc định đơn lẻ chưa tính đạt.**\n\nRetest phải kiểm dữ liệu hộp thoại đúng tài khoản vừa tạo, mật khẩu nhập tay hoặc mặc định khớp với thông tin cấp thực tế; chức năng sao chép hoạt động; đăng nhập bằng thông tin đã cấp và reload vẫn đúng identity. Không đưa mật khẩu thật vào issue/artifact công khai.\n\nQuan sát staging hôm nay: tạo với mật khẩu trống đăng nhập được bằng mặc định; form có placeholder mặc định, snapshot sau tạo chưa ghi nhận hộp thoại cấp tài khoản. Procedure UI_TCHR_002 hiện vẫn BLOCKED theo oracle cũ về việc chờ chốt cơ chế; giữ nguyên kết quả đó và dùng comment này làm căn cứ case/retest mới, không tự chuyển PASS.\n\nChưa sửa sản phẩm, chưa nghiệm thu PR484.\n",
+        "user": {
+          "login": "Zawn-Tsu",
+          "name": "Zawn-Tsu",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/187962341?v=4",
+          "id": 187962341
+        },
+        "id": 7371867402,
+        "pull_request_review_id": null,
+        "in_reply_to_id": null,
+        "created_at": null,
+        "updated_at": null,
+        "review": null,
+        "side": null,
+        "line": null,
+        "start_line": null,
+        "path": null,
+        "body_html": "<h3 dir=\"auto\">Chốt tiêu chí thông báo mật khẩu ngày 03/12/2026 — Q6</h3>\n<p dir=\"auto\">Sau khi đã đồng ý cho phép để trống và dùng mật khẩu mặc định, người dùng xác nhận thêm: <strong>khi tạo giáo viên thành công phải hiện hộp thoại có email + mật khẩu đã cấp, kèm nút sao chép. Placeholder ghi mật khẩu mặc định đơn lẻ chưa tính đạt.</strong></p>\n<p dir=\"auto\">Retest phải kiểm dữ liệu hộp thoại đúng tài khoản vừa tạo, mật khẩu nhập tay hoặc mặc định khớp với thông tin cấp thực tế; chức năng sao chép hoạt động; đăng nhập bằng thông tin đã cấp và reload vẫn đúng identity. Không đưa mật khẩu thật vào issue/artifact công khai.</p>\n<p dir=\"auto\">Quan sát staging hôm nay: tạo với mật khẩu trống đăng nhập được bằng mặc định; form có placeholder mặc định, snapshot sau tạo chưa ghi nhận hộp thoại cấp tài khoản. Procedure UI_TCHR_002 hiện vẫn BLOCKED theo oracle cũ về việc chờ chốt cơ chế; giữ nguyên kết quả đó và dùng comment này làm căn cứ case/retest mới, không tự chuyển PASS.</p>\n<p dir=\"auto\">Chưa sửa sản phẩm, chưa nghiệm thu PR484.</p>"
+      }
+    ],
+    "url": "https://github.com/hotung9108/EnglishHub/issues/481",
+    "title": "hotung9108/EnglishHub Issue #481 comments",
+    "display_url": "https://github.com/hotung9108/EnglishHub/issues/481",
+    "display_title": "hotung9108/EnglishHub Issue #481 comments"
+  }
+}

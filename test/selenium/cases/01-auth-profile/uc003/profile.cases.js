@@ -18,7 +18,7 @@ const nameBoundaryAction = length => async (ctx, ui, data) => {
     const valid = length >= 2 && length <= 50;
     if (valid) {
       assert.equal(entered, value);
-      await ui.has(/thành công|success/i);
+      await ui.feedback(/thành công|success/i);
       assert.equal((await ctx.pool.get('profile', '/users/me')).fullName, value);
       await ctx.driver.navigate().refresh();
       await ctx.driver.wait(async () => (await ui.visible(name)).getAttribute('value').then(v => v === value), 10000);
@@ -31,7 +31,7 @@ const nameBoundaryAction = length => async (ctx, ui, data) => {
       // not a failed request that normal keyboard input cannot produce.
       assert.equal(length, 51);
       assert.equal(entered, value.slice(0, 50));
-      await ui.has(/thành công|success/i);
+      await ui.feedback(/thành công|success/i);
       assert.equal((await ctx.pool.get('profile', '/users/me')).fullName, entered);
     }
   });
@@ -55,7 +55,7 @@ const roleProfile = role => personal(async (ctx, ui, data) => {
     const before = await ctx.pool.get('profile', '/users/me');
     assert.equal(before.id, data.user.id); assert.equal(before.role, role);
     const value = `Selenium ${role} Profile`;
-    await ui.fill(name, value); await (await ui.visible(save)).click(); await ui.has(/thành công|success/i);
+    await ui.fill(name, value); await (await ui.visible(save)).click(); await ui.feedback(/thành công|success/i);
     await ctx.driver.navigate().refresh();
     await ctx.driver.wait(async () => (await ui.visible(name)).getAttribute('value').then(v => v === value), 10000);
     const after = await ctx.pool.get('profile', '/users/me');
@@ -83,7 +83,7 @@ PROF_001: personal(async (ctx, ui, data) => {
   }),
 PROF_002: personal(async (ctx, ui) => {
     const next = 'Selenium Updated Profile';
-    await ctx.step('Sửa họ tên và lưu', async () => { await ui.fill(name, next); await (await ui.visible(save)).click(); await ui.has(/thành công|success/i); });
+    await ctx.step('Sửa họ tên và lưu', async () => { await ui.fill(name, next); await (await ui.visible(save)).click(); await ui.feedback(/thành công|success/i); });
     await ctx.step('F5 và đọc lại API; họ tên phải giữ đúng', async () => {
       await ctx.driver.navigate().refresh();
       await ctx.driver.wait(async () => await (await ui.visible(name)).getAttribute('value') === next, 10000);
@@ -119,7 +119,7 @@ PROF_006: personal(async (ctx, ui) => {
   }),
 PROF_007: personal(async (ctx, ui, data) => {
     const next = 'SrsNewPassword123!'; ctx.secrets.push(next);
-    await ctx.step('Đổi mật khẩu với mật khẩu cũ đúng', async () => { await passwordForm(ctx, ui, data.user.password, next); await ui.has(/thành công|success/i); });
+    await ctx.step('Đổi mật khẩu với mật khẩu cũ đúng', async () => { await passwordForm(ctx, ui, data.user.password, next); await ui.feedback(/thành công|success/i); });
     await ctx.step('Đăng nhập API bằng mật khẩu mới; cũ phải bị từ chối', async () => {
       await assertPassword(ctx, data, next);
       const old = await ctx.pool.request(null, 'POST', '/auth/login', { email: data.user.email, password: data.user.password }, { allowError: true }); assert.ok([400, 401, 403].includes(old.status));
@@ -137,7 +137,7 @@ PROF_009: invalidNewPassword('Abc1234'),
 PROF_010: personal(async (ctx, ui, data) => {
   const next = 'Abc12345'; ctx.secrets.push(next);
   await ctx.step('Mật khẩu 8 ký tự có chữ hoa và số được chấp nhận theo tài liệu đã chốt', async () => {
-    await passwordForm(ctx, ui, data.user.password, next); await ui.has(/thành công|success/i);
+    await passwordForm(ctx, ui, data.user.password, next); await ui.feedback(/thành công|success/i);
     await assertPassword(ctx, data, next);
   });
 }),

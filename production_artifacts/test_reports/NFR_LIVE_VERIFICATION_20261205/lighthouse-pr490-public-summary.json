@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "runId": "pr490-public-20261205",
+  "baseUrl": "https://staging.hotung9108.me",
+  "apiBase": "https://api-staging.hotung9108.me/api/v1",
+  "startedAt": "2026-12-05T14:09:14.971Z",
+  "mode": "snapshot",
+  "browsers": [
+    "chrome",
+    "edge"
+  ],
+  "limitations": [
+    {
+      "requirement": "USA-01",
+      "remaining": "Snapshot không xác minh đầy đủ thiếu/sai dữ liệu, nhãn nhìn thấy và thông báo theo UC. Selenium/thủ công kiểm tra riêng."
+    },
+    {
+      "requirement": "USA-02",
+      "remaining": "Không audit lúc loading thoáng qua; cần Selenium kiểm vô hiệu hóa nút, chống gửi lặp, phản hồi thành công/thất bại thật."
+    },
+    {
+      "requirement": "USA-03",
+      "remaining": "Kiểm route/identity trong runner hỗ trợ truy cập; không thay việc bấm mọi menu và nút quay lại."
+    },
+    {
+      "requirement": "USA-04",
+      "remaining": "Tên gọi, biểu tượng và trạng thái nghiệp vụ phải đối chiếu checklist thủ công; contrast là phát hiện kỹ thuật, không tự thêm ngưỡng SRS."
+    },
+    {
+      "requirement": "USA-05",
+      "remaining": "Chrome và Edge desktop 1366×768; ảnh hỗ trợ rà bố cục. Lighthouse không chứng minh mọi control không bị che khuất."
+    },
+    {
+      "requirement": "USA-06",
+      "remaining": "Có trạng thái rỗng thật và tìm kiếm không có kết quả; nội dung hướng dẫn và thao tác xóa lọc vẫn cần kiểm theo UC."
+    },
+    {
+      "requirement": "Auth recovery (bổ sung)",
+      "remaining": "Chỉ audit bước nhập email; OTP/reset cần email/token thật hợp lệ, không dựng token giả hoặc gửi email ngoài phạm vi."
+    },
+    {
+      "requirement": "MAI-01..04",
+      "remaining": "Lighthouse không kiểm maintainability: cần code, migration, CI/coverage và lịch sử Git theo SRS."
+    }
+  ],
+  "scope": "Accessibility supporting evidence; no automatic product PASS/FAIL",
+  "localSha": "fb6c719d27aebb1607a098c497bd2de9cf845123",
+  "deployedSha": "NOT_VERIFIED",
+  "baseline": "test/requirements/sources/final-srs-2026-11-21/SRS-final.pdf",
+  "results": [
+    {
+      "id": "login",
+      "label": "Đăng nhập",
+      "browserName": "chrome",
+      "role": null,
+      "uc": [
+        "UC001"
+      ],
+      "requirements": [
+        "SRS-USA-01",
+        "SRS-USA-03",
+        "SRS-USA-04",
+        "SRS-USA-05"
+      ],
+      "status": "AUDITED",
+      "steps": [
+        "Login as dedicated fixture role",
+        "Open exact route and wait for target control",
+        "Initial rendered state",
+        "Lighthouse Accessibility snapshot",
+        "Capture report and screenshot"
+      ],
+      "expected": "Audit the intended rendered state with preserved authentication; findings need SRS review",
+      "startedAt": "2026-12-05T14:09:15.628Z",
+      "url": "https://staging.hotung9108.me/login",
+      "score": 95,
+      "lighthouseVersion": "13.6.0",
+      "browser": "Chrome/158.0.8127.108",
+      "viewport": {
+        "width": 1366,
+        "height": 768,
+        "dpr": 1
+      },
+      "report": "chrome-login.html",
+      "json": "chrome-login.json",
+      "screenshot": "chrome-login.png",
+      "failures": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "reviewRequired": true
+        }
+      ],
+      "finishedAt": "2026-12-05T14:09:28.068Z"
+    },
+    {
+      "id": "login",
+      "label": "Đăng nhập",
+      "browserName": "edge",
+      "role": null,
+      "uc": [
+        "UC001"
+      ],
+      "requirements": [
+        "SRS-USA-01",
+        "SRS-USA-03",
+        "SRS-USA-04",
+        "SRS-USA-05"
+      ],
+      "status": "AUDITED",
+      "steps": [
+        "Login as dedicated fixture role",
+        "Open exact route and wait for target control",
+        "Initial rendered state",
+        "Lighthouse Accessibility snapshot",
+        "Capture report and screenshot"
+      ],
+      "expected": "Audit the intended rendered state with preserved authentication; findings need SRS review",
+      "startedAt": "2026-12-05T14:09:29.767Z",
+      "url": "https://staging.hotung9108.me/login",
+      "score": 95,
+      "lighthouseVersion": "13.6.0",
+      "browser": "Edg/158.0.4370.61",
+      "viewport": {
+        "width": 1366,
+        "height": 768,
+        "dpr": 1
+      },
+      "report": "edge-login.html",
+      "json": "edge-login.json",
+      "screenshot": "edge-login.png",
+      "failures": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "reviewRequired": true
+        }
+      ],
+      "finishedAt": "2026-12-05T14:09:35.994Z"
+    }
+  ],
+  "cleanup": {
+    "errors": [],
+    "remaining": []
+  },
+  "sourceSha256": "f6e9699b236fe231d5ab74bfa11725cb57c5fde797cffbde6846829bdefcebbb",
+  "finishedAt": "2026-12-05T14:09:36.569Z"
+}

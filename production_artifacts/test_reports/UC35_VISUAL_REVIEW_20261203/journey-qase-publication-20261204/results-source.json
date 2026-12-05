@@ -1,0 +1,98 @@
+[
+  {
+    "case_id": 8030,
+    "device": "pc",
+    "status": "blocked",
+    "comment": "Lượt UI thực tế pc-2026-12-03T15-57-36-962Z; UI_E2E_READING; pc; viewport {'width': 1366, 'height': 768, 'mobile': False}.\nThời gian: 2026-12-03T15:57:47.880Z → 2026-12-03T15:59:55.720Z.\nKết quả procedure: BLOCKED. Actual: Blocked: ORACLE_REVIEW_480: parent enum requires contract review; inspect completed behavioural checkpoints separately..\n77 ảnh trong ZIP, kèm execution/checkpoint/state JSON; 14 trạng thái có identity. Bước log đạt 19/19; số bước đạt không đổi kết luận toàn case.\nPC/tablet BLOCKED #480: đã đi qua checkpoint nghiệp vụ nhưng chưa đủ căn cứ expected enum cha. Mobile FAILED tại tìm nút xuất bản: lỗi procedure/khả năng tiếp cận control cần phân loại, không kết luận lỗi sản phẩm từ timeout; các bước sau chưa chạy trong lượt này.\nProcedure SHA256 822e6c56138a0e860364c5fbc7bef1f581df7736d9706f6732a8e330e696ddc6. Triển khai {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T15:57:39.513Z'}; SHA triển khai NOT_VERIFIED. Tablet/mobile chỉ mô phỏng CSS viewport/touch Chrome, chưa phải thiết bị thật.\nMột E2E không đại diện mọi luồng UC. Đây là kết quả mới, giữ nguyên lịch sử FAIL/BLOCKED. Quan sát chính sách đáp án #481 được ghi riêng ở EAM-8034, chưa chạy đủ mọi biến thể.\n",
+    "time_ms": 127840,
+    "filename": "pc-UI_E2E_READING-all-evidence.zip"
+  },
+  {
+    "case_id": 8031,
+    "device": "pc",
+    "status": "blocked",
+    "comment": "Lượt UI thực tế pc-2026-12-03T15-57-36-962Z; UI_E2E_LISTENING; pc; viewport {'width': 1366, 'height': 768, 'mobile': False}.\nThời gian: 2026-12-03T15:59:55.975Z → 2026-12-03T16:02:07.332Z.\nKết quả procedure: BLOCKED. Actual: Blocked: ORACLE_REVIEW_480: parent enum requires contract review; inspect completed behavioural checkpoints separately..\n79 ảnh trong ZIP, kèm execution/checkpoint/state JSON; 15 trạng thái có identity. Bước log đạt 19/19; số bước đạt không đổi kết luận toàn case.\nPC/tablet BLOCKED #480: đã đi qua checkpoint nghiệp vụ nhưng chưa đủ căn cứ expected enum cha. Mobile FAILED tại tìm nút xuất bản: lỗi procedure/khả năng tiếp cận control cần phân loại, không kết luận lỗi sản phẩm từ timeout; các bước sau chưa chạy trong lượt này.\nProcedure SHA256 822e6c56138a0e860364c5fbc7bef1f581df7736d9706f6732a8e330e696ddc6. Triển khai {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T15:57:39.513Z'}; SHA triển khai NOT_VERIFIED. Tablet/mobile chỉ mô phỏng CSS viewport/touch Chrome, chưa phải thiết bị thật.\nMột E2E không đại diện mọi luồng UC. Đây là kết quả mới, giữ nguyên lịch sử FAIL/BLOCKED. Quan sát chính sách đáp án #481 được ghi riêng ở EAM-8034, chưa chạy đủ mọi biến thể.\n",
+    "time_ms": 131357,
+    "filename": "pc-UI_E2E_LISTENING-all-evidence.zip"
+  },
+  {
+    "case_id": 8032,
+    "device": "pc",
+    "status": "blocked",
+    "comment": "Lượt UI thực tế pc-2026-12-03T15-57-36-962Z; UI_E2E_WRITING; pc; viewport {'width': 1366, 'height': 768, 'mobile': False}.\nThời gian: 2026-12-03T16:02:07.746Z → 2026-12-03T16:04:28.580Z.\nKết quả procedure: BLOCKED. Actual: Blocked: ORACLE_REVIEW_480: parent enum requires contract review; inspect completed behavioural checkpoints separately..\n83 ảnh trong ZIP, kèm execution/checkpoint/state JSON; 17 trạng thái có identity. Bước log đạt 19/19; số bước đạt không đổi kết luận toàn case.\nPC/tablet BLOCKED #480: đã đi qua checkpoint nghiệp vụ nhưng chưa đủ căn cứ expected enum cha. Mobile FAILED tại tìm nút xuất bản: lỗi procedure/khả năng tiếp cận control cần phân loại, không kết luận lỗi sản phẩm từ timeout; các bước sau chưa chạy trong lượt này.\nProcedure SHA256 822e6c56138a0e860364c5fbc7bef1f581df7736d9706f6732a8e330e696ddc6. Triển khai {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T15:57:39.513Z'}; SHA triển khai NOT_VERIFIED. Tablet/mobile chỉ mô phỏng CSS viewport/touch Chrome, chưa phải thiết bị thật.\nMột E2E không đại diện mọi luồng UC. Đây là kết quả mới, giữ nguyên lịch sử FAIL/BLOCKED. Quan sát chính sách đáp án #481 được ghi riêng ở EAM-8034, chưa chạy đủ mọi biến thể.\n",
+    "time_ms": 140833,
+    "filename": "pc-UI_E2E_WRITING-all-evidence.zip"
+  },
+  {
+    "case_id": 8033,
+    "device": "pc",
+    "status": "blocked",
+    "comment": "Lượt UI thực tế pc-2026-12-03T15-57-36-962Z; UI_E2E_SPEAKING; pc; viewport {'width': 1366, 'height': 768, 'mobile': False}.\nThời gian: 2026-12-03T16:04:28.881Z → 2026-12-03T16:06:44.826Z.\nKết quả procedure: BLOCKED. Actual: Blocked: ORACLE_REVIEW_480: parent enum requires contract review; inspect completed behavioural checkpoints separately..\n83 ảnh trong ZIP, kèm execution/checkpoint/state JSON; 17 trạng thái có identity. Bước log đạt 19/19; số bước đạt không đổi kết luận toàn case.\nPC/tablet BLOCKED #480: đã đi qua checkpoint nghiệp vụ nhưng chưa đủ căn cứ expected enum cha. Mobile FAILED tại tìm nút xuất bản: lỗi procedure/khả năng tiếp cận control cần phân loại, không kết luận lỗi sản phẩm từ timeout; các bước sau chưa chạy trong lượt này.\nProcedure SHA256 822e6c56138a0e860364c5fbc7bef1f581df7736d9706f6732a8e330e696ddc6. Triển khai {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T15:57:39.513Z'}; SHA triển khai NOT_VERIFIED. Tablet/mobile chỉ mô phỏng CSS viewport/touch Chrome, chưa phải thiết bị thật.\nMột E2E không đại diện mọi luồng UC. Đây là kết quả mới, giữ nguyên lịch sử FAIL/BLOCKED. Quan sát chính sách đáp án #481 được ghi riêng ở EAM-8034, chưa chạy đủ mọi biến thể.\n",
+    "time_ms": 135944,
+    "filename": "pc-UI_E2E_SPEAKING-all-evidence.zip"
+  },
+  {
+    "case_id": 8030,
+    "device": "tablet",
+    "status": "blocked",
+    "comment": "Lượt UI thực tế tablet-2026-12-03T16-07-14-104Z; UI_E2E_READING; tablet; viewport {'width': 820, 'height': 1180, 'mobile': False}.\nThời gian: 2026-12-03T16:07:25.692Z → 2026-12-03T16:09:34.661Z.\nKết quả procedure: BLOCKED. Actual: Blocked: ORACLE_REVIEW_480: parent enum requires contract review; inspect completed behavioural checkpoints separately..\n77 ảnh trong ZIP, kèm execution/checkpoint/state JSON; 14 trạng thái có identity. Bước log đạt 19/19; số bước đạt không đổi kết luận toàn case.\nPC/tablet BLOCKED #480: đã đi qua checkpoint nghiệp vụ nhưng chưa đủ căn cứ expected enum cha. Mobile FAILED tại tìm nút xuất bản: lỗi procedure/khả năng tiếp cận control cần phân loại, không kết luận lỗi sản phẩm từ timeout; các bước sau chưa chạy trong lượt này.\nProcedure SHA256 822e6c56138a0e860364c5fbc7bef1f581df7736d9706f6732a8e330e696ddc6. Triển khai {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T16:07:16.591Z'}; SHA triển khai NOT_VERIFIED. Tablet/mobile chỉ mô phỏng CSS viewport/touch Chrome, chưa phải thiết bị thật.\nMột E2E không đại diện mọi luồng UC. Đây là kết quả mới, giữ nguyên lịch sử FAIL/BLOCKED. Quan sát chính sách đáp án #481 được ghi riêng ở EAM-8034, chưa chạy đủ mọi biến thể.\n",
+    "time_ms": 128969,
+    "filename": "tablet-UI_E2E_READING-all-evidence.zip"
+  },
+  {
+    "case_id": 8031,
+    "device": "tablet",
+    "status": "blocked",
+    "comment": "Lượt UI thực tế tablet-2026-12-03T16-07-14-104Z; UI_E2E_LISTENING; tablet; viewport {'width': 820, 'height': 1180, 'mobile': False}.\nThời gian: 2026-12-03T16:09:34.999Z → 2026-12-03T16:11:49.239Z.\nKết quả procedure: BLOCKED. Actual: Blocked: ORACLE_REVIEW_480: parent enum requires contract review; inspect completed behavioural checkpoints separately..\n79 ảnh trong ZIP, kèm execution/checkpoint/state JSON; 15 trạng thái có identity. Bước log đạt 19/19; số bước đạt không đổi kết luận toàn case.\nPC/tablet BLOCKED #480: đã đi qua checkpoint nghiệp vụ nhưng chưa đủ căn cứ expected enum cha. Mobile FAILED tại tìm nút xuất bản: lỗi procedure/khả năng tiếp cận control cần phân loại, không kết luận lỗi sản phẩm từ timeout; các bước sau chưa chạy trong lượt này.\nProcedure SHA256 822e6c56138a0e860364c5fbc7bef1f581df7736d9706f6732a8e330e696ddc6. Triển khai {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T16:07:16.591Z'}; SHA triển khai NOT_VERIFIED. Tablet/mobile chỉ mô phỏng CSS viewport/touch Chrome, chưa phải thiết bị thật.\nMột E2E không đại diện mọi luồng UC. Đây là kết quả mới, giữ nguyên lịch sử FAIL/BLOCKED. Quan sát chính sách đáp án #481 được ghi riêng ở EAM-8034, chưa chạy đủ mọi biến thể.\n",
+    "time_ms": 134240,
+    "filename": "tablet-UI_E2E_LISTENING-all-evidence.zip"
+  },
+  {
+    "case_id": 8032,
+    "device": "tablet",
+    "status": "blocked",
+    "comment": "Lượt UI thực tế tablet-2026-12-03T16-07-14-104Z; UI_E2E_WRITING; tablet; viewport {'width': 820, 'height': 1180, 'mobile': False}.\nThời gian: 2026-12-03T16:11:49.561Z → 2026-12-03T16:14:15.333Z.\nKết quả procedure: BLOCKED. Actual: Blocked: ORACLE_REVIEW_480: parent enum requires contract review; inspect completed behavioural checkpoints separately..\n83 ảnh trong ZIP, kèm execution/checkpoint/state JSON; 17 trạng thái có identity. Bước log đạt 19/19; số bước đạt không đổi kết luận toàn case.\nPC/tablet BLOCKED #480: đã đi qua checkpoint nghiệp vụ nhưng chưa đủ căn cứ expected enum cha. Mobile FAILED tại tìm nút xuất bản: lỗi procedure/khả năng tiếp cận control cần phân loại, không kết luận lỗi sản phẩm từ timeout; các bước sau chưa chạy trong lượt này.\nProcedure SHA256 822e6c56138a0e860364c5fbc7bef1f581df7736d9706f6732a8e330e696ddc6. Triển khai {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T16:07:16.591Z'}; SHA triển khai NOT_VERIFIED. Tablet/mobile chỉ mô phỏng CSS viewport/touch Chrome, chưa phải thiết bị thật.\nMột E2E không đại diện mọi luồng UC. Đây là kết quả mới, giữ nguyên lịch sử FAIL/BLOCKED. Quan sát chính sách đáp án #481 được ghi riêng ở EAM-8034, chưa chạy đủ mọi biến thể.\n",
+    "time_ms": 145772,
+    "filename": "tablet-UI_E2E_WRITING-all-evidence.zip"
+  },
+  {
+    "case_id": 8033,
+    "device": "tablet",
+    "status": "blocked",
+    "comment": "Lượt UI thực tế tablet-2026-12-03T16-07-14-104Z; UI_E2E_SPEAKING; tablet; viewport {'width': 820, 'height': 1180, 'mobile': False}.\nThời gian: 2026-12-03T16:14:15.584Z → 2026-12-03T16:16:40.754Z.\nKết quả procedure: BLOCKED. Actual: Blocked: ORACLE_REVIEW_480: parent enum requires contract review; inspect completed behavioural checkpoints separately..\n83 ảnh trong ZIP, kèm execution/checkpoint/state JSON; 17 trạng thái có identity. Bước log đạt 19/19; số bước đạt không đổi kết luận toàn case.\nPC/tablet BLOCKED #480: đã đi qua checkpoint nghiệp vụ nhưng chưa đủ căn cứ expected enum cha. Mobile FAILED tại tìm nút xuất bản: lỗi procedure/khả năng tiếp cận control cần phân loại, không kết luận lỗi sản phẩm từ timeout; các bước sau chưa chạy trong lượt này.\nProcedure SHA256 822e6c56138a0e860364c5fbc7bef1f581df7736d9706f6732a8e330e696ddc6. Triển khai {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T16:07:16.591Z'}; SHA triển khai NOT_VERIFIED. Tablet/mobile chỉ mô phỏng CSS viewport/touch Chrome, chưa phải thiết bị thật.\nMột E2E không đại diện mọi luồng UC. Đây là kết quả mới, giữ nguyên lịch sử FAIL/BLOCKED. Quan sát chính sách đáp án #481 được ghi riêng ở EAM-8034, chưa chạy đủ mọi biến thể.\n",
+    "time_ms": 145171,
+    "filename": "tablet-UI_E2E_SPEAKING-all-evidence.zip"
+  },
+  {
+    "case_id": 8030,
+    "device": "mobile",
+    "status": "failed",
+    "comment": "Lượt UI thực tế mobile-2026-12-03T16-17-16-597Z; UI_E2E_READING; mobile; viewport {'width': 390, 'height': 844, 'mobile': False}.\nThời gian: 2026-12-03T16:17:28.699Z → 2026-12-03T16:18:38.827Z.\nKết quả procedure: FAILED. Actual: TimeoutError: Missing action /^(Xuất bản bài tập|Publish)$/i\nWait timed out after 10102ms.\n38 ảnh trong ZIP, kèm execution/checkpoint/state JSON; 2 trạng thái có identity. Bước log đạt 13/14; số bước đạt không đổi kết luận toàn case.\nPC/tablet BLOCKED #480: đã đi qua checkpoint nghiệp vụ nhưng chưa đủ căn cứ expected enum cha. Mobile FAILED tại tìm nút xuất bản: lỗi procedure/khả năng tiếp cận control cần phân loại, không kết luận lỗi sản phẩm từ timeout; các bước sau chưa chạy trong lượt này.\nProcedure SHA256 8e462d9a46312a3f8685d1d9c5602224423b54cd5d24c668d4c06d830165606a. Triển khai {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T16:17:19.274Z'}; SHA triển khai NOT_VERIFIED. Tablet/mobile chỉ mô phỏng CSS viewport/touch Chrome, chưa phải thiết bị thật.\nMột E2E không đại diện mọi luồng UC. Đây là kết quả mới, giữ nguyên lịch sử FAIL/BLOCKED. Quan sát chính sách đáp án #481 được ghi riêng ở EAM-8034, chưa chạy đủ mọi biến thể.\n",
+    "time_ms": 70129,
+    "filename": "mobile-UI_E2E_READING-all-evidence.zip"
+  },
+  {
+    "case_id": 8031,
+    "device": "mobile",
+    "status": "failed",
+    "comment": "Lượt UI thực tế mobile-2026-12-03T16-17-16-597Z; UI_E2E_LISTENING; mobile; viewport {'width': 390, 'height': 844, 'mobile': False}.\nThời gian: 2026-12-03T16:18:38.989Z → 2026-12-03T16:19:51.187Z.\nKết quả procedure: FAILED. Actual: TimeoutError: Missing action /^(Xuất bản bài tập|Publish)$/i\nWait timed out after 10222ms.\n38 ảnh trong ZIP, kèm execution/checkpoint/state JSON; 2 trạng thái có identity. Bước log đạt 13/14; số bước đạt không đổi kết luận toàn case.\nPC/tablet BLOCKED #480: đã đi qua checkpoint nghiệp vụ nhưng chưa đủ căn cứ expected enum cha. Mobile FAILED tại tìm nút xuất bản: lỗi procedure/khả năng tiếp cận control cần phân loại, không kết luận lỗi sản phẩm từ timeout; các bước sau chưa chạy trong lượt này.\nProcedure SHA256 8e462d9a46312a3f8685d1d9c5602224423b54cd5d24c668d4c06d830165606a. Triển khai {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T16:17:19.274Z'}; SHA triển khai NOT_VERIFIED. Tablet/mobile chỉ mô phỏng CSS viewport/touch Chrome, chưa phải thiết bị thật.\nMột E2E không đại diện mọi luồng UC. Đây là kết quả mới, giữ nguyên lịch sử FAIL/BLOCKED. Quan sát chính sách đáp án #481 được ghi riêng ở EAM-8034, chưa chạy đủ mọi biến thể.\n",
+    "time_ms": 72198,
+    "filename": "mobile-UI_E2E_LISTENING-all-evidence.zip"
+  },
+  {
+    "case_id": 8032,
+    "device": "mobile",
+    "status": "failed",
+    "comment": "Lượt UI thực tế mobile-2026-12-03T16-17-16-597Z; UI_E2E_WRITING; mobile; viewport {'width': 390, 'height': 844, 'mobile': False}.\nThời gian: 2026-12-03T16:19:51.333Z → 2026-12-03T16:20:57.705Z.\nKết quả procedure: FAILED. Actual: TimeoutError: Missing action /^(Xuất bản bài tập|Publish)$/i\nWait timed out after 10134ms.\n38 ảnh trong ZIP, kèm execution/checkpoint/state JSON; 2 trạng thái có identity. Bước log đạt 13/14; số bước đạt không đổi kết luận toàn case.\nPC/tablet BLOCKED #480: đã đi qua checkpoint nghiệp vụ nhưng chưa đủ căn cứ expected enum cha. Mobile FAILED tại tìm nút xuất bản: lỗi procedure/khả năng tiếp cận control cần phân loại, không kết luận lỗi sản phẩm từ timeout; các bước sau chưa chạy trong lượt này.\nProcedure SHA256 8e462d9a46312a3f8685d1d9c5602224423b54cd5d24c668d4c06d830165606a. Triển khai {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T16:17:19.274Z'}; SHA triển khai NOT_VERIFIED. Tablet/mobile chỉ mô phỏng CSS viewport/touch Chrome, chưa phải thiết bị thật.\nMột E2E không đại diện mọi luồng UC. Đây là kết quả mới, giữ nguyên lịch sử FAIL/BLOCKED. Quan sát chính sách đáp án #481 được ghi riêng ở EAM-8034, chưa chạy đủ mọi biến thể.\n",
+    "time_ms": 66372,
+    "filename": "mobile-UI_E2E_WRITING-all-evidence.zip"
+  },
+  {
+    "case_id": 8033,
+    "device": "mobile",
+    "status": "failed",
+    "comment": "Lượt UI thực tế mobile-2026-12-03T16-17-16-597Z; UI_E2E_SPEAKING; mobile; viewport {'width': 390, 'height': 844, 'mobile': False}.\nThời gian: 2026-12-03T16:20:57.869Z → 2026-12-03T16:22:06.825Z.\nKết quả procedure: FAILED. Actual: TimeoutError: Missing action /^(Xuất bản bài tập|Publish)$/i\nWait timed out after 10212ms.\n38 ảnh trong ZIP, kèm execution/checkpoint/state JSON; 2 trạng thái có identity. Bước log đạt 13/14; số bước đạt không đổi kết luận toàn case.\nPC/tablet BLOCKED #480: đã đi qua checkpoint nghiệp vụ nhưng chưa đủ căn cứ expected enum cha. Mobile FAILED tại tìm nút xuất bản: lỗi procedure/khả năng tiếp cận control cần phân loại, không kết luận lỗi sản phẩm từ timeout; các bước sau chưa chạy trong lượt này.\nProcedure SHA256 8e462d9a46312a3f8685d1d9c5602224423b54cd5d24c668d4c06d830165606a. Triển khai {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-03T16:17:19.274Z'}; SHA triển khai NOT_VERIFIED. Tablet/mobile chỉ mô phỏng CSS viewport/touch Chrome, chưa phải thiết bị thật.\nMột E2E không đại diện mọi luồng UC. Đây là kết quả mới, giữ nguyên lịch sử FAIL/BLOCKED. Quan sát chính sách đáp án #481 được ghi riêng ở EAM-8034, chưa chạy đủ mọi biến thể.\n",
+    "time_ms": 68956,
+    "filename": "mobile-UI_E2E_SPEAKING-all-evidence.zip"
+  }
+]

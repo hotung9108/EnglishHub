@@ -1,0 +1,72 @@
+{
+  "id": "UI_ACC_001",
+  "title": "Role filter counts agree with global paginated totals",
+  "requirement": "UC004",
+  "requirementDecisionIds": [
+    "SRS-UC004"
+  ],
+  "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+  "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+  "steps": "Open Accounts with >10 records → read all role badges → compare role-scoped server totals → change role and reset.",
+  "expected": "Displayed role totals equal the complete matching dataset, independently of current page.",
+  "startedAt": "2026-11-30T13:45:53.345Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-30T13:45:53.346Z",
+      "status": "PASSED",
+      "durationMs": 419
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-30T13:45:53.767Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-30T13:45:53.768Z",
+      "status": "PASSED",
+      "durationMs": 2223
+    },
+    {
+      "phase": "Execution",
+      "description": "Compare visible role counts to independent server totals",
+      "at": "2026-11-30T13:45:56.066Z",
+      "status": "FAILED",
+      "error": "AssertionError: Student total must cover all pages\n\n6 !== 56\n",
+      "stack": "AssertionError [ERR_ASSERTION]: Student total must cover all pages\n\n6 !== 56\n\n    at file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/ui-audit.js:54:297\n    at async Object.step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:76:25)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/ui-audit.js:53:2\n    at async Object.run (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/ui/ui.js:117:7)\n    at async executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:103:5)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/tools/run-ui-audit.mjs:33:16",
+      "durationMs": 2020
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-30T13:45:58.195Z",
+      "status": "PASSED",
+      "durationMs": 41
+    }
+  ],
+  "screenshots": [
+    "UI_ACC_001/001-step.png",
+    "UI_ACC_001/002-failure.png",
+    "UI_ACC_001/003-final.png"
+  ],
+  "evidence": [
+    "UI_ACC_001/role-counts.json",
+    "UI_ACC_001/role-count-oracle.json",
+    "UI_ACC_001/browser-network-and-loading.json",
+    "UI_ACC_001/api-responses.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "FAILED",
+  "reason": "AssertionError: Student total must cover all pages\n\n6 !== 56\n",
+  "failureType": "ASSERTION_MISMATCH",
+  "durationMs": 4892,
+  "finishedAt": "2026-11-30T13:45:58.237Z"
+}

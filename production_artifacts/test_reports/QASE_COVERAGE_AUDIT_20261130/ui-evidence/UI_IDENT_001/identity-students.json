@@ -1,0 +1,118 @@
+{
+  "controls": [
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "Nguyễn Văn A...",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "text",
+      "value": ""
+    },
+    {
+      "disabled": true,
+      "placeholder": "STU2026xxxx",
+      "readOnly": true,
+      "tag": "INPUT",
+      "text": "",
+      "type": "text",
+      "value": "STU20267257"
+    },
+    {
+      "disabled": false,
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "date",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "student@center.edu.vn",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "email",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "Mặc định: Student123!",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "password",
+      "value": "[REDACTED]"
+    },
+    {
+      "disabled": false,
+      "placeholder": "0912-345-678",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "text",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "0988-776-655",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "text",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Tiếp theo: Ghi danh lớp học",
+      "type": "button",
+      "value": ""
+    }
+  ],
+  "requestBodies": [
+    {
+      "at": "2026-11-30T13:47:13.837Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/users/me"
+    },
+    {
+      "at": "2026-11-30T13:47:14.278Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes?page=1&limit=50"
+    }
+  ],
+  "requests": [
+    {
+      "at": "2026-11-30T13:47:13.973Z",
+      "durationMs": 137,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1796046340755031cf2-uiadmin-f8de0ace84@example.invalid",
+        "fullName": "Selenium UiAdmin fideaaceie",
+        "id": 7098,
+        "role": "ADMIN",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    }
+  ],
+  "text": "Thêm học viên mới\n1\nBƯỚC 1\nThông tin cá nhân\n2\nBƯỚC 2\nGhi danh lớp học\nHọ và tên học viên *\nChỉ gồm chữ cái, dấu cách, gạch nối hoặc dấu nháy đơn (2 - 50 ký tự)\nMã định danh (HV Code)\nMã học viên được hệ thống tự động sinh theo chuẩn STU2026xxxx\nNgày sinh (DOB)\nEmail *\nMật khẩu\nSĐT Học viên\nSố điện thoại Phụ huynh\nTiếp theo: Ghi danh lớp học\nXEM TRƯỚC HỌC VIÊN\nHV\nHọ và tên học viên\nSTU20267257\nEmail: —\nSĐT Học viên: —",
+  "url": "https://staging.hotung9108.me/admin/students/create"
+}

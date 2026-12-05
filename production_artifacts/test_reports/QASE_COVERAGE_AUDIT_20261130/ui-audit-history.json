@@ -1,0 +1,742 @@
+{
+  "generatedAt": "2026-11-30T14:40:10.553553+00:00",
+  "runs": [
+    {
+      "path": "test/selenium/reports/ui-audit-2026-11-30T13-34-23-383Z",
+      "runId": "2026-11-30T13:34:23.386Z",
+      "source": {
+        "commit": "fb6c719d27aebb1607a098c497bd2de9cf845123",
+        "dirty": true,
+        "runnerSha256": "2a3d9c3bafe398d53071eabc22ae49e5051d6d4977ebe527415ad902f4ea82ca",
+        "procedureSha256": "44fd0c37e43263b232043622e6f2e3cc82cd13e0fb8081cb9fdadc861408eb7c"
+      },
+      "deployment": {
+        "commit": null,
+        "note": "Public asset identity is recorded; deployed commit not verified.",
+        "status": 200,
+        "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+        "lastModified": "Sun, 29 Nov 2026 13:56:10 GMT",
+        "asset": "/assets/index-0EoMi4FA.js",
+        "at": "2026-11-30T13:34:23.705Z"
+      },
+      "browser": {
+        "name": "chrome",
+        "viewport": "1366x768",
+        "capabilities": {
+          "version": "158.0.8127.38"
+        }
+      },
+      "finishedAt": "2026-11-30T13:35:51.803Z",
+      "cleanupErrors": [],
+      "retainedFixtures": [
+        {
+          "type": "class",
+          "name": "SEL179604566338543ad6c-Main-a4dcc5",
+          "teacherId": 7000,
+          "state": "ARCHIVED",
+          "id": 778,
+          "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+        }
+      ],
+      "results": [
+        {
+          "id": "UI_NAV_001",
+          "status": "FAILED",
+          "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ '/admin/users'\n- '/admin/accounts'\n          ^\n",
+          "startedAt": "2026-11-30T13:34:31.276Z",
+          "finishedAt": "2026-11-30T13:34:34.972Z"
+        },
+        {
+          "id": "UI_ACC_001",
+          "status": "FAILED",
+          "reason": "AssertionError: Student total must cover all pages\n\n6 !== 52\n",
+          "startedAt": "2026-11-30T13:34:34.976Z",
+          "finishedAt": "2026-11-30T13:34:39.462Z"
+        },
+        {
+          "id": "UI_ACC_002",
+          "status": "FAILED",
+          "reason": "AssertionError: Ambiguous action /^Khóa$|^Blocked$/i: 10",
+          "startedAt": "2026-11-30T13:34:39.465Z",
+          "finishedAt": "2026-11-30T13:34:53.589Z"
+        },
+        {
+          "id": "UI_CLASS_002",
+          "status": "FAILED",
+          "reason": "AssertionError: Class settings must expose start and end dates for training-period editing\n\n0 !== 2\n",
+          "startedAt": "2026-11-30T13:34:53.594Z",
+          "finishedAt": "2026-11-30T13:34:58.477Z"
+        },
+        {
+          "id": "UI_CLASS_003",
+          "status": "PASSED",
+          "reason": null,
+          "startedAt": "2026-11-30T13:34:58.480Z",
+          "finishedAt": "2026-11-30T13:35:09.993Z"
+        },
+        {
+          "id": "UI_MEMBER_001",
+          "status": "FAILED",
+          "reason": "TimeoutError: Missing action /^Thành viên.*$|^Danh sách học viên.*$|^Members.*$/i\nWait timed out after 10407ms",
+          "startedAt": "2026-11-30T13:35:09.997Z",
+          "finishedAt": "2026-11-30T13:35:25.962Z"
+        },
+        {
+          "id": "UI_DRAFT_001",
+          "status": "PASSED",
+          "reason": null,
+          "startedAt": "2026-11-30T13:35:25.965Z",
+          "finishedAt": "2026-11-30T13:35:30.784Z"
+        }
+      ]
+    },
+    {
+      "path": "test/selenium/reports/ui-audit-2026-11-30T13-36-27-964Z",
+      "runId": "2026-11-30T13:36:27.966Z",
+      "source": {
+        "commit": "fb6c719d27aebb1607a098c497bd2de9cf845123",
+        "dirty": true,
+        "runnerSha256": "2a3d9c3bafe398d53071eabc22ae49e5051d6d4977ebe527415ad902f4ea82ca",
+        "procedureSha256": "bec8f9bb460332ee4042f66cd7e09cdf492072f4c0e692b302898a2ce4b0f236"
+      },
+      "deployment": {
+        "commit": null,
+        "note": "Public asset identity is recorded; deployed commit not verified.",
+        "status": 200,
+        "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+        "lastModified": "Sun, 29 Nov 2026 13:56:10 GMT",
+        "asset": "/assets/index-0EoMi4FA.js",
+        "at": "2026-11-30T13:36:28.287Z"
+      },
+      "browser": {
+        "name": "chrome",
+        "viewport": "1366x768",
+        "capabilities": {
+          "version": "158.0.8127.38"
+        }
+      },
+      "finishedAt": "2026-11-30T13:42:34.807Z",
+      "cleanupErrors": [],
+      "retainedFixtures": [
+        {
+          "type": "class",
+          "name": "SEL1796045787966747e4b-Main-01ef43",
+          "teacherId": 7020,
+          "state": "ARCHIVED",
+          "id": 780,
+          "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+        }
+      ],
+      "results": [
+        {
+          "id": "UI_ACC_002",
+          "status": "PASSED",
+          "reason": null,
+          "startedAt": "2026-11-30T13:36:37.660Z",
+          "finishedAt": "2026-11-30T13:36:48.705Z"
+        },
+        {
+          "id": "UI_CLASS_001",
+          "status": "FAILED",
+          "reason": "TimeoutError: Missing action /^(Thêm học viên|Add Students|Add Student)$/i\nWait timed out after 10089ms",
+          "startedAt": "2026-11-30T13:36:48.710Z",
+          "finishedAt": "2026-11-30T13:37:08.604Z"
+        },
+        {
+          "id": "UI_TCHR_001",
+          "status": "FAILED",
+          "reason": "TimeoutError: Expected visible text /Tổng quan|Dashboard/i\nWait timed out after 10008ms",
+          "startedAt": "2026-11-30T13:37:08.610Z",
+          "finishedAt": "2026-11-30T13:37:28.511Z"
+        },
+        {
+          "id": "UI_TCHR_002",
+          "status": "FAILED",
+          "reason": "TimeoutError: Expected visible text /Tổng quan|Dashboard/i\nWait timed out after 10207ms",
+          "startedAt": "2026-11-30T13:37:28.515Z",
+          "finishedAt": "2026-11-30T13:37:48.347Z"
+        },
+        {
+          "id": "UI_STDT_001",
+          "status": "FAILED",
+          "reason": "TimeoutError: Expected visible text /Tổng quan|Dashboard/i\nWait timed out after 10196ms",
+          "startedAt": "2026-11-30T13:37:48.351Z",
+          "finishedAt": "2026-11-30T13:38:05.851Z"
+        },
+        {
+          "id": "UI_MEMBER_001",
+          "status": "FAILED",
+          "reason": "AssertionError: Exact member email must be visible",
+          "startedAt": "2026-11-30T13:38:05.854Z",
+          "finishedAt": "2026-11-30T13:38:11.475Z"
+        },
+        {
+          "id": "UI_DRAFT_001",
+          "status": "FAILED",
+          "reason": "TimeoutError: Missing fixture row SEL1796045787966747e4b-WRITING-c63d246cf6\nWait timed out after 10125ms",
+          "startedAt": "2026-11-30T13:38:11.478Z",
+          "finishedAt": "2026-11-30T13:38:27.324Z"
+        },
+        {
+          "id": "UI_E2E_READING",
+          "status": "FAILED",
+          "reason": "AssertionError: Expected values to be strictly equal:\n\n0 !== 7.25\n",
+          "startedAt": "2026-11-30T13:38:27.328Z",
+          "finishedAt": "2026-11-30T13:39:21.717Z"
+        },
+        {
+          "id": "UI_E2E_LISTENING",
+          "status": "FAILED",
+          "reason": "TimeoutError: Missing visible control audio\nWait timed out after 10013ms",
+          "startedAt": "2026-11-30T13:39:21.724Z",
+          "finishedAt": "2026-11-30T13:40:10.221Z"
+        },
+        {
+          "id": "UI_E2E_WRITING",
+          "status": "FAILED",
+          "reason": "TimeoutError: Expected visible text /7[.,]25/\nWait timed out after 10030ms",
+          "startedAt": "2026-11-30T13:40:10.227Z",
+          "finishedAt": "2026-11-30T13:41:19.811Z"
+        },
+        {
+          "id": "UI_E2E_SPEAKING",
+          "status": "FAILED",
+          "reason": "TimeoutError: Missing visible control audio\nWait timed out after 10211ms",
+          "startedAt": "2026-11-30T13:41:19.817Z",
+          "finishedAt": "2026-11-30T13:42:06.225Z"
+        }
+      ]
+    },
+    {
+      "path": "test/selenium/reports/ui-audit-2026-11-30T13-39-22-194Z",
+      "runId": "2026-11-30T13:39:22.198Z",
+      "source": {
+        "commit": "fb6c719d27aebb1607a098c497bd2de9cf845123",
+        "dirty": true,
+        "runnerSha256": "2a3d9c3bafe398d53071eabc22ae49e5051d6d4977ebe527415ad902f4ea82ca",
+        "procedureSha256": "4361ab68899c16dac3959bdec274de36c39c102564f712b7ed90a825ce47769d"
+      },
+      "deployment": {
+        "commit": null,
+        "note": "Public asset identity is recorded; deployed commit not verified.",
+        "status": 200,
+        "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+        "lastModified": "Sun, 29 Nov 2026 13:56:10 GMT",
+        "asset": "/assets/index-0EoMi4FA.js",
+        "at": "2026-11-30T13:39:22.609Z"
+      },
+      "browser": {
+        "name": "chrome",
+        "viewport": "1366x768",
+        "capabilities": {
+          "version": "158.0.8127.38"
+        }
+      },
+      "finishedAt": "2026-11-30T13:40:55.342Z",
+      "cleanupErrors": [],
+      "retainedFixtures": [
+        {
+          "type": "class",
+          "name": "SEL1796045962198bf8818-Main-2cbdc6",
+          "teacherId": 7043,
+          "state": "ARCHIVED",
+          "id": 783,
+          "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+        }
+      ],
+      "results": [
+        {
+          "id": "UI_ACC_002",
+          "status": "FAILED",
+          "reason": "AssertionError: Known matching locked account beyond page1 must be reachable in filtered result",
+          "startedAt": "2026-11-30T13:39:31.758Z",
+          "finishedAt": "2026-11-30T13:39:43.366Z"
+        },
+        {
+          "id": "UI_CLASS_001",
+          "status": "FAILED",
+          "reason": "AssertionError: The expression evaluated to a falsy value:\n\n  assert.ok(roster.data.some(m=>m.studentId===ctx.pool.users.empty.id))\n",
+          "startedAt": "2026-11-30T13:39:43.370Z",
+          "finishedAt": "2026-11-30T13:39:54.580Z"
+        },
+        {
+          "id": "UI_TCHR_001",
+          "status": "PASSED",
+          "reason": null,
+          "startedAt": "2026-11-30T13:39:54.588Z",
+          "finishedAt": "2026-11-30T13:40:04.570Z"
+        },
+        {
+          "id": "UI_TCHR_002",
+          "status": "BLOCKED",
+          "reason": "Blocked: Provisioning behavior captured; approval source for blank-password communication/security policy must be resolved before acceptance.",
+          "startedAt": "2026-11-30T13:40:04.574Z",
+          "finishedAt": "2026-11-30T13:40:15.160Z"
+        },
+        {
+          "id": "UI_STDT_001",
+          "status": "BLOCKED",
+          "reason": "Blocked: User list response omits studentCode/userCode; deployed database cannot be inferred from omitted DTO fields.",
+          "startedAt": "2026-11-30T13:40:15.165Z",
+          "finishedAt": "2026-11-30T13:40:23.093Z"
+        },
+        {
+          "id": "UI_DRAFT_001",
+          "status": "FAILED",
+          "reason": "AssertionError: Exact draft card must have a draft label; filter option labels are not evidence",
+          "startedAt": "2026-11-30T13:40:23.098Z",
+          "finishedAt": "2026-11-30T13:40:30.443Z"
+        }
+      ]
+    },
+    {
+      "path": "test/selenium/reports/ui-audit-2026-11-30T13-41-22-511Z",
+      "runId": "2026-11-30T13:41:22.515Z",
+      "source": {
+        "commit": "fb6c719d27aebb1607a098c497bd2de9cf845123",
+        "dirty": true,
+        "runnerSha256": "2a3d9c3bafe398d53071eabc22ae49e5051d6d4977ebe527415ad902f4ea82ca",
+        "procedureSha256": "975bec0cc060eb05271f40074e633b7f18d8c0ab8aa180cdef46a2134b044055"
+      },
+      "deployment": {
+        "commit": null,
+        "note": "Public asset identity is recorded; deployed commit not verified.",
+        "status": 200,
+        "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+        "lastModified": "Sun, 29 Nov 2026 13:56:10 GMT",
+        "asset": "/assets/index-0EoMi4FA.js",
+        "at": "2026-11-30T13:41:22.755Z"
+      },
+      "browser": {
+        "name": "chrome",
+        "viewport": "1366x768",
+        "capabilities": {
+          "version": "158.0.8127.38"
+        }
+      },
+      "finishedAt": "2026-11-30T13:42:59.447Z",
+      "cleanupErrors": [],
+      "retainedFixtures": [
+        {
+          "type": "class",
+          "name": "SEL17960460825151ef97b-Main-cff6cc",
+          "teacherId": 7067,
+          "state": "ARCHIVED",
+          "id": 786,
+          "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+        }
+      ],
+      "results": [
+        {
+          "id": "UI_E2E_READING",
+          "status": "FAILED",
+          "reason": "Error: GET /submission-modules/1737: HTTP 400 {\"error\":\"Phần làm bài chưa được nộp.\"}",
+          "startedAt": "2026-11-30T13:41:31.916Z",
+          "finishedAt": "2026-11-30T13:42:11.409Z"
+        },
+        {
+          "id": "UI_E2E_LISTENING",
+          "status": "FAILED",
+          "reason": "Error: GET /submission-modules/1738: HTTP 400 {\"error\":\"Phần làm bài chưa được nộp.\"}",
+          "startedAt": "2026-11-30T13:42:11.414Z",
+          "finishedAt": "2026-11-30T13:42:48.533Z"
+        }
+      ]
+    },
+    {
+      "path": "test/selenium/reports/ui-audit-2026-11-30T13-43-09-432Z",
+      "runId": "2026-11-30T13:43:09.435Z",
+      "source": {
+        "commit": "fb6c719d27aebb1607a098c497bd2de9cf845123",
+        "dirty": true,
+        "runnerSha256": "2a3d9c3bafe398d53071eabc22ae49e5051d6d4977ebe527415ad902f4ea82ca",
+        "procedureSha256": "62d64c4c4c3b9b30e5bc7c403506d64535e9db28384c816818134aa4fcc6b84c"
+      },
+      "deployment": {
+        "commit": null,
+        "note": "Public asset identity is recorded; deployed commit not verified.",
+        "status": 200,
+        "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+        "lastModified": "Sun, 29 Nov 2026 13:56:10 GMT",
+        "asset": "/assets/index-0EoMi4FA.js",
+        "at": "2026-11-30T13:43:09.857Z"
+      },
+      "browser": {
+        "name": "chrome",
+        "viewport": "1366x768",
+        "capabilities": {
+          "version": "158.0.8127.38"
+        }
+      },
+      "finishedAt": "2026-11-30T13:47:55.717Z",
+      "cleanupErrors": [],
+      "retainedFixtures": [
+        {
+          "type": "class",
+          "name": "SEL1796046189435dc7431-Main-85492b",
+          "teacherId": 7075,
+          "state": "ARCHIVED",
+          "id": 788,
+          "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+        }
+      ],
+      "results": [
+        {
+          "id": "UI_CLASS_001",
+          "status": "PASSED",
+          "reason": null,
+          "startedAt": "2026-11-30T13:43:18.473Z",
+          "finishedAt": "2026-11-30T13:43:37.357Z"
+        },
+        {
+          "id": "UI_IDENT_001",
+          "status": "PASSED",
+          "reason": null,
+          "startedAt": "2026-11-30T13:43:37.363Z",
+          "finishedAt": "2026-11-30T13:43:42.931Z"
+        },
+        {
+          "id": "UI_WINDOW_001",
+          "status": "FAILED",
+          "reason": "TimeoutError: Expected route /teacher/assignments/create?classId=788\nWait timed out after 10085ms",
+          "startedAt": "2026-11-30T13:43:42.934Z",
+          "finishedAt": "2026-11-30T13:43:55.661Z"
+        },
+        {
+          "id": "UI_E2E_READING",
+          "status": "FAILED",
+          "reason": "AssertionError: Expected values to be strictly equal:\n\n1660 !== 1661\n",
+          "startedAt": "2026-11-30T13:43:55.665Z",
+          "finishedAt": "2026-11-30T13:45:08.194Z"
+        },
+        {
+          "id": "UI_E2E_LISTENING",
+          "status": "FAILED",
+          "reason": "AssertionError: Expected values to be strictly equal:\n\n1662 !== 1663\n",
+          "startedAt": "2026-11-30T13:45:08.200Z",
+          "finishedAt": "2026-11-30T13:46:22.330Z"
+        },
+        {
+          "id": "UI_E2E_WRITING",
+          "status": "FAILED",
+          "reason": "AssertionError: Expected values to be strictly equal:\n\n1664 !== 1665\n",
+          "startedAt": "2026-11-30T13:46:22.337Z",
+          "finishedAt": "2026-11-30T13:47:41.564Z"
+        }
+      ]
+    },
+    {
+      "path": "test/selenium/reports/ui-audit-2026-11-30T13-43-36-796Z",
+      "runId": "2026-11-30T13:43:36.799Z",
+      "source": {
+        "commit": "fb6c719d27aebb1607a098c497bd2de9cf845123",
+        "dirty": true,
+        "runnerSha256": "11bf789f32f8751a29d71248446f60ff4e7b4384de51a333e7b7d701b7d894a4",
+        "procedureSha256": "9753c2d2eb5bd967d024b367c37553af42c44d8302a87b5093f72a402bd08d90"
+      },
+      "deployment": {
+        "commit": null,
+        "note": "Public asset identity is recorded; deployed commit not verified.",
+        "status": 200,
+        "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+        "lastModified": "Sun, 29 Nov 2026 13:56:10 GMT",
+        "asset": "/assets/index-0EoMi4FA.js",
+        "at": "2026-11-30T13:43:37.097Z"
+      },
+      "browser": {
+        "name": "chrome",
+        "viewport": "1366x768",
+        "capabilities": {
+          "version": "158.0.8127.38"
+        }
+      },
+      "finishedAt": "2026-11-30T13:45:11.873Z",
+      "cleanupErrors": [],
+      "retainedFixtures": [
+        {
+          "type": "class",
+          "name": "SEL17960462167995419db-Main-4e61e4",
+          "teacherId": 7083,
+          "state": "ARCHIVED",
+          "id": 791,
+          "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+        }
+      ],
+      "results": [
+        {
+          "id": "UI_E2E_SPEAKING",
+          "status": "FAILED",
+          "reason": "TimeoutError: Real audio metadata must load\nWait timed out after 20005ms",
+          "startedAt": "2026-11-30T13:43:45.533Z",
+          "finishedAt": "2026-11-30T13:45:00.556Z"
+        }
+      ]
+    },
+    {
+      "path": "test/selenium/reports/ui-audit-2026-11-30T13-45-40-752Z",
+      "runId": "2026-11-30T13:45:40.755Z",
+      "source": {
+        "commit": "fb6c719d27aebb1607a098c497bd2de9cf845123",
+        "dirty": true,
+        "runnerSha256": "11bf789f32f8751a29d71248446f60ff4e7b4384de51a333e7b7d701b7d894a4",
+        "procedureSha256": "72acbd4d3fc3b7f4b01b53beed9da91595efba6f81cd50e91e7ac7717eaf67e8"
+      },
+      "deployment": {
+        "commit": null,
+        "note": "Public asset identity is recorded; deployed commit not verified.",
+        "status": 200,
+        "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+        "lastModified": "Sun, 29 Nov 2026 13:56:10 GMT",
+        "asset": "/assets/index-0EoMi4FA.js",
+        "at": "2026-11-30T13:45:41.006Z"
+      },
+      "browser": {
+        "name": "chrome",
+        "viewport": "1366x768",
+        "capabilities": {
+          "version": "158.0.8127.38"
+        }
+      },
+      "finishedAt": "2026-11-30T13:49:50.092Z",
+      "cleanupErrors": [],
+      "retainedFixtures": [
+        {
+          "type": "class",
+          "name": "SEL1796046340755031cf2-Main-b577c9",
+          "teacherId": 7091,
+          "state": "ARCHIVED",
+          "id": 793,
+          "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+        }
+      ],
+      "results": [
+        {
+          "id": "UI_NAV_001",
+          "status": "FAILED",
+          "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ '/admin/users'\n- '/admin/accounts'\n          ^\n",
+          "startedAt": "2026-11-30T13:45:49.830Z",
+          "finishedAt": "2026-11-30T13:45:53.343Z"
+        },
+        {
+          "id": "UI_ACC_001",
+          "status": "FAILED",
+          "reason": "AssertionError: Student total must cover all pages\n\n6 !== 56\n",
+          "startedAt": "2026-11-30T13:45:53.345Z",
+          "finishedAt": "2026-11-30T13:45:58.237Z"
+        },
+        {
+          "id": "UI_ACC_002",
+          "status": "FAILED",
+          "reason": "AssertionError: Known matching locked account beyond page1 must be reachable in filtered result",
+          "startedAt": "2026-11-30T13:45:58.240Z",
+          "finishedAt": "2026-11-30T13:46:10.910Z"
+        },
+        {
+          "id": "UI_CLASS_002",
+          "status": "FAILED",
+          "reason": "AssertionError: Class settings must expose start and end dates for training-period editing\n\n0 !== 2\n",
+          "startedAt": "2026-11-30T13:46:10.915Z",
+          "finishedAt": "2026-11-30T13:46:15.686Z"
+        },
+        {
+          "id": "UI_CLASS_003",
+          "status": "PASSED",
+          "reason": null,
+          "startedAt": "2026-11-30T13:46:15.690Z",
+          "finishedAt": "2026-11-30T13:46:27.615Z"
+        },
+        {
+          "id": "UI_TCHR_001",
+          "status": "PASSED",
+          "reason": null,
+          "startedAt": "2026-11-30T13:46:27.619Z",
+          "finishedAt": "2026-11-30T13:46:38.039Z"
+        },
+        {
+          "id": "UI_TCHR_002",
+          "status": "BLOCKED",
+          "reason": "Blocked: Provisioning behavior captured; approval source for blank-password communication/security policy must be resolved before acceptance.",
+          "startedAt": "2026-11-30T13:46:38.045Z",
+          "finishedAt": "2026-11-30T13:46:48.778Z"
+        },
+        {
+          "id": "UI_STDT_001",
+          "status": "FAILED",
+          "reason": "AssertionError: The input did not match the regular expression /^STD\\d{6}$/. Input:\n\n'STU20262136'\n",
+          "startedAt": "2026-11-30T13:46:48.783Z",
+          "finishedAt": "2026-11-30T13:46:58.137Z"
+        },
+        {
+          "id": "UI_MEMBER_001",
+          "status": "FAILED",
+          "reason": "AssertionError: Exact member email must be visible",
+          "startedAt": "2026-11-30T13:46:58.141Z",
+          "finishedAt": "2026-11-30T13:47:03.514Z"
+        },
+        {
+          "id": "UI_DRAFT_001",
+          "status": "FAILED",
+          "reason": "AssertionError: Exact draft card must have a draft label; filter option labels are not evidence",
+          "startedAt": "2026-11-30T13:47:03.518Z",
+          "finishedAt": "2026-11-30T13:47:09.468Z"
+        },
+        {
+          "id": "UI_IDENT_001",
+          "status": "PASSED",
+          "reason": null,
+          "startedAt": "2026-11-30T13:47:09.472Z",
+          "finishedAt": "2026-11-30T13:47:14.817Z"
+        },
+        {
+          "id": "UI_WINDOW_001",
+          "status": "BLOCKED",
+          "reason": "Blocked: Submission window is present and supported by UC022/open-close contract. Removal is a scope proposal, not a confirmed bug.",
+          "startedAt": "2026-11-30T13:47:14.821Z",
+          "finishedAt": "2026-11-30T13:47:18.637Z"
+        },
+        {
+          "id": "UI_E2E_READING",
+          "status": "FAILED",
+          "reason": "AssertionError: Parent status must agree with completed published grading\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+          "startedAt": "2026-11-30T13:47:18.641Z",
+          "finishedAt": "2026-11-30T13:48:41.860Z"
+        },
+        {
+          "id": "UI_E2E_SPEAKING",
+          "status": "FAILED",
+          "reason": "TimeoutError: Missing action /^Upload File$/i\nWait timed out after 10082ms",
+          "startedAt": "2026-11-30T13:48:41.867Z",
+          "finishedAt": "2026-11-30T13:49:24.184Z"
+        }
+      ]
+    },
+    {
+      "path": "test/selenium/reports/ui-audit-2026-11-30T13-47-03-504Z",
+      "runId": "2026-11-30T13:47:03.507Z",
+      "source": {
+        "commit": "fb6c719d27aebb1607a098c497bd2de9cf845123",
+        "dirty": true,
+        "runnerSha256": "11bf789f32f8751a29d71248446f60ff4e7b4384de51a333e7b7d701b7d894a4",
+        "procedureSha256": "4ddc157509f58b932dc20d9c17668dd0666fbfbdf9c6db60f3b987ded8192214"
+      },
+      "deployment": {
+        "commit": null,
+        "note": "Public asset identity is recorded; deployed commit not verified.",
+        "status": 200,
+        "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+        "lastModified": "Sun, 29 Nov 2026 13:56:10 GMT",
+        "asset": "/assets/index-0EoMi4FA.js",
+        "at": "2026-11-30T13:47:03.746Z"
+      },
+      "browser": {
+        "name": "chrome",
+        "viewport": "1366x768",
+        "capabilities": {
+          "version": "158.0.8127.38"
+        }
+      },
+      "finishedAt": "2026-11-30T13:53:34.098Z",
+      "cleanupErrors": [],
+      "retainedFixtures": [
+        {
+          "type": "class",
+          "name": "SEL1796046423507e079ee-Main-6d6caf",
+          "teacherId": 7115,
+          "state": "ARCHIVED",
+          "id": 795,
+          "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+        }
+      ],
+      "results": [
+        {
+          "id": "UI_STDT_001",
+          "status": "FAILED",
+          "reason": "AssertionError: The input did not match the regular expression /^STD\\d{6}$/. Input:\n\n'STU20261128'\n",
+          "startedAt": "2026-11-30T13:47:13.061Z",
+          "finishedAt": "2026-11-30T13:47:22.535Z"
+        },
+        {
+          "id": "UI_WINDOW_001",
+          "status": "BLOCKED",
+          "reason": "Blocked: Submission window is present and supported by UC022/open-close contract. Removal is a scope proposal, not a confirmed bug.",
+          "startedAt": "2026-11-30T13:47:22.539Z",
+          "finishedAt": "2026-11-30T13:47:26.709Z"
+        },
+        {
+          "id": "UI_E2E_READING",
+          "status": "FAILED",
+          "reason": "AssertionError: Parent status must agree with completed published grading\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+          "startedAt": "2026-11-30T13:47:26.712Z",
+          "finishedAt": "2026-11-30T13:48:46.434Z"
+        },
+        {
+          "id": "UI_E2E_LISTENING",
+          "status": "FAILED",
+          "reason": "AssertionError: Parent status must agree with completed published grading\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+          "startedAt": "2026-11-30T13:48:46.442Z",
+          "finishedAt": "2026-11-30T13:50:17.020Z"
+        },
+        {
+          "id": "UI_E2E_WRITING",
+          "status": "FAILED",
+          "reason": "AssertionError: Parent status must agree with completed published grading\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+          "startedAt": "2026-11-30T13:50:17.025Z",
+          "finishedAt": "2026-11-30T13:51:50.256Z"
+        },
+        {
+          "id": "UI_E2E_SPEAKING",
+          "status": "FAILED",
+          "reason": "AssertionError: Parent status must agree with completed published grading\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+          "startedAt": "2026-11-30T13:51:50.263Z",
+          "finishedAt": "2026-11-30T13:53:19.426Z"
+        }
+      ]
+    },
+    {
+      "path": "test/selenium/reports/ui-audit-2026-11-30T14-38-41-226Z",
+      "runId": "2026-11-30T14:38:41.228Z",
+      "source": {
+        "commit": "fb6c719d27aebb1607a098c497bd2de9cf845123",
+        "dirty": true,
+        "runnerSha256": "11bf789f32f8751a29d71248446f60ff4e7b4384de51a333e7b7d701b7d894a4",
+        "procedureSha256": "3bde2d66ed1cb2dad17d8ecd062685038f3db69af26410fea901defcd636df23"
+      },
+      "deployment": {
+        "commit": null,
+        "note": "Public asset identity is recorded; deployed commit not verified.",
+        "status": 200,
+        "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+        "lastModified": "Sun, 29 Nov 2026 13:56:10 GMT",
+        "asset": "/assets/index-0EoMi4FA.js",
+        "at": "2026-11-30T14:38:41.522Z"
+      },
+      "browser": {
+        "name": "chrome",
+        "viewport": "1366x768",
+        "capabilities": {
+          "version": "158.0.8127.38"
+        }
+      },
+      "finishedAt": "2026-11-30T14:39:41.802Z",
+      "cleanupErrors": [],
+      "retainedFixtures": [],
+      "results": [
+        {
+          "id": "UI_NAV_001",
+          "status": "FAILED",
+          "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ '/admin/users'\n- '/admin/accounts'\n          ^\n",
+          "startedAt": "2026-11-30T14:38:49.866Z",
+          "finishedAt": "2026-11-30T14:39:19.742Z"
+        },
+        {
+          "id": "UI_TCHR_001",
+          "status": "PASSED",
+          "reason": null,
+          "startedAt": "2026-11-30T14:39:19.746Z",
+          "finishedAt": "2026-11-30T14:39:30.978Z"
+        }
+      ]
+    }
+  ],
+  "notice": "Raw outcomes retained, including invalid early procedures. Use UI_REVIEW.md triage and the latest case evidence for acceptance."
+}

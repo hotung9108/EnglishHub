@@ -102,6 +102,7 @@ export async function executeCase(test, scenario, env) {
     phase = 'Execution';
     await scenario.run(ctx, fixture);
     assert.ok(result.log.some(e => e.phase === 'Execution'), 'Scenario must record executed steps');
+    if(result.pendingOracleReviews?.length)throw new Blocked('Required oracle review remains after behavioural checkpoints: '+result.pendingOracleReviews.map(r=>'#'+r.issue+' '+r.field+'='+r.observed).join('; '));
     result.status = 'PASSED';
   } catch (error) { result.status = classify(error, phase); result.reason = safeError(error);
     result.failureType=result.status==='BLOCKED'?'PREREQUISITE_OR_ORACLE':error.code==='ERR_ASSERTION'?'ASSERTION_MISMATCH':/Timeout|NoSuchElement/.test(error.name)?'UI_WAIT_MISMATCH':'AUTOMATION_OR_RUNTIME_ERROR';

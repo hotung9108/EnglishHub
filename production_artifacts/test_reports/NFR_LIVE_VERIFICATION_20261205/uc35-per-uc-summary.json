@@ -1,0 +1,247 @@
+{
+  "UC001": {
+    "cases": 33,
+    "allPassed": 33,
+    "pcP": 33,
+    "tabP": 33,
+    "mobP": 33
+  },
+  "UC002": {
+    "cases": 10,
+    "allPassed": 9,
+    "pcP": 10,
+    "tabP": 10,
+    "mobP": 9
+  },
+  "UC003": {
+    "cases": 23,
+    "allPassed": 23,
+    "pcP": 23,
+    "tabP": 23,
+    "mobP": 23
+  },
+  "UC004": {
+    "cases": 23,
+    "allPassed": 18,
+    "pcP": 20,
+    "tabP": 21,
+    "mobP": 21
+  },
+  "UC005": {
+    "cases": 11,
+    "allPassed": 11,
+    "pcP": 11,
+    "tabP": 11,
+    "mobP": 11
+  },
+  "UC006": {
+    "cases": 11,
+    "allPassed": 9,
+    "pcP": 9,
+    "tabP": 9,
+    "mobP": 9
+  },
+  "UC007": {
+    "cases": 10,
+    "allPassed": 9,
+    "pcP": 9,
+    "tabP": 9,
+    "mobP": 9
+  },
+  "UC008": {
+    "cases": 20,
+    "allPassed": 17,
+    "pcP": 18,
+    "tabP": 18,
+    "mobP": 17
+  },
+  "UC009": {
+    "cases": 11,
+    "allPassed": 9,
+    "pcP": 9,
+    "tabP": 9,
+    "mobP": 9
+  },
+  "UC010": {
+    "cases": 10,
+    "allPassed": 9,
+    "pcP": 10,
+    "tabP": 9,
+    "mobP": 9
+  },
+  "UC011": {
+    "cases": 10,
+    "allPassed": 8,
+    "pcP": 8,
+    "tabP": 8,
+    "mobP": 8
+  },
+  "UC012": {
+    "cases": 26,
+    "allPassed": 19,
+    "pcP": 20,
+    "tabP": 21,
+    "mobP": 21
+  },
+  "UC013": {
+    "cases": 11,
+    "allPassed": 7,
+    "pcP": 7,
+    "tabP": 7,
+    "mobP": 7
+  },
+  "UC014": {
+    "cases": 10,
+    "allPassed": 10,
+    "pcP": 10,
+    "tabP": 10,
+    "mobP": 10
+  },
+  "UC015": {
+    "cases": 10,
+    "allPassed": 8,
+    "pcP": 8,
+    "tabP": 8,
+    "mobP": 8
+  },
+  "UC016": {
+    "cases": 17,
+    "allPassed": 14,
+    "pcP": 14,
+    "tabP": 14,
+    "mobP": 14
+  },
+  "UC017": {
+    "cases": 10,
+    "allPassed": 10,
+    "pcP": 10,
+    "tabP": 10,
+    "mobP": 10
+  },
+  "UC018": {
+    "cases": 11,
+    "allPassed": 6,
+    "pcP": 10,
+    "tabP": 10,
+    "mobP": 6
+  },
+  "UC019": {
+    "cases": 13,
+    "allPassed": 12,
+    "pcP": 12,
+    "tabP": 12,
+    "mobP": 12
+  },
+  "UC020": {
+    "cases": 10,
+    "allPassed": 9,
+    "pcP": 9,
+    "tabP": 9,
+    "mobP": 9
+  },
+  "UC021": {
+    "cases": 12,
+    "allPassed": 9,
+    "pcP": 10,
+    "tabP": 11,
+    "mobP": 10
+  },
+  "UC022": {
+    "cases": 10,
+    "allPassed": 7,
+    "pcP": 9,
+    "tabP": 10,
+    "mobP": 8
+  },
+  "UC023": {
+    "cases": 10,
+    "allPassed": 9,
+    "pcP": 9,
+    "tabP": 9,
+    "mobP": 9
+  },
+  "UC024": {
+    "cases": 14,
+    "allPassed": 13,
+    "pcP": 13,
+    "tabP": 13,
+    "mobP": 13
+  },
+  "UC025": {
+    "cases": 10,
+    "allPassed": 6,
+    "pcP": 8,
+    "tabP": 9,
+    "mobP": 7
+  },
+  "UC026": {
+    "cases": 10,
+    "allPassed": 6,
+    "pcP": 9,
+    "tabP": 8,
+    "mobP": 7
+  },
+  "UC027": {
+    "cases": 11,
+    "allPassed": 10,
+    "pcP": 10,
+    "tabP": 10,
+    "mobP": 10
+  },
+  "UC028": {
+    "cases": 10,
+    "allPassed": 10,
+    "pcP": 10,
+    "tabP": 10,
+    "mobP": 10
+  },
+  "UC029": {
+    "cases": 10,
+    "allPassed": 9,
+    "pcP": 9,
+    "tabP": 9,
+    "mobP": 9
+  },
+  "UC030": {
+    "cases": 12,
+    "allPassed": 12,
+    "pcP": 12,
+    "tabP": 12,
+    "mobP": 12
+  },
+  "UC031": {
+    "cases": 10,
+    "allPassed": 9,
+    "pcP": 9,
+    "tabP": 9,
+    "mobP": 9
+  },
+  "UC032": {
+    "cases": 10,
+    "allPassed": 10,
+    "pcP": 10,
+    "tabP": 10,
+    "mobP": 10
+  },
+  "UC033": {
+    "cases": 10,
+    "allPassed": 9,
+    "pcP": 9,
+    "tabP": 9,
+    "mobP": 9
+  },
+  "UC034": {
+    "cases": 10,
+    "allPassed": 7,
+    "pcP": 8,
+    "tabP": 8,
+    "mobP": 9
+  },
+  "UC035": {
+    "cases": 10,
+    "allPassed": 8,
+    "pcP": 9,
+    "tabP": 8,
+    "mobP": 8
+  }
+}

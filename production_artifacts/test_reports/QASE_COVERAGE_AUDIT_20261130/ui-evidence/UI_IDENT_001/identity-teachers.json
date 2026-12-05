@@ -1,0 +1,467 @@
+{
+  "controls": [
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "Nguyễn Văn A...",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "text",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "Tự sinh hoặc nhập",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "text",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "0912-345-678",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "text",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "teacher@center.edu.vn",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "email",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "Mặc định: [REDACTED]",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "password",
+      "value": "[REDACTED]"
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Tiếp theo: Năng lực chuyên môn",
+      "type": "button",
+      "value": ""
+    }
+  ],
+  "requestBodies": [
+    {
+      "at": "2026-11-30T13:47:12.581Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/users/me"
+    },
+    {
+      "at": "2026-11-30T13:47:13.093Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes?page=1&limit=50"
+    }
+  ],
+  "requests": [
+    {
+      "at": "2026-11-30T13:47:12.788Z",
+      "durationMs": 207,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1796046340755031cf2-uiadmin-f8de0ace84@example.invalid",
+        "fullName": "Selenium UiAdmin fideaaceie",
+        "id": 7098,
+        "role": "ADMIN",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:13.540Z",
+      "durationMs": 446,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-796",
+            "id": 796,
+            "name": "SEL1796046423507e079ee-Foreign-dcd498",
+            "status": "ACTIVE",
+            "teacherId": 7117
+          },
+          {
+            "code": "ENG-795",
+            "id": 795,
+            "name": "SEL1796046423507e079ee-Main-6d6caf",
+            "status": "ACTIVE",
+            "teacherId": 7115
+          },
+          {
+            "code": "ENG-794",
+            "id": 794,
+            "name": "SEL1796046340755031cf2-Foreign-bf14d9",
+            "status": "ACTIVE",
+            "teacherId": 7093
+          },
+          {
+            "code": "ENG-793",
+            "id": 793,
+            "name": "SEL1796046340755031cf2-Main-b577c9",
+            "status": "ACTIVE",
+            "teacherId": 7091
+          },
+          {
+            "code": "ENG-791",
+            "id": 791,
+            "name": "SEL17960462167995419db-Main-4e61e4",
+            "status": "COMPLETED",
+            "teacherId": 7083
+          },
+          {
+            "code": "ENG-790",
+            "id": 790,
+            "name": "SEL1796046189435dc7431-UIClass-1796046200647",
+            "status": "ACTIVE",
+            "teacherId": 7075
+          },
+          {
+            "code": "ENG-789",
+            "id": 789,
+            "name": "SEL1796046189435dc7431-Foreign-6c0c0c",
+            "status": "ACTIVE",
+            "teacherId": 7077
+          },
+          {
+            "code": "ENG-788",
+            "id": 788,
+            "name": "SEL1796046189435dc7431-Main-85492b",
+            "status": "ACTIVE",
+            "teacherId": 7075
+          },
+          {
+            "code": "ENG-786",
+            "id": 786,
+            "name": "SEL17960460825151ef97b-Main-cff6cc",
+            "status": "COMPLETED",
+            "teacherId": 7067
+          },
+          {
+            "code": "ENG-783",
+            "id": 783,
+            "name": "SEL1796045962198bf8818-Main-2cbdc6",
+            "status": "COMPLETED",
+            "teacherId": 7043
+          },
+          {
+            "code": "ENG-780",
+            "id": 780,
+            "name": "SEL1796045787966747e4b-Main-01ef43",
+            "status": "COMPLETED",
+            "teacherId": 7020
+          },
+          {
+            "code": "ENG-778",
+            "id": 778,
+            "name": "SEL179604566338543ad6c-Main-a4dcc5",
+            "status": "COMPLETED",
+            "teacherId": 7000
+          },
+          {
+            "code": "ENG-776",
+            "id": 776,
+            "name": "SEL1796044470886bc70de-Main-8dd26b",
+            "status": "COMPLETED",
+            "teacherId": 6992
+          },
+          {
+            "code": "ENG-769",
+            "id": 769,
+            "name": "SEL179604363611870428e-Main-a710f9",
+            "status": "COMPLETED",
+            "teacherId": 6779
+          },
+          {
+            "code": "ENG-766",
+            "id": 766,
+            "name": "SEL1796043351679a5788c-Main-4718da",
+            "status": "COMPLETED",
+            "teacherId": 6660
+          },
+          {
+            "code": "ENG-765",
+            "id": 765,
+            "name": "SEL17960433142234dbd14-Lighthouse-3f6213",
+            "status": "COMPLETED",
+            "teacherId": 6656
+          },
+          {
+            "code": "ENG-764",
+            "id": 764,
+            "name": "SEL1796027025668b1c06c-Lighthouse-4713c8",
+            "status": "COMPLETED",
+            "teacherId": 6651
+          },
+          {
+            "code": "ENG-762",
+            "id": 762,
+            "name": "SEL1796026949934ddcc0a-Main-aec07d",
+            "status": "COMPLETED",
+            "teacherId": 6642
+          },
+          {
+            "code": "ENG-760",
+            "id": 760,
+            "name": "SEL1796026823710ef83b9-Main-83d27c",
+            "status": "COMPLETED",
+            "teacherId": 6634
+          },
+          {
+            "code": "ENG-759",
+            "id": 759,
+            "name": "SEL17960267464702d0613-Foreign-4c0ddd",
+            "status": "ACTIVE",
+            "teacherId": 6628
+          },
+          {
+            "code": "ENG-758",
+            "id": 758,
+            "name": "SEL17960267464702d0613-Main-71b990",
+            "status": "ACTIVE",
+            "teacherId": 6626
+          },
+          {
+            "code": "ENG-757",
+            "id": 757,
+            "name": "SEL1795961247071fff585-Foreign-36b083",
+            "status": "ACTIVE",
+            "teacherId": 6618
+          },
+          {
+            "code": "ENG-756",
+            "id": 756,
+            "name": "SEL1795961247071fff585-Main-daa4a8",
+            "status": "ACTIVE",
+            "teacherId": 6616
+          },
+          {
+            "code": "ENG-755",
+            "id": 755,
+            "name": "SEL17959612075714f0410-Foreign-bbb313",
+            "status": "ACTIVE",
+            "teacherId": 6610
+          },
+          {
+            "code": "ENG-754",
+            "id": 754,
+            "name": "SEL17959612075714f0410-Main-48b491",
+            "status": "ACTIVE",
+            "teacherId": 6608
+          },
+          {
+            "code": "ENG-753",
+            "id": 753,
+            "name": "SEL179596107317150e3c7-CustomClassTest-603c14",
+            "status": "ACTIVE",
+            "teacherId": 6600
+          },
+          {
+            "code": "ENG-752",
+            "id": 752,
+            "name": "SEL179596107317150e3c7-AutoClassB-b4c417",
+            "status": "ACTIVE",
+            "teacherId": 6600
+          },
+          {
+            "code": "ENG-751",
+            "id": 751,
+            "name": "SEL179596107317150e3c7-AutoClassA-1a4391",
+            "status": "ACTIVE",
+            "teacherId": 6600
+          },
+          {
+            "code": "ENG-750",
+            "id": 750,
+            "name": "SEL179596107317150e3c7-Foreign-8a38dc",
+            "status": "ACTIVE",
+            "teacherId": 6602
+          },
+          {
+            "code": "ENG-749",
+            "id": 749,
+            "name": "SEL179596107317150e3c7-Main-3e8743",
+            "status": "ACTIVE",
+            "teacherId": 6600
+          },
+          {
+            "code": "ENG-748",
+            "id": 748,
+            "name": "Lớp học của Tuấn 100",
+            "status": "ACTIVE",
+            "teacherId": 2
+          },
+          {
+            "code": "ENG-747",
+            "id": 747,
+            "name": "SEL1795960928768ddbd13-Foreign-24da88",
+            "status": "ACTIVE",
+            "teacherId": 6594
+          },
+          {
+            "code": "ENG-746",
+            "id": 746,
+            "name": "SEL1795960928768ddbd13-Main-a9fc20",
+            "status": "ACTIVE",
+            "teacherId": 6592
+          },
+          {
+            "code": "ENG-744",
+            "id": 744,
+            "name": "SEL1795883263132899151-Main-045674",
+            "status": "ACTIVE",
+            "teacherId": 6583
+          },
+          {
+            "code": "ENG-742",
+            "id": 742,
+            "name": "SEL1795883198046a6e25c-Main-78aa9b",
+            "status": "COMPLETED",
+            "teacherId": 6574
+          },
+          {
+            "code": "ENG-740",
+            "id": 740,
+            "name": "SEL1795883171798e14003-Main-2927c1",
+            "status": "COMPLETED",
+            "teacherId": 6566
+          },
+          {
+            "code": "ENG-735",
+            "id": 735,
+            "name": "SEL179588311375374ff4b-Main-55f6eb",
+            "status": "COMPLETED",
+            "teacherId": 6557
+          },
+          {
+            "code": "ENG-733",
+            "id": 733,
+            "name": "SEL1795882826281a63f0a-Main-2c6831",
+            "status": "COMPLETED",
+            "teacherId": 6549
+          },
+          {
+            "code": "ENG-731",
+            "id": 731,
+            "name": "SEL17958825438915769ea-Main-1e200f",
+            "status": "COMPLETED",
+            "teacherId": 6539
+          },
+          {
+            "code": "ENG-729",
+            "id": 729,
+            "name": "SEL1795882241972f67a74-Main-317cc0",
+            "status": "COMPLETED",
+            "teacherId": 6531
+          },
+          {
+            "code": "ENG-727",
+            "id": 727,
+            "name": "SEL1795882186154480c12-Main-a2da39",
+            "status": "COMPLETED",
+            "teacherId": 6523
+          },
+          {
+            "code": "ENG-725",
+            "id": 725,
+            "name": "SEL17958821431218f020e-Main-8ca368",
+            "status": "COMPLETED",
+            "teacherId": 6515
+          },
+          {
+            "code": "ENG-721",
+            "id": 721,
+            "name": "SEL17958820346075d278a-Main-a54830",
+            "status": "COMPLETED",
+            "teacherId": 6496
+          },
+          {
+            "code": "ENG-719",
+            "id": 719,
+            "name": "SEL1795881914292321be6-Main-2d85d2",
+            "status": "COMPLETED",
+            "teacherId": 6548
+          },
+          {
+            "code": "ENG-717",
+            "id": 717,
+            "name": "SEL1795881913654e67a92-Main-14da66",
+            "status": "COMPLETED",
+            "teacherId": 6479
+          },
+          {
+            "code": "ENG-715",
+            "id": 715,
+            "name": "SEL1795880878844201396-Main-1abda1",
+            "status": "COMPLETED",
+            "teacherId": 6469
+          },
+          {
+            "code": "ENG-713",
+            "id": 713,
+            "name": "SEL1795880868722cf1f7c-Main-f0f867",
+            "status": "COMPLETED",
+            "teacherId": 6547
+          },
+          {
+            "code": "ENG-711",
+            "id": 711,
+            "name": "SEL1795880621294396635-Main-c8980c",
+            "status": "COMPLETED",
+            "teacherId": 6454
+          },
+          {
+            "code": "ENG-709",
+            "id": 709,
+            "name": "SEL1795880482070f2fabf-Main-1b5e0a",
+            "status": "COMPLETED",
+            "teacherId": 6446
+          },
+          {
+            "code": "ENG-707",
+            "id": 707,
+            "name": "SEL1795793462091a68b4a-Main-88a40d",
+            "status": "COMPLETED",
+            "teacherId": 6436
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 281
+        }
+      },
+      "status": 200
+    }
+  ],
+  "text": "Thêm giáo viên mới\n1\nBƯỚC 1\nThông tin cá nhân\n2\nBƯỚC 2\nChuyên môn & Chứng chỉ\n3\nBƯỚC 3\nPhân công lớp & Lưu\nHọ và tên giảng viên *\nChỉ gồm chữ cái, dấu cách, gạch nối hoặc dấu nháy đơn (2 - 50 ký tự)\nMã định danh (GV Code)\nSố điện thoại\nEmail *\nMật khẩu khởi tạo\nTiếp theo: Năng lực chuyên môn\nXEM TRƯỚC GIẢNG VIÊN\nGV\nHọ và tên giảng viên\nGV-NEW\nEmail: —\nSĐT: —",
+  "url": "https://staging.hotung9108.me/admin/teachers/create"
+}

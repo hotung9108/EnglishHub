@@ -51,7 +51,15 @@ async function dashboard({ driver, baseUrl, step }, role) {
     await driver.wait(until.urlIs(new URL(`/${role}/dashboard`, baseUrl).href), 10000);
     assert.equal(await token(driver), true, 'Dashboard phải có phiên xác thực');
     const link = await driver.wait(until.elementLocated(By.css(`a[href="/${role}/dashboard"]`)), 10000);
-    await driver.wait(until.elementIsVisible(link), 10000);
+    // A collapsed mobile drawer is expected, not a failed login. Exercise its
+    // visible menu button before checking the dashboard navigation control.
+    if(!await link.isDisplayed()){
+      const menu=await driver.wait(until.elementLocated(By.css('.mobile-header-menu-btn')),10000);
+      await driver.wait(until.elementIsVisible(menu),10000);await menu.click();
+      await driver.wait(until.elementIsVisible(link),10000);await link.click();
+    }
+    const main=await driver.wait(until.elementLocated(By.css('main')),10000);
+    await driver.wait(until.elementIsVisible(main),10000);
   });
 }
 
@@ -130,7 +138,13 @@ async function loginScreen({ driver, baseUrl }) {
 
 async function logout(ctx) {
   await ctx.step('Mở menu cá nhân và chọn Đăng xuất', async () => {
-    await ctx.driver.findElement(By.css('button.sidebar-user-card')).click();
+    const card=await ctx.driver.findElement(By.css('button.sidebar-user-card'));
+    if(!await card.isDisplayed()){
+      const menu=await ctx.driver.wait(until.elementLocated(By.css('.mobile-header-menu-btn')),10000);
+      await ctx.driver.wait(until.elementIsVisible(menu),10000);await menu.click();
+      await ctx.driver.wait(until.elementIsVisible(card),10000);
+    }
+    await card.click();
     await ctx.driver.findElement(By.css('.sidebar-popover-footer button.danger')).click();
     await loginScreen(ctx);
   });

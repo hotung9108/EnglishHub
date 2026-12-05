@@ -1,0 +1,2821 @@
+{
+  "controls": [
+    {
+      "ariaLabel": null,
+      "className": "breadcrumb-link",
+      "href": "/admin/dashboard",
+      "placeholder": null,
+      "tag": "A",
+      "text": "Admin",
+      "title": "",
+      "type": ""
+    },
+    {
+      "ariaLabel": null,
+      "className": "breadcrumb-link",
+      "href": "/admin/classes",
+      "placeholder": null,
+      "tag": "A",
+      "text": "Quản lý lớp học",
+      "title": "",
+      "type": ""
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Đóng lớp",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": "Đổi GV",
+      "className": "adm-change-teacher-btn",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Đổi GV",
+      "title": "Đổi giáo viên phụ trách",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "adm-pill active",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Danh sách học viên\n150",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "adm-pill ",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Bài tập & Điểm số\n0",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "adm-pill ",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Cài đặt lớp học",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-primary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Chọn học viên có sẵn",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Thêm mới",
+      "title": "Thêm học viên mới",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Hồ sơ",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Chuyển lớp",
+      "title": "Điều chuyển học viên sang lớp khác",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm text-error",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Xóa khỏi lớp",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Hồ sơ",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Chuyển lớp",
+      "title": "Điều chuyển học viên sang lớp khác",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm text-error",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Xóa khỏi lớp",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Hồ sơ",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Chuyển lớp",
+      "title": "Điều chuyển học viên sang lớp khác",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm text-error",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Xóa khỏi lớp",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Hồ sơ",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Chuyển lớp",
+      "title": "Điều chuyển học viên sang lớp khác",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm text-error",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Xóa khỏi lớp",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Hồ sơ",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Chuyển lớp",
+      "title": "Điều chuyển học viên sang lớp khác",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm text-error",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Xóa khỏi lớp",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Hồ sơ",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Chuyển lớp",
+      "title": "Điều chuyển học viên sang lớp khác",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm text-error",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Xóa khỏi lớp",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Hồ sơ",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Chuyển lớp",
+      "title": "Điều chuyển học viên sang lớp khác",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm text-error",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Xóa khỏi lớp",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Hồ sơ",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Chuyển lớp",
+      "title": "Điều chuyển học viên sang lớp khác",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm text-error",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Xóa khỏi lớp",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Hồ sơ",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Chuyển lớp",
+      "title": "Điều chuyển học viên sang lớp khác",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm text-error",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Xóa khỏi lớp",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Hồ sơ",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Chuyển lớp",
+      "title": "Điều chuyển học viên sang lớp khác",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm text-error",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Xóa khỏi lớp",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": "Số mục trên mỗi trang",
+      "className": "eh-pagination-select",
+      "href": null,
+      "placeholder": null,
+      "tag": "SELECT",
+      "text": "5\n10\n20",
+      "title": "",
+      "type": "select-one"
+    },
+    {
+      "ariaLabel": "Trang đầu",
+      "className": "eh-pagination-btn eh-pagination-nav-btn",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Trang đầu",
+      "type": "button"
+    },
+    {
+      "ariaLabel": "Trang trước",
+      "className": "eh-pagination-btn eh-pagination-nav-btn",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Trang trước",
+      "type": "button"
+    },
+    {
+      "ariaLabel": "Trang 1",
+      "className": "eh-pagination-btn active",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "1",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": "Trang 2",
+      "className": "eh-pagination-btn ",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "2",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": "Trang 3",
+      "className": "eh-pagination-btn ",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "3",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": "Trang 4",
+      "className": "eh-pagination-btn ",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "4",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": "Trang 5",
+      "className": "eh-pagination-btn ",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "5",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": "Trang 15",
+      "className": "eh-pagination-btn ",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "15",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": "Trang sau",
+      "className": "eh-pagination-btn eh-pagination-nav-btn",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Trang sau",
+      "type": "button"
+    },
+    {
+      "ariaLabel": "Trang cuối",
+      "className": "eh-pagination-btn eh-pagination-nav-btn",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Trang cuối",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "input",
+      "href": null,
+      "placeholder": "Tìm kiếm học viên theo tên, email, mã HV...",
+      "tag": "INPUT",
+      "text": "",
+      "title": "",
+      "type": "text"
+    },
+    {
+      "ariaLabel": null,
+      "className": "",
+      "href": null,
+      "placeholder": "",
+      "tag": "INPUT",
+      "text": "",
+      "title": "",
+      "type": "checkbox"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Hủy",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-primary",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Thêm vào lớp",
+      "title": "",
+      "type": "button"
+    }
+  ],
+  "errors": [],
+  "loading": [
+    {
+      "at": "2026-11-30T13:02:08.182Z",
+      "buttons": [
+        {
+          "disabled": true,
+          "spinner": false,
+          "text": "Đang xác thực..."
+        }
+      ],
+      "route": "/login"
+    }
+  ],
+  "requests": [
+    {
+      "at": "2026-11-30T13:02:08.849Z",
+      "durationMs": 665,
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "query": "",
+      "response": {
+        "accessToken": "[REDACTED]",
+        "message": "Đăng nhập thành công.",
+        "refreshToken": "[REDACTED]",
+        "user": {
+          "email": "sel17960437159355debcc-uiadmin-7752dd28e7@example.invalid",
+          "fullName": "Selenium UiAdmin hhfcddcieh",
+          "id": 6833,
+          "role": "ADMIN"
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:02:09.114Z",
+      "durationMs": 265,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel17960437159355debcc-uiadmin-7752dd28e7@example.invalid",
+        "fullName": "Selenium UiAdmin hhfcddcieh",
+        "id": 6833,
+        "role": "ADMIN",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:02:09.583Z",
+      "durationMs": 325,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=1",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-772",
+            "id": 772,
+            "name": "SEL17960437159355debcc-Foreign-f5bd79",
+            "status": "ACTIVE",
+            "teacherId": 6828
+          }
+        ],
+        "pagination": {
+          "limit": 1,
+          "page": 1,
+          "total": 272
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:02:09.598Z",
+      "durationMs": 340,
+      "method": "GET",
+      "path": "/api/v1/admin/users",
+      "query": "?page=1&limit=1&role=TEACHER",
+      "response": {
+        "data": [
+          {
+            "email": "tran.anh.thang@gmail.com",
+            "fullName": "Trần Anh Thắng",
+            "id": 2,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 1,
+          "page": 1,
+          "total": 40
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:02:09.661Z",
+      "durationMs": 404,
+      "method": "GET",
+      "path": "/api/v1/admin/users",
+      "query": "?page=1&limit=1&role=STUDENT",
+      "response": {
+        "data": [
+          {
+            "email": "nguyen.dieu.mai@gmail.com",
+            "fullName": "Nguyễn Diệu Mai",
+            "id": 3,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 1,
+          "page": 1,
+          "total": 212
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:02:09.813Z",
+      "durationMs": 555,
+      "method": "GET",
+      "path": "/api/v1/reports/classes",
+      "query": "?limit=6",
+      "response": {
+        "data": [
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 772,
+            "className": "SEL17960437159355debcc-Foreign-f5bd79",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 771,
+            "className": "SEL17960437159355debcc-Main-d6102a",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 769,
+            "className": "SEL179604363611870428e-Main-a710f9",
+            "completionRatePercent": 0,
+            "status": "COMPLETED"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 768,
+            "className": "SEL1796043351679a5788c-DecisionFull-bbb13d",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 767,
+            "className": "SEL1796043351679a5788c-Foreign-72e0e1",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 6,
+            "averageScorePercent": 85,
+            "classId": 766,
+            "className": "SEL1796043351679a5788c-Main-4718da",
+            "completionRatePercent": 50,
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 6,
+          "page": 1,
+          "total": 26
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:02:09.996Z",
+      "durationMs": 738,
+      "method": "GET",
+      "path": "/api/v1/reports/overview",
+      "query": "",
+      "response": {
+        "assignedAssignmentCount": 38,
+        "averageScorePercent": 90.46,
+        "classCount": 26,
+        "completionRatePercent": 19.26,
+        "pendingByStatus": {
+          "AI_GRADED": 1,
+          "FAILED": 7,
+          "PENDING": 17
+        },
+        "pendingGradingCount": 25
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:04:23.661Z",
+      "durationMs": 486,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-773",
+            "id": 773,
+            "name": "SEL17960437159355debcc-DecisionFull-d1c793",
+            "status": "ACTIVE",
+            "teacherId": 6826
+          },
+          {
+            "code": "ENG-772",
+            "id": 772,
+            "name": "SEL17960437159355debcc-Foreign-f5bd79",
+            "status": "ACTIVE",
+            "teacherId": 6828
+          },
+          {
+            "code": "ENG-771",
+            "id": 771,
+            "name": "SEL17960437159355debcc-Main-d6102a",
+            "status": "ACTIVE",
+            "teacherId": 6826
+          },
+          {
+            "code": "ENG-769",
+            "id": 769,
+            "name": "SEL179604363611870428e-Main-a710f9",
+            "status": "COMPLETED",
+            "teacherId": 6779
+          },
+          {
+            "code": "ENG-766",
+            "id": 766,
+            "name": "SEL1796043351679a5788c-Main-4718da",
+            "status": "COMPLETED",
+            "teacherId": 6660
+          },
+          {
+            "code": "ENG-765",
+            "id": 765,
+            "name": "SEL17960433142234dbd14-Lighthouse-3f6213",
+            "status": "COMPLETED",
+            "teacherId": 6656
+          },
+          {
+            "code": "ENG-764",
+            "id": 764,
+            "name": "SEL1796027025668b1c06c-Lighthouse-4713c8",
+            "status": "COMPLETED",
+            "teacherId": 6651
+          },
+          {
+            "code": "ENG-762",
+            "id": 762,
+            "name": "SEL1796026949934ddcc0a-Main-aec07d",
+            "status": "COMPLETED",
+            "teacherId": 6642
+          },
+          {
+            "code": "ENG-760",
+            "id": 760,
+            "name": "SEL1796026823710ef83b9-Main-83d27c",
+            "status": "COMPLETED",
+            "teacherId": 6634
+          },
+          {
+            "code": "ENG-759",
+            "id": 759,
+            "name": "SEL17960267464702d0613-Foreign-4c0ddd",
+            "status": "ACTIVE",
+            "teacherId": 6628
+          },
+          {
+            "code": "ENG-758",
+            "id": 758,
+            "name": "SEL17960267464702d0613-Main-71b990",
+            "status": "ACTIVE",
+            "teacherId": 6626
+          },
+          {
+            "code": "ENG-757",
+            "id": 757,
+            "name": "SEL1795961247071fff585-Foreign-36b083",
+            "status": "ACTIVE",
+            "teacherId": 6618
+          },
+          {
+            "code": "ENG-756",
+            "id": 756,
+            "name": "SEL1795961247071fff585-Main-daa4a8",
+            "status": "ACTIVE",
+            "teacherId": 6616
+          },
+          {
+            "code": "ENG-755",
+            "id": 755,
+            "name": "SEL17959612075714f0410-Foreign-bbb313",
+            "status": "ACTIVE",
+            "teacherId": 6610
+          },
+          {
+            "code": "ENG-754",
+            "id": 754,
+            "name": "SEL17959612075714f0410-Main-48b491",
+            "status": "ACTIVE",
+            "teacherId": 6608
+          },
+          {
+            "code": "ENG-753",
+            "id": 753,
+            "name": "SEL179596107317150e3c7-CustomClassTest-603c14",
+            "status": "ACTIVE",
+            "teacherId": 6600
+          },
+          {
+            "code": "ENG-752",
+            "id": 752,
+            "name": "SEL179596107317150e3c7-AutoClassB-b4c417",
+            "status": "ACTIVE",
+            "teacherId": 6600
+          },
+          {
+            "code": "ENG-751",
+            "id": 751,
+            "name": "SEL179596107317150e3c7-AutoClassA-1a4391",
+            "status": "ACTIVE",
+            "teacherId": 6600
+          },
+          {
+            "code": "ENG-750",
+            "id": 750,
+            "name": "SEL179596107317150e3c7-Foreign-8a38dc",
+            "status": "ACTIVE",
+            "teacherId": 6602
+          },
+          {
+            "code": "ENG-749",
+            "id": 749,
+            "name": "SEL179596107317150e3c7-Main-3e8743",
+            "status": "ACTIVE",
+            "teacherId": 6600
+          },
+          {
+            "code": "ENG-748",
+            "id": 748,
+            "name": "Lớp học của Tuấn 100",
+            "status": "ACTIVE",
+            "teacherId": 2
+          },
+          {
+            "code": "ENG-747",
+            "id": 747,
+            "name": "SEL1795960928768ddbd13-Foreign-24da88",
+            "status": "ACTIVE",
+            "teacherId": 6594
+          },
+          {
+            "code": "ENG-746",
+            "id": 746,
+            "name": "SEL1795960928768ddbd13-Main-a9fc20",
+            "status": "ACTIVE",
+            "teacherId": 6592
+          },
+          {
+            "code": "ENG-744",
+            "id": 744,
+            "name": "SEL1795883263132899151-Main-045674",
+            "status": "ACTIVE",
+            "teacherId": 6583
+          },
+          {
+            "code": "ENG-742",
+            "id": 742,
+            "name": "SEL1795883198046a6e25c-Main-78aa9b",
+            "status": "COMPLETED",
+            "teacherId": 6574
+          },
+          {
+            "code": "ENG-740",
+            "id": 740,
+            "name": "SEL1795883171798e14003-Main-2927c1",
+            "status": "COMPLETED",
+            "teacherId": 6566
+          },
+          {
+            "code": "ENG-735",
+            "id": 735,
+            "name": "SEL179588311375374ff4b-Main-55f6eb",
+            "status": "COMPLETED",
+            "teacherId": 6557
+          },
+          {
+            "code": "ENG-733",
+            "id": 733,
+            "name": "SEL1795882826281a63f0a-Main-2c6831",
+            "status": "COMPLETED",
+            "teacherId": 6549
+          },
+          {
+            "code": "ENG-731",
+            "id": 731,
+            "name": "SEL17958825438915769ea-Main-1e200f",
+            "status": "COMPLETED",
+            "teacherId": 6539
+          },
+          {
+            "code": "ENG-729",
+            "id": 729,
+            "name": "SEL1795882241972f67a74-Main-317cc0",
+            "status": "COMPLETED",
+            "teacherId": 6531
+          },
+          {
+            "code": "ENG-727",
+            "id": 727,
+            "name": "SEL1795882186154480c12-Main-a2da39",
+            "status": "COMPLETED",
+            "teacherId": 6523
+          },
+          {
+            "code": "ENG-725",
+            "id": 725,
+            "name": "SEL17958821431218f020e-Main-8ca368",
+            "status": "COMPLETED",
+            "teacherId": 6515
+          },
+          {
+            "code": "ENG-721",
+            "id": 721,
+            "name": "SEL17958820346075d278a-Main-a54830",
+            "status": "COMPLETED",
+            "teacherId": 6496
+          },
+          {
+            "code": "ENG-719",
+            "id": 719,
+            "name": "SEL1795881914292321be6-Main-2d85d2",
+            "status": "COMPLETED",
+            "teacherId": 6548
+          },
+          {
+            "code": "ENG-717",
+            "id": 717,
+            "name": "SEL1795881913654e67a92-Main-14da66",
+            "status": "COMPLETED",
+            "teacherId": 6479
+          },
+          {
+            "code": "ENG-715",
+            "id": 715,
+            "name": "SEL1795880878844201396-Main-1abda1",
+            "status": "COMPLETED",
+            "teacherId": 6469
+          },
+          {
+            "code": "ENG-713",
+            "id": 713,
+            "name": "SEL1795880868722cf1f7c-Main-f0f867",
+            "status": "COMPLETED",
+            "teacherId": 6547
+          },
+          {
+            "code": "ENG-711",
+            "id": 711,
+            "name": "SEL1795880621294396635-Main-c8980c",
+            "status": "COMPLETED",
+            "teacherId": 6454
+          },
+          {
+            "code": "ENG-709",
+            "id": 709,
+            "name": "SEL1795880482070f2fabf-Main-1b5e0a",
+            "status": "COMPLETED",
+            "teacherId": 6446
+          },
+          {
+            "code": "ENG-707",
+            "id": 707,
+            "name": "SEL1795793462091a68b4a-Main-88a40d",
+            "status": "COMPLETED",
+            "teacherId": 6436
+          },
+          {
+            "code": "ENG-705",
+            "id": 705,
+            "name": "SEL1795793416082718b97-Main-fcd6fa",
+            "status": "COMPLETED",
+            "teacherId": 6426
+          },
+          {
+            "code": "ENG-703",
+            "id": 703,
+            "name": "SEL1795793368341d74182-Main-cde3f6",
+            "status": "COMPLETED",
+            "teacherId": 6416
+          },
+          {
+            "code": "ENG-701",
+            "id": 701,
+            "name": "SEL1795793323281493aa9-Main-dc489a",
+            "status": "COMPLETED",
+            "teacherId": 6406
+          },
+          {
+            "code": "ENG-699",
+            "id": 699,
+            "name": "SEL17957932811188d0f1a-Main-ffd00e",
+            "status": "COMPLETED",
+            "teacherId": 6396
+          },
+          {
+            "code": "ENG-697",
+            "id": 697,
+            "name": "SEL1795793179091631b13-Main-eecaa5",
+            "status": "COMPLETED",
+            "teacherId": 6386
+          },
+          {
+            "code": "ENG-695",
+            "id": 695,
+            "name": "SEL1795793009907fc85cd-Main-1ca8d1",
+            "status": "COMPLETED",
+            "teacherId": 6375
+          },
+          {
+            "code": "ENG-693",
+            "id": 693,
+            "name": "SEL1795619004450add929-Main-36fa1c",
+            "status": "COMPLETED",
+            "teacherId": 6367
+          },
+          {
+            "code": "ENG-691",
+            "id": 691,
+            "name": "SEL17956189228764616a0-Main-0e3661",
+            "status": "COMPLETED",
+            "teacherId": 6359
+          },
+          {
+            "code": "ENG-688",
+            "id": 688,
+            "name": "SEL17956185954687f0cb1-Main-472978",
+            "status": "COMPLETED",
+            "teacherId": 6350
+          },
+          {
+            "code": "ENG-687",
+            "id": 687,
+            "name": "SEL1795617841064cbc3ee-UC031ExtClass-e98ec6",
+            "status": "COMPLETED",
+            "teacherId": 6339
+          },
+          {
+            "code": "ENG-686",
+            "id": 686,
+            "name": "SEL1795617841064cbc3ee-UC031ExtClass-8cab49",
+            "status": "COMPLETED",
+            "teacherId": 6339
+          },
+          {
+            "code": "ENG-685",
+            "id": 685,
+            "name": "SEL1795617841064cbc3ee-UC031ExtClass-8acf71",
+            "status": "COMPLETED",
+            "teacherId": 6339
+          },
+          {
+            "code": "ENG-683",
+            "id": 683,
+            "name": "SEL1795617841064cbc3ee-Main-934d36",
+            "status": "COMPLETED",
+            "teacherId": 6339
+          },
+          {
+            "code": "ENG-681",
+            "id": 681,
+            "name": "SEL1795617354281b2f529-Main-a8f663",
+            "status": "COMPLETED",
+            "teacherId": 6331
+          },
+          {
+            "code": "ENG-674",
+            "id": 674,
+            "name": "SEL179561695639183d4eb-RES_007-7d1cf6",
+            "status": "COMPLETED",
+            "teacherId": 6320
+          },
+          {
+            "code": "ENG-672",
+            "id": 672,
+            "name": "SEL179561695639183d4eb-Main-06a343",
+            "status": "COMPLETED",
+            "teacherId": 6320
+          },
+          {
+            "code": "ENG-670",
+            "id": 670,
+            "name": "SEL1795616717483bbd5a7-Main-7ade14",
+            "status": "COMPLETED",
+            "teacherId": 6312
+          },
+          {
+            "code": "ENG-668",
+            "id": 668,
+            "name": "SEL1795616409554273858-Main-b3d71d",
+            "status": "COMPLETED",
+            "teacherId": 6304
+          },
+          {
+            "code": "ENG-666",
+            "id": 666,
+            "name": "SEL17955378392946cd27c-Main-43669f",
+            "status": "COMPLETED",
+            "teacherId": 6296
+          },
+          {
+            "code": "ENG-662",
+            "id": 662,
+            "name": "SEL17955359857888d58e5-Main-c1cfed",
+            "status": "COMPLETED",
+            "teacherId": 6279
+          },
+          {
+            "code": "ENG-660",
+            "id": 660,
+            "name": "SEL1795535891138f5bbfd-Main-a4db68",
+            "status": "COMPLETED",
+            "teacherId": 6270
+          },
+          {
+            "code": "ENG-656",
+            "id": 656,
+            "name": "SEL1795535786826c297dd-Main-1c973e",
+            "status": "COMPLETED",
+            "teacherId": 6254
+          },
+          {
+            "code": "ENG-652",
+            "id": 652,
+            "name": "SEL17955357160083f12bd-Main-bb3666",
+            "status": "COMPLETED",
+            "teacherId": 6235
+          },
+          {
+            "code": "ENG-650",
+            "id": 650,
+            "name": "SEL179553571144566465b-Main-3d8412",
+            "status": "COMPLETED",
+            "teacherId": 6230
+          },
+          {
+            "code": "ENG-649",
+            "id": 649,
+            "name": "SEL1795535582836a0213a-Analytics-d9cc11",
+            "status": "COMPLETED",
+            "teacherId": 6220
+          },
+          {
+            "code": "ENG-647",
+            "id": 647,
+            "name": "SEL1795535582836a0213a-Main-f914e7",
+            "status": "COMPLETED",
+            "teacherId": 6220
+          },
+          {
+            "code": "ENG-645",
+            "id": 645,
+            "name": "SEL1795535575743836c9c-Main-2a869f",
+            "status": "COMPLETED",
+            "teacherId": 6213
+          },
+          {
+            "code": "ENG-643",
+            "id": 643,
+            "name": "SEL1795535481217548c93-Main-5ee4d2",
+            "status": "COMPLETED",
+            "teacherId": 6193
+          },
+          {
+            "code": "ENG-641",
+            "id": 641,
+            "name": "SEL179553548120922497d-Main-a7a15f",
+            "status": "COMPLETED",
+            "teacherId": 6194
+          },
+          {
+            "code": "ENG-639",
+            "id": 639,
+            "name": "SEL1795534508428cfb162-Main-7882a8",
+            "status": "COMPLETED",
+            "teacherId": 6185
+          },
+          {
+            "code": "ENG-637",
+            "id": 637,
+            "name": "SEL17955344450567cfe7f-Main-14e1a9",
+            "status": "COMPLETED",
+            "teacherId": 6177
+          },
+          {
+            "code": "ENG-635",
+            "id": 635,
+            "name": "SEL1795534413771ce31a8-Main-e588c6",
+            "status": "COMPLETED",
+            "teacherId": 6169
+          },
+          {
+            "code": "ENG-633",
+            "id": 633,
+            "name": "SEL17955343275498a4949-Main-19bf95",
+            "status": "COMPLETED",
+            "teacherId": 6160
+          },
+          {
+            "code": "ENG-631",
+            "id": 631,
+            "name": "SEL1795534201642914da8-Main-336f77",
+            "status": "COMPLETED",
+            "teacherId": 6152
+          },
+          {
+            "code": "ENG-629",
+            "id": 629,
+            "name": "SEL1795534156297616520-Main-88a0e2",
+            "status": "COMPLETED",
+            "teacherId": 6144
+          },
+          {
+            "code": "ENG-627",
+            "id": 627,
+            "name": "SEL17955340824623a5ab7-Main-e04a88",
+            "status": "COMPLETED",
+            "teacherId": 6135
+          },
+          {
+            "code": "ENG-625",
+            "id": 625,
+            "name": "SEL1795533871417b9009e-Main-4be09c",
+            "status": "COMPLETED",
+            "teacherId": 6124
+          },
+          {
+            "code": "ENG-623",
+            "id": 623,
+            "name": "SEL1795533705597cc5a47-Main-a4ae26",
+            "status": "COMPLETED",
+            "teacherId": 6115
+          },
+          {
+            "code": "ENG-621",
+            "id": 621,
+            "name": "SEL17955322775507f319d-Main-a35597",
+            "status": "COMPLETED",
+            "teacherId": 6107
+          },
+          {
+            "code": "ENG-619",
+            "id": 619,
+            "name": "SEL17955320002849e5e27-Main-dfa6df",
+            "status": "COMPLETED",
+            "teacherId": 6099
+          },
+          {
+            "code": "ENG-615",
+            "id": 615,
+            "name": "SEL17955311749651f5da5-Analytics-c0c1b3",
+            "status": "COMPLETED",
+            "teacherId": 6088
+          },
+          {
+            "code": "ENG-614",
+            "id": 614,
+            "name": "SEL17955311749651f5da5-Analytics-cbdcbd",
+            "status": "COMPLETED",
+            "teacherId": 6088
+          },
+          {
+            "code": "ENG-613",
+            "id": 613,
+            "name": "SEL17955311749651f5da5-Analytics-d987b7",
+            "status": "COMPLETED",
+            "teacherId": 6088
+          },
+          {
+            "code": "ENG-612",
+            "id": 612,
+            "name": "SEL17955311749651f5da5-Foreign-4b96e0",
+            "status": "COMPLETED",
+            "teacherId": 6090
+          },
+          {
+            "code": "ENG-611",
+            "id": 611,
+            "name": "SEL17955311749651f5da5-Main-6cef95",
+            "status": "COMPLETED",
+            "teacherId": 6088
+          },
+          {
+            "code": "ENG-610",
+            "id": 610,
+            "name": "SEL1795350401459e08c6a-Lighthouse-f6d87f",
+            "status": "COMPLETED",
+            "teacherId": 6059
+          },
+          {
+            "code": "ENG-604",
+            "id": 604,
+            "name": "SEL1795350099729c06519-Main-a5d463",
+            "status": "COMPLETED",
+            "teacherId": 5593
+          },
+          {
+            "code": "ENG-589",
+            "id": 589,
+            "name": "SEL1795349738101d97e33-Main-4f3e10",
+            "status": "COMPLETED",
+            "teacherId": 5272
+          },
+          {
+            "code": "ENG-587",
+            "id": 587,
+            "name": "SEL1795349455467c91cc3-Main-6c5349",
+            "status": "COMPLETED",
+            "teacherId": 5228
+          },
+          {
+            "code": "ENG-584",
+            "id": 584,
+            "name": "SEL1795349294191977819-Main-7abc34",
+            "status": "COMPLETED",
+            "teacherId": 5220
+          },
+          {
+            "code": "ENG-582",
+            "id": 582,
+            "name": "SEL1795348531150eef916-Main-52bc8c",
+            "status": "COMPLETED",
+            "teacherId": 5212
+          },
+          {
+            "code": "ENG-580",
+            "id": 580,
+            "name": "SEL17953483456885e0706-Main-2eceb8",
+            "status": "COMPLETED",
+            "teacherId": 5201
+          },
+          {
+            "code": "ENG-578",
+            "id": 578,
+            "name": "SEL17953479713761627ab-Main-ad4718",
+            "status": "COMPLETED",
+            "teacherId": 5193
+          },
+          {
+            "code": "ENG-574",
+            "id": 574,
+            "name": "SEL1795347622417c9fa6d-Main-2acafc",
+            "status": "COMPLETED",
+            "teacherId": 5155
+          },
+          {
+            "code": "ENG-572",
+            "id": 572,
+            "name": "SEL1795347426770620735-Main-34424e",
+            "status": "COMPLETED",
+            "teacherId": 5147
+          },
+          {
+            "code": "ENG-570",
+            "id": 570,
+            "name": "SEL1795347242163403083-Main-4363f3",
+            "status": "COMPLETED",
+            "teacherId": 5139
+          },
+          {
+            "code": "ENG-568",
+            "id": 568,
+            "name": "SEL179534692735481fae6-Main-bc30fe",
+            "status": "COMPLETED",
+            "teacherId": 5130
+          },
+          {
+            "code": "ENG-566",
+            "id": 566,
+            "name": "SEL1795346400759b942d7-Main-c34f3e",
+            "status": "COMPLETED",
+            "teacherId": 5122
+          },
+          {
+            "code": "ENG-561",
+            "id": 561,
+            "name": "SEL1795345985349697688-Main-a74339",
+            "status": "COMPLETED",
+            "teacherId": 4901
+          },
+          {
+            "code": "ENG-559",
+            "id": 559,
+            "name": "SEL179534597960243079e-Main-4b58f4",
+            "status": "COMPLETED",
+            "teacherId": 4894
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 271
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:04:24.755Z",
+      "durationMs": 591,
+      "method": "GET",
+      "path": "/api/v1/classes/773/assignments",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:04:24.756Z",
+      "durationMs": 591,
+      "method": "GET",
+      "path": "/api/v1/classes/773",
+      "query": "",
+      "response": {
+        "code": "ENG-773",
+        "description": "Sĩ số: 150",
+        "endDate": "2027-11-30",
+        "id": 773,
+        "level": "B1",
+        "memberCount": 150,
+        "name": "SEL17960437159355debcc-DecisionFull-d1c793",
+        "startDate": "2026-11-23",
+        "status": "ACTIVE",
+        "teacher": {
+          "fullName": "Selenium teacher fccfdcaeec",
+          "id": 6826
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:04:24.765Z",
+      "durationMs": 601,
+      "method": "GET",
+      "path": "/api/v1/classes/773/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium Full beaedffdcb",
+            "memberId": 3300,
+            "studentCode": null,
+            "studentId": 6834
+          },
+          {
+            "fullName": "Selenium Full ggaffbcgbb",
+            "memberId": 3301,
+            "studentCode": null,
+            "studentId": 6835
+          },
+          {
+            "fullName": "Selenium Full dgbdidacej",
+            "memberId": 3302,
+            "studentCode": null,
+            "studentId": 6836
+          },
+          {
+            "fullName": "Selenium Full dbdcehecja",
+            "memberId": 3303,
+            "studentCode": null,
+            "studentId": 6837
+          },
+          {
+            "fullName": "Selenium Full dedicfdbbb",
+            "memberId": 3304,
+            "studentCode": null,
+            "studentId": 6838
+          },
+          {
+            "fullName": "Selenium Full fejidaefhi",
+            "memberId": 3305,
+            "studentCode": null,
+            "studentId": 6839
+          },
+          {
+            "fullName": "Selenium Full fffcbidbff",
+            "memberId": 3306,
+            "studentCode": null,
+            "studentId": 6840
+          },
+          {
+            "fullName": "Selenium Full ebegadfihd",
+            "memberId": 3307,
+            "studentCode": null,
+            "studentId": 6841
+          },
+          {
+            "fullName": "Selenium Full aidcefdhha",
+            "memberId": 3308,
+            "studentCode": null,
+            "studentId": 6842
+          },
+          {
+            "fullName": "Selenium Full bcfidbcgfg",
+            "memberId": 3309,
+            "studentCode": null,
+            "studentId": 6843
+          },
+          {
+            "fullName": "Selenium Full ebddejecdb",
+            "memberId": 3310,
+            "studentCode": null,
+            "studentId": 6844
+          },
+          {
+            "fullName": "Selenium Full ejddeccfbe",
+            "memberId": 3311,
+            "studentCode": null,
+            "studentId": 6845
+          },
+          {
+            "fullName": "Selenium Full hcfeacbcdc",
+            "memberId": 3312,
+            "studentCode": null,
+            "studentId": 6846
+          },
+          {
+            "fullName": "Selenium Full jhcefeajbf",
+            "memberId": 3313,
+            "studentCode": null,
+            "studentId": 6847
+          },
+          {
+            "fullName": "Selenium Full jaffhchecc",
+            "memberId": 3314,
+            "studentCode": null,
+            "studentId": 6848
+          },
+          {
+            "fullName": "Selenium Full cbieiacbfa",
+            "memberId": 3315,
+            "studentCode": null,
+            "studentId": 6849
+          },
+          {
+            "fullName": "Selenium Full ehcebabcjj",
+            "memberId": 3316,
+            "studentCode": null,
+            "studentId": 6850
+          },
+          {
+            "fullName": "Selenium Full bafbbejabh",
+            "memberId": 3317,
+            "studentCode": null,
+            "studentId": 6851
+          },
+          {
+            "fullName": "Selenium Full bfddijbejc",
+            "memberId": 3318,
+            "studentCode": null,
+            "studentId": 6852
+          },
+          {
+            "fullName": "Selenium Full gabddajffa",
+            "memberId": 3319,
+            "studentCode": null,
+            "studentId": 6853
+          },
+          {
+            "fullName": "Selenium Full bhgddaiaga",
+            "memberId": 3320,
+            "studentCode": null,
+            "studentId": 6854
+          },
+          {
+            "fullName": "Selenium Full dihcbjcacc",
+            "memberId": 3321,
+            "studentCode": null,
+            "studentId": 6855
+          },
+          {
+            "fullName": "Selenium Full jdeaihdafb",
+            "memberId": 3322,
+            "studentCode": null,
+            "studentId": 6856
+          },
+          {
+            "fullName": "Selenium Full hfbfaabgaa",
+            "memberId": 3323,
+            "studentCode": null,
+            "studentId": 6857
+          },
+          {
+            "fullName": "Selenium Full jjfdjciccc",
+            "memberId": 3324,
+            "studentCode": null,
+            "studentId": 6858
+          },
+          {
+            "fullName": "Selenium Full fdjhbbgegf",
+            "memberId": 3325,
+            "studentCode": null,
+            "studentId": 6859
+          },
+          {
+            "fullName": "Selenium Full bgaccbgbah",
+            "memberId": 3326,
+            "studentCode": null,
+            "studentId": 6860
+          },
+          {
+            "fullName": "Selenium Full eifbaceahe",
+            "memberId": 3327,
+            "studentCode": null,
+            "studentId": 6861
+          },
+          {
+            "fullName": "Selenium Full bfiafbbghe",
+            "memberId": 3328,
+            "studentCode": null,
+            "studentId": 6862
+          },
+          {
+            "fullName": "Selenium Full hfdeejeaeg",
+            "memberId": 3329,
+            "studentCode": null,
+            "studentId": 6863
+          },
+          {
+            "fullName": "Selenium Full fbecffahaa",
+            "memberId": 3330,
+            "studentCode": null,
+            "studentId": 6864
+          },
+          {
+            "fullName": "Selenium Full iacacgaicd",
+            "memberId": 3331,
+            "studentCode": null,
+            "studentId": 6865
+          },
+          {
+            "fullName": "Selenium Full gfgechccee",
+            "memberId": 3332,
+            "studentCode": null,
+            "studentId": 6866
+          },
+          {
+            "fullName": "Selenium Full eefadhcbeg",
+            "memberId": 3333,
+            "studentCode": null,
+            "studentId": 6867
+          },
+          {
+            "fullName": "Selenium Full fjieebaeah",
+            "memberId": 3334,
+            "studentCode": null,
+            "studentId": 6868
+          },
+          {
+            "fullName": "Selenium Full acghhaehab",
+            "memberId": 3335,
+            "studentCode": null,
+            "studentId": 6869
+          },
+          {
+            "fullName": "Selenium Full affbgeaaee",
+            "memberId": 3336,
+            "studentCode": null,
+            "studentId": 6870
+          },
+          {
+            "fullName": "Selenium Full eafedcjfbd",
+            "memberId": 3337,
+            "studentCode": null,
+            "studentId": 6871
+          },
+          {
+            "fullName": "Selenium Full geicbgccac",
+            "memberId": 3338,
+            "studentCode": null,
+            "studentId": 6872
+          },
+          {
+            "fullName": "Selenium Full adhedcbfhc",
+            "memberId": 3339,
+            "studentCode": null,
+            "studentId": 6873
+          },
+          {
+            "fullName": "Selenium Full cjjcifchbc",
+            "memberId": 3340,
+            "studentCode": null,
+            "studentId": 6874
+          },
+          {
+            "fullName": "Selenium Full eicbgedjdc",
+            "memberId": 3341,
+            "studentCode": null,
+            "studentId": 6875
+          },
+          {
+            "fullName": "Selenium Full becffafdjj",
+            "memberId": 3342,
+            "studentCode": null,
+            "studentId": 6876
+          },
+          {
+            "fullName": "Selenium Full baefgaeacf",
+            "memberId": 3343,
+            "studentCode": null,
+            "studentId": 6877
+          },
+          {
+            "fullName": "Selenium Full cjfgefhaha",
+            "memberId": 3344,
+            "studentCode": null,
+            "studentId": 6878
+          },
+          {
+            "fullName": "Selenium Full cfciccbcfh",
+            "memberId": 3345,
+            "studentCode": null,
+            "studentId": 6879
+          },
+          {
+            "fullName": "Selenium Full chifagdcea",
+            "memberId": 3346,
+            "studentCode": null,
+            "studentId": 6880
+          },
+          {
+            "fullName": "Selenium Full fagdfbdjjf",
+            "memberId": 3347,
+            "studentCode": null,
+            "studentId": 6881
+          },
+          {
+            "fullName": "Selenium Full eaccajfggh",
+            "memberId": 3348,
+            "studentCode": null,
+            "studentId": 6882
+          },
+          {
+            "fullName": "Selenium Full hgeabdfcfb",
+            "memberId": 3349,
+            "studentCode": null,
+            "studentId": 6883
+          },
+          {
+            "fullName": "Selenium Full cjedfjecgi",
+            "memberId": 3350,
+            "studentCode": null,
+            "studentId": 6884
+          },
+          {
+            "fullName": "Selenium Full iaccacjfdd",
+            "memberId": 3351,
+            "studentCode": null,
+            "studentId": 6885
+          },
+          {
+            "fullName": "Selenium Full bahciegced",
+            "memberId": 3352,
+            "studentCode": null,
+            "studentId": 6886
+          },
+          {
+            "fullName": "Selenium Full gcdhbjhhfc",
+            "memberId": 3353,
+            "studentCode": null,
+            "studentId": 6887
+          },
+          {
+            "fullName": "Selenium Full cdbaebajfh",
+            "memberId": 3354,
+            "studentCode": null,
+            "studentId": 6888
+          },
+          {
+            "fullName": "Selenium Full bafcdfcacg",
+            "memberId": 3355,
+            "studentCode": null,
+            "studentId": 6889
+          },
+          {
+            "fullName": "Selenium Full ccbijhejij",
+            "memberId": 3356,
+            "studentCode": null,
+            "studentId": 6890
+          },
+          {
+            "fullName": "Selenium Full ghdaajecgb",
+            "memberId": 3357,
+            "studentCode": null,
+            "studentId": 6891
+          },
+          {
+            "fullName": "Selenium Full gbhaadaddd",
+            "memberId": 3358,
+            "studentCode": null,
+            "studentId": 6892
+          },
+          {
+            "fullName": "Selenium Full eeicgdfadi",
+            "memberId": 3359,
+            "studentCode": null,
+            "studentId": 6893
+          },
+          {
+            "fullName": "Selenium Full deadefggjc",
+            "memberId": 3360,
+            "studentCode": null,
+            "studentId": 6894
+          },
+          {
+            "fullName": "Selenium Full iabejgjgfi",
+            "memberId": 3361,
+            "studentCode": null,
+            "studentId": 6895
+          },
+          {
+            "fullName": "Selenium Full fgiafhbbfa",
+            "memberId": 3362,
+            "studentCode": null,
+            "studentId": 6896
+          },
+          {
+            "fullName": "Selenium Full chcefhecaa",
+            "memberId": 3363,
+            "studentCode": null,
+            "studentId": 6898
+          },
+          {
+            "fullName": "Selenium Full jigacihadb",
+            "memberId": 3364,
+            "studentCode": null,
+            "studentId": 6900
+          },
+          {
+            "fullName": "Selenium Full iagddcaagc",
+            "memberId": 3365,
+            "studentCode": null,
+            "studentId": 6902
+          },
+          {
+            "fullName": "Selenium Full eafjhecdci",
+            "memberId": 3366,
+            "studentCode": null,
+            "studentId": 6904
+          },
+          {
+            "fullName": "Selenium Full fajejccbec",
+            "memberId": 3367,
+            "studentCode": null,
+            "studentId": 6906
+          },
+          {
+            "fullName": "Selenium Full bcjjbggfef",
+            "memberId": 3368,
+            "studentCode": null,
+            "studentId": 6908
+          },
+          {
+            "fullName": "Selenium Full bcdeadeifj",
+            "memberId": 3369,
+            "studentCode": null,
+            "studentId": 6910
+          },
+          {
+            "fullName": "Selenium Full beegccfdbd",
+            "memberId": 3371,
+            "studentCode": null,
+            "studentId": 6911
+          },
+          {
+            "fullName": "Selenium Full badcfbeaeh",
+            "memberId": 3374,
+            "studentCode": null,
+            "studentId": 6912
+          },
+          {
+            "fullName": "Selenium Full addcdeddcf",
+            "memberId": 3375,
+            "studentCode": null,
+            "studentId": 6914
+          },
+          {
+            "fullName": "Selenium Full ddfcfbejbj",
+            "memberId": 3376,
+            "studentCode": null,
+            "studentId": 6915
+          },
+          {
+            "fullName": "Selenium Full afaefddeef",
+            "memberId": 3377,
+            "studentCode": null,
+            "studentId": 6916
+          },
+          {
+            "fullName": "Selenium Full jcbacdcade",
+            "memberId": 3378,
+            "studentCode": null,
+            "studentId": 6917
+          },
+          {
+            "fullName": "Selenium Full jijdacgdgj",
+            "memberId": 3379,
+            "studentCode": null,
+            "studentId": 6918
+          },
+          {
+            "fullName": "Selenium Full bbbcedbcbc",
+            "memberId": 3380,
+            "studentCode": null,
+            "studentId": 6919
+          },
+          {
+            "fullName": "Selenium Full dabagbfafg",
+            "memberId": 3381,
+            "studentCode": null,
+            "studentId": 6920
+          },
+          {
+            "fullName": "Selenium Full bddcfefhaa",
+            "memberId": 3382,
+            "studentCode": null,
+            "studentId": 6921
+          },
+          {
+            "fullName": "Selenium Full fbabedccbc",
+            "memberId": 3383,
+            "studentCode": null,
+            "studentId": 6922
+          },
+          {
+            "fullName": "Selenium Full beeeabdeif",
+            "memberId": 3384,
+            "studentCode": null,
+            "studentId": 6923
+          },
+          {
+            "fullName": "Selenium Full adcddfjcce",
+            "memberId": 3385,
+            "studentCode": null,
+            "studentId": 6924
+          },
+          {
+            "fullName": "Selenium Full gfaheheged",
+            "memberId": 3386,
+            "studentCode": null,
+            "studentId": 6925
+          },
+          {
+            "fullName": "Selenium Full ibddefcfbf",
+            "memberId": 3387,
+            "studentCode": null,
+            "studentId": 6926
+          },
+          {
+            "fullName": "Selenium Full jbcgifbiff",
+            "memberId": 3388,
+            "studentCode": null,
+            "studentId": 6927
+          },
+          {
+            "fullName": "Selenium Full hddacfcaah",
+            "memberId": 3389,
+            "studentCode": null,
+            "studentId": 6928
+          },
+          {
+            "fullName": "Selenium Full ejbecbdddh",
+            "memberId": 3390,
+            "studentCode": null,
+            "studentId": 6929
+          },
+          {
+            "fullName": "Selenium Full ghaadbacge",
+            "memberId": 3391,
+            "studentCode": null,
+            "studentId": 6930
+          },
+          {
+            "fullName": "Selenium Full dffadbcgeg",
+            "memberId": 3392,
+            "studentCode": null,
+            "studentId": 6931
+          },
+          {
+            "fullName": "Selenium Full efdfcecaaa",
+            "memberId": 3393,
+            "studentCode": null,
+            "studentId": 6932
+          },
+          {
+            "fullName": "Selenium Full bfeijahdce",
+            "memberId": 3394,
+            "studentCode": null,
+            "studentId": 6933
+          },
+          {
+            "fullName": "Selenium Full hehdbdgcef",
+            "memberId": 3395,
+            "studentCode": null,
+            "studentId": 6934
+          },
+          {
+            "fullName": "Selenium Full iefdaadjba",
+            "memberId": 3396,
+            "studentCode": null,
+            "studentId": 6935
+          },
+          {
+            "fullName": "Selenium Full bhacgahiac",
+            "memberId": 3397,
+            "studentCode": null,
+            "studentId": 6936
+          },
+          {
+            "fullName": "Selenium Full fgjbjcbfdc",
+            "memberId": 3398,
+            "studentCode": null,
+            "studentId": 6937
+          },
+          {
+            "fullName": "Selenium Full addebgcdae",
+            "memberId": 3399,
+            "studentCode": null,
+            "studentId": 6938
+          },
+          {
+            "fullName": "Selenium Full dfadcdebdf",
+            "memberId": 3400,
+            "studentCode": null,
+            "studentId": 6939
+          },
+          {
+            "fullName": "Selenium Full ddaddijjfb",
+            "memberId": 3401,
+            "studentCode": null,
+            "studentId": 6940
+          },
+          {
+            "fullName": "Selenium Full biedjaabbf",
+            "memberId": 3402,
+            "studentCode": null,
+            "studentId": 6941
+          },
+          {
+            "fullName": "Selenium Full djfibbabbc",
+            "memberId": 3403,
+            "studentCode": null,
+            "studentId": 6942
+          },
+          {
+            "fullName": "Selenium Full cafecdafbe",
+            "memberId": 3404,
+            "studentCode": null,
+            "studentId": 6943
+          },
+          {
+            "fullName": "Selenium Full afadhfhacj",
+            "memberId": 3405,
+            "studentCode": null,
+            "studentId": 6944
+          },
+          {
+            "fullName": "Selenium Full ddbbabadia",
+            "memberId": 3406,
+            "studentCode": null,
+            "studentId": 6945
+          },
+          {
+            "fullName": "Selenium Full afhacdgebh",
+            "memberId": 3407,
+            "studentCode": null,
+            "studentId": 6946
+          },
+          {
+            "fullName": "Selenium Full efbfceffae",
+            "memberId": 3408,
+            "studentCode": null,
+            "studentId": 6947
+          },
+          {
+            "fullName": "Selenium Full dfcgdaiejd",
+            "memberId": 3409,
+            "studentCode": null,
+            "studentId": 6948
+          },
+          {
+            "fullName": "Selenium Full ebefjgbcea",
+            "memberId": 3410,
+            "studentCode": null,
+            "studentId": 6949
+          },
+          {
+            "fullName": "Selenium Full baeeadifhf",
+            "memberId": 3411,
+            "studentCode": null,
+            "studentId": 6950
+          },
+          {
+            "fullName": "Selenium Full edjcechjag",
+            "memberId": 3412,
+            "studentCode": null,
+            "studentId": 6951
+          },
+          {
+            "fullName": "Selenium Full egcefheiie",
+            "memberId": 3413,
+            "studentCode": null,
+            "studentId": 6952
+          },
+          {
+            "fullName": "Selenium Full jecaehhaaj",
+            "memberId": 3414,
+            "studentCode": null,
+            "studentId": 6953
+          },
+          {
+            "fullName": "Selenium Full jaffccffdd",
+            "memberId": 3415,
+            "studentCode": null,
+            "studentId": 6954
+          },
+          {
+            "fullName": "Selenium Full fceeacadig",
+            "memberId": 3416,
+            "studentCode": null,
+            "studentId": 6955
+          },
+          {
+            "fullName": "Selenium Full afejcgidce",
+            "memberId": 3417,
+            "studentCode": null,
+            "studentId": 6956
+          },
+          {
+            "fullName": "Selenium Full ffcejjbdic",
+            "memberId": 3418,
+            "studentCode": null,
+            "studentId": 6957
+          },
+          {
+            "fullName": "Selenium Full bceadefeca",
+            "memberId": 3419,
+            "studentCode": null,
+            "studentId": 6958
+          },
+          {
+            "fullName": "Selenium Full fffcedeccf",
+            "memberId": 3420,
+            "studentCode": null,
+            "studentId": 6959
+          },
+          {
+            "fullName": "Selenium Full fceedfdidh",
+            "memberId": 3421,
+            "studentCode": null,
+            "studentId": 6960
+          },
+          {
+            "fullName": "Selenium Full bhjfbfdcdf",
+            "memberId": 3422,
+            "studentCode": null,
+            "studentId": 6961
+          },
+          {
+            "fullName": "Selenium Full jjbfgccejf",
+            "memberId": 3423,
+            "studentCode": null,
+            "studentId": 6962
+          },
+          {
+            "fullName": "Selenium Full ccfbadecee",
+            "memberId": 3424,
+            "studentCode": null,
+            "studentId": 6963
+          },
+          {
+            "fullName": "Selenium Full hfdgfdbibc",
+            "memberId": 3425,
+            "studentCode": null,
+            "studentId": 6964
+          },
+          {
+            "fullName": "Selenium Full bdeaafdddc",
+            "memberId": 3426,
+            "studentCode": null,
+            "studentId": 6965
+          },
+          {
+            "fullName": "Selenium Full fafheaagaa",
+            "memberId": 3427,
+            "studentCode": null,
+            "studentId": 6966
+          },
+          {
+            "fullName": "Selenium Full abeeaejgcc",
+            "memberId": 3428,
+            "studentCode": null,
+            "studentId": 6967
+          },
+          {
+            "fullName": "Selenium Full adddefebgd",
+            "memberId": 3429,
+            "studentCode": null,
+            "studentId": 6968
+          },
+          {
+            "fullName": "Selenium Full ajcgcaddaf",
+            "memberId": 3430,
+            "studentCode": null,
+            "studentId": 6969
+          },
+          {
+            "fullName": "Selenium Full caejdbbcbc",
+            "memberId": 3431,
+            "studentCode": null,
+            "studentId": 6970
+          },
+          {
+            "fullName": "Selenium Full ffiecdejce",
+            "memberId": 3432,
+            "studentCode": null,
+            "studentId": 6971
+          },
+          {
+            "fullName": "Selenium Full cegabbcaga",
+            "memberId": 3433,
+            "studentCode": null,
+            "studentId": 6972
+          },
+          {
+            "fullName": "Selenium Full gjcgdeadhg",
+            "memberId": 3434,
+            "studentCode": null,
+            "studentId": 6973
+          },
+          {
+            "fullName": "Selenium Full ccdafbedch",
+            "memberId": 3435,
+            "studentCode": null,
+            "studentId": 6974
+          },
+          {
+            "fullName": "Selenium Full gddcccefcg",
+            "memberId": 3436,
+            "studentCode": null,
+            "studentId": 6975
+          },
+          {
+            "fullName": "Selenium Full adghjicjcc",
+            "memberId": 3437,
+            "studentCode": null,
+            "studentId": 6976
+          },
+          {
+            "fullName": "Selenium Full dbjdcihcdd",
+            "memberId": 3438,
+            "studentCode": null,
+            "studentId": 6977
+          },
+          {
+            "fullName": "Selenium Full jajcicbbaf",
+            "memberId": 3439,
+            "studentCode": null,
+            "studentId": 6978
+          },
+          {
+            "fullName": "Selenium Full cbcfhfaeif",
+            "memberId": 3440,
+            "studentCode": null,
+            "studentId": 6979
+          },
+          {
+            "fullName": "Selenium Full dgeibfbcdc",
+            "memberId": 3441,
+            "studentCode": null,
+            "studentId": 6980
+          },
+          {
+            "fullName": "Selenium Full ficejfjiaa",
+            "memberId": 3442,
+            "studentCode": null,
+            "studentId": 6981
+          },
+          {
+            "fullName": "Selenium Full becbjbcjca",
+            "memberId": 3443,
+            "studentCode": null,
+            "studentId": 6982
+          },
+          {
+            "fullName": "Selenium Full edgffhfdga",
+            "memberId": 3444,
+            "studentCode": null,
+            "studentId": 6983
+          },
+          {
+            "fullName": "Selenium Full fbgfjidceb",
+            "memberId": 3445,
+            "studentCode": null,
+            "studentId": 6984
+          },
+          {
+            "fullName": "Selenium Full aebhacegch",
+            "memberId": 3446,
+            "studentCode": null,
+            "studentId": 6985
+          },
+          {
+            "fullName": "Selenium Full cciafhfjbj",
+            "memberId": 3447,
+            "studentCode": null,
+            "studentId": 6986
+          },
+          {
+            "fullName": "Selenium Full ifccehebee",
+            "memberId": 3448,
+            "studentCode": null,
+            "studentId": 6987
+          },
+          {
+            "fullName": "Selenium Full fjaeeebeid",
+            "memberId": 3449,
+            "studentCode": null,
+            "studentId": 6988
+          },
+          {
+            "fullName": "Selenium Full ahdicfdbgb",
+            "memberId": 3450,
+            "studentCode": null,
+            "studentId": 6989
+          },
+          {
+            "fullName": "Selenium Full eahbddcfff",
+            "memberId": 3451,
+            "studentCode": null,
+            "studentId": 6990
+          },
+          {
+            "fullName": "Selenium Full gjcacefffd",
+            "memberId": 3452,
+            "studentCode": null,
+            "studentId": 6991
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:04:27.214Z",
+      "durationMs": 651,
+      "method": "GET",
+      "path": "/api/v1/classes/773/candidates",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "email": "nisit44280@nbasweeps.com",
+            "fullName": "Ho Viet Tung",
+            "id": 6,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "student_test_1794664155476@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 8,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "student_test_1794665160657@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 10,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "student_test_1794665385145@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 12,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "student_test_1794665552064@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 14,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "student_test_1794665896669@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 17,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "student_test_1794672435570@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 19,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "student_test_1794673306430@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 21,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "student_test_1794673898125@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 23,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "student_test_1794714072490@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 25,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "student_test_1794714303529@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 27,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "student_test_1794714582033@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 29,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "student_test_1794715682558@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 31,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "student_test_1794740957396@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 33,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "student_test_1794741492442@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 35,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "abc@abc.abc",
+            "fullName": "Nguyen Van Test",
+            "id": 4,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "nguyen.dieu.mai@gmail.com",
+            "fullName": "Nguyễn Diệu Mai",
+            "id": 3,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "nguyen.dieu.mai2@gmail.com",
+            "fullName": "Nguyễn Diệu Mai",
+            "id": 36,
+            "status": "ACTIVE",
+            "studentCode": "HV02"
+          },
+          {
+            "email": "nguyen.dieu.mai3@gmail.com",
+            "fullName": "Nguyễn Văn Hoàng",
+            "id": 37,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "vantu@gmail.com",
+            "fullName": "Nguyễn Văn Tú",
+            "id": 5,
+            "status": "ACTIVE",
+            "studentCode": "123"
+          },
+          {
+            "email": "sel1796043351679a5788c-full47-0aae8bf2e3@example.invalid",
+            "fullName": "Selenium Full aaaeibfced",
+            "id": 6715,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full31-ab221a18b5@example.invalid",
+            "fullName": "Selenium Full abccbabibf",
+            "id": 6699,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full68-0ca8d1ad9f@example.invalid",
+            "fullName": "Selenium Full acaidbadjf",
+            "id": 6736,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full2-a2d8a942a7@example.invalid",
+            "fullName": "Selenium Full acdiajecah",
+            "id": 6670,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full39-0c6e10af6b@example.invalid",
+            "fullName": "Selenium Full acgebaafgb",
+            "id": 6707,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full81-a27ad35079@example.invalid",
+            "fullName": "Selenium Full achaddfahj",
+            "id": 6749,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full78-a3932abee4@example.invalid",
+            "fullName": "Selenium Full adjdcabeee",
+            "id": 6746,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full0-ae4e0a31e4@example.invalid",
+            "fullName": "Selenium Full aeeeaadbee",
+            "id": 6668,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full97-0e767372a0@example.invalid",
+            "fullName": "Selenium Full aehghdhcaa",
+            "id": 6765,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full57-a515fa9e69@example.invalid",
+            "fullName": "Selenium Full afbffajegj",
+            "id": 6725,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full28-092531f3a2@example.invalid",
+            "fullName": "Selenium Full ajcfdbfdac",
+            "id": 6696,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full55-bada368b13@example.invalid",
+            "fullName": "Selenium Full badadgibbd",
+            "id": 6723,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full56-1a3a58cbaf@example.invalid",
+            "fullName": "Selenium Full badaficbaf",
+            "id": 6724,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full11-b0dbe1038b@example.invalid",
+            "fullName": "Selenium Full badbebadib",
+            "id": 6679,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full16-b0e2b40c2d@example.invalid",
+            "fullName": "Selenium Full baecbeaccd",
+            "id": 6684,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full40-10f299cbd3@example.invalid",
+            "fullName": "Selenium Full bafcjjcbdd",
+            "id": 6708,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full75-bb532af6ad@example.invalid",
+            "fullName": "Selenium Full bbfdcafgad",
+            "id": 6743,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full27-bcd2c2a784@example.invalid",
+            "fullName": "Selenium Full bcdcccahie",
+            "id": 6695,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full44-1cefbfbfc8@example.invalid",
+            "fullName": "Selenium Full bcefbfbfci",
+            "id": 6712,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full41-b2f0939e6d@example.invalid",
+            "fullName": "Selenium Full bcfajdjegd",
+            "id": 6709,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full26-1e01ad748e@example.invalid",
+            "fullName": "Selenium Full beabadheie",
+            "id": 6694,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full18-bec3180e12@example.invalid",
+            "fullName": "Selenium Full becdbiaebc",
+            "id": 6686,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full25-1e57a0df53@example.invalid",
+            "fullName": "Selenium Full befhaadffd",
+            "id": 6693,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full58-b5ca7d0cfc@example.invalid",
+            "fullName": "Selenium Full bfcahdacfc",
+            "id": 6726,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full43-b6131b63ce@example.invalid",
+            "fullName": "Selenium Full bgbdbbgdce",
+            "id": 6711,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full21-b64bf6902f@example.invalid",
+            "fullName": "Selenium Full bgebfgjacf",
+            "id": 6689,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full33-18ea536786@example.invalid",
+            "fullName": "Selenium Full bieafdghig",
+            "id": 6701,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full88-19ad5d1217@example.invalid",
+            "fullName": "Selenium Full bjadfdbcbh",
+            "id": 6756,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full101-cc11dd37ca@example.invalid",
+            "fullName": "Selenium Full ccbbdddhca",
+            "id": 6769,
+            "status": "ACTIVE",
+            "studentCode": null
+          },
+          {
+            "email": "sel1796043351679a5788c-full94-c3acc6868e@example.invalid",
+            "fullName": "Selenium Full cdaccgigie",
+            "id": 6762,
+            "status": "ACTIVE",
+            "studentCode": null
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 156
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:04:27.396Z",
+      "durationMs": 422,
+      "method": "GET",
+      "path": "/api/v1/classes/773/candidates",
+      "query": "?q=sel17960437159355debcc-empty-ef8c93e499%40example.invalid&page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "email": "sel17960437159355debcc-empty-ef8c93e499@example.invalid",
+            "fullName": "Selenium empty eficjdeejj",
+            "id": 6832,
+            "status": "ACTIVE",
+            "studentCode": null
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    }
+  ],
+  "url": "https://staging.hotung9108.me/admin/classes/773"
+}

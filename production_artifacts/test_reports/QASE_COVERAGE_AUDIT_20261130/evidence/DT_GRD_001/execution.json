@@ -1,0 +1,77 @@
+{
+  "id": "DT_GRD_001",
+  "addedInCampaign": "DEEP_TESTING_6_TECHNIQUES_2026-11-30",
+  "group": "Quản lý điểm số",
+  "requirement": "UC030",
+  "title": "Bảng quyết định DT: Sửa điểm kèm lý do bắt buộc để ghi audit log",
+  "precondition": "Bài đã có điểm",
+  "steps": "1. Nhập điểm mới 8.5.\n2. Nhập lý do điều chỉnh rõ ràng.\n3. Nhấn Lưu kết quả.",
+  "testData": "Điểm: 8.5; lý do: phúc khảo",
+  "expected": "Lưu điểm thành công và ghi nhận đầy đủ lý do vào lịch sử thay đổi điểm.",
+  "priority": "Cao",
+  "qaseSyncStatus": "SYNCHRONIZED",
+  "qaseCaseId": 8011,
+  "startedAt": "2026-11-30T13:02:11.251Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-30T13:02:11.252Z",
+      "status": "PASSED",
+      "durationMs": 436
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-30T13:02:11.856Z",
+      "status": "PASSED",
+      "durationMs": 4136
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated teacher fixture",
+      "at": "2026-11-30T13:02:15.993Z",
+      "status": "PASSED",
+      "durationMs": 3545
+    },
+    {
+      "phase": "Execution",
+      "description": "Empty reason rejected; supplied reason saved with exact audit history",
+      "at": "2026-11-30T13:02:19.596Z",
+      "status": "FAILED",
+      "error": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+      "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n\n    at exactStudentResult (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/deep-evidence.js:10:10)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/06-grading-scores/uc030/deep.cases.js:23:4\n    at async Object.step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:76:25)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/06-grading-scores/uc030/deep.cases.js:20:3\n    at async Object.run (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/ui/ui.js:117:7)\n    at async executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:103:5)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/cli.js:70:22",
+      "durationMs": 30122
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-30T13:02:49.877Z",
+      "status": "PASSED",
+      "durationMs": 63
+    }
+  ],
+  "screenshots": [
+    "DT_GRD_001/001-step.png",
+    "DT_GRD_001/002-failure.png",
+    "DT_GRD_001/003-final.png"
+  ],
+  "evidence": [
+    "DT_GRD_001/final-grade.json",
+    "DT_GRD_001/adjustment-history.json",
+    "DT_GRD_001/browser-network-and-loading.json",
+    "DT_GRD_001/api-responses.json"
+  ],
+  "actualData": {
+    "assignmentId": 2245,
+    "title": "SEL1796043351679a5788c-WRITING-edea47e2c6",
+    "submissionId": 1648,
+    "skill": "WRITING",
+    "maxScore": 10
+  },
+  "status": "FAILED",
+  "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+  "failureType": "ASSERTION_MISMATCH",
+  "durationMs": 38691,
+  "finishedAt": "2026-11-30T13:02:49.942Z"
+}

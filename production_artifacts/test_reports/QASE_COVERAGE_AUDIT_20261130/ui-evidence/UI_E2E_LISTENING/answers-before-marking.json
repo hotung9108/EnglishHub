@@ -1,0 +1,21 @@
+[
+  {
+    "at": "2026-11-30T13:49:24.626Z",
+    "durationMs": 365,
+    "method": "GET",
+    "path": "/api/v1/modules/2345/questions",
+    "query": "",
+    "response": {
+      "data": [
+        {
+          "content": "Which fruit?",
+          "id": 1161,
+          "orderIndex": 1,
+          "questionType": "SHORT_ANSWER",
+          "score": 10
+        }
+      ]
+    },
+    "status": 200
+  }
+]

@@ -1,0 +1,364 @@
+TAP version 13
+# Subtest: AI UI polling tolerates an absent element and partial text until the actual result appears
+ok 1 - AI UI polling tolerates an absent element and partial text until the actual result appears
+  ---
+  duration_ms: 1.0654
+  type: 'test'
+  ...
+# Subtest: AI UI wait preserves a real browser error and records the wait evidence
+ok 2 - AI UI wait preserves a real browser error and records the wait evidence
+  ---
+  duration_ms: 0.6636
+  type: 'test'
+  ...
+# Subtest: locked-message mismatch still records URL and absence of session first
+ok 3 - locked-message mismatch still records URL and absence of session first
+  ---
+  duration_ms: 4.6771
+  type: 'test'
+  ...
+# Subtest: browser identity cannot pass when the API returns a different user or role
+ok 4 - browser identity cannot pass when the API returns a different user or role
+  ---
+  duration_ms: 1.4447
+  type: 'test'
+  ...
+# Subtest: locked admin scenario creates a disposable identity and never locks the coordinator
+ok 5 - locked admin scenario creates a disposable identity and never locks the coordinator
+  ---
+  duration_ms: 0.7423
+  type: 'test'
+  ...
+# Subtest: every Use Case from UC001 to UC035 has at least 10 active Selenium procedures and valid priority
+ok 6 - every Use Case from UC001 to UC035 has at least 10 active Selenium procedures and valid priority
+  ---
+  duration_ms: 9.3658
+  type: 'test'
+  ...
+# Subtest: a failed business assertion is FAILED, never converted to PASSED
+ok 7 - a failed business assertion is FAILED, never converted to PASSED
+  ---
+  duration_ms: 24.0909
+  type: 'test'
+  ...
+# Subtest: a known product bug remains FAILED even if screenshot acquisition also fails
+ok 8 - a known product bug remains FAILED even if screenshot acquisition also fails
+  ---
+  duration_ms: 12.8772
+  type: 'test'
+  ...
+# Subtest: unavailable fixture is BLOCKED with cleanup still executed
+ok 9 - unavailable fixture is BLOCKED with cleanup still executed
+  ---
+  duration_ms: 12.0956
+  type: 'test'
+  ...
+# Subtest: ambiguous requirement is BLOCKED, never accepted as alternate expected
+ok 10 - ambiguous requirement is BLOCKED, never accepted as alternate expected
+  ---
+  duration_ms: 13.5919
+  type: 'test'
+  ...
+# Subtest: deferred oracle preserves later checkpoints but prevents whole-case PASS
+ok 11 - deferred oracle preserves later checkpoints but prevents whole-case PASS
+  ---
+  duration_ms: 20.8147
+  type: 'test'
+  ...
+# Subtest: a later assertion failure remains FAILED despite a pending oracle review
+ok 12 - a later assertion failure remains FAILED despite a pending oracle review
+  ---
+  duration_ms: 25.0684
+  type: 'test'
+  ...
+# Subtest: an unconfirmed assumption in expected cannot be reported as acceptance PASS
+ok 13 - an unconfirmed assumption in expected cannot be reported as acceptance PASS
+  ---
+  duration_ms: 5.6347
+  type: 'test'
+  ...
+# Subtest: missing implementation is SKIPPED, not passed
+ok 14 - missing implementation is SKIPPED, not passed
+  ---
+  duration_ms: 7.1409
+  type: 'test'
+  ...
+# Subtest: successful assertions without mandatory evidence cannot pass
+ok 15 - successful assertions without mandatory evidence cannot pass
+  ---
+  duration_ms: 22.1637
+  type: 'test'
+  ...
+# Subtest: cleanup failure blocks successful assertions and records error
+ok 16 - cleanup failure blocks successful assertions and records error
+  ---
+  duration_ms: 33.9392
+  type: 'test'
+  ...
+# Subtest: cleanup order is reverse registration and all tasks run despite errors
+ok 17 - cleanup order is reverse registration and all tasks run despite errors
+  ---
+  duration_ms: 19.1264
+  type: 'test'
+  ...
+# Subtest: passwords, tokens and signed URLs are redacted recursively
+ok 18 - passwords, tokens and signed URLs are redacted recursively
+  ---
+  duration_ms: 0.3538
+  type: 'test'
+  ...
+# Subtest: HTML report escapes app/workbook content and preserves exact counts
+ok 19 - HTML report escapes app/workbook content and preserves exact counts
+  ---
+  duration_ms: 6.7397
+  type: 'test'
+  ...
+# Subtest: expanded IDs retain all 170 original IDs and approved scope exclusions
+ok 20 - expanded IDs retain all 170 original IDs and approved scope exclusions
+  ---
+  duration_ms: 648.6914
+  type: 'test'
+  ...
+# Subtest: approved scope exclusion persists a skip without browser or fixture execution
+ok 21 - approved scope exclusion persists a skip without browser or fixture execution
+  ---
+  duration_ms: 5.5501
+  type: 'test'
+  ...
+# Subtest: report warns about older code without rewriting a failed execution
+ok 22 - report warns about older code without rewriting a failed execution
+  ---
+  duration_ms: 4.2849
+  type: 'test'
+  ...
+# Subtest: exported Vietnamese CSV preserves a BOM, quoted class names and numeric columns
+ok 23 - exported Vietnamese CSV preserves a BOM, quoted class names and numeric columns
+  ---
+  duration_ms: 2.0136
+  type: 'test'
+  ...
+# Subtest: a quoted multiline comment remains one column and truncated quoted exports are rejected
+ok 24 - a quoted multiline comment remains one column and truncated quoted exports are rejected
+  ---
+  duration_ms: 0.7436
+  type: 'test'
+  ...
+# Subtest: grade verification rejects an unrelated graded page without the expected score
+ok 25 - grade verification rejects an unrelated graded page without the expected score
+  ---
+  duration_ms: 4.1602
+  type: 'test'
+  ...
+# Subtest: grade verification rejects missing feedback even when the score matches
+ok 26 - grade verification rejects missing feedback even when the score matches
+  ---
+  duration_ms: 0.6858
+  type: 'test'
+  ...
+# Subtest: completed grade with SUBMITTED parent allows later checks but records the unresolved oracle
+ok 27 - completed grade with SUBMITTED parent allows later checks but records the unresolved oracle
+  ---
+  duration_ms: 0.7582
+  type: 'test'
+  ...
+# Subtest: visible score cannot conceal a pending grade or another student identity
+ok 28 - visible score cannot conceal a pending grade or another student identity
+  ---
+  duration_ms: 1.7769
+  type: 'test'
+  ...
+# Subtest: a closed assignment fixture traverses publication first and persists CLOSED
+ok 29 - a closed assignment fixture traverses publication first and persists CLOSED
+  ---
+  duration_ms: 4.8121
+  type: 'test'
+  ...
+# Subtest: a draft fixture remains unpublished
+ok 30 - a draft fixture remains unpublished
+  ---
+  duration_ms: 0.4463
+  type: 'test'
+  ...
+# Subtest: every catalog entry resolves to exactly one source or an approved exclusion
+ok 31 - every catalog entry resolves to exactly one source or an approved exclusion
+  ---
+  duration_ms: 101.4502
+  type: 'test'
+  ...
+# Subtest: batch inspection accounts for every expanded ID without starting a run
+ok 32 - batch inspection accounts for every expanded ID without starting a run
+  ---
+  duration_ms: 85.3462
+  type: 'test'
+  ...
+# Subtest: UC source folders and Qase mapping agree without changing case IDs
+ok 33 - UC source folders and Qase mapping agree without changing case IDs
+  ---
+  duration_ms: 10.9222
+  type: 'test'
+  ...
+# Subtest: finder resolves ID, requirement and role from the canonical catalog
+ok 34 - finder resolves ID, requirement and role from the canonical catalog
+  ---
+  duration_ms: 131.0463
+  type: 'test'
+  ...
+# Subtest: check-only and role selection inspect the same registry; unsupported flags cannot run staging
+ok 35 - check-only and role selection inspect the same registry; unsupported flags cannot run staging
+  ---
+  duration_ms: 887.6253
+  type: 'test'
+  ...
+# Subtest: Speaking oracle accepts actual transcript formats and compares the full text
+ok 36 - Speaking oracle accepts actual transcript formats and compares the full text
+  ---
+  duration_ms: 1.1505
+  type: 'test'
+  ...
+# Subtest: Speaking oracle rejects missing, malformed and empty transcripts
+ok 37 - Speaking oracle rejects missing, malformed and empty transcripts
+  ---
+  duration_ms: 2.1477
+  type: 'test'
+  ...
+# Subtest: ASG_005 is wired to its documented objective
+ok 38 - ASG_005 is wired to its documented objective
+  ---
+  duration_ms: 1.6355
+  type: 'test'
+  ...
+# Subtest: ASG_006 is wired to its documented objective
+ok 39 - ASG_006 is wired to its documented objective
+  ---
+  duration_ms: 0.1624
+  type: 'test'
+  ...
+# Subtest: ASG_007 is wired to its documented objective
+ok 40 - ASG_007 is wired to its documented objective
+  ---
+  duration_ms: 0.0703
+  type: 'test'
+  ...
+# Subtest: ASG_008 is wired to its documented objective
+ok 41 - ASG_008 is wired to its documented objective
+  ---
+  duration_ms: 0.0663
+  type: 'test'
+  ...
+# Subtest: ASG_009 is wired to its documented objective
+ok 42 - ASG_009 is wired to its documented objective
+  ---
+  duration_ms: 0.0747
+  type: 'test'
+  ...
+# Subtest: ASG_010 is wired to its documented objective
+ok 43 - ASG_010 is wired to its documented objective
+  ---
+  duration_ms: 0.1229
+  type: 'test'
+  ...
+# Subtest: report catalog keeps original results, detects partial runs and rejects evidence outside reports
+ok 44 - report catalog keeps original results, detects partial runs and rejects evidence outside reports
+  ---
+  duration_ms: 137.0964
+  type: 'test'
+  ...
+# Subtest: question review rejects a flag on the wrong question even when counts match
+ok 45 - question review rejects a flag on the wrong question even when counts match
+  ---
+  duration_ms: 5.9157
+  type: 'test'
+  ...
+# Subtest: review rejects stale text and a false answered count independently
+ok 46 - review rejects stale text and a false answered count independently
+  ---
+  duration_ms: 2.4459
+  type: 'test'
+  ...
+# Subtest: pending fixture cannot hide a genuine official zero behind falsy checks
+ok 47 - pending fixture cannot hide a genuine official zero behind falsy checks
+  ---
+  duration_ms: 0.4828
+  type: 'test'
+  ...
+# Subtest: score oracle accepts official zero and refuses dates, placeholders and unrelated text
+ok 48 - score oracle accepts official zero and refuses dates, placeholders and unrelated text
+  ---
+  duration_ms: 1.0545
+  type: 'test'
+  ...
+# Subtest: checkpoint keeps a valid previous version and recovers from truncated JSON
+ok 49 - checkpoint keeps a valid previous version and recovers from truncated JSON
+  ---
+  duration_ms: 62.748
+  type: 'test'
+  ...
+# Subtest: UC queue lists each functional case once, excludes NFR/scope and has no staging writes
+ok 50 - UC queue lists each functional case once, excludes NFR/scope and has no staging writes
+  ---
+  duration_ms: 250.9228
+  type: 'test'
+  ...
+# Subtest: execution provenance ignores review progress but detects a runtime source change
+ok 51 - execution provenance ignores review progress but detects a runtime source change
+  ---
+  duration_ms: 33.2716
+  type: 'test'
+  ...
+# Subtest: Every supplementary browser case has a unique Qase mapping and real approved requirement IDs
+ok 52 - Every supplementary browser case has a unique Qase mapping and real approved requirement IDs
+  ---
+  duration_ms: 13.1364
+  type: 'test'
+  ...
+# Subtest: every original ID is traceable; reviewed metadata expands without loss
+ok 53 - every original ID is traceable; reviewed metadata expands without loss
+  ---
+  duration_ms: 12.0225
+  type: 'test'
+  ...
+# Subtest: failed assertion and blocked setup each leave later children executable with separate fixtures and cleanup
+ok 54 - failed assertion and blocked setup each leave later children executable with separate fixtures and cleanup
+  ---
+  duration_ms: 40.7725
+  type: 'test'
+  ...
+# Subtest: real USER_007: a name validation failure does not prevent email and role checks
+ok 55 - real USER_007: a name validation failure does not prevent email and role checks
+  ---
+  duration_ms: 34.0565
+  type: 'test'
+  ...
+# Subtest: old parent selection expands exactly its children; choosing one child does not run siblings
+ok 56 - old parent selection expands exactly its children; choosing one child does not run siblings
+  ---
+  duration_ms: 1317.0566
+  type: 'test'
+  ...
+# Subtest: new child cases never claim an existing parent Qase ID as their own
+ok 57 - new child cases never claim an existing parent Qase ID as their own
+  ---
+  duration_ms: 3.4759
+  type: 'test'
+  ...
+# Subtest: assignment form audit visits its target directly, without login/class/grading form prerequisites
+ok 58 - assignment form audit visits its target directly, without login/class/grading form prerequisites
+  ---
+  duration_ms: 0.5589
+  type: 'test'
+  ...
+# Subtest: each browser, viewport and form has its own ID; absent Edge cannot suppress Chrome cases
+ok 59 - each browser, viewport and form has its own ID; absent Edge cannot suppress Chrome cases
+  ---
+  duration_ms: 0.3744
+  type: 'test'
+  ...
+1..59
+# tests 59
+# suites 0
+# pass 59
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2364.0601

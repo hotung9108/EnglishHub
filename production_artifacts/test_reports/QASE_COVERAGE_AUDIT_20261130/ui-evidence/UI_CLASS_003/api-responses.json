@@ -1,0 +1,94 @@
+[
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/793",
+    "status": 200,
+    "response": {
+      "id": 793,
+      "code": "ENG-793",
+      "name": "SEL1796046340755031cf2-Main-b577c9",
+      "level": "B1",
+      "description": null,
+      "startDate": "2026-11-23",
+      "endDate": "2027-11-30",
+      "status": "ACTIVE",
+      "teacher": {
+        "id": 7091,
+        "fullName": "Selenium teacher djeaghefbf"
+      },
+      "memberCount": 2
+    },
+    "durationMs": 407,
+    "at": "2026-11-30T13:46:22.749Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/793",
+    "status": 200,
+    "response": {
+      "id": 793,
+      "code": "ENG-793",
+      "name": "SEL1796046340755031cf2-Main-b577c9",
+      "level": "B1",
+      "description": null,
+      "startDate": "2026-11-23",
+      "endDate": "2027-11-30",
+      "status": "COMPLETED",
+      "teacher": {
+        "id": 7091,
+        "fullName": "Selenium teacher djeaghefbf"
+      },
+      "memberCount": 2
+    },
+    "durationMs": 334,
+    "at": "2026-11-30T13:46:23.294Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/793",
+    "status": 200,
+    "response": {
+      "id": 793,
+      "code": "ENG-793",
+      "name": "SEL1796046340755031cf2-Main-b577c9",
+      "level": "B1",
+      "description": null,
+      "startDate": "2026-11-23",
+      "endDate": "2027-11-30",
+      "status": "COMPLETED",
+      "teacher": {
+        "id": 7091,
+        "fullName": "Selenium teacher djeaghefbf"
+      },
+      "memberCount": 2
+    },
+    "durationMs": 322,
+    "at": "2026-11-30T13:46:25.761Z"
+  },
+  {
+    "role": "admin",
+    "method": "GET",
+    "path": "/classes/793",
+    "status": 200,
+    "response": {
+      "id": 793,
+      "code": "ENG-793",
+      "name": "SEL1796046340755031cf2-Main-b577c9",
+      "level": "B1",
+      "description": null,
+      "startDate": "2026-11-23",
+      "endDate": "2027-11-30",
+      "status": "ACTIVE",
+      "teacher": {
+        "id": 7091,
+        "fullName": "Selenium teacher djeaghefbf"
+      },
+      "memberCount": 2
+    },
+    "durationMs": 272,
+    "at": "2026-11-30T13:46:26.243Z"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "id": 2347,
+  "skill": "SPEAKING",
+  "taskType": "RECORDING",
+  "orderIndex": 1,
+  "maxScore": 10,
+  "instructions": "SRS SPEAKING content for daily practice",
+  "aiInstruction": null,
+  "sourceAudioStorageKey": null,
+  "sourceAudioDurationSeconds": null,
+  "sourceAudioMimeType": null,
+  "sourceAudioUploadStatus": null,
+  "sourceAudioDownloadUrl": "[REDACTED]"
+}
