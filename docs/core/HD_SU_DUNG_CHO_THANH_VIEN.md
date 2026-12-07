@@ -1,6 +1,6 @@
 # HƯỚNG DẪN SỬ DỤNG BỘ HỒ SƠ BÁO CÁO & MINH CHỨNG ĐỒ ÁN (ENGLISHHUB)
 **Dành cho tất cả thành viên Nhóm 4 — Đồ án Dự án 1 (UTC)**
-*Cập nhật ngày: 30/11/2026*
+*Cập nhật đối soát minh bạch ngày: 07/12/2026*
 
 ---
 
@@ -11,18 +11,19 @@ Khi Giảng viên hướng dẫn hoặc Hội đồng đánh giá hỏi về quy
 1. **Phạm vi chức năng**:
    - **Chính xác 35 Use Cases (`UC001` đến `UC035`)** theo tài liệu đặc tả chuẩn `02.SRS.md` và `SRS-final.pdf`. Tuyệt đối không có `UC036` (đã lọc sạch trong toàn bộ báo cáo).
    - Đạt độ phủ: **100% (35/35 UCs)** có ca kiểm thử tự động, mỗi Use Case có từ 10 ca kiểm thử trở lên.
-2. **Quy mô bộ kiểm thử trên Qase Cloud TMS (Project `EAM`)**:
-   - **4,488 Test Cases** được tổ chức bài bản trên **190 Suites**.
-   - Bao gồm: 561 ca E2E Selenium WebDriver, 870 ca Vitest Frontend, 1,369 ca Spring Boot JUnit 5 Backend, 84 ca Pytest và 1,604 ca API/NFR.
-   - Bổ sung **Suite 320**: Chuyên sâu 6 kỹ thuật thiết kế hộp đen (EP, BVA, DT, ST, CEG) với 16 ca kiểm thử chuyên sâu.
+2. **Quy mô bộ kiểm thử trên Qase Cloud TMS (Project `EAM` — đồng bộ ngày 07/12/2026)**:
+   - **4.529 bản ghi tổng** trên **193 Suites** (gồm **3.701 ca kiểm thử hiện hành `Actual`** và **828 ca lưu trữ cũ `[ARCHIVE]` / ngoài phạm vi đã chuyển `Deprecated`**) cùng **41 Test Runs** (bao gồm `Run #66` Unit/Integration và `Run #67` Selenium 3 thiết bị + Hộp đen).
+   - Cơ cấu 3.701 ca hiện hành: 558 ca UI/UC & NFR (35 UCs + 118 USA + 13 MAI), 754 ca API/ISO NFR chuẩn hóa, 2.319 ca Unit/Integration (866 Vitest/API FE, 1.369 JUnit 5 BE, 84 Pytest AI), 16 ca chuyên sâu 6 kỹ thuật hộp đen (Suite 320), 41 ca UI-Audit/Retest & 13 ca Hồi quy Sprint 10 hiện hành (4 ca ngoài phạm vi đã chuyển `Deprecated`).
+   - Độ bao phủ mã nguồn thực tế toàn kho (không chỉ bộ 12 file lõi): Frontend **57,50% lines** (nhóm 12 file lõi đạt 94,20%), Backend JaCoCo **54,70% lines**, AI Service Pytest **74,72% statements**.
 3. **Môi trường Staging thực tế**:
    - Web Frontend: `https://staging.hotung9108.me` (Deploy trên Vercel CDN Edge Network).
    - Backend API: `https://api-staging.hotung9108.me/api/v1` (Cloudflare Proxy, Spring Boot REST).
 4. **Kết quả kiểm định phi chức năng Google Lighthouse trên Staging**:
-   - Điểm Accessibility (khả năng tiếp cận) trung bình toàn hệ thống: **94.0 / 100** (Vượt xa yêu cầu 90% của SRS).
-   - Trong đó màn hình Học viên đạt **100/100 tuyệt đối**, Giáo viên đạt **98/100**, Đăng nhập đạt **95/100**.
-5. **Tính trung thực kỹ thuật (4 Open Defects)**:
-   - Hệ thống ghi nhận công khai 4 khiếm khuyết hiển thị/lưu trữ nhỏ đang theo dõi trên Qase TMS (Defect #34 thang điểm 10/20, Defect #35 nhãn tài khoản giáo viên, Defect #36 mã lớp, Defect #37 nút quay lại). Thể hiện tính khách quan và tác phong kỹ thuật chuẩn công nghiệp.
+   - Điểm Accessibility (khả năng tiếp cận) trung bình toàn hệ thống: **94,02 / 100** qua 136 snapshot Chrome/Edge (95/100 ở trang Đăng nhập bản cuối).
+   - Lưu ý: nhóm không thực thi kịch bản kiểm thử tải đồng thời quy mô lớn bằng k6/JMeter theo phạm vi `03_TP_draft`.
+5. **Tính trung thực kỹ thuật trên Qase Defects (37 Defects: 30 Resolved, 5 Invalid, 2 Open)**:
+   - Hai khiếm khuyết `#34` (thang điểm 10/20, Issue `#438`) và `#35` (nhãn badge tài khoản bị khóa, Issue `#440`) đã được khắc phục và xác nhận `Resolved`.
+   - Hiện Qase chỉ còn **2 Open Defects** đồng bộ 100% với Issue `#441` / Trello `#583 [BE-93]`: **Defect #36 (`[CLS_013]`)** và **Defect #37 (`[CLS_014_CODE_CUSTOM]`)** về lưu mã lớp tự sinh/tùy chỉnh ở tầng Backend. Ngoài ra 9 Known Issues biên đa thiết bị (`#492–#500`) được theo dõi công khai cho v1.1.
 
 ---
 

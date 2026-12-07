@@ -1,0 +1,167 @@
+{
+  "timestamp": "2026-12-05T15:07:41Z",
+  "actuator_health_probes": [
+    {
+      "seq": 1,
+      "status": 200,
+      "ms": 277.3,
+      "body": {
+        "groups": [
+          "liveness",
+          "readiness"
+        ],
+        "status": "UP"
+      }
+    },
+    {
+      "seq": 2,
+      "status": 200,
+      "ms": 228.5,
+      "body": {
+        "groups": [
+          "liveness",
+          "readiness"
+        ],
+        "status": "UP"
+      }
+    },
+    {
+      "seq": 3,
+      "status": 200,
+      "ms": 220.1,
+      "body": {
+        "groups": [
+          "liveness",
+          "readiness"
+        ],
+        "status": "UP"
+      }
+    },
+    {
+      "seq": 4,
+      "status": 200,
+      "ms": 199.2,
+      "body": {
+        "groups": [
+          "liveness",
+          "readiness"
+        ],
+        "status": "UP"
+      }
+    },
+    {
+      "seq": 5,
+      "status": 200,
+      "ms": 202.0,
+      "body": {
+        "groups": [
+          "liveness",
+          "readiness"
+        ],
+        "status": "UP"
+      }
+    },
+    {
+      "seq": 6,
+      "status": 200,
+      "ms": 587.9,
+      "body": {
+        "groups": [
+          "liveness",
+          "readiness"
+        ],
+        "status": "UP"
+      }
+    },
+    {
+      "seq": 7,
+      "status": 200,
+      "ms": 283.0,
+      "body": {
+        "groups": [
+          "liveness",
+          "readiness"
+        ],
+        "status": "UP"
+      }
+    },
+    {
+      "seq": 8,
+      "status": 200,
+      "ms": 281.9,
+      "body": {
+        "groups": [
+          "liveness",
+          "readiness"
+        ],
+        "status": "UP"
+      }
+    },
+    {
+      "seq": 9,
+      "status": 200,
+      "ms": 271.4,
+      "body": {
+        "groups": [
+          "liveness",
+          "readiness"
+        ],
+        "status": "UP"
+      }
+    },
+    {
+      "seq": 10,
+      "status": 200,
+      "ms": 226.3,
+      "body": {
+        "groups": [
+          "liveness",
+          "readiness"
+        ],
+        "status": "UP"
+      }
+    }
+  ],
+  "latency_ms_min": 199.2,
+  "latency_ms_p50": 271.4,
+  "latency_ms_max": 587.9,
+  "all_up": true,
+  "fe_chunk_checks": [
+    {
+      "path": "/assets/index-QPrIUpo4.js",
+      "status": 200,
+      "content_length": "168025"
+    },
+    {
+      "path": "/assets/rolldown-runtime-hePW80VL.js",
+      "status": 200,
+      "content_length": "716"
+    },
+    {
+      "path": "/assets/vendor-markdown-BVwT6N06.js",
+      "status": 200,
+      "content_length": "114044"
+    },
+    {
+      "path": "/assets/vendor-react-Cn1636rj.js",
+      "status": 200,
+      "content_length": "263080"
+    },
+    {
+      "path": "/assets/vendor-http-CenCkXay.js",
+      "status": 200,
+      "content_length": "49962"
+    },
+    {
+      "path": "/assets/ToastContext-Cz4yC-uP.js",
+      "status": 200,
+      "content_length": "12186"
+    },
+    {
+      "path": "/assets/index-B5vSpdxS.css",
+      "status": 200,
+      "content_length": "341025"
+    }
+  ],
+  "all_chunks_200": true
+}

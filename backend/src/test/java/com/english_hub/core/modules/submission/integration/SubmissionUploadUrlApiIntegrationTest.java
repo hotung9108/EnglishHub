@@ -40,8 +40,8 @@ import java.util.regex.Pattern;
 
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.condition.DisabledIfSystemProperty;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.boot.webmvc.test.autoconfigure.AutoConfigureMockMvc;
@@ -69,9 +69,8 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
-// [TEMP DISABLED - FILE STORAGE/UPLOAD]
-@Disabled("Tạm thời tắt để tiết kiệm dung lượng lưu trữ")
-@Testcontainers
+@Testcontainers(disabledWithoutDocker = true)
+@DisabledIfSystemProperty(named = "skipStorageTests", matches = "true")
 @SpringBootTest
 @AutoConfigureMockMvc
 @Transactional

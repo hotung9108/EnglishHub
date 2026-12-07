@@ -4,7 +4,7 @@
 > **Target Audience**: AI Agents (Antigravity, Claude Code, GitHub Copilot, Codex, etc.) resuming work on the **EnglishHub** repository.  
 > **Repository**: `D:/ki7/prj1/BTL_PRJ1/EnglishHub`  
 > **Active Git Branch**: `feat/QA-31-complete-suite-and-docs`  
-> **Last Audited & Updated**: 30/11/2026 (UTC+7)  
+> **Last Audited & Updated**: 07/12/2026 (UTC+7) — Synced with Qase `EAM` (`4,529` total / `3,701` active / `828` deprecated / `41` runs / `37` defects) & Overleaf `version_3`.  
 > **Author Agent**: Antigravity (Google DeepMind)
 
 ---
@@ -15,24 +15,24 @@
 - **Course**: Dự án 1 (Project 1) - Software Engineering Department, University of Transport and Communications (UTC).
 - **Topic**: EnglishHub — Web-based online English learning platform supporting 4 skills (Listening, Speaking, Reading, Writing) with AI-assisted grading (Google Gemini API).
 - **Advisor**: TS. Nguyễn Trọng Phúc.
-- **Team**: Nhóm 4 (Hồ Việt Tùng - PM/Fullstack, Đoàn Thái Sơn - Frontend, Trần Tiến Sơn - Backend, Nguyễn Văn Tú - QA Lead, Phạm Minh Tuấn - DevOps).
+- **Team**: Nhóm 4 (Hồ Việt Tùng [231230949] - PM/DevOps, Đoàn Thái Sơn [231220886] - Backend Primary, Trần Tiến Sơn [231210892] - Frontend Lead, Nguyễn Văn Tú [231230941] - QA Lead, Phạm Minh Tuấn [231230946] - Backend Secondary/DevOps).
 
 ### 1.2. Non-Negotiable Ground Truth Rules
 1. **Strictly 35 Use Cases (`UC001` to `UC035`)**:
    - Any reference to `UC036` was an earlier hallucination / phantom artifact and has been completely eradicated from the code, test catalog, and documentation.
    - All 35 Use Cases have $\ge 10$ test cases each.
-2. **Qase TMS Cloud Project `EAM` Metrics**:
-   - **4,488 Total Test Cases** across **190 Suites** (100% synchronized).
-   - **Suite 320**: `[DEEP] 6 Kỹ Thuật Kiểm Thử Hộp Đen & Chuỗi Đa Vai Trò` contains 16 deep cases (`8001`–`8016`).
+2. **Qase TMS Cloud Project `EAM` Metrics (Synced 07/12/2026)**:
+   - **4,529 Total Records** across **193 Suites** (**3,701 active `Actual` cases** + **828 legacy `[ARCHIVE]` / out-of-scope cases marked `Deprecated`**) and **41 Test Runs** (including `Run #66` Unit/Integration & `Run #67` 3-Device Selenium + Black-Box).
+   - **Suite 320**: `[DEEP] 6 Kỹ Thuật Kiểm Thử Hộp Đen & Chuỗi Đa Vai Trò` contains 16 deep cases (`8001`–`8016`), executed and synced honestly in Qase `Run #67` (reflecting actual PC/Tablet/Mobile and Vitest outcomes — never artificially forced to 16/16 PASSED).
 3. **Live Staging Environment**:
    - Frontend: `https://staging.hotung9108.me` (Vercel CDN Edge Network).
    - Backend REST API: `https://api-staging.hotung9108.me/api/v1` (Cloudflare Proxy, Spring Boot 4.1.1, Java 21).
-   - Auth Credentials in `.env`: `admin@englishhub.com` / `Password123!`, `tran.anh.thang@gmail.com` / `Password123!`.
-4. **Transparent Open Defects (Do Not Delete or Conceal)**:
-   - Defect #34: Raw scale `10/20` displaying on student result view (UC027, UC032).
-   - Defect #35: Teacher account status badge discrepancy (USA-04).
-   - Defect #36: Custom class code (`classCode`) persistence quirk (UC008, Issue #441).
-   - Defect #37: Breadcrumb navigation return step.
+   - Auth Credentials: managed via local `.env` / `docs/setup/SEED_ACCOUNTS.md` (do not hardcode production secrets).
+4. **Transparent Qase Defects Lifecycle (`37` Total: `30` Resolved, `5` Invalid, `2` Open as of 07/12/2026)**:
+   - Defect #34 (`EAM-5554` / Issue `#438`): **RESOLVED** (normalized 10.0 scale verified on Staging).
+   - Defect #35 (`EAM-4985` / Issue `#440`): **RESOLVED** (account locked badge standardized).
+   - Defect #36 (`CLS_013` / Issue `#441`): **OPEN** — Auto-generated/preview class code not persisted in Backend DB (`#583 [BE-93]` in Product Backlog v1.1).
+   - Defect #37 (`CLS_014_CODE_CUSTOM` / Issue `#441`): **OPEN** — Admin custom class code overwritten on `POST /api/v1/classes` (`#583 [BE-93]`).
 
 ---
 
@@ -79,7 +79,9 @@ BTL_PRJ1/EnglishHub/
 │           ├── api-log.json                 # Real backend API calls
 │           └── screenshots/                 # Captured live screenshots
 ├── production_artifacts/                    # Handoff artifacts directory
-│   └── BAO_CAO_VA_MINH_CHUNG_ENGLISHHUB_FINAL_20261130.zip # 4.55 MB Full Handoff Bundle
+│   ├── Testcases - Group-04_10Sprints_aligned.xlsx  # Official 10-Sprint Qase Test Report
+│   ├── pm_handoff/                          # PM Transparency & Fake-DoD Audit Handoff (07/12/2026)
+│   └── test_reports/TRELLO_GITHUB_RETEST_20261205/  # Final Staging Retest Evidence
 ├── AGENTS.md                                # General project guidelines & DoD
 └── AI_AGENT_HANDOFF.md                      # THIS FILE
 ```
@@ -92,8 +94,8 @@ The test suite applies all 6 formal black-box test design techniques:
 
 | # | Technique | Test Case ID | Target Feature / Boundary | Qase ID | Source Implementation | Status |
 | :-: | :--- | :--- | :--- | :-: | :--- | :-: |
-| **1** | **Phân lớp tương đương (EP)** | `EP_CLS_001` | Sĩ số âm ($-5$) và bằng $0$ bị từ chối inline | `8005` | [`uc008/deep.cases.js`](file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/03-classes-members/uc008/deep.cases.js) | **PASSED** |
-| | | `EP_CLS_002` | Sĩ số vượt trần ($>150$) bị từ chối inline | `8006` | [`uc008/deep.cases.js`](file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/03-classes-members/uc008/deep.cases.js) | **PASSED** |
+| **1** | **Phân lớp tương đương (EP)** | `EP_CLS_001` | Sĩ số âm ($-5$) và bằng $0$ bị từ chối inline | `8005` | [`uc008/deep.cases.js`](file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/03-classes-members/uc008/deep.cases.js) | **FAILED** (Qase Run #67 — 3-device Staging) |
+| | | `EP_CLS_002` | Sĩ số vượt trần ($>150$) bị từ chối inline | `8006` | [`uc008/deep.cases.js`](file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/03-classes-members/uc008/deep.cases.js) | **FAILED** (Qase Run #67 — 3-device Staging) |
 | | | `UNIT_EP_001` | Vitest: Rejects capacity $\le 0$ | `8015` | [`AddClassCapacityBoundary.test.tsx`](file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/frontend/src/__tests__/components/AddClassCapacityBoundary.test.tsx) | **PASSED** |
 | | | `UNIT_EP_002` | Vitest: Rejects capacity $> 150$ | `8016` | [`AddClassCapacityBoundary.test.tsx`](file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/frontend/src/__tests__/components/AddClassCapacityBoundary.test.tsx) | **PASSED** |
 | **2** | **Phân tích giá trị biên (BVA)** | `BVA_CLS_001` | Sĩ số biên hợp lệ: $1$ (min) và $150$ (max) | `8007` | [`uc008/deep.cases.js`](file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/03-classes-members/uc008/deep.cases.js) | **PASSED** |
@@ -103,12 +105,12 @@ The test suite applies all 6 formal black-box test design techniques:
 | | | `UNIT_BVA_001` | Vitest: Accepts valid boundary capacity = 1 | `8013` | [`AddClassCapacityBoundary.test.tsx`](file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/frontend/src/__tests__/components/AddClassCapacityBoundary.test.tsx) | **PASSED** |
 | | | `UNIT_BVA_002` | Vitest: Accepts valid boundary capacity = 150 | `8014` | [`AddClassCapacityBoundary.test.tsx`](file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/frontend/src/__tests__/components/AddClassCapacityBoundary.test.tsx) | **PASSED** |
 | **3** | **Kết hợp EP + BVA** | Phối hợp | Kết hợp kiểm tra dung lượng tệp & form fields | `8007,8012` | Cả 2 tầng UI và Backend Service | **PASSED** |
-| **4** | **Bảng quyết định (DT)** | `DT_CLS_001` | Lớp học đầy ($2/2$): Modal chặn chọn thêm học viên, API trả `409 Conflict` | `8008` | [`uc009/deep.cases.js`](file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/03-classes-members/uc009/deep.cases.js) | **PASSED** |
+| **4** | **Bảng quyết định (DT)** | `DT_CLS_001` | Lớp học đầy ($2/2$): Modal chặn chọn thêm học viên, API trả `409 Conflict` | `8008` | [`uc009/deep.cases.js`](file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/03-classes-members/uc009/deep.cases.js) | **FAILED** (Qase Run #67 — 3-device Staging) |
 | | | `DT_GRD_001` | Sửa điểm phúc khảo bắt buộc nhập lý do | `8011` | [`uc030/deep.cases.js`](file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/06-grading-scores/uc030/deep.cases.js) | **PASSED** |
 | **5** | **Bảng chuyển trạng thái (ST)** | `ST_SUB_001` | Vòng đời bài nộp: `NOT_STARTED` $\rightarrow$ `IN_PROGRESS` $\rightarrow$ `SUBMITTED` $\rightarrow$ `GRADED` | `8003` | [`uc021/deep.cases.js`](file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/05-attempts-submissions/uc021/deep.cases.js) | **PASSED** |
-| **6** | **Lược đồ nhân quả (CEG)** | `CEG_JRN_001` | Chuỗi liên hoàn: Học viên nộp Voice $\rightarrow$ GV nghe audio $\rightarrow$ Chấm 8.5 $\rightarrow$ HV đối soát | `8001` | [`uc024/deep.cases.js`](file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/06-grading-scores/uc024/deep.cases.js) | **PASSED** |
-| | | `CEG_JRN_002` | Chuỗi liên hoàn: Học viên nộp PDF $\rightarrow$ GV tải file $\rightarrow$ Chấm bài $\rightarrow$ HV xem | `8002` | [`uc024/deep.cases.js`](file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/06-grading-scores/uc024/deep.cases.js) | **PASSED** |
-| | | `JOURNEY_004` | Sửa điểm phúc khảo: GV sửa có lý do $\rightarrow$ Học viên & Admin đồng bộ | `8004` | [`uc030/deep.cases.js`](file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/06-grading-scores/uc030/deep.cases.js) | **PASSED** |
+| **6** | **Lược đồ nhân quả (CEG)** | `CEG_JRN_001` | Chuỗi liên hoàn: Học viên nộp Voice $\rightarrow$ GV nghe audio $\rightarrow$ Chấm 8.5 $\rightarrow$ HV đối soát | `8001` | [`uc024/deep.cases.js`](file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/06-grading-scores/uc024/deep.cases.js) | **PASSED** (Qase Run #67) |
+| | | `CEG_JRN_002` | Chuỗi liên hoàn: Học viên nộp PDF $\rightarrow$ GV tải file $\rightarrow$ Chấm bài $\rightarrow$ HV xem | `8002` | [`uc024/deep.cases.js`](file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/06-grading-scores/uc024/deep.cases.js) | **PASSED** (Qase Run #67) |
+| | | `JOURNEY_004` | Sửa điểm phúc khảo: GV sửa có lý do $\rightarrow$ Học viên & Admin đồng bộ | `8004` | [`uc030/deep.cases.js`](file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/06-grading-scores/uc030/deep.cases.js) | **PASSED** (Qase Run #67) |
 
 ---
 
@@ -140,7 +142,7 @@ All stored in `test/reports/STAGING_LIVE_RUN_20261130/screenshots/`:
 
 ### 4.3. Google Lighthouse NFR Accessibility Scores on Staging
 - **Audit ID**: `staging-live-20261130`
-- **Report**: [`test/reports/lighthouse/runs/staging-live-20261130/index.html`](file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/reports/lighthouse/runs/staging-live-20261130/index.html)
+- **Report**: Local gitignored Lighthouse archive (`test/reports/lighthouse/runs/staging-live-20261130/index.html`); tracked metrics in `production_artifacts/test_reports/QASE_COVERAGE_AUDIT_20261130/nfr-metrics.json` (136 snapshots, avg **94.02 / 100** Accessibility).
 - **Detailed Scores**:
   - `/login`: **95 / 100**
   - `/admin/dashboard`: **95 / 100**
