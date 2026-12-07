@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-12-04T08:20:00.000000+00:00",
   "refs": {
     "HEAD": "ec5f9caed7c86cdba93fd2f7e8e31c2ebace2e3a",
     "origin/develop": "c959bdc9bfefd08823098d90227f073c2acbbd2e",
@@ -2576,6 +2576,85 @@
       "manualCases": [
         "PM_MAN_016"
       ]
+    },
+    {
+      "id": "DEC-EMPTY-DRAFT-UI-ONLY",
+      "title": "Q8: Chỉ UI chặn xuất bản bài nháp chưa có module; ghi giới hạn API",
+      "uc": [
+        "UC013"
+      ],
+      "rule": "Bài nháp chưa có module phải bị chặn xuất bản trên UI bằng validation rõ hoặc control disabled, giữ DRAFT sau reload. API có thể cho phép PUBLISHED: ghi rõ giới hạn đã được người dùng chấp nhận; không yêu cầu sửa backend và không đánh FAIL mới chỉ vì API cho phép. Giữ mọi FAIL lịch sử, chạy lại procedure theo quyết định mới.",
+      "examples": [
+        "UI chặn, sau reload vẫn DRAFT; PATCH API riêng cho phép PUBLISHED → ghi giới hạn API, không xem là FAIL tiêu chí UI."
+      ],
+      "sources": [
+        "user:q8:2026-12-04"
+      ],
+      "cases": [
+        "UC013_EXT_PUBLISH_EMPTY_DRAFT_REJECTED"
+      ],
+      "status": "DECIDED",
+      "version": "Người dùng chốt Q8 ngày04/12/2026; chưa phải nghiệm thu deployment",
+      "notes": [
+        "Không đồng nhất giới hạn API được chấp nhận với đã sửa sản phẩm hoặc PASS procedure mới."
+      ]
+    },
+    {
+      "id": "DEC-PARENT-SUBMISSION-STATUS-OBSERVATIONAL",
+      "title": "Q9: Không bắt buộc submission cha đổi sang GRADED; nghiệm thu theo grading COMPLETED và dữ liệu sau reload",
+      "uc": [
+        "UC024",
+        "UC027",
+        "UC028",
+        "UC030",
+        "UC032"
+      ],
+      "rule": "Khi giáo viên hoàn tất chấm điểm (module.grading.status === 'COMPLETED'), điểm số và nhận xét chính thức được lưu đúng cho học viên/bài tập/bài nộp/module và hiển thị chính xác sau reload thì ca kiểm thử đạt (PASSED). Trạng thái submission.status của bản ghi cha (SUBMITTED hoặc GRADED) được ghi nhận để quan sát, không chặn nghiệm thu và không coi việc giữ SUBMITTED là lỗi chặn.",
+      "examples": [
+        "module.grading.status === 'COMPLETED', đúng điểm/feedback sau reload, submission.status === 'SUBMITTED' → ghi parent-status-observation-480, tiếp tục các bước tiếp theo và đánh giá kết quả theo hành vi thực tế."
+      ],
+      "sources": [
+        "user:q9:2026-12-04"
+      ],
+      "cases": [
+        "CEG_JRN_001",
+        "CEG_JRN_002",
+        "ST_SUB_001",
+        "JOURNEY_004",
+        "BVA_GRD_001",
+        "DT_GRD_001",
+        "UI_E2E_READING",
+        "UI_E2E_LISTENING",
+        "UI_E2E_WRITING",
+        "UI_E2E_SPEAKING"
+      ],
+      "status": "DECIDED",
+      "version": "Người dùng chốt Q9 ngày 04/12/2026; giữ nguyên lịch sử FAIL/BLOCKED trước đó",
+      "notes": [
+        "Xem https://github.com/hotung9108/EnglishHub/issues/480#issuecomment-7405796391."
+      ]
+    },
+    {
+      "id": "DEC-LISTENING-ALL-BLANK-NO-SUBMIT",
+      "title": "Q7: Bỏ trống toàn bộ câu Listening chỉ hiện hộp thoại cảnh báo, không cho nộp bài",
+      "uc": [
+        "UC019"
+      ],
+      "rule": "Khi học viên chưa trả lời bất kỳ câu hỏi nào (0/N câu đã trả lời) trong bài Listening và bấm Hoàn thành & Nộp phần Nghe, UI phải hiển thị hộp thoại cảnh báo và không được phép cho nộp bài. Bài làm phải giữ nguyên trạng thái IN_PROGRESS (submittedAt === null).",
+      "examples": [
+        "0/4 câu đã trả lời → hiện hộp thoại cảnh báo 4 câu trống, không có nút cho phép nộp vẫn thành công; nếu giao diện vẫn cho phép bấm nộp khi 0 câu trả lời thì kết luận FAILED lỗi sản phẩm."
+      ],
+      "sources": [
+        "user:q7:2026-12-04"
+      ],
+      "cases": [
+        "VIS_UC019_ALL_BLANK_BLOCKED"
+      ],
+      "status": "DECIDED",
+      "version": "Người dùng chốt Q7 ngày 04/12/2026",
+      "notes": [
+        "Xem https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7405796929."
+      ]
     }
   ],
   "sources": {
@@ -4714,6 +4793,30 @@
       "type": "pm-decision",
       "url": "https://github.com/hotung9108/EnglishHub/issues/372#issuecomment-7136219490",
       "text": "### Cập nhật điều phối từ PM:\nĐã được sửa và hợp nhất vào nhánh `develop` trong **Pull Request #405** (`feat(FE-105)`). Sẵn sàng kiểm chứng nghiệm thu trên môi trường Staging."
+    },
+    "user:q8:2026-12-04": {
+      "id": "user:q8:2026-12-04",
+      "title": "Q8: Chỉ UI chặn xuất bản bài nháp chưa có module; ghi giới hạn API",
+      "url": "https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7399880481",
+      "date": "2026-12-04",
+      "text": "Người dùng trả lời Q8: Chỉ UI chặn; ghi rõ giới hạn API. Nguồn: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7399880481",
+      "comments": []
+    },
+    "user:q9:2026-12-04": {
+      "id": "user:q9:2026-12-04",
+      "title": "Q9: Không bắt buộc submission cha đổi sang GRADED; nghiệm thu theo grading COMPLETED",
+      "url": "https://github.com/hotung9108/EnglishHub/issues/480#issuecomment-7405796391",
+      "date": "2026-12-04",
+      "text": "Người dùng trả lời Q9: Không cần bắt buộc đổi submission.status cha sang GRADED. Nguồn: https://github.com/hotung9108/EnglishHub/issues/480#issuecomment-7405796391",
+      "comments": []
+    },
+    "user:q7:2026-12-04": {
+      "id": "user:q7:2026-12-04",
+      "title": "Q7: Bỏ trống toàn bộ câu Listening chỉ hiện hộp thoại cảnh báo, không cho nộp bài",
+      "url": "https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7405796929",
+      "date": "2026-12-04",
+      "text": "Người dùng trả lời Q7: Hộp thoại cảnh báo thôi, không cho nộp. Nguồn: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7405796929",
+      "comments": []
     }
   },
   "pendingDecisionIds": [],

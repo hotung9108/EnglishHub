@@ -1,0 +1,34 @@
+[
+  {
+    "control": "/^Tạo lớp học mới$|^New Cohort$/i",
+    "url": "https://staging.hotung9108.me/admin/classes?action=create"
+  },
+  {
+    "control": "/^Báo cáo thống kê$|^Analytics$/i",
+    "url": "https://staging.hotung9108.me/admin/reports"
+  },
+  {
+    "control": "/^Kiểm toán bài thi$|^Audit logs$/i",
+    "url": "https://staging.hotung9108.me/admin/audit/gradings"
+  },
+  {
+    "control": "/^Xem tất cả lớp$|^View all$/i",
+    "url": "https://staging.hotung9108.me/admin/classes"
+  },
+  {
+    "kpi": 0,
+    "url": "https://staging.hotung9108.me/admin/students"
+  },
+  {
+    "kpi": 1,
+    "url": "https://staging.hotung9108.me/admin/teachers"
+  },
+  {
+    "kpi": 2,
+    "url": "https://staging.hotung9108.me/admin/classes"
+  },
+  {
+    "kpi": 3,
+    "url": "https://staging.hotung9108.me/admin/reports"
+  }
+]

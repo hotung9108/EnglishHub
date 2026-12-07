@@ -1,0 +1,905 @@
+{
+  "ASG_008_ABOVE": {
+    "uc": "UC012",
+    "pc": {
+      "status": "FAILED",
+      "run": "pc-2026-12-03T16-26-47-260Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "FAILED",
+      "run": "tablet-2026-12-05T03-54-39-029Z",
+      "images": 7,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "mobile": {
+      "status": "FAILED",
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 7,
+      "asset": "/assets/index-QPrIUpo4.js"
+    }
+  },
+  "ASG_008_AT": {
+    "uc": "UC012",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T13-09-10-421Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-03T13-09-42-258Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-03T13-09-52-445Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    }
+  },
+  "ASG_008_BELOW": {
+    "uc": "UC012",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T13-13-50-227Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-03T13-09-42-258Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-03T13-09-52-445Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    }
+  },
+  "ASG_010": {
+    "uc": "UC012",
+    "pc": {
+      "status": "FAILED",
+      "run": "pc-2026-12-04T08-39-27-744Z",
+      "images": 7,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "tablet": {
+      "status": "FAILED",
+      "run": "tablet-2026-12-04T08-59-28-949Z",
+      "images": 7,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "mobile": {
+      "status": "FAILED",
+      "run": "mobile-2026-12-05T02-16-03-104Z",
+      "images": 7,
+      "asset": "/assets/index-QPrIUpo4.js"
+    }
+  },
+  "BVA_CLS_001": {
+    "uc": "UC008",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-05T03-14-18-235Z",
+      "images": 7,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-05T03-19-38-283Z",
+      "images": 7,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 7,
+      "asset": "/assets/index-QPrIUpo4.js"
+    }
+  },
+  "BVA_GRD_001": {
+    "uc": "UC024",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-04T08-39-27-744Z",
+      "images": 13,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-05T03-19-38-283Z",
+      "images": 13,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 13,
+      "asset": "/assets/index-QPrIUpo4.js"
+    }
+  },
+  "BVA_GRD_002": {
+    "uc": "UC024",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T13-09-10-421Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-05T03-19-38-283Z",
+      "images": 7,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 7,
+      "asset": "/assets/index-QPrIUpo4.js"
+    }
+  },
+  "BVA_UPL_001": {
+    "uc": "UC021",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T13-09-10-421Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-05T03-19-38-283Z",
+      "images": 7,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 7,
+      "asset": "/assets/index-QPrIUpo4.js"
+    }
+  },
+  "CEG_JRN_001": {
+    "uc": "UC024",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-04T08-39-27-744Z",
+      "images": 17,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-05T03-19-38-283Z",
+      "images": 17,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 17,
+      "asset": "/assets/index-QPrIUpo4.js"
+    }
+  },
+  "CEG_JRN_002": {
+    "uc": "UC024",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-04T08-39-27-744Z",
+      "images": 13,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-05T03-19-38-283Z",
+      "images": 13,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 13,
+      "asset": "/assets/index-QPrIUpo4.js"
+    }
+  },
+  "DO_004_MIN_AT": {
+    "uc": "UC016",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T09-52-10-108Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-03T13-09-42-258Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-03T13-09-52-445Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    }
+  },
+  "DO_004_MIN_BELOW": {
+    "uc": "UC016",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T14-12-04-750Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-03T14-14-00-831Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-03T14-16-13-734Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    }
+  },
+  "DO_012_EXCEEDED": {
+    "uc": "UC019",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T09-52-10-108Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-03T13-09-42-258Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-03T13-09-52-445Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    }
+  },
+  "DO_012_FIRST": {
+    "uc": "UC019",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T09-52-10-108Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-03T13-09-42-258Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-03T13-09-52-445Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    }
+  },
+  "DO_012_LAST": {
+    "uc": "UC019",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T09-52-10-108Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-03T13-09-42-258Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-03T13-09-52-445Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    }
+  },
+  "DT_CLS_001": {
+    "uc": "UC009",
+    "pc": {
+      "status": "FAILED",
+      "run": "pc-2026-12-03T16-26-47-260Z",
+      "images": 4,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "FAILED",
+      "run": "tablet-2026-12-04T03-26-02-529Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "mobile": {
+      "status": "FAILED",
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 7,
+      "asset": "/assets/index-QPrIUpo4.js"
+    }
+  },
+  "DT_GRD_001": {
+    "uc": "UC030",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-04T08-39-27-744Z",
+      "images": 13,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-05T03-19-38-283Z",
+      "images": 13,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 13,
+      "asset": "/assets/index-QPrIUpo4.js"
+    }
+  },
+  "EP_CLS_001": {
+    "uc": "UC008",
+    "pc": {
+      "status": "BLOCKED",
+      "run": "pc-2026-12-03T13-09-10-421Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "FAILED",
+      "run": "tablet-2026-12-05T03-19-38-283Z",
+      "images": 7,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "mobile": {
+      "status": "FAILED",
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 7,
+      "asset": "/assets/index-QPrIUpo4.js"
+    }
+  },
+  "EP_CLS_002": {
+    "uc": "UC008",
+    "pc": {
+      "status": "FAILED",
+      "run": "pc-2026-12-03T16-26-47-260Z",
+      "images": 4,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "FAILED",
+      "run": "tablet-2026-12-05T03-19-38-283Z",
+      "images": 7,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "mobile": {
+      "status": "FAILED",
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 7,
+      "asset": "/assets/index-QPrIUpo4.js"
+    }
+  },
+  "GRD_016": {
+    "uc": "UC024",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T13-09-10-421Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-04T03-26-02-529Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 7,
+      "asset": "/assets/index-QPrIUpo4.js"
+    }
+  },
+  "JOURNEY_004": {
+    "uc": "UC030",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-04T08-39-27-744Z",
+      "images": 17,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-05T03-19-38-283Z",
+      "images": 17,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 17,
+      "asset": "/assets/index-QPrIUpo4.js"
+    }
+  },
+  "LOGOUT_004": {
+    "uc": "UC002",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-04T03-10-32-802Z",
+      "images": 25,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-05T05-53-20-772Z",
+      "images": 25,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-05T06-09-02-816Z",
+      "images": 25,
+      "asset": "/assets/index-QPrIUpo4.js"
+    }
+  },
+  "MEM_001": {
+    "uc": "UC009",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T09-52-10-108Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-03T13-09-42-258Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-03T13-09-52-445Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    }
+  },
+  "MEM_002": {
+    "uc": "UC009",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T09-52-10-108Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-03T13-09-42-258Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-03T13-09-52-445Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    }
+  },
+  "MEM_004_ABOVE": {
+    "uc": "UC009",
+    "pc": {
+      "status": "FAILED",
+      "run": "pc-2026-12-05T03-14-18-235Z",
+      "images": 7,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "tablet": {
+      "status": "FAILED",
+      "run": "tablet-2026-12-05T03-54-39-029Z",
+      "images": 7,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "mobile": {
+      "status": "FAILED",
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 7,
+      "asset": "/assets/index-QPrIUpo4.js"
+    }
+  },
+  "MEM_004_AT": {
+    "uc": "UC009",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T13-09-10-421Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-03T13-09-42-258Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-03T13-09-52-445Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    }
+  },
+  "MEM_004_BELOW": {
+    "uc": "UC009",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T09-52-10-108Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-03T13-09-42-258Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-03T13-09-52-445Z",
+      "images": 7,
+      "asset": "/assets/index-0EoMi4FA.js"
+    }
+  },
+  "MEM_009_DUPLICATE_ADD_GUARD": {
+    "uc": "UC009",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-04T08-54-55-386Z",
+      "images": 12,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-04T08-59-28-949Z",
+      "images": 12,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-05T02-16-03-104Z",
+      "images": 12,
+      "asset": "/assets/index-QPrIUpo4.js"
+    }
+  },
+  "PROF_004_ABOVE": {
+    "uc": "UC003",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T13-09-10-421Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-04T03-26-02-529Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 10,
+      "asset": "/assets/index-QPrIUpo4.js"
+    }
+  },
+  "PROF_004_AT": {
+    "uc": "UC003",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T16-26-47-260Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-03T15-20-06-161Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-03T15-20-06-158Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    }
+  },
+  "PROF_004_BELOW": {
+    "uc": "UC003",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T13-13-50-227Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-05T03-54-39-029Z",
+      "images": 10,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-05T05-41-43-163Z",
+      "images": 10,
+      "asset": "/assets/index-QPrIUpo4.js"
+    }
+  },
+  "SCR_005_OUT_OF_RANGE": {
+    "uc": "UC030",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T09-52-10-108Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-03T13-09-42-258Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-03T13-09-52-445Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    }
+  },
+  "ST_SUB_001": {
+    "uc": "UC021",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-04T08-39-27-744Z",
+      "images": 13,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-05T03-19-38-283Z",
+      "images": 13,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "images": 13,
+      "asset": "/assets/index-QPrIUpo4.js"
+    }
+  },
+  "VIS_UC006_PROFILE_EDIT": {
+    "uc": "UC006",
+    "pc": {
+      "status": "FAILED",
+      "run": "pc-2026-12-04T08-39-27-744Z",
+      "images": 22,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "tablet": {
+      "status": "FAILED",
+      "run": "tablet-2026-12-04T08-59-28-949Z",
+      "images": 22,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "mobile": {
+      "status": "FAILED",
+      "run": "mobile-2026-12-05T02-16-03-104Z",
+      "images": 22,
+      "asset": "/assets/index-QPrIUpo4.js"
+    }
+  },
+  "VIS_UC008_STUDENT_CLOSE_DENIED": {
+    "uc": "UC008",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T13-26-41-956Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-03T13-31-11-840Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-03T13-33-24-825Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    }
+  },
+  "VIS_UC008_STUDENT_CREATE_DENIED": {
+    "uc": "UC008",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T13-26-41-956Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-03T13-31-11-840Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-03T13-33-24-825Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    }
+  },
+  "VIS_UC008_STUDENT_EDIT_DENIED": {
+    "uc": "UC008",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T13-26-41-956Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-03T13-31-11-840Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-03T13-33-24-825Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    }
+  },
+  "VIS_UC008_TEACHER_CLOSE_DENIED": {
+    "uc": "UC008",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T13-26-41-956Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-03T13-31-11-840Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-03T13-33-24-825Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    }
+  },
+  "VIS_UC008_TEACHER_CREATE_DENIED": {
+    "uc": "UC008",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T13-26-41-956Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-03T13-31-11-840Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-03T13-33-24-825Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    }
+  },
+  "VIS_UC008_TEACHER_EDIT_DENIED": {
+    "uc": "UC008",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T13-26-41-956Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-03T13-31-11-840Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-03T13-33-24-825Z",
+      "images": 10,
+      "asset": "/assets/index-0EoMi4FA.js"
+    }
+  },
+  "VIS_UC019_ALL_BLANK_BLOCKED": {
+    "uc": "UC019",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-04T08-54-55-386Z",
+      "images": 13,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-04T08-59-28-949Z",
+      "images": 13,
+      "asset": "/assets/index-QPrIUpo4.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-05T02-16-03-104Z",
+      "images": 13,
+      "asset": "/assets/index-QPrIUpo4.js"
+    }
+  },
+  "VIS_UC019_WARNING_1_EMPTY": {
+    "uc": "UC019",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T13-30-04-292Z",
+      "images": 22,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-03T13-31-11-840Z",
+      "images": 22,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-03T13-33-24-825Z",
+      "images": 22,
+      "asset": "/assets/index-0EoMi4FA.js"
+    }
+  },
+  "VIS_UC019_WARNING_3_EMPTY": {
+    "uc": "UC019",
+    "pc": {
+      "status": "PASSED",
+      "run": "pc-2026-12-03T13-30-04-292Z",
+      "images": 16,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "tablet": {
+      "status": "PASSED",
+      "run": "tablet-2026-12-03T13-31-11-840Z",
+      "images": 16,
+      "asset": "/assets/index-0EoMi4FA.js"
+    },
+    "mobile": {
+      "status": "PASSED",
+      "run": "mobile-2026-12-03T13-33-24-825Z",
+      "images": 16,
+      "asset": "/assets/index-0EoMi4FA.js"
+    }
+  }
+}

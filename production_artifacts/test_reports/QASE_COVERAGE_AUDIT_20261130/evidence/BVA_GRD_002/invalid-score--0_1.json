@@ -1,0 +1,34 @@
+{
+  "value": -0.1,
+  "before": {
+    "id": 1732,
+    "submissionModuleId": 1732,
+    "method": "TEACHER_MANUAL",
+    "status": "PENDING",
+    "aiFeedback": null,
+    "aiTranscript": null,
+    "finalScore": null,
+    "finalFeedback": null,
+    "maxScoreSnapshot": 10,
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "gradedAt": null,
+    "aiInstructionSnapshot": null
+  },
+  "after": {
+    "id": 1732,
+    "submissionModuleId": 1732,
+    "method": "TEACHER_MANUAL",
+    "status": "PENDING",
+    "aiFeedback": null,
+    "aiTranscript": null,
+    "finalScore": null,
+    "finalFeedback": null,
+    "maxScoreSnapshot": 10,
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "gradedAt": null,
+    "aiInstructionSnapshot": null
+  },
+  "nativeInvalid": true
+}

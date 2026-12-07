@@ -1,0 +1,78 @@
+{
+  "at": "2026-12-05T06:35:26.235Z",
+  "run": 59,
+  "cases": 9,
+  "uniqueCases": 9,
+  "attachments": 9,
+  "results": [
+    {
+      "filename": "UC35-tablet-UC012-ASG_010.zip",
+      "bytes": 746739,
+      "sha256": "555de7a7694efdca87e7adfde25ad785ed0e7cb775c09a3ac42e77f45dcb8418",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-UC007-STDT_003.zip",
+      "bytes": 886460,
+      "sha256": "b2c9ea68891374383f7694763df9790de792e5e794a167434c5612a3657437ed",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-UC014-UC014_EXT_CLOSED_ASSIGNMENT_BLOCKS_SUBMIT_API.zip",
+      "bytes": 665659,
+      "sha256": "1bf6cd160422b7549e737a8c7011e1b26f8a5a5ab9ce1fee1527e41d203af6a5",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-UC009-MEM_009_DUPLICATE_ADD_GUARD.zip",
+      "bytes": 1838869,
+      "sha256": "032febd6bffb0fd0eaaf673af3673381a7c726f754adbce6c24d871255f1db4d",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-UC014-UC014_EXT_CLOSED_LIST_BADGE_SYNC.zip",
+      "bytes": 885213,
+      "sha256": "562495987e9fb3cca22b270cf72c552a67d700d585dd43bb69fb0381c010069f",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-UC007-STDT_007_CODE_EDIT.zip",
+      "bytes": 892478,
+      "sha256": "5ae718ff18f1a9f5c6780914a14d084d29d9593b6d98210927c92d4e8035ecab",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-UC008-CLS_008.zip",
+      "bytes": 1000976,
+      "sha256": "652d1a057a72e4b286781986fad0769befdb7ea67467fe4b39897ba0a4b5fc0f",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-UC019-VIS_UC019_ALL_BLANK_BLOCKED.zip",
+      "bytes": 1368042,
+      "sha256": "492751cebe3ec83992c086ad3abb1a07a031dc15915fda31e51575d3cb6f0389",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-UC006-VIS_UC006_PROFILE_EDIT.zip",
+      "bytes": 2474870,
+      "sha256": "dfc50e3f2c99cb8c479c921556d08fb4750ce94aeab93d0d9b641e2a62b9f777",
+      "verified": true
+    }
+  ],
+  "runStats": {
+    "total": 9,
+    "statuses": {
+      "passed": 7,
+      "failed": 2
+    },
+    "untested": 0,
+    "passed": 7,
+    "failed": 2,
+    "blocked": 0,
+    "skipped": 0,
+    "retest": 0,
+    "in_progress": 0,
+    "invalid": 0
+  }
+}

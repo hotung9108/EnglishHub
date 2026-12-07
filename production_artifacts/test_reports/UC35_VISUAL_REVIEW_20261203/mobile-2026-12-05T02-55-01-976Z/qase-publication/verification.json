@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-05T06:35:57.510Z",
+  "run": 58,
+  "cases": 4,
+  "uniqueCases": 4,
+  "attachments": 4,
+  "results": [
+    {
+      "filename": "UC35-mobile-UC024-UI_E2E_WRITING.zip",
+      "bytes": 87005,
+      "sha256": "923139c2649b4b42b43694d2a1c16cd353f46574323cdca2a520eea481c42103",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-UC024-UI_E2E_SPEAKING.zip",
+      "bytes": 3423861,
+      "sha256": "04cff448bcbf16739c1f617b412366070f1a6e82a5beec44e235e999687c305b",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-UC028-UI_E2E_LISTENING.zip",
+      "bytes": 5525068,
+      "sha256": "f4976065e4a81791dc88ec1e53e35baf62a77f96da21fa1f909669c367fd0206",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-UC027-UI_E2E_READING.zip",
+      "bytes": 5765726,
+      "sha256": "33012fc56afed3ce925dac63876890a3bd4a8d340a1632decd9b79e6e2e3283d",
+      "verified": true
+    }
+  ],
+  "runStats": {
+    "total": 4,
+    "statuses": {
+      "passed": 2,
+      "failed": 2
+    },
+    "untested": 0,
+    "passed": 2,
+    "failed": 2,
+    "blocked": 0,
+    "skipped": 0,
+    "retest": 0,
+    "in_progress": 0,
+    "invalid": 0
+  }
+}

@@ -1,0 +1,793 @@
+[
+  {
+    "class": "com.english_hub.core.modules.submission.infrastructure.persistence.SubmissionPersistenceIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.engli-IHMD37ILBQVE2.core.modules.submission.infrastructure.persistence.SubmissionPersistenceIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.student_evaluation.integration.StudentEvaluationPersistenceIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.engli-NTM8E40VB64I2.core.modules.student_evaluation.integration.StudentEvaluationPersistenceIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.BackendApplicationTests",
+    "case": "contextLoads()",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DB_CONNECTION_REFUSED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.BackendApplicationTests.xml"
+  },
+  {
+    "class": "com.english_hub.core.infrastructure.persistence.entity.JsonbEntityRoundTripTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.infrastructure.persistence.entity.JsonbEntityRoundTripTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.auth.integration.SoftDeletedAccountAuthIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.auth.integration.SoftDeletedAccountAuthIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.auth.integration.SoftDeletedAccountConcurrencyIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.auth.integration.SoftDeletedAccountConcurrencyIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "candidatesEndpointAllowsAdminAndTeacherOwnerButRejectsOtherTeacherAndStudent()",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "DB_CONNECTION_REFUSED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "rejectsSameCurrentLockedTeacherId()",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "owningTeacherAddsOnlyTheTargetMembershipWithoutChangingTheOtherClass()",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "returnsNotFoundForSoftDeletedTeacher()",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "teacherChangeIsReflectedImmediately()",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "teacher must be denied on unassigned class: DETAIL",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "teacher must be denied on unassigned class: MEMBERS",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "teacher must be denied on unassigned class: ADD_MEMBER",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "teacher must be denied on unassigned class: REMOVE_MEMBER",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "rejectsInvalidCreateAndUpdateInputs()",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "classLifecycleFlow()",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "createsAndUpdatesClassWithActiveTeacher()",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "updatesClassNameWithoutResubmittingActiveOrLockedCurrentTeacher()",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "studentsCanReadOnlyClassesTheyBelongTo()",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "onlyAdminsCanCreateClasses()",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "teacherCannotUpdateAClass()",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "admin DELETE absent class=true",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "admin DELETE absent class=false",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "rejectsInvalidMembershipRequests()",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "teacher JWT issued before LOCKED: DETAIL",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "teacher JWT issued before LOCKED: MEMBERS",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "teacher JWT issued before LOCKED: ADD_MEMBER",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "teacher JWT issued before LOCKED: REMOVE_MEMBER",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "teacher JWT issued before DELETED: DETAIL",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "teacher JWT issued before DELETED: MEMBERS",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "teacher JWT issued before DELETED: ADD_MEMBER",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "teacher JWT issued before DELETED: REMOVE_MEMBER",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "classMayExistWithoutATeacher()",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "classListIsScopedByCallerRole()",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "returnsNotFoundWhenTeacherIsLockedAndSoftDeleted()",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "admin DETAIL, teacher assigned=true",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "admin DETAIL, teacher assigned=false",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "admin MEMBERS, teacher assigned=true",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "admin MEMBERS, teacher assigned=false",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "admin ADD_MEMBER, teacher assigned=true",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "admin ADD_MEMBER, teacher assigned=false",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "admin REMOVE_MEMBER, teacher assigned=true",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "admin REMOVE_MEMBER, teacher assigned=false",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "owning teacher: DETAIL",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "owning teacher: MEMBERS",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "owning teacher: ADD_MEMBER",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "owning teacher: REMOVE_MEMBER",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "non-member student: DETAIL",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "non-member student: MEMBERS",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "non-member student: ADD_MEMBER",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "non-member student: REMOVE_MEMBER",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "admin POST validation: MISSING_STUDENT",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "admin POST validation: ABSENT_CLASS_MISSING_STUDENT",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "admin POST validation: ABSENT_CLASS",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "admin POST validation: ABSENT_STUDENT",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "admin POST validation: DUPLICATE",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "rejectsCreateWithLockedTeacherWithoutPersisting()",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "owningTeacherCannotDeleteAnotherClassesMemberAndBothClassesRemainUnchanged()",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "member student: DETAIL",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "member student: MEMBERS",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "member student: ADD_MEMBER",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "member student: REMOVE_MEMBER",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "classDetailReturnsTeacherAndMemberCount()",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "non-owning teacher must be denied: DETAIL",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "non-owning teacher must be denied: MEMBERS",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "non-owning teacher must be denied: ADD_MEMBER",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "non-owning teacher must be denied: REMOVE_MEMBER",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "statusFilterAcceptsAllFourValuesAndRejectsOthers()",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "rejectsDuplicateNamesAfterTrimAndCaseFoldingAcrossStatuses()",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "admin reads absent class: DETAIL",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "admin reads absent class: MEMBERS",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "student on absent class: DETAIL",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "student on absent class: MEMBERS",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "student on absent class: ADD_MEMBER",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "student on absent class: REMOVE_MEMBER",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "returnsNotFoundForExistingUserWithoutTeacherProfile()",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "admin JWT issued before LOCKED: DETAIL",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "admin JWT issued before LOCKED: MEMBERS",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "admin JWT issued before LOCKED: ADD_MEMBER",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "admin JWT issued before LOCKED: REMOVE_MEMBER",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "admin JWT issued before DELETED: DETAIL",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "admin JWT issued before DELETED: MEMBERS",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "admin JWT issued before DELETED: ADD_MEMBER",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "admin JWT issued before DELETED: REMOVE_MEMBER",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "owningTeacherDuplicatePostLeavesBothClassesMembershipsUnchanged()",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "teacher gets 404 on absent class: DETAIL",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "teacher gets 404 on absent class: MEMBERS",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "teacher gets 404 on absent class: ADD_MEMBER",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "teacher gets 404 on absent class: REMOVE_MEMBER",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest",
+    "case": "rejectsReassignmentToLockedTeacherWithoutMutation()",
+    "type": "org.junit.jupiter.api.extension.ParameterResolutionException",
+    "classification": "CONTEXT_FAILURE_THRESHOLD_UNREACHED",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.classroom.integration.ClassApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.grading.integration.AiServiceMockFlowIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.grading.integration.AiServiceMockFlowIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.grading.integration.AnnotationReviewVisibilityIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.grading.integration.AnnotationReviewVisibilityIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.grading.integration.AutoGradingIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.grading.integration.AutoGradingIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.grading.integration.FinalSubmitAutoGradingIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.grading.integration.FinalSubmitAutoGradingIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.grading.integration.FinalSubmitDispatchFailureIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.grading.integration.FinalSubmitDispatchFailureIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.grading.integration.GradingAiConcurrencyIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.grading.integration.GradingAiConcurrencyIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.grading.integration.GradingApiIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.grading.integration.GradingApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.grading.integration.GradingMaxScoreSnapshotRegressionIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.grading.integration.GradingMaxScoreSnapshotRegressionIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.grading.integration.GradingPersistenceIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.grading.integration.GradingPersistenceIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.module.integration.ModuleApiIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.module.integration.ModuleApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.module.integration.OrderedWriteConcurrencyIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.module.integration.OrderedWriteConcurrencyIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.question.integration.QuestionApiIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.question.integration.QuestionApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.report.integration.ReportAccessApiIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.report.integration.ReportAccessApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.report.integration.ReportMetricsApiIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.report.integration.ReportMetricsApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.report.integration.ReportStudentOverallApiIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.report.integration.ReportStudentOverallApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.report.integration.ReportStudentProgressApiIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.report.integration.ReportStudentProgressApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.report.integration.ReportTimeWindowApiIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.report.integration.ReportTimeWindowApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.student_evaluation.integration.StudentEvaluationApiIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.student_evaluation.integration.StudentEvaluationApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.submission.integration.SubmissionApiIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.submission.integration.SubmissionApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.user.integration.AdminPasswordResetApiIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.user.integration.AdminPasswordResetApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.user.integration.AdminUserApiIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.user.integration.AdminUserApiIntegrationTest.xml"
+  },
+  {
+    "class": "com.english_hub.core.modules.user.integration.UserProfileApiIntegrationTest",
+    "case": "initializationError",
+    "type": "java.lang.IllegalStateException",
+    "classification": "DOCKER_UNAVAILABLE",
+    "xml": "backend\\build\\test-results\\test\\TEST-com.english_hub.core.modules.user.integration.UserProfileApiIntegrationTest.xml"
+  }
+]

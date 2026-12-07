@@ -215,6 +215,11 @@ import {cases as exp33} from '../../cases/07-results-reports/uc033/expanded10.ca
 import {cases as exp34} from '../../cases/07-results-reports/uc034/expanded10.cases.js';
 import {cases as exp35} from '../../cases/07-results-reports/uc035/expanded10.cases.js';
 import {cases as nfrExp} from '../../cases/08-nfr/nfr-expanded10.cases.js';
+import {cases as deep08} from '../../cases/03-classes-members/uc008/deep.cases.js';
+import {cases as deep09} from '../../cases/03-classes-members/uc009/deep.cases.js';
+import {cases as deep21} from '../../cases/05-attempts-submissions/uc021/deep.cases.js';
+import {cases as deep24} from '../../cases/06-grading-scores/uc024/deep.cases.js';
+import {cases as deep30} from '../../cases/06-grading-scores/uc030/deep.cases.js';
 for (const [expGroup, expFile] of [
   [exp02, 'cases/01-auth-profile/uc002/expanded10.cases.js'],
   [exp06, 'cases/02-users-permissions/uc006/expanded10.cases.js'],
@@ -243,6 +248,11 @@ for (const [expGroup, expFile] of [
   [exp34, 'cases/07-results-reports/uc034/expanded10.cases.js'],
   [exp35, 'cases/07-results-reports/uc035/expanded10.cases.js'],
   [nfrExp, 'cases/08-nfr/nfr-expanded10.cases.js'],
+  [deep08, 'cases/03-classes-members/uc008/deep.cases.js'],
+  [deep09, 'cases/03-classes-members/uc009/deep.cases.js'],
+  [deep21, 'cases/05-attempts-submissions/uc021/deep.cases.js'],
+  [deep24, 'cases/06-grading-scores/uc024/deep.cases.js'],
+  [deep30, 'cases/06-grading-scores/uc030/deep.cases.js'],
 ]) {
   for (const [id, value] of Object.entries(expGroup)) {
     assert.ok(!scenarios[id], `Duplicate case ${id}`);

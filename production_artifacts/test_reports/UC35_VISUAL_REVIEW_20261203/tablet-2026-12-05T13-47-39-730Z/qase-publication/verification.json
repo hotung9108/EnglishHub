@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-05T13:51:29.200Z",
+  "run": 64,
+  "cases": 1,
+  "uniqueCases": 1,
+  "attachments": 1,
+  "results": [
+    {
+      "filename": "UC35-tablet-UC020-UC020_EXT_RETURN_FROM_OVERVIEW_TO_WORKSPACE.zip",
+      "bytes": 712932,
+      "sha256": "45f7025e549634e00c7486a5219b052254afec63957f4239c6bde223a65b4042",
+      "verified": true
+    }
+  ],
+  "runStats": {
+    "total": 1,
+    "statuses": {
+      "failed": 1
+    },
+    "untested": 0,
+    "passed": 0,
+    "failed": 1,
+    "blocked": 0,
+    "skipped": 0,
+    "retest": 0,
+    "in_progress": 0,
+    "invalid": 0
+  }
+}

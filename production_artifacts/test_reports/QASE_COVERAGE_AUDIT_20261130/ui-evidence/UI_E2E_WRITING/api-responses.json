@@ -1,0 +1,1438 @@
+[
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/classes/795/assignments?limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 2268,
+          "title": "SEL1796046423507e079ee-UI-1796046619374",
+          "status": "DRAFT",
+          "closeAt": "2026-12-07T13:50:00Z",
+          "skills": [
+            "WRITING"
+          ]
+        },
+        {
+          "id": 2267,
+          "title": "SEL1796046423507e079ee-UI-1796046529120",
+          "status": "CLOSED",
+          "closeAt": "2026-12-07T13:49:00Z",
+          "skills": [
+            "LISTENING"
+          ]
+        },
+        {
+          "id": 2265,
+          "title": "SEL1796046423507e079ee-UI-1796046449414",
+          "status": "CLOSED",
+          "closeAt": "2026-12-07T13:47:00Z",
+          "skills": [
+            "READING"
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 3
+      }
+    },
+    "durationMs": 281,
+    "at": "2026-11-30T13:50:24.326Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2268",
+    "status": 200,
+    "response": {
+      "id": 2268,
+      "title": "SEL1796046423507e079ee-UI-1796046619374",
+      "status": "DRAFT",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2346,
+          "skill": "WRITING"
+        }
+      ]
+    },
+    "durationMs": 277,
+    "at": "2026-11-30T13:50:24.604Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2268/modules",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 2346,
+          "skill": "WRITING",
+          "orderIndex": 1,
+          "maxScore": 10
+        }
+      ]
+    },
+    "durationMs": 268,
+    "at": "2026-11-30T13:50:24.876Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/modules/2346",
+    "status": 200,
+    "response": {
+      "id": 2346,
+      "skill": "WRITING",
+      "taskType": "ESSAY",
+      "orderIndex": 1,
+      "maxScore": 10,
+      "instructions": "SRS WRITING content for daily practice",
+      "aiInstruction": null,
+      "sourceAudioStorageKey": null,
+      "sourceAudioDurationSeconds": null,
+      "sourceAudioMimeType": null,
+      "sourceAudioUploadStatus": null,
+      "sourceAudioDownloadUrl": "[REDACTED]"
+    },
+    "durationMs": 255,
+    "at": "2026-11-30T13:50:25.132Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2268/modules",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 2346,
+          "skill": "WRITING",
+          "orderIndex": 1,
+          "maxScore": 10
+        }
+      ]
+    },
+    "durationMs": 259,
+    "at": "2026-11-30T13:50:27.423Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/modules/2346/questions",
+    "status": 200,
+    "response": {
+      "data": []
+    },
+    "durationMs": 354,
+    "at": "2026-11-30T13:50:27.778Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2268",
+    "status": 200,
+    "response": {
+      "id": 2268,
+      "title": "SEL1796046423507e079ee-UI-1796046619374",
+      "status": "DRAFT",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2346,
+          "skill": "WRITING"
+        }
+      ]
+    },
+    "durationMs": 274,
+    "at": "2026-11-30T13:50:28.054Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/assignments/2268",
+    "status": 403,
+    "response": {
+      "error": "Bạn không có quyền thực hiện thao tác này."
+    },
+    "durationMs": 340,
+    "at": "2026-11-30T13:50:33.243Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2268",
+    "status": 200,
+    "response": {
+      "id": 2268,
+      "title": "SEL1796046423507e079ee-UI-1796046619374",
+      "status": "DRAFT",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2346,
+          "skill": "WRITING"
+        }
+      ]
+    },
+    "durationMs": 518,
+    "at": "2026-11-30T13:50:39.181Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2268",
+    "status": 200,
+    "response": {
+      "id": 2268,
+      "title": "SEL1796046423507e079ee-UI-1796046619374",
+      "status": "DRAFT",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2346,
+          "skill": "WRITING"
+        }
+      ]
+    },
+    "durationMs": 227,
+    "at": "2026-11-30T13:50:39.629Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2268",
+    "status": 200,
+    "response": {
+      "id": 2268,
+      "title": "SEL1796046423507e079ee-UI-1796046619374",
+      "status": "PUBLISHED",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2346,
+          "skill": "WRITING"
+        }
+      ]
+    },
+    "durationMs": 217,
+    "at": "2026-11-30T13:50:40.056Z"
+  },
+  {
+    "role": "empty",
+    "method": "GET",
+    "path": "/assignments/2268",
+    "status": 403,
+    "response": {
+      "error": "Bạn không có quyền thực hiện thao tác này."
+    },
+    "durationMs": 182,
+    "at": "2026-11-30T13:50:42.458Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2268&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 226,
+    "at": "2026-11-30T13:50:45.926Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2268&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1673,
+          "assignmentId": 2268,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1753,
+              "moduleId": 2346,
+              "skill": "WRITING",
+              "taskType": "ESSAY",
+              "status": "IN_PROGRESS",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 348,
+    "at": "2026-11-30T13:50:49.325Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2268&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1673,
+          "assignmentId": 2268,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1753,
+              "moduleId": 2346,
+              "skill": "WRITING",
+              "taskType": "ESSAY",
+              "status": "IN_PROGRESS",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 412,
+    "at": "2026-11-30T13:50:49.779Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2268&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1673,
+          "assignmentId": 2268,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1753,
+              "moduleId": 2346,
+              "skill": "WRITING",
+              "taskType": "ESSAY",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 296,
+    "at": "2026-11-30T13:50:54.044Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2268&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1673,
+          "assignmentId": 2268,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:50:54.01054Z",
+          "modules": [
+            {
+              "id": 1753,
+              "moduleId": 2346,
+              "skill": "WRITING",
+              "taskType": "ESSAY",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 314,
+    "at": "2026-11-30T13:50:54.592Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2268&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1673,
+          "assignmentId": 2268,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:50:54.01054Z",
+          "modules": [
+            {
+              "id": 1753,
+              "moduleId": 2346,
+              "skill": "WRITING",
+              "taskType": "ESSAY",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 308,
+    "at": "2026-11-30T13:50:54.902Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1673",
+    "status": 200,
+    "response": {
+      "id": 1673,
+      "assignmentId": 2268,
+      "studentId": 7116,
+      "attemptNumber": 1,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:50:54.01054Z",
+      "createdAt": "2026-11-30T13:50:48.498596Z",
+      "modules": [
+        {
+          "id": 1753,
+          "moduleId": 2346,
+          "skill": "WRITING",
+          "taskType": "ESSAY",
+          "status": "SUBMITTED",
+          "grading": {
+            "id": 1753,
+            "method": "TEACHER_MANUAL",
+            "status": "PENDING",
+            "finalScore": null,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": null
+          }
+        }
+      ]
+    },
+    "durationMs": 314,
+    "at": "2026-11-30T13:50:55.218Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1753/grading",
+    "status": 200,
+    "response": {
+      "id": 1753,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "finalScore": null
+    },
+    "durationMs": 441,
+    "at": "2026-11-30T13:50:55.715Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1753",
+    "status": 200,
+    "response": {
+      "id": 1753,
+      "moduleId": 2346,
+      "skill": "WRITING",
+      "taskType": "ESSAY",
+      "status": "SUBMITTED",
+      "grading": {
+        "id": 1753,
+        "method": "TEACHER_MANUAL",
+        "status": "PENDING",
+        "finalScore": null,
+        "maxScoreSnapshot": 10,
+        "aiFeedback": null,
+        "finalFeedback": null
+      },
+      "questions": [],
+      "answers": [
+        {
+          "id": 1587,
+          "questionId": null,
+          "content": null,
+          "docStorageKey": "submissions/1673/module-1753/essay.txt",
+          "docMimeType": "text/plain",
+          "docUploadStatus": "READY",
+          "audioStorageKey": null,
+          "audioMimeType": null,
+          "audioUploadStatus": null,
+          "audioDownloadUrl": "[REDACTED]",
+          "docDownloadUrl": "[REDACTED]"
+        }
+      ]
+    },
+    "durationMs": 618,
+    "at": "2026-11-30T13:51:05.683Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1753/document-download-url",
+    "status": 200,
+    "response": {
+      "submissionModuleId": 1753,
+      "downloadUrl": "[REDACTED]",
+      "storageKey": "submissions/1673/module-1753/essay.txt",
+      "fileName": "essay.txt",
+      "mimeType": "text/plain",
+      "expiresAt": "2026-11-30T14:21:06.431962672Z"
+    },
+    "durationMs": 477,
+    "at": "2026-11-30T13:51:06.626Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1753",
+    "status": 200,
+    "response": {
+      "id": 1753,
+      "submissionModuleId": 1753,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 378,
+    "at": "2026-11-30T13:51:07.846Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1753",
+    "status": 200,
+    "response": {
+      "id": 1753,
+      "submissionModuleId": 1753,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 461,
+    "at": "2026-11-30T13:51:08.521Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1753",
+    "status": 200,
+    "response": {
+      "id": 1753,
+      "submissionModuleId": 1753,
+      "method": "TEACHER_MANUAL",
+      "status": "COMPLETED",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": 7.25,
+      "finalFeedback": "UI audit WRITING reviewed.",
+      "maxScoreSnapshot": 10,
+      "reviewedBy": 7115,
+      "reviewedAt": "2026-11-30T13:51:08.046563Z",
+      "gradedAt": "2026-11-30T13:51:08.046563Z",
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 570,
+    "at": "2026-11-30T13:51:09.301Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1753",
+    "status": 200,
+    "response": {
+      "id": 1753,
+      "submissionModuleId": 1753,
+      "method": "TEACHER_MANUAL",
+      "status": "COMPLETED",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": 7.25,
+      "finalFeedback": "UI audit WRITING reviewed.",
+      "maxScoreSnapshot": 10,
+      "reviewedBy": 7115,
+      "reviewedAt": "2026-11-30T13:51:08.046563Z",
+      "gradedAt": "2026-11-30T13:51:08.046563Z",
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 431,
+    "at": "2026-11-30T13:51:09.734Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1673",
+    "status": 200,
+    "response": {
+      "id": 1673,
+      "assignmentId": 2268,
+      "studentId": 7116,
+      "attemptNumber": 1,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:50:54.01054Z",
+      "createdAt": "2026-11-30T13:50:48.498596Z",
+      "modules": [
+        {
+          "id": 1753,
+          "moduleId": 2346,
+          "skill": "WRITING",
+          "taskType": "ESSAY",
+          "status": "SUBMITTED",
+          "grading": {
+            "id": 1753,
+            "method": "TEACHER_MANUAL",
+            "status": "COMPLETED",
+            "finalScore": 7.25,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": "UI audit WRITING reviewed."
+          }
+        }
+      ]
+    },
+    "durationMs": 450,
+    "at": "2026-11-30T13:51:19.286Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2268&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1673,
+          "assignmentId": 2268,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:50:54.01054Z",
+          "modules": [
+            {
+              "id": 1753,
+              "moduleId": 2346,
+              "skill": "WRITING",
+              "taskType": "ESSAY",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": 7.25,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 349,
+    "at": "2026-11-30T13:51:19.682Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1673",
+    "status": 200,
+    "response": {
+      "id": 1673,
+      "assignmentId": 2268,
+      "studentId": 7116,
+      "attemptNumber": 1,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:50:54.01054Z",
+      "createdAt": "2026-11-30T13:50:48.498596Z",
+      "modules": [
+        {
+          "id": 1753,
+          "moduleId": 2346,
+          "skill": "WRITING",
+          "taskType": "ESSAY",
+          "status": "SUBMITTED",
+          "grading": {
+            "id": 1753,
+            "method": "TEACHER_MANUAL",
+            "status": "COMPLETED",
+            "finalScore": 7.25,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": "UI audit WRITING reviewed."
+          }
+        }
+      ]
+    },
+    "durationMs": 458,
+    "at": "2026-11-30T13:51:20.141Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submission-modules/1753",
+    "status": 200,
+    "response": {
+      "id": 1753,
+      "moduleId": 2346,
+      "skill": "WRITING",
+      "taskType": "ESSAY",
+      "status": "SUBMITTED",
+      "grading": {
+        "id": 1753,
+        "method": "TEACHER_MANUAL",
+        "status": "COMPLETED",
+        "finalScore": 7.25,
+        "maxScoreSnapshot": 10,
+        "aiFeedback": null,
+        "finalFeedback": "UI audit WRITING reviewed."
+      },
+      "questions": [],
+      "answers": [
+        {
+          "id": 1587,
+          "questionId": null,
+          "content": null,
+          "docStorageKey": "submissions/1673/module-1753/essay.txt",
+          "docMimeType": "text/plain",
+          "docUploadStatus": "READY",
+          "audioStorageKey": null,
+          "audioMimeType": null,
+          "audioUploadStatus": null,
+          "audioDownloadUrl": "[REDACTED]",
+          "docDownloadUrl": "[REDACTED]"
+        }
+      ]
+    },
+    "durationMs": 446,
+    "at": "2026-11-30T13:51:20.589Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2268&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1673,
+          "assignmentId": 2268,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:50:54.01054Z",
+          "modules": [
+            {
+              "id": 1753,
+              "moduleId": 2346,
+              "skill": "WRITING",
+              "taskType": "ESSAY",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": 7.25,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 322,
+    "at": "2026-11-30T13:51:20.913Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2268&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1674,
+          "assignmentId": 2268,
+          "studentId": 7116,
+          "attemptNumber": 2,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1754,
+              "moduleId": 2346,
+              "skill": "WRITING",
+              "taskType": "ESSAY",
+              "status": "IN_PROGRESS",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1673,
+          "assignmentId": 2268,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:50:54.01054Z",
+          "modules": [
+            {
+              "id": 1753,
+              "moduleId": 2346,
+              "skill": "WRITING",
+              "taskType": "ESSAY",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": 7.25,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 550,
+    "at": "2026-11-30T13:51:25.713Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1673",
+    "status": 200,
+    "response": {
+      "id": 1673,
+      "assignmentId": 2268,
+      "studentId": 7116,
+      "attemptNumber": 1,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:50:54.01054Z",
+      "createdAt": "2026-11-30T13:50:48.498596Z",
+      "modules": [
+        {
+          "id": 1753,
+          "moduleId": 2346,
+          "skill": "WRITING",
+          "taskType": "ESSAY",
+          "status": "SUBMITTED",
+          "grading": {
+            "id": 1753,
+            "method": "TEACHER_MANUAL",
+            "status": "COMPLETED",
+            "finalScore": 7.25,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": "UI audit WRITING reviewed."
+          }
+        }
+      ]
+    },
+    "durationMs": 377,
+    "at": "2026-11-30T13:51:26.113Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2268&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1674,
+          "assignmentId": 2268,
+          "studentId": 7116,
+          "attemptNumber": 2,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1754,
+              "moduleId": 2346,
+              "skill": "WRITING",
+              "taskType": "ESSAY",
+              "status": "IN_PROGRESS",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1673,
+          "assignmentId": 2268,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:50:54.01054Z",
+          "modules": [
+            {
+              "id": 1753,
+              "moduleId": 2346,
+              "skill": "WRITING",
+              "taskType": "ESSAY",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": 7.25,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 360,
+    "at": "2026-11-30T13:51:29.947Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2268&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1674,
+          "assignmentId": 2268,
+          "studentId": 7116,
+          "attemptNumber": 2,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:51:34.325106Z",
+          "modules": [
+            {
+              "id": 1754,
+              "moduleId": 2346,
+              "skill": "WRITING",
+              "taskType": "ESSAY",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1673,
+          "assignmentId": 2268,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:50:54.01054Z",
+          "modules": [
+            {
+              "id": 1753,
+              "moduleId": 2346,
+              "skill": "WRITING",
+              "taskType": "ESSAY",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": 7.25,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 705,
+    "at": "2026-11-30T13:51:34.715Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2268&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1674,
+          "assignmentId": 2268,
+          "studentId": 7116,
+          "attemptNumber": 2,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:51:34.325106Z",
+          "modules": [
+            {
+              "id": 1754,
+              "moduleId": 2346,
+              "skill": "WRITING",
+              "taskType": "ESSAY",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1673,
+          "assignmentId": 2268,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:50:54.01054Z",
+          "modules": [
+            {
+              "id": 1753,
+              "moduleId": 2346,
+              "skill": "WRITING",
+              "taskType": "ESSAY",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": 7.25,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 370,
+    "at": "2026-11-30T13:51:35.086Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1674",
+    "status": 200,
+    "response": {
+      "id": 1674,
+      "assignmentId": 2268,
+      "studentId": 7116,
+      "attemptNumber": 2,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:51:34.325106Z",
+      "createdAt": "2026-11-30T13:51:24.460273Z",
+      "modules": [
+        {
+          "id": 1754,
+          "moduleId": 2346,
+          "skill": "WRITING",
+          "taskType": "ESSAY",
+          "status": "SUBMITTED",
+          "grading": {
+            "id": 1754,
+            "method": "TEACHER_MANUAL",
+            "status": "PENDING",
+            "finalScore": null,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": null
+          }
+        }
+      ]
+    },
+    "durationMs": 341,
+    "at": "2026-11-30T13:51:35.429Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submission-modules/1753",
+    "status": 200,
+    "response": {
+      "id": 1753,
+      "moduleId": 2346,
+      "skill": "WRITING",
+      "taskType": "ESSAY",
+      "status": "SUBMITTED",
+      "grading": {
+        "id": 1753,
+        "method": "TEACHER_MANUAL",
+        "status": "COMPLETED",
+        "finalScore": 7.25,
+        "maxScoreSnapshot": 10,
+        "aiFeedback": null,
+        "finalFeedback": "UI audit WRITING reviewed."
+      },
+      "questions": [],
+      "answers": [
+        {
+          "id": 1587,
+          "questionId": null,
+          "content": null,
+          "docStorageKey": "submissions/1673/module-1753/essay.txt",
+          "docMimeType": "text/plain",
+          "docUploadStatus": "READY",
+          "audioStorageKey": null,
+          "audioMimeType": null,
+          "audioUploadStatus": null,
+          "audioDownloadUrl": "[REDACTED]",
+          "docDownloadUrl": "[REDACTED]"
+        }
+      ]
+    },
+    "durationMs": 408,
+    "at": "2026-11-30T13:51:35.838Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1673",
+    "status": 200,
+    "response": {
+      "id": 1673,
+      "assignmentId": 2268,
+      "studentId": 7116,
+      "attemptNumber": 1,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:50:54.01054Z",
+      "createdAt": "2026-11-30T13:50:48.498596Z",
+      "modules": [
+        {
+          "id": 1753,
+          "moduleId": 2346,
+          "skill": "WRITING",
+          "taskType": "ESSAY",
+          "status": "SUBMITTED",
+          "grading": {
+            "id": 1753,
+            "method": "TEACHER_MANUAL",
+            "status": "COMPLETED",
+            "finalScore": 7.25,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": "UI audit WRITING reviewed."
+          }
+        }
+      ]
+    },
+    "durationMs": 482,
+    "at": "2026-11-30T13:51:36.321Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2268&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1674,
+          "assignmentId": 2268,
+          "studentId": 7116,
+          "attemptNumber": 2,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:51:34.325106Z",
+          "modules": [
+            {
+              "id": 1754,
+              "moduleId": 2346,
+              "skill": "WRITING",
+              "taskType": "ESSAY",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1673,
+          "assignmentId": 2268,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:50:54.01054Z",
+          "modules": [
+            {
+              "id": 1753,
+              "moduleId": 2346,
+              "skill": "WRITING",
+              "taskType": "ESSAY",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": 7.25,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 367,
+    "at": "2026-11-30T13:51:36.744Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/assignments/2268/submissions",
+    "status": 400,
+    "response": {
+      "error": "Không thể bắt đầu làm bài tập này lúc này."
+    },
+    "durationMs": 525,
+    "at": "2026-11-30T13:51:40.224Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2268&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1674,
+          "assignmentId": 2268,
+          "studentId": 7116,
+          "attemptNumber": 2,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:51:34.325106Z",
+          "modules": [
+            {
+              "id": 1754,
+              "moduleId": 2346,
+              "skill": "WRITING",
+              "taskType": "ESSAY",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1673,
+          "assignmentId": 2268,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:50:54.01054Z",
+          "modules": [
+            {
+              "id": 1753,
+              "moduleId": 2346,
+              "skill": "WRITING",
+              "taskType": "ESSAY",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": 7.25,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 356,
+    "at": "2026-11-30T13:51:40.584Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2268",
+    "status": 200,
+    "response": {
+      "id": 2268,
+      "title": "SEL1796046423507e079ee-UI-1796046619374",
+      "status": "PUBLISHED",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2346,
+          "skill": "WRITING"
+        }
+      ]
+    },
+    "durationMs": 364,
+    "at": "2026-11-30T13:51:45.486Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2268",
+    "status": 200,
+    "response": {
+      "id": 2268,
+      "title": "SEL1796046423507e079ee-UI-1796046619374",
+      "status": "CLOSED",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2346,
+          "skill": "WRITING"
+        }
+      ]
+    },
+    "durationMs": 287,
+    "at": "2026-11-30T13:51:45.981Z"
+  },
+  {
+    "role": "other",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2268&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 227,
+    "at": "2026-11-30T13:51:49.349Z"
+  },
+  {
+    "role": "other",
+    "method": "POST",
+    "path": "/assignments/2268/submissions",
+    "status": 400,
+    "response": {
+      "error": "Không thể bắt đầu làm bài tập này lúc này."
+    },
+    "durationMs": 435,
+    "at": "2026-11-30T13:51:49.786Z"
+  },
+  {
+    "role": "other",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2268&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 247,
+    "at": "2026-11-30T13:51:50.034Z"
+  }
+]

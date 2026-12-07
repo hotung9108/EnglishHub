@@ -21,6 +21,7 @@ async function fresh(ctx, role = 'ADMIN') {
 const personal = (run, role = 'ADMIN') => {
  const procedure = scenario('profile', async (ctx, ui, data) => {
   await ctx.step('Mở Hồ sơ qua menu cá nhân', async () => {
+    await ui.sidebar();
     await (await ui.visible('button.sidebar-user-card')).click();
     await (await ui.visible('.sidebar-popover-body a[href$="tab=general"]')).click();
     await ui.visible(name);

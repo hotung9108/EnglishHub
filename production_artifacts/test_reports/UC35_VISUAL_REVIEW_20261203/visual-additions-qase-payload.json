@@ -1,0 +1,549 @@
+{
+  "code": "EAM",
+  "cases": [
+    {
+      "suite_id": 323,
+      "title": "[VIS_UC008_TEACHER_CREATE_DENIED] UC008 — Giáo viên không được tạo lớp của Quản lý",
+      "description": "UC008; kỹ thuật: Bảng quyết định.\nNguồn: SRS-UC008, SRS-UC005; test/requirements/sources/final-srs-2026-11-21/text.txt.\nKhoảng trống: UC008-PERMISSION.\nCode: test/selenium/cases/03-classes-members/uc008/visual-review.cases.js.\nĐã thiết kế và có code. Chạy/đạt phải căn cứ run riêng theo từng cấu hình, không suy từ nhãn Automated.\nMobile/tablet là viewport cố định + touch Chrome, không phải thiết bị thật hoặc Safari. Không dùng kết quả lịch sử khác hash procedure làm PASS bản mới.",
+      "preconditions": "Tài khoản kiểm thử ACTIVE; lớp đối chứng do Admin tạo, xác minh GET 200; phiên trình duyệt đúng vai trò.",
+      "postconditions": "Giữ log, ảnh, viewport thực, thời gian, bản dựng và hash code. Dọn đúng fixture thuộc lượt, công bố dữ liệu phải archive. Giữ lịch sử FAIL/BLOCKED.",
+      "steps": [
+        {
+          "action": "Chuẩn bị lớp đối chứng thuộc lượt chạy bằng Admin; xác minh cùng endpoint hoạt động với quyền hợp lệ.",
+          "data": "Vai trò: Giáo viên (teacher); thao tác: tạo (create); dữ liệu hợp lệ theo lớp đối chứng; chỉ dùng dữ liệu thuộc lượt chạy.",
+          "expected_result": "Lớp tạo thành công, GET trả 200; kiểm sửa hoặc đóng/mở đối chứng khi áp dụng. Ghi ID và dữ liệu trước thao tác."
+        },
+        {
+          "action": "Đăng nhập trên giao diện bằng Giáo viên; gọi /users/me bằng token của chính trình duyệt để đối chiếu danh tính.",
+          "expected_result": "Đúng ID, email và vai trò của tài khoản kiểm thử; không dùng token Admin để chứng minh phiên người dùng."
+        },
+        {
+          "action": "Truy cập trực tiếp URL quản trị lớp: /admin/classes/create khi tạo, hoặc /admin/classes/<id> khi sửa/đóng.",
+          "expected_result": "Bị điều hướng về khu vực đúng vai trò hoặc trang từ chối; không ở lại màn quản trị. Lưu URL và ảnh."
+        },
+        {
+          "action": "Kiểm tra chéo yêu cầu POST /classes hoặc PUT /classes/<id> với dữ liệu hợp lệ, bằng token đúng vai trò đang kiểm.",
+          "expected_result": "HTTP 403; lưu method, dữ liệu, response đã che bí mật. Nếu phát sinh tài nguyên ngoài dự kiến, ghi nhận và dọn đúng tài nguyên thuộc lượt."
+        },
+        {
+          "action": "Admin đọc lại lớp đối chứng và đối chiếu ID, tên, mô tả, cấp độ, trạng thái, giáo viên và ngày đào tạo.",
+          "expected_result": "Các trường giữ nguyên. Không dùng HTTP 403 hoặc toast đơn lẻ làm bằng chứng dữ liệu không đổi."
+        }
+      ],
+      "steps_type": "classic",
+      "priority": "1",
+      "automation": "2",
+      "tags": [
+        "UC35_VISUAL",
+        "UC008",
+        "UC008-PERMISSION"
+      ],
+      "parameters": [
+        {
+          "items": [
+            {
+              "title": "Thiết bị",
+              "values": [
+                "PC",
+                "Tablet",
+                "Mobile"
+              ]
+            },
+            {
+              "title": "Viewport CSS",
+              "values": [
+                "1366×768",
+                "820×1180",
+                "390×844"
+              ]
+            },
+            {
+              "title": "Touch",
+              "values": [
+                "Không",
+                "Có",
+                "Có"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "suite_id": 323,
+      "title": "[VIS_UC008_TEACHER_EDIT_DENIED] UC008 — Giáo viên không được chỉnh sửa lớp của Quản lý",
+      "description": "UC008; kỹ thuật: Bảng quyết định.\nNguồn: SRS-UC008, SRS-UC005; test/requirements/sources/final-srs-2026-11-21/text.txt.\nKhoảng trống: UC008-PERMISSION.\nCode: test/selenium/cases/03-classes-members/uc008/visual-review.cases.js.\nĐã thiết kế và có code. Chạy/đạt phải căn cứ run riêng theo từng cấu hình, không suy từ nhãn Automated.\nMobile/tablet là viewport cố định + touch Chrome, không phải thiết bị thật hoặc Safari. Không dùng kết quả lịch sử khác hash procedure làm PASS bản mới.",
+      "preconditions": "Tài khoản kiểm thử ACTIVE; lớp đối chứng do Admin tạo, xác minh GET 200; phiên trình duyệt đúng vai trò.",
+      "postconditions": "Giữ log, ảnh, viewport thực, thời gian, bản dựng và hash code. Dọn đúng fixture thuộc lượt, công bố dữ liệu phải archive. Giữ lịch sử FAIL/BLOCKED.",
+      "steps": [
+        {
+          "action": "Chuẩn bị lớp đối chứng thuộc lượt chạy bằng Admin; xác minh cùng endpoint hoạt động với quyền hợp lệ.",
+          "data": "Vai trò: Giáo viên (teacher); thao tác: chỉnh sửa (edit); dữ liệu hợp lệ theo lớp đối chứng; chỉ dùng dữ liệu thuộc lượt chạy.",
+          "expected_result": "Lớp tạo thành công, GET trả 200; kiểm sửa hoặc đóng/mở đối chứng khi áp dụng. Ghi ID và dữ liệu trước thao tác."
+        },
+        {
+          "action": "Đăng nhập trên giao diện bằng Giáo viên; gọi /users/me bằng token của chính trình duyệt để đối chiếu danh tính.",
+          "expected_result": "Đúng ID, email và vai trò của tài khoản kiểm thử; không dùng token Admin để chứng minh phiên người dùng."
+        },
+        {
+          "action": "Truy cập trực tiếp URL quản trị lớp: /admin/classes/create khi tạo, hoặc /admin/classes/<id> khi sửa/đóng.",
+          "expected_result": "Bị điều hướng về khu vực đúng vai trò hoặc trang từ chối; không ở lại màn quản trị. Lưu URL và ảnh."
+        },
+        {
+          "action": "Kiểm tra chéo yêu cầu POST /classes hoặc PUT /classes/<id> với dữ liệu hợp lệ, bằng token đúng vai trò đang kiểm.",
+          "expected_result": "HTTP 403; lưu method, dữ liệu, response đã che bí mật. Nếu phát sinh tài nguyên ngoài dự kiến, ghi nhận và dọn đúng tài nguyên thuộc lượt."
+        },
+        {
+          "action": "Admin đọc lại lớp đối chứng và đối chiếu ID, tên, mô tả, cấp độ, trạng thái, giáo viên và ngày đào tạo.",
+          "expected_result": "Các trường giữ nguyên. Không dùng HTTP 403 hoặc toast đơn lẻ làm bằng chứng dữ liệu không đổi."
+        }
+      ],
+      "steps_type": "classic",
+      "priority": "1",
+      "automation": "2",
+      "tags": [
+        "UC35_VISUAL",
+        "UC008",
+        "UC008-PERMISSION"
+      ],
+      "parameters": [
+        {
+          "items": [
+            {
+              "title": "Thiết bị",
+              "values": [
+                "PC",
+                "Tablet",
+                "Mobile"
+              ]
+            },
+            {
+              "title": "Viewport CSS",
+              "values": [
+                "1366×768",
+                "820×1180",
+                "390×844"
+              ]
+            },
+            {
+              "title": "Touch",
+              "values": [
+                "Không",
+                "Có",
+                "Có"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "suite_id": 323,
+      "title": "[VIS_UC008_TEACHER_CLOSE_DENIED] UC008 — Giáo viên không được đóng lớp của Quản lý",
+      "description": "UC008; kỹ thuật: Bảng quyết định.\nNguồn: SRS-UC008, SRS-UC005; test/requirements/sources/final-srs-2026-11-21/text.txt.\nKhoảng trống: UC008-PERMISSION.\nCode: test/selenium/cases/03-classes-members/uc008/visual-review.cases.js.\nĐã thiết kế và có code. Chạy/đạt phải căn cứ run riêng theo từng cấu hình, không suy từ nhãn Automated.\nMobile/tablet là viewport cố định + touch Chrome, không phải thiết bị thật hoặc Safari. Không dùng kết quả lịch sử khác hash procedure làm PASS bản mới.",
+      "preconditions": "Tài khoản kiểm thử ACTIVE; lớp đối chứng do Admin tạo, xác minh GET 200; phiên trình duyệt đúng vai trò.",
+      "postconditions": "Giữ log, ảnh, viewport thực, thời gian, bản dựng và hash code. Dọn đúng fixture thuộc lượt, công bố dữ liệu phải archive. Giữ lịch sử FAIL/BLOCKED.",
+      "steps": [
+        {
+          "action": "Chuẩn bị lớp đối chứng thuộc lượt chạy bằng Admin; xác minh cùng endpoint hoạt động với quyền hợp lệ.",
+          "data": "Vai trò: Giáo viên (teacher); thao tác: đóng (close); dữ liệu hợp lệ theo lớp đối chứng; chỉ dùng dữ liệu thuộc lượt chạy.",
+          "expected_result": "Lớp tạo thành công, GET trả 200; kiểm sửa hoặc đóng/mở đối chứng khi áp dụng. Ghi ID và dữ liệu trước thao tác."
+        },
+        {
+          "action": "Đăng nhập trên giao diện bằng Giáo viên; gọi /users/me bằng token của chính trình duyệt để đối chiếu danh tính.",
+          "expected_result": "Đúng ID, email và vai trò của tài khoản kiểm thử; không dùng token Admin để chứng minh phiên người dùng."
+        },
+        {
+          "action": "Truy cập trực tiếp URL quản trị lớp: /admin/classes/create khi tạo, hoặc /admin/classes/<id> khi sửa/đóng.",
+          "expected_result": "Bị điều hướng về khu vực đúng vai trò hoặc trang từ chối; không ở lại màn quản trị. Lưu URL và ảnh."
+        },
+        {
+          "action": "Kiểm tra chéo yêu cầu POST /classes hoặc PUT /classes/<id> với dữ liệu hợp lệ, bằng token đúng vai trò đang kiểm.",
+          "expected_result": "HTTP 403; lưu method, dữ liệu, response đã che bí mật. Nếu phát sinh tài nguyên ngoài dự kiến, ghi nhận và dọn đúng tài nguyên thuộc lượt."
+        },
+        {
+          "action": "Admin đọc lại lớp đối chứng và đối chiếu ID, tên, mô tả, cấp độ, trạng thái, giáo viên và ngày đào tạo.",
+          "expected_result": "Các trường giữ nguyên. Không dùng HTTP 403 hoặc toast đơn lẻ làm bằng chứng dữ liệu không đổi."
+        }
+      ],
+      "steps_type": "classic",
+      "priority": "1",
+      "automation": "2",
+      "tags": [
+        "UC35_VISUAL",
+        "UC008",
+        "UC008-PERMISSION"
+      ],
+      "parameters": [
+        {
+          "items": [
+            {
+              "title": "Thiết bị",
+              "values": [
+                "PC",
+                "Tablet",
+                "Mobile"
+              ]
+            },
+            {
+              "title": "Viewport CSS",
+              "values": [
+                "1366×768",
+                "820×1180",
+                "390×844"
+              ]
+            },
+            {
+              "title": "Touch",
+              "values": [
+                "Không",
+                "Có",
+                "Có"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "suite_id": 323,
+      "title": "[VIS_UC008_STUDENT_CREATE_DENIED] UC008 — Học viên không được tạo lớp của Quản lý",
+      "description": "UC008; kỹ thuật: Bảng quyết định.\nNguồn: SRS-UC008, SRS-UC005; test/requirements/sources/final-srs-2026-11-21/text.txt.\nKhoảng trống: UC008-PERMISSION.\nCode: test/selenium/cases/03-classes-members/uc008/visual-review.cases.js.\nĐã thiết kế và có code. Chạy/đạt phải căn cứ run riêng theo từng cấu hình, không suy từ nhãn Automated.\nMobile/tablet là viewport cố định + touch Chrome, không phải thiết bị thật hoặc Safari. Không dùng kết quả lịch sử khác hash procedure làm PASS bản mới.",
+      "preconditions": "Tài khoản kiểm thử ACTIVE; lớp đối chứng do Admin tạo, xác minh GET 200; phiên trình duyệt đúng vai trò.",
+      "postconditions": "Giữ log, ảnh, viewport thực, thời gian, bản dựng và hash code. Dọn đúng fixture thuộc lượt, công bố dữ liệu phải archive. Giữ lịch sử FAIL/BLOCKED.",
+      "steps": [
+        {
+          "action": "Chuẩn bị lớp đối chứng thuộc lượt chạy bằng Admin; xác minh cùng endpoint hoạt động với quyền hợp lệ.",
+          "data": "Vai trò: Học viên (student); thao tác: tạo (create); dữ liệu hợp lệ theo lớp đối chứng; chỉ dùng dữ liệu thuộc lượt chạy.",
+          "expected_result": "Lớp tạo thành công, GET trả 200; kiểm sửa hoặc đóng/mở đối chứng khi áp dụng. Ghi ID và dữ liệu trước thao tác."
+        },
+        {
+          "action": "Đăng nhập trên giao diện bằng Học viên; gọi /users/me bằng token của chính trình duyệt để đối chiếu danh tính.",
+          "expected_result": "Đúng ID, email và vai trò của tài khoản kiểm thử; không dùng token Admin để chứng minh phiên người dùng."
+        },
+        {
+          "action": "Truy cập trực tiếp URL quản trị lớp: /admin/classes/create khi tạo, hoặc /admin/classes/<id> khi sửa/đóng.",
+          "expected_result": "Bị điều hướng về khu vực đúng vai trò hoặc trang từ chối; không ở lại màn quản trị. Lưu URL và ảnh."
+        },
+        {
+          "action": "Kiểm tra chéo yêu cầu POST /classes hoặc PUT /classes/<id> với dữ liệu hợp lệ, bằng token đúng vai trò đang kiểm.",
+          "expected_result": "HTTP 403; lưu method, dữ liệu, response đã che bí mật. Nếu phát sinh tài nguyên ngoài dự kiến, ghi nhận và dọn đúng tài nguyên thuộc lượt."
+        },
+        {
+          "action": "Admin đọc lại lớp đối chứng và đối chiếu ID, tên, mô tả, cấp độ, trạng thái, giáo viên và ngày đào tạo.",
+          "expected_result": "Các trường giữ nguyên. Không dùng HTTP 403 hoặc toast đơn lẻ làm bằng chứng dữ liệu không đổi."
+        }
+      ],
+      "steps_type": "classic",
+      "priority": "1",
+      "automation": "2",
+      "tags": [
+        "UC35_VISUAL",
+        "UC008",
+        "UC008-PERMISSION"
+      ],
+      "parameters": [
+        {
+          "items": [
+            {
+              "title": "Thiết bị",
+              "values": [
+                "PC",
+                "Tablet",
+                "Mobile"
+              ]
+            },
+            {
+              "title": "Viewport CSS",
+              "values": [
+                "1366×768",
+                "820×1180",
+                "390×844"
+              ]
+            },
+            {
+              "title": "Touch",
+              "values": [
+                "Không",
+                "Có",
+                "Có"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "suite_id": 323,
+      "title": "[VIS_UC008_STUDENT_EDIT_DENIED] UC008 — Học viên không được chỉnh sửa lớp của Quản lý",
+      "description": "UC008; kỹ thuật: Bảng quyết định.\nNguồn: SRS-UC008, SRS-UC005; test/requirements/sources/final-srs-2026-11-21/text.txt.\nKhoảng trống: UC008-PERMISSION.\nCode: test/selenium/cases/03-classes-members/uc008/visual-review.cases.js.\nĐã thiết kế và có code. Chạy/đạt phải căn cứ run riêng theo từng cấu hình, không suy từ nhãn Automated.\nMobile/tablet là viewport cố định + touch Chrome, không phải thiết bị thật hoặc Safari. Không dùng kết quả lịch sử khác hash procedure làm PASS bản mới.",
+      "preconditions": "Tài khoản kiểm thử ACTIVE; lớp đối chứng do Admin tạo, xác minh GET 200; phiên trình duyệt đúng vai trò.",
+      "postconditions": "Giữ log, ảnh, viewport thực, thời gian, bản dựng và hash code. Dọn đúng fixture thuộc lượt, công bố dữ liệu phải archive. Giữ lịch sử FAIL/BLOCKED.",
+      "steps": [
+        {
+          "action": "Chuẩn bị lớp đối chứng thuộc lượt chạy bằng Admin; xác minh cùng endpoint hoạt động với quyền hợp lệ.",
+          "data": "Vai trò: Học viên (student); thao tác: chỉnh sửa (edit); dữ liệu hợp lệ theo lớp đối chứng; chỉ dùng dữ liệu thuộc lượt chạy.",
+          "expected_result": "Lớp tạo thành công, GET trả 200; kiểm sửa hoặc đóng/mở đối chứng khi áp dụng. Ghi ID và dữ liệu trước thao tác."
+        },
+        {
+          "action": "Đăng nhập trên giao diện bằng Học viên; gọi /users/me bằng token của chính trình duyệt để đối chiếu danh tính.",
+          "expected_result": "Đúng ID, email và vai trò của tài khoản kiểm thử; không dùng token Admin để chứng minh phiên người dùng."
+        },
+        {
+          "action": "Truy cập trực tiếp URL quản trị lớp: /admin/classes/create khi tạo, hoặc /admin/classes/<id> khi sửa/đóng.",
+          "expected_result": "Bị điều hướng về khu vực đúng vai trò hoặc trang từ chối; không ở lại màn quản trị. Lưu URL và ảnh."
+        },
+        {
+          "action": "Kiểm tra chéo yêu cầu POST /classes hoặc PUT /classes/<id> với dữ liệu hợp lệ, bằng token đúng vai trò đang kiểm.",
+          "expected_result": "HTTP 403; lưu method, dữ liệu, response đã che bí mật. Nếu phát sinh tài nguyên ngoài dự kiến, ghi nhận và dọn đúng tài nguyên thuộc lượt."
+        },
+        {
+          "action": "Admin đọc lại lớp đối chứng và đối chiếu ID, tên, mô tả, cấp độ, trạng thái, giáo viên và ngày đào tạo.",
+          "expected_result": "Các trường giữ nguyên. Không dùng HTTP 403 hoặc toast đơn lẻ làm bằng chứng dữ liệu không đổi."
+        }
+      ],
+      "steps_type": "classic",
+      "priority": "1",
+      "automation": "2",
+      "tags": [
+        "UC35_VISUAL",
+        "UC008",
+        "UC008-PERMISSION"
+      ],
+      "parameters": [
+        {
+          "items": [
+            {
+              "title": "Thiết bị",
+              "values": [
+                "PC",
+                "Tablet",
+                "Mobile"
+              ]
+            },
+            {
+              "title": "Viewport CSS",
+              "values": [
+                "1366×768",
+                "820×1180",
+                "390×844"
+              ]
+            },
+            {
+              "title": "Touch",
+              "values": [
+                "Không",
+                "Có",
+                "Có"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "suite_id": 323,
+      "title": "[VIS_UC008_STUDENT_CLOSE_DENIED] UC008 — Học viên không được đóng lớp của Quản lý",
+      "description": "UC008; kỹ thuật: Bảng quyết định.\nNguồn: SRS-UC008, SRS-UC005; test/requirements/sources/final-srs-2026-11-21/text.txt.\nKhoảng trống: UC008-PERMISSION.\nCode: test/selenium/cases/03-classes-members/uc008/visual-review.cases.js.\nĐã thiết kế và có code. Chạy/đạt phải căn cứ run riêng theo từng cấu hình, không suy từ nhãn Automated.\nMobile/tablet là viewport cố định + touch Chrome, không phải thiết bị thật hoặc Safari. Không dùng kết quả lịch sử khác hash procedure làm PASS bản mới.",
+      "preconditions": "Tài khoản kiểm thử ACTIVE; lớp đối chứng do Admin tạo, xác minh GET 200; phiên trình duyệt đúng vai trò.",
+      "postconditions": "Giữ log, ảnh, viewport thực, thời gian, bản dựng và hash code. Dọn đúng fixture thuộc lượt, công bố dữ liệu phải archive. Giữ lịch sử FAIL/BLOCKED.",
+      "steps": [
+        {
+          "action": "Chuẩn bị lớp đối chứng thuộc lượt chạy bằng Admin; xác minh cùng endpoint hoạt động với quyền hợp lệ.",
+          "data": "Vai trò: Học viên (student); thao tác: đóng (close); dữ liệu hợp lệ theo lớp đối chứng; chỉ dùng dữ liệu thuộc lượt chạy.",
+          "expected_result": "Lớp tạo thành công, GET trả 200; kiểm sửa hoặc đóng/mở đối chứng khi áp dụng. Ghi ID và dữ liệu trước thao tác."
+        },
+        {
+          "action": "Đăng nhập trên giao diện bằng Học viên; gọi /users/me bằng token của chính trình duyệt để đối chiếu danh tính.",
+          "expected_result": "Đúng ID, email và vai trò của tài khoản kiểm thử; không dùng token Admin để chứng minh phiên người dùng."
+        },
+        {
+          "action": "Truy cập trực tiếp URL quản trị lớp: /admin/classes/create khi tạo, hoặc /admin/classes/<id> khi sửa/đóng.",
+          "expected_result": "Bị điều hướng về khu vực đúng vai trò hoặc trang từ chối; không ở lại màn quản trị. Lưu URL và ảnh."
+        },
+        {
+          "action": "Kiểm tra chéo yêu cầu POST /classes hoặc PUT /classes/<id> với dữ liệu hợp lệ, bằng token đúng vai trò đang kiểm.",
+          "expected_result": "HTTP 403; lưu method, dữ liệu, response đã che bí mật. Nếu phát sinh tài nguyên ngoài dự kiến, ghi nhận và dọn đúng tài nguyên thuộc lượt."
+        },
+        {
+          "action": "Admin đọc lại lớp đối chứng và đối chiếu ID, tên, mô tả, cấp độ, trạng thái, giáo viên và ngày đào tạo.",
+          "expected_result": "Các trường giữ nguyên. Không dùng HTTP 403 hoặc toast đơn lẻ làm bằng chứng dữ liệu không đổi."
+        }
+      ],
+      "steps_type": "classic",
+      "priority": "1",
+      "automation": "2",
+      "tags": [
+        "UC35_VISUAL",
+        "UC008",
+        "UC008-PERMISSION"
+      ],
+      "parameters": [
+        {
+          "items": [
+            {
+              "title": "Thiết bị",
+              "values": [
+                "PC",
+                "Tablet",
+                "Mobile"
+              ]
+            },
+            {
+              "title": "Viewport CSS",
+              "values": [
+                "1366×768",
+                "820×1180",
+                "390×844"
+              ]
+            },
+            {
+              "title": "Touch",
+              "values": [
+                "Không",
+                "Có",
+                "Có"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "suite_id": 323,
+      "title": "[VIS_UC019_WARNING_3_EMPTY] UC019 — cảnh báo chính xác 3/4 câu Nghe còn trống; tiếp tục làm bài",
+      "description": "UC019; kỹ thuật: Phân lớp tương đương + Giá trị biên.\nNguồn: SRS-UC019; test/requirements/sources/final-srs-2026-11-21/text.txt.\nKhoảng trống: UC019-ALTERNATIVE.\nCode: test/selenium/cases/05-attempts-submissions/uc019/visual-review.cases.js.\nĐã thiết kế và có code. Chạy/đạt phải căn cứ run riêng theo từng cấu hình, không suy từ nhãn Automated.\nMobile/tablet là viewport cố định + touch Chrome, không phải thiết bị thật hoặc Safari. Không dùng kết quả lịch sử khác hash procedure làm PASS bản mới.",
+      "preconditions": "Student thuộc lớp; Listening PUBLISHED có audio hợp lệ và4câu; chưa có lượt nộp.",
+      "postconditions": "Giữ log, ảnh, viewport thực, thời gian, bản dựng và hash code. Dọn đúng fixture thuộc lượt, công bố dữ liệu phải archive. Giữ lịch sử FAIL/BLOCKED.",
+      "steps": [
+        {
+          "action": "Chuẩn bị bài Nghe PUBLISHED có audio hợp lệ và 4 câu trả lời ngắn; đăng nhập Student thuộc lớp, mở bài qua UI.",
+          "data": "Tổng4câu, trả lời1, còn trống3; đáp án apple.",
+          "expected_result": "Đúng bài/lớp; mở được phần Nghe và ô trả lời. Dữ liệu bài/audio chỉ là fixture, không thay thao tác đang kiểm."
+        },
+        {
+          "action": "Nhập đáp án apple cho 1 câu; dùng nút Câu sau để chuyển câu khi cần.",
+          "expected_result": "Từng ô nhận đúng dữ liệu; các câu còn lại để trống. Chụp các bước nhập và điều hướng."
+        },
+        {
+          "action": "Bấm Hoàn thành & Nộp phần Nghe.",
+          "expected_result": "Hiện hộp thoại cảnh báo chính xác 3 câu chưa trả lời. Có một lượt IN_PROGRESS, chưa có submittedAt."
+        },
+        {
+          "action": "Bấm Tiếp tục làm bài; quay lại lần lượt các câu đã nhập.",
+          "expected_result": "Hộp thoại đóng; tất cả câu đã nhập vẫn có giá trị apple, không chỉ kiểm ô đang chọn. Lưu bằng chứng từng giá trị."
+        },
+        {
+          "action": "Đọc lại danh sách lượt của đúng bài và học viên.",
+          "expected_result": "Vẫn đúng một lượt IN_PROGRESS, chưa nộp chính thức; không tạo lượt mới hoặc tự chấm chỉ vì mở rồi hủy cảnh báo."
+        }
+      ],
+      "steps_type": "classic",
+      "priority": "1",
+      "automation": "2",
+      "tags": [
+        "UC35_VISUAL",
+        "UC019",
+        "UC019-ALTERNATIVE"
+      ],
+      "parameters": [
+        {
+          "items": [
+            {
+              "title": "Thiết bị",
+              "values": [
+                "PC",
+                "Tablet",
+                "Mobile"
+              ]
+            },
+            {
+              "title": "Viewport CSS",
+              "values": [
+                "1366×768",
+                "820×1180",
+                "390×844"
+              ]
+            },
+            {
+              "title": "Touch",
+              "values": [
+                "Không",
+                "Có",
+                "Có"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "suite_id": 323,
+      "title": "[VIS_UC019_WARNING_1_EMPTY] UC019 — cảnh báo chính xác 1/4 câu Nghe còn trống; tiếp tục làm bài",
+      "description": "UC019; kỹ thuật: Phân lớp tương đương + Giá trị biên.\nNguồn: SRS-UC019; test/requirements/sources/final-srs-2026-11-21/text.txt.\nKhoảng trống: UC019-ALTERNATIVE.\nCode: test/selenium/cases/05-attempts-submissions/uc019/visual-review.cases.js.\nĐã thiết kế và có code. Chạy/đạt phải căn cứ run riêng theo từng cấu hình, không suy từ nhãn Automated.\nMobile/tablet là viewport cố định + touch Chrome, không phải thiết bị thật hoặc Safari. Không dùng kết quả lịch sử khác hash procedure làm PASS bản mới.",
+      "preconditions": "Student thuộc lớp; Listening PUBLISHED có audio hợp lệ và4câu; chưa có lượt nộp.",
+      "postconditions": "Giữ log, ảnh, viewport thực, thời gian, bản dựng và hash code. Dọn đúng fixture thuộc lượt, công bố dữ liệu phải archive. Giữ lịch sử FAIL/BLOCKED.",
+      "steps": [
+        {
+          "action": "Chuẩn bị bài Nghe PUBLISHED có audio hợp lệ và 4 câu trả lời ngắn; đăng nhập Student thuộc lớp, mở bài qua UI.",
+          "data": "Tổng4câu, trả lời3, còn trống1; đáp án apple.",
+          "expected_result": "Đúng bài/lớp; mở được phần Nghe và ô trả lời. Dữ liệu bài/audio chỉ là fixture, không thay thao tác đang kiểm."
+        },
+        {
+          "action": "Nhập đáp án apple cho 3 câu; dùng nút Câu sau để chuyển câu khi cần.",
+          "expected_result": "Từng ô nhận đúng dữ liệu; các câu còn lại để trống. Chụp các bước nhập và điều hướng."
+        },
+        {
+          "action": "Bấm Hoàn thành & Nộp phần Nghe.",
+          "expected_result": "Hiện hộp thoại cảnh báo chính xác 1 câu chưa trả lời. Có một lượt IN_PROGRESS, chưa có submittedAt."
+        },
+        {
+          "action": "Bấm Tiếp tục làm bài; quay lại lần lượt các câu đã nhập.",
+          "expected_result": "Hộp thoại đóng; tất cả câu đã nhập vẫn có giá trị apple, không chỉ kiểm ô đang chọn. Lưu bằng chứng từng giá trị."
+        },
+        {
+          "action": "Đọc lại danh sách lượt của đúng bài và học viên.",
+          "expected_result": "Vẫn đúng một lượt IN_PROGRESS, chưa nộp chính thức; không tạo lượt mới hoặc tự chấm chỉ vì mở rồi hủy cảnh báo."
+        }
+      ],
+      "steps_type": "classic",
+      "priority": "1",
+      "automation": "2",
+      "tags": [
+        "UC35_VISUAL",
+        "UC019",
+        "UC019-ALTERNATIVE"
+      ],
+      "parameters": [
+        {
+          "items": [
+            {
+              "title": "Thiết bị",
+              "values": [
+                "PC",
+                "Tablet",
+                "Mobile"
+              ]
+            },
+            {
+              "title": "Viewport CSS",
+              "values": [
+                "1366×768",
+                "820×1180",
+                "390×844"
+              ]
+            },
+            {
+              "title": "Touch",
+              "values": [
+                "Không",
+                "Có",
+                "Có"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "scope": "UC002 real access expiry with revoked refresh, all three viewport profiles; designed, not executed",
+  "tasks": [
+    {
+      "id": "natural-expiry-pc",
+      "device": "pc",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/natural-expiry-pending-selection.json"
+    },
+    {
+      "id": "natural-expiry-tablet",
+      "device": "tablet",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/natural-expiry-pending-selection.json"
+    },
+    {
+      "id": "natural-expiry-mobile",
+      "device": "mobile",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/natural-expiry-pending-selection.json"
+    }
+  ]
+}

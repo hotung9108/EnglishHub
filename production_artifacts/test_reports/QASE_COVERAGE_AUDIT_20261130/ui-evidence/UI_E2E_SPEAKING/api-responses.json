@@ -1,0 +1,1469 @@
+[
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/classes/795/assignments?limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 2269,
+          "title": "SEL1796046423507e079ee-UI-1796046712667",
+          "status": "DRAFT",
+          "closeAt": "2026-12-07T13:51:00Z",
+          "skills": [
+            "SPEAKING"
+          ]
+        },
+        {
+          "id": 2268,
+          "title": "SEL1796046423507e079ee-UI-1796046619374",
+          "status": "CLOSED",
+          "closeAt": "2026-12-07T13:50:00Z",
+          "skills": [
+            "WRITING"
+          ]
+        },
+        {
+          "id": 2267,
+          "title": "SEL1796046423507e079ee-UI-1796046529120",
+          "status": "CLOSED",
+          "closeAt": "2026-12-07T13:49:00Z",
+          "skills": [
+            "LISTENING"
+          ]
+        },
+        {
+          "id": 2265,
+          "title": "SEL1796046423507e079ee-UI-1796046449414",
+          "status": "CLOSED",
+          "closeAt": "2026-12-07T13:47:00Z",
+          "skills": [
+            "READING"
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 4
+      }
+    },
+    "durationMs": 563,
+    "at": "2026-11-30T13:51:58.292Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2269",
+    "status": 200,
+    "response": {
+      "id": 2269,
+      "title": "SEL1796046423507e079ee-UI-1796046712667",
+      "status": "DRAFT",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2347,
+          "skill": "SPEAKING"
+        }
+      ]
+    },
+    "durationMs": 227,
+    "at": "2026-11-30T13:51:58.521Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2269/modules",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 2347,
+          "skill": "SPEAKING",
+          "orderIndex": 1,
+          "maxScore": 10
+        }
+      ]
+    },
+    "durationMs": 348,
+    "at": "2026-11-30T13:51:58.873Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/modules/2347",
+    "status": 200,
+    "response": {
+      "id": 2347,
+      "skill": "SPEAKING",
+      "taskType": "RECORDING",
+      "orderIndex": 1,
+      "maxScore": 10,
+      "instructions": "SRS SPEAKING content for daily practice",
+      "aiInstruction": null,
+      "sourceAudioStorageKey": null,
+      "sourceAudioDurationSeconds": null,
+      "sourceAudioMimeType": null,
+      "sourceAudioUploadStatus": null,
+      "sourceAudioDownloadUrl": "[REDACTED]"
+    },
+    "durationMs": 292,
+    "at": "2026-11-30T13:51:59.167Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2269/modules",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 2347,
+          "skill": "SPEAKING",
+          "orderIndex": 1,
+          "maxScore": 10
+        }
+      ]
+    },
+    "durationMs": 520,
+    "at": "2026-11-30T13:52:01.511Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/modules/2347/questions",
+    "status": 200,
+    "response": {
+      "data": []
+    },
+    "durationMs": 355,
+    "at": "2026-11-30T13:52:01.867Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2269",
+    "status": 200,
+    "response": {
+      "id": 2269,
+      "title": "SEL1796046423507e079ee-UI-1796046712667",
+      "status": "DRAFT",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2347,
+          "skill": "SPEAKING"
+        }
+      ]
+    },
+    "durationMs": 300,
+    "at": "2026-11-30T13:52:02.168Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/assignments/2269",
+    "status": 403,
+    "response": {
+      "error": "Bạn không có quyền thực hiện thao tác này."
+    },
+    "durationMs": 294,
+    "at": "2026-11-30T13:52:06.937Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2269",
+    "status": 200,
+    "response": {
+      "id": 2269,
+      "title": "SEL1796046423507e079ee-UI-1796046712667",
+      "status": "DRAFT",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2347,
+          "skill": "SPEAKING"
+        }
+      ]
+    },
+    "durationMs": 586,
+    "at": "2026-11-30T13:52:12.778Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2269",
+    "status": 200,
+    "response": {
+      "id": 2269,
+      "title": "SEL1796046423507e079ee-UI-1796046712667",
+      "status": "DRAFT",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2347,
+          "skill": "SPEAKING"
+        }
+      ]
+    },
+    "durationMs": 395,
+    "at": "2026-11-30T13:52:13.389Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2269",
+    "status": 200,
+    "response": {
+      "id": 2269,
+      "title": "SEL1796046423507e079ee-UI-1796046712667",
+      "status": "PUBLISHED",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2347,
+          "skill": "SPEAKING"
+        }
+      ]
+    },
+    "durationMs": 274,
+    "at": "2026-11-30T13:52:13.876Z"
+  },
+  {
+    "role": "empty",
+    "method": "GET",
+    "path": "/assignments/2269",
+    "status": 403,
+    "response": {
+      "error": "Bạn không có quyền thực hiện thao tác này."
+    },
+    "durationMs": 218,
+    "at": "2026-11-30T13:52:16.934Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2269&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 435,
+    "at": "2026-11-30T13:52:20.182Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2269&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1675,
+          "assignmentId": 2269,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1755,
+              "moduleId": 2347,
+              "skill": "SPEAKING",
+              "taskType": "RECORDING",
+              "status": "IN_PROGRESS",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 362,
+    "at": "2026-11-30T13:52:23.647Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2269&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1675,
+          "assignmentId": 2269,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1755,
+              "moduleId": 2347,
+              "skill": "SPEAKING",
+              "taskType": "RECORDING",
+              "status": "IN_PROGRESS",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 326,
+    "at": "2026-11-30T13:52:24.230Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2269&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1675,
+          "assignmentId": 2269,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1755,
+              "moduleId": 2347,
+              "skill": "SPEAKING",
+              "taskType": "RECORDING",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 439,
+    "at": "2026-11-30T13:52:28.487Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2269&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1675,
+          "assignmentId": 2269,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:52:28.390797Z",
+          "modules": [
+            {
+              "id": 1755,
+              "moduleId": 2347,
+              "skill": "SPEAKING",
+              "taskType": "RECORDING",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 396,
+    "at": "2026-11-30T13:52:29.099Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2269&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1675,
+          "assignmentId": 2269,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:52:28.390797Z",
+          "modules": [
+            {
+              "id": 1755,
+              "moduleId": 2347,
+              "skill": "SPEAKING",
+              "taskType": "RECORDING",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 338,
+    "at": "2026-11-30T13:52:29.439Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1675",
+    "status": 200,
+    "response": {
+      "id": 1675,
+      "assignmentId": 2269,
+      "studentId": 7116,
+      "attemptNumber": 1,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:52:28.390797Z",
+      "createdAt": "2026-11-30T13:52:22.800700Z",
+      "modules": [
+        {
+          "id": 1755,
+          "moduleId": 2347,
+          "skill": "SPEAKING",
+          "taskType": "RECORDING",
+          "status": "SUBMITTED",
+          "grading": {
+            "id": 1755,
+            "method": "TEACHER_MANUAL",
+            "status": "PENDING",
+            "finalScore": null,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": null
+          }
+        }
+      ]
+    },
+    "durationMs": 320,
+    "at": "2026-11-30T13:52:29.761Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1755/grading",
+    "status": 200,
+    "response": {
+      "id": 1755,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "finalScore": null
+    },
+    "durationMs": 524,
+    "at": "2026-11-30T13:52:30.339Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1755",
+    "status": 200,
+    "response": {
+      "id": 1755,
+      "moduleId": 2347,
+      "skill": "SPEAKING",
+      "taskType": "RECORDING",
+      "status": "SUBMITTED",
+      "grading": {
+        "id": 1755,
+        "method": "TEACHER_MANUAL",
+        "status": "PENDING",
+        "finalScore": null,
+        "maxScoreSnapshot": 10,
+        "aiFeedback": null,
+        "finalFeedback": null
+      },
+      "questions": [],
+      "answers": [
+        {
+          "id": 1589,
+          "questionId": null,
+          "content": null,
+          "docStorageKey": null,
+          "docMimeType": null,
+          "docUploadStatus": null,
+          "audioStorageKey": "submissions/1675/module-1755/audio.wav",
+          "audioMimeType": "audio/wav",
+          "audioUploadStatus": "READY",
+          "audioDownloadUrl": "[REDACTED]",
+          "docDownloadUrl": "[REDACTED]"
+        }
+      ]
+    },
+    "durationMs": 727,
+    "at": "2026-11-30T13:52:40.386Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1755",
+    "status": 200,
+    "response": {
+      "id": 1755,
+      "submissionModuleId": 1755,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 542,
+    "at": "2026-11-30T13:52:41.396Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1755",
+    "status": 200,
+    "response": {
+      "id": 1755,
+      "submissionModuleId": 1755,
+      "method": "TEACHER_MANUAL",
+      "status": "COMPLETED",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": 7.25,
+      "finalFeedback": "UI audit SPEAKING reviewed.",
+      "maxScoreSnapshot": 10,
+      "reviewedBy": 7115,
+      "reviewedAt": "2026-11-30T13:52:41.533607Z",
+      "gradedAt": "2026-11-30T13:52:41.533607Z",
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 451,
+    "at": "2026-11-30T13:52:42.062Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1755",
+    "status": 200,
+    "response": {
+      "id": 1755,
+      "submissionModuleId": 1755,
+      "method": "TEACHER_MANUAL",
+      "status": "COMPLETED",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": 7.25,
+      "finalFeedback": "UI audit SPEAKING reviewed.",
+      "maxScoreSnapshot": 10,
+      "reviewedBy": 7115,
+      "reviewedAt": "2026-11-30T13:52:41.533607Z",
+      "gradedAt": "2026-11-30T13:52:41.533607Z",
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 468,
+    "at": "2026-11-30T13:52:42.531Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1675",
+    "status": 200,
+    "response": {
+      "id": 1675,
+      "assignmentId": 2269,
+      "studentId": 7116,
+      "attemptNumber": 1,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:52:28.390797Z",
+      "createdAt": "2026-11-30T13:52:22.800700Z",
+      "modules": [
+        {
+          "id": 1755,
+          "moduleId": 2347,
+          "skill": "SPEAKING",
+          "taskType": "RECORDING",
+          "status": "SUBMITTED",
+          "grading": {
+            "id": 1755,
+            "method": "TEACHER_MANUAL",
+            "status": "COMPLETED",
+            "finalScore": 7.25,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": "UI audit SPEAKING reviewed."
+          }
+        }
+      ]
+    },
+    "durationMs": 374,
+    "at": "2026-11-30T13:52:50.800Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2269&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1675,
+          "assignmentId": 2269,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:52:28.390797Z",
+          "modules": [
+            {
+              "id": 1755,
+              "moduleId": 2347,
+              "skill": "SPEAKING",
+              "taskType": "RECORDING",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": 7.25,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 389,
+    "at": "2026-11-30T13:52:51.233Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1675",
+    "status": 200,
+    "response": {
+      "id": 1675,
+      "assignmentId": 2269,
+      "studentId": 7116,
+      "attemptNumber": 1,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:52:28.390797Z",
+      "createdAt": "2026-11-30T13:52:22.800700Z",
+      "modules": [
+        {
+          "id": 1755,
+          "moduleId": 2347,
+          "skill": "SPEAKING",
+          "taskType": "RECORDING",
+          "status": "SUBMITTED",
+          "grading": {
+            "id": 1755,
+            "method": "TEACHER_MANUAL",
+            "status": "COMPLETED",
+            "finalScore": 7.25,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": "UI audit SPEAKING reviewed."
+          }
+        }
+      ]
+    },
+    "durationMs": 310,
+    "at": "2026-11-30T13:52:51.544Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submission-modules/1755",
+    "status": 200,
+    "response": {
+      "id": 1755,
+      "moduleId": 2347,
+      "skill": "SPEAKING",
+      "taskType": "RECORDING",
+      "status": "SUBMITTED",
+      "grading": {
+        "id": 1755,
+        "method": "TEACHER_MANUAL",
+        "status": "COMPLETED",
+        "finalScore": 7.25,
+        "maxScoreSnapshot": 10,
+        "aiFeedback": null,
+        "finalFeedback": "UI audit SPEAKING reviewed."
+      },
+      "questions": [],
+      "answers": [
+        {
+          "id": 1589,
+          "questionId": null,
+          "content": null,
+          "docStorageKey": null,
+          "docMimeType": null,
+          "docUploadStatus": null,
+          "audioStorageKey": "submissions/1675/module-1755/audio.wav",
+          "audioMimeType": "audio/wav",
+          "audioUploadStatus": "READY",
+          "audioDownloadUrl": "[REDACTED]",
+          "docDownloadUrl": "[REDACTED]"
+        }
+      ]
+    },
+    "durationMs": 431,
+    "at": "2026-11-30T13:52:51.976Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2269&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1675,
+          "assignmentId": 2269,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:52:28.390797Z",
+          "modules": [
+            {
+              "id": 1755,
+              "moduleId": 2347,
+              "skill": "SPEAKING",
+              "taskType": "RECORDING",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": 7.25,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 292,
+    "at": "2026-11-30T13:52:52.271Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2269&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1676,
+          "assignmentId": 2269,
+          "studentId": 7116,
+          "attemptNumber": 2,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1756,
+              "moduleId": 2347,
+              "skill": "SPEAKING",
+              "taskType": "RECORDING",
+              "status": "IN_PROGRESS",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1675,
+          "assignmentId": 2269,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:52:28.390797Z",
+          "modules": [
+            {
+              "id": 1755,
+              "moduleId": 2347,
+              "skill": "SPEAKING",
+              "taskType": "RECORDING",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": 7.25,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 382,
+    "at": "2026-11-30T13:52:56.617Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1675",
+    "status": 200,
+    "response": {
+      "id": 1675,
+      "assignmentId": 2269,
+      "studentId": 7116,
+      "attemptNumber": 1,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:52:28.390797Z",
+      "createdAt": "2026-11-30T13:52:22.800700Z",
+      "modules": [
+        {
+          "id": 1755,
+          "moduleId": 2347,
+          "skill": "SPEAKING",
+          "taskType": "RECORDING",
+          "status": "SUBMITTED",
+          "grading": {
+            "id": 1755,
+            "method": "TEACHER_MANUAL",
+            "status": "COMPLETED",
+            "finalScore": 7.25,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": "UI audit SPEAKING reviewed."
+          }
+        }
+      ]
+    },
+    "durationMs": 308,
+    "at": "2026-11-30T13:52:56.934Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2269&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1676,
+          "assignmentId": 2269,
+          "studentId": 7116,
+          "attemptNumber": 2,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1756,
+              "moduleId": 2347,
+              "skill": "SPEAKING",
+              "taskType": "RECORDING",
+              "status": "IN_PROGRESS",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1675,
+          "assignmentId": 2269,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:52:28.390797Z",
+          "modules": [
+            {
+              "id": 1755,
+              "moduleId": 2347,
+              "skill": "SPEAKING",
+              "taskType": "RECORDING",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": 7.25,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 356,
+    "at": "2026-11-30T13:52:59.511Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2269&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1676,
+          "assignmentId": 2269,
+          "studentId": 7116,
+          "attemptNumber": 2,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1756,
+              "moduleId": 2347,
+              "skill": "SPEAKING",
+              "taskType": "RECORDING",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1675,
+          "assignmentId": 2269,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:52:28.390797Z",
+          "modules": [
+            {
+              "id": 1755,
+              "moduleId": 2347,
+              "skill": "SPEAKING",
+              "taskType": "RECORDING",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": 7.25,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 353,
+    "at": "2026-11-30T13:53:03.830Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2269&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1676,
+          "assignmentId": 2269,
+          "studentId": 7116,
+          "attemptNumber": 2,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:53:03.703285Z",
+          "modules": [
+            {
+              "id": 1756,
+              "moduleId": 2347,
+              "skill": "SPEAKING",
+              "taskType": "RECORDING",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1675,
+          "assignmentId": 2269,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:52:28.390797Z",
+          "modules": [
+            {
+              "id": 1755,
+              "moduleId": 2347,
+              "skill": "SPEAKING",
+              "taskType": "RECORDING",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": 7.25,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 339,
+    "at": "2026-11-30T13:53:04.386Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2269&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1676,
+          "assignmentId": 2269,
+          "studentId": 7116,
+          "attemptNumber": 2,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:53:03.703285Z",
+          "modules": [
+            {
+              "id": 1756,
+              "moduleId": 2347,
+              "skill": "SPEAKING",
+              "taskType": "RECORDING",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1675,
+          "assignmentId": 2269,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:52:28.390797Z",
+          "modules": [
+            {
+              "id": 1755,
+              "moduleId": 2347,
+              "skill": "SPEAKING",
+              "taskType": "RECORDING",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": 7.25,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 290,
+    "at": "2026-11-30T13:53:04.678Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1676",
+    "status": 200,
+    "response": {
+      "id": 1676,
+      "assignmentId": 2269,
+      "studentId": 7116,
+      "attemptNumber": 2,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:53:03.703285Z",
+      "createdAt": "2026-11-30T13:52:55.696736Z",
+      "modules": [
+        {
+          "id": 1756,
+          "moduleId": 2347,
+          "skill": "SPEAKING",
+          "taskType": "RECORDING",
+          "status": "SUBMITTED",
+          "grading": {
+            "id": 1756,
+            "method": "TEACHER_MANUAL",
+            "status": "PENDING",
+            "finalScore": null,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": null
+          }
+        }
+      ]
+    },
+    "durationMs": 663,
+    "at": "2026-11-30T13:53:05.342Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submission-modules/1755",
+    "status": 200,
+    "response": {
+      "id": 1755,
+      "moduleId": 2347,
+      "skill": "SPEAKING",
+      "taskType": "RECORDING",
+      "status": "SUBMITTED",
+      "grading": {
+        "id": 1755,
+        "method": "TEACHER_MANUAL",
+        "status": "COMPLETED",
+        "finalScore": 7.25,
+        "maxScoreSnapshot": 10,
+        "aiFeedback": null,
+        "finalFeedback": "UI audit SPEAKING reviewed."
+      },
+      "questions": [],
+      "answers": [
+        {
+          "id": 1589,
+          "questionId": null,
+          "content": null,
+          "docStorageKey": null,
+          "docMimeType": null,
+          "docUploadStatus": null,
+          "audioStorageKey": "submissions/1675/module-1755/audio.wav",
+          "audioMimeType": "audio/wav",
+          "audioUploadStatus": "READY",
+          "audioDownloadUrl": "[REDACTED]",
+          "docDownloadUrl": "[REDACTED]"
+        }
+      ]
+    },
+    "durationMs": 340,
+    "at": "2026-11-30T13:53:05.684Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1675",
+    "status": 200,
+    "response": {
+      "id": 1675,
+      "assignmentId": 2269,
+      "studentId": 7116,
+      "attemptNumber": 1,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:52:28.390797Z",
+      "createdAt": "2026-11-30T13:52:22.800700Z",
+      "modules": [
+        {
+          "id": 1755,
+          "moduleId": 2347,
+          "skill": "SPEAKING",
+          "taskType": "RECORDING",
+          "status": "SUBMITTED",
+          "grading": {
+            "id": 1755,
+            "method": "TEACHER_MANUAL",
+            "status": "COMPLETED",
+            "finalScore": 7.25,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": "UI audit SPEAKING reviewed."
+          }
+        }
+      ]
+    },
+    "durationMs": 315,
+    "at": "2026-11-30T13:53:06.001Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2269&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1676,
+          "assignmentId": 2269,
+          "studentId": 7116,
+          "attemptNumber": 2,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:53:03.703285Z",
+          "modules": [
+            {
+              "id": 1756,
+              "moduleId": 2347,
+              "skill": "SPEAKING",
+              "taskType": "RECORDING",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1675,
+          "assignmentId": 2269,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:52:28.390797Z",
+          "modules": [
+            {
+              "id": 1755,
+              "moduleId": 2347,
+              "skill": "SPEAKING",
+              "taskType": "RECORDING",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": 7.25,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 392,
+    "at": "2026-11-30T13:53:06.434Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/assignments/2269/submissions",
+    "status": 400,
+    "response": {
+      "error": "Không thể bắt đầu làm bài tập này lúc này."
+    },
+    "durationMs": 374,
+    "at": "2026-11-30T13:53:09.924Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2269&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1676,
+          "assignmentId": 2269,
+          "studentId": 7116,
+          "attemptNumber": 2,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:53:03.703285Z",
+          "modules": [
+            {
+              "id": 1756,
+              "moduleId": 2347,
+              "skill": "SPEAKING",
+              "taskType": "RECORDING",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1675,
+          "assignmentId": 2269,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:52:28.390797Z",
+          "modules": [
+            {
+              "id": 1755,
+              "moduleId": 2347,
+              "skill": "SPEAKING",
+              "taskType": "RECORDING",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": 7.25,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 274,
+    "at": "2026-11-30T13:53:10.202Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2269",
+    "status": 200,
+    "response": {
+      "id": 2269,
+      "title": "SEL1796046423507e079ee-UI-1796046712667",
+      "status": "PUBLISHED",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2347,
+          "skill": "SPEAKING"
+        }
+      ]
+    },
+    "durationMs": 253,
+    "at": "2026-11-30T13:53:14.296Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2269",
+    "status": 200,
+    "response": {
+      "id": 2269,
+      "title": "SEL1796046423507e079ee-UI-1796046712667",
+      "status": "CLOSED",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2347,
+          "skill": "SPEAKING"
+        }
+      ]
+    },
+    "durationMs": 324,
+    "at": "2026-11-30T13:53:14.830Z"
+  },
+  {
+    "role": "other",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2269&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 227,
+    "at": "2026-11-30T13:53:18.602Z"
+  },
+  {
+    "role": "other",
+    "method": "POST",
+    "path": "/assignments/2269/submissions",
+    "status": 400,
+    "response": {
+      "error": "Không thể bắt đầu làm bài tập này lúc này."
+    },
+    "durationMs": 369,
+    "at": "2026-11-30T13:53:18.973Z"
+  },
+  {
+    "role": "other",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2269&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 232,
+    "at": "2026-11-30T13:53:19.207Z"
+  }
+]

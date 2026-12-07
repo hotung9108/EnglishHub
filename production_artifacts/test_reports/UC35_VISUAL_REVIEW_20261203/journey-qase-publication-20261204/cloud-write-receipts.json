@@ -1,0 +1,112 @@
+{
+  "runs": [
+    {
+      "device": "pc",
+      "id": 47
+    },
+    {
+      "device": "tablet",
+      "id": 48
+    }
+  ],
+  "uploaded": [
+    {
+      "filename": "pc-UI_E2E_READING-all-evidence.zip",
+      "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/8674c9402ded189c38e7dd10e0f77814b49f2f88/pc-UI_E2E_READING-all-evidence.zip",
+      "extension": "zip",
+      "hash": "8674c9402ded189c38e7dd10e0f77814b49f2f88",
+      "mime": "application/zip",
+      "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b"
+    },
+    {
+      "filename": "pc-UI_E2E_LISTENING-all-evidence.zip",
+      "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/2000afa5f5540ef63691fac8d559cc83026409f9/pc-UI_E2E_LISTENING-all-evidence.zip",
+      "extension": "zip",
+      "hash": "2000afa5f5540ef63691fac8d559cc83026409f9",
+      "mime": "application/zip",
+      "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b"
+    },
+    {
+      "filename": "pc-UI_E2E_WRITING-all-evidence.zip",
+      "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/658bacf5f19cc428909c7ac85f9bc801db6bd264/pc-UI_E2E_WRITING-all-evidence.zip",
+      "extension": "zip",
+      "hash": "658bacf5f19cc428909c7ac85f9bc801db6bd264",
+      "mime": "application/zip",
+      "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b"
+    },
+    {
+      "filename": "pc-UI_E2E_SPEAKING-all-evidence.zip",
+      "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/9c12aea6cd73e551925d5ce527aee6f9326f41e2/pc-UI_E2E_SPEAKING-all-evidence.zip",
+      "extension": "zip",
+      "hash": "9c12aea6cd73e551925d5ce527aee6f9326f41e2",
+      "mime": "application/zip",
+      "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b"
+    },
+    {
+      "filename": "tablet-UI_E2E_READING-all-evidence.zip",
+      "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/d2245b7e4f464200093c28693e08b4fa51e14a2b/tablet-UI_E2E_READING-all-evidence.zip",
+      "extension": "zip",
+      "hash": "d2245b7e4f464200093c28693e08b4fa51e14a2b",
+      "mime": "application/zip",
+      "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b"
+    },
+    {
+      "filename": "tablet-UI_E2E_LISTENING-all-evidence.zip",
+      "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/cf758ca2b2e41c1e10cad74ecb0cf2f6e0808753/tablet-UI_E2E_LISTENING-all-evidence.zip",
+      "extension": "zip",
+      "hash": "cf758ca2b2e41c1e10cad74ecb0cf2f6e0808753",
+      "mime": "application/zip",
+      "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b"
+    },
+    {
+      "filename": "tablet-UI_E2E_WRITING-all-evidence.zip",
+      "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/1c68206af80808990a6ad5f579a01b5d022a278d/tablet-UI_E2E_WRITING-all-evidence.zip",
+      "extension": "zip",
+      "hash": "1c68206af80808990a6ad5f579a01b5d022a278d",
+      "mime": "application/zip",
+      "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b"
+    },
+    {
+      "filename": "tablet-UI_E2E_SPEAKING-all-evidence.zip",
+      "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/a1214409bc85e599ef7956aaee48a23c924b7b4f/tablet-UI_E2E_SPEAKING-all-evidence.zip",
+      "extension": "zip",
+      "hash": "a1214409bc85e599ef7956aaee48a23c924b7b4f",
+      "mime": "application/zip",
+      "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b"
+    },
+    {
+      "filename": "mobile-UI_E2E_READING-all-evidence.zip",
+      "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/f46135c80005270b9a91d60ca301954cd1a7aac0/mobile-UI_E2E_READING-all-evidence.zip",
+      "extension": "zip",
+      "hash": "f46135c80005270b9a91d60ca301954cd1a7aac0",
+      "mime": "application/zip",
+      "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b"
+    },
+    {
+      "filename": "mobile-UI_E2E_LISTENING-all-evidence.zip",
+      "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/23f74d94738aa6d2d30ee9a1e31fba16463bcbb0/mobile-UI_E2E_LISTENING-all-evidence.zip",
+      "extension": "zip",
+      "hash": "23f74d94738aa6d2d30ee9a1e31fba16463bcbb0",
+      "mime": "application/zip",
+      "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b"
+    },
+    {
+      "filename": "mobile-UI_E2E_WRITING-all-evidence.zip",
+      "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/f7ae2a7549f99ebd27bdd8498ede84fa62eeebf6/mobile-UI_E2E_WRITING-all-evidence.zip",
+      "extension": "zip",
+      "hash": "f7ae2a7549f99ebd27bdd8498ede84fa62eeebf6",
+      "mime": "application/zip",
+      "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b"
+    },
+    {
+      "filename": "mobile-UI_E2E_SPEAKING-all-evidence.zip",
+      "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/e7ff580bf8f2405469584079bb9849fea085e6e0/mobile-UI_E2E_SPEAKING-all-evidence.zip",
+      "extension": "zip",
+      "hash": "e7ff580bf8f2405469584079bb9849fea085e6e0",
+      "mime": "application/zip",
+      "team": "55d8bdfba7f413804c2de4c7405cb96edfeb6c1b"
+    }
+  ],
+  "mobileRun": 49,
+  "note": "Initial mobile run create hit plan restriction while runs47/48 were open. After their 4+4 results were read back and the finished runs completed, mobile run49 was created. Results are asynchronous: verify readback rather than immediate ack."
+}

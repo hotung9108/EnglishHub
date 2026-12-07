@@ -1,6 +1,6 @@
 # Kiểm thử EnglishHub — bắt đầu ở đây
 
-Bộ chính ở **test/**. Selenium chia nhóm chức năng → UC → case, hiện có **406 mã: 402 procedure và 4 ngoài phạm vi**, theo SRS cuối ngày 21/11 và kiểm kê ngày 24/11; giữ 170 mã gốc để truy vết. Cả 35 UC có ít nhất 5 ca trong phạm vi. Test Reborn đã chuyển thành archive, không chạy như bộ chính thứ hai. [Bổ sung 28 ca cho 12 UC ít ca](../production_artifacts/test_reports/LOW_UC_AUTOMATION_2026-11-24/summary.json) · [Lượt nghiệm thu 22/11](../production_artifacts/test_reports/ACCEPTANCE_2026-11-22/README.md) · [Tiến độ rà 35 UC lịch sử](../production_artifacts/test_reports/UC_REVIEW_2026-11-18/INDEX.html).
+Bộ chính ở **test/**. Selenium chia nhóm chức năng → UC → case, hiện có **561 mã trong catalog** (`449` mã thực thi đa thiết bị PC/Tablet/Mobile trên Staging PR `#490`, `4` mã ngoài phạm vi), theo SRS chuẩn 35 Use Cases (`UC001–UC035`) và kiểm kê đồng bộ Qase ngày `07/12/2026`; giữ 170 mã gốc để truy vết. Cả 35 UC đều có $\ge 10$ ca trên Qase. Test Reborn đã chuyển thành archive, không chạy như bộ chính thứ hai. [Bổ sung 28 ca cho 12 UC ít ca](../production_artifacts/test_reports/LOW_UC_AUTOMATION_2026-11-24/summary.json) · [Lượt nghiệm thu 22/11](../production_artifacts/test_reports/ACCEPTANCE_2026-11-22/README.md) · [Báo cáo hồi quy cuối 05/12](../production_artifacts/test_reports/TRELLO_GITHUB_RETEST_20261205/README.md).
 
 ## Bạn muốn làm gì?
 
@@ -11,7 +11,7 @@ Thành viên mới bắt đầu ở [hướng dẫn cài và chạy](docs/TEAM_S
 | Tra yêu cầu đã chốt trước khi tạo/sửa case | [Sổ yêu cầu: SRS + issue/PR/Trello](requirements/README.md) · `node requirements/find.mjs <mã case hoặc chủ đề>` |
 | Xem các điểm thực sự còn mâu thuẫn | [Danh sách cần chốt sau khi truy lịch sử](requirements/PENDING.md) |
 | Tìm case theo UC/chức năng | [Mục lục Selenium](selenium/cases/README.md) |
-| Tìm mã case và Qase ID | [Chỉ mục 406 mã](selenium/catalog/case-index.csv) |
+| Tìm mã case và Qase ID | [Chỉ mục 561 mã](selenium/catalog/case-index.csv) |
 | Chạy Selenium và cấu hình staging | [Hướng dẫn chạy](selenium/README.md) |
 | Tận dụng tình huống từ bộ cũ | [Danh sách chờ rà](docs/review/README.md) |
 | Lighthouse Accessibility, có đăng nhập | [Hướng dẫn Lighthouse](lighthouse/README.md) · [Lịch sử](reports/lighthouse/index.html) |
@@ -72,4 +72,4 @@ Các scaffold `black-box/`, `white-box/`, `e2e/` và helper chỉ phục vụ ch
 [Biên bản hợp nhất](../production_artifacts/test_reports/TEST_REBORN_CONSOLIDATION_2026-11-17/README.md).
 
 
-Bàn giao cập nhật theo PM ngày 21/11/2026: [báo cáo và hướng dẫn](../production_artifacts/test_reports/PM_HANDOFF_2026-11-21/index.html). Catalog361ca; kiểm lại17ca liên quan:7PASS/10FAILED;16manual NOT_RUN. Không thay số liệu của lượt full-suite lịch sử.
+Bàn giao lịch sử ngày 21/11/2026: [báo cáo và hướng dẫn](../production_artifacts/test_reports/PM_HANDOFF_2026-11-21/index.html). Cập nhật đồng bộ cuối ngày `07/12/2026`: Catalog `561` mã (`449` mã × 3 thiết bị = `1.347` lượt chạy đã đồng bộ lên Qase `Run #67`, kết hợp `Run #66` Unit/Integration `2.319` ca); `16` kịch bản manual tại `test/manual/pm-decisions-2026-11-21/` giữ trạng thái `NOT_RUN` minh bạch.

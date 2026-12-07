@@ -1,0 +1,71 @@
+{
+  "id": "UI_IDENT_001",
+  "title": "Inspect class, teacher and student code controls against approved policy",
+  "requirement": "UC007",
+  "requirementDecisionIds": [
+    "DEC-STUDENT-CODE-AUTO",
+    "DEC-CLASS-CODE-POLICY",
+    "DEC-IDENTITY-EMAIL-USERCODE"
+  ],
+  "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+  "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+  "steps": "Open each create wizard without saving → record labels, readonly/disabled/default values → compare DTO, entity and migration → distinguish input from generated display ID.",
+  "expected": "Student code is generated and readonly/disabled. Class code remains permitted by PM. Teacher-code removal remains a proposal unless a persistence contract is approved.",
+  "startedAt": "2026-11-30T13:47:09.472Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-30T13:47:09.473Z",
+      "status": "PASSED",
+      "durationMs": 376
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-30T13:47:09.850Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-30T13:47:09.851Z",
+      "status": "PASSED",
+      "durationMs": 1673
+    },
+    {
+      "phase": "Execution",
+      "description": "Inspect all three identity forms and record controls",
+      "at": "2026-11-30T13:47:11.615Z",
+      "status": "PASSED",
+      "durationMs": 3025
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-30T13:47:14.773Z",
+      "status": "PASSED",
+      "durationMs": 43
+    }
+  ],
+  "screenshots": [
+    "UI_IDENT_001/001-step.png",
+    "UI_IDENT_001/002-step.png",
+    "UI_IDENT_001/003-final.png"
+  ],
+  "evidence": [
+    "UI_IDENT_001/identity-classes.json",
+    "UI_IDENT_001/identity-teachers.json",
+    "UI_IDENT_001/identity-students.json",
+    "UI_IDENT_001/student-code-policy.json",
+    "UI_IDENT_001/browser-network-and-loading.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "PASSED",
+  "durationMs": 5344,
+  "finishedAt": "2026-11-30T13:47:14.817Z"
+}

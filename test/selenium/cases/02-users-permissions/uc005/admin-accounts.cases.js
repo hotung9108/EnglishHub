@@ -47,7 +47,7 @@ RBAC_001: account(async (ctx, ui, { user }) => {
       await ctx.driver.wait(async()=>(await readUser(ctx,user)).role==='TEACHER',10000);
     });
     await ctx.step('Đăng nhập lại; phải vào menu và dashboard Teacher',async()=> {
-      await ctx.driver.executeScript('localStorage.clear();sessionStorage.clear()'); ctx.pool.users.changed={...user,role:'TEACHER'}; await ui.login('changed'); await ui.visible('aside a[href="/teacher/assignments"]');
+      await ctx.driver.executeScript('localStorage.clear();sessionStorage.clear()'); ctx.pool.users.changed={...user,role:'TEACHER'}; await ui.login('changed'); await ui.sidebar();await ui.visible('aside a[href="/teacher/assignments"]');
     });
   }),
 RBAC_002: scenario('profile', async (ctx,ui)=> {

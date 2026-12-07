@@ -1,0 +1,109 @@
+{
+  "controls": [
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "Ví dụ: Tiếng Anh Tổng Quát 4 Kỹ Năng K24",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "text",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "ENG-2026-XXXX",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "text",
+      "value": "ENG-2026-2677"
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "SELECT",
+      "text": "Sơ cấp (A2 - B1)\nTrung cấp (B1 - B2)\nCao cấp (C1)\nGiao tiếp 4 kỹ năng",
+      "type": "select-one",
+      "value": "Trung cấp (B1-B2)"
+    },
+    {
+      "disabled": false,
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "date",
+      "value": "2026-11-30"
+    },
+    {
+      "disabled": false,
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "date",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "Phòng 202 hoặc Zoom/Teams link",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "text",
+      "value": ""
+    },
+    {
+      "disabled": true,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Tiếp theo: Phân công giáo viên",
+      "type": "button",
+      "value": ""
+    }
+  ],
+  "requestBodies": [
+    {
+      "at": "2026-11-30T13:47:11.716Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/users/me"
+    },
+    {
+      "at": "2026-11-30T13:47:12.122Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/admin/users?page=1&limit=50&role=TEACHER"
+    }
+  ],
+  "requests": [
+    {
+      "at": "2026-11-30T13:47:11.795Z",
+      "durationMs": 79,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1796046340755031cf2-uiadmin-f8de0ace84@example.invalid",
+        "fullName": "Selenium UiAdmin fideaaceie",
+        "id": 7098,
+        "role": "ADMIN",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    }
+  ],
+  "text": "Tạo lớp học mới\n1\nBƯỚC 1\nThông tin lớp học\n2\nBƯỚC 2\nGiáo viên & Lịch học\n3\nBƯỚC 3\nSĩ số & Hoàn tất\nTên lớp học đầy đủ *\nMã định danh lớp\nMã lớp gợi ý tự động theo chuẩn ENG-2026-XXXX (có thể chỉnh sửa)\nTrình độ / Level\nSơ cấp (A2 - B1)\nTrung cấp (B1 - B2)\nCao cấp (C1)\nGiao tiếp 4 kỹ năng\nNgày bắt đầu (Khai giảng) *\nNgày kết thúc dự kiến\nPhòng học / Link trực tuyến\nTiếp theo: Phân công giáo viên\nXEM TRƯỚC THẺ LỚP HỌC (LIVE PREVIEW)\nENG-2026-2677\nTrung cấp (B1-B2)\nSắp mở\nTên lớp học...\nChưa chọn giáo viên\nT2 - T4 - T6 (18:00 - 20:00)\nKhai giảng: 2026-11-30\nSĩ số tối đa: 20 học viên",
+  "url": "https://staging.hotung9108.me/admin/classes/create"
+}

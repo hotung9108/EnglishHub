@@ -1,0 +1,128 @@
+[
+  {
+    "internalId": "UI_E2E_READING",
+    "filename": "UI_E2E_READING_20261203.zip",
+    "path": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UI_EXPLORATORY_20261203\\qase-publication\\UI_E2E_READING_20261203.zip",
+    "bytes": 742801,
+    "sha256": "09b97b915ac1cae1f75fc2b78ab772a10ef4f2854a7cf0c64fc4a655b5d68b4f"
+  },
+  {
+    "internalId": "UI_E2E_LISTENING",
+    "filename": "UI_E2E_LISTENING_20261203.zip",
+    "path": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UI_EXPLORATORY_20261203\\qase-publication\\UI_E2E_LISTENING_20261203.zip",
+    "bytes": 312296,
+    "sha256": "8845e8d0f238c52249be5563fe8727257b29b507a4c22c640a1f75a5be8bb4ae"
+  },
+  {
+    "internalId": "UI_E2E_WRITING",
+    "filename": "UI_E2E_WRITING_20261203.zip",
+    "path": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UI_EXPLORATORY_20261203\\qase-publication\\UI_E2E_WRITING_20261203.zip",
+    "bytes": 340825,
+    "sha256": "8e351f8555706c59c195920048db2d8b899f780888f2cd61295a1dac23aa5805"
+  },
+  {
+    "internalId": "UI_E2E_SPEAKING",
+    "filename": "UI_E2E_SPEAKING_20261203.zip",
+    "path": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UI_EXPLORATORY_20261203\\qase-publication\\UI_E2E_SPEAKING_20261203.zip",
+    "bytes": 301504,
+    "sha256": "b95803e224e1773dc2d23d519f4d577cf9e28639aa546a24914e7ba3f7896458"
+  },
+  {
+    "internalId": "UI_NAV_001",
+    "filename": "UI_NAV_001_20261203.zip",
+    "path": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UI_EXPLORATORY_20261203\\qase-publication\\UI_NAV_001_20261203.zip",
+    "bytes": 98161,
+    "sha256": "6f04ecf3959a4d08f42c46444a3afc4cd73836d0b6f57d889a8c33284f698d22"
+  },
+  {
+    "internalId": "UI_ACC_001",
+    "filename": "UI_ACC_001_20261203.zip",
+    "path": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UI_EXPLORATORY_20261203\\qase-publication\\UI_ACC_001_20261203.zip",
+    "bytes": 153554,
+    "sha256": "85700f540b6cfbe1da03cdbbc42e94b23ce8b67646d030ee7960aaa55e139b44"
+  },
+  {
+    "internalId": "UI_ACC_002",
+    "filename": "UI_ACC_002_20261203.zip",
+    "path": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UI_EXPLORATORY_20261203\\qase-publication\\UI_ACC_002_20261203.zip",
+    "bytes": 130720,
+    "sha256": "b79a7acc338de51d3480fb4ca8e75a17e35b9f8521b912deb9c185a285627109"
+  },
+  {
+    "internalId": "UI_CLASS_001",
+    "filename": "UI_CLASS_001_20261203.zip",
+    "path": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UI_EXPLORATORY_20261203\\qase-publication\\UI_CLASS_001_20261203.zip",
+    "bytes": 128811,
+    "sha256": "03f3c8675a1ee30b8fef46f52ddb689a95c885ac89b0566fea1b6a91754c0b22"
+  },
+  {
+    "internalId": "UI_CLASS_002",
+    "filename": "UI_CLASS_002_20261203.zip",
+    "path": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UI_EXPLORATORY_20261203\\qase-publication\\UI_CLASS_002_20261203.zip",
+    "bytes": 136544,
+    "sha256": "4724c78accccf126918e386295ccc951c89c8902bf343d46e6a8c52af9869b10"
+  },
+  {
+    "internalId": "UI_CLASS_003",
+    "filename": "UI_CLASS_003_20261203.zip",
+    "path": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UI_EXPLORATORY_20261203\\qase-publication\\UI_CLASS_003_20261203.zip",
+    "bytes": 154838,
+    "sha256": "63d972d705b05eb97306ac3b611dd24de495e5ea07acb7e460381b47becbb328"
+  },
+  {
+    "internalId": "UI_TCHR_001",
+    "filename": "UI_TCHR_001_20261203.zip",
+    "path": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UI_EXPLORATORY_20261203\\qase-publication\\UI_TCHR_001_20261203.zip",
+    "bytes": 149465,
+    "sha256": "6a16f346bd2f96500bef14c164d12ada7d09bba78211df81ce9500311088b605"
+  },
+  {
+    "internalId": "UI_TCHR_002",
+    "filename": "UI_TCHR_002_20261203.zip",
+    "path": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UI_EXPLORATORY_20261203\\qase-publication\\UI_TCHR_002_20261203.zip",
+    "bytes": 149905,
+    "sha256": "b3128a9999fd8928fe8165abf2556b5ec7c89f0e5415e22fd45d8293528715fd"
+  },
+  {
+    "internalId": "UI_STDT_001",
+    "filename": "UI_STDT_001_20261203.zip",
+    "path": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UI_EXPLORATORY_20261203\\qase-publication\\UI_STDT_001_20261203.zip",
+    "bytes": 98301,
+    "sha256": "45da162c09aa3cd65fa8f2744792d1a51eb32e169847626cb6de0b312bcac286"
+  },
+  {
+    "internalId": "UI_MEMBER_001",
+    "filename": "UI_MEMBER_001_20261203.zip",
+    "path": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UI_EXPLORATORY_20261203\\qase-publication\\UI_MEMBER_001_20261203.zip",
+    "bytes": 118865,
+    "sha256": "927a178bfd8484762974f3aa6c61af1839e1f7cba1bb0e525012b0b59007824b"
+  },
+  {
+    "internalId": "UI_DRAFT_001",
+    "filename": "UI_DRAFT_001_20261203.zip",
+    "path": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UI_EXPLORATORY_20261203\\qase-publication\\UI_DRAFT_001_20261203.zip",
+    "bytes": 120747,
+    "sha256": "9cc8efe771e86cd45e8520c92d816a01b6abbfcd2365789adc0330b20879f0be"
+  },
+  {
+    "internalId": "UI_IDENT_001",
+    "filename": "UI_IDENT_001_20261203.zip",
+    "path": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UI_EXPLORATORY_20261203\\qase-publication\\UI_IDENT_001_20261203.zip",
+    "bytes": 133099,
+    "sha256": "8f5c2792c1252cfd002b380aae84b044a6fd7576013057d585dc9c625d2066db"
+  },
+  {
+    "internalId": "UI_WINDOW_001",
+    "filename": "UI_WINDOW_001_20261203.zip",
+    "path": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UI_EXPLORATORY_20261203\\qase-publication\\UI_WINDOW_001_20261203.zip",
+    "bytes": 153479,
+    "sha256": "ece2f8fa98380650b57cbff25303ad93ce1fd132a04ee461c35233dfc1610ce0"
+  },
+  {
+    "internalId": "DOCUMENTS",
+    "filename": "KE_HOACH_VA_DOI_SOAT_20261203.zip",
+    "path": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UI_EXPLORATORY_20261203\\qase-publication\\KE_HOACH_VA_DOI_SOAT_20261203.zip",
+    "bytes": 58799,
+    "sha256": "18109c0cf413b4ed46a4720afe36acf625710d75fcb182d8c6152aecf24f2251"
+  }
+]

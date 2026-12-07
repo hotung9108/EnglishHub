@@ -1,0 +1,49 @@
+{
+  "source": "After original resume queue stopped with missing owned assignment title, recovered and cleanup0errors; preserve both prior queues",
+  "tasks": [
+    {
+      "id": "pc-deep-downstream-and-empty-draft-ui",
+      "device": "pc",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-20261204-deep-selection.json"
+    },
+    {
+      "id": "pc-natural-expiry",
+      "device": "pc",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/natural-expiry-pending-selection.json"
+    },
+    {
+      "id": "tablet-remaining",
+      "device": "tablet",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/serial-tablet-remaining-selection.json",
+      "reason": "Missing UI evidence"
+    },
+    {
+      "id": "tablet-retest",
+      "device": "tablet",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/serial-tablet-retest-selection.json",
+      "reason": "One retest with current procedure, corrected PDF fixtures and serial resource configuration"
+    },
+    {
+      "id": "mobile-remaining",
+      "device": "mobile",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/serial-mobile-remaining-selection.json",
+      "reason": "Missing UI evidence"
+    },
+    {
+      "id": "mobile-retest",
+      "device": "mobile",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/serial-mobile-retest-selection.json",
+      "reason": "One retest with current procedure, corrected PDF fixtures and serial resource configuration"
+    },
+    {
+      "id": "natural-expiry-tablet",
+      "device": "tablet",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/natural-expiry-pending-selection.json"
+    },
+    {
+      "id": "natural-expiry-mobile",
+      "device": "mobile",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/natural-expiry-pending-selection.json"
+    }
+  ]
+}

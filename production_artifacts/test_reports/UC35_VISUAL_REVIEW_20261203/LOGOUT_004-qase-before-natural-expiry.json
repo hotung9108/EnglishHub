@@ -1,0 +1,27 @@
+{
+  "id": 4847,
+  "title": "[LOGOUT_004] Tự động chuyển về màn hình Đăng nhập khi phiên làm việc hết hạn thực sự từ máy chủ",
+  "description": "Kiểm tra ứng dụng từ chối phiên đã hết hạn thực tế do máy chủ cấp và tự động chuyển người dùng về màn hình Đăng nhập khi thao tác tiếp.",
+  "preconditions": "1. Người dùng đã đăng nhập hệ thống và có phiên làm việc thực sự do máy chủ cấp.\n2. Access token đã hết hạn thực tế và refresh token không còn khả năng gia hạn (không giả lập bằng cách dùng token giả hoặc chỉ xóa Local Storage).",
+  "steps": [
+    {
+      "hash": "ef3f8fb571a616ce8aaf644438928fd3436afedd",
+      "position": 1,
+      "action": "Duy trì màn hình làm việc cho đến khi phiên xác thực do máy chủ cấp hết thời hạn hiệu lực thực tế",
+      "expected_result": "Phiên làm việc hết hạn thật phía máy chủ (nếu môi trường kiểm thử chưa cấu hình được phiên hết hạn thật và trạng thái thu hồi gia hạn thì ghi nhận trạng thái Chặn riêng, không tự xóa Local Storage để thay thế mục tiêu kiểm thử).",
+      "data": "Điều kiện phiên: Hết hạn tự nhiên theo thời gian hiệu lực của máy chủ"
+    },
+    {
+      "hash": "59c740c6fe9dcc73cdd0e6fc59ab60404ebc3c92",
+      "position": 2,
+      "action": "Thực hiện một thao tác cần xác thực trên giao diện (ví dụ: chuyển sang trang danh sách lớp học hoặc làm mới dữ liệu)",
+      "expected_result": "Máy chủ từ chối phiên hết hạn với mã lỗi xác thực 401 và không trả dữ liệu nội bộ."
+    },
+    {
+      "hash": "9c531090e42d53ff501bfab34d620f630b302fd3",
+      "position": 3,
+      "action": "Quan sát phản hồi điều hướng của giao diện trình duyệt",
+      "expected_result": "Hệ thống tự động kết thúc phiên cũ trên trình duyệt và chuyển hướng người dùng về trang Đăng nhập (/login)."
+    }
+  ]
+}

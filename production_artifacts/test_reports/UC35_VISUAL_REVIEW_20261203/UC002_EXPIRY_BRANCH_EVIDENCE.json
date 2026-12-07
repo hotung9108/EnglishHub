@@ -1,0 +1,77 @@
+{
+  "sourceSrsSha256": "75c99b9d04d11c6d0b0e786b1a46114e69862ffe956d02f507c2627ccea5acc2",
+  "rows": [
+    {
+      "branchId": "UC002-ALTERNATIVE-01",
+      "device": "pc",
+      "requirement": "- Phiên làm việc đã hết hạn trước đó: Hệthống tựđộng chuyển hướng người dùng vềtrang đăng nhập.",
+      "status": "SCOPED_EXECUTION_EVIDENCE_VERIFIED",
+      "run": "pc-2026-12-04T03-10-32-802Z",
+      "rawStatus": "PASSED",
+      "reason": null,
+      "execution": "pc-2026-12-04T03-10-32-802Z/LOGOUT_004/execution.json",
+      "expiresAt": "2026-12-04T03:25:48.000Z",
+      "serverDeniedAt": "2026-12-04T03:25:48.388Z",
+      "serverStatus": 401,
+      "url": "https://staging.hotung9108.me/login",
+      "images": 25,
+      "procedureSha256": "72e7296276528cb35ed60ec3c0858c091732977dffafe27c2d4244977ce88d65",
+      "deployment": {
+        "commit": "NOT_VERIFIED",
+        "status": 200,
+        "asset": "/assets/index-0EoMi4FA.js",
+        "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+        "at": "2026-12-04T03:10:35.883Z"
+      },
+      "limit": "Real access expiry with revoked refresh; does not verify natural expiry of a 7-day refresh token, every role, or all UC002 flows"
+    },
+    {
+      "branchId": "UC002-ALTERNATIVE-01",
+      "device": "tablet",
+      "requirement": "- Phiên làm việc đã hết hạn trước đó: Hệthống tựđộng chuyển hướng người dùng vềtrang đăng nhập.",
+      "status": "NOT_VERIFIED",
+      "run": "tablet-2026-12-03T13-09-42-258Z",
+      "rawStatus": "BLOCKED",
+      "reason": "Blocked: UC002 yêu cầu phiên hết hạn. Chưa có fixture phiên hết hạn thật và refresh đã vô hiệu; xóa localStorage chỉ kiểm tra mất token, không chứng minh luồng hết hạn.",
+      "execution": "tablet-2026-12-03T13-09-42-258Z/LOGOUT_004/execution.json"
+    },
+    {
+      "branchId": "UC002-ALTERNATIVE-01",
+      "device": "mobile",
+      "requirement": "- Phiên làm việc đã hết hạn trước đó: Hệthống tựđộng chuyển hướng người dùng vềtrang đăng nhập.",
+      "status": "NOT_VERIFIED",
+      "run": "mobile-2026-12-03T13-09-52-445Z",
+      "rawStatus": "BLOCKED",
+      "reason": "Blocked: UC002 yêu cầu phiên hết hạn. Chưa có fixture phiên hết hạn thật và refresh đã vô hiệu; xóa localStorage chỉ kiểm tra mất token, không chứng minh luồng hết hạn.",
+      "execution": "mobile-2026-12-03T13-09-52-445Z/LOGOUT_004/execution.json"
+    }
+  ],
+  "legacyReviewCorrection": {
+    "originalFile": "../QASE_COVERAGE_AUDIT_20261130/uc-semantic-review.json",
+    "uc": "UC002",
+    "facet": "alternative",
+    "oldStatus": "covered",
+    "oldEvidenceBinding": [
+      "DISPATCH_REFERENCE_ONLY"
+    ],
+    "oldBlockedExecutions": [
+      {
+        "execution": "mobile-2026-12-03T13-09-52-445Z/LOGOUT_004/execution.json",
+        "status": "BLOCKED",
+        "reason": "Blocked: UC002 yêu cầu phiên hết hạn. Chưa có fixture phiên hết hạn thật và refresh đã vô hiệu; xóa localStorage chỉ kiểm tra mất token, không chứng minh luồng hết hạn."
+      },
+      {
+        "execution": "pc-2026-12-03T09-52-10-108Z/LOGOUT_004/execution.json",
+        "status": "BLOCKED",
+        "reason": "Blocked: UC002 yêu cầu phiên hết hạn. Chưa có fixture phiên hết hạn thật và refresh đã vô hiệu; xóa localStorage chỉ kiểm tra mất token, không chứng minh luồng hết hạn."
+      },
+      {
+        "execution": "tablet-2026-12-03T13-09-42-258Z/LOGOUT_004/execution.json",
+        "status": "BLOCKED",
+        "reason": "Blocked: UC002 yêu cầu phiên hết hạn. Chưa có fixture phiên hết hạn thật và refresh đã vô hiệu; xóa localStorage chỉ kiểm tra mất token, không chứng minh luồng hết hạn."
+      }
+    ],
+    "proposedInterpretation": "Do not count dispatch-only scaffolding as implemented assertion coverage. Expiry branch had a genuine fixture blocker; newly implemented real-expiry procedure now has PC evidence only.",
+    "historicalFileModified": false
+  }
+}

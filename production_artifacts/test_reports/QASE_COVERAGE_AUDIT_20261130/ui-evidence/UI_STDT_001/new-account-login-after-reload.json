@@ -1,0 +1,78 @@
+{
+  "controls": [
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Xem tất cả bài tập →",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Tất cả lớp học →",
+      "type": "button",
+      "value": ""
+    }
+  ],
+  "requestBodies": [
+    {
+      "at": "2026-11-30T13:47:21.250Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/users/me"
+    },
+    {
+      "at": "2026-11-30T13:47:21.668Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes?page=1&limit=50"
+    },
+    {
+      "at": "2026-11-30T13:47:21.939Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions?studentId=7123&page=1&limit=100"
+    }
+  ],
+  "requests": [
+    {
+      "at": "2026-11-30T13:47:21.347Z",
+      "durationMs": 97,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1796046423507e079ee-ui-students-1796046435939@example.invalid",
+        "fullName": "Audit Student",
+        "id": 7123,
+        "role": "STUDENT",
+        "status": "ACTIVE",
+        "studentCode": "STU20261128"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:21.939Z",
+      "durationMs": 271,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    }
+  ],
+  "text": "Chào mừng trở lại, Audit Student!\nBài tập đã hoàn thành\n...\nĐiểm TB 4 Kỹ năng\n...\nĐang chờ chấm điểm\n...\nBài Tập Sắp Đến Hạn (Deadlines)\nXem tất cả bài tập →\nLớp Học Đang Diễn Ra\nTất cả lớp học →",
+  "url": "https://staging.hotung9108.me/student/dashboard"
+}

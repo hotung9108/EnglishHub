@@ -1,0 +1,320 @@
+{
+  "controls": [
+    {
+      "ariaLabel": null,
+      "className": "breadcrumb-link",
+      "href": "/admin/dashboard",
+      "placeholder": null,
+      "tag": "A",
+      "text": "Admin",
+      "title": "",
+      "type": ""
+    },
+    {
+      "ariaLabel": null,
+      "className": "breadcrumb-link",
+      "href": "/admin/classes",
+      "placeholder": null,
+      "tag": "A",
+      "text": "Quản lý lớp học",
+      "title": "",
+      "type": ""
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Đóng lớp",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": "Đổi GV",
+      "className": "adm-change-teacher-btn",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Đổi GV",
+      "title": "Đổi giáo viên phụ trách",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "adm-pill active",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Danh sách học viên\n2",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "adm-pill ",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Bài tập & Điểm số\n0",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "adm-pill ",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Cài đặt lớp học",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-primary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Chọn học viên có sẵn",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Thêm mới",
+      "title": "Thêm học viên mới",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Hồ sơ",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Chuyển lớp",
+      "title": "Điều chuyển học viên sang lớp khác",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm text-error",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Xóa khỏi lớp",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Hồ sơ",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Chuyển lớp",
+      "title": "Điều chuyển học viên sang lớp khác",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn btn-secondary btn-sm text-error",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Xóa khỏi lớp",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": "Số mục trên mỗi trang",
+      "className": "eh-pagination-select",
+      "href": null,
+      "placeholder": null,
+      "tag": "SELECT",
+      "text": "5\n10\n20",
+      "title": "",
+      "type": "select-one"
+    },
+    {
+      "ariaLabel": "Trang đầu",
+      "className": "eh-pagination-btn eh-pagination-nav-btn",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Trang đầu",
+      "type": "button"
+    },
+    {
+      "ariaLabel": "Trang trước",
+      "className": "eh-pagination-btn eh-pagination-nav-btn",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Trang trước",
+      "type": "button"
+    },
+    {
+      "ariaLabel": "Trang 1",
+      "className": "eh-pagination-btn active",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "1",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": "Trang sau",
+      "className": "eh-pagination-btn eh-pagination-nav-btn",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Trang sau",
+      "type": "button"
+    },
+    {
+      "ariaLabel": "Trang cuối",
+      "className": "eh-pagination-btn eh-pagination-nav-btn",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Trang cuối",
+      "type": "button"
+    }
+  ],
+  "errors": [],
+  "loading": [
+    {
+      "at": "2026-11-30T13:46:16.997Z",
+      "buttons": [
+        {
+          "disabled": true,
+          "spinner": false,
+          "text": "Đang xác thực..."
+        }
+      ],
+      "route": "/login"
+    },
+    {
+      "at": "2026-11-30T13:46:22.338Z",
+      "buttons": [
+        {
+          "disabled": true,
+          "spinner": true,
+          "text": "Xác nhận"
+        }
+      ],
+      "route": "/admin/classes/793"
+    }
+  ],
+  "requests": [
+    {
+      "at": "2026-11-30T13:46:26.472Z",
+      "durationMs": 120,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1796046340755031cf2-uiadmin-f8de0ace84@example.invalid",
+        "fullName": "Selenium UiAdmin fideaaceie",
+        "id": 7098,
+        "role": "ADMIN",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:46:27.019Z",
+      "durationMs": 241,
+      "method": "GET",
+      "path": "/api/v1/classes/793/assignments",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:46:27.019Z",
+      "durationMs": 241,
+      "method": "GET",
+      "path": "/api/v1/classes/793",
+      "query": "",
+      "response": {
+        "code": "ENG-793",
+        "description": null,
+        "endDate": "2027-11-30",
+        "id": 793,
+        "level": "B1",
+        "memberCount": 2,
+        "name": "SEL1796046340755031cf2-Main-b577c9",
+        "startDate": "2026-11-23",
+        "status": "ACTIVE",
+        "teacher": {
+          "fullName": "Selenium teacher djeaghefbf",
+          "id": 7091
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:46:27.098Z",
+      "durationMs": 320,
+      "method": "GET",
+      "path": "/api/v1/classes/793/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student fdfjfiahef",
+            "memberId": 3477,
+            "studentCode": null,
+            "studentId": 7092
+          },
+          {
+            "fullName": "Selenium other cjbcfdhcfh",
+            "memberId": 3478,
+            "studentCode": null,
+            "studentId": 7094
+          }
+        ]
+      },
+      "status": 200
+    }
+  ],
+  "url": "https://staging.hotung9108.me/admin/classes/793"
+}

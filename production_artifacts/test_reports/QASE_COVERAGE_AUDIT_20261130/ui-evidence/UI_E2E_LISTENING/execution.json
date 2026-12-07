@@ -1,0 +1,187 @@
+{
+  "id": "UI_E2E_LISTENING",
+  "title": "UI journey LISTENING: teacher draft/publish → student submit → teacher grade → student result/retake",
+  "requirement": "UC028",
+  "requirementDecisionIds": [
+    "DEC-ASSIGN-DRAFT-HIDDEN",
+    "DEC-ATTEMPT-CONFIG",
+    "DEC-ANSWER-CAMELCASE",
+    "DEC-GRADING-FEEDBACK"
+  ],
+  "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+  "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+  "steps": "Create draft via teacher UI → student list and direct URL denied → publish via UI → correct student sees exact assignment → outsider denied → student completes skill and submits → teacher verifies content and grades where manual → student exact result after reload → next attempt independent → cap prevents additional attempt.",
+  "expected": "Each lifecycle transition and exact cross-role data are verified. Answer exposure while retries remain is recorded separately against approved disclosure policy.",
+  "startedAt": "2026-11-30T13:48:46.442Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-30T13:48:46.443Z",
+      "status": "PASSED",
+      "durationMs": 461
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-30T13:48:46.906Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated teacher fixture",
+      "at": "2026-11-30T13:48:46.907Z",
+      "status": "PASSED",
+      "durationMs": 2172
+    },
+    {
+      "phase": "Execution",
+      "description": "Teacher creates LISTENING DRAFT entirely through UI",
+      "at": "2026-11-30T13:48:49.120Z",
+      "status": "PASSED",
+      "durationMs": 13282
+    },
+    {
+      "phase": "Execution",
+      "description": "Mở form, nhập dữ liệu LISTENING",
+      "at": "2026-11-30T13:48:49.120Z",
+      "status": "PASSED",
+      "durationMs": 3546
+    },
+    {
+      "phase": "Execution",
+      "description": "Lưu nháp, kiểm tra danh sách và API",
+      "at": "2026-11-30T13:48:52.732Z",
+      "status": "PASSED",
+      "durationMs": 8555
+    },
+    {
+      "phase": "Execution",
+      "description": "Student cannot list or read draft; check actual denial UI",
+      "at": "2026-11-30T13:49:02.445Z",
+      "status": "PASSED",
+      "durationMs": 4600
+    },
+    {
+      "phase": "Execution",
+      "description": "Teacher publishes draft through UI, student sees it and outsider cannot access",
+      "at": "2026-11-30T13:49:07.089Z",
+      "status": "PASSED",
+      "durationMs": 13583
+    },
+    {
+      "phase": "Execution",
+      "description": "Student completes actual LISTENING controls and submits via UI",
+      "at": "2026-11-30T13:49:20.716Z",
+      "status": "PASSED",
+      "durationMs": 10076
+    },
+    {
+      "phase": "Execution",
+      "description": "Teacher verifies exact submission, publishes manual grade; student reads exact result",
+      "at": "2026-11-30T13:49:30.837Z",
+      "status": "PASSED",
+      "durationMs": 17855
+    },
+    {
+      "phase": "Execution",
+      "description": "Inspect answer exposure and new-attempt isolation while retries remain",
+      "at": "2026-11-30T13:49:48.733Z",
+      "status": "PASSED",
+      "durationMs": 13636
+    },
+    {
+      "phase": "Execution",
+      "description": "Cap reached: UI and server reject third attempt without creating data",
+      "at": "2026-11-30T13:50:02.414Z",
+      "status": "PASSED",
+      "durationMs": 4620
+    },
+    {
+      "phase": "Execution",
+      "description": "Closed assignment prevents another in-class student starting via UI and server",
+      "at": "2026-11-30T13:50:07.091Z",
+      "status": "PASSED",
+      "durationMs": 9722
+    },
+    {
+      "phase": "Execution",
+      "description": "Final consistency: published grading and submission status agree",
+      "at": "2026-11-30T13:50:16.862Z",
+      "status": "FAILED",
+      "error": "AssertionError: Parent status must agree with completed published grading\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+      "stack": "AssertionError [ERR_ASSERTION]: Parent status must agree with completed published grading\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n\n    at file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/ui-audit.js:187:11\n    at Object.step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:76:31)\n    at file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/ui-audit.js:186:13\n    at async Object.run (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/ui/ui.js:117:7)\n    at async executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:103:5)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/tools/run-ui-audit.mjs:33:16",
+      "durationMs": 0
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-30T13:50:16.954Z",
+      "status": "PASSED",
+      "durationMs": 63
+    }
+  ],
+  "screenshots": [
+    "UI_E2E_LISTENING/001-step.png",
+    "UI_E2E_LISTENING/002-step.png",
+    "UI_E2E_LISTENING/003-step.png",
+    "UI_E2E_LISTENING/004-step.png",
+    "UI_E2E_LISTENING/005-step.png",
+    "UI_E2E_LISTENING/006-step.png",
+    "UI_E2E_LISTENING/007-step.png",
+    "UI_E2E_LISTENING/008-step.png",
+    "UI_E2E_LISTENING/009-step.png",
+    "UI_E2E_LISTENING/010-step.png",
+    "UI_E2E_LISTENING/011-step.png",
+    "UI_E2E_LISTENING/012-failure.png",
+    "UI_E2E_LISTENING/013-final.png"
+  ],
+  "evidence": [
+    "UI_E2E_LISTENING/assignment-readback.json",
+    "UI_E2E_LISTENING/module-readback.json",
+    "UI_E2E_LISTENING/questions-readback.json",
+    "UI_E2E_LISTENING/teacher-draft-created.json",
+    "UI_E2E_LISTENING/draft-direct-denied.json",
+    "UI_E2E_LISTENING/draft-readback.json",
+    "UI_E2E_LISTENING/published.json",
+    "UI_E2E_LISTENING/outsider-denied.json",
+    "UI_E2E_LISTENING/student-published-overview.json",
+    "UI_E2E_LISTENING/before-student-answer.json",
+    "UI_E2E_LISTENING/answers-before-marking.json",
+    "UI_E2E_LISTENING/listening-playback.json",
+    "UI_E2E_LISTENING/submitted-readback.json",
+    "UI_E2E_LISTENING/student-submitted.json",
+    "UI_E2E_LISTENING/teacher-submission.json",
+    "UI_E2E_LISTENING/teacher-submitted-content.json",
+    "UI_E2E_LISTENING/student-result-after-reload.json",
+    "UI_E2E_LISTENING/parent-status-after-grade.json",
+    "UI_E2E_LISTENING/answer-disclosure-before-retake.json",
+    "UI_E2E_LISTENING/retake-initial-state.json",
+    "UI_E2E_LISTENING/two-independent-attempts.json",
+    "UI_E2E_LISTENING/attempt-cap-ui.json",
+    "UI_E2E_LISTENING/attempt-cap-server.json",
+    "UI_E2E_LISTENING/teacher-closed-assignment.json",
+    "UI_E2E_LISTENING/closed-student-ui.json",
+    "UI_E2E_LISTENING/closed-server-denial.json",
+    "UI_E2E_LISTENING/browser-network-and-loading.json",
+    "UI_E2E_LISTENING/api-responses.json"
+  ],
+  "actualData": {
+    "role": "teacher",
+    "isolation": "unique fixture per run/case"
+  },
+  "journey": {
+    "assignmentId": 2267,
+    "moduleId": 2345,
+    "skill": "LISTENING",
+    "maxSubmissions": 2,
+    "firstSubmissionId": 1671,
+    "parentStatus": "SUBMITTED"
+  },
+  "status": "FAILED",
+  "reason": "AssertionError: Parent status must agree with completed published grading\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+  "failureType": "ASSERTION_MISMATCH",
+  "durationMs": 90577,
+  "finishedAt": "2026-11-30T13:50:17.020Z"
+}

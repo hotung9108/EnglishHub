@@ -1,0 +1,65 @@
+{
+  "at": "2026-12-04T02:50:33.832Z",
+  "verified": [
+    {
+      "filename": "pc-UI_E2E_READING-all-evidence.zip",
+      "bytes": 8948144,
+      "sha256": "759b9648b1aceec2a3bdd8eace8988256c8f640e704f8bc0a9e576c7222ad7b7"
+    },
+    {
+      "filename": "pc-UI_E2E_LISTENING-all-evidence.zip",
+      "bytes": 9167653,
+      "sha256": "70b1d7b1c1b0dfd2a3f03863f04784873e350a26067d7e626da00882f866ffe1"
+    },
+    {
+      "filename": "pc-UI_E2E_WRITING-all-evidence.zip",
+      "bytes": 12588479,
+      "sha256": "c471a6b8e16b3429eba6ad9af92032b9b3cd3a53ef198e850c9ddf399ef045f3"
+    },
+    {
+      "filename": "pc-UI_E2E_SPEAKING-all-evidence.zip",
+      "bytes": 9787568,
+      "sha256": "a78275bb6197746e271b2da1c66b9431eb1284a65df48de5e37ca8e59a8ca19e"
+    },
+    {
+      "filename": "tablet-UI_E2E_READING-all-evidence.zip",
+      "bytes": 8759594,
+      "sha256": "15a616737ae544f39366998e0cbce651c137f82aaca95f5872950011a9952775"
+    },
+    {
+      "filename": "tablet-UI_E2E_LISTENING-all-evidence.zip",
+      "bytes": 8967242,
+      "sha256": "bceeca7ca99976f7d7b627b626cc545d2045dcf3d211afe8784fee777a13b563"
+    },
+    {
+      "filename": "tablet-UI_E2E_WRITING-all-evidence.zip",
+      "bytes": 11278142,
+      "sha256": "53d8bf9f01c59c2d2927644d350fb90f3144c9e2d8d0162ddb4e1a09259b25c4"
+    },
+    {
+      "filename": "tablet-UI_E2E_SPEAKING-all-evidence.zip",
+      "bytes": 9286627,
+      "sha256": "9e042b1eec191cbb85048c6126e28c4671d8d834c6d6a7bee9ca7418504db806"
+    },
+    {
+      "filename": "mobile-UI_E2E_READING-all-evidence.zip",
+      "bytes": 2449118,
+      "sha256": "de2c47307320e842e41462debaef60e0111a80fcada5a9bbe7cd28280a77dd4d"
+    },
+    {
+      "filename": "mobile-UI_E2E_LISTENING-all-evidence.zip",
+      "bytes": 2487514,
+      "sha256": "ec4594586867dbec7f3f36db28f9e78bb7fdad03013a3423613722a75c552a49"
+    },
+    {
+      "filename": "mobile-UI_E2E_WRITING-all-evidence.zip",
+      "bytes": 2495120,
+      "sha256": "79cae43f50756013a151c4ade85a9c78f652d0f360daf67633dbb68f78229dad"
+    },
+    {
+      "filename": "mobile-UI_E2E_SPEAKING-all-evidence.zip",
+      "bytes": 2599951,
+      "sha256": "9b9cf0449d056dd0aa4329935cc21fbd602266e1c0d789279c2d7f81eea4c296"
+    }
+  ]
+}

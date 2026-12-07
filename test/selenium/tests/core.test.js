@@ -26,6 +26,23 @@ test('unavailable fixture is BLOCKED with cleanup still executed',async()=>{
   let cleaned=false;const result=await run({prepare:cleanup=>{cleanup('Undo partial setup',async()=>{cleaned=true;});throw new Error('prerequisite unavailable');},run:()=>assert.fail('must not run')});assert.equal(result.status,'BLOCKED');assert.equal(cleaned,true);
 });
 test('ambiguous requirement is BLOCKED, never accepted as alternate expected',async()=>{const result=await run({run:ctx=>ctx.step('Oracle',()=>{throw new Blocked('Specification missing boundary');})});assert.equal(result.status,'BLOCKED');});
+
+test('deferred oracle preserves later checkpoints but prevents whole-case PASS',async()=>{
+  let laterChecked=false;
+  const result=await run({run:async ctx=>{
+    await ctx.step('Record unresolved parent enum',async()=>{ctx.result.pendingOracleReviews=[{issue:480,field:'submission.status',observed:'SUBMITTED'}];});
+    await ctx.step('Verify later administrator history',async()=>{laterChecked=true;});
+  }});
+  assert.equal(laterChecked,true);assert.equal(result.status,'BLOCKED');assert.match(result.reason,/#480/);
+});
+
+test('a later assertion failure remains FAILED despite a pending oracle review',async()=>{
+  const result=await run({run:async ctx=>{
+    await ctx.step('Record unresolved enum',async()=>{ctx.result.pendingOracleReviews=[{issue:480,field:'submission.status',observed:'SUBMITTED'}];});
+    await ctx.step('Verify later behaviour',async()=>assert.fail('actual playback failed'));
+  }});
+  assert.equal(result.status,'FAILED');assert.match(result.reason,/actual playback failed/);
+});
 test('an unconfirmed assumption in expected cannot be reported as acceptance PASS',async()=>{
   const output=await mkdtemp(join(tmpdir(),'unconfirmed-'));
   try{let executed=false;const result=await executeCase({...sample,expected:'Giả định quy tắc; cần xác nhận'},{run:()=>{executed=true;}},{output,buildDriver:async()=>fake()});assert.equal(result.status,'BLOCKED');assert.equal(executed,false);}finally{await rm(output,{recursive:true,force:true});}

@@ -1,0 +1,26 @@
+{
+  "runId": "2026-11-30T14:38:41.228Z",
+  "source": {
+    "commit": "fb6c719d27aebb1607a098c497bd2de9cf845123",
+    "dirty": true,
+    "runnerSha256": "11bf789f32f8751a29d71248446f60ff4e7b4384de51a333e7b7d701b7d894a4",
+    "procedureSha256": "3bde2d66ed1cb2dad17d8ecd062685038f3db69af26410fea901defcd636df23"
+  },
+  "deployment": {
+    "commit": null,
+    "note": "Public asset identity is recorded; deployed commit not verified.",
+    "status": 200,
+    "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+    "lastModified": "Sun, 29 Nov 2026 13:56:10 GMT",
+    "asset": "/assets/index-0EoMi4FA.js",
+    "at": "2026-11-30T14:38:41.522Z"
+  },
+  "browser": {
+    "name": "chrome",
+    "viewport": "1366x768",
+    "capabilities": {
+      "version": "158.0.8127.38"
+    }
+  },
+  "finishedAt": "2026-11-30T14:39:41.802Z"
+}

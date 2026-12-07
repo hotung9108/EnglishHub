@@ -1,0 +1,3942 @@
+{
+  "startedAt": "2026-12-03T15:57:36.252929+00:00",
+  "status": "DEFERRED_NEEDS_REVIEW",
+  "tasks": [
+    {
+      "task": {
+        "id": "e2e-pc",
+        "device": "pc",
+        "journeys": true
+      },
+      "pid": 26640,
+      "startedAt": "2026-12-03T15:57:36.462256+00:00",
+      "status": "EXECUTION_RECORDED",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\serial-e2e-pc-20261203-155736-255446.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\serial-e2e-pc-20261203-155736-255446.stderr.log",
+      "lastProcessPollAt": "2026-12-03T16:07:02.973365+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "pc-2026-12-03T15-57-36-962Z",
+      "results": 4,
+      "total": 4,
+      "counts": {
+        "PASSED": 0,
+        "FAILED": 0,
+        "BLOCKED": 4,
+        "SKIPPED": 0
+      },
+      "finishedAt": "2026-12-03T16:07:05.949Z",
+      "cleanupErrors": []
+    },
+    {
+      "task": {
+        "id": "e2e-tablet",
+        "device": "tablet",
+        "journeys": true
+      },
+      "pid": 29888,
+      "startedAt": "2026-12-03T16:07:13.705660+00:00",
+      "status": "EXECUTION_RECORDED",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\serial-e2e-tablet-20261203-160713-509739.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\serial-e2e-tablet-20261203-160713-509739.stderr.log",
+      "lastProcessPollAt": "2026-12-03T16:17:03.622291+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "tablet-2026-12-03T16-07-14-104Z",
+      "results": 4,
+      "total": 4,
+      "counts": {
+        "PASSED": 0,
+        "FAILED": 0,
+        "BLOCKED": 4,
+        "SKIPPED": 0
+      },
+      "finishedAt": "2026-12-03T16:17:04.465Z",
+      "cleanupErrors": []
+    },
+    {
+      "task": {
+        "id": "e2e-mobile",
+        "device": "mobile",
+        "journeys": true
+      },
+      "pid": 4236,
+      "startedAt": "2026-12-03T16:17:16.107349+00:00",
+      "status": "EXECUTION_RECORDED",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\serial-e2e-mobile-20261203-161716-095652.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\serial-e2e-mobile-20261203-161716-095652.stderr.log",
+      "lastProcessPollAt": "2026-12-03T16:22:23.694262+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "mobile-2026-12-03T16-17-16-597Z",
+      "results": 4,
+      "total": 4,
+      "counts": {
+        "PASSED": 0,
+        "FAILED": 4,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "finishedAt": "2026-12-03T16:22:28.251Z",
+      "cleanupErrors": []
+    },
+    {
+      "task": {
+        "id": "pc-remaining",
+        "device": "pc",
+        "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/serial-pc-remaining-selection.json",
+        "reason": "Missing UI evidence"
+      },
+      "pid": 34052,
+      "startedAt": "2026-12-03T16:22:34.325769+00:00",
+      "status": "EXECUTION_RECORDED",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\serial-pc-remaining-20261203-162234-217040.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\serial-pc-remaining-20261203-162234-217040.stderr.log",
+      "lastProcessPollAt": "2026-12-03T16:26:36.136950+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "pc-2026-12-03T16-22-34-728Z",
+      "results": 21,
+      "total": 21,
+      "counts": {
+        "PASSED": 19,
+        "FAILED": 2,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "finishedAt": "2026-12-03T16:26:36.562Z",
+      "cleanupErrors": []
+    },
+    {
+      "task": {
+        "id": "pc-retest",
+        "device": "pc",
+        "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/serial-pc-retest-selection.json",
+        "reason": "One retest with current procedure, corrected PDF fixtures and serial resource configuration"
+      },
+      "pid": 6868,
+      "startedAt": "2026-12-03T16:26:46.867596+00:00",
+      "status": "EXECUTION_RECORDED",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\serial-pc-retest-20261203-162646-755102.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\serial-pc-retest-20261203-162646-755102.stderr.log",
+      "lastProcessPollAt": "2026-12-03T16:38:40.065253+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "pc-2026-12-03T16-26-47-260Z",
+      "results": 60,
+      "total": 60,
+      "counts": {
+        "PASSED": 8,
+        "FAILED": 23,
+        "BLOCKED": 29,
+        "SKIPPED": 0
+      },
+      "finishedAt": "2026-12-03T16:38:41.145Z",
+      "cleanupErrors": [
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-WRITING-b14779a0ec",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "RESERVED"
+          },
+          "error": "GET /classes/999/assignments?limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-WRITING-e6631cb93b",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "RESERVED"
+          },
+          "error": "GET /classes/999/assignments?limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-WRITING-a31d6b31f5",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "RESERVED"
+          },
+          "error": "GET /classes/999/assignments?limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-WRITING-64e2a3c8c7",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "RESERVED"
+          },
+          "error": "GET /classes/999/assignments?limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-WRITING-c4343f17f2",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "RESERVED"
+          },
+          "error": "GET /classes/999/assignments?limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-WRITING-af93a6f95f",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "RESERVED"
+          },
+          "error": "GET /classes/999/assignments?limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-WRITING-bfe0fd3e4c",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "RESERVED"
+          },
+          "error": "GET /classes/999/assignments?limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-WRITING-2dca9d728f",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "RESERVED"
+          },
+          "error": "GET /classes/999/assignments?limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-WRITING-4ad9aac2de",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "RESERVED"
+          },
+          "error": "GET /classes/999/assignments?limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-WRITING-ad9f4cefac",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "RESERVED"
+          },
+          "error": "GET /classes/999/assignments?limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-WRITING-94572175cf",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "RESERVED"
+          },
+          "error": "GET /classes/999/assignments?limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-SPEAKING-bdc3d6af44",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "RESERVED"
+          },
+          "error": "GET /classes/999/assignments?limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-WRITING-a231bd8c2d",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "RESERVED"
+          },
+          "error": "GET /classes/999/assignments?limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-WRITING-18334272aa",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "RESERVED"
+          },
+          "error": "GET /classes/999/assignments?limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-WRITING-2d0da18052",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "RESERVED"
+          },
+          "error": "GET /classes/999/assignments?limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-READING-4a257c895d",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "RESERVED"
+          },
+          "error": "GET /classes/999/assignments?limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-WRITING-2fa5bbabff",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "RESERVED"
+          },
+          "error": "GET /classes/999/assignments?limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-READING-a85c7cf529",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "RESERVED"
+          },
+          "error": "GET /classes/999/assignments?limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-READING-d5024ad05a",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "RESERVED"
+          },
+          "error": "GET /classes/999/assignments?limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-WRITING-7e6d513267",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "RESERVED"
+          },
+          "error": "GET /classes/999/assignments?limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-SPEAKING-edcec1c37b",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "RESERVED"
+          },
+          "error": "GET /classes/999/assignments?limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-WRITING-00fed59262",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "CREATED",
+            "id": 3006
+          },
+          "error": "Expected values to be strictly equal:\n\n530 !== 200\n"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-SPEAKING-b776e87348",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "CREATED",
+            "id": 3005
+          },
+          "error": "Expected values to be strictly equal:\n\n530 !== 200\n"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-WRITING-43550a4592",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "CREATED",
+            "id": 3004
+          },
+          "error": "Expected values to be strictly equal:\n\n530 !== 200\n"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-READING-3f0a9b24",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "CREATED",
+            "id": 3003
+          },
+          "error": "Expected values to be strictly equal:\n\n530 !== 200\n"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-READING-1570db8dfa",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "CREATED",
+            "id": 3002
+          },
+          "error": "Expected values to be strictly equal:\n\n530 !== 200\n"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-READING-aaf792bf94",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "CREATED",
+            "id": 3001
+          },
+          "error": "Expected values to be strictly equal:\n\n530 !== 200\n"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-LISTENING-58f7e643",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "CREATED",
+            "id": 3000
+          },
+          "error": "Expected values to be strictly equal:\n\n530 !== 200\n"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-READING-45632d1c",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "CREATED",
+            "id": 2999
+          },
+          "error": "Expected values to be strictly equal:\n\n530 !== 200\n"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-SPEAKING-93b33913c3",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "CREATED",
+            "id": 2998
+          },
+          "error": "Expected values to be strictly equal:\n\n530 !== 200\n"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-WRITING-080105a3df",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "CREATED",
+            "id": 2997
+          },
+          "error": "Expected values to be strictly equal:\n\n530 !== 200\n"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-READING-7476fb5581",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "CREATED",
+            "id": 2996
+          },
+          "error": "Expected values to be strictly equal:\n\n530 !== 200\n"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-WRITING-949589297a",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "CREATED",
+            "id": 2995
+          },
+          "error": "Expected values to be strictly equal:\n\n530 !== 200\n"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-UI-1796315439309",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "CREATED",
+            "id": 2994
+          },
+          "error": "Expected values to be strictly equal:\n\n530 !== 200\n"
+        },
+        {
+          "resource": {
+            "type": "assignment",
+            "title": "SEL17963152094606eb5e9-WRITING-bda0e8dbed",
+            "classId": 999,
+            "owner": "teacher",
+            "state": "CREATED",
+            "id": 2993
+          },
+          "error": "Expected values to be strictly equal:\n\n530 !== 200\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5235,
+            "classId": 1002,
+            "studentId": 9137,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5234,
+            "classId": 1002,
+            "studentId": 9136,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5233,
+            "classId": 1002,
+            "studentId": 9135,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5232,
+            "classId": 1002,
+            "studentId": 9134,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5231,
+            "classId": 1002,
+            "studentId": 9133,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5230,
+            "classId": 1002,
+            "studentId": 9132,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5229,
+            "classId": 1002,
+            "studentId": 9131,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5228,
+            "classId": 1002,
+            "studentId": 9130,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5227,
+            "classId": 1002,
+            "studentId": 9129,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5226,
+            "classId": 1002,
+            "studentId": 9128,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5225,
+            "classId": 1002,
+            "studentId": 9127,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5224,
+            "classId": 1002,
+            "studentId": 9126,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5223,
+            "classId": 1002,
+            "studentId": 9125,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5222,
+            "classId": 1002,
+            "studentId": 9124,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5221,
+            "classId": 1002,
+            "studentId": 9123,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5220,
+            "classId": 1002,
+            "studentId": 9122,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5219,
+            "classId": 1002,
+            "studentId": 9121,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5218,
+            "classId": 1002,
+            "studentId": 9120,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5217,
+            "classId": 1002,
+            "studentId": 9119,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5216,
+            "classId": 1002,
+            "studentId": 9118,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5215,
+            "classId": 1002,
+            "studentId": 9117,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5214,
+            "classId": 1002,
+            "studentId": 9116,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5213,
+            "classId": 1002,
+            "studentId": 9115,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5212,
+            "classId": 1002,
+            "studentId": 9114,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5211,
+            "classId": 1002,
+            "studentId": 9113,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5210,
+            "classId": 1002,
+            "studentId": 9112,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5209,
+            "classId": 1002,
+            "studentId": 9111,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5208,
+            "classId": 1002,
+            "studentId": 9110,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5207,
+            "classId": 1002,
+            "studentId": 9109,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5206,
+            "classId": 1002,
+            "studentId": 9108,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5205,
+            "classId": 1002,
+            "studentId": 9107,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5204,
+            "classId": 1002,
+            "studentId": 9106,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5203,
+            "classId": 1002,
+            "studentId": 9105,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5202,
+            "classId": 1002,
+            "studentId": 9104,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5201,
+            "classId": 1002,
+            "studentId": 9103,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5200,
+            "classId": 1002,
+            "studentId": 9102,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5199,
+            "classId": 1002,
+            "studentId": 9101,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5198,
+            "classId": 1002,
+            "studentId": 9100,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5197,
+            "classId": 1002,
+            "studentId": 9099,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5196,
+            "classId": 1002,
+            "studentId": 9098,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5195,
+            "classId": 1002,
+            "studentId": 9097,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5194,
+            "classId": 1002,
+            "studentId": 9096,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5193,
+            "classId": 1002,
+            "studentId": 9095,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5192,
+            "classId": 1002,
+            "studentId": 9094,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5191,
+            "classId": 1002,
+            "studentId": 9093,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5190,
+            "classId": 1002,
+            "studentId": 9092,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5189,
+            "classId": 1002,
+            "studentId": 9091,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5188,
+            "classId": 1002,
+            "studentId": 9090,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5187,
+            "classId": 1002,
+            "studentId": 9089,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5186,
+            "classId": 1002,
+            "studentId": 9088,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5185,
+            "classId": 1002,
+            "studentId": 9087,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5184,
+            "classId": 1002,
+            "studentId": 9086,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5183,
+            "classId": 1002,
+            "studentId": 9085,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5182,
+            "classId": 1002,
+            "studentId": 9084,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5181,
+            "classId": 1002,
+            "studentId": 9083,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5180,
+            "classId": 1002,
+            "studentId": 9082,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5179,
+            "classId": 1002,
+            "studentId": 9081,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5178,
+            "classId": 1002,
+            "studentId": 9080,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5177,
+            "classId": 1002,
+            "studentId": 9079,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5176,
+            "classId": 1002,
+            "studentId": 9078,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5175,
+            "classId": 1002,
+            "studentId": 9077,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5174,
+            "classId": 1002,
+            "studentId": 9076,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5173,
+            "classId": 1002,
+            "studentId": 9075,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5172,
+            "classId": 1002,
+            "studentId": 9074,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5171,
+            "classId": 1002,
+            "studentId": 9073,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5170,
+            "classId": 1002,
+            "studentId": 9072,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5169,
+            "classId": 1002,
+            "studentId": 9071,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5168,
+            "classId": 1002,
+            "studentId": 9070,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5167,
+            "classId": 1002,
+            "studentId": 9069,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5166,
+            "classId": 1002,
+            "studentId": 9068,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5165,
+            "classId": 1002,
+            "studentId": 9067,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5164,
+            "classId": 1002,
+            "studentId": 9066,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5163,
+            "classId": 1002,
+            "studentId": 9065,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5162,
+            "classId": 1002,
+            "studentId": 9064,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5161,
+            "classId": 1002,
+            "studentId": 9063,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5160,
+            "classId": 1002,
+            "studentId": 9062,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5159,
+            "classId": 1002,
+            "studentId": 9061,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5158,
+            "classId": 1002,
+            "studentId": 9060,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5157,
+            "classId": 1002,
+            "studentId": 9059,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5156,
+            "classId": 1002,
+            "studentId": 9058,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5155,
+            "classId": 1002,
+            "studentId": 9057,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5154,
+            "classId": 1002,
+            "studentId": 9056,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5153,
+            "classId": 1002,
+            "studentId": 9055,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5152,
+            "classId": 1002,
+            "studentId": 9054,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5151,
+            "classId": 1002,
+            "studentId": 9053,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5150,
+            "classId": 1002,
+            "studentId": 9052,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5149,
+            "classId": 1002,
+            "studentId": 9051,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5148,
+            "classId": 1002,
+            "studentId": 9050,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5147,
+            "classId": 1002,
+            "studentId": 9049,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5146,
+            "classId": 1002,
+            "studentId": 9048,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5145,
+            "classId": 1002,
+            "studentId": 9047,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5144,
+            "classId": 1002,
+            "studentId": 9046,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5143,
+            "classId": 1002,
+            "studentId": 9045,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5142,
+            "classId": 1002,
+            "studentId": 9044,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5141,
+            "classId": 1002,
+            "studentId": 9043,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5140,
+            "classId": 1002,
+            "studentId": 9042,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5139,
+            "classId": 1002,
+            "studentId": 9041,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5138,
+            "classId": 1002,
+            "studentId": 9040,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5137,
+            "classId": 1002,
+            "studentId": 9039,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5136,
+            "classId": 1002,
+            "studentId": 9038,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5135,
+            "classId": 1002,
+            "studentId": 9037,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5134,
+            "classId": 1002,
+            "studentId": 9036,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5133,
+            "classId": 1002,
+            "studentId": 9035,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5132,
+            "classId": 1002,
+            "studentId": 9034,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5131,
+            "classId": 1002,
+            "studentId": 9033,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5130,
+            "classId": 1002,
+            "studentId": 9032,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5129,
+            "classId": 1002,
+            "studentId": 9031,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5128,
+            "classId": 1002,
+            "studentId": 9030,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5127,
+            "classId": 1002,
+            "studentId": 9029,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5126,
+            "classId": 1002,
+            "studentId": 9028,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5125,
+            "classId": 1002,
+            "studentId": 9027,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5124,
+            "classId": 1002,
+            "studentId": 9026,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5123,
+            "classId": 1002,
+            "studentId": 9025,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5122,
+            "classId": 1002,
+            "studentId": 9024,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5121,
+            "classId": 1002,
+            "studentId": 9023,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5120,
+            "classId": 1002,
+            "studentId": 9022,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5119,
+            "classId": 1002,
+            "studentId": 9021,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5118,
+            "classId": 1002,
+            "studentId": 9020,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5117,
+            "classId": 1002,
+            "studentId": 9019,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5116,
+            "classId": 1002,
+            "studentId": 9018,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5115,
+            "classId": 1002,
+            "studentId": 9017,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5114,
+            "classId": 1002,
+            "studentId": 9016,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5113,
+            "classId": 1002,
+            "studentId": 9015,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5112,
+            "classId": 1002,
+            "studentId": 9014,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5111,
+            "classId": 1002,
+            "studentId": 9013,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5110,
+            "classId": 1002,
+            "studentId": 9012,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5109,
+            "classId": 1002,
+            "studentId": 9011,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5108,
+            "classId": 1002,
+            "studentId": 9010,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5107,
+            "classId": 1002,
+            "studentId": 9009,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5106,
+            "classId": 1002,
+            "studentId": 9008,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5105,
+            "classId": 1002,
+            "studentId": 9007,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5104,
+            "classId": 1002,
+            "studentId": 9006,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5103,
+            "classId": 1002,
+            "studentId": 9005,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5102,
+            "classId": 1002,
+            "studentId": 9004,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5101,
+            "classId": 1002,
+            "studentId": 9003,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5100,
+            "classId": 1002,
+            "studentId": 9002,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5099,
+            "classId": 1002,
+            "studentId": 9001,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5098,
+            "classId": 1002,
+            "studentId": 9000,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5097,
+            "classId": 1002,
+            "studentId": 8999,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5096,
+            "classId": 1002,
+            "studentId": 8998,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5095,
+            "classId": 1002,
+            "studentId": 8997,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5094,
+            "classId": 1002,
+            "studentId": 8996,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5093,
+            "classId": 1002,
+            "studentId": 8995,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5092,
+            "classId": 1002,
+            "studentId": 8994,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5091,
+            "classId": 1002,
+            "studentId": 8993,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5090,
+            "classId": 1002,
+            "studentId": 8992,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5089,
+            "classId": 1002,
+            "studentId": 8991,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5088,
+            "classId": 1002,
+            "studentId": 8990,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5087,
+            "classId": 1002,
+            "studentId": 8989,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5086,
+            "classId": 1002,
+            "studentId": 8988,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5085,
+            "classId": 1002,
+            "studentId": 8987,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5084,
+            "classId": 1000,
+            "studentId": 8980,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5083,
+            "classId": 999,
+            "studentId": 8980,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "member",
+            "id": 5082,
+            "classId": 999,
+            "studentId": 8978,
+            "state": "CREATED"
+          },
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok([200,204,404].includes(removed.status))\n"
+        },
+        {
+          "resource": {
+            "type": "class",
+            "name": "SEL17963152094606eb5e9-DupMemGuard-e3dbfb",
+            "teacherId": 8977,
+            "state": "RESERVED"
+          },
+          "error": "GET /classes?limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "class",
+            "name": "SEL17963152094606eb5e9-UC034_AUTO_ZERO_VS_PENDING-df19e9",
+            "teacherId": 8977,
+            "state": "RESERVED"
+          },
+          "error": "GET /classes?limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "class",
+            "name": "SEL17963152094606eb5e9-Capacity-e0e8c2",
+            "teacherId": 8977,
+            "state": "CREATED",
+            "id": 1002
+          },
+          "error": "Expected values to be strictly equal:\n\n530 !== 200\n"
+        },
+        {
+          "resource": {
+            "type": "class",
+            "name": "SEL17963152094606eb5e9-Editable-0a9f61",
+            "teacherId": 8977,
+            "state": "CREATED",
+            "id": 1001
+          },
+          "error": "Expected values to be strictly equal:\n\n530 !== 200\n"
+        },
+        {
+          "resource": {
+            "type": "class",
+            "name": "SEL17963152094606eb5e9-Foreign-1258f9",
+            "teacherId": 8979,
+            "state": "CREATED",
+            "id": 1000
+          },
+          "error": "Expected values to be strictly equal:\n\n530 !== 200\n"
+        },
+        {
+          "resource": {
+            "type": "class",
+            "name": "SEL17963152094606eb5e9-Main-e03a7e",
+            "teacherId": 8977,
+            "state": "CREATED",
+            "id": 999
+          },
+          "error": "Expected values to be strictly equal:\n\n530 !== 200\n"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-profile-96be2803a7@example.invalid",
+            "fullName": "Selenium Profile jgbeciadah",
+            "role": "ADMIN",
+            "state": "RESERVED"
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-profile-96be2803a7%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-profile-04ebfea25e@example.invalid",
+            "fullName": "Selenium Profile aeebfeacfe",
+            "role": "ADMIN",
+            "state": "RESERVED"
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-profile-04ebfea25e%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-profile-df82056ee5@example.invalid",
+            "fullName": "Selenium Profile dficafgeef",
+            "role": "ADMIN",
+            "state": "RESERVED"
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-profile-df82056ee5%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-profile-8531696bfc@example.invalid",
+            "fullName": "Selenium Profile ifdbgjgbfc",
+            "role": "ADMIN",
+            "state": "RESERVED"
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-profile-8531696bfc%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-analytics-8dfbe3a093@example.invalid",
+            "fullName": "Selenium Analytics idfbedaajd",
+            "role": "STUDENT",
+            "state": "RESERVED"
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-analytics-8dfbe3a093%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacitycandidate-d5b05dc00f@example.invalid",
+            "fullName": "Selenium CapacityCandidate dfbafdcaaf",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9137
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacitycandidate-d5b05dc00f%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity149-0d1988f4dd@example.invalid",
+            "fullName": "Selenium Capacity adbjiifedd",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9136
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity149-0d1988f4dd%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity148-979a813a03@example.invalid",
+            "fullName": "Selenium Capacity jhjaibdaad",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9135
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity148-979a813a03%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity147-efe59b9612@example.invalid",
+            "fullName": "Selenium Capacity efefjbjgbc",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9134
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity147-efe59b9612%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity146-5423fb7978@example.invalid",
+            "fullName": "Selenium Capacity fecdfbhjhi",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9133
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity146-5423fb7978%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity145-d6784aff3f@example.invalid",
+            "fullName": "Selenium Capacity dghieaffdf",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9132
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity145-d6784aff3f%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity144-bd22ee5acc@example.invalid",
+            "fullName": "Selenium Capacity bdcceefacc",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9131
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity144-bd22ee5acc%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity143-3563bee261@example.invalid",
+            "fullName": "Selenium Capacity dfgdbeecgb",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9130
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity143-3563bee261%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity142-fe711a27f0@example.invalid",
+            "fullName": "Selenium Capacity fehbbachfa",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9129
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity142-fe711a27f0%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity141-fc8bcc3e25@example.invalid",
+            "fullName": "Selenium Capacity fcibccdecf",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9128
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity141-fc8bcc3e25%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity140-1ddcae4e97@example.invalid",
+            "fullName": "Selenium Capacity bddcaeeejh",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9127
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity140-1ddcae4e97%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity139-f96b0dfb9e@example.invalid",
+            "fullName": "Selenium Capacity fjgbadfbje",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9126
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity139-f96b0dfb9e%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity138-b57f37b174@example.invalid",
+            "fullName": "Selenium Capacity bfhfdhbbhe",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9125
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity138-b57f37b174%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity137-cd5818dae8@example.invalid",
+            "fullName": "Selenium Capacity cdfibidaei",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9124
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity137-cd5818dae8%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity136-1c2ac6eb06@example.invalid",
+            "fullName": "Selenium Capacity bccacgebag",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9123
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity136-1c2ac6eb06%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity135-efc66dc606@example.invalid",
+            "fullName": "Selenium Capacity efcggdcgag",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9122
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity135-efc66dc606%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity134-d0929a55b0@example.invalid",
+            "fullName": "Selenium Capacity dajcjaffba",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9121
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity134-d0929a55b0%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity133-d66c335778@example.invalid",
+            "fullName": "Selenium Capacity dggcddfhhi",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9120
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity133-d66c335778%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity132-ac5ed5498f@example.invalid",
+            "fullName": "Selenium Capacity acfedfejif",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9119
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity132-ac5ed5498f%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity131-44f214d415@example.invalid",
+            "fullName": "Selenium Capacity eefcbedebf",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9118
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity131-44f214d415%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity130-8159a08575@example.invalid",
+            "fullName": "Selenium Capacity ibfjaaifhf",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9117
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity130-8159a08575%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity129-342cab9a1a@example.invalid",
+            "fullName": "Selenium Capacity deccabjaba",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9116
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity129-342cab9a1a%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity128-4cbbd8a3d0@example.invalid",
+            "fullName": "Selenium Capacity ecbbdiadda",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9115
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity128-4cbbd8a3d0%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity127-b0c6ad99fb@example.invalid",
+            "fullName": "Selenium Capacity bacgadjjfb",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9114
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity127-b0c6ad99fb%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity126-2bbc7e0024@example.invalid",
+            "fullName": "Selenium Capacity cbbcheaace",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9113
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity126-2bbc7e0024%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity125-40b34ac207@example.invalid",
+            "fullName": "Selenium Capacity eabdeaccah",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9112
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity125-40b34ac207%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity124-98ca7b9fc4@example.invalid",
+            "fullName": "Selenium Capacity jicahbjfce",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9111
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity124-98ca7b9fc4%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity123-f4ee224b72@example.invalid",
+            "fullName": "Selenium Capacity feeeccebhc",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9110
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity123-f4ee224b72%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity122-f72f863de2@example.invalid",
+            "fullName": "Selenium Capacity fhcfigddec",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9109
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity122-f72f863de2%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity121-623577f9f5@example.invalid",
+            "fullName": "Selenium Capacity gcdfhhfjff",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9108
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity121-623577f9f5%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity120-3dd68caa47@example.invalid",
+            "fullName": "Selenium Capacity dddgicaaeh",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9107
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity120-3dd68caa47%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity119-02b73926aa@example.invalid",
+            "fullName": "Selenium Capacity acbhdjcgaa",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9106
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity119-02b73926aa%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity118-ee3a6163a4@example.invalid",
+            "fullName": "Selenium Capacity eedagbgdae",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9105
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity118-ee3a6163a4%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity117-72c207dd84@example.invalid",
+            "fullName": "Selenium Capacity hcccahddie",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9104
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity117-72c207dd84%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity116-7942d750ec@example.invalid",
+            "fullName": "Selenium Capacity hjecdhfaec",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9103
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity116-7942d750ec%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity115-6b9eef3af8@example.invalid",
+            "fullName": "Selenium Capacity gbjeefdafi",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9102
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity115-6b9eef3af8%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity114-644357f600@example.invalid",
+            "fullName": "Selenium Capacity geedfhfgaa",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9101
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity114-644357f600%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity113-fe21f90df5@example.invalid",
+            "fullName": "Selenium Capacity fecbfjadff",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9100
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity113-fe21f90df5%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity112-3a69361b9e@example.invalid",
+            "fullName": "Selenium Capacity dagjdgbbje",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9099
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity112-3a69361b9e%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity111-f3cf593109@example.invalid",
+            "fullName": "Selenium Capacity fdcffjdbaj",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9098
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity111-f3cf593109%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity110-077cda7693@example.invalid",
+            "fullName": "Selenium Capacity ahhcdahgjd",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9097
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity110-077cda7693%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity109-a5a5728dd7@example.invalid",
+            "fullName": "Selenium Capacity afafhciddh",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9096
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity109-a5a5728dd7%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity108-ca1bc06def@example.invalid",
+            "fullName": "Selenium Capacity cabbcagdef",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9095
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity108-ca1bc06def%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity107-e13250942c@example.invalid",
+            "fullName": "Selenium Capacity ebdcfajecc",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9094
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity107-e13250942c%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity106-e0af7bed4a@example.invalid",
+            "fullName": "Selenium Capacity eaafhbedea",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9093
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity106-e0af7bed4a%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity105-ff761e339c@example.invalid",
+            "fullName": "Selenium Capacity ffhgbeddjc",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9092
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity105-ff761e339c%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity104-1bcbafbbe7@example.invalid",
+            "fullName": "Selenium Capacity bbcbafbbeh",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9091
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity104-1bcbafbbe7%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity103-e8f0cbbc4d@example.invalid",
+            "fullName": "Selenium Capacity eifacbbced",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9090
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity103-e8f0cbbc4d%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity102-feb23afe35@example.invalid",
+            "fullName": "Selenium Capacity febcdafedf",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9089
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity102-feb23afe35%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity101-a5228bf763@example.invalid",
+            "fullName": "Selenium Capacity afccibfhgd",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9088
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity101-a5228bf763%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity100-22030ef832@example.invalid",
+            "fullName": "Selenium Capacity ccadaefidc",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9087
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity100-22030ef832%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity99-fd1654b4a0@example.invalid",
+            "fullName": "Selenium Capacity fdbgfebeaa",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9086
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity99-fd1654b4a0%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity98-4198d46029@example.invalid",
+            "fullName": "Selenium Capacity ebjidegacj",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9085
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity98-4198d46029%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity97-38879a50b9@example.invalid",
+            "fullName": "Selenium Capacity diihjafabj",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9084
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity97-38879a50b9%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity96-694d7912d3@example.invalid",
+            "fullName": "Selenium Capacity gjedhjbcdd",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9083
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity96-694d7912d3%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity95-d24f5cc31c@example.invalid",
+            "fullName": "Selenium Capacity dceffccdbc",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9082
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity95-d24f5cc31c%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity94-2051cbab41@example.invalid",
+            "fullName": "Selenium Capacity cafbcbabeb",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9081
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity94-2051cbab41%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity93-fe37102079@example.invalid",
+            "fullName": "Selenium Capacity fedhbacahj",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9080
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity93-fe37102079%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity92-d3fe7fbd33@example.invalid",
+            "fullName": "Selenium Capacity ddfehfbddd",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9079
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity92-d3fe7fbd33%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity91-05bd61195b@example.invalid",
+            "fullName": "Selenium Capacity afbdgbbjfb",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9078
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity91-05bd61195b%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity90-01418a0a52@example.invalid",
+            "fullName": "Selenium Capacity abebiaaafc",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9077
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity90-01418a0a52%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity89-31f67057f4@example.invalid",
+            "fullName": "Selenium Capacity dbfghafhfe",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9076
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity89-31f67057f4%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity88-0184eb3e8f@example.invalid",
+            "fullName": "Selenium Capacity abieebdeif",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9075
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity88-0184eb3e8f%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity87-fe2731ba0b@example.invalid",
+            "fullName": "Selenium Capacity fechdbbaab",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9074
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity87-fe2731ba0b%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity86-5487a648b7@example.invalid",
+            "fullName": "Selenium Capacity feihageibh",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9073
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity86-5487a648b7%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity85-dd2b9a4ab8@example.invalid",
+            "fullName": "Selenium Capacity ddcbjaeabi",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9072
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity85-dd2b9a4ab8%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity84-8313292d09@example.invalid",
+            "fullName": "Selenium Capacity idbdcjcdaj",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9071
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity84-8313292d09%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity83-5d39d35d47@example.invalid",
+            "fullName": "Selenium Capacity fddjddfdeh",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9070
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity83-5d39d35d47%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity82-fcc7407fdc@example.invalid",
+            "fullName": "Selenium Capacity fccheahfdc",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9069
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity82-fcc7407fdc%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity81-fc9289f23d@example.invalid",
+            "fullName": "Selenium Capacity fcjcijfcdd",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9068
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity81-fc9289f23d%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity80-1e95bea221@example.invalid",
+            "fullName": "Selenium Capacity bejfbeaccb",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9067
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity80-1e95bea221%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity79-eec6cca726@example.invalid",
+            "fullName": "Selenium Capacity eecgccahcg",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9066
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity79-eec6cca726%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity78-d905e0065a@example.invalid",
+            "fullName": "Selenium Capacity djafeaagfa",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9065
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity78-d905e0065a%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity77-361c68757e@example.invalid",
+            "fullName": "Selenium Capacity dgbcgihfhe",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9064
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity77-361c68757e%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity76-d8a9f8e9a6@example.invalid",
+            "fullName": "Selenium Capacity diajfiejag",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9063
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity76-d8a9f8e9a6%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity75-8acb86d6aa@example.invalid",
+            "fullName": "Selenium Capacity iacbigdgaa",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9062
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity75-8acb86d6aa%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity74-5f2c4cbe68@example.invalid",
+            "fullName": "Selenium Capacity ffccecbegi",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9061
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity74-5f2c4cbe68%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity73-b4c36c69b9@example.invalid",
+            "fullName": "Selenium Capacity becdgcgjbj",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9060
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity73-b4c36c69b9%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity72-a7b0d35ef7@example.invalid",
+            "fullName": "Selenium Capacity ahbaddfefh",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9059
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity72-a7b0d35ef7%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity71-d9dafa9014@example.invalid",
+            "fullName": "Selenium Capacity djdafajabe",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9058
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity71-d9dafa9014%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity70-033a8f4e54@example.invalid",
+            "fullName": "Selenium Capacity addaifeefe",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9057
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity70-033a8f4e54%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity69-c9875370ab@example.invalid",
+            "fullName": "Selenium Capacity cjihfdhaab",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9056
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity69-c9875370ab%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity68-ed2dff1cee@example.invalid",
+            "fullName": "Selenium Capacity edcdffbcee",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9055
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity68-ed2dff1cee%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity67-99558e95d8@example.invalid",
+            "fullName": "Selenium Capacity jjffiejfdi",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9054
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity67-99558e95d8%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity66-ac5a57b946@example.invalid",
+            "fullName": "Selenium Capacity acfafhbjeg",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9053
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity66-ac5a57b946%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity65-57c3b2785e@example.invalid",
+            "fullName": "Selenium Capacity fhcdbchife",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9052
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity65-57c3b2785e%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity64-0f1aa4dd3e@example.invalid",
+            "fullName": "Selenium Capacity afbaaeddde",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9051
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity64-0f1aa4dd3e%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity63-85331bb29d@example.invalid",
+            "fullName": "Selenium Capacity ifddbbbcjd",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9050
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity63-85331bb29d%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity62-ebb7e2225a@example.invalid",
+            "fullName": "Selenium Capacity ebbhecccfa",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9049
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity62-ebb7e2225a%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity61-ffec5bf93d@example.invalid",
+            "fullName": "Selenium Capacity ffecfbfjdd",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9048
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity61-ffec5bf93d%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity60-a99a276bed@example.invalid",
+            "fullName": "Selenium Capacity ajjachgbed",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9047
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity60-a99a276bed%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity59-6524780476@example.invalid",
+            "fullName": "Selenium Capacity gfcehiaehg",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9046
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity59-6524780476%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity58-beb24d5770@example.invalid",
+            "fullName": "Selenium Capacity bebcedfhha",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9045
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity58-beb24d5770%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity57-f6f21252ca@example.invalid",
+            "fullName": "Selenium Capacity fgfcbcfcca",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9044
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity57-f6f21252ca%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity56-561f9aedfb@example.invalid",
+            "fullName": "Selenium Capacity fgbfjaedfb",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9043
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity56-561f9aedfb%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity55-c82ff0da2d@example.invalid",
+            "fullName": "Selenium Capacity cicffadacd",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9042
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity55-c82ff0da2d%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity54-4482f83d2c@example.invalid",
+            "fullName": "Selenium Capacity eeicfiddcc",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9041
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity54-4482f83d2c%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity53-e465346554@example.invalid",
+            "fullName": "Selenium Capacity eegfdegffe",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9040
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity53-e465346554%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity52-c699e1d8d6@example.invalid",
+            "fullName": "Selenium Capacity cgjjebdidg",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9039
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity52-c699e1d8d6%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity51-a54c3e6486@example.invalid",
+            "fullName": "Selenium Capacity afecdegeig",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9038
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity51-a54c3e6486%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity50-ab3c82ffcd@example.invalid",
+            "fullName": "Selenium Capacity abdcicffcd",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9037
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity50-ab3c82ffcd%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity49-4750939c15@example.invalid",
+            "fullName": "Selenium Capacity ehfajdjcbf",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9036
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity49-4750939c15%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity48-0675bbffd7@example.invalid",
+            "fullName": "Selenium Capacity aghfbbffdh",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9035
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity48-0675bbffd7%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity47-5dbb7f220a@example.invalid",
+            "fullName": "Selenium Capacity fdbbhfccaa",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9034
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity47-5dbb7f220a%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity46-2126ffc9aa@example.invalid",
+            "fullName": "Selenium Capacity cbcgffcjaa",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9033
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity46-2126ffc9aa%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity45-9964a521c3@example.invalid",
+            "fullName": "Selenium Capacity jjgeafcbcd",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9032
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity45-9964a521c3%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity44-271b818ad0@example.invalid",
+            "fullName": "Selenium Capacity chbbibiada",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9031
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity44-271b818ad0%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity43-e147441ec5@example.invalid",
+            "fullName": "Selenium Capacity ebeheebecf",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9030
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity43-e147441ec5%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity42-9ede4d6019@example.invalid",
+            "fullName": "Selenium Capacity jedeedgabj",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9029
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity42-9ede4d6019%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity41-2df5072c2a@example.invalid",
+            "fullName": "Selenium Capacity cdffahccca",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9028
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity41-2df5072c2a%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity40-90d9dd0985@example.invalid",
+            "fullName": "Selenium Capacity jadjddajif",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9027
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity40-90d9dd0985%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity39-39266a4cf5@example.invalid",
+            "fullName": "Selenium Capacity djcggaecff",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9026
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity39-39266a4cf5%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity38-c3c7b280da@example.invalid",
+            "fullName": "Selenium Capacity cdchbciada",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9025
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity38-c3c7b280da%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity37-aa979d5687@example.invalid",
+            "fullName": "Selenium Capacity aajhjdfgih",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9024
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity37-aa979d5687%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity36-2934748150@example.invalid",
+            "fullName": "Selenium Capacity cjdeheibfa",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9023
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity36-2934748150%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity35-8acb44f4b8@example.invalid",
+            "fullName": "Selenium Capacity iacbeefebi",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9022
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity35-8acb44f4b8%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity34-797f9d272b@example.invalid",
+            "fullName": "Selenium Capacity hjhfjdchcb",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9021
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity34-797f9d272b%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity33-34e7e62096@example.invalid",
+            "fullName": "Selenium Capacity deehegcajg",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9020
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity33-34e7e62096%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity32-d25c0ce0cf@example.invalid",
+            "fullName": "Selenium Capacity dcfcaceacf",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9019
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity32-d25c0ce0cf%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity31-3e3ab3053c@example.invalid",
+            "fullName": "Selenium Capacity dedabdafdc",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9018
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity31-3e3ab3053c%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity30-66a3afcc02@example.invalid",
+            "fullName": "Selenium Capacity ggadafccac",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9017
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity30-66a3afcc02%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity29-c8840bad6e@example.invalid",
+            "fullName": "Selenium Capacity ciieabadge",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9016
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity29-c8840bad6e%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity28-67261b91cd@example.invalid",
+            "fullName": "Selenium Capacity ghcgbbjbcd",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9015
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity28-67261b91cd%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity27-72087b5b27@example.invalid",
+            "fullName": "Selenium Capacity hcaihbfbch",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9014
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity27-72087b5b27%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity26-9f8a8dddd0@example.invalid",
+            "fullName": "Selenium Capacity jfiaidddda",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9013
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity26-9f8a8dddd0%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity25-d9029b2cb6@example.invalid",
+            "fullName": "Selenium Capacity djacjbccbg",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9012
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity25-d9029b2cb6%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity24-bb8bb413e9@example.invalid",
+            "fullName": "Selenium Capacity bbibbebdej",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9011
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity24-bb8bb413e9%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity23-432af35b3e@example.invalid",
+            "fullName": "Selenium Capacity edcafdfbde",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9010
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity23-432af35b3e%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity22-668d502a4d@example.invalid",
+            "fullName": "Selenium Capacity ggidfacaed",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9009
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity22-668d502a4d%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity21-37ed229c40@example.invalid",
+            "fullName": "Selenium Capacity dhedccjcea",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9008
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity21-37ed229c40%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity20-cfae6f0600@example.invalid",
+            "fullName": "Selenium Capacity cfaegfagaa",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9007
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity20-cfae6f0600%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity19-f5eaf07681@example.invalid",
+            "fullName": "Selenium Capacity ffeafahgib",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9006
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity19-f5eaf07681%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity18-d45e627d5a@example.invalid",
+            "fullName": "Selenium Capacity defegchdfa",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9005
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity18-d45e627d5a%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity17-832a69e1fa@example.invalid",
+            "fullName": "Selenium Capacity idcagjebfa",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9004
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity17-832a69e1fa%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity16-5c072ecf8e@example.invalid",
+            "fullName": "Selenium Capacity fcahcecfie",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9003
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity16-5c072ecf8e%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity15-ce510a44a8@example.invalid",
+            "fullName": "Selenium Capacity cefbaaeeai",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9002
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity15-ce510a44a8%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity14-7a56abc439@example.invalid",
+            "fullName": "Selenium Capacity hafgabcedj",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9001
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity14-7a56abc439%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity13-3a69530c58@example.invalid",
+            "fullName": "Selenium Capacity dagjfdacfi",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 9000
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity13-3a69530c58%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity12-f8b82c9151@example.invalid",
+            "fullName": "Selenium Capacity fibiccjbfb",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 8999
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity12-f8b82c9151%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity11-6bbf8dcb8d@example.invalid",
+            "fullName": "Selenium Capacity gbbfidcbid",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 8998
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity11-6bbf8dcb8d%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity10-961b4a4cd2@example.invalid",
+            "fullName": "Selenium Capacity jgbbeaecdc",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 8997
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity10-961b4a4cd2%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity9-af72ef68e2@example.invalid",
+            "fullName": "Selenium Capacity afhcefgiec",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 8996
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity9-af72ef68e2%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity8-9d74341d29@example.invalid",
+            "fullName": "Selenium Capacity jdhedebdcj",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 8995
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity8-9d74341d29%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity7-20bfb9418d@example.invalid",
+            "fullName": "Selenium Capacity cabfbjebid",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 8994
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity7-20bfb9418d%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity6-f583cb515e@example.invalid",
+            "fullName": "Selenium Capacity ffidcbfbfe",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 8993
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity6-f583cb515e%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity5-058db6cf35@example.invalid",
+            "fullName": "Selenium Capacity afidbgcfdf",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 8992
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity5-058db6cf35%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity4-309e048a8d@example.invalid",
+            "fullName": "Selenium Capacity dajeaeiaid",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 8991
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity4-309e048a8d%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity3-7a7ab5e117@example.invalid",
+            "fullName": "Selenium Capacity hahabfebbh",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 8990
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity3-7a7ab5e117%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity2-d75becd442@example.invalid",
+            "fullName": "Selenium Capacity dhfbecdeec",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 8989
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity2-d75becd442%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity1-c8aaadd238@example.invalid",
+            "fullName": "Selenium Capacity ciaaaddcdi",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 8988
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity1-c8aaadd238%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-capacity0-12f0106819@example.invalid",
+            "fullName": "Selenium Capacity bcfabagibj",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 8987
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-capacity0-12f0106819%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-editable-26d6cf0911@example.invalid",
+            "fullName": "Selenium Editable cgdgcfajbb",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 8986
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-editable-26d6cf0911%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-ui-9ea814bbb4@example.invalid",
+            "fullName": "Selenium Created Through UI",
+            "role": "TEACHER",
+            "state": "RESERVED"
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-ui-9ea814bbb4%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-profile-b25a4da3a5@example.invalid",
+            "fullName": "Selenium Profile bcfaedadaf",
+            "role": "ADMIN",
+            "state": "CREATED",
+            "id": 8985
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-profile-b25a4da3a5%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-uiadmin-4975fc82aa@example.invalid",
+            "fullName": "Selenium UiAdmin ejhffcicaa",
+            "role": "ADMIN",
+            "state": "CREATED",
+            "id": 8984
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-uiadmin-4975fc82aa%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-empty-17c141a300@example.invalid",
+            "fullName": "Selenium empty bhcbebadaa",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 8983
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-empty-17c141a300%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-profile-7dabb2436d@example.invalid",
+            "fullName": "Selenium profile hdabbcedgd",
+            "role": "ADMIN",
+            "state": "CREATED",
+            "id": 8982
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-profile-7dabb2436d%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-locked-c33cf92aba@example.invalid",
+            "fullName": "Selenium locked cddcfjcaba",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 8981
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-locked-c33cf92aba%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-other-a15d51c7ea@example.invalid",
+            "fullName": "Selenium other abfdfbchea",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 8980
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-other-a15d51c7ea%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-outsider-b3a83fc4f0@example.invalid",
+            "fullName": "Selenium outsider bdaidfcefa",
+            "role": "TEACHER",
+            "state": "CREATED",
+            "id": 8979
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-outsider-b3a83fc4f0%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-student-c5e4219501@example.invalid",
+            "fullName": "Selenium student cfeecbjfab",
+            "role": "STUDENT",
+            "state": "CREATED",
+            "id": 8978
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-student-c5e4219501%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        },
+        {
+          "resource": {
+            "type": "user",
+            "email": "sel17963152094606eb5e9-teacher-e99d628d6f@example.invalid",
+            "fullName": "Selenium teacher ejjdgcidgf",
+            "role": "TEACHER",
+            "state": "CREATED",
+            "id": 8977
+          },
+          "error": "GET /admin/users?q=sel17963152094606eb5e9-teacher-e99d628d6f%40example.invalid&limit=100: HTTP 530 Cloudflare Tunnel error | api-staging.hotung9108.me | Cloudflare"
+        }
+      ]
+    }
+  ],
+  "memory": {
+    "availablePhysicalMiB": 3196,
+    "availableCommitMiB": 5218
+  },
+  "galleryRefresh": {
+    "at": "2026-12-03T16:37:19.950005+00:00",
+    "returncode": 0,
+    "output": "{\"runs\": 39, \"caseExecutions\": 1440, \"images\": 10546, \"ucWithImages\": 35}\n"
+  },
+  "endedAt": "2026-12-03T16:38:45.080414+00:00"
+}

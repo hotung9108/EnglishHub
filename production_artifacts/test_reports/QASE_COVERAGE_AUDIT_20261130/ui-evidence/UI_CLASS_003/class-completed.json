@@ -1,0 +1,283 @@
+{
+  "controls": [
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Mở lại lớp",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Đổi GV",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Danh sách học viên\n2",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Bài tập & Điểm số\n0",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Cài đặt lớp học",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Chọn học viên có sẵn",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Thêm mới",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Hồ sơ",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Chuyển lớp",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Hồ sơ",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Chuyển lớp",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "SELECT",
+      "text": "5\n10\n20",
+      "type": "select-one",
+      "value": "10"
+    },
+    {
+      "disabled": true,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": true,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "1",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": true,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": true,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "button",
+      "value": ""
+    }
+  ],
+  "requestBodies": [
+    {
+      "at": "2026-11-30T13:46:23.421Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/users/me"
+    },
+    {
+      "at": "2026-11-30T13:46:23.899Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/793"
+    },
+    {
+      "at": "2026-11-30T13:46:23.899Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/793/members"
+    },
+    {
+      "at": "2026-11-30T13:46:23.899Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/793/assignments?page=1&limit=50"
+    }
+  ],
+  "requests": [
+    {
+      "at": "2026-11-30T13:46:23.592Z",
+      "durationMs": 171,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1796046340755031cf2-uiadmin-f8de0ace84@example.invalid",
+        "fullName": "Selenium UiAdmin fideaaceie",
+        "id": 7098,
+        "role": "ADMIN",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:46:24.243Z",
+      "durationMs": 344,
+      "method": "GET",
+      "path": "/api/v1/classes/793/assignments",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:46:24.319Z",
+      "durationMs": 420,
+      "method": "GET",
+      "path": "/api/v1/classes/793/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student fdfjfiahef",
+            "memberId": 3477,
+            "studentCode": null,
+            "studentId": 7092
+          },
+          {
+            "fullName": "Selenium other cjbcfdhcfh",
+            "memberId": 3478,
+            "studentCode": null,
+            "studentId": 7094
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:46:24.320Z",
+      "durationMs": 421,
+      "method": "GET",
+      "path": "/api/v1/classes/793",
+      "query": "",
+      "response": {
+        "code": "ENG-793",
+        "description": null,
+        "endDate": "2027-11-30",
+        "id": 793,
+        "level": "B1",
+        "memberCount": 2,
+        "name": "SEL1796046340755031cf2-Main-b577c9",
+        "startDate": "2026-11-23",
+        "status": "COMPLETED",
+        "teacher": {
+          "fullName": "Selenium teacher djeaghefbf",
+          "id": 7091
+        }
+      },
+      "status": 200
+    }
+  ],
+  "text": "Admin\nQuản lý lớp học\nSEL1796046340755031cf2-Main-b577c9\nENG-793\nCOMPLETED\nSEL1796046340755031cf2-Main-b577c9\nMở lại lớp\nGIÁO VIÊN PHỤ TRÁCH\nSelenium teacher djeaghefbf\nLịch học tiêu chuẩn\nĐổi GV\nSĨ SỐ HIỆN TẠI\n2/25\n8% lấp đầy\n(23 chỗ trống)\nBÀI TẬP ĐÃ GIAO\n0\n0 đang mở\nDanh sách học viên\n2\nBài tập & Điểm số\n0\nCài đặt lớp học\nDanh Sách Học Viên Đang Theo Học\nChọn học viên có sẵn\nThêm mới\nMÃ HV\tHỌ VÀ TÊN\tTHAO TÁC\nHV-7092\t\nSF\nSelenium student fdfjfiahef\n\t\nHồ sơ\nChuyển lớp\n\nHV-7094\t\nOC\nSelenium other cjbcfdhcfh\n\t\nHồ sơ\nChuyển lớp\nHiển thị 1 - 2 trên tổng số 2 học viên\nSố dòng:\n5\n10\n20\n1",
+  "url": "https://staging.hotung9108.me/admin/classes/793"
+}

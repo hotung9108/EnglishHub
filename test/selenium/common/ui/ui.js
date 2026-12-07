@@ -10,6 +10,19 @@ export class UI {
   }
   async text(css = 'main') { return (await this.visible(css)).getText(); }
   async has(pattern, css = 'main') { return this.driver.wait(async () => pattern.test(await this.text(css)), this.timeout, `Expected visible text ${pattern}`); }
+  async feedback(pattern) {
+    await this.driver.wait(async()=>{
+      for(const el of await this.driver.findElements(By.css('[role=status],[role=alert],.eh-toast-item')))
+        if(await el.isDisplayed()&&pattern.test(await el.getText()))return true;
+      return false;
+    },this.timeout,`Expected visible feedback ${pattern}`);
+  }
+  async click(el) {
+    await this.driver.wait(until.elementIsEnabled(el),this.timeout);
+    await this.driver.executeScript('arguments[0].scrollIntoView({block:"center",inline:"nearest"})',el);
+    await this.driver.wait(()=>this.driver.executeScript(`const e=arguments[0],r=e.getBoundingClientRect();const x=Math.max(0,Math.min(innerWidth,r.right)+Math.max(0,r.left))/2;const y=Math.max(0,Math.min(innerHeight,r.bottom)+Math.max(0,r.top))/2;const top=document.elementFromPoint(x,y);return r.width>0&&r.height>0&&!!top&&(top===e||e.contains(top));`,el),this.timeout,'Control must receive the native click; overlay may still cover it');
+    await el.click();
+  }
   async button(pattern, scope = 'main', click = true) {
     let match;
     await this.driver.wait(async () => {
@@ -24,7 +37,7 @@ export class UI {
       assert.ok(matches.length <= 1, `Ambiguous action ${pattern}: ${matches.length}`); match = matches[0]; return !!match;
       } catch(e){if(e.name==='StaleElementReferenceError')return false;throw e;}
     }, this.timeout, `Missing action ${pattern}`);
-    if (click) {await this.driver.wait(until.elementIsEnabled(match),this.timeout);await this.driver.executeScript('arguments[0].scrollIntoView({block:"center",inline:"center"})',match);await match.click();}return match;
+    if (click) await this.click(match);return match;
   }
   async fill(css, value) {
     const el=await this.visible(css);await this.driver.wait(until.elementIsEnabled(el),this.timeout);
@@ -42,16 +55,19 @@ export class UI {
   }
   async date(el, value) { await this.driver.executeScript(`Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(arguments[0],arguments[1]);arguments[0].dispatchEvent(new Event('input',{bubbles:true}));arguments[0].dispatchEvent(new Event('change',{bubbles:true}));`, el, value); assert.equal(await el.getAttribute('value'), value); }
   async select(css, value) { await this.driver.wait(async()=>{const el=await this.visible(css);return this.driver.executeScript('return Array.from(arguments[0].options).some(o=>o.value===arguments[1])',el,String(value));},this.timeout,`Dropdown must load option ${value}`);const el=await this.visible(css);await new Select(el).selectByValue(String(value)); }
+  async sidebar() {
+    const visible=()=>this.driver.executeScript('const e=document.querySelector("aside.sidebar");if(!e)return false;const r=e.getBoundingClientRect();return r.width>0&&r.right>0&&r.left<innerWidth&&getComputedStyle(e).visibility!=="hidden"');
+    if(!await visible())await this.click(await this.visible('.mobile-header-menu-btn'));
+    await this.driver.wait(visible,this.timeout,'Sidebar must open through the visible menu control');
+  }
   async nav(route) {
-    // On mobile the drawer starts closed; use the real menu control before
-    // looking for its links instead of treating the hidden drawer as a defect.
-    const needsMenu=await this.driver.executeScript('return innerWidth<=768&&!document.querySelector("aside.sidebar.open")');
-    if(needsMenu)await(await this.visible('.mobile-header-menu-btn')).click();
-    await this.driver.wait(async()=>{try{await(await this.visible(`aside a[href="${route}"]`)).click();return true;}catch(e){if(e.name==='StaleElementReferenceError')return false;throw e;}},this.timeout);await this.path(route);await this.ready();
+    // Inspect actual drawer geometry rather than assume a product breakpoint.
+    await this.sidebar();
+    await this.driver.wait(async()=>{try{await this.click(await this.visible(`aside a[href="${route}"]`));return true;}catch(e){if(e.name==='StaleElementReferenceError')return false;throw e;}},this.timeout);await this.path(route);await this.ready();
   }
   async ready() {
     let previous='',stable=0;
-    await this.driver.wait(async()=>{const snapshot=await this.driver.executeScript('const m=document.querySelector("main");return m?{text:m.innerText,busy:!!m.querySelector("[aria-busy=true],.eh-skeleton")}:null');if(!snapshot)return false;stable=snapshot.text===previous&&!snapshot.busy&&!/Đang tải|Đang nạp|Loading\\.\\.\\./i.test(snapshot.text)?stable+1:0;previous=snapshot.text;return stable>=2;},this.timeout,'UI must finish loading',150);
+    await this.driver.wait(async()=>{const snapshot=await this.driver.executeScript('const m=document.querySelector("main");return m?{text:m.innerText,busy:!!m.querySelector("[aria-busy=true],.eh-skeleton")}:null');if(!snapshot)return false;stable=snapshot.text.trim().length>0&&snapshot.text===previous&&!snapshot.busy&&!/Đang tải|Đang nạp|Loading\\.\\.\\./i.test(snapshot.text)?stable+1:0;previous=snapshot.text;return stable>=2;},this.timeout,'UI must finish loading with visible page content',150);
   }
   async path(route) { await this.driver.wait(async () => new URL(await this.driver.getCurrentUrl()).pathname === route, this.timeout, `Expected route ${route}`); }
   async open(route) { await this.driver.get(new URL(route, this.ctx.baseUrl).href); await this.path(route); await this.visible('main');await this.ready(); }
@@ -70,7 +86,7 @@ export class UI {
     await this.driver.wait(async () => {
       try {
       const text = [];
-      for (const el of await this.driver.findElements(By.css('[role=alert],main div:has(>svg.lucide-circle-alert):has(>span),main div:has(>svg.lucide-alert-circle):has(>span),.tsd-toast,.fixed.bottom-24.right-8,.tsd-error-card,.tsd-audio-error,.analytics-error-banner,.settings-field-error,.settings-alert-error,.adm-alert-error,.text-error,.adm-alert-banner,.edit-toast,.input-error-text,.field-error,.text-red-500,.text-red-600'))) if (await el.isDisplayed()) text.push(await el.getText());
+      for (const el of await this.driver.findElements(By.css('[role=alert],.eh-toast-item,main div:has(>svg.lucide-circle-alert):has(>span),main div:has(>svg.lucide-alert-circle):has(>span),.tsd-toast,.fixed.bottom-24.right-8,.tsd-error-card,.tsd-audio-error,.analytics-error-banner,.settings-field-error,.settings-alert-error,.adm-alert-error,.text-error,.adm-alert-banner,.edit-toast,.input-error-text,.field-error,.text-red-500,.text-red-600'))) if (await el.isDisplayed()) text.push(await el.getText());
       return pattern.test(text.join('\n'));
       } catch (error) {
         if (error.name === 'StaleElementReferenceError') return false;

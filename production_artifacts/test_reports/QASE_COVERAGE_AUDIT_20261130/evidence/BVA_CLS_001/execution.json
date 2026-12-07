@@ -1,0 +1,72 @@
+{
+  "id": "BVA_CLS_001",
+  "addedInCampaign": "DEEP_TESTING_6_TECHNIQUES_2026-11-30",
+  "group": "Quản lý lớp học",
+  "requirement": "UC008",
+  "title": "Phân tích giá trị biên BVA: Sĩ số biên dưới 1 và biên trên 150 hợp lệ",
+  "precondition": "Admin mở form /admin/classes/add",
+  "steps": "1. Nhập sĩ số 1 (biên dưới hợp lệ) -> xác nhận nút tạo lớp bật sáng.\n2. Nhập sĩ số 150 (biên trên hợp lệ) -> xác nhận nút tạo lớp bật sáng.",
+  "testData": "Sĩ số: 1, 150",
+  "expected": "Hệ thống chấp nhận cả 2 giá trị biên hợp lệ 1 và 150 mà không báo lỗi.",
+  "priority": "Cao",
+  "qaseSyncStatus": "SYNCHRONIZED",
+  "qaseCaseId": 8007,
+  "requirementDecisionIds": [
+    "SRS-UC008"
+  ],
+  "assertionReview": "Strict assertions revised by QASE_COVERAGE_AUDIT_20261130; execution status is separate",
+  "startedAt": "2026-11-30T13:03:28.260Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-30T13:03:28.261Z",
+      "status": "PASSED",
+      "durationMs": 408
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-30T13:03:28.671Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-30T13:03:28.672Z",
+      "status": "PASSED",
+      "durationMs": 1959
+    },
+    {
+      "phase": "Execution",
+      "description": "Phân tích giá trị biên BVA: Sĩ số biên dưới 1 và biên trên 150 hợp lệ",
+      "at": "2026-11-30T13:03:30.693Z",
+      "status": "PASSED",
+      "durationMs": 4236
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-30T13:03:35.119Z",
+      "status": "PASSED",
+      "durationMs": 58
+    }
+  ],
+  "screenshots": [
+    "BVA_CLS_001/001-step.png",
+    "BVA_CLS_001/002-step.png",
+    "BVA_CLS_001/003-final.png"
+  ],
+  "evidence": [
+    "BVA_CLS_001/bva-cls-001-boundaries-accepted.json",
+    "BVA_CLS_001/browser-network-and-loading.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "PASSED",
+  "durationMs": 6918,
+  "finishedAt": "2026-11-30T13:03:35.178Z"
+}

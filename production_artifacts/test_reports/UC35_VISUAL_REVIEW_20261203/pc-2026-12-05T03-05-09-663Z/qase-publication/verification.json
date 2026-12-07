@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-05T06:36:48.276Z",
+  "run": 61,
+  "cases": 6,
+  "uniqueCases": 6,
+  "attachments": 6,
+  "results": [
+    {
+      "filename": "UC35-pc-UC011-UI_DRAFT_001.zip",
+      "bytes": 1084118,
+      "sha256": "b00ab4b205542cae708ce3bee6daeb699a231d16b183a18a9e35aa0a43ab4e12",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-UC004-UI_ACC_001.zip",
+      "bytes": 1500280,
+      "sha256": "70e119258bb79fee0bdaf632d89f09b1e5df7352b280ebb5e22febfad4a37b62",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-UC009-UI_MEMBER_001.zip",
+      "bytes": 1100482,
+      "sha256": "60a687c3f493185ce9a9e562ba032f460e4fd65979060cfacccf13dbd01abd1a",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-UC008-UI_CLASS_002.zip",
+      "bytes": 1366222,
+      "sha256": "1cc00f7066ece2cccdc4f378674c201f197565bbe9abf940438a6f6de881a072",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-UC004-UI_NAV_001.zip",
+      "bytes": 1562702,
+      "sha256": "8a3a3ccdfa9c6e02cf9e74eee9ce4dc34a294ffc89954d214e1474082e46ab56",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-UC004-UI_ACC_002.zip",
+      "bytes": 2419247,
+      "sha256": "b074ef24b521b6bae8aa5d7605c7575065480e684ced97c7b842b7f83a233948",
+      "verified": true
+    }
+  ],
+  "runStats": {
+    "total": 6,
+    "statuses": {
+      "passed": 3,
+      "failed": 3
+    },
+    "untested": 0,
+    "passed": 3,
+    "failed": 3,
+    "blocked": 0,
+    "skipped": 0,
+    "retest": 0,
+    "in_progress": 0,
+    "invalid": 0
+  }
+}

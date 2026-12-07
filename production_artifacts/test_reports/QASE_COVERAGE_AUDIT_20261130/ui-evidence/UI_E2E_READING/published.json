@@ -1,0 +1,995 @@
+{
+  "controls": [
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Quản lý bài tập",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "Nhập tiêu đề bài tập...",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "text",
+      "value": "SEL1796046423507e079ee-UI-1796046449414"
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "SELECT",
+      "text": "SEL1796046423507e079ee-Main-6d6caf",
+      "type": "select-one",
+      "value": "795"
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Thêm module",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "Tên gợi nhớ (VD: Passage 1, Task 1...)",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "text",
+      "value": "SRS READING content for daily practice"
+    },
+    {
+      "disabled": false,
+      "placeholder": "10",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "text",
+      "value": "10"
+    },
+    {
+      "disabled": false,
+      "placeholder": "Ví dụ: THE EVOLUTION OF RENEWABLE ENERGY",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "text",
+      "value": "SRS READING content for daily practice"
+    },
+    {
+      "disabled": false,
+      "placeholder": "Dán hoặc gõ nội dung bài đọc tại đây. Bạn có thể tự do ngắt dòng giữa các đoạn văn...",
+      "readOnly": false,
+      "tag": "TEXTAREA",
+      "text": "",
+      "type": "textarea",
+      "value": "Daily practice improves vocabulary. An apple is a fruit."
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Trắc nghiệm",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Điền từ / Ngắn",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": true,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": true,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "Nhập nội dung câu hỏi...",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "text",
+      "value": "Which fruit is mentioned?"
+    },
+    {
+      "disabled": false,
+      "placeholder": "Ví dụ: renewable energy",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "text",
+      "value": "apple"
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Trắc nghiệm",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Điền từ",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "datetime-local",
+      "value": "2026-11-30T20:47"
+    },
+    {
+      "disabled": false,
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "datetime-local",
+      "value": "2026-12-07T20:47"
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "Không giới hạn",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "number",
+      "value": "2"
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Xem trước đề thi",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": true,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Đang lưu thay đổi...",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": true,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Đóng nộp bài",
+      "type": "button",
+      "value": ""
+    }
+  ],
+  "requestBodies": [
+    {
+      "at": "2026-11-30T13:47:44.440Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/users/me"
+    },
+    {
+      "at": "2026-11-30T13:47:44.617Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes?page=1&limit=50"
+    },
+    {
+      "at": "2026-11-30T13:47:44.772Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/795/members"
+    },
+    {
+      "at": "2026-11-30T13:47:44.773Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/795/assignments?page=1&limit=50"
+    },
+    {
+      "at": "2026-11-30T13:47:44.773Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions?classId=795&page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:47:44.808Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes?page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:47:44.976Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/795/members"
+    },
+    {
+      "at": "2026-11-30T13:47:44.976Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/795/assignments?page=1&limit=50"
+    },
+    {
+      "at": "2026-11-30T13:47:45.395Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions?assignmentId=2265&page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:47:46.206Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/assignments/2265"
+    },
+    {
+      "at": "2026-11-30T13:47:46.206Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/assignments/2265/modules"
+    },
+    {
+      "at": "2026-11-30T13:47:46.206Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes?page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:47:46.206Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions?assignmentId=2265&page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:47:46.473Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/modules/2343"
+    },
+    {
+      "at": "2026-11-30T13:47:46.473Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/modules/2343/questions"
+    },
+    {
+      "at": "2026-11-30T13:47:46.473Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/795/assignments?page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:47:46.876Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/795/members"
+    },
+    {
+      "at": "2026-11-30T13:47:47.605Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/assignments/2265"
+    },
+    {
+      "at": "2026-11-30T13:47:47.605Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes?page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:47:47.605Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/assignments/2265/modules"
+    },
+    {
+      "at": "2026-11-30T13:47:47.915Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/795/assignments?page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:47:48.131Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/795/members"
+    },
+    {
+      "at": "2026-11-30T13:47:48.132Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions?assignmentId=2265&page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:47:48.516Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/modules/2343"
+    },
+    {
+      "at": "2026-11-30T13:47:48.516Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/modules/2343/questions"
+    },
+    {
+      "at": "2026-11-30T13:47:49.201Z",
+      "body": {
+        "closeAt": "2026-12-07T13:47:00.000Z",
+        "description": "[Phần 1 - READING: SRS READING content for daily practice]: SRS READING content for daily practice\n\nDaily practice improves vocabulary. An apple is a fruit.",
+        "openAt": "2026-11-30T13:47:00.000Z",
+        "title": "SEL1796046423507e079ee-UI-1796046449414"
+      },
+      "method": "PUT",
+      "url": "https://api-staging.hotung9108.me/api/v1/assignments/2265"
+    },
+    {
+      "at": "2026-11-30T13:47:49.619Z",
+      "body": {
+        "status": "PUBLISHED"
+      },
+      "method": "PATCH",
+      "url": "https://api-staging.hotung9108.me/api/v1/assignments/2265/status"
+    },
+    {
+      "at": "2026-11-30T13:47:50.052Z",
+      "body": {
+        "instructions": "SRS READING content for daily practice\n\nDaily practice improves vocabulary. An apple is a fruit.",
+        "maxScore": 10,
+        "orderIndex": 1
+      },
+      "method": "PUT",
+      "url": "https://api-staging.hotung9108.me/api/v1/modules/2343"
+    }
+  ],
+  "requests": [
+    {
+      "at": "2026-11-30T13:47:44.440Z",
+      "durationMs": 374,
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "query": "",
+      "response": {
+        "accessToken": "[REDACTED]",
+        "message": "Đăng nhập thành công.",
+        "refreshToken": "[REDACTED]",
+        "user": {
+          "email": "sel1796046423507e079ee-teacher-a8b8033874@example.invalid",
+          "fullName": "Selenium teacher aibiaddihe",
+          "id": 7115,
+          "role": "TEACHER"
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:44.567Z",
+      "durationMs": 127,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1796046423507e079ee-teacher-a8b8033874@example.invalid",
+        "fullName": "Selenium teacher aibiaddihe",
+        "id": 7115,
+        "role": "TEACHER",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:44.773Z",
+      "durationMs": 156,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-795",
+            "id": 795,
+            "name": "SEL1796046423507e079ee-Main-6d6caf",
+            "status": "ACTIVE",
+            "teacherId": 7115
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:44.974Z",
+      "durationMs": 167,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-795",
+            "id": 795,
+            "name": "SEL1796046423507e079ee-Main-6d6caf",
+            "status": "ACTIVE",
+            "teacherId": 7115
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:44.997Z",
+      "durationMs": 225,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?classId=795&page=1&limit=100",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:45.004Z",
+      "durationMs": 232,
+      "method": "GET",
+      "path": "/api/v1/classes/795/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student fchbbfbafj",
+            "memberId": 3480,
+            "studentCode": null,
+            "studentId": 7116
+          },
+          {
+            "fullName": "Selenium other jiiajejadi",
+            "memberId": 3481,
+            "studentCode": null,
+            "studentId": 7118
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:45.037Z",
+      "durationMs": 265,
+      "method": "GET",
+      "path": "/api/v1/classes/795/assignments",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-12-07T13:47:00Z",
+            "id": 2265,
+            "skills": [
+              "READING"
+            ],
+            "status": "DRAFT",
+            "title": "SEL1796046423507e079ee-UI-1796046449414"
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:45.274Z",
+      "durationMs": 299,
+      "method": "GET",
+      "path": "/api/v1/classes/795/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student fchbbfbafj",
+            "memberId": 3480,
+            "studentCode": null,
+            "studentId": 7116
+          },
+          {
+            "fullName": "Selenium other jiiajejadi",
+            "memberId": 3481,
+            "studentCode": null,
+            "studentId": 7118
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:45.396Z",
+      "durationMs": 420,
+      "method": "GET",
+      "path": "/api/v1/classes/795/assignments",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-12-07T13:47:00Z",
+            "id": 2265,
+            "skills": [
+              "READING"
+            ],
+            "status": "DRAFT",
+            "title": "SEL1796046423507e079ee-UI-1796046449414"
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:45.624Z",
+      "durationMs": 229,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?assignmentId=2265&page=1&limit=100",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:46.467Z",
+      "durationMs": 261,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?assignmentId=2265&page=1&limit=100",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:46.467Z",
+      "durationMs": 261,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-795",
+            "id": 795,
+            "name": "SEL1796046423507e079ee-Main-6d6caf",
+            "status": "ACTIVE",
+            "teacherId": 7115
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:46.469Z",
+      "durationMs": 263,
+      "method": "GET",
+      "path": "/api/v1/assignments/2265/modules",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "id": 2343,
+            "maxScore": 10,
+            "orderIndex": 1,
+            "skill": "READING"
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:46.473Z",
+      "durationMs": 267,
+      "method": "GET",
+      "path": "/api/v1/assignments/2265",
+      "query": "",
+      "response": {
+        "id": 2265,
+        "maxSubmissions": 2,
+        "modules": [
+          {
+            "id": 2343,
+            "skill": "READING"
+          }
+        ],
+        "status": "DRAFT",
+        "title": "SEL1796046423507e079ee-UI-1796046449414"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:46.796Z",
+      "durationMs": 323,
+      "method": "GET",
+      "path": "/api/v1/classes/795/assignments",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-12-07T13:47:00Z",
+            "id": 2265,
+            "skills": [
+              "READING"
+            ],
+            "status": "DRAFT",
+            "title": "SEL1796046423507e079ee-UI-1796046449414"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:46.875Z",
+      "durationMs": 402,
+      "method": "GET",
+      "path": "/api/v1/modules/2343",
+      "query": "",
+      "response": {
+        "aiInstruction": null,
+        "id": 2343,
+        "instructions": "SRS READING content for daily practice\n\nDaily practice improves vocabulary. An apple is a fruit.",
+        "maxScore": 10,
+        "orderIndex": 1,
+        "skill": "READING",
+        "sourceAudioDownloadUrl": "[REDACTED]",
+        "sourceAudioDurationSeconds": null,
+        "sourceAudioMimeType": null,
+        "sourceAudioStorageKey": null,
+        "sourceAudioUploadStatus": null,
+        "taskType": "QUIZ"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:46.876Z",
+      "durationMs": 403,
+      "method": "GET",
+      "path": "/api/v1/modules/2343/questions",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "content": "Which fruit is mentioned?",
+            "correctAnswer": {
+              "correctAnswer": "apple"
+            },
+            "id": 1160,
+            "orderIndex": 1,
+            "questionType": "SHORT_ANSWER",
+            "score": 10
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:47.169Z",
+      "durationMs": 293,
+      "method": "GET",
+      "path": "/api/v1/classes/795/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student fchbbfbafj",
+            "memberId": 3480,
+            "studentCode": null,
+            "studentId": 7116
+          },
+          {
+            "fullName": "Selenium other jiiajejadi",
+            "memberId": 3481,
+            "studentCode": null,
+            "studentId": 7118
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:47.772Z",
+      "durationMs": 167,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-795",
+            "id": 795,
+            "name": "SEL1796046423507e079ee-Main-6d6caf",
+            "status": "ACTIVE",
+            "teacherId": 7115
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:47.838Z",
+      "durationMs": 233,
+      "method": "GET",
+      "path": "/api/v1/assignments/2265/modules",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "id": 2343,
+            "maxScore": 10,
+            "orderIndex": 1,
+            "skill": "READING"
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:47.915Z",
+      "durationMs": 310,
+      "method": "GET",
+      "path": "/api/v1/assignments/2265",
+      "query": "",
+      "response": {
+        "id": 2265,
+        "maxSubmissions": 2,
+        "modules": [
+          {
+            "id": 2343,
+            "skill": "READING"
+          }
+        ],
+        "status": "DRAFT",
+        "title": "SEL1796046423507e079ee-UI-1796046449414"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:48.132Z",
+      "durationMs": 217,
+      "method": "GET",
+      "path": "/api/v1/classes/795/assignments",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-12-07T13:47:00Z",
+            "id": 2265,
+            "skills": [
+              "READING"
+            ],
+            "status": "DRAFT",
+            "title": "SEL1796046423507e079ee-UI-1796046449414"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:48.365Z",
+      "durationMs": 234,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?assignmentId=2265&page=1&limit=100",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:48.516Z",
+      "durationMs": 385,
+      "method": "GET",
+      "path": "/api/v1/classes/795/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student fchbbfbafj",
+            "memberId": 3480,
+            "studentCode": null,
+            "studentId": 7116
+          },
+          {
+            "fullName": "Selenium other jiiajejadi",
+            "memberId": 3481,
+            "studentCode": null,
+            "studentId": 7118
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:48.820Z",
+      "durationMs": 304,
+      "method": "GET",
+      "path": "/api/v1/modules/2343/questions",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "content": "Which fruit is mentioned?",
+            "correctAnswer": {
+              "correctAnswer": "apple"
+            },
+            "id": 1160,
+            "orderIndex": 1,
+            "questionType": "SHORT_ANSWER",
+            "score": 10
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:48.830Z",
+      "durationMs": 314,
+      "method": "GET",
+      "path": "/api/v1/modules/2343",
+      "query": "",
+      "response": {
+        "aiInstruction": null,
+        "id": 2343,
+        "instructions": "SRS READING content for daily practice\n\nDaily practice improves vocabulary. An apple is a fruit.",
+        "maxScore": 10,
+        "orderIndex": 1,
+        "skill": "READING",
+        "sourceAudioDownloadUrl": "[REDACTED]",
+        "sourceAudioDurationSeconds": null,
+        "sourceAudioMimeType": null,
+        "sourceAudioStorageKey": null,
+        "sourceAudioUploadStatus": null,
+        "taskType": "QUIZ"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:49.620Z",
+      "durationMs": 419,
+      "method": "PUT",
+      "path": "/api/v1/assignments/2265",
+      "query": "",
+      "response": {
+        "maxSubmissions": 2,
+        "message": "Cập nhật bài tập thành công."
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:50.052Z",
+      "durationMs": 433,
+      "method": "PATCH",
+      "path": "/api/v1/assignments/2265/status",
+      "query": "",
+      "response": {
+        "message": "Đã công bố bài tập."
+      },
+      "status": 200
+    }
+  ],
+  "text": "Quản lý bài tập\n/\nSEL1796046423507e079ee-Main-6d6caf\n/\nChỉnh sửa bài tập\nTiêu đề bài tập *\nSEL1796046423507e079ee-Main-6d6caf\nĐang mở (Active)\nCác phần thi / Modules của bài tập\n1 phần thi\nThêm module\n1\nĐọc (Reading)\n• SRS READING content for daily practice\nPHẦN 1\nThang điểm\nđiểm\nBài Đọc Hiểu\nTIÊU ĐỀ BÀI ĐỌC *\nNỘI DUNG VĂN BẢN BÀI ĐỌC *\nĐộ dài bài đọc: 9 từ\nDanh Sách Câu Hỏi & Đáp Án\nTrắc nghiệm\nĐiền từ / Ngắn\nTổng: 10 điểm • 1 câu hỏi (10 điểm/câu)\n1\nĐIỀN TỪ / NGẮN\n10 điểm\nNỘI DUNG CÂU HỎI *\nĐÁP ÁN CHÍNH XÁC *\nTrắc nghiệm\nĐiền từ\nLịch trình bài tập\nThời gian mở đề\nHạn chót nộp bài *\nSố lần nộp tối đa\nlần\nThống kê nộp bài lớp\nĐã nộp bài:\n0 / 2 học viên\nTổng quan đề thi\n#1\nSRS READING content for daily practice\n10 điểm\nXem trước đề thi\nĐang lưu thay đổi...\nĐóng nộp bài",
+  "url": "https://staging.hotung9108.me/teacher/assignments/2265/edit"
+}

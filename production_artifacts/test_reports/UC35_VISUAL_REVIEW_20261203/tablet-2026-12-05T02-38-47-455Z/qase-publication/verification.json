@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-05T06:35:41.428Z",
+  "run": 57,
+  "cases": 4,
+  "uniqueCases": 4,
+  "attachments": 4,
+  "results": [
+    {
+      "filename": "UC35-tablet-UC028-UI_E2E_LISTENING.zip",
+      "bytes": 9697992,
+      "sha256": "32ae7871390de12ee2fd38b0225ad2f5306dd6b817f35161821b9974aa9abd90",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-UC024-UI_E2E_SPEAKING.zip",
+      "bytes": 10523377,
+      "sha256": "963d401fd796a4402d2de6cdc8b0bb4d30a053f1a5c8c992c0b0f4abe66ae9c4",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-UC027-UI_E2E_READING.zip",
+      "bytes": 9410878,
+      "sha256": "fbca3a6025f5f26d29406ce460163ad669071bd7397169abc19af4f894f5f68e",
+      "verified": true
+    },
+    {
+      "filename": "UC35-tablet-UC024-UI_E2E_WRITING.zip",
+      "bytes": 12067733,
+      "sha256": "5dfa27f93e9efd3affc60f36038fabd574b6626a08d6c6a645602bad0c0bc836",
+      "verified": true
+    }
+  ],
+  "runStats": {
+    "total": 4,
+    "statuses": {
+      "passed": 4
+    },
+    "untested": 0,
+    "passed": 4,
+    "failed": 0,
+    "blocked": 0,
+    "skipped": 0,
+    "retest": 0,
+    "in_progress": 0,
+    "invalid": 0
+  }
+}

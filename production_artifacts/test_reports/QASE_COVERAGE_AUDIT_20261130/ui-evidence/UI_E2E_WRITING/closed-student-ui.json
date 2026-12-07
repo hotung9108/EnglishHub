@@ -1,0 +1,291 @@
+{
+  "controls": [
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Quay lại danh sách bài tập",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": true,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Bài tập đã đóng (Không thể làm bài)",
+      "type": "button",
+      "value": ""
+    }
+  ],
+  "requestBodies": [
+    {
+      "at": "2026-11-30T13:51:46.758Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/users/me"
+    },
+    {
+      "at": "2026-11-30T13:51:46.915Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes?page=1&limit=50"
+    },
+    {
+      "at": "2026-11-30T13:51:47.229Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/796/assignments?page=1&limit=50&status=PUBLISHED"
+    },
+    {
+      "at": "2026-11-30T13:51:47.229Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/795/assignments?page=1&limit=50&status=PUBLISHED"
+    },
+    {
+      "at": "2026-11-30T13:51:47.229Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions?studentId=7118&page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:51:47.586Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/796/assignments?page=1&limit=50"
+    },
+    {
+      "at": "2026-11-30T13:51:47.586Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/795/assignments?page=1&limit=50"
+    },
+    {
+      "at": "2026-11-30T13:51:48.360Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/assignments/2268"
+    },
+    {
+      "at": "2026-11-30T13:51:48.361Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions?assignmentId=2268&studentId=7118&page=1&limit=20"
+    }
+  ],
+  "requests": [
+    {
+      "at": "2026-11-30T13:51:46.758Z",
+      "durationMs": 465,
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "query": "",
+      "response": {
+        "accessToken": "[REDACTED]",
+        "message": "Đăng nhập thành công.",
+        "refreshToken": "[REDACTED]",
+        "user": {
+          "email": "sel1796046423507e079ee-other-98809e90d8@example.invalid",
+          "fullName": "Selenium other jiiajejadi",
+          "id": 7118,
+          "role": "STUDENT"
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:51:46.907Z",
+      "durationMs": 149,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1796046423507e079ee-other-98809e90d8@example.invalid",
+        "fullName": "Selenium other jiiajejadi",
+        "id": 7118,
+        "role": "STUDENT",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:51:47.229Z",
+      "durationMs": 314,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-796",
+            "id": 796,
+            "name": "SEL1796046423507e079ee-Foreign-dcd498",
+            "status": "ACTIVE",
+            "teacherId": 7117
+          },
+          {
+            "code": "ENG-795",
+            "id": 795,
+            "name": "SEL1796046423507e079ee-Main-6d6caf",
+            "status": "ACTIVE",
+            "teacherId": 7115
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 2
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:51:47.585Z",
+      "durationMs": 357,
+      "method": "GET",
+      "path": "/api/v1/classes/795/assignments",
+      "query": "?page=1&limit=50&status=PUBLISHED",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:51:47.586Z",
+      "durationMs": 357,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?studentId=7118&page=1&limit=100",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:51:47.601Z",
+      "durationMs": 372,
+      "method": "GET",
+      "path": "/api/v1/classes/796/assignments",
+      "query": "?page=1&limit=50&status=PUBLISHED",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:51:47.842Z",
+      "durationMs": 257,
+      "method": "GET",
+      "path": "/api/v1/classes/796/assignments",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:51:47.853Z",
+      "durationMs": 267,
+      "method": "GET",
+      "path": "/api/v1/classes/795/assignments",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-12-07T13:50:00Z",
+            "id": 2268,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "CLOSED",
+            "title": "SEL1796046423507e079ee-UI-1796046619374"
+          },
+          {
+            "closeAt": "2026-12-07T13:49:00Z",
+            "id": 2267,
+            "skills": [
+              "LISTENING"
+            ],
+            "status": "CLOSED",
+            "title": "SEL1796046423507e079ee-UI-1796046529120"
+          },
+          {
+            "closeAt": "2026-12-07T13:47:00Z",
+            "id": 2265,
+            "skills": [
+              "READING"
+            ],
+            "status": "CLOSED",
+            "title": "SEL1796046423507e079ee-UI-1796046449414"
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 3
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:51:48.628Z",
+      "durationMs": 268,
+      "method": "GET",
+      "path": "/api/v1/assignments/2268",
+      "query": "",
+      "response": {
+        "id": 2268,
+        "maxSubmissions": 2,
+        "modules": [
+          {
+            "id": 2346,
+            "skill": "WRITING"
+          }
+        ],
+        "status": "CLOSED",
+        "title": "SEL1796046423507e079ee-UI-1796046619374"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:51:48.641Z",
+      "durationMs": 280,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?assignmentId=2268&studentId=7118&page=1&limit=20",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 20,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    }
+  ],
+  "text": "Quay lại danh sách bài tập\n/\nSEL1796046423507e079ee-UI-1796046619374\nSEL1796046423507e079ee-UI-1796046619374\nMã bài tập: #2268\n•\nKỹ năng: Writing\n•\nĐã đóng\nĐiểm cao nhất\nChưa có điểm\nTHỜI HẠN NỘP\nĐã đóng\nSỐ LƯỢT NỘP CHO PHÉP\nTối đa 2 lần (Đã dùng 0 lượt)\nLịch sử các lần làm bài\nĐã làm 0 lần\nLần nộp\tThời gian nộp\tĐiểm số (Thang 10)\tTrạng thái\tThao tác\nChưa có lần nộp bài nào. Nhấn \"Bắt đầu làm bài\" bên dưới để làm lần đầu tiên.\nBài tập này đã được giáo viên đóng. Không tiếp nhận bài làm hoặc nộp bài mới.\nVui lòng liên hệ giảng viên nếu bạn cần gia hạn thời gian nộp bài.\nBài tập đã đóng (Không thể làm bài)",
+  "url": "https://staging.hotung9108.me/student/assignments/2268/overview"
+}

@@ -73,8 +73,44 @@ LOGOUT_003: afterLogin(async ctx => {
     });
   }),
 LOGOUT_004: afterLogin(async ctx => {
-    await ctx.step('Không thay thế token hết hạn thật bằng việc xóa token', () => {
-      throw new Blocked('UC002 yêu cầu phiên hết hạn. Chưa có fixture phiên hết hạn thật và refresh đã vô hiệu; xóa localStorage chỉ kiểm tra mất token, không chứng minh luồng hết hạn.');
+    let access, expiresAt;
+    await ctx.step('Chuẩn bị phiên browser có access token thật và refresh đã bị thu hồi; giữ nguyên storage', async () => {
+      const stored = await ctx.driver.executeScript("return {access:localStorage.getItem('eh_access_token'),refresh:localStorage.getItem('eh_refresh_token')||sessionStorage.getItem('eh_refresh_token')}");
+      assert.ok(stored.access && stored.refresh, 'Need real UI-issued tokens');
+      access = stored.access;
+      ctx.secrets.push(access, stored.refresh);
+      const claims = JSON.parse(Buffer.from(access.split('.')[1], 'base64url').toString('utf8'));
+      assert.ok(Number.isFinite(claims.exp));
+      expiresAt = claims.exp * 1000;
+      const remaining = expiresAt - Date.now();
+      if (remaining > 65 * 60 * 1000) throw new Blocked('Real token TTL exceeds 65-minute fixture window; need an approved shorter-lived test session, not a forged or edited token.');
+      assert.ok(remaining > 0, 'Fixture must begin with a genuinely unexpired access token');
+      // API prepares an unusable refresh token; UI remains logged in until real
+      // access expiry. This does not claim natural expiry of the 7-day refresh TTL.
+      await ctx.pool.request('admin', 'POST', '/auth/logout', {refreshToken: stored.refresh});
+      const rejected = await fetch(ctx.pool.base + '/auth/refresh', {method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({refreshToken:stored.refresh}),signal:AbortSignal.timeout(20000)});
+      assert.ok([400,401,403,404].includes(rejected.status));
+      assert.equal(await ctx.driver.executeScript("return localStorage.getItem('eh_access_token')"), access);
+      await ctx.evidence('natural-expiry-fixture', {expiresAt:new Date(expiresAt).toISOString(),remainingMs:remaining,refreshPreparation:'REVOKED_BY_API',refreshStatus:rejected.status,storageUnchanged:true,clockOrTokenModified:false});
+      // Leave the application as a user closing its page would, so background
+      // requests cannot refresh the token during the natural-expiry wait.
+      await ctx.driver.get('about:blank');
+    });
+    await ctx.step('Chờ mốc exp thật; xác minh server từ chối chính access token đã cấp', async () => {
+      await ctx.driver.wait(() => Date.now() >= expiresAt, Math.max(1000, expiresAt-Date.now()+30000), 'Wait for the real issued token expiry', 1000);
+      let status;
+      await ctx.driver.wait(async () => {
+        const response = await fetch(ctx.pool.base+'/users/me',{headers:{Authorization:'Bearer '+access},signal:AbortSignal.timeout(20000)});
+        status = response.status;
+        return [401,403].includes(status);
+      },120000,'Server must reject naturally expired access token (including server clock allowance)',1000);
+      await ctx.evidence('naturally-expired-token-denied',{observedAt:new Date().toISOString(),expiresAt:new Date(expiresAt).toISOString(),status});
+    });
+    await ctx.step('Mở trang bảo vệ bằng phiên đã hết hạn; UI tự đưa về login và xóa xác thực', async () => {
+      await ctx.driver.get(new URL('/admin/dashboard',ctx.baseUrl).href);
+      await loginScreen(ctx);
+      assert.equal(await token(ctx.driver),false);
+      await ctx.evidence('expired-session-ui-redirect',{url:await ctx.driver.getCurrentUrl(),accessTokenPresent:false,refreshFixture:'revoked; not naturally expired',scope:'Real access expiry + unavailable refresh; not a claim of 7-day refresh expiry'});
     });
   }),
 LOGOUT_005: afterLogin(async ctx => {

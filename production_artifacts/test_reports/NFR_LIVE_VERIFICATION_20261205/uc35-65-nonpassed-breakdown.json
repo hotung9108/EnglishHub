@@ -1,0 +1,1810 @@
+{
+  "at": "2026-12-05T13:49:08.356331+00:00",
+  "totals": [
+    {
+      "device": "pc",
+      "catalogIds": 449,
+      "executedIds": 449,
+      "idsWithAnyImage": 449,
+      "notExecuted": 0,
+      "noImages": 0,
+      "rawStatuses": {
+        "PASSED": 404,
+        "FAILED": 34,
+        "BLOCKED": 11,
+        "SKIPPED": 0,
+        "NOT_EXECUTED": 0
+      }
+    },
+    {
+      "device": "tablet",
+      "catalogIds": 449,
+      "executedIds": 449,
+      "idsWithAnyImage": 449,
+      "notExecuted": 0,
+      "noImages": 0,
+      "rawStatuses": {
+        "PASSED": 406,
+        "FAILED": 39,
+        "BLOCKED": 4,
+        "SKIPPED": 0,
+        "NOT_EXECUTED": 0
+      }
+    },
+    {
+      "device": "mobile",
+      "catalogIds": 449,
+      "executedIds": 449,
+      "idsWithAnyImage": 449,
+      "notExecuted": 0,
+      "noImages": 0,
+      "rawStatuses": {
+        "PASSED": 395,
+        "FAILED": 47,
+        "BLOCKED": 7,
+        "SKIPPED": 0,
+        "NOT_EXECUTED": 0
+      }
+    }
+  ],
+  "totalUniqueCases": 449,
+  "nonPassedUniqueCount": 65,
+  "allPassedUniqueCount": 384,
+  "nonPassedCases": [
+    {
+      "caseId": "ASG_002",
+      "uc": "UC011",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-03T16-26-47-260Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "TimeoutError: Expected visible text /SEL17963152094606eb5e9-WRITING-bda0e8dbed/\nWait timed out after 10103ms"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-54-39-029Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Expected visible text /SEL179644288648686987f-WRITING-781dca56a8/\nWait timed out after 10249ms"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T05-41-43-163Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Expected visible text /Không tìm thấy|No assignments|No results/i\nWait timed out after 10246ms"
+        }
+      }
+    },
+    {
+      "caseId": "ASG_005",
+      "uc": "UC012",
+      "devices": {
+        "pc": {
+          "status": "PASSED",
+          "run": "pc-2026-12-03T09-52-10-108Z",
+          "images": 13,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "tablet": {
+          "status": "PASSED",
+          "run": "tablet-2026-12-03T13-09-42-258Z",
+          "images": 13,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T05-41-43-163Z",
+          "images": 10,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Missing action /^(Giao bài tập|Create & Publish)$/i\nWait timed out after 10017ms"
+        }
+      }
+    },
+    {
+      "caseId": "ASG_008_ABOVE",
+      "uc": "UC012",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-03T16-26-47-260Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "AssertionError: Oversized audio must not be saved as an assignment"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-54-39-029Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Oversized audio must not be saved as an assignment"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Oversized audio must not be saved as an assignment"
+        }
+      }
+    },
+    {
+      "caseId": "ASG_009",
+      "uc": "UC012",
+      "devices": {
+        "pc": {
+          "status": "BLOCKED",
+          "run": "pc-2026-12-03T13-09-10-421Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "Blocked: Native input did not retain requested value: .assignment-edit-title-input"
+        },
+        "tablet": {
+          "status": "PASSED",
+          "run": "tablet-2026-12-04T03-26-02-529Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "mobile": {
+          "status": "PASSED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": null
+        }
+      }
+    },
+    {
+      "caseId": "ASG_010",
+      "uc": "UC012",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-04T08-39-27-744Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: UI may clamp invalid attempts to the documented minimum 1\n\n11 !== 1\n"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-04T08-59-28-949Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: UI may clamp invalid attempts to the documented minimum 1\n\n11 !== 1\n"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T02-16-03-104Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: UI may clamp invalid attempts to the documented minimum 1\n\n11 !== 1\n"
+        }
+      }
+    },
+    {
+      "caseId": "ASG_011",
+      "uc": "UC012",
+      "devices": {
+        "pc": {
+          "status": "BLOCKED",
+          "run": "pc-2026-12-03T13-09-10-421Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "Blocked: Native input did not retain requested value: input[type=number][placeholder=\"1\"]"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-04T03-26-02-529Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "TimeoutError: Control must receive the native click; overlay may still cover it\nWait timed out after 10123ms"
+        },
+        "mobile": {
+          "status": "PASSED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": null
+        }
+      }
+    },
+    {
+      "caseId": "ASG_016",
+      "uc": "UC012",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-03T16-22-34-728Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "TimeoutError: Missing validation error /hạn|deadline|quá khứ|past/i\nWait timed out after 10143ms"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-19-38-283Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Missing validation error /hạn|deadline|quá khứ|past/i\nWait timed out after 10125ms"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Missing action /^(Giao bài tập|Create & Publish)$/i\nWait timed out after 10064ms"
+        }
+      }
+    },
+    {
+      "caseId": "ASG_017",
+      "uc": "UC013",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-03T16-26-47-260Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "TimeoutError: Missing visible control [role=dialog],.adm-modal,.confirm-dialog,.modal-overlay,.tad-modal-overlay\nWait timed out after 10126ms"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-54-39-029Z",
+          "images": 9,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Missing visible control [role=dialog],.adm-modal,.confirm-dialog,.modal-overlay,.tad-modal-overlay\nWait timed out after 10032ms"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T05-41-43-163Z",
+          "images": 9,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Missing visible control [role=dialog],.adm-modal,.confirm-dialog,.modal-overlay,.tad-modal-overlay\nWait timed out after 10189ms"
+        }
+      }
+    },
+    {
+      "caseId": "ASG_018",
+      "uc": "UC013",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-04T02-53-22-575Z",
+          "images": 9,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "TimeoutError: Missing validation error /hạn|deadline|past|quá hạn/i\nWait timed out after 10089ms"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-54-39-029Z",
+          "images": 9,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Missing validation error /hạn|deadline|past|quá hạn/i\nWait timed out after 10240ms"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T05-41-43-163Z",
+          "images": 9,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Missing validation error /hạn|deadline|past|quá hạn/i\nWait timed out after 10130ms"
+        }
+      }
+    },
+    {
+      "caseId": "ASG_021",
+      "uc": "UC013",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-04T02-53-22-575Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "TimeoutError: Missing action /^(Mở lại bài tập|Mở bài tập|Reopen Assignment|Open Assignment)$/i\nWait timed out after 10269ms"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-54-39-029Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Missing action /^(Mở lại bài tập|Mở bài tập|Reopen Assignment|Open Assignment)$/i\nWait timed out after 10017ms"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T05-41-43-163Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Missing action /^(Mở lại bài tập|Mở bài tập|Reopen Assignment|Open Assignment)$/i\nWait timed out after 10139ms"
+        }
+      }
+    },
+    {
+      "caseId": "ASG_024_TITLE_ABOVE",
+      "uc": "UC012",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-03T16-22-34-728Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "TimeoutError: Missing validation error /tiêu đề|title|200|ký tự|character/i\nWait timed out after 10142ms"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-19-38-283Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Missing validation error /tiêu đề|title|200|ký tự|character/i\nWait timed out after 10037ms"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Missing validation error /tiêu đề|title|200|ký tự|character/i\nWait timed out after 10156ms"
+        }
+      }
+    },
+    {
+      "caseId": "ASG_025_CANCEL_PUBLISH",
+      "uc": "UC013",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-04T02-53-22-575Z",
+          "images": 9,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "TimeoutError: Missing visible control [role=dialog],.adm-modal,.confirm-dialog,.modal-overlay,.tad-modal-overlay\nWait timed out after 10142ms"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-54-39-029Z",
+          "images": 9,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Missing visible control [role=dialog],.adm-modal,.confirm-dialog,.modal-overlay,.tad-modal-overlay\nWait timed out after 10080ms"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T05-41-43-163Z",
+          "images": 9,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Missing visible control [role=dialog],.adm-modal,.confirm-dialog,.modal-overlay,.tad-modal-overlay\nWait timed out after 10069ms"
+        }
+      }
+    },
+    {
+      "caseId": "ASG_027_DELETE_HISTORY",
+      "uc": "UC011",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-04T02-53-22-575Z",
+          "images": 10,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "AssertionError: Expected values to be strictly equal:\n\n404 !== 200\n"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-04T03-26-02-529Z",
+          "images": 10,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "AssertionError: Expected values to be strictly equal:\n\n404 !== 200\n"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 10,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Expected values to be strictly equal:\n\n404 !== 200\n"
+        }
+      }
+    },
+    {
+      "caseId": "CLS_007_REOPEN",
+      "uc": "UC008",
+      "devices": {
+        "pc": {
+          "status": "PASSED",
+          "run": "pc-2026-12-03T13-09-10-421Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "tablet": {
+          "status": "PASSED",
+          "run": "tablet-2026-12-04T03-26-02-529Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Missing action /^(Kho Lưu Trữ & Lịch Sử Lớp Học|Class Archive & History)$/i\nWait timed out after 10671ms"
+        }
+      }
+    },
+    {
+      "caseId": "DO_015",
+      "uc": "UC021",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-03T16-26-47-260Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "TimeoutError: Module submission must show dialog, final review or result\nWait timed out after 15008ms"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-54-39-029Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Module submission must show dialog, final review or result\nWait timed out after 15174ms"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T05-41-43-163Z",
+          "images": 13,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Module submission must show dialog, final review or result\nWait timed out after 15171ms"
+        }
+      }
+    },
+    {
+      "caseId": "DT_CLS_001",
+      "uc": "UC009",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-03T16-26-47-260Z",
+          "images": 4,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "TimeoutError: Expected route /admin/dashboard\nWait timed out after 10197ms"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-04T03-26-02-529Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "AssertionError: Expected values to be strictly equal:\n\n201 !== 409\n"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Expected values to be strictly equal:\n\n201 !== 409\n"
+        }
+      }
+    },
+    {
+      "caseId": "EP_CLS_001",
+      "uc": "UC008",
+      "devices": {
+        "pc": {
+          "status": "BLOCKED",
+          "run": "pc-2026-12-03T13-09-10-421Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "Blocked: Native input did not retain requested value: main input[type=number]"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-19-38-283Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Must display inline error for zero capacity"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Must display inline error for zero capacity"
+        }
+      }
+    },
+    {
+      "caseId": "EP_CLS_002",
+      "uc": "UC008",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-03T16-26-47-260Z",
+          "images": 4,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "TimeoutError: Expected route /admin/dashboard\nWait timed out after 10147ms"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-19-38-283Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Must display inline error when capacity exceeds 150"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Must display inline error when capacity exceeds 150"
+        }
+      }
+    },
+    {
+      "caseId": "GRD_006",
+      "uc": "UC024",
+      "devices": {
+        "pc": {
+          "status": "BLOCKED",
+          "run": "pc-2026-12-03T13-09-10-421Z",
+          "images": 10,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "Blocked: Native input did not retain requested value: main input[type=number][placeholder=\"0.0\"]"
+        },
+        "tablet": {
+          "status": "BLOCKED",
+          "run": "tablet-2026-12-03T13-09-42-258Z",
+          "images": 10,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "Blocked: Native input did not retain requested value: main input[type=number][placeholder=\"0.0\"]"
+        },
+        "mobile": {
+          "status": "BLOCKED",
+          "run": "mobile-2026-12-03T13-09-52-445Z",
+          "images": 10,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "Blocked: Native input did not retain requested value: main input[type=number][placeholder=\"0.0\"]"
+        }
+      }
+    },
+    {
+      "caseId": "GRD_010_EMPTY",
+      "uc": "UC025",
+      "devices": {
+        "pc": {
+          "status": "PASSED",
+          "run": "pc-2026-12-03T09-52-10-108Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "tablet": {
+          "status": "PASSED",
+          "run": "tablet-2026-12-03T13-09-42-258Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "mobile": {
+          "status": "BLOCKED",
+          "run": "mobile-2026-12-03T13-09-52-445Z",
+          "images": 1,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "Blocked: AI failed on the valid positive control; the short-text guard cannot be accepted from a generic AI failure."
+        }
+      }
+    },
+    {
+      "caseId": "GRD_010_SHORT",
+      "uc": "UC025",
+      "devices": {
+        "pc": {
+          "status": "BLOCKED",
+          "run": "pc-2026-12-03T13-09-10-421Z",
+          "images": 1,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "Blocked: AI failed on the valid positive control; the short-text guard cannot be accepted from a generic AI failure."
+        },
+        "tablet": {
+          "status": "PASSED",
+          "run": "tablet-2026-12-03T13-09-42-258Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "mobile": {
+          "status": "BLOCKED",
+          "run": "mobile-2026-12-03T13-09-52-445Z",
+          "images": 1,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "Blocked: AI failed on the valid positive control; the short-text guard cannot be accepted from a generic AI failure."
+        }
+      }
+    },
+    {
+      "caseId": "GRD_012",
+      "uc": "UC026",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-04T02-53-22-575Z",
+          "images": 10,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "TimeoutError: Expected visible text /độ chính xác.*(giảm|thấp)|chất lượng.*(kém|thấp)|nhiều tạp âm|âm thanh.*nhiễu|accuracy.*(reduc|low)|poor audio quality|noisy audio/i\nWait timed out after 120063ms"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-54-39-029Z",
+          "images": 10,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Expected visible text /độ chính xác.*(giảm|thấp)|chất lượng.*(kém|thấp)|nhiều tạp âm|âm thanh.*nhiễu|accuracy.*(reduc|low)|poor audio quality|noisy audio/i\nWait timed out after 120168ms"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T05-41-43-163Z",
+          "images": 10,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Expected visible text /độ chính xác.*(giảm|thấp)|chất lượng.*(kém|thấp)|nhiều tạp âm|âm thanh.*nhiễu|accuracy.*(reduc|low)|poor audio quality|noisy audio/i\nWait timed out after 120028ms"
+        }
+      }
+    },
+    {
+      "caseId": "GRD_015",
+      "uc": "UC027",
+      "devices": {
+        "pc": {
+          "status": "BLOCKED",
+          "run": "pc-2026-12-03T13-09-10-421Z",
+          "images": 1,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "Error: PUT /questions/1351: HTTP 400 {\"error\":\"correctAnswer phải là {\\\"options\\\": [...]} cho MULTIPLE_CHOICE hoặc {\\\"correctAnswer\\\": \\\"...\\\"} cho SHORT_ANSWER.\"}"
+        },
+        "tablet": {
+          "status": "BLOCKED",
+          "run": "tablet-2026-12-03T13-09-42-258Z",
+          "images": 1,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "Error: PUT /questions/1545: HTTP 400 {\"error\":\"correctAnswer phải là {\\\"options\\\": [...]} cho MULTIPLE_CHOICE hoặc {\\\"correctAnswer\\\": \\\"...\\\"} cho SHORT_ANSWER.\"}"
+        },
+        "mobile": {
+          "status": "BLOCKED",
+          "run": "mobile-2026-12-03T13-09-52-445Z",
+          "images": 1,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "Error: PUT /questions/1550: HTTP 400 {\"error\":\"correctAnswer phải là {\\\"options\\\": [...]} cho MULTIPLE_CHOICE hoặc {\\\"correctAnswer\\\": \\\"...\\\"} cho SHORT_ANSWER.\"}"
+        }
+      }
+    },
+    {
+      "caseId": "LOGOUT_003",
+      "uc": "UC002",
+      "devices": {
+        "pc": {
+          "status": "PASSED",
+          "run": "pc-2026-12-03T09-52-10-108Z",
+          "images": 25,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "tablet": {
+          "status": "PASSED",
+          "run": "tablet-2026-12-03T13-09-42-258Z",
+          "images": 25,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T05-41-43-163Z",
+          "images": 19,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "ElementNotInteractableError: element not interactable\n  (Session info: chrome=158.0.8127.108)"
+        }
+      }
+    },
+    {
+      "caseId": "MEM_004_ABOVE",
+      "uc": "UC009",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-05T03-14-18-235Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: The expression evaluated to a falsy value:\n\n  assert.ok(result.status>=400&&result.status<500)\n"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-54-39-029Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: The expression evaluated to a falsy value:\n\n  assert.ok(result.status>=400&&result.status<500)\n"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: The expression evaluated to a falsy value:\n\n  assert.ok(result.status>=400&&result.status<500)\n"
+        }
+      }
+    },
+    {
+      "caseId": "RES_008_USERS",
+      "uc": "UC035",
+      "devices": {
+        "pc": {
+          "status": "PASSED",
+          "run": "pc-2026-12-03T14-01-24-973Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-03T13-09-42-258Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "TimeoutError: Expected visible text /tổng số người dùng|total users/i\nWait timed out after 10164ms"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-03T13-09-52-445Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "TimeoutError: Expected visible text /tổng số người dùng|total users/i\nWait timed out after 10165ms"
+        }
+      }
+    },
+    {
+      "caseId": "SCR_002",
+      "uc": "UC029",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-03T16-26-47-260Z",
+          "images": 4,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "TimeoutError: Expected route /teacher/dashboard\nWait timed out after 10193ms"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-54-39-029Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Missing action /^(Xóa bộ lọc|Đặt lại|Reset filter|Reset|Clear filters)$/i\nWait timed out after 10675ms"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T05-41-43-163Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Missing action /^(Xóa bộ lọc|Đặt lại|Reset filter|Reset|Clear filters)$/i\nWait timed out after 10802ms"
+        }
+      }
+    },
+    {
+      "caseId": "STDT_008_CODE_GENERATED",
+      "uc": "UC007",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-03T16-26-47-260Z",
+          "images": 4,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "TimeoutError: Expected route /admin/dashboard\nWait timed out after 10173ms"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-04T03-26-02-529Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "AssertionError: Hệ thống phải sinh mã STD + 6 chữ số (ví dụ STD000001) theo chốt PM #340"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Hệ thống phải sinh mã STD + 6 chữ số (ví dụ STD000001) theo chốt PM #340"
+        }
+      }
+    },
+    {
+      "caseId": "TCHR_010_SEARCH_NO_RESULT_AND_RESET",
+      "uc": "UC006",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-03T16-26-47-260Z",
+          "images": 4,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "TimeoutError: Expected route /admin/dashboard\nWait timed out after 10174ms"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-04T03-26-02-529Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "TimeoutError: Expected visible text /sel17963547653661dd85b-teacher-5dec84809d@example.invalid/i\nWait timed out after 10146ms"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Expected visible text /sel1796443973410dc0506-teacher-afdcd95e87@example.invalid/i\nWait timed out after 10241ms"
+        }
+      }
+    },
+    {
+      "caseId": "UC010_EXT_TEACHER_CLASS_VIEW_CONSISTENT",
+      "uc": "UC010",
+      "devices": {
+        "pc": {
+          "status": "PASSED",
+          "run": "pc-2026-12-03T16-26-47-260Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-04T03-26-02-529Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "TimeoutError: Expected visible text /SEL17963547653661dd85b-Main-93e071/\nWait timed out after 10259ms"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Expected visible text /SEL1796443973410dc0506-Main-7fb1f3/\nWait timed out after 10134ms"
+        }
+      }
+    },
+    {
+      "caseId": "UC015_AUTO_EXACT_DEADLINE",
+      "uc": "UC015",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-03T16-26-47-260Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'Mở trực tuyến'\n- '16/12/2026'\n"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-54-39-029Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'Mở trực tuyến'\n- '18/12/2026'\n"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T05-41-43-163Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'Mở trực tuyến'\n- '18/12/2026'\n"
+        }
+      }
+    },
+    {
+      "caseId": "UC015_AUTO_REFRESH_NO_ATTEMPT",
+      "uc": "UC015",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-04T02-53-22-575Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "TimeoutError: Expected visible text /Đã nộp 0\\/3/\nWait timed out after 10089ms"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-54-39-029Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Expected visible text /Đã nộp 0\\/3/\nWait timed out after 10218ms"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T05-41-43-163Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Expected visible text /Đã nộp 0\\/3/\nWait timed out after 10064ms"
+        }
+      }
+    },
+    {
+      "caseId": "UC018_EXT_DRAFT_SHORT_ANSWER_RELOAD_PERSISTS",
+      "uc": "UC018",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-03T16-26-47-260Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ ''\n- 'persisted-reading-ans'\n"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-19-38-283Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ ''\n- 'persisted-reading-ans'\n"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 13,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Missing visible control .exam-short-answer-input\nWait timed out after 10179ms"
+        }
+      }
+    },
+    {
+      "caseId": "UC018_EXT_MCQ_OPTION_SELECTION",
+      "uc": "UC018",
+      "devices": {
+        "pc": {
+          "status": "PASSED",
+          "run": "pc-2026-12-03T13-13-50-227Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "tablet": {
+          "status": "PASSED",
+          "run": "tablet-2026-12-03T13-09-42-258Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T05-41-43-163Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Missing visible control .exam-options-group\nWait timed out after 10037ms"
+        }
+      }
+    },
+    {
+      "caseId": "UC018_EXT_MIXED_QUESTION_TYPES",
+      "uc": "UC018",
+      "devices": {
+        "pc": {
+          "status": "PASSED",
+          "run": "pc-2026-12-03T13-09-10-421Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "tablet": {
+          "status": "PASSED",
+          "run": "tablet-2026-12-04T03-26-02-529Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Missing visible control .exam-options-group\nWait timed out after 10037ms"
+        }
+      }
+    },
+    {
+      "caseId": "UC018_EXT_PASSAGE_AND_QUESTION_VISIBLE",
+      "uc": "UC018",
+      "devices": {
+        "pc": {
+          "status": "PASSED",
+          "run": "pc-2026-12-03T13-09-10-421Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "tablet": {
+          "status": "PASSED",
+          "run": "tablet-2026-12-05T03-19-38-283Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": null
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 13,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Expected visible text /SRS READING module/i\nWait timed out after 10149ms"
+        }
+      }
+    },
+    {
+      "caseId": "UC018_EXT_PREV_NEXT_BOUNDARY_NAV",
+      "uc": "UC018",
+      "devices": {
+        "pc": {
+          "status": "PASSED",
+          "run": "pc-2026-12-03T13-09-10-421Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "tablet": {
+          "status": "PASSED",
+          "run": "tablet-2026-12-04T03-26-02-529Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 13,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Expected visible text /SRS READING: describe daily practice in English./\nWait timed out after 10262ms"
+        }
+      }
+    },
+    {
+      "caseId": "UC019_EXT_LISTENING_ANSWER_PERSISTS_RELOAD",
+      "uc": "UC019",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-03T16-26-47-260Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ ''\n- 'listening-draft-val'\n"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-19-38-283Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ ''\n- 'listening-draft-val'\n"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ ''\n- 'listening-draft-val'\n"
+        }
+      }
+    },
+    {
+      "caseId": "UC020_EXT_RETURN_FROM_OVERVIEW_TO_WORKSPACE",
+      "uc": "UC020",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-05T13-47-01-574Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ ''\n- 'keep-on-return'\n"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T13-47-39-730Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ ''\n- 'keep-on-return'\n"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T13-48-18-477Z",
+          "images": 13,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Missing visible control .exam-short-answer-input\nWait timed out after 10207ms"
+        }
+      }
+    },
+    {
+      "caseId": "UC021_EXT_CLOSED_ASSIGNMENT_SUBMIT_API_DENIED",
+      "uc": "UC021",
+      "devices": {
+        "pc": {
+          "status": "BLOCKED",
+          "run": "pc-2026-12-03T13-09-10-421Z",
+          "images": 1,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "Error: PATCH /assignments/2818/status: HTTP 400 {\"error\":\"Không thể chuyển sang trạng thái này.\"}"
+        },
+        "tablet": {
+          "status": "PASSED",
+          "run": "tablet-2026-12-05T03-19-38-283Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": null
+        },
+        "mobile": {
+          "status": "PASSED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": null
+        }
+      }
+    },
+    {
+      "caseId": "UC021_EXT_MULTIMODULE_PARTIAL_NO_FINALIZE",
+      "uc": "UC021",
+      "devices": {
+        "pc": {
+          "status": "PASSED",
+          "run": "pc-2026-12-03T13-09-10-421Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "tablet": {
+          "status": "PASSED",
+          "run": "tablet-2026-12-03T13-09-42-258Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T05-41-43-163Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Missing visible control .exam-short-answer-input\nWait timed out after 10096ms"
+        }
+      }
+    },
+    {
+      "caseId": "UC022_EXT_MAX_ATTEMPT_LIMIT_BLOCKED",
+      "uc": "UC022",
+      "devices": {
+        "pc": {
+          "status": "BLOCKED",
+          "run": "pc-2026-12-03T13-09-10-421Z",
+          "images": 1,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "TimeoutError: The operation was aborted due to timeout"
+        },
+        "tablet": {
+          "status": "PASSED",
+          "run": "tablet-2026-12-04T03-26-02-529Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "mobile": {
+          "status": "PASSED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 13,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": null
+        }
+      }
+    },
+    {
+      "caseId": "UC022_EXT_PRESERVE_PREVIOUS_ATTEMPT_DATA",
+      "uc": "UC022",
+      "devices": {
+        "pc": {
+          "status": "PASSED",
+          "run": "pc-2026-12-03T13-09-10-421Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "tablet": {
+          "status": "PASSED",
+          "run": "tablet-2026-12-03T13-09-42-258Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T05-41-43-163Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Missing visible control .exam-short-answer-input\nWait timed out after 10031ms"
+        }
+      }
+    },
+    {
+      "caseId": "UC022_EXT_SINGLE_ACTIVE_IN_PROGRESS",
+      "uc": "UC022",
+      "devices": {
+        "pc": {
+          "status": "PASSED",
+          "run": "pc-2026-12-03T13-09-10-421Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "tablet": {
+          "status": "PASSED",
+          "run": "tablet-2026-12-04T03-26-02-529Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 13,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Missing visible control .exam-short-answer-input\nWait timed out after 10162ms"
+        }
+      }
+    },
+    {
+      "caseId": "UC023_EXT_TEACHER_SUBMISSIONS_SHOWS_SUBMITTED_COUNT",
+      "uc": "UC023",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-04T02-53-22-575Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "TimeoutError: Missing action /^Quản lý bài nộp$|^Manage Submissions$/i\nWait timed out after 10328ms"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-19-38-283Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Missing action /^Quản lý bài nộp$|^Manage Submissions$/i\nWait timed out after 10431ms"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Missing action /^Quản lý bài nộp$|^Manage Submissions$/i\nWait timed out after 10444ms"
+        }
+      }
+    },
+    {
+      "caseId": "UC025_EXT_CRITERIA_SUGGESTION_NON_FINAL",
+      "uc": "UC025",
+      "devices": {
+        "pc": {
+          "status": "PASSED",
+          "run": "pc-2026-12-03T13-09-10-421Z",
+          "images": 10,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "tablet": {
+          "status": "BLOCKED",
+          "run": "tablet-2026-12-03T13-09-42-258Z",
+          "images": 10,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "Blocked: Writing AI service returned FAILED without aiFeedback."
+        },
+        "mobile": {
+          "status": "PASSED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 10,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": null
+        }
+      }
+    },
+    {
+      "caseId": "UC025_EXT_TEACHER_OVERRIDE_AI_WRITING",
+      "uc": "UC025",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-03T16-26-47-260Z",
+          "images": 8,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "Error: GET /gradings/2345: HTTP 502 hotung9108.me | 502: Bad gateway"
+        },
+        "tablet": {
+          "status": "PASSED",
+          "run": "tablet-2026-12-04T03-26-02-529Z",
+          "images": 14,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "mobile": {
+          "status": "BLOCKED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 10,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "Blocked: Native input did not retain requested value: textarea.tsd-feedback-textarea,main textarea"
+        }
+      }
+    },
+    {
+      "caseId": "UC026_AUTO_FULL_TRANSCRIPT",
+      "uc": "UC026",
+      "devices": {
+        "pc": {
+          "status": "PASSED",
+          "run": "pc-2026-12-03T09-52-10-108Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "tablet": {
+          "status": "PASSED",
+          "run": "tablet-2026-12-03T13-09-42-258Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "mobile": {
+          "status": "BLOCKED",
+          "run": "mobile-2026-12-03T13-09-52-445Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "Blocked: Actual Speaking AI returned FAILED after 64s without a transcript; this is not the Selenium wait deadline."
+        }
+      }
+    },
+    {
+      "caseId": "UC026_AUTO_SUGGESTION_NOT_OFFICIAL",
+      "uc": "UC026",
+      "devices": {
+        "pc": {
+          "status": "PASSED",
+          "run": "pc-2026-12-03T09-52-10-108Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "tablet": {
+          "status": "BLOCKED",
+          "run": "tablet-2026-12-03T13-09-42-258Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "Blocked: Actual Speaking AI returned FAILED after 64s without a transcript; this is not the Selenium wait deadline."
+        },
+        "mobile": {
+          "status": "PASSED",
+          "run": "mobile-2026-12-03T13-09-52-445Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        }
+      }
+    },
+    {
+      "caseId": "UC026_AUTO_TEACHER_OVERRIDES_AI",
+      "uc": "UC026",
+      "devices": {
+        "pc": {
+          "status": "PASSED",
+          "run": "pc-2026-12-04T02-53-22-575Z",
+          "images": 11,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "tablet": {
+          "status": "PASSED",
+          "run": "tablet-2026-12-05T03-54-39-029Z",
+          "images": 11,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": null
+        },
+        "mobile": {
+          "status": "BLOCKED",
+          "run": "mobile-2026-12-03T13-09-52-445Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "Blocked: Actual Speaking AI returned FAILED after 63s without a transcript; this is not the Selenium wait deadline."
+        }
+      }
+    },
+    {
+      "caseId": "UC031_AUTO_OFFICIAL_ZERO",
+      "uc": "UC031",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-04T02-53-22-575Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "AssertionError: Expected an actual numeric score cell, got Chưa có điểm"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-54-39-029Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Expected an actual numeric score cell, got Chưa có điểm"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T05-41-43-163Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Expected an actual numeric score cell, got Chưa có điểm"
+        }
+      }
+    },
+    {
+      "caseId": "UC033_EXT_CREATE_AND_READ_STUDENT_EVALUATION",
+      "uc": "UC033",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-03T16-26-47-260Z",
+          "images": 4,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "TimeoutError: Expected route /teacher/dashboard\nWait timed out after 10205ms"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-19-38-283Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "Error: POST /students/9653/evaluations: HTTP 400 {\"error\":\"Dữ liệu không hợp lệ.\"}"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "Error: POST /students/9850/evaluations: HTTP 400 {\"error\":\"Dữ liệu không hợp lệ.\"}"
+        }
+      }
+    },
+    {
+      "caseId": "UC034_AUTO_ZERO_VS_PENDING",
+      "uc": "UC034",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-04T02-53-22-575Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "AssertionError: Expected an actual numeric score cell, got —"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-04T03-26-02-529Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "AssertionError: Expected an actual numeric score cell, got —"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Expected an actual numeric score cell, got —"
+        }
+      }
+    },
+    {
+      "caseId": "UC034_EXT_CLASS_PROGRESS_API_AND_UI_SYNC",
+      "uc": "UC034",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-03T16-26-47-260Z",
+          "images": 4,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "TimeoutError: Expected route /teacher/dashboard\nWait timed out after 10026ms"
+        },
+        "tablet": {
+          "status": "PASSED",
+          "run": "tablet-2026-12-05T03-19-38-283Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": null
+        },
+        "mobile": {
+          "status": "PASSED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": null
+        }
+      }
+    },
+    {
+      "caseId": "UC034_EXT_SEARCH_AND_STATUS_FILTER",
+      "uc": "UC034",
+      "devices": {
+        "pc": {
+          "status": "PASSED",
+          "run": "pc-2026-12-03T13-09-10-421Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-04T03-26-02-529Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "ElementClickInterceptedError: element click intercepted: Element <input class=\"tcd-search-input\" placeholder=\"Tìm kiếm theo tên hoặc mã HV...\" type=\"text\" value=\"Selenium student hdbfdaaede\"> is not clickable at point (30, 781). Other element would receive the click: <nav class=\"sidebar-nav\">...</nav>\n  (Session info: chrome=158.0.8127.108)"
+        },
+        "mobile": {
+          "status": "PASSED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": null
+        }
+      }
+    },
+    {
+      "caseId": "UC035_EXT_TEACHER_DENIED_ADMIN_REPORTS",
+      "uc": "UC035",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-03T16-26-47-260Z",
+          "images": 4,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "TimeoutError: Expected route /teacher/dashboard\nWait timed out after 10156ms"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-19-38-283Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Expected 401/403/404 for teacher GET /reports/overview, got HTTP 200"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Expected 401/403/404 for teacher GET /reports/overview, got HTTP 200"
+        }
+      }
+    },
+    {
+      "caseId": "USER_007_EMAIL",
+      "uc": "UC004",
+      "devices": {
+        "pc": {
+          "status": "BLOCKED",
+          "run": "pc-2026-12-03T13-09-10-421Z",
+          "images": 10,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "Blocked: Native input did not retain requested value: .adm-drawer input[type=email]"
+        },
+        "tablet": {
+          "status": "PASSED",
+          "run": "tablet-2026-12-04T03-26-02-529Z",
+          "images": 10,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "mobile": {
+          "status": "PASSED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 10,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": null
+        }
+      }
+    },
+    {
+      "caseId": "USER_007_NAME",
+      "uc": "UC004",
+      "devices": {
+        "pc": {
+          "status": "BLOCKED",
+          "run": "pc-2026-12-03T13-09-10-421Z",
+          "images": 10,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "Blocked: Native input did not retain requested value: .adm-drawer input[placeholder=\"Nguyễn Văn A...\"]"
+        },
+        "tablet": {
+          "status": "PASSED",
+          "run": "tablet-2026-12-04T03-26-02-529Z",
+          "images": 10,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "mobile": {
+          "status": "PASSED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 10,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": null
+        }
+      }
+    },
+    {
+      "caseId": "USER_013_SIZE",
+      "uc": "UC004",
+      "devices": {
+        "pc": {
+          "status": "BLOCKED",
+          "run": "pc-2026-12-03T15-20-06-159Z",
+          "images": 6,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "Mandatory screenshot/cleanup could not be verified"
+        },
+        "tablet": {
+          "status": "PASSED",
+          "run": "tablet-2026-12-05T03-19-38-283Z",
+          "images": 10,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": null
+        },
+        "mobile": {
+          "status": "PASSED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 10,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": null
+        }
+      }
+    },
+    {
+      "caseId": "USER_014_ADMIN",
+      "uc": "UC004",
+      "devices": {
+        "pc": {
+          "status": "PASSED",
+          "run": "pc-2026-12-03T16-22-34-728Z",
+          "images": 10,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-19-38-283Z",
+          "images": 10,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Control must receive the native click; overlay may still cover it\nWait timed out after 10010ms"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 10,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Control must receive the native click; overlay may still cover it\nWait timed out after 10170ms"
+        }
+      }
+    },
+    {
+      "caseId": "USER_014_TEACHER",
+      "uc": "UC004",
+      "devices": {
+        "pc": {
+          "status": "PASSED",
+          "run": "pc-2026-12-03T15-20-06-159Z",
+          "images": 10,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": null
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-19-38-283Z",
+          "images": 10,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Control must receive the native click; overlay may still cover it\nWait timed out after 10097ms"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 10,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "TimeoutError: Control must receive the native click; overlay may still cover it\nWait timed out after 10170ms"
+        }
+      }
+    },
+    {
+      "caseId": "VIS_UC006_PROFILE_EDIT",
+      "uc": "UC006",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-04T08-39-27-744Z",
+          "images": 22,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: A successful profile update must provide visible feedback"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-04T08-59-28-949Z",
+          "images": 22,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: A successful profile update must provide visible feedback"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T02-16-03-104Z",
+          "images": 22,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: A successful profile update must provide visible feedback"
+        }
+      }
+    },
+    {
+      "caseId": "WRT_DOCX_WORDS_20",
+      "uc": "UC016",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-04T02-53-22-575Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "AssertionError: Invalid document was accepted through final assignment confirmation\n\n1 !== 0\n"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-19-38-283Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Invalid document was accepted through final assignment confirmation\n\n1 !== 0\n"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Invalid document was accepted through final assignment confirmation\n\n1 !== 0\n"
+        }
+      }
+    },
+    {
+      "caseId": "WRT_FILE_SIZE_ABOVE",
+      "uc": "UC016",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-04T02-53-22-575Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "AssertionError: Invalid document was accepted through final assignment confirmation\n\n1 !== 0\n"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-05T03-54-39-029Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Invalid document was accepted through final assignment confirmation\n\n1 !== 0\n"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Invalid document was accepted through final assignment confirmation\n\n1 !== 0\n"
+        }
+      }
+    },
+    {
+      "caseId": "WRT_PDF_WORDS_20",
+      "uc": "UC016",
+      "devices": {
+        "pc": {
+          "status": "FAILED",
+          "run": "pc-2026-12-04T02-53-22-575Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "AssertionError: Invalid document was accepted through final assignment confirmation\n\n1 !== 0\n"
+        },
+        "tablet": {
+          "status": "FAILED",
+          "run": "tablet-2026-12-04T03-26-02-529Z",
+          "images": 7,
+          "asset": "/assets/index-0EoMi4FA.js",
+          "reason": "AssertionError: Invalid document was accepted through final assignment confirmation\n\n1 !== 0\n"
+        },
+        "mobile": {
+          "status": "FAILED",
+          "run": "mobile-2026-12-05T04-12-49-625Z",
+          "images": 7,
+          "asset": "/assets/index-QPrIUpo4.js",
+          "reason": "AssertionError: Invalid document was accepted through final assignment confirmation\n\n1 !== 0\n"
+        }
+      }
+    }
+  ]
+}

@@ -18,15 +18,39 @@ import {csvRows} from "../../../common/csv-evidence.js";
 
 import { score, feedback, save, reason, escapeRegex, aiSuggestion, annotationCard, gradingFixture, editor, grade, manual, classProgress } from "../../../common/flows/grading.js";
 
+async function secondaryTotal(ctx,ui,kind){
+ const label=kind==='users'?/TỔNG(?:\s+SỐ)?\s+NGƯỜI DÙNG|TOTAL USERS/i:/TỔNG(?:\s+SỐ)?\s+BÀI NỘP|TOTAL SUBMISSIONS/i;
+ let observed;
+ try{
+  await ctx.driver.wait(async()=>{
+   const source=await ctx.driver.executeScript(`const events=(window.__srsNetwork||[]).filter(e=>e.status===200);const latest=(path,status)=>events.filter(e=>{if(!e.path.endsWith(path))return false;const q=new URLSearchParams(e.query);return status?q.get('status')===status:!q.get('role')&&!q.get('q');}).at(-1);return arguments[0]==='users'?{users:latest('/admin/users')}:{submitted:latest('/submissions','SUBMITTED'),graded:latest('/submissions','GRADED')};`,kind);
+   const totals=Object.values(source).map(e=>e?.response?.pagination?.total);
+   if(!totals.length||totals.some(v=>!Number.isFinite(v)))return false;
+   const expected=totals.reduce((a,b)=>a+b,0);
+   for(const card of await ctx.driver.findElements(By.css('.metric-card'))){
+    if(!label.test(await card.findElement(By.css('.metric-title')).getText()))continue;
+    const text=await card.findElement(By.css('.metric-value')).getText();
+    const compact=text.replace(/[.,\s]/g,'');const actual=/^\d+$/.test(compact)?Number(compact):null;
+    observed={kind,expected,actual,text,source};return actual===expected;
+   }
+   observed={kind,expected,source,error:'Metric card not found'};return false;
+  },15000,`Report ${kind} must display the exact captured source totals`);
+ }finally{await ctx.evidence('secondary-total-'+kind,observed??{kind,state:'NO_SOURCE_CAPTURED'});}
+ assert.equal(observed.actual,observed.expected);
+}
 
 
 export const cases = {
 RES_008:scenario('admin',async(ctx,ui)=>{await ctx.step('Báo cáo tổng; đối chiếu đúng từng chỉ số, không nhầm tỷ lệ với số lượng',async()=>{
-    await ui.nav('/admin/reports');await ui.ready();const snapshot=await ctx.driver.executeScript('return (window.__srsNetwork||[]).filter(r=>r.path.endsWith("/reports/overview")&&r.status===200).at(-1)');assert.ok(snapshot?.response,'Must capture the report response for the exact UI filters');const expected=snapshot.response;await ctx.evidence('overview',snapshot);
+    await ui.nav('/admin/reports');
+    // The URL can change before React replaces the dashboard. Wait for a
+    // report-specific control instead of asserting against the previous page.
+    await ui.visible('.metric-card .metric-title');await ui.ready();
+    const snapshot=await ctx.driver.executeScript('return (window.__srsNetwork||[]).filter(r=>r.path.endsWith("/reports/overview")&&r.status===200).at(-1)');assert.ok(snapshot?.response,'Must capture the report response for the exact UI filters');const expected=snapshot.response;await ctx.evidence('overview',snapshot);
     for(const [key,label] of [['classCount',/TỔNG LỚP ĐANG THEO DÕI|MONITORED CLASSES/i],['completionRatePercent',/TỶ LỆ HOÀN THÀNH|COMPLETION RATE/i],['averageScorePercent',/ĐIỂM TRUNG BÌNH|AVERAGE SCORE/i],['pendingGradingCount',/CHỜ CHẤM|PENDING GRADING/i]].filter(([key])=>key===ctx.variant.metric)){
       let found=false;for(const card of await ctx.driver.findElements(By.css('.metric-card'))){const title=await card.findElement(By.css('.metric-title')).getText();if(!label.test(title))continue;const value=await card.findElement(By.css('.metric-value')).getText();assert.equal(Number(value.replace('%','').replace(',','.')),Number(expected[key]),`Metric ${key}`);found=true;break;}assert.ok(found,`Missing metric ${key}`);
     }
-    if(ctx.variant.metric==='users')await ui.has(/tổng số người dùng|total users/i);if(ctx.variant.metric==='submissions')await ui.has(/tổng số bài nộp|total submissions/i);if(ctx.variant.metric==='distribution')await ui.has(/phổ điểm|score distribution/i);
+    if(['users','submissions'].includes(ctx.variant.metric))await secondaryTotal(ctx,ui,ctx.variant.metric);if(ctx.variant.metric==='distribution')await ui.has(/phổ điểm|score distribution/i);
   });}),
 RES_009:scenario('admin',async(ctx,ui)=>{await ctx.step('Lọc thời gian không dữ liệu; phải giải thích và gợi ý mở rộng',async()=>{await ui.nav('/admin/reports');let dates=await ctx.driver.findElements(By.css('main input[type=date]'));assert.equal(dates.length,2);await ui.date(dates[0],'1990-01-01');dates=await ctx.driver.findElements(By.css('main input[type=date]'));await ui.date(dates[1],'1990-01-02');await ui.has(/không.*dữ liệu|no.*data/i);await ui.has(/mở rộng|thay đổi.*lọc|expand|adjust.*filter/i);const actual=await ctx.pool.get('admin','/reports/overview?from=1990-01-01&to=1990-01-02');await ctx.evidence('empty-period',actual);assert.equal(actual.assignedAssignmentCount,0);});}),
 RES_010:scenario('admin',async(ctx,ui)=>{await ctx.step('Xuất CSV theo lớp riêng; đối chiếu số liệu với response của chính bộ lọc UI',async()=>{

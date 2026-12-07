@@ -1,0 +1,900 @@
+{
+  "controls": [
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Tổng quan bài thi",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Bài đọc",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Câu hỏi (1/1)",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Highlight",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "1",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": true,
+      "placeholder": "Nhập từ/cụm từ điền vào ô trống #1...",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "text",
+      "value": "banana"
+    },
+    {
+      "disabled": true,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Câu trước",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": true,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Câu sau",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": true,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Hoàn thành & Nộp phần Đọc",
+      "type": "submit",
+      "value": ""
+    }
+  ],
+  "requestBodies": [
+    {
+      "at": "2026-11-30T13:47:53.775Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/users/me"
+    },
+    {
+      "at": "2026-11-30T13:47:53.916Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes?page=1&limit=50"
+    },
+    {
+      "at": "2026-11-30T13:47:54.128Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/795/assignments?page=1&limit=50&status=PUBLISHED"
+    },
+    {
+      "at": "2026-11-30T13:47:54.128Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions?studentId=7116&page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:47:54.203Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes?page=1&limit=50"
+    },
+    {
+      "at": "2026-11-30T13:47:54.299Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/reports/students/7116/progress"
+    },
+    {
+      "at": "2026-11-30T13:47:54.460Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions?studentId=7116&page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:47:54.579Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/795/assignments?page=1&limit=20"
+    },
+    {
+      "at": "2026-11-30T13:47:54.649Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/795/assignments?page=1&limit=50"
+    },
+    {
+      "at": "2026-11-30T13:47:55.385Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/assignments/2265"
+    },
+    {
+      "at": "2026-11-30T13:47:55.385Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions?assignmentId=2265&studentId=7116&page=1&limit=20"
+    },
+    {
+      "at": "2026-11-30T13:47:56.407Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes?page=1&limit=50"
+    },
+    {
+      "at": "2026-11-30T13:47:56.597Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions?studentId=7116&page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:47:56.765Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/795/assignments?page=1&limit=50"
+    },
+    {
+      "at": "2026-11-30T13:47:57.424Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/assignments/2265"
+    },
+    {
+      "at": "2026-11-30T13:47:57.424Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions?assignmentId=2265&studentId=7116&page=1&limit=20"
+    },
+    {
+      "at": "2026-11-30T13:47:58.305Z",
+      "body": null,
+      "method": "POST",
+      "url": "https://api-staging.hotung9108.me/api/v1/assignments/2265/submissions"
+    },
+    {
+      "at": "2026-11-30T13:47:58.946Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/assignments/2265"
+    },
+    {
+      "at": "2026-11-30T13:47:59.135Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/modules/2343"
+    },
+    {
+      "at": "2026-11-30T13:47:59.135Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/modules/2343/questions"
+    },
+    {
+      "at": "2026-11-30T13:47:59.487Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions/1667"
+    },
+    {
+      "at": "2026-11-30T13:48:01.580Z",
+      "body": {
+        "answers": [
+          {
+            "content": {
+              "text": "banana"
+            },
+            "questionId": 1160
+          }
+        ]
+      },
+      "method": "POST",
+      "url": "https://api-staging.hotung9108.me/api/v1/submission-modules/1747/submit"
+    },
+    {
+      "at": "2026-11-30T13:48:02.267Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions/1667"
+    },
+    {
+      "at": "2026-11-30T13:48:02.574Z",
+      "body": null,
+      "method": "POST",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions/1667/submit"
+    },
+    {
+      "at": "2026-11-30T13:48:03.128Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes?page=1&limit=50"
+    },
+    {
+      "at": "2026-11-30T13:48:03.329Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/795/assignments?page=1&limit=50&status=PUBLISHED"
+    },
+    {
+      "at": "2026-11-30T13:48:03.330Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions?studentId=7116&page=1&limit=100"
+    }
+  ],
+  "requests": [
+    {
+      "at": "2026-11-30T13:47:53.775Z",
+      "durationMs": 314,
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "query": "",
+      "response": {
+        "accessToken": "[REDACTED]",
+        "message": "Đăng nhập thành công.",
+        "refreshToken": "[REDACTED]",
+        "user": {
+          "email": "sel1796046423507e079ee-student-5c7bbfbaf9@example.invalid",
+          "fullName": "Selenium student fchbbfbafj",
+          "id": 7116,
+          "role": "STUDENT"
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:53.908Z",
+      "durationMs": 133,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1796046423507e079ee-student-5c7bbfbaf9@example.invalid",
+        "fullName": "Selenium student fchbbfbafj",
+        "id": 7116,
+        "role": "STUDENT",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:54.128Z",
+      "durationMs": 212,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-795",
+            "id": 795,
+            "name": "SEL1796046423507e079ee-Main-6d6caf",
+            "status": "ACTIVE",
+            "teacherId": 7115
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:54.299Z",
+      "durationMs": 171,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?studentId=7116&page=1&limit=100",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:54.398Z",
+      "durationMs": 270,
+      "method": "GET",
+      "path": "/api/v1/classes/795/assignments",
+      "query": "?page=1&limit=50&status=PUBLISHED",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-12-07T13:47:00Z",
+            "id": 2265,
+            "skills": [
+              "READING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL1796046423507e079ee-UI-1796046449414"
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:54.460Z",
+      "durationMs": 257,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-795",
+            "id": 795,
+            "name": "SEL1796046423507e079ee-Main-6d6caf",
+            "status": "ACTIVE",
+            "teacherId": 7115
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:54.580Z",
+      "durationMs": 281,
+      "method": "GET",
+      "path": "/api/v1/reports/students/7116/progress",
+      "query": "",
+      "response": {
+        "classId": null,
+        "scoreTimeline": [],
+        "skillAverages": [],
+        "studentId": 7116,
+        "studentName": "Selenium student fchbbfbafj"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:54.650Z",
+      "durationMs": 190,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?studentId=7116&page=1&limit=100",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:54.806Z",
+      "durationMs": 227,
+      "method": "GET",
+      "path": "/api/v1/classes/795/assignments",
+      "query": "?page=1&limit=20",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-12-07T13:47:00Z",
+            "id": 2265,
+            "skills": [
+              "READING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL1796046423507e079ee-UI-1796046449414"
+          }
+        ],
+        "pagination": {
+          "limit": 20,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:54.843Z",
+      "durationMs": 194,
+      "method": "GET",
+      "path": "/api/v1/classes/795/assignments",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-12-07T13:47:00Z",
+            "id": 2265,
+            "skills": [
+              "READING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL1796046423507e079ee-UI-1796046449414"
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:55.584Z",
+      "durationMs": 199,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?assignmentId=2265&studentId=7116&page=1&limit=20",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 20,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:55.603Z",
+      "durationMs": 219,
+      "method": "GET",
+      "path": "/api/v1/assignments/2265",
+      "query": "",
+      "response": {
+        "id": 2265,
+        "maxSubmissions": 2,
+        "modules": [
+          {
+            "id": 2343,
+            "skill": "READING"
+          }
+        ],
+        "status": "PUBLISHED",
+        "title": "SEL1796046423507e079ee-UI-1796046449414"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:56.597Z",
+      "durationMs": 190,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-795",
+            "id": 795,
+            "name": "SEL1796046423507e079ee-Main-6d6caf",
+            "status": "ACTIVE",
+            "teacherId": 7115
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:56.765Z",
+      "durationMs": 169,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?studentId=7116&page=1&limit=100",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:56.958Z",
+      "durationMs": 193,
+      "method": "GET",
+      "path": "/api/v1/classes/795/assignments",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-12-07T13:47:00Z",
+            "id": 2265,
+            "skills": [
+              "READING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL1796046423507e079ee-UI-1796046449414"
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:57.674Z",
+      "durationMs": 250,
+      "method": "GET",
+      "path": "/api/v1/assignments/2265",
+      "query": "",
+      "response": {
+        "id": 2265,
+        "maxSubmissions": 2,
+        "modules": [
+          {
+            "id": 2343,
+            "skill": "READING"
+          }
+        ],
+        "status": "PUBLISHED",
+        "title": "SEL1796046423507e079ee-UI-1796046449414"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:57.674Z",
+      "durationMs": 250,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?assignmentId=2265&studentId=7116&page=1&limit=20",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 20,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:58.889Z",
+      "durationMs": 585,
+      "method": "POST",
+      "path": "/api/v1/assignments/2265/submissions",
+      "query": "",
+      "response": {
+        "assignmentId": 2265,
+        "attemptNumber": 1,
+        "createdAt": "2026-11-30T13:47:58.598665811Z",
+        "id": 1667,
+        "modules": [
+          {
+            "id": 1747,
+            "moduleId": 2343,
+            "skill": "READING",
+            "status": "IN_PROGRESS"
+          }
+        ],
+        "status": "IN_PROGRESS"
+      },
+      "status": 201
+    },
+    {
+      "at": "2026-11-30T13:47:59.135Z",
+      "durationMs": 190,
+      "method": "GET",
+      "path": "/api/v1/assignments/2265",
+      "query": "",
+      "response": {
+        "id": 2265,
+        "maxSubmissions": 2,
+        "modules": [
+          {
+            "id": 2343,
+            "skill": "READING"
+          }
+        ],
+        "status": "PUBLISHED",
+        "title": "SEL1796046423507e079ee-UI-1796046449414"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:59.486Z",
+      "durationMs": 352,
+      "method": "GET",
+      "path": "/api/v1/modules/2343",
+      "query": "",
+      "response": {
+        "aiInstruction": null,
+        "id": 2343,
+        "instructions": "SRS READING content for daily practice\n\nDaily practice improves vocabulary. An apple is a fruit.",
+        "maxScore": 10,
+        "orderIndex": 1,
+        "skill": "READING",
+        "sourceAudioDownloadUrl": "[REDACTED]",
+        "sourceAudioDurationSeconds": null,
+        "sourceAudioMimeType": null,
+        "sourceAudioStorageKey": null,
+        "sourceAudioUploadStatus": null,
+        "taskType": "QUIZ"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:59.487Z",
+      "durationMs": 352,
+      "method": "GET",
+      "path": "/api/v1/modules/2343/questions",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "content": "Which fruit is mentioned?",
+            "id": 1160,
+            "orderIndex": 1,
+            "questionType": "SHORT_ANSWER",
+            "score": 10
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:48:00.000Z",
+      "durationMs": 514,
+      "method": "GET",
+      "path": "/api/v1/submissions/1667",
+      "query": "",
+      "response": {
+        "assignmentId": 2265,
+        "attemptNumber": 1,
+        "createdAt": "2026-11-30T13:47:58.598666Z",
+        "id": 1667,
+        "modules": [
+          {
+            "grading": {
+              "aiFeedback": null,
+              "finalFeedback": null,
+              "finalScore": null,
+              "id": 1747,
+              "maxScoreSnapshot": 10,
+              "method": "AUTO",
+              "status": "PENDING"
+            },
+            "id": 1747,
+            "moduleId": 2343,
+            "skill": "READING",
+            "status": "IN_PROGRESS",
+            "taskType": "QUIZ"
+          }
+        ],
+        "status": "IN_PROGRESS",
+        "studentId": 7116,
+        "submittedAt": null
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:48:02.267Z",
+      "durationMs": 688,
+      "method": "POST",
+      "path": "/api/v1/submission-modules/1747/submit",
+      "query": "",
+      "response": {
+        "answers": [
+          {
+            "audioMimeType": null,
+            "audioStorageKey": null,
+            "audioUploadStatus": null,
+            "content": {
+              "text": "banana"
+            },
+            "docMimeType": null,
+            "docStorageKey": null,
+            "docUploadStatus": null,
+            "id": 1582,
+            "questionId": 1160
+          }
+        ],
+        "message": "Đã nộp phần làm bài.",
+        "status": "SUBMITTED",
+        "submissionModuleId": 1747
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:48:02.574Z",
+      "durationMs": 307,
+      "method": "GET",
+      "path": "/api/v1/submissions/1667",
+      "query": "",
+      "response": {
+        "assignmentId": 2265,
+        "attemptNumber": 1,
+        "createdAt": "2026-11-30T13:47:58.598666Z",
+        "id": 1667,
+        "modules": [
+          {
+            "grading": {
+              "aiFeedback": null,
+              "finalFeedback": null,
+              "finalScore": null,
+              "id": 1747,
+              "maxScoreSnapshot": 10,
+              "method": "AUTO",
+              "status": "PENDING"
+            },
+            "id": 1747,
+            "moduleId": 2343,
+            "skill": "READING",
+            "status": "SUBMITTED",
+            "taskType": "QUIZ"
+          }
+        ],
+        "status": "IN_PROGRESS",
+        "studentId": 7116,
+        "submittedAt": null
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:48:03.125Z",
+      "durationMs": 551,
+      "method": "POST",
+      "path": "/api/v1/submissions/1667/submit",
+      "query": "",
+      "response": {
+        "message": "Nộp bài thành công.",
+        "status": "SUBMITTED",
+        "submittedAt": "2026-11-30T13:48:02.832144907Z"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:48:03.330Z",
+      "durationMs": 201,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-795",
+            "id": 795,
+            "name": "SEL1796046423507e079ee-Main-6d6caf",
+            "status": "ACTIVE",
+            "teacherId": 7115
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:48:03.594Z",
+      "durationMs": 265,
+      "method": "GET",
+      "path": "/api/v1/classes/795/assignments",
+      "query": "?page=1&limit=50&status=PUBLISHED",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-12-07T13:47:00Z",
+            "id": 2265,
+            "skills": [
+              "READING"
+            ],
+            "status": "PUBLISHED",
+            "title": "SEL1796046423507e079ee-UI-1796046449414"
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:48:03.642Z",
+      "durationMs": 313,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?studentId=7116&page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "assignmentId": 2265,
+            "attemptNumber": 1,
+            "id": 1667,
+            "modules": [
+              {
+                "grading": {
+                  "finalScore": 0,
+                  "maxScoreSnapshot": 10,
+                  "status": "COMPLETED"
+                },
+                "id": 1747,
+                "moduleId": 2343,
+                "skill": "READING",
+                "status": "GRADED",
+                "taskType": "QUIZ"
+              }
+            ],
+            "status": "SUBMITTED",
+            "studentId": 7116,
+            "submittedAt": "2026-11-30T13:48:02.832145Z"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    }
+  ],
+  "text": "Tổng quan bài thi\nTrang chủ\nDanh sách bài tập\nSEL1796046423507e079ee-UI-1796046449414\nKỸ NĂNG ĐỌC\nNộp bài thành công! Đang chuyển đến màn hình kết quả...\nREADING PASSAGE\nHighlight\nSEL1796046423507e079ee-UI-1796046449414\n\nĐọc đoạn văn sau và trả lời các câu hỏi từ 1 đến 1.\n\nPARAGRAPH 1\n\nSRS READING content for daily practice\n\nPARAGRAPH 2\n\nDaily practice improves vocabulary. An apple is a fruit.\n\nDanh sách câu hỏi (1 - 1)\nChọn đáp án đúng nhất cho từng câu\n1 / 1 đã làm\n1\n1\nTRẢ LỜI NGẮN\n\nWhich fruit is mentioned?\n\nĐiền đáp án cho ô trống [1]:\n(Không quá 3 từ / Chữ số)\nCâu trước\nCâu sau\nHoàn thành & Nộp phần Đọc",
+  "url": "https://staging.hotung9108.me/student/assignments/reading/2265?submissionId=1667&moduleId=2343"
+}

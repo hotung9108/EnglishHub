@@ -1,0 +1,450 @@
+[
+  {
+    "runId": 40,
+    "at": "2026-12-03T09:43:32.805Z",
+    "cases": 35,
+    "uniqueCases": 35,
+    "attachments": 167,
+    "stats": {
+      "total": 35,
+      "statuses": {
+        "passed": 32,
+        "failed": 1,
+        "blocked": 2
+      },
+      "untested": 0,
+      "passed": 32,
+      "failed": 1,
+      "blocked": 2,
+      "skipped": 0,
+      "retest": 0,
+      "in_progress": 0,
+      "invalid": 0
+    },
+    "relPath": "pc-2026-12-03T09-25-58-021Z\\qase-publication\\verification.json"
+  },
+  {
+    "runId": 41,
+    "at": "2026-12-03T09:55:16.876Z",
+    "cases": 2,
+    "uniqueCases": 2,
+    "attachments": 22,
+    "stats": {
+      "total": 2,
+      "statuses": {
+        "passed": 2
+      },
+      "untested": 0,
+      "passed": 2,
+      "failed": 0,
+      "blocked": 0,
+      "skipped": 0,
+      "retest": 0,
+      "in_progress": 0,
+      "invalid": 0
+    },
+    "relPath": "pc-2026-12-03T09-45-49-373Z\\qase-publication\\verification.json"
+  },
+  {
+    "runId": 44,
+    "at": "2026-12-03T13:48:19.202Z",
+    "cases": 8,
+    "uniqueCases": 8,
+    "attachments": 106,
+    "stats": {
+      "total": 8,
+      "statuses": {
+        "passed": 8
+      },
+      "untested": 0,
+      "passed": 8,
+      "failed": 0,
+      "blocked": 0,
+      "skipped": 0,
+      "retest": 0,
+      "in_progress": 0,
+      "invalid": 0
+    },
+    "relPath": "pc-visual-additions-canonical-publication\\verification.json"
+  },
+  {
+    "runId": 45,
+    "at": "2026-12-03T13:48:47.490Z",
+    "cases": 8,
+    "uniqueCases": 8,
+    "attachments": 106,
+    "stats": {
+      "total": 8,
+      "statuses": {
+        "passed": 8
+      },
+      "untested": 0,
+      "passed": 8,
+      "failed": 0,
+      "blocked": 0,
+      "skipped": 0,
+      "retest": 0,
+      "in_progress": 0,
+      "invalid": 0
+    },
+    "relPath": "tablet-2026-12-03T13-31-11-840Z\\qase-publication\\verification.json"
+  },
+  {
+    "runId": 46,
+    "at": "2026-12-03T13:49:11.253Z",
+    "cases": 8,
+    "uniqueCases": 8,
+    "attachments": 106,
+    "stats": {
+      "total": 8,
+      "statuses": {
+        "passed": 8
+      },
+      "untested": 0,
+      "passed": 8,
+      "failed": 0,
+      "blocked": 0,
+      "skipped": 0,
+      "retest": 0,
+      "in_progress": 0,
+      "invalid": 0
+    },
+    "relPath": "mobile-2026-12-03T13-33-24-825Z\\qase-publication\\verification.json"
+  },
+  {
+    "runId": 51,
+    "at": "2026-12-04T03:22:09.095Z",
+    "cases": 3,
+    "uniqueCases": 3,
+    "attachments": 3,
+    "stats": {
+      "total": 3,
+      "statuses": {
+        "failed": 2,
+        "blocked": 1
+      },
+      "untested": 0,
+      "passed": 0,
+      "failed": 2,
+      "blocked": 1,
+      "skipped": 0,
+      "retest": 0,
+      "in_progress": 0,
+      "invalid": 0
+    },
+    "relPath": "pc-2026-12-04T03-08-35-302Z\\qase-publication\\verification.json"
+  },
+  {
+    "runId": 52,
+    "at": "2026-12-04T03:27:55.889Z",
+    "cases": 1,
+    "uniqueCases": 1,
+    "attachments": 1,
+    "stats": {
+      "total": 1,
+      "statuses": {
+        "passed": 1
+      },
+      "untested": 0,
+      "passed": 1,
+      "failed": 0,
+      "blocked": 0,
+      "skipped": 0,
+      "retest": 0,
+      "in_progress": 0,
+      "invalid": 0
+    },
+    "relPath": "pc-2026-12-04T03-10-32-802Z\\qase-publication\\verification.json"
+  },
+  {
+    "runId": 53,
+    "at": "2026-12-05T06:29:29.711Z",
+    "cases": 3,
+    "uniqueCases": 3,
+    "attachments": 3,
+    "stats": {
+      "total": 3,
+      "statuses": {
+        "passed": 3
+      },
+      "untested": 0,
+      "passed": 3,
+      "failed": 0,
+      "blocked": 0,
+      "skipped": 0,
+      "retest": 0,
+      "in_progress": 0,
+      "invalid": 0
+    },
+    "relPath": "pc-2026-12-04T08-54-55-386Z\\qase-publication\\verification.json"
+  },
+  {
+    "runId": 54,
+    "at": "2026-12-05T06:29:35.975Z",
+    "cases": 1,
+    "uniqueCases": 1,
+    "attachments": 1,
+    "stats": {
+      "total": 1,
+      "statuses": {
+        "passed": 1
+      },
+      "untested": 0,
+      "passed": 1,
+      "failed": 0,
+      "blocked": 0,
+      "skipped": 0,
+      "retest": 0,
+      "in_progress": 0,
+      "invalid": 0
+    },
+    "relPath": "tablet-2026-12-05T05-53-20-772Z\\qase-publication\\verification.json"
+  },
+  {
+    "runId": 55,
+    "at": "2026-12-05T06:29:39.621Z",
+    "cases": 1,
+    "uniqueCases": 1,
+    "attachments": 1,
+    "stats": {
+      "total": 1,
+      "statuses": {
+        "passed": 1
+      },
+      "untested": 0,
+      "passed": 1,
+      "failed": 0,
+      "blocked": 0,
+      "skipped": 0,
+      "retest": 0,
+      "in_progress": 0,
+      "invalid": 0
+    },
+    "relPath": "mobile-2026-12-05T06-09-02-816Z\\qase-publication\\verification.json"
+  },
+  {
+    "runId": 56,
+    "at": "2026-12-05T06:35:11.281Z",
+    "cases": 4,
+    "uniqueCases": 4,
+    "attachments": 4,
+    "stats": {
+      "total": 4,
+      "statuses": {
+        "passed": 4
+      },
+      "untested": 0,
+      "passed": 4,
+      "failed": 0,
+      "blocked": 0,
+      "skipped": 0,
+      "retest": 0,
+      "in_progress": 0,
+      "invalid": 0
+    },
+    "relPath": "pc-2026-12-05T02-21-22-631Z\\qase-publication\\verification.json"
+  },
+  {
+    "runId": 57,
+    "at": "2026-12-05T06:35:41.428Z",
+    "cases": 4,
+    "uniqueCases": 4,
+    "attachments": 4,
+    "stats": {
+      "total": 4,
+      "statuses": {
+        "passed": 4
+      },
+      "untested": 0,
+      "passed": 4,
+      "failed": 0,
+      "blocked": 0,
+      "skipped": 0,
+      "retest": 0,
+      "in_progress": 0,
+      "invalid": 0
+    },
+    "relPath": "tablet-2026-12-05T02-38-47-455Z\\qase-publication\\verification.json"
+  },
+  {
+    "runId": 58,
+    "at": "2026-12-05T06:35:57.510Z",
+    "cases": 4,
+    "uniqueCases": 4,
+    "attachments": 4,
+    "stats": {
+      "total": 4,
+      "statuses": {
+        "passed": 2,
+        "failed": 2
+      },
+      "untested": 0,
+      "passed": 2,
+      "failed": 2,
+      "blocked": 0,
+      "skipped": 0,
+      "retest": 0,
+      "in_progress": 0,
+      "invalid": 0
+    },
+    "relPath": "mobile-2026-12-05T02-55-01-976Z\\qase-publication\\verification.json"
+  },
+  {
+    "runId": 59,
+    "at": "2026-12-05T06:35:26.235Z",
+    "cases": 9,
+    "uniqueCases": 9,
+    "attachments": 9,
+    "stats": {
+      "total": 9,
+      "statuses": {
+        "passed": 7,
+        "failed": 2
+      },
+      "untested": 0,
+      "passed": 7,
+      "failed": 2,
+      "blocked": 0,
+      "skipped": 0,
+      "retest": 0,
+      "in_progress": 0,
+      "invalid": 0
+    },
+    "relPath": "tablet-2026-12-04T08-59-28-949Z\\qase-publication\\verification.json"
+  },
+  {
+    "runId": 60,
+    "at": "2026-12-05T06:36:19.328Z",
+    "cases": 10,
+    "uniqueCases": 10,
+    "attachments": 10,
+    "stats": {
+      "total": 10,
+      "statuses": {
+        "passed": 8,
+        "failed": 2
+      },
+      "untested": 0,
+      "passed": 8,
+      "failed": 2,
+      "blocked": 0,
+      "skipped": 0,
+      "retest": 0,
+      "in_progress": 0,
+      "invalid": 0
+    },
+    "relPath": "mobile-2026-12-05T02-16-03-104Z\\qase-publication\\verification.json"
+  },
+  {
+    "runId": 61,
+    "at": "2026-12-05T06:36:48.276Z",
+    "cases": 6,
+    "uniqueCases": 6,
+    "attachments": 6,
+    "stats": {
+      "total": 6,
+      "statuses": {
+        "passed": 3,
+        "failed": 3
+      },
+      "untested": 0,
+      "passed": 3,
+      "failed": 3,
+      "blocked": 0,
+      "skipped": 0,
+      "retest": 0,
+      "in_progress": 0,
+      "invalid": 0
+    },
+    "relPath": "pc-2026-12-05T03-05-09-663Z\\qase-publication\\verification.json"
+  },
+  {
+    "runId": 62,
+    "at": "2026-12-05T13:48:33.214Z",
+    "cases": 2,
+    "uniqueCases": 2,
+    "attachments": 2,
+    "stats": {
+      "total": 2,
+      "statuses": {
+        "passed": 1,
+        "failed": 1
+      },
+      "untested": 0,
+      "passed": 1,
+      "failed": 1,
+      "blocked": 0,
+      "skipped": 0,
+      "retest": 0,
+      "in_progress": 0,
+      "invalid": 0
+    },
+    "relPath": "pc-2026-12-05T13-38-46-994Z\\qase-publication\\verification.json"
+  },
+  {
+    "runId": 63,
+    "at": "2026-12-05T13:51:26.371Z",
+    "cases": 1,
+    "uniqueCases": 1,
+    "attachments": 1,
+    "stats": {
+      "total": 1,
+      "statuses": {
+        "failed": 1
+      },
+      "untested": 0,
+      "passed": 0,
+      "failed": 1,
+      "blocked": 0,
+      "skipped": 0,
+      "retest": 0,
+      "in_progress": 0,
+      "invalid": 0
+    },
+    "relPath": "pc-2026-12-05T13-47-01-574Z\\qase-publication\\verification.json"
+  },
+  {
+    "runId": 64,
+    "at": "2026-12-05T13:51:29.200Z",
+    "cases": 1,
+    "uniqueCases": 1,
+    "attachments": 1,
+    "stats": {
+      "total": 1,
+      "statuses": {
+        "failed": 1
+      },
+      "untested": 0,
+      "passed": 0,
+      "failed": 1,
+      "blocked": 0,
+      "skipped": 0,
+      "retest": 0,
+      "in_progress": 0,
+      "invalid": 0
+    },
+    "relPath": "tablet-2026-12-05T13-47-39-730Z\\qase-publication\\verification.json"
+  },
+  {
+    "runId": 65,
+    "at": "2026-12-05T13:51:51.405Z",
+    "cases": 1,
+    "uniqueCases": 1,
+    "attachments": 1,
+    "stats": {
+      "total": 1,
+      "statuses": {
+        "failed": 1
+      },
+      "untested": 0,
+      "passed": 0,
+      "failed": 1,
+      "blocked": 0,
+      "skipped": 0,
+      "retest": 0,
+      "in_progress": 0,
+      "invalid": 0
+    },
+    "relPath": "mobile-2026-12-05T13-48-18-477Z\\qase-publication\\verification.json"
+  }
+]

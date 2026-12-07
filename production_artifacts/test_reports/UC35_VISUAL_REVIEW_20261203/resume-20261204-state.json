@@ -1,0 +1,75 @@
+{
+  "startedAt": "2026-12-04T02:50:12.758813+00:00",
+  "status": "DEFERRED_NEEDS_REVIEW",
+  "tasks": [
+    {
+      "task": {
+        "id": "mobile-listening-dashboard-readiness",
+        "device": "mobile",
+        "journeys": true,
+        "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-20261204-listening-selection.json",
+        "reason": "Previous mobile Listening stopped on blank class page; require visible stable dashboard before navigation. Retain previous FAILED."
+      },
+      "startedAt": "2026-12-04T02:50:13.296689+00:00",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-mobile-listening-dashboard-readiness-20261204-025013.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-mobile-listening-dashboard-readiness-20261204-025013.stderr.log",
+      "status": "EXECUTION_RECORDED",
+      "pid": 25156,
+      "lastProcessPollAt": "2026-12-04T02:53:16.439247+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "mobile-2026-12-04T02-50-13-908Z",
+      "counts": {
+        "PASSED": 0,
+        "FAILED": 0,
+        "BLOCKED": 1,
+        "SKIPPED": 0
+      },
+      "results": 1,
+      "total": 1,
+      "cleanupErrors": []
+    },
+    {
+      "task": {
+        "id": "pc-environment-530-retest",
+        "device": "pc",
+        "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-20261204-environment-pc.json",
+        "reason": "Previous case could not execute due Cloudflare 530; new run preserves old results"
+      },
+      "startedAt": "2026-12-04T02:53:21.986487+00:00",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-pc-environment-530-retest-20261204-025321.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-pc-environment-530-retest-20261204-025321.stderr.log",
+      "status": "EXECUTION_RECORDED",
+      "pid": 30880,
+      "lastProcessPollAt": "2026-12-04T03:06:07.068097+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "pc-2026-12-04T02-53-22-575Z",
+      "counts": {
+        "PASSED": 11,
+        "FAILED": 18,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "results": 29,
+      "total": 29,
+      "cleanupErrors": [
+        {
+          "resource": {
+            "type": "assignment",
+            "id": 3030,
+            "classId": 1012,
+            "owner": "teacher",
+            "state": "CREATED"
+          },
+          "error": "Identity changed; refuse cleanup\n+ actual - expected\n\n+ 'SEL179635280517416d0f4-EmptyDraft'\n- undefined\n"
+        }
+      ]
+    }
+  ],
+  "availableMemory": {
+    "physicalMiB": 4126,
+    "commitMiB": 7571
+  },
+  "endedAt": "2026-12-04T03:06:18.675388+00:00"
+}

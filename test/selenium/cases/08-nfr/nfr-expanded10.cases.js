@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { By } from 'selenium-webdriver';
 import { scenario } from '../../common/ui/ui.js';
+import { Blocked } from '../../common/runner/core.js';
 import { labels } from '../../common/flows/support/common/nfr.js';
 import { readFile, stat } from 'node:fs/promises';
 import { resolve } from 'node:path';
@@ -22,9 +23,18 @@ export const cases = {
     await ctx.step('Kiểm tra hiển thị biểu mẫu Đặt lại mật khẩu (/reset-password)', async () => {
       await ctx.driver.get(new URL('/reset-password', ctx.baseUrl).href);
       await ui.ready();
-      const text = await ui.text('body');
-      assert.ok(text.trim().length > 0, 'Reset password page must render readable guidance or form');
-      await ctx.evidence('reset-password-ui', { url: await ctx.driver.getCurrentUrl() });
+      await ui.path('/reset-password');
+      await ui.visible('input[type=password]');
+      const fields = await labels(ctx, 'main form, form');
+      assert.equal(fields.filter(field => field.type === 'password').length, 2,
+        'Reset must expose new-password and confirmation controls');
+      assert.ok(fields.every(field => field.visible && field.label), 'Reset controls need visible labels');
+      await ctx.evidence('reset-password-ui', {
+        url: await ctx.driver.getCurrentUrl(), fields,
+        verified: 'Initial reset form labels only',
+        missingFixture: 'Real valid password-reset token for a dedicated account',
+      });
+      throw new Blocked('Đã kiểm form/nhãn, nhưng thiếu token reset thật còn hiệu lực cho tài khoản thử nghiệm; chưa xác minh luồng reset hợp lệ. Không dùng body không rỗng để PASS hoặc dựng token giả.');
     });
   }),
 
@@ -109,13 +119,24 @@ export const cases = {
     await ctx.step('Kiểm tra bộ lọc không có kết quả trên Nhật ký chấm điểm (/admin/audit/gradings)', async () => {
       await ui.nav('/admin/audit/gradings');
       await ui.ready();
-      const inputs = await ctx.driver.findElements(By.css('main input[type=search], main input[type=text]'));
-      if (inputs.length) {
-        await inputs[0].sendKeys('zzzzz_no_audit_999');
-        await ui.ready();
-        await ui.has(/Không có|Không tìm thấy|No .*found|No records|0/i);
-      }
-      await ctx.evidence('audit-gradings-empty-filter', { hasSearchInput: inputs.length > 0 });
+      const search = 'main input.adm-search-input';
+      await ui.visible(search);
+      const baselineRows = await ctx.driver.findElements(By.css('main .adm-table tbody tr'));
+      if (!baselineRows.length) throw new Blocked('Cần ít nhất một hồ sơ chấm điểm trong danh sách gốc để kiểm xóa bộ lọc khôi phục dữ liệu; danh sách rỗng không chứng minh restore.');
+      const baselineId = (await baselineRows[0].findElement(By.css('td')).getText()).trim();
+      assert.ok(baselineId, 'Baseline grading must expose its identifier');
+      await ui.fill(search, 'zzzzz_no_audit_999');
+      await ui.ready();
+      await ui.has(/Không tìm thấy hồ sơ chấm điểm|No grading records found/i);
+      assert.equal((await ctx.driver.findElements(By.css('main .adm-table tbody tr'))).length, 0,
+        'Unmatched search must remove result rows');
+      await ui.button(/^(Đặt lại bộ lọc|Reset Filters)$/i);
+      await ui.ready();
+      assert.equal(await (await ui.visible(search)).getAttribute('value'), '', 'Reset must clear search');
+      assert.ok((await ui.text('main')).includes(baselineId), 'Reset must restore the original grading record');
+      await ctx.evidence('audit-gradings-empty-filter', {
+        baselineCount: baselineRows.length, baselineId, searchCleared: true, originalRecordRestored: true,
+      });
     });
   }),
 

@@ -35,7 +35,7 @@ async function classForm(ctx, ui, name, start, end) {
   await ui.button(/^(Tiếp theo|Tiếp tục|Next|Continue)/i);
   await ui.button(/^(Đổi giáo viên|Change|-- Tìm và chọn Giảng viên phụ trách --|-- Search & Select Instructor --)$/i);
   await ui.fill('input[placeholder="Tìm theo tên, email hoặc mã GV..."],input[placeholder="Search by name, email or code..."]', ctx.pool.users.teacher.email);
-  const teacher=await ctx.driver.wait(async()=>{for(const e of await ctx.driver.findElements(By.css('main div[role=option],main div.cursor-pointer')))if((await e.getText()).includes(ctx.pool.users.teacher.email))return e;return false;},10000,'Exact teacher option in picker');await teacher.click();
+  const teacher=await ctx.driver.wait(async()=>{for(const e of await ctx.driver.findElements(By.css('.tp-item,.tp-option,main div[role=option],main div.cursor-pointer')))if((await e.getText()).includes(ctx.pool.users.teacher.email))return e;return false;},10000,'Exact teacher option in picker');await teacher.click();
   await ui.button(/^(Tiếp theo|Tiếp tục|Next|Continue)/i);
 }
 async function reserveClass(ctx) {

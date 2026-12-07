@@ -1,0 +1,21 @@
+[
+  {
+    "at": "2026-11-30T13:47:59.487Z",
+    "durationMs": 352,
+    "method": "GET",
+    "path": "/api/v1/modules/2343/questions",
+    "query": "",
+    "response": {
+      "data": [
+        {
+          "content": "Which fruit is mentioned?",
+          "id": 1160,
+          "orderIndex": 1,
+          "questionType": "SHORT_ANSWER",
+          "score": 10
+        }
+      ]
+    },
+    "status": 200
+  }
+]

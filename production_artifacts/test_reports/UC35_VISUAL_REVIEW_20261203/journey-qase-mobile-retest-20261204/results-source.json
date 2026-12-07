@@ -1,0 +1,34 @@
+[
+  {
+    "case_id": 8030,
+    "device": "mobile",
+    "status": "blocked",
+    "comment": "Lượt UI thực tế mobile-2026-12-04T02-38-13-082Z; UI_E2E_READING; mobile; viewport {'width': 390, 'height': 844, 'mobile': False}.\nThời gian: 2026-12-04T02:38:31.517Z → 2026-12-04T02:40:57.102Z.\nKết quả procedure: BLOCKED. Actual: Blocked: ORACLE_REVIEW_480: parent enum requires contract review; inspect completed behavioural checkpoints separately..\n91 ảnh trong ZIP, kèm execution/checkpoint/state JSON; 15 trạng thái có identity. Bước log đạt 23/23; số bước đạt không đổi kết luận toàn case.\nCác checkpoint nghiệp vụ đã chạy; BLOCKED tại oracle enum cha #480, chưa kết luận toàn ca PASS.\nProcedure SHA256 83b1a41ad8a2010d4a59adc4886931bee8dcba8bf950a4019cfbecae9a900b5b. Triển khai {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-04T02:38:22.882Z'}; SHA triển khai NOT_VERIFIED. Tablet/mobile chỉ mô phỏng CSS viewport/touch Chrome, chưa phải thiết bị thật.\nMột E2E không đại diện mọi luồng UC. Đây là kết quả mới, giữ nguyên lịch sử FAIL/BLOCKED. Quan sát chính sách đáp án #481 được ghi riêng ở EAM-8034, chưa chạy đủ mọi biến thể.\n",
+    "time_ms": 145586,
+    "filename": "mobile-UI_E2E_READING-all-evidence.zip"
+  },
+  {
+    "case_id": 8031,
+    "device": "mobile",
+    "status": "blocked",
+    "comment": "Lượt UI thực tế mobile-2026-12-04T02-50-13-908Z; UI_E2E_LISTENING; mobile; viewport {'width': 390, 'height': 844, 'mobile': False}.\nThời gian: 2026-12-04T02:50:24.116Z → 2026-12-04T02:53:07.531Z.\nKết quả procedure: BLOCKED. Actual: Blocked: ORACLE_REVIEW_480: parent enum requires contract review; inspect completed behavioural checkpoints separately..\n81 ảnh trong ZIP, kèm execution/checkpoint/state JSON; 16 trạng thái có identity. Bước log đạt 19/19; số bước đạt không đổi kết luận toàn case.\nCác checkpoint nghiệp vụ đã chạy; BLOCKED tại oracle enum cha #480, chưa kết luận toàn ca PASS.\nProcedure SHA256 2a9c20e935f91db253eda612130cda6eb451b1266fdf26fdf310e4e4e94e5b9e. Triển khai {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-04T02:50:16.802Z'}; SHA triển khai NOT_VERIFIED. Tablet/mobile chỉ mô phỏng CSS viewport/touch Chrome, chưa phải thiết bị thật.\nMột E2E không đại diện mọi luồng UC. Đây là kết quả mới, giữ nguyên lịch sử FAIL/BLOCKED. Quan sát chính sách đáp án #481 được ghi riêng ở EAM-8034, chưa chạy đủ mọi biến thể.\n",
+    "time_ms": 163414,
+    "filename": "mobile-UI_E2E_LISTENING-all-evidence.zip"
+  },
+  {
+    "case_id": 8032,
+    "device": "mobile",
+    "status": "blocked",
+    "comment": "Lượt UI thực tế mobile-2026-12-04T02-38-13-082Z; UI_E2E_WRITING; mobile; viewport {'width': 390, 'height': 844, 'mobile': False}.\nThời gian: 2026-12-04T02:41:35.283Z → 2026-12-04T02:44:36.389Z.\nKết quả procedure: BLOCKED. Actual: Blocked: ORACLE_REVIEW_480: parent enum requires contract review; inspect completed behavioural checkpoints separately..\n85 ảnh trong ZIP, kèm execution/checkpoint/state JSON; 18 trạng thái có identity. Bước log đạt 19/19; số bước đạt không đổi kết luận toàn case.\nCác checkpoint nghiệp vụ đã chạy; BLOCKED tại oracle enum cha #480, chưa kết luận toàn ca PASS.\nProcedure SHA256 83b1a41ad8a2010d4a59adc4886931bee8dcba8bf950a4019cfbecae9a900b5b. Triển khai {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-04T02:38:22.882Z'}; SHA triển khai NOT_VERIFIED. Tablet/mobile chỉ mô phỏng CSS viewport/touch Chrome, chưa phải thiết bị thật.\nMột E2E không đại diện mọi luồng UC. Đây là kết quả mới, giữ nguyên lịch sử FAIL/BLOCKED. Quan sát chính sách đáp án #481 được ghi riêng ở EAM-8034, chưa chạy đủ mọi biến thể.\n",
+    "time_ms": 181106,
+    "filename": "mobile-UI_E2E_WRITING-all-evidence.zip"
+  },
+  {
+    "case_id": 8033,
+    "device": "mobile",
+    "status": "blocked",
+    "comment": "Lượt UI thực tế mobile-2026-12-04T02-38-13-082Z; UI_E2E_SPEAKING; mobile; viewport {'width': 390, 'height': 844, 'mobile': False}.\nThời gian: 2026-12-04T02:44:36.978Z → 2026-12-04T02:47:04.034Z.\nKết quả procedure: BLOCKED. Actual: Blocked: ORACLE_REVIEW_480: parent enum requires contract review; inspect completed behavioural checkpoints separately..\n85 ảnh trong ZIP, kèm execution/checkpoint/state JSON; 18 trạng thái có identity. Bước log đạt 19/19; số bước đạt không đổi kết luận toàn case.\nCác checkpoint nghiệp vụ đã chạy; BLOCKED tại oracle enum cha #480, chưa kết luận toàn ca PASS.\nProcedure SHA256 83b1a41ad8a2010d4a59adc4886931bee8dcba8bf950a4019cfbecae9a900b5b. Triển khai {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-04T02:38:22.882Z'}; SHA triển khai NOT_VERIFIED. Tablet/mobile chỉ mô phỏng CSS viewport/touch Chrome, chưa phải thiết bị thật.\nMột E2E không đại diện mọi luồng UC. Đây là kết quả mới, giữ nguyên lịch sử FAIL/BLOCKED. Quan sát chính sách đáp án #481 được ghi riêng ở EAM-8034, chưa chạy đủ mọi biến thể.\n",
+    "time_ms": 147057,
+    "filename": "mobile-UI_E2E_SPEAKING-all-evidence.zip"
+  }
+]

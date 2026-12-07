@@ -1,0 +1,45 @@
+{
+  "preparedAt": "2026-12-04T02:41:23.066850+00:00",
+  "sourceQueue": "serial-queue-plan.json",
+  "scope": "Remaining evidence batches only, not full 35 UC acceptance",
+  "tasks": [
+    {
+      "id": "mobile-listening-dashboard-readiness",
+      "device": "mobile",
+      "journeys": true,
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-20261204-listening-selection.json",
+      "reason": "Previous mobile Listening stopped on blank class page; require visible stable dashboard before navigation. Retain previous FAILED."
+    },
+    {
+      "id": "pc-environment-530-retest",
+      "device": "pc",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-20261204-environment-pc.json",
+      "reason": "Previous case could not execute due Cloudflare 530; new run preserves old results"
+    },
+    {
+      "id": "tablet-remaining",
+      "device": "tablet",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/serial-tablet-remaining-selection.json",
+      "reason": "Missing UI evidence"
+    },
+    {
+      "id": "tablet-retest",
+      "device": "tablet",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/serial-tablet-retest-selection.json",
+      "reason": "One retest with current procedure, corrected PDF fixtures and serial resource configuration"
+    },
+    {
+      "id": "mobile-remaining",
+      "device": "mobile",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/serial-mobile-remaining-selection.json",
+      "reason": "Missing UI evidence"
+    },
+    {
+      "id": "mobile-retest",
+      "device": "mobile",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/serial-mobile-retest-selection.json",
+      "reason": "One retest with current procedure, corrected PDF fixtures and serial resource configuration"
+    }
+  ],
+  "supersedesUnexecutedPlan": "resume-20261204-plan.json"
+}

@@ -56,8 +56,8 @@ import java.util.UUID;
 import java.util.stream.Stream;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.condition.DisabledIfSystemProperty;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.Arguments;
 import org.junit.jupiter.params.provider.EnumSource;
@@ -86,7 +86,7 @@ import software.amazon.awssdk.services.s3.S3Configuration;
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.PersistenceContext;
 
-@Testcontainers
+@Testcontainers(disabledWithoutDocker = true)
 @SpringBootTest
 @AutoConfigureMockMvc
 @Transactional
@@ -628,8 +628,7 @@ class ModuleApiIntegrationTest {
 				.andExpect(jsonPath("$.error").value("Không thể xoá module đã có bài nộp."));
 	}
 
-	// [TEMP DISABLED - FILE STORAGE/UPLOAD]
-	@Disabled("Tạm thời tắt để tiết kiệm dung lượng lưu trữ")
+	@DisabledIfSystemProperty(named = "skipStorageTests", matches = "true")
 	@Test
 	void listeningAudioPresignedUploadConfirmAndStreamRoundTrip() throws Exception {
 		String uploadUrlResponse = mockMvc.perform(post("/api/v1/modules/{id}/audio", listeningModuleId)
@@ -695,8 +694,7 @@ class ModuleApiIntegrationTest {
 		}
 	}
 
-	// [TEMP DISABLED - FILE STORAGE/UPLOAD]
-	@Disabled("Tạm thời tắt để tiết kiệm dung lượng lưu trữ")
+	@DisabledIfSystemProperty(named = "skipStorageTests", matches = "true")
 	@Test
 	void confirmWithoutDirectUploadMarksFailedAndGuardsMatchUploadUrlStep() throws Exception {
 		String uploadUrlResponse = mockMvc.perform(post("/api/v1/modules/{id}/audio", listeningModuleId)
@@ -751,8 +749,7 @@ class ModuleApiIntegrationTest {
 		}
 	}
 
-	// [TEMP DISABLED - FILE STORAGE/UPLOAD]
-	@Disabled("Tạm thời tắt để tiết kiệm dung lượng lưu trữ")
+	@DisabledIfSystemProperty(named = "skipStorageTests", matches = "true")
 	@Test
 	void audioStreamReturnsNotFoundForMissingAudioOrObject() throws Exception {
 		mockMvc.perform(get("/api/v1/modules/{id}/audio-download-url", readingModuleId)
@@ -779,8 +776,7 @@ class ModuleApiIntegrationTest {
 	 * (NOT_SUPPORTED suspends the test transaction), the after-commit hooks
 	 * fire per request, and everything created is deleted again at the end.
 	 */
-	// [TEMP DISABLED - FILE STORAGE/UPLOAD]
-	@Disabled("Tạm thời tắt để tiết kiệm dung lượng lưu trữ")
+	@DisabledIfSystemProperty(named = "skipStorageTests", matches = "true")
 	@Test
 	@Transactional(propagation = Propagation.NOT_SUPPORTED)
 	void reuploadAndModuleDeletionCleanUpStoredAudioObjects() throws Exception {
