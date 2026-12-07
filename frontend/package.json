@@ -15,7 +15,7 @@
     "test:ui:known-bugs": "vitest run --config vitest.known-bugs.config.ts"
   },
   "dependencies": {
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "lucide-react": "^1.42.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
