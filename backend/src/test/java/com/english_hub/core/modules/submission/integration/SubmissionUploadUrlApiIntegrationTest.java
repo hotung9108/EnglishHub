@@ -19,6 +19,7 @@ import com.english_hub.core.infrastructure.persistence.repository.TeacherProfile
 import com.english_hub.core.infrastructure.persistence.repository.UserRepository;
 import com.english_hub.core.infrastructure.security.JwtTokenService;
 import com.english_hub.core.modules.submission.application.port.StorageService;
+import com.english_hub.core.modules.submission.domain.model.Submission;
 import com.english_hub.core.modules.submission.domain.model.SubmissionModule;
 import com.english_hub.core.modules.submission.domain.model.SubmissionStatus;
 import com.english_hub.core.modules.submission.domain.repository.SubmissionModuleRepository;
@@ -40,8 +41,8 @@ import java.util.regex.Pattern;
 
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.condition.DisabledIfSystemProperty;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.boot.webmvc.test.autoconfigure.AutoConfigureMockMvc;
@@ -69,9 +70,8 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
-// [TEMP DISABLED - FILE STORAGE/UPLOAD]
-@Disabled("Tạm thời tắt để tiết kiệm dung lượng lưu trữ")
-@Testcontainers
+@Testcontainers(disabledWithoutDocker = true)
+@DisabledIfSystemProperty(named = "skipStorageTests", matches = "true")
 @SpringBootTest
 @AutoConfigureMockMvc
 @Transactional
@@ -262,12 +262,24 @@ class SubmissionUploadUrlApiIntegrationTest {
 	}
 
 	@Test
-	void audioUploadUrl_isRejectedWhenModuleAlreadySubmitted() throws Exception {
+	void audioUploadUrl_allowsReviewModeModuleEditUntilParentSubmissionSubmitted() throws Exception {
 		long submissionId = startSubmissionAsStudentMember();
 		long recordingSubmissionModuleId = submissionModuleIdOf(submissionId, recordingModuleId);
 		SubmissionModule submissionModule = submissionModuleRepository.findById(recordingSubmissionModuleId).orElseThrow();
 		submissionModule.setStatus(SubmissionStatus.SUBMITTED);
 		submissionModuleRepository.save(submissionModule);
+
+		// Per FE-97 (#355, #371), re-uploading audio in review mode is allowed while parent Submission is IN_PROGRESS
+		mockMvc.perform(post("/api/v1/submission-modules/{id}/audio-upload-url", recordingSubmissionModuleId)
+						.header("Authorization", bearer(studentMemberId, UserRole.STUDENT))
+						.contentType(MediaType.APPLICATION_JSON)
+						.content("{\"mimeType\":\"audio/webm\"}"))
+				.andExpect(status().isOk());
+
+		// Once parent Submission is SUBMITTED, upload URL generation is rejected with 400 Bad Request
+		Submission submission = submissionRepository.findById(submissionId).orElseThrow();
+		submission.setStatus(SubmissionStatus.SUBMITTED);
+		submissionRepository.save(submission);
 
 		mockMvc.perform(post("/api/v1/submission-modules/{id}/audio-upload-url", recordingSubmissionModuleId)
 						.header("Authorization", bearer(studentMemberId, UserRole.STUDENT))

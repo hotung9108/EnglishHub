@@ -752,3 +752,9 @@ Không bắt buộc ép `submission.status` của bản ghi cha sang `GRADED` sa
 ### DEC-LISTENING-ALL-BLANK-NO-SUBMIT — Q7: Bỏ trống toàn bộ Listening chỉ cảnh báo, không cho nộp
 
 Khi học viên chưa trả lời bất kỳ câu nào (`0/N`) ở phần Nghe (`UC019`), hệ thống chỉ hiển thị hộp thoại cảnh báo và **không cho phép nộp bài** (`IN_PROGRESS`, `submittedAt = null`). Nguồn: [issue:481#issuecomment-7405796929](https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7405796929).
+
+## Cập nhật đồng bộ Qase TMS & Minh bạch Kiểm thử ngày 07/12/2026
+
+- **Catalog Selenium hiện hành:** `561` mã kiểm thử (`449` mã thực thi đa thiết bị PC/Tablet/Mobile trên Staging PR `#490` = `1.347` lượt chạy; `4` mã ngoài phạm vi; `16` kịch bản manual tại `test/manual/pm-decisions-2026-11-21/` giữ trạng thái `NOT_RUN`).
+- **Đồng bộ Qase Cloud (`EAM`):** Đã đẩy kết quả thực thi thực tế lên `Run #66` (Automated Unit/Integration: `2.319` ca Vitest + Node API + JUnit 5 + Pytest) và `Run #67` (Multi-Device 35-UC Selenium & Suite `#320`: `452` ca), chuyển toàn bộ `[ARCHIVE]` sang `Deprecated`, kích hoạt `396` ca đang dùng ở `#191` sang `Actual`, và đồng bộ `37` Defects (`30 Resolved`, `5 Invalid`, `2 Open: #36, #37`).
+- **Các xung đột chờ PM chốt:** `FE-83` (`.xlsx` vs `.csv`) và `BE-90` (Spring Multipart `413` vs S3 Presigned URL) trong `PENDING.md` đã được tổng hợp vào hồ sơ bàn giao PM `production_artifacts/pm_handoff/PM_PROJECT_TRANSPARENCY_AND_FAKE_DOD_REPORT_20261207.md`.
