@@ -8,24 +8,28 @@ import { scenario } from "../../../ui/ui.js";
 
 const name = '.profile-form-card input[type=text]:not([readonly]):not([placeholder])';
 
-const phone = '.profile-form-card input[placeholder="0987 654 321"]';
+const phone = '.profile-form-card input[placeholder="0987 654 321"],.profile-form-card input[placeholder="0987654321"]';
 
 const save = '.profile-form-card button[type=submit]';
 
-async function fresh(ctx) {
-  const user = await ctx.pool.createUser('ADMIN', 'Profile');
+async function fresh(ctx, role = 'ADMIN') {
+  const user = await ctx.pool.createUser(role, 'Profile');
   ctx.pool.users.profile = user; await ctx.pool.login('profile');
   return { publicData: { email: user.email, fullName: user.fullName }, user };
 }
 
-const personal = run => scenario('profile', async (ctx, ui, data) => {
+const personal = (run, role = 'ADMIN') => {
+ const procedure = scenario('profile', async (ctx, ui, data) => {
   await ctx.step('Mở Hồ sơ qua menu cá nhân', async () => {
+    await ui.sidebar();
     await (await ui.visible('button.sidebar-user-card')).click();
     await (await ui.visible('.sidebar-popover-body a[href$="tab=general"]')).click();
     await ui.visible(name);
   });
   await run(ctx, ui, data);
-}, fresh);
+ }, ctx => fresh(ctx, role));
+ return {...procedure,data:{...procedure.data,role:role.toLowerCase(),fixtureRole:'profile'}};
+};
 
 async function passwordForm(ctx, ui, current, next, confirm = next) {
   await ui.button(/^(Bảo mật & Mật khẩu|Security & Password|Bảo mật|Security|Đổi mật khẩu|Change Password)$/i);

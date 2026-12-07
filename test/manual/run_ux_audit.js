@@ -15,14 +15,6 @@ const args = process.argv.slice(2);
 const isWatchMode = args.includes('--watch');
 const roleArg = args.find(a => a.startsWith('--role='));
 const targetRole = roleArg ? roleArg.split('=')[1].toLowerCase() : 'all';
-const requiredRoles = targetRole === 'all' ? ['student', 'teacher', 'admin']
-  : ['auth', 'guest'].includes(targetRole) ? ['student'] : [targetRole];
-for (const role of requiredRoles) {
-  if (!config.accounts[role]) throw new Error(`Unknown audit role: ${role}`);
-  if (!config.accounts[role].email || !config.accounts[role].password) {
-    throw new Error(`Set SELENIUM_${role.toUpperCase()}_EMAIL and SELENIUM_${role.toUpperCase()}_PASSWORD before auditing; no default account is used.`);
-  }
-}
 
 async function main() {
   console.log('================================================================');

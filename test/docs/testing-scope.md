@@ -2,7 +2,7 @@
 
 | Mục đích | Nơi quản lý | Ghi chú |
 |---|---|---|
-| UI/E2E nghiệp vụ | `test/selenium/` | 170 mã case; tra theo chức năng và UC |
+| UI/E2E nghiệp vụ và NFR | `test/selenium/` | 378 mã: 374 procedure, 4 ngoài phạm vi; giữ 170 mã gốc để truy vết; manual chờ duyệt đã tách ra tmp |
 | API | `test/api/` | Collection thật, report và catalog review có trạng thái riêng |
 | Manual/khám phá UI | `test/manual/` | Giữ kịch bản và minh chứng đã chạy |
 | Backend unit/integration | `backend/src/test/` | Nằm cùng mã sản phẩm |

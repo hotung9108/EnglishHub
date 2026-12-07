@@ -1,0 +1,75 @@
+{
+  "id": "UI_CLASS_001",
+  "title": "Create class through UI and verify teacher and student visibility",
+  "requirement": "UC008",
+  "requirementDecisionIds": [
+    "SRS-UC008",
+    "DEC-CLASS-DATE-ORDER",
+    "DEC-CLASS-CODE-POLICY"
+  ],
+  "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+  "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+  "steps": "Admin creates unique class using wizard, assigns teacher, adds owned student → teacher and student open own class lists → reload.",
+  "expected": "Dates, assigned teacher and membership persist; exact class visible to both roles.",
+  "startedAt": "2026-11-30T13:43:18.473Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-30T13:43:18.476Z",
+      "status": "PASSED",
+      "durationMs": 395
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-30T13:43:18.871Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-30T13:43:18.873Z",
+      "status": "PASSED",
+      "durationMs": 1698
+    },
+    {
+      "phase": "Execution",
+      "description": "Create class through wizard and verify persisted dates and teacher",
+      "at": "2026-11-30T13:43:20.647Z",
+      "status": "PASSED",
+      "durationMs": 16516
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-30T13:43:37.304Z",
+      "status": "PASSED",
+      "durationMs": 51
+    }
+  ],
+  "screenshots": [
+    "UI_CLASS_001/001-step.png",
+    "UI_CLASS_001/002-step.png",
+    "UI_CLASS_001/003-final.png"
+  ],
+  "evidence": [
+    "UI_CLASS_001/class-confirmation.json",
+    "UI_CLASS_001/class-created.json",
+    "UI_CLASS_001/new-class-details.json",
+    "UI_CLASS_001/member-picker.json",
+    "UI_CLASS_001/teacher-class-visible.json",
+    "UI_CLASS_001/empty-class-visible.json",
+    "UI_CLASS_001/browser-network-and-loading.json",
+    "UI_CLASS_001/api-responses.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "createdClassId": 790,
+  "status": "PASSED",
+  "durationMs": 18884,
+  "finishedAt": "2026-11-30T13:43:37.357Z"
+}

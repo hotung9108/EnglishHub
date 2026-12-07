@@ -1,0 +1,6 @@
+{
+  "status": 403,
+  "data": {
+    "error": "Bạn không có quyền thực hiện thao tác này."
+  }
+}

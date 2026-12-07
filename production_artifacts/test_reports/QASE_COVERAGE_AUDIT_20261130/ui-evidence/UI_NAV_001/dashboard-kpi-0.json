@@ -1,0 +1,635 @@
+{
+  "controls": [
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Thêm học viên",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Tất cả trạng thái",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Hoạt động",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Bị khóa",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "Tìm tên học viên, mã HV...",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "text",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Khóa",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Chi tiết",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Khóa",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Chi tiết",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Khóa",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Chi tiết",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Khóa",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Chi tiết",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Khóa",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Chi tiết",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Khóa",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Chi tiết",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Khóa",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Chi tiết",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Khóa",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Chi tiết",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Khóa",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Chi tiết",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Khóa",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Chi tiết",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "SELECT",
+      "text": "10\n20\n50\n100",
+      "type": "select-one",
+      "value": "10"
+    },
+    {
+      "disabled": true,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": true,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "1",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "2",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "3",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "4",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "5",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "6",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "button",
+      "value": ""
+    }
+  ],
+  "requestBodies": [
+    {
+      "at": "2026-11-30T14:39:06.717Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/users/me"
+    },
+    {
+      "at": "2026-11-30T14:39:07.153Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/admin/users?page=1&limit=1&role=STUDENT"
+    },
+    {
+      "at": "2026-11-30T14:39:07.153Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/admin/users?page=1&limit=1&role=TEACHER"
+    },
+    {
+      "at": "2026-11-30T14:39:07.153Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes?page=1&limit=1"
+    },
+    {
+      "at": "2026-11-30T14:39:07.153Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/reports/overview"
+    },
+    {
+      "at": "2026-11-30T14:39:07.153Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/reports/classes?limit=6"
+    },
+    {
+      "at": "2026-11-30T14:39:08.117Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/admin/users?page=1&limit=10&role=STUDENT"
+    }
+  ],
+  "requests": [
+    {
+      "at": "2026-11-30T14:39:06.847Z",
+      "durationMs": 130,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1796049521228b80b98-uiadmin-1b25a252e5@example.invalid",
+        "fullName": "Selenium UiAdmin bbcfacfcef",
+        "id": 7131,
+        "role": "ADMIN",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T14:39:07.388Z",
+      "durationMs": 234,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=1",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-798",
+            "id": 798,
+            "name": "SEL1796049521228b80b98-Foreign-f35b29",
+            "status": "ACTIVE",
+            "teacherId": 7126
+          }
+        ],
+        "pagination": {
+          "limit": 1,
+          "page": 1,
+          "total": 279
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T14:39:07.405Z",
+      "durationMs": 252,
+      "method": "GET",
+      "path": "/api/v1/admin/users",
+      "query": "?page=1&limit=1&role=STUDENT",
+      "response": {
+        "data": [
+          {
+            "email": "nguyen.dieu.mai@gmail.com",
+            "fullName": "Nguyễn Diệu Mai",
+            "id": 3,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 1,
+          "page": 1,
+          "total": 52
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T14:39:07.420Z",
+      "durationMs": 267,
+      "method": "GET",
+      "path": "/api/v1/admin/users",
+      "query": "?page=1&limit=1&role=TEACHER",
+      "response": {
+        "data": [
+          {
+            "email": "tran.anh.thang@gmail.com",
+            "fullName": "Trần Anh Thắng",
+            "id": 2,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 1,
+          "page": 1,
+          "total": 34
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T14:39:07.572Z",
+      "durationMs": 419,
+      "method": "GET",
+      "path": "/api/v1/reports/classes",
+      "query": "?limit=6",
+      "response": {
+        "data": [
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 798,
+            "className": "SEL1796049521228b80b98-Foreign-f35b29",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 797,
+            "className": "SEL1796049521228b80b98-Main-f307f6",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 759,
+            "className": "SEL17960267464702d0613-Foreign-4c0ddd",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 758,
+            "className": "SEL17960267464702d0613-Main-71b990",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 757,
+            "className": "SEL1795961247071fff585-Foreign-36b083",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 1,
+            "averageScorePercent": 0,
+            "classId": 756,
+            "className": "SEL1795961247071fff585-Main-daa4a8",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 6,
+          "page": 1,
+          "total": 21
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T14:39:07.609Z",
+      "durationMs": 456,
+      "method": "GET",
+      "path": "/api/v1/reports/overview",
+      "query": "",
+      "response": {
+        "assignedAssignmentCount": 24,
+        "averageScorePercent": 90.92,
+        "classCount": 21,
+        "completionRatePercent": 13.91,
+        "pendingByStatus": {
+          "AI_GRADED": 1,
+          "FAILED": 7,
+          "PENDING": 13
+        },
+        "pendingGradingCount": 21
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T14:39:08.440Z",
+      "durationMs": 324,
+      "method": "GET",
+      "path": "/api/v1/admin/users",
+      "query": "?page=1&limit=10&role=STUDENT",
+      "response": {
+        "data": [
+          {
+            "email": "nguyen.dieu.mai@gmail.com",
+            "fullName": "Nguyễn Diệu Mai",
+            "id": 3,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "abc@abc.abc",
+            "fullName": "Nguyen Van Test",
+            "id": 4,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "vantu@gmail.com",
+            "fullName": "Nguyễn Văn Tú",
+            "id": 5,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "nisit44280@nbasweeps.com",
+            "fullName": "Ho Viet Tung",
+            "id": 6,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "student_test_1794664155476@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 8,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "student_test_1794665160657@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 10,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "student_test_1794665385145@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 12,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "student_test_1794665552064@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 14,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "student_test_1794665896669@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 17,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "student_test_1794672435570@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 19,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 10,
+          "page": 1,
+          "total": 52
+        }
+      },
+      "status": 200
+    }
+  ],
+  "text": "Quản Lý Học Viên\nThêm học viên\nTỔNG SỐ HỌC VIÊN\n52\n10 tài khoản đang hoạt động\nTRẠNG THÁI HỆ THỐNG\n100%\nTỷ lệ kích hoạt\nTÀI KHOẢN TẠM KHÓA\n0\nCần hỗ trợ học vụ\nTất cả trạng thái\nHoạt động\nBị khóa\nMÃ HV\tHỌ VÀ TÊN\tEMAIL\tTRẠNG THÁI\tTHAO TÁC\nHV-0003\t\nNguyễn Diệu Mai\n\tnguyen.dieu.mai@gmail.com\tHoạt động\t\nKhóa\nChi tiết\n\nHV-0004\t\nNguyen Van Test\n\tabc@abc.abc\tHoạt động\t\nKhóa\nChi tiết\n\nHV-0005\t\nNguyễn Văn Tú\n\tvantu@gmail.com\tHoạt động\t\nKhóa\nChi tiết\n\nHV-0006\t\nHo Viet Tung\n\tnisit44280@nbasweeps.com\tHoạt động\t\nKhóa\nChi tiết\n\nHV-0008\t\nHọc viên Test Automation\n\tstudent_test_1794664155476@englishhub.com\tHoạt động\t\nKhóa\nChi tiết\n\nHV-0010\t\nHọc viên Test Automation\n\tstudent_test_1794665160657@englishhub.com\tHoạt động\t\nKhóa\nChi tiết\n\nHV-0012\t\nHọc viên Test Automation\n\tstudent_test_1794665385145@englishhub.com\tHoạt động\t\nKhóa\nChi tiết\n\nHV-0014\t\nHọc viên Test Automation\n\tstudent_test_1794665552064@englishhub.com\tHoạt động\t\nKhóa\nChi tiết\n\nHV-0017\t\nHọc viên Test Automation\n\tstudent_test_1794665896669@englishhub.com\tHoạt động\t\nKhóa\nChi tiết\n\nHV-0019\t\nHọc viên Test Automation\n\tstudent_test_1794672435570@englishhub.com\tHoạt động\t\nKhóa\nChi tiết\nHiển thị 1 - 10 trên tổng số 52 học viên\nSố dòng:\n10\n20\n50\n100\n1\n2\n3\n4\n5\n6",
+  "url": "https://staging.hotung9108.me/admin/students"
+}

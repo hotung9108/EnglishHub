@@ -1,0 +1,12 @@
+{
+  "requested_code": "CUST-84071",
+  "create_status": 201,
+  "create_response": {
+    "message": "Tạo lớp thành công.",
+    "id": 1146,
+    "code": "ENG-1146"
+  },
+  "get_status": 200,
+  "get_code": "ENG-1146",
+  "matched": false
+}

@@ -1,0 +1,640 @@
+{
+  "capturedAt": "2026-11-30T13:17:13.930435+00:00",
+  "runs": [
+    {
+      "source": "test\\selenium\\reports\\coverage-audit-20261130\\summary.json",
+      "runId": "2026-11-30T12-55-51-677Z",
+      "finishedAt": "2026-11-30T13:06:05.526Z",
+      "counts": {
+        "PASSED": 2,
+        "FAILED": 10,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "cleanupDisposition": {
+        "deleted": 321,
+        "retained": 1,
+        "remaining": 0,
+        "allFixturesDeleted": false,
+        "status": "RETAINED_DATA_REQUIRES_FOLLOWUP",
+        "retentionPolicy": "ARCHIVED classes still exist. No automatic purge or database deletion is performed. The environment owner must approve a long-term retention/purge policy."
+      },
+      "retainedFixtures": [
+        {
+          "type": "class",
+          "name": "SEL1796043351679a5788c-Main-4718da",
+          "teacherId": 6660,
+          "state": "ARCHIVED",
+          "id": 766,
+          "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+        }
+      ],
+      "cleanupErrors": [],
+      "procedureSha256": "1abad4a61338edc7304732aed08e89e2819533b535aed35c5683f4b53580e233"
+    },
+    {
+      "source": "test\\selenium\\reports\\coverage-audit-capacity-20261130\\summary.json",
+      "runId": "2026-11-30T13-01-55-932Z",
+      "finishedAt": "2026-11-30T13:07:21.542Z",
+      "counts": {
+        "PASSED": 0,
+        "FAILED": 1,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "cleanupDisposition": {
+        "deleted": 315,
+        "retained": 0,
+        "remaining": 0,
+        "allFixturesDeleted": true,
+        "status": "ALL_DELETED",
+        "retentionPolicy": "ARCHIVED classes still exist. No automatic purge or database deletion is performed. The environment owner must approve a long-term retention/purge policy."
+      },
+      "retainedFixtures": [],
+      "cleanupErrors": [],
+      "procedureSha256": "e58ce86a2b9491f484593e3617353e785a94086d98d337f1be99bac757ce84e7"
+    },
+    {
+      "source": "test\\selenium\\reports\\coverage-audit-form-20261130\\summary.json",
+      "runId": "2026-11-30T13-03-04-910Z",
+      "finishedAt": "2026-11-30T13:03:45.851Z",
+      "counts": {
+        "PASSED": 1,
+        "FAILED": 2,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "cleanupDisposition": {
+        "deleted": 13,
+        "retained": 0,
+        "remaining": 0,
+        "allFixturesDeleted": true,
+        "status": "ALL_DELETED",
+        "retentionPolicy": "ARCHIVED classes still exist. No automatic purge or database deletion is performed. The environment owner must approve a long-term retention/purge policy."
+      },
+      "retainedFixtures": [],
+      "cleanupErrors": [],
+      "procedureSha256": "dc9cd28b498f0592209d25bb5ad3d310b0b45d96990711ee680e9bebee598629"
+    },
+    {
+      "source": "test\\selenium\\reports\\coverage-audit-grading-final-20261130\\summary.json",
+      "runId": "2026-11-30T13-14-30-884Z",
+      "finishedAt": "2026-11-30T13:16:19.748Z",
+      "counts": {
+        "PASSED": 1,
+        "FAILED": 2,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "cleanupDisposition": {
+        "deleted": 15,
+        "retained": 1,
+        "remaining": 0,
+        "allFixturesDeleted": false,
+        "status": "RETAINED_DATA_REQUIRES_FOLLOWUP",
+        "retentionPolicy": "ARCHIVED classes still exist. No automatic purge or database deletion is performed. The environment owner must approve a long-term retention/purge policy."
+      },
+      "retainedFixtures": [
+        {
+          "type": "class",
+          "name": "SEL1796044470886bc70de-Main-8dd26b",
+          "teacherId": 6992,
+          "state": "ARCHIVED",
+          "id": 776,
+          "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+        }
+      ],
+      "cleanupErrors": [],
+      "procedureSha256": "6eab5659f583b174a66500c047816937323bfb6912109bb7072fac84dd65312f"
+    },
+    {
+      "source": "test\\selenium\\reports\\coverage-audit-retest-20261130\\summary.json",
+      "runId": "2026-11-30T13-00-36-116Z",
+      "finishedAt": "2026-11-30T13:02:15.206Z",
+      "counts": {
+        "PASSED": 0,
+        "FAILED": 4,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "cleanupDisposition": {
+        "deleted": 13,
+        "retained": 1,
+        "remaining": 0,
+        "allFixturesDeleted": false,
+        "status": "RETAINED_DATA_REQUIRES_FOLLOWUP",
+        "retentionPolicy": "ARCHIVED classes still exist. No automatic purge or database deletion is performed. The environment owner must approve a long-term retention/purge policy."
+      },
+      "retainedFixtures": [
+        {
+          "type": "class",
+          "name": "SEL179604363611870428e-Main-a710f9",
+          "teacherId": 6779,
+          "state": "ARCHIVED",
+          "id": 769,
+          "retentionReason": "API refuses deletion of related historical data (409); class closed after owned members removed"
+        }
+      ],
+      "cleanupErrors": [],
+      "procedureSha256": "7d3fbb553fbcd7197016d552fd84203a232a3308c60525e9e6904f16275d84d8"
+    }
+  ],
+  "latestResults": [
+    {
+      "caseId": "BVA_CLS_001",
+      "qaseId": 8007,
+      "status": "PASSED",
+      "reason": null,
+      "startedAt": "2026-11-30T13:03:28.260Z",
+      "execution": "evidence/BVA_CLS_001/execution.json",
+      "rawRun": "test/selenium/reports/coverage-audit-form-20261130/summary.json",
+      "sourceFile": "cases/03-classes-members/uc008/deep.cases.js",
+      "sourceFileStillMatches": true,
+      "deployedSha": "NOT_VERIFIED"
+    },
+    {
+      "caseId": "BVA_GRD_001",
+      "qaseId": 8009,
+      "status": "FAILED",
+      "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+      "startedAt": "2026-11-30T13:15:08.048Z",
+      "execution": "evidence/BVA_GRD_001/execution.json",
+      "rawRun": "test/selenium/reports/coverage-audit-grading-final-20261130/summary.json",
+      "sourceFile": "cases/06-grading-scores/uc024/deep.cases.js",
+      "sourceFileStillMatches": true,
+      "deployedSha": "NOT_VERIFIED"
+    },
+    {
+      "caseId": "BVA_GRD_002",
+      "qaseId": 8010,
+      "status": "PASSED",
+      "reason": null,
+      "startedAt": "2026-11-30T13:15:47.595Z",
+      "execution": "evidence/BVA_GRD_002/execution.json",
+      "rawRun": "test/selenium/reports/coverage-audit-grading-final-20261130/summary.json",
+      "sourceFile": "cases/06-grading-scores/uc024/deep.cases.js",
+      "sourceFileStillMatches": true,
+      "deployedSha": "NOT_VERIFIED"
+    },
+    {
+      "caseId": "BVA_UPL_001",
+      "qaseId": 8012,
+      "status": "PASSED",
+      "reason": null,
+      "startedAt": "2026-11-30T13:02:49.951Z",
+      "execution": "evidence/BVA_UPL_001/execution.json",
+      "rawRun": "test/selenium/reports/coverage-audit-20261130/summary.json",
+      "sourceFile": "cases/05-attempts-submissions/uc021/deep.cases.js",
+      "sourceFileStillMatches": true,
+      "deployedSha": "NOT_VERIFIED"
+    },
+    {
+      "caseId": "CEG_JRN_001",
+      "qaseId": 8001,
+      "status": "FAILED",
+      "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+      "startedAt": "2026-11-30T13:14:40.388Z",
+      "execution": "evidence/CEG_JRN_001/execution.json",
+      "rawRun": "test/selenium/reports/coverage-audit-grading-final-20261130/summary.json",
+      "sourceFile": "cases/06-grading-scores/uc024/deep.cases.js",
+      "sourceFileStillMatches": true,
+      "deployedSha": "NOT_VERIFIED"
+    },
+    {
+      "caseId": "CEG_JRN_002",
+      "qaseId": 8002,
+      "status": "FAILED",
+      "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+      "startedAt": "2026-11-30T13:00:46.617Z",
+      "execution": "evidence/CEG_JRN_002/execution.json",
+      "rawRun": "test/selenium/reports/coverage-audit-retest-20261130/summary.json",
+      "sourceFile": "cases/06-grading-scores/uc024/deep.cases.js",
+      "sourceFileStillMatches": true,
+      "deployedSha": "NOT_VERIFIED"
+    },
+    {
+      "caseId": "DT_CLS_001",
+      "qaseId": 8008,
+      "status": "FAILED",
+      "reason": "AssertionError: Expected values to be strictly equal:\n\n201 !== 409\n",
+      "startedAt": "2026-11-30T13:02:06.219Z",
+      "execution": "evidence/DT_CLS_001/execution.json",
+      "rawRun": "test/selenium/reports/coverage-audit-capacity-20261130/summary.json",
+      "sourceFile": "cases/03-classes-members/uc009/deep.cases.js",
+      "sourceFileStillMatches": true,
+      "deployedSha": "NOT_VERIFIED"
+    },
+    {
+      "caseId": "DT_GRD_001",
+      "qaseId": 8011,
+      "status": "FAILED",
+      "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+      "startedAt": "2026-11-30T13:02:11.251Z",
+      "execution": "evidence/DT_GRD_001/execution.json",
+      "rawRun": "test/selenium/reports/coverage-audit-20261130/summary.json",
+      "sourceFile": "cases/06-grading-scores/uc030/deep.cases.js",
+      "sourceFileStillMatches": true,
+      "deployedSha": "NOT_VERIFIED"
+    },
+    {
+      "caseId": "EP_CLS_001",
+      "qaseId": 8005,
+      "status": "FAILED",
+      "reason": "AssertionError: Must display inline error for zero capacity",
+      "startedAt": "2026-11-30T13:03:14.154Z",
+      "execution": "evidence/EP_CLS_001/execution.json",
+      "rawRun": "test/selenium/reports/coverage-audit-form-20261130/summary.json",
+      "sourceFile": "cases/03-classes-members/uc008/deep.cases.js",
+      "sourceFileStillMatches": true,
+      "deployedSha": "NOT_VERIFIED"
+    },
+    {
+      "caseId": "EP_CLS_002",
+      "qaseId": 8006,
+      "status": "FAILED",
+      "reason": "AssertionError: Must display inline error when capacity exceeds 150",
+      "startedAt": "2026-11-30T13:03:20.930Z",
+      "execution": "evidence/EP_CLS_002/execution.json",
+      "rawRun": "test/selenium/reports/coverage-audit-form-20261130/summary.json",
+      "sourceFile": "cases/03-classes-members/uc008/deep.cases.js",
+      "sourceFileStillMatches": true,
+      "deployedSha": "NOT_VERIFIED"
+    },
+    {
+      "caseId": "JOURNEY_004",
+      "qaseId": 8004,
+      "status": "FAILED",
+      "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+      "startedAt": "2026-11-30T12:57:22.576Z",
+      "execution": "evidence/JOURNEY_004/execution.json",
+      "rawRun": "test/selenium/reports/coverage-audit-20261130/summary.json",
+      "sourceFile": "cases/06-grading-scores/uc030/deep.cases.js",
+      "sourceFileStillMatches": true,
+      "deployedSha": "NOT_VERIFIED"
+    },
+    {
+      "caseId": "ST_SUB_001",
+      "qaseId": 8003,
+      "status": "FAILED",
+      "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+      "startedAt": "2026-11-30T12:56:57.136Z",
+      "execution": "evidence/ST_SUB_001/execution.json",
+      "rawRun": "test/selenium/reports/coverage-audit-20261130/summary.json",
+      "sourceFile": "cases/05-attempts-submissions/uc021/deep.cases.js",
+      "sourceFileStillMatches": true,
+      "deployedSha": "NOT_VERIFIED"
+    }
+  ],
+  "evidenceFiles": [
+    {
+      "path": "evidence/BVA_CLS_001/001-step.png",
+      "sha256": "f6d60ed146e0460de1608a3580b2304dd9cf22b821c32e708f4b01446b2a0d6c"
+    },
+    {
+      "path": "evidence/BVA_CLS_001/002-step.png",
+      "sha256": "f16dc3265e1e16009a224d29d5c256a5bef6a762b7ab9df537de91afeb5167fc"
+    },
+    {
+      "path": "evidence/BVA_CLS_001/003-final.png",
+      "sha256": "12ba75ddcf150ee26ec0178015a5a7f9cb7fc99651cd3e849d65d03c840b3d08"
+    },
+    {
+      "path": "evidence/BVA_CLS_001/browser-network-and-loading.json",
+      "sha256": "fc1e735be2dee2221b6d0d23d15e0a42b267d3f38083bb887f725e52546f8b4f"
+    },
+    {
+      "path": "evidence/BVA_CLS_001/bva-cls-001-boundaries-accepted.json",
+      "sha256": "6aafa947d043f8e103d3366d9ba0fd5dc95118755400141f541b25a15e978a2e"
+    },
+    {
+      "path": "evidence/BVA_CLS_001/execution.json",
+      "sha256": "9cbc3c38e07c9845cdffb8856fac7e00d655100bbd7525f256e9c1d844c642cd"
+    },
+    {
+      "path": "evidence/BVA_GRD_001/001-step.png",
+      "sha256": "f9d30d6a09727c7cdac92421ca95bda99ddc45609d7df9d9c237447d7b36bf31"
+    },
+    {
+      "path": "evidence/BVA_GRD_001/002-failure.png",
+      "sha256": "29e9650f214de8c0c53459170ca5da708d6c5ecaf09b1e74dd8aa8daa0f7167f"
+    },
+    {
+      "path": "evidence/BVA_GRD_001/003-final.png",
+      "sha256": "29e9650f214de8c0c53459170ca5da708d6c5ecaf09b1e74dd8aa8daa0f7167f"
+    },
+    {
+      "path": "evidence/BVA_GRD_001/adjustment-history.json",
+      "sha256": "d2803456013aced922844a181aeb36d484295149b17033765d0b43187a5d657d"
+    },
+    {
+      "path": "evidence/BVA_GRD_001/api-responses.json",
+      "sha256": "c7c37857e474978fda806fa8976e17631198a5239234fc7bd9e10b30c366ac83"
+    },
+    {
+      "path": "evidence/BVA_GRD_001/browser-network-and-loading.json",
+      "sha256": "154f7a52cc71bb8e04e695cd034922aa2d77bb6ab713dcc325b3eba915e13c31"
+    },
+    {
+      "path": "evidence/BVA_GRD_001/execution.json",
+      "sha256": "335cc7599d91956f9659bd344130d83330dc1a7e09e5d4b25d544019485f7518"
+    },
+    {
+      "path": "evidence/BVA_GRD_001/final-grade.json",
+      "sha256": "5b6ca19e9c6d79d03972d7b998090069cf26cd1b861e804d45c09d1bbe13a332"
+    },
+    {
+      "path": "evidence/BVA_GRD_002/001-step.png",
+      "sha256": "9489f6fb63be842fae2f2b856ebce4e7f9031ca42435184d6463abee866ff343"
+    },
+    {
+      "path": "evidence/BVA_GRD_002/002-step.png",
+      "sha256": "75293c85e79e58eda517de64e574646b27d232dfb6357b7224d58afeef850019"
+    },
+    {
+      "path": "evidence/BVA_GRD_002/003-final.png",
+      "sha256": "75293c85e79e58eda517de64e574646b27d232dfb6357b7224d58afeef850019"
+    },
+    {
+      "path": "evidence/BVA_GRD_002/api-responses.json",
+      "sha256": "6666a15b6b66e89ad609ff80072e3554eaec5b81ac91eb7e26c5ab5bcc760dc6"
+    },
+    {
+      "path": "evidence/BVA_GRD_002/browser-network-and-loading.json",
+      "sha256": "62ad61e8336daf0d5ca3a570252e847614e3f88265b0a189c914d168b4d81eba"
+    },
+    {
+      "path": "evidence/BVA_GRD_002/execution.json",
+      "sha256": "1e5d5402fc7fe8aa345c96b3262333a28122cc42eb9d48a14b680072b75fae62"
+    },
+    {
+      "path": "evidence/BVA_GRD_002/invalid-score--0_1.json",
+      "sha256": "b024def24808bb9f46422ecb691412407bbc7abd52bed49b812f64b96d61c511"
+    },
+    {
+      "path": "evidence/BVA_GRD_002/invalid-score-10_1.json",
+      "sha256": "c2375441882236fe2a191e196f47865a89ef35cbd8d1aad3c8e2b63bb7c10546"
+    },
+    {
+      "path": "evidence/BVA_UPL_001/001-step.png",
+      "sha256": "c5a5e5370be944202353f57c11b0492565d5557be249a416e8853bd641227755"
+    },
+    {
+      "path": "evidence/BVA_UPL_001/002-step.png",
+      "sha256": "89efc9eca1e9cf17da7299d25abe56104bbf442a9c3afb042d822b8557bb5a8a"
+    },
+    {
+      "path": "evidence/BVA_UPL_001/003-final.png",
+      "sha256": "89efc9eca1e9cf17da7299d25abe56104bbf442a9c3afb042d822b8557bb5a8a"
+    },
+    {
+      "path": "evidence/BVA_UPL_001/api-responses.json",
+      "sha256": "8cd1bd5c11b089a0f54fff307dc8bacc314cc43d468d903e34daa28287a8e6ef"
+    },
+    {
+      "path": "evidence/BVA_UPL_001/browser-network-and-loading.json",
+      "sha256": "8b28604c7d0fd69eeb7611416207abc4af9a8c54c3293f194b114d36f9c3d52f"
+    },
+    {
+      "path": "evidence/BVA_UPL_001/bva-upl-001-size-boundaries.json",
+      "sha256": "f191243022e8aba7dfd85e237de3f18d2a84b1e510199b46b471819a42f1ebef"
+    },
+    {
+      "path": "evidence/BVA_UPL_001/execution.json",
+      "sha256": "26591e63ba5a21426cf2e7259dcdd9dea2e44bee0f7bc85eaa37a40bb610ea90"
+    },
+    {
+      "path": "evidence/CEG_JRN_001/001-step.png",
+      "sha256": "09a2b7d2d74b324e2b3e6208bdebf62fc2c0c94500677963f17b25c623945c29"
+    },
+    {
+      "path": "evidence/CEG_JRN_001/002-failure.png",
+      "sha256": "cadc1b996bd4308c187db4c6aadef1ba3ea190f21661158f1037c594b2e0b41e"
+    },
+    {
+      "path": "evidence/CEG_JRN_001/003-final.png",
+      "sha256": "cadc1b996bd4308c187db4c6aadef1ba3ea190f21661158f1037c594b2e0b41e"
+    },
+    {
+      "path": "evidence/CEG_JRN_001/actual-audio-playback.json",
+      "sha256": "17433c0697537218abf3cc4dce9cceaf31efec82fbfa8947d7c3ec733ae6e237"
+    },
+    {
+      "path": "evidence/CEG_JRN_001/api-responses.json",
+      "sha256": "81cbefaaeeaf796b5f54f4c70eda7f6155a9eb155320f2d4ed7341057f728ba1"
+    },
+    {
+      "path": "evidence/CEG_JRN_001/browser-network-and-loading.json",
+      "sha256": "ca484c01df3a2ffa9257c4946e479d002d6239b75f347c1734db35dc6a7f6e79"
+    },
+    {
+      "path": "evidence/CEG_JRN_001/execution.json",
+      "sha256": "e2e473f579eacf4ad5ca16242b6df0c3060f9a0f8bfd10c62147f65dbbb238d6"
+    },
+    {
+      "path": "evidence/CEG_JRN_001/final-grade.json",
+      "sha256": "7affd4a0b1ec0e9a9dad89d56306fb49556db3180864f206fb5d386d76c8402e"
+    },
+    {
+      "path": "evidence/CEG_JRN_002/001-step.png",
+      "sha256": "e6486c8b1bfc24c4691a3771440c026fd41b88a6c72be0eb3bda7fba5bcd73bf"
+    },
+    {
+      "path": "evidence/CEG_JRN_002/002-failure.png",
+      "sha256": "e64634445cfddf7c7cb52fcb93979c4aed5ecbc62ab286c7d162375d0c954cc7"
+    },
+    {
+      "path": "evidence/CEG_JRN_002/003-final.png",
+      "sha256": "e64634445cfddf7c7cb52fcb93979c4aed5ecbc62ab286c7d162375d0c954cc7"
+    },
+    {
+      "path": "evidence/CEG_JRN_002/api-responses.json",
+      "sha256": "ce6ec879865d0f6bf556842af0be2782ac8e59b3d4acc83c2caf44d769e60e69"
+    },
+    {
+      "path": "evidence/CEG_JRN_002/browser-network-and-loading.json",
+      "sha256": "2dd284966e3ee65fcff7cb4fbaf3289fda208ecc8ae7de1f28fc23373d5df7e5"
+    },
+    {
+      "path": "evidence/CEG_JRN_002/execution.json",
+      "sha256": "bc7a758cedfa5f7c6f9713ac7c627b68a3fdd47e9e2a006236937cef4bc262bb"
+    },
+    {
+      "path": "evidence/CEG_JRN_002/final-grade.json",
+      "sha256": "1d3194b94ab012fc33d93b2bbe37d74337b1ba0df0fdc9c1471a786f507e618a"
+    },
+    {
+      "path": "evidence/CEG_JRN_002/pdf-integrity.json",
+      "sha256": "ba848746d4a726f4d78b5a1aa9715032d1d1168a3ddec1b34a0ab56e5ac4f234"
+    },
+    {
+      "path": "evidence/DT_CLS_001/001-step.png",
+      "sha256": "d4bd384555f3099a142512e183b3e25f70984a8b4fde241b3d4dd054da6d1154"
+    },
+    {
+      "path": "evidence/DT_CLS_001/002-failure.png",
+      "sha256": "42839f7ed9be3937b0cec607af40a049bd7ad47fc27256408a38818eb175eab0"
+    },
+    {
+      "path": "evidence/DT_CLS_001/003-final.png",
+      "sha256": "42839f7ed9be3937b0cec607af40a049bd7ad47fc27256408a38818eb175eab0"
+    },
+    {
+      "path": "evidence/DT_CLS_001/api-responses.json",
+      "sha256": "c4f075631aca2bb4d0dcd86abc60d8e5e340b74535cebe2c84a9c869cd79d2d0"
+    },
+    {
+      "path": "evidence/DT_CLS_001/browser-network-and-loading.json",
+      "sha256": "38a3283ca97c2a1315eefa83618dc34ae1dd0cecfe9da615ec6283b832687f1f"
+    },
+    {
+      "path": "evidence/DT_CLS_001/execution.json",
+      "sha256": "654b7167298bc5df54e32aeeb0965b3de36809cb9b8a3b625761930c0d6c2a18"
+    },
+    {
+      "path": "evidence/DT_CLS_001/full-class-decision.json",
+      "sha256": "cbe83fdb3bd811bc085247771dfa86d5329c82ca79f6757e62e771218e3a7e2e"
+    },
+    {
+      "path": "evidence/DT_GRD_001/001-step.png",
+      "sha256": "bc6f136c676df44969140bd2d08f5d26268b8c3ccb9fb191d0a5ca07f80111b4"
+    },
+    {
+      "path": "evidence/DT_GRD_001/002-failure.png",
+      "sha256": "853f0e9b4139d7d921e5be2e1a8acd8da2d232104dfb61e5b823027b4e6d3859"
+    },
+    {
+      "path": "evidence/DT_GRD_001/003-final.png",
+      "sha256": "853f0e9b4139d7d921e5be2e1a8acd8da2d232104dfb61e5b823027b4e6d3859"
+    },
+    {
+      "path": "evidence/DT_GRD_001/adjustment-history.json",
+      "sha256": "61d690bca0174c1a9208274318d9e1f9caf0d723bac3a90471b0c20214754cac"
+    },
+    {
+      "path": "evidence/DT_GRD_001/api-responses.json",
+      "sha256": "ec54b00ece15383e70ebd0156389e846798436fc1af9afadb90a439dda4b8172"
+    },
+    {
+      "path": "evidence/DT_GRD_001/browser-network-and-loading.json",
+      "sha256": "38c3efa81918ce866a9d21322b3e314c8bb6d675ef9c0a002b7918eb180ef67c"
+    },
+    {
+      "path": "evidence/DT_GRD_001/execution.json",
+      "sha256": "fdf5cb5b62897d90b6f56a86797bb046af5f4ec17d634727d14225c3de282ccd"
+    },
+    {
+      "path": "evidence/DT_GRD_001/final-grade.json",
+      "sha256": "f03a1c84ab233f6ac75a7f57e73c6302e622ec580fa8b094ea1fbe9d4bd02f80"
+    },
+    {
+      "path": "evidence/EP_CLS_001/001-step.png",
+      "sha256": "53f221c26940e678acc9a8744656b5ab2d9fdb5e0efc93e7df420f7470a51080"
+    },
+    {
+      "path": "evidence/EP_CLS_001/002-failure.png",
+      "sha256": "e11ec41c78f7192b7e98f244ae323be21f20303138c288c204579f9d242d3e5a"
+    },
+    {
+      "path": "evidence/EP_CLS_001/003-final.png",
+      "sha256": "22c03963f928fbe5cd6dd11e0d765159bad4b006acdbb2406c97739319974037"
+    },
+    {
+      "path": "evidence/EP_CLS_001/browser-network-and-loading.json",
+      "sha256": "3f4010c1305396f5d442625a831c2d53f671542d58de7992633c098022a75c52"
+    },
+    {
+      "path": "evidence/EP_CLS_001/ep-cls-001-zero-rejected.json",
+      "sha256": "e22351d6c415c56fb1f17969e23973ba3f3982aa08b7a4082d7e2edb1a767b58"
+    },
+    {
+      "path": "evidence/EP_CLS_001/execution.json",
+      "sha256": "2382ff33e05d545ee21178473af32ac162f0f22469c2c0cc1411cdad50f866d8"
+    },
+    {
+      "path": "evidence/EP_CLS_002/001-step.png",
+      "sha256": "f4d9cf0782f192ec04a205ab3a8c0a31d11f310345f57df225dd1498d71cca18"
+    },
+    {
+      "path": "evidence/EP_CLS_002/002-failure.png",
+      "sha256": "126da21b98dde59b30575e4bd241f9736b236cb3f820eb2b021bcbb1bbfd24f6"
+    },
+    {
+      "path": "evidence/EP_CLS_002/003-final.png",
+      "sha256": "04cfa92b805e71071fa37bbd76c82b1654d65fd53a78a9686533695e84ab83a7"
+    },
+    {
+      "path": "evidence/EP_CLS_002/browser-network-and-loading.json",
+      "sha256": "135a02af36dfa8ad92c12705990ef065091902403f869676a5c6b3fb6dbcd5f8"
+    },
+    {
+      "path": "evidence/EP_CLS_002/ep-cls-002-max-exceeded.json",
+      "sha256": "e22351d6c415c56fb1f17969e23973ba3f3982aa08b7a4082d7e2edb1a767b58"
+    },
+    {
+      "path": "evidence/EP_CLS_002/execution.json",
+      "sha256": "1a014511492f9fc9d8ae4b72bb503c07fc853ede3c9beb58de6fe1f53867f5dd"
+    },
+    {
+      "path": "evidence/JOURNEY_004/001-step.png",
+      "sha256": "6f33d3fcf2f130869c035ca9e50efb49439ae58299806acd50cd079d12d237c9"
+    },
+    {
+      "path": "evidence/JOURNEY_004/002-failure.png",
+      "sha256": "3e0bb145f0ab3c92bb9283c00e9755d6aafc07c92932d86beb930596493f7783"
+    },
+    {
+      "path": "evidence/JOURNEY_004/003-final.png",
+      "sha256": "3e0bb145f0ab3c92bb9283c00e9755d6aafc07c92932d86beb930596493f7783"
+    },
+    {
+      "path": "evidence/JOURNEY_004/adjustment-history.json",
+      "sha256": "88f60c3033cce0e488938fd47054d736a525276ee978602164f7e7655cbe2a00"
+    },
+    {
+      "path": "evidence/JOURNEY_004/api-responses.json",
+      "sha256": "0f5e5b5b48f0a4a029b42b9c0eb995a0ff393f070eac31f3e74ef0282296ce7a"
+    },
+    {
+      "path": "evidence/JOURNEY_004/browser-network-and-loading.json",
+      "sha256": "810a704848e08c9c0255e73f0885f46f4c3016a12af19717ea15279d7455d757"
+    },
+    {
+      "path": "evidence/JOURNEY_004/execution.json",
+      "sha256": "b3eceb9376d3dc7ddbf95d6e55b686753b61587ed1fef0e3629b9f8ce2640e0e"
+    },
+    {
+      "path": "evidence/JOURNEY_004/final-grade.json",
+      "sha256": "be6503ed0f7eb7601aa9266a52510d706c6d392a6b4f2bf23cd8bd31e668b3b2"
+    },
+    {
+      "path": "evidence/ST_SUB_001/001-step.png",
+      "sha256": "a93c7834d496ceb1596be84117e7ffdc306c0c3f22f96503da29a0edb98cf62b"
+    },
+    {
+      "path": "evidence/ST_SUB_001/002-failure.png",
+      "sha256": "d0c5c14e45289a9f7bea3399b68d16d2446c85c383071f37b218be06099eaf5f"
+    },
+    {
+      "path": "evidence/ST_SUB_001/003-final.png",
+      "sha256": "d0c5c14e45289a9f7bea3399b68d16d2446c85c383071f37b218be06099eaf5f"
+    },
+    {
+      "path": "evidence/ST_SUB_001/api-responses.json",
+      "sha256": "f8193f1619552cf1b594385126f77996d0818d639e976f18f7857a6d6034c9cb"
+    },
+    {
+      "path": "evidence/ST_SUB_001/browser-network-and-loading.json",
+      "sha256": "f886bf6371c7aa456c81fff0338f55949983906b396b099fd4c54444ce3b26ba"
+    },
+    {
+      "path": "evidence/ST_SUB_001/execution.json",
+      "sha256": "3c256a502fdced8bd1bc30d9ccfeb8cd4662328963f423a114e287435d215ce4"
+    },
+    {
+      "path": "evidence/ST_SUB_001/final-grade.json",
+      "sha256": "6b03f31bd14616cdf0e7ce05073fdf8bea0654f5bef01b2b3620bc5dd4d83f38"
+    }
+  ],
+  "historicalResultsPreserved": true,
+  "scope": "Latest audit observations only; not a full-suite or verified-release acceptance result."
+}

@@ -1,0 +1,25 @@
+{
+  "row": 30,
+  "id": "LOGOUT_004",
+  "group": "Xác thực",
+  "requirement": "UC002",
+  "technique": "Chuyển trạng thái",
+  "title": "Phiên hết hạn tự chuyển về đăng nhập",
+  "precondition": "Phiên do server cấp đã hết hạn thật; trạng thái refresh xác định, không dùng token giả hoặc chỉ xóa localStorage.",
+  "steps": "Chuẩn bị phiên hết hạn thật và thực hiện thao tác cần xác thực. Hiện chưa có fixture này; dừng BLOCKED, không xóa token để thay thế mục tiêu.",
+  "testData": "Chưa có fixture token hết hạn hợp lệ.",
+  "expected": "Chuyển về đăng nhập và từ chối phiên hết hạn. Không dùng xóa localStorage để chứng minh hết hạn.",
+  "priority": "Cao",
+  "sourceReferences": {
+    "UC002": {
+      "pdfPage": 22,
+      "printedPage": 20
+    }
+  },
+  "beforeUCReview": {
+    "steps": "Xóa/làm hết hạn token; thao tác bất kỳ",
+    "testData": "Token hết hạn",
+    "expected": "Chuyển tự động về /login"
+  },
+  "srsBaselineSha256": "7b2b92db8f68632632afa4e59c05ce0b314bf3bbd397812f4ebeb78e6265bdb2"
+}

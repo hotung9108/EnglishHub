@@ -1,0 +1,372 @@
+[
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/classes/766/assignments",
+    "request": {
+      "title": "SEL1796043351679a5788c-WRITING-ba8d62648c",
+      "description": "Isolated SRS Selenium fixture",
+      "maxSubmissions": 2,
+      "openAt": "2026-11-29T12:57:23.237Z",
+      "closeAt": "2026-12-07T12:57:23.236Z"
+    },
+    "status": 201,
+    "response": {
+      "message": "Tạo bài tập thành công.",
+      "id": 2241
+    },
+    "durationMs": 249,
+    "at": "2026-11-30T12:57:23.486Z"
+  },
+  {
+    "role": "teacher",
+    "method": "POST",
+    "path": "/assignments/2241/modules",
+    "request": {
+      "skill": "WRITING",
+      "taskType": "ESSAY",
+      "orderIndex": 1,
+      "instructions": "SRS WRITING: describe daily practice in English.",
+      "maxScore": 10
+    },
+    "status": 201,
+    "response": {
+      "message": "Thêm module thành công.",
+      "id": 2319
+    },
+    "durationMs": 524,
+    "at": "2026-11-30T12:57:24.015Z"
+  },
+  {
+    "role": "teacher",
+    "method": "PATCH",
+    "path": "/assignments/2241/status",
+    "request": {
+      "status": "PUBLISHED"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã công bố bài tập."
+    },
+    "durationMs": 325,
+    "at": "2026-11-30T12:57:24.341Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/assignments/2241/submissions",
+    "status": 201,
+    "response": {
+      "id": 1644,
+      "assignmentId": 2241,
+      "attemptNumber": 1,
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-11-30T12:57:24.664947787Z",
+      "modules": [
+        {
+          "id": 1724,
+          "moduleId": 2319,
+          "skill": "WRITING",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    "durationMs": 716,
+    "at": "2026-11-30T12:57:25.058Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submission-modules/1724/document-upload-url",
+    "request": {
+      "mimeType": "text/plain"
+    },
+    "status": 200,
+    "response": {
+      "uploadUrl": "[REDACTED]",
+      "storageKey": "submissions/1644/module-1724/essay.txt",
+      "expiresAt": "2026-11-30T13:12:25.238470741Z"
+    },
+    "durationMs": 342,
+    "at": "2026-11-30T12:57:25.401Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submission-modules/1724/submit",
+    "request": {
+      "answers": [],
+      "storageKey": "submissions/1644/module-1724/essay.txt"
+    },
+    "status": 200,
+    "response": {
+      "message": "Đã nộp phần làm bài.",
+      "submissionModuleId": 1724,
+      "status": "SUBMITTED",
+      "answers": [
+        {
+          "id": 1564,
+          "questionId": null,
+          "content": null,
+          "docStorageKey": "submissions/1644/module-1724/essay.txt",
+          "docMimeType": "text/plain",
+          "docUploadStatus": "READY",
+          "audioStorageKey": null,
+          "audioMimeType": null,
+          "audioUploadStatus": null
+        }
+      ]
+    },
+    "durationMs": 759,
+    "at": "2026-11-30T12:57:26.517Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/submissions/1644/submit",
+    "status": 200,
+    "response": {
+      "message": "Nộp bài thành công.",
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T12:57:26.765815849Z"
+    },
+    "durationMs": 485,
+    "at": "2026-11-30T12:57:27.003Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1724/grading",
+    "status": 200,
+    "response": {
+      "id": 1724,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "finalScore": null
+    },
+    "durationMs": 418,
+    "at": "2026-11-30T12:57:27.422Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1724",
+    "status": 200,
+    "response": {
+      "id": 1724,
+      "submissionModuleId": 1724,
+      "method": "TEACHER_MANUAL",
+      "status": "PENDING",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": null,
+      "finalFeedback": null,
+      "maxScoreSnapshot": 10,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "gradedAt": null,
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 545,
+    "at": "2026-11-30T12:57:39.892Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1724",
+    "status": 200,
+    "response": {
+      "id": 1724,
+      "submissionModuleId": 1724,
+      "method": "TEACHER_MANUAL",
+      "status": "COMPLETED",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": 6,
+      "finalFeedback": "Reviewed initial submission",
+      "maxScoreSnapshot": 10,
+      "reviewedBy": 6660,
+      "reviewedAt": "2026-11-30T12:57:40.010898Z",
+      "gradedAt": "2026-11-30T12:57:40.010898Z",
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 407,
+    "at": "2026-11-30T12:57:40.510Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1724",
+    "status": 200,
+    "response": {
+      "id": 1724,
+      "submissionModuleId": 1724,
+      "method": "TEACHER_MANUAL",
+      "status": "COMPLETED",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": 6,
+      "finalFeedback": "Reviewed initial submission",
+      "maxScoreSnapshot": 10,
+      "reviewedBy": 6660,
+      "reviewedAt": "2026-11-30T12:57:40.010898Z",
+      "gradedAt": "2026-11-30T12:57:40.010898Z",
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 537,
+    "at": "2026-11-30T12:57:41.048Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1724",
+    "status": 200,
+    "response": {
+      "id": 1724,
+      "submissionModuleId": 1724,
+      "method": "TEACHER_MANUAL",
+      "status": "COMPLETED",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": 6,
+      "finalFeedback": "Reviewed initial submission",
+      "maxScoreSnapshot": 10,
+      "reviewedBy": 6660,
+      "reviewedAt": "2026-11-30T12:57:40.010898Z",
+      "gradedAt": "2026-11-30T12:57:40.010898Z",
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 643,
+    "at": "2026-11-30T12:57:49.936Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1724",
+    "status": 200,
+    "response": {
+      "id": 1724,
+      "submissionModuleId": 1724,
+      "method": "TEACHER_MANUAL",
+      "status": "COMPLETED",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": 6,
+      "finalFeedback": "Reviewed initial submission",
+      "maxScoreSnapshot": 10,
+      "reviewedBy": 6660,
+      "reviewedAt": "2026-11-30T12:57:40.010898Z",
+      "gradedAt": "2026-11-30T12:57:40.010898Z",
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 606,
+    "at": "2026-11-30T12:57:51.015Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1724",
+    "status": 200,
+    "response": {
+      "id": 1724,
+      "submissionModuleId": 1724,
+      "method": "TEACHER_MANUAL",
+      "status": "COMPLETED",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": 6,
+      "finalFeedback": "Reviewed initial submission",
+      "maxScoreSnapshot": 10,
+      "reviewedBy": 6660,
+      "reviewedAt": "2026-11-30T12:57:40.010898Z",
+      "gradedAt": "2026-11-30T12:57:40.010898Z",
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 469,
+    "at": "2026-11-30T12:57:51.932Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1724",
+    "status": 200,
+    "response": {
+      "id": 1724,
+      "submissionModuleId": 1724,
+      "method": "TEACHER_MANUAL",
+      "status": "COMPLETED",
+      "aiFeedback": null,
+      "aiTranscript": null,
+      "finalScore": 7.5,
+      "finalFeedback": "Reviewed initial submission",
+      "maxScoreSnapshot": 10,
+      "reviewedBy": 6660,
+      "reviewedAt": "2026-11-30T12:57:52.009756Z",
+      "gradedAt": "2026-11-30T12:57:52.009756Z",
+      "aiInstructionSnapshot": null
+    },
+    "durationMs": 620,
+    "at": "2026-11-30T12:57:52.769Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/gradings/1724/change-logs",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "changedBy": "Selenium teacher diabjececf",
+          "oldScore": 6,
+          "newScore": 7.5,
+          "note": "Audit SEL1796043351679a5788c score 6 to 7.5",
+          "changedAt": "2026-11-30T12:57:52.009756Z"
+        },
+        {
+          "changedBy": "Selenium teacher diabjececf",
+          "oldScore": null,
+          "newScore": 6,
+          "note": null,
+          "changedAt": "2026-11-30T12:57:40.010898Z"
+        }
+      ]
+    },
+    "durationMs": 646,
+    "at": "2026-11-30T12:57:53.417Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1644",
+    "status": 200,
+    "response": {
+      "id": 1644,
+      "assignmentId": 2241,
+      "studentId": 6661,
+      "attemptNumber": 1,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T12:57:26.765816Z",
+      "createdAt": "2026-11-30T12:57:24.664948Z",
+      "modules": [
+        {
+          "id": 1724,
+          "moduleId": 2319,
+          "skill": "WRITING",
+          "taskType": "ESSAY",
+          "status": "SUBMITTED",
+          "grading": {
+            "id": 1724,
+            "method": "TEACHER_MANUAL",
+            "status": "COMPLETED",
+            "finalScore": 7.5,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": "Reviewed initial submission"
+          }
+        }
+      ]
+    },
+    "durationMs": 412,
+    "at": "2026-11-30T12:57:58.411Z"
+  }
+]

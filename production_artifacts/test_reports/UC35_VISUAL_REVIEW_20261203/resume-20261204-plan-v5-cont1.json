@@ -1,0 +1,82 @@
+{
+  "previousQueue": "resume-20261204-state-v5-run1.json",
+  "note": "Continuation of V5 queue after Task 1 (tablet-verified-fixes-and-q7, 9/9) completed cleanly",
+  "tasks": [
+    {
+      "id": "mobile-verified-fixes-and-q7",
+      "device": "mobile",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-mobile-fixes-selection.json"
+    },
+    {
+      "id": "e2e-journeys-pc",
+      "device": "pc",
+      "journeys": true,
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-e2e-journeys-selection.json"
+    },
+    {
+      "id": "e2e-journeys-tablet",
+      "device": "tablet",
+      "journeys": true,
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-e2e-journeys-selection.json"
+    },
+    {
+      "id": "e2e-journeys-mobile",
+      "device": "mobile",
+      "journeys": true,
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-e2e-journeys-selection.json"
+    },
+    {
+      "id": "pr490-uiaudit-pc",
+      "device": "pc",
+      "uiAudit": true,
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-pr490-uiaudit-selection.json"
+    },
+    {
+      "id": "pr490-uiaudit-tablet",
+      "device": "tablet",
+      "uiAudit": true,
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-pr490-uiaudit-selection.json"
+    },
+    {
+      "id": "pr490-uiaudit-mobile",
+      "device": "mobile",
+      "uiAudit": true,
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-pr490-uiaudit-selection.json"
+    },
+    {
+      "id": "pr490-cap-pc",
+      "device": "pc",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-pr490-pc-cap-selection.json"
+    },
+    {
+      "id": "tablet-unexecuted-after-partial-run",
+      "device": "tablet",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-tablet-unexecuted-selection.json"
+    },
+    {
+      "id": "tablet-planned-retest-remaining",
+      "device": "tablet",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v4-tablet-retest-selection.json"
+    },
+    {
+      "id": "mobile-remaining-deduped",
+      "device": "mobile",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-mobile-remaining-selection.json"
+    },
+    {
+      "id": "mobile-retest-deduped",
+      "device": "mobile",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-mobile-retest-selection.json"
+    },
+    {
+      "id": "natural-expiry-tablet",
+      "device": "tablet",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/natural-expiry-pending-selection.json"
+    },
+    {
+      "id": "natural-expiry-mobile",
+      "device": "mobile",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/natural-expiry-pending-selection.json"
+    }
+  ]
+}

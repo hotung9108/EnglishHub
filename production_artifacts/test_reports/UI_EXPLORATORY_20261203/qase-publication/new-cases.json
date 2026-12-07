@@ -1,0 +1,522 @@
+[
+  {
+    "internalId": "DEC03-ANS-01",
+    "payload": {
+      "title": "[DEC03-ANS-01] Ẩn đáp án chuẩn trên mọi màn kết quả khi còn làm lại",
+      "suite_id": 322,
+      "priority": "1",
+      "automation": "0",
+      "custom_field": {
+        "1": "UC022, UC027, UC028, UC032",
+        "2": "2"
+      },
+      "description": "Mã nội bộ: DEC03-ANS-01\nYêu cầu: UC022, UC027, UC028, UC032\nNguồn: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+      "preconditions": "Dữ liệu tổng hợp riêng; Student được phép xem kết quả đã chấm; Teacher quản lý đúng lớp. Chạy riêng Reading/Listening và MCQ/điền từ, ghi kết quả từng biến thể; không dùng một biến thể đạt thay cả nhóm. BàiPUBLISHED, chưa hết hạn, cap2, used1; câu trả lời sai và có lời phê.",
+      "postconditions": "Bài/điểm/lịch sử không đổi; cleanup fixture. Chưa triển khai procedure riêng, không gán PASS từ quan sát bản cũ.",
+      "steps": [
+        {
+          "action": "Mở kết quả lượt1, kiểm điểm, bài đã nộp và lời phê.",
+          "expected_result": "Điểm/lời phê/bài của đúng Student, đúng submission và thang điểm hiển thị chính xác.",
+          "data": ""
+        },
+        {
+          "action": "Mở từng tab/filter/review Reading hoặc Listening; kiểm DOM và màn hình.",
+          "expected_result": "Không render đáp án chuẩn, giải thích chứa đáp án hoặc đánh dấu phương án đúng; không chỉ ẩn một dòng bằng CSS.",
+          "data": ""
+        },
+        {
+          "action": "Reload rồi đăng nhập bằng phiên Student độc lập, mở lại cùng kết quả.",
+          "expected_result": "Vẫn ẩn đáp án chuẩn khi còn được làm lại; không thoáng hiện trong lúc tải.",
+          "data": ""
+        },
+        {
+          "action": "Đọc network để ghi giới hạn phương án frontend.",
+          "expected_result": "API có thể còn chứa đáp án: ghi giới hạn đã được chấp nhận, không đặt expected backend phải lọc.",
+          "data": ""
+        }
+      ]
+    }
+  },
+  {
+    "internalId": "DEC03-ANS-02",
+    "payload": {
+      "title": "[DEC03-ANS-02] Hết lượt thì hiện đáp án và chặn lượt mới, giữ lịch sử",
+      "suite_id": 322,
+      "priority": "1",
+      "automation": "0",
+      "custom_field": {
+        "1": "UC022, UC032",
+        "2": "2"
+      },
+      "description": "Mã nội bộ: DEC03-ANS-02\nYêu cầu: UC022, UC032\nNguồn: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816; DEC-ATTEMPT-CONFIG\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+      "preconditions": "Dữ liệu tổng hợp riêng; Student được phép xem kết quả đã chấm; Teacher quản lý đúng lớp. Chạy riêng Reading/Listening và MCQ/điền từ, ghi kết quả từng biến thể; không dùng một biến thể đạt thay cả nhóm. cap2, used1, bài mở.",
+      "postconditions": "Giữ hai lượt và dữ liệu cũ đúng trước cleanup; ghi từng biênused=cap−1/cap/cap+1.",
+      "steps": [
+        {
+          "action": "Mở kết quả khiused1, bấm làm lại từUI.",
+          "expected_result": "Đáp án chuẩn còn ẩn; tạo đúng1submission mới, ô trả lời trống, không sao bài cũ.",
+          "data": ""
+        },
+        {
+          "action": "Nhập câu trả lời khác, nộp và mở lại kết quả sau chấm.",
+          "expected_result": "used2=cap2; được xem đáp án chuẩn của đúng bài.",
+          "data": ""
+        },
+        {
+          "action": "Mở cả hai lượt và reload.",
+          "expected_result": "ID, câu trả lời, điểm/lời phê và thời điểm lượt1 giữ nguyên; dữ liệu hai lượt độc lập.",
+          "data": ""
+        },
+        {
+          "action": "Kiểm nút tạo lượt3; gọi kiểm tra chéo server và đọc lại lịch sử.",
+          "expected_result": "UI chặn; server từ chối4xx; không tạo bản ghi dở hoặc thay tậpID lịch sử.",
+          "data": ""
+        }
+      ]
+    }
+  },
+  {
+    "internalId": "DEC03-ANS-03",
+    "payload": {
+      "title": "[DEC03-ANS-03] Đóng/hết hạn và mở lại bài thay đổi quyền xem đáp án trênUI",
+      "suite_id": 322,
+      "priority": "1",
+      "automation": "0",
+      "custom_field": {
+        "1": "UC013, UC014, UC022, UC032",
+        "2": "2"
+      },
+      "description": "Mã nội bộ: DEC03-ANS-03\nYêu cầu: UC013, UC014, UC022, UC032\nNguồn: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816; DEC-ASSIGN-REOPEN\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+      "preconditions": "Dữ liệu tổng hợp riêng; Student được phép xem kết quả đã chấm; Teacher quản lý đúng lớp. Chạy riêng Reading/Listening và MCQ/điền từ, ghi kết quả từng biến thể; không dùng một biến thể đạt thay cả nhóm. còn lượt; lượt1 đã chấm. Có fixture riêng choCLOSED vàcloseAt đã qua; không đổi đồng hồ hệ thống dùng chung.",
+      "postconditions": "Lịch sử và điểm cũ còn nguyên; thiếu nhánhCLOSED/deadline/reopen ghi phần chưa chạy, không PASS cả case.",
+      "steps": [
+        {
+          "action": "Teacher đóng bài quaUI; Student reload kết quả.",
+          "expected_result": "Trạng tháiCLOSED lưu đúng; Student được xem đáp án, không tạo lượt mới.",
+          "data": ""
+        },
+        {
+          "action": "Teacher mở lại bài, đặt hạn hợp lệ trong tương lai quaUI; Student reload.",
+          "expected_result": "Bài còn lượt và đang mở thì ẩn đáp án chuẩn trở lại, đúng điều kiện hiện tại.",
+          "data": ""
+        },
+        {
+          "action": "Dùng bài riêng cócloseAt đã qua, mở kết quả và thử bắt đầu.",
+          "expected_result": "Được xem đáp án sau chấm; hết hạn thì UI/server không tạo lượt mới. Lưu giờserver/client vàcloseAt để chứng minh.",
+          "data": ""
+        }
+      ]
+    }
+  },
+  {
+    "internalId": "DEC03-ANS-04",
+    "payload": {
+      "title": "[DEC03-ANS-04] Lượt không giới hạn không bị hiểu thành hết lượt",
+      "suite_id": 322,
+      "priority": "1",
+      "automation": "0",
+      "custom_field": {
+        "1": "UC022, UC032",
+        "2": "2"
+      },
+      "description": "Mã nội bộ: DEC03-ANS-04\nYêu cầu: UC022, UC032\nNguồn: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+      "preconditions": "Dữ liệu tổng hợp riêng; Student được phép xem kết quả đã chấm; Teacher quản lý đúng lớp. Chạy riêng Reading/Listening và MCQ/điền từ, ghi kết quả từng biến thể; không dùng một biến thể đạt thay cả nhóm. maxSubmissions=null, bài mở/chưa hết hạn, đã chấm ít nhất1lượt.",
+      "postconditions": "Giữ sốlượt và nội dung thực tế; công bố phạm vi những lượt đã kiểm.",
+      "steps": [
+        {
+          "action": "Mở kết quả nhiều lượt và reload.",
+          "expected_result": "Không épnull thành0/1/3; còn làm lại không giới hạn nên chưa hiện đáp án chuẩn.",
+          "data": ""
+        },
+        {
+          "action": "Tạo lượt mới quaUI, nộp/chấm bằng dữ liệu riêng.",
+          "expected_result": "Lượt mới độc lập, lịch sử không mất; vẫn ẩn đáp án khi bài còn mở.",
+          "data": ""
+        },
+        {
+          "action": "Teacher đóng bài; Student mở lại kết quả.",
+          "expected_result": "Được xem đáp án chuẩn theo nhánhCLOSED; không tạo lượt mới.",
+          "data": ""
+        }
+      ]
+    }
+  },
+  {
+    "internalId": "DEC03-ANS-05",
+    "payload": {
+      "title": "[DEC03-ANS-05] Dữ liệu điều kiện chưa tải hoặc lỗi không làm hiện đáp án sớm",
+      "suite_id": 322,
+      "priority": "1",
+      "automation": "0",
+      "custom_field": {
+        "1": "UC022, UC032, USA-02",
+        "2": "2"
+      },
+      "description": "Mã nội bộ: DEC03-ANS-05\nYêu cầu: UC022, UC032, USA-02\nNguồn: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371382816\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+      "preconditions": "Dữ liệu tổng hợp riêng; Student được phép xem kết quả đã chấm; Teacher quản lý đúng lớp. Chạy riêng Reading/Listening và MCQ/điền từ, ghi kết quả từng biến thể; không dùng một biến thể đạt thay cả nhóm. Dùng môi trường kiểm soát để trì hoãn/làm lỗi request assignment hoặc lịch sử; không phá staging dùng chung.",
+      "postconditions": "Không thay dữ liệu người dùng; lưu cấu hình mô phỏng, request, ảnh và từng nhánh.",
+      "steps": [
+        {
+          "action": "Mở kết quả với request điều kiện chưa hoàn tất.",
+          "expected_result": "Trạng thái tải rõ; chưa render đáp án chuẩn, không mặc định sốlượtthiếu=0.",
+          "data": ""
+        },
+        {
+          "action": "Cho request thất bại, kiểm UI và DOM.",
+          "expected_result": "Thông báo lỗi/khôi phục phù hợp; không hiện đáp án vì suy hết lượt từ dữ liệu thiếu.",
+          "data": ""
+        },
+        {
+          "action": "Khôi phụcrequest và dùng thao tác thử lại/reload.",
+          "expected_result": "Tính lại theo dữ liệu thật: bài mở/còn lượt ẩn; hết lượt/đóng/hết hạn hiện, không giữ stale state.",
+          "data": ""
+        }
+      ]
+    }
+  },
+  {
+    "internalId": "DEC03-PWD-01",
+    "payload": {
+      "title": "[DEC03-PWD-01] Tạo Teacher mật khẩu nhập tay và thông báo cấp tài khoản",
+      "suite_id": 322,
+      "priority": "1",
+      "automation": "0",
+      "custom_field": {
+        "1": "UC004, UC006, USA-02",
+        "2": "2"
+      },
+      "description": "Mã nội bộ: DEC03-PWD-01\nYêu cầu: UC004, UC006, USA-02\nNguồn: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399; https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+      "preconditions": "Admin; email tổng hợp duy nhất, tên hợp lệ; biết cơ chế mật khẩu mặc định của bản kiểm. Không ghi giá trị mật khẩu rõ vào artifact.",
+      "postconditions": "Cleanup đúng tài khoản sở hữu; phân biệt tạo/login đạt với hộp thoại/copy đạt; không ép đổi mật khẩu lần đầu khi chưa có yêu cầu.",
+      "steps": [
+        {
+          "action": "Mở wizard tạo giáo viên, nhập thông tin hợp lệ; nhập mật khẩu hợp lệ theo contract.",
+          "expected_result": "Form nhận dữ liệu đúng; không tự yêu cầu trườngteacherCode đã bỏ.",
+          "data": ""
+        },
+        {
+          "action": "Hoàn tất wizard và lưu quaUI.",
+          "expected_result": "Tạo đúng1Teacher; sau thành công hiện hộp thoại email và đúng mật khẩu đã nhập.",
+          "data": ""
+        },
+        {
+          "action": "Bấm sao chép và so sánh nội dung clipboard trong bộ nhớ.",
+          "expected_result": "Khớp thông tin tài khoản mới; artifact chỉ lưuboolean khớp, không lưu clipboard/mật khẩu rõ.",
+          "data": ""
+        },
+        {
+          "action": "Đăng nhập bằng thông tin vừa nhận trong phiên độc lập rồi reload.",
+          "expected_result": "ĐúngTeacher dashboard, email/role/ID của tài khoản mới; không chỉtoast/HTTP2xx.",
+          "data": ""
+        }
+      ]
+    }
+  },
+  {
+    "internalId": "DEC03-PWD-02",
+    "payload": {
+      "title": "[DEC03-PWD-02] Tạo Teacher mật khẩu trống dùng mặc định và thông báo cấp tài khoản",
+      "suite_id": 322,
+      "priority": "1",
+      "automation": "0",
+      "custom_field": {
+        "1": "UC004, UC006, USA-02",
+        "2": "2"
+      },
+      "description": "Mã nội bộ: DEC03-PWD-02\nYêu cầu: UC004, UC006, USA-02\nNguồn: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371591399; https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+      "preconditions": "Admin; email tổng hợp duy nhất, tên hợp lệ; biết cơ chế mật khẩu mặc định của bản kiểm. Không ghi giá trị mật khẩu rõ vào artifact.",
+      "postconditions": "Cleanup đúng tài khoản sở hữu; phân biệt tạo/login đạt với hộp thoại/copy đạt; không ép đổi mật khẩu lần đầu khi chưa có yêu cầu.",
+      "steps": [
+        {
+          "action": "Mở wizard tạo giáo viên, nhập thông tin hợp lệ; để mật khẩu rỗng.",
+          "expected_result": "Form nhận dữ liệu đúng; không tự yêu cầu trườngteacherCode đã bỏ.",
+          "data": ""
+        },
+        {
+          "action": "Hoàn tất wizard và lưu quaUI.",
+          "expected_result": "Tạo đúng1Teacher; sau thành công hiện hộp thoại email và đúng mật khẩu mặc định đã cấp.",
+          "data": ""
+        },
+        {
+          "action": "Bấm sao chép và so sánh nội dung clipboard trong bộ nhớ.",
+          "expected_result": "Khớp thông tin tài khoản mới; artifact chỉ lưuboolean khớp, không lưu clipboard/mật khẩu rõ.",
+          "data": ""
+        },
+        {
+          "action": "Đăng nhập bằng thông tin vừa nhận trong phiên độc lập rồi reload.",
+          "expected_result": "ĐúngTeacher dashboard, email/role/ID của tài khoản mới; không chỉtoast/HTTP2xx.",
+          "data": ""
+        }
+      ]
+    }
+  },
+  {
+    "internalId": "DEC03-PWD-03",
+    "payload": {
+      "title": "[DEC03-PWD-03] Tạo Teacher thất bại không báo đã cấp tài khoản mới",
+      "suite_id": 322,
+      "priority": "1",
+      "automation": "0",
+      "custom_field": {
+        "1": "UC004, UC006, USA-01, USA-02",
+        "2": "2"
+      },
+      "description": "Mã nội bộ: DEC03-PWD-03\nYêu cầu: UC004, UC006, USA-01, USA-02\nNguồn: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371867402; SRS-UC004/006\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+      "preconditions": "Admin, một emailfixture đã tồn tại; chuẩn bị riêng dữ liệu sai theo contract hiện hành, không tự đặt ngưỡng mật khẩu.",
+      "postconditions": "Đối chiếu số bản ghi/ID trước sau, chỉ cleanup dữ liệu sở hữu.",
+      "steps": [
+        {
+          "action": "Tạo giáo viên bằng email đã tồn tại; kiểm riêng từng dữ liệu thiếu/sai theo contract.",
+          "expected_result": "Hiện lỗi đúng trường/nguyên nhân; không tạo tài khoản trùng.",
+          "data": ""
+        },
+        {
+          "action": "Kiểm hộp thoại và nút sao chép sau lỗi.",
+          "expected_result": "Không báo đã cấp tài khoản mới và không dùng thông tin của tài khoản trước.",
+          "data": ""
+        },
+        {
+          "action": "Sửa thành email mới, dữ liệu hợp lệ rồi lưu.",
+          "expected_result": "Tạo đúng một tài khoản; hộp thoại đúng danh tính mới; không giữ lỗi hoặc thông tin cũ.",
+          "data": ""
+        }
+      ]
+    }
+  },
+  {
+    "internalId": "DEC03-TCODE-01",
+    "payload": {
+      "title": "[DEC03-TCODE-01] Bỏ trường mã giáo viên khỏi các bước tạo tài khoản",
+      "suite_id": 322,
+      "priority": "2",
+      "automation": "0",
+      "custom_field": {
+        "1": "UC004, UC006",
+        "2": "2"
+      },
+      "description": "Mã nội bộ: DEC03-TCODE-01\nYêu cầu: UC004, UC006\nNguồn: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+      "preconditions": "Admin, emailTeacher mới, dữ liệu hợp lệ; có quyền đọc payload/readback của fixture.",
+      "postconditions": "Cleanupfixture, giữ nguồn thay đổi và bằng chứngform/payload/readback.",
+      "steps": [
+        {
+          "action": "Mở form tạo giáo viên, đi qua từng bước và màn xác nhận.",
+          "expected_result": "Không còn control, nhãn hoặc validation yêu cầu nhập mã giáo viên.",
+          "data": ""
+        },
+        {
+          "action": "Lưu qua UI, đối chiếu payload và dữ liệu đọc lại.",
+          "expected_result": "Không yêu cầu teacherCode; đúng email/role; ID nội bộ vẫn giữ ý nghĩa.",
+          "data": ""
+        },
+        {
+          "action": "Đăng nhập giáo viên mới và reload; kiểm form học viên/lớp riêng.",
+          "expected_result": "Tài khoản hoạt động đúng; không tự bỏ studentCode hoặc classCode theo quyết định khác.",
+          "data": ""
+        }
+      ]
+    }
+  },
+  {
+    "internalId": "DEC03-ARCH-01",
+    "payload": {
+      "title": "[DEC03-ARCH-01] Gộp Kho lớp vào Quản lý lớp và xem lớp hoàn thành bằngfilter",
+      "suite_id": 322,
+      "priority": "2",
+      "automation": "0",
+      "custom_field": {
+        "1": "UC008, USA-03, USA-06",
+        "2": "2"
+      },
+      "description": "Mã nội bộ: DEC03-ARCH-01\nYêu cầu: UC008, USA-03, USA-06\nNguồn: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+      "preconditions": "Admin có lớp ACTIVE và COMPLETED sở hữu, dữ liệu nhiều trang, có bài/nộp/điểm lịch sử.",
+      "postconditions": "Không xóa dữ liệu ARCHIVED; đối chiếu dữ liệu trước/sau.",
+      "steps": [
+        {
+          "action": "Mở Quản lý lớp, kiểm menu/nút và bấm bộ lọc Đã hoàn thành.",
+          "expected_result": "Không dẫn tới màn Kho riêng; tìm được đúng lớp COMPLETED, không lẫn ACTIVE.",
+          "data": ""
+        },
+        {
+          "action": "Tìm kiếm, đổi trang, reset filter rồi lọc lại.",
+          "expected_result": "Tổng số, phân trang và danh sách khớp toàn bộ dữ liệu phù hợp, không chỉ trang hiện tại.",
+          "data": ""
+        },
+        {
+          "action": "Mở chi tiết lớp hoàn thành, xem lịch sử rồi quay lại danh sách và reload.",
+          "expected_result": "Đúng quyền, lịch sử còn nguyên; điều hướng không 404 hoặc dẫn tới màn Kho đã bỏ.",
+          "data": ""
+        }
+      ]
+    }
+  },
+  {
+    "internalId": "DEC03-ARCH-02",
+    "payload": {
+      "title": "[DEC03-ARCH-02] Đóng/mở lớp sau gộpKho giữ dữ liệu và quyền truy cập",
+      "suite_id": 322,
+      "priority": "1",
+      "automation": "0",
+      "custom_field": {
+        "1": "UC008, UC009, UC010, USA-03",
+        "2": "2"
+      },
+      "description": "Mã nội bộ: DEC03-ARCH-02\nYêu cầu: UC008, UC009, UC010, USA-03\nNguồn: https://github.com/hotung9108/EnglishHub/issues/481#issuecomment-7371601894; issue367/DEC-CLASS-LIFECYCLE\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+      "preconditions": "Lớp fixture ACTIVE có Teacher/Student và bài/nộp/điểm cũ; phiên độc lập từng vai trò.",
+      "postconditions": "Lưu baseline/readback và ngoại lệ quyền; việc gộp UI không tự thay đổi trạng thái backend.",
+      "steps": [
+        {
+          "action": "Admin đóng lớp qua UI, reload và lọc COMPLETED.",
+          "expected_result": "Trạng thái COMPLETED lưu đúng; lớp tìm được trong Quản lý lớp.",
+          "data": ""
+        },
+        {
+          "action": "Admin, Teacher, Student mở lớp/lịch sử theo quyền đã duyệt; đối chiếu baseline.",
+          "expected_result": "Đúng lớp, thành viên, bài, tệp và điểm cũ; không mất dữ liệu.",
+          "data": ""
+        },
+        {
+          "action": "Admin mở lại lớp rồi reload ở cả ba vai trò.",
+          "expected_result": "Trạng thái ACTIVE lưu đúng; thao tác theo contract; giữ ID và lịch sử.",
+          "data": ""
+        }
+      ]
+    }
+  },
+  {
+    "internalId": "DEC03-ERR-01",
+    "payload": {
+      "title": "[DEC03-ERR-01] Lỗi quyền/ID bài không được tạo tổng quan thành công giả",
+      "suite_id": 322,
+      "priority": "1",
+      "automation": "0",
+      "custom_field": {
+        "1": "UC015, UC022, USA-02, USA-03",
+        "2": "2"
+      },
+      "description": "Mã nội bộ: DEC03-ERR-01\nYêu cầu: UC015, UC022, USA-02, USA-03\nNguồn: DEC-ASSIGN-DRAFT-HIDDEN / PR322; issue192/213; EXP-001\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+      "preconditions": "Teacher có bài DRAFT; Student trong lớp và ngoài lớp; ID không tồn tại đã xác minh. Phiên vai trò độc lập; 403/404 ghi riêng.",
+      "postconditions": "03/12 mới quan sát 403 và Reading click400; chưa đủ nhánh404/reload403. Chưa chạy đầy đủ case, không suy PASS/FAIL toàn case từ một phần.",
+      "steps": [
+        {
+          "action": "Student tìm bài nháp trong danh sách, mở URL trực tiếp rồi reload.",
+          "expected_result": "Không liệt kê nháp hoặc lộ nội dung thật; API từ chối 403/404, UI hiện lỗi/quyền phù hợp.",
+          "data": ""
+        },
+        {
+          "action": "Teacher công bố bài; Student ngoài lớp mở URL bằng phiên độc lập.",
+          "expected_result": "Bị từ chối; không dựng title Bài tập<ID>, skill WRITING, status PUBLISHED, cap1 giả hoặc CTA bắt đầu hữu hiệu.",
+          "data": ""
+        },
+        {
+          "action": "Bấm thử lại; nếu bản lỗi còn CTA thì click và đối chiếu lịch sử.",
+          "expected_result": "Không tạo submission/bản dở; lỗi không biến thành tổng quan thành công giả.",
+          "data": ""
+        },
+        {
+          "action": "Mở ID không tồn tại đã được xác minh và reload.",
+          "expected_result": "Thông báo không tồn tại phù hợp; kiểm riêng 403 với 404, không fallback sang bài khác.",
+          "data": ""
+        }
+      ]
+    }
+  },
+  {
+    "internalId": "EXP03-READ-EMPTY",
+    "payload": {
+      "title": "[EXP03-READ-EMPTY] Reading một câu: chặn nộp khi toàn bộ câu trả lời rỗng",
+      "suite_id": 322,
+      "priority": "1",
+      "automation": "0",
+      "custom_field": {
+        "1": "UC018, UC021, USA-01",
+        "2": "2"
+      },
+      "description": "Mã nội bộ: EXP03-READ-EMPTY\nYêu cầu: UC018, UC021, USA-01\nNguồn: SRS-UC018/021; validationđangquan sát; đối chiếuquytắcít nhấtmộtcâutrảlời\nĐã thiết kế=CÓ; đã chạy=CÓ, xem result03/12; đã đạt=XEM RESULT.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+      "preconditions": "Reading PUBLISHED có một câu điền từ; Student đúng lớp còn lượt; ô trả lời trống. Đây là kiểm khám phá hành vi validation, không tự đặt yêu cầu phải trả lời hết mọi câu.",
+      "postconditions": "Chỉ chứng minh một câu và tất cả rỗng; review-click-14.json/png. Không đại diện bài nhiều câu hoặc chỉ bỏ trống một phần.",
+      "steps": [
+        {
+          "action": "Student bắt đầu lượt Reading qua UI, kiểm đúng bài một câu và ô trả lời trống.",
+          "expected_result": "Đúng một lượt hiện hành; dữ liệu rỗng đúng tiền điều kiện.",
+          "data": ""
+        },
+        {
+          "action": "Bấm Hoàn thành & Nộp phần Đọc.",
+          "expected_result": "Hiện thông báo: Vui lòng trả lời ít nhất một câu hỏi trước khi nộp phần thi này; không POST nộp module.",
+          "data": ""
+        },
+        {
+          "action": "Đối chiếu network và trạng thái lượt trước/sau.",
+          "expected_result": "Chưa nộp hoặc tính điểm; không tạo thêm lượt; có thể tiếp tục nhập đáp án.",
+          "data": ""
+        }
+      ]
+    }
+  },
+  {
+    "internalId": "EXP03-AUDIO-PLAY",
+    "payload": {
+      "title": "[EXP03-AUDIO-PLAY] Student phát audio Speaking bằng nút Play native",
+      "suite_id": 322,
+      "priority": "1",
+      "automation": "2",
+      "custom_field": {
+        "1": "UC017, UC032, USA-02",
+        "2": "2"
+      },
+      "description": "Mã nội bộ: EXP03-AUDIO-PLAY\nYêu cầu: UC017, UC032, USA-02\nNguồn: SRS-UC017/032; filefixtureWAV3giây\nĐã thiết kế=CÓ; đã chạy=CÓ, xem result03/12; đã đạt=XEM RESULT.\nCó code riêng: test/selenium/tools/probe-native-audio.mjs\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+      "preconditions": "Student được xem kết quả Speaking có audio WAV3giây. Trình phát paused, currentTime0, duration>0, error=null; dùng fixture mới tương đương khi chạy lại.",
+      "postconditions": "Code: test/selenium/tools/probe-native-audio.mjs; artifact student-native-audio-playback.json. Helper Teacher có JS.play(), không dùng làm bằng chứng nút Play native.",
+      "steps": [
+        {
+          "action": "Mở kết quả; chờ metadata audio hợp lệ; đọc geometry và viewport.",
+          "expected_result": "Audio trong viewport, native controls=true, duration>0, error=null, paused=true.",
+          "data": ""
+        },
+        {
+          "action": "Dùng W3C pointer click nút Play native của audio, không gọi JS.play().",
+          "expected_result": "paused=false; currentTime tăng so với trước trong timeout8giây; chờ theo trạng thái.",
+          "data": ""
+        },
+        {
+          "action": "Lưu thời gian/metadata/ảnh và kiểm đúng kết quả bài nộp.",
+          "expected_result": "Đúng submission và tệp; không suy chất lượng giọng nói, AI hoặc micro vật lý từ âm thanh mẫu.",
+          "data": ""
+        }
+      ]
+    }
+  },
+  {
+    "internalId": "OBS03-CLASS-TEACHER",
+    "payload": {
+      "title": "[OBS03-CLASS-TEACHER] Khám phá: đối chiếu tên giáo viên giữa card và chi tiết lớp Student",
+      "suite_id": 322,
+      "priority": "2",
+      "automation": "0",
+      "custom_field": {
+        "1": "UC010, USA-04",
+        "2": "2"
+      },
+      "description": "Mã nội bộ: OBS03-CLASS-TEACHER\nYêu cầu: UC010, USA-04\nNguồn: Quan sát lớp805ngày03/12; cầnđốichiếunguồn trườngtêngiáoviên ởcard trước nghiệmthu\nĐã thiết kế=CÓ; đã chạy đầy đủ=CHƯA; đã đạt=CHƯA XÁC MINH.\nCó code riêng: CHƯA; thao tác reviewer đã thực hiện một phần được ghi trong EXECUTION_REVIEW.md\nNguồn chi tiết/mô hình kỹ thuật: POLICY_RETEST_CASES.md; DT R1–R4 và CEG cho nhóm đáp án; EP rỗng/hợp lệ, BVA cap−1/cap/cap+1, ST vòng đời bài/lượt. Không suy đủ sáu kỹ thuật từ nhãn.\nBằng chứng: production_artifacts/test_reports/UI_EXPLORATORY_20261203. Mỗi run ghi build/asset/SHA nếu xác minh được, thời gian, browser/viewport thực, actual và artifacts. Không lưu mật khẩu rõ. API chỉ chuẩn bị/dọn dữ liệu hoặc kiểm tra chéo.\nKhông kế thừa PASS từ case gần giống; từng biến thể chưa chạy phải ghi riêng. Không yêu cầu backend giấu đáp án trong phạm vi quyết định chỉ frontend.",
+      "preconditions": "Lớp fixture có TeacherID đã biết và Student thành viên; cần contract xác định card phải hiện tên thật hay nhãn chung.",
+      "postconditions": "03/12 quan sát card ghi Giáo viên phụ trách; chi tiết đúng Selenium teacher. Chưa đủ nguồn expected cho card, chưa ghi result đầy đủ case.",
+      "steps": [
+        {
+          "action": "Student mở danh sách lớp và reload; ghi tên giáo viên trên card đúng lớp.",
+          "expected_result": "Ghi actual nguyên văn và đúng ID; chưa tự kết luận FAIL khi expected chưa có nguồn.",
+          "data": ""
+        },
+        {
+          "action": "Bấm Xem lớp học, đối chiếu tên trên chi tiết với teacherId/readback.",
+          "expected_result": "Chi tiết đúng giáo viên được phân công; ghi khác biệt giữa danh sách và chi tiết.",
+          "data": ""
+        },
+        {
+          "action": "Đọc yêu cầu/contract và ghi kết luận từng tiêu chí.",
+          "expected_result": "Thiếu nguồn cho card thì NOT_VERIFIED/BLOCKED; không PASS cả case chỉ vì trang chi tiết đúng.",
+          "data": ""
+        }
+      ]
+    }
+  }
+]

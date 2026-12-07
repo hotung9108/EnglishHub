@@ -1,0 +1,87 @@
+{
+  "id": "UI_NAV_001",
+  "title": "Dashboard account shortcut reaches account management",
+  "requirement": "UC004",
+  "requirementDecisionIds": [
+    "SRS-UC004"
+  ],
+  "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+  "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+  "steps": "Admin dashboard → click Quản lý tài khoản → inspect URL and rendered content → reload.",
+  "expected": "Account management renders at a valid account route; no NotFound.",
+  "startedAt": "2026-11-30T14:38:49.866Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-30T14:38:49.867Z",
+      "status": "PASSED",
+      "durationMs": 2000
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-30T14:38:51.869Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-30T14:38:51.871Z",
+      "status": "PASSED",
+      "durationMs": 1732
+    },
+    {
+      "phase": "Execution",
+      "description": "Check other Dashboard shortcuts and KPI cards through real clicks",
+      "at": "2026-11-30T14:38:53.685Z",
+      "status": "PASSED",
+      "durationMs": 25207
+    },
+    {
+      "phase": "Execution",
+      "description": "Click dashboard account shortcut and inspect destination",
+      "at": "2026-11-30T14:39:18.937Z",
+      "status": "FAILED",
+      "error": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ '/admin/users'\n- '/admin/accounts'\n          ^\n",
+      "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ '/admin/users'\n- '/admin/accounts'\n          ^\n\n    at file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/ui-audit.js:55:219\n    at async Object.step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:76:25)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/ui-audit.js:55:2\n    at async Object.run (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/ui/ui.js:117:7)\n    at async executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:103:5)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/tools/run-ui-audit.mjs:33:16",
+      "durationMs": 660
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-30T14:39:19.678Z",
+      "status": "PASSED",
+      "durationMs": 62
+    }
+  ],
+  "screenshots": [
+    "UI_NAV_001/001-step.png",
+    "UI_NAV_001/002-step.png",
+    "UI_NAV_001/003-failure.png",
+    "UI_NAV_001/004-final.png"
+  ],
+  "evidence": [
+    "UI_NAV_001/dashboard-shortcut-0.json",
+    "UI_NAV_001/dashboard-shortcut-1.json",
+    "UI_NAV_001/dashboard-shortcut-2.json",
+    "UI_NAV_001/dashboard-shortcut-3.json",
+    "UI_NAV_001/dashboard-kpi-0.json",
+    "UI_NAV_001/dashboard-kpi-1.json",
+    "UI_NAV_001/dashboard-kpi-2.json",
+    "UI_NAV_001/dashboard-kpi-3.json",
+    "UI_NAV_001/other-dashboard-shortcuts.json",
+    "UI_NAV_001/shortcut-destination.json",
+    "UI_NAV_001/browser-network-and-loading.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "FAILED",
+  "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ '/admin/users'\n- '/admin/accounts'\n          ^\n",
+  "failureType": "ASSERTION_MISMATCH",
+  "durationMs": 29875,
+  "finishedAt": "2026-11-30T14:39:19.742Z"
+}

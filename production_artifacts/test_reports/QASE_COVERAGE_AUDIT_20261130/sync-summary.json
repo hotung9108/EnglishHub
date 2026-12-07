@@ -1,0 +1,143 @@
+{
+  "generatedAt": "2026-11-30T13:17:14.427367+00:00",
+  "localSha": "fb6c719d27aebb1607a098c497bd2de9cf845123",
+  "deployedSha": "NOT_VERIFIED",
+  "snapshotCapturedAt": "2026-11-30T12:50:56.511Z",
+  "snapshotSha256": "d3fa3bf38f8a27a4b71ac5c56bcea4ef8d4833bffa25380cfe75dcff25079a47",
+  "totalQase": 4488,
+  "categories": {
+    "ARCHIVE": 942,
+    "LEGACY_NFR": 39,
+    "API_DEFINITIONS": 597,
+    "CURRENT_SELENIUM": 545,
+    "OUT_OF_SCOPE": 4,
+    "SUPPLEMENTAL": 30,
+    "CURRENT_UNIT_INTEGRATION": 2319,
+    "SUPPLEMENTAL_DEEP": 12
+  },
+  "mappedSelenium": 561,
+  "structuralMatches": 561,
+  "sourceReferences": 2319,
+  "missingSourceReferences": 0,
+  "findings": {
+    "AUTOMATION_METADATA": 1951
+  },
+  "auditExecutionRuns": [
+    {
+      "path": "test\\selenium\\reports\\coverage-audit-20261130\\summary.json",
+      "runId": "2026-11-30T12-55-51-677Z",
+      "counts": {
+        "PASSED": 2,
+        "FAILED": 10,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "cleanupDisposition": {
+        "deleted": 321,
+        "retained": 1,
+        "remaining": 0,
+        "allFixturesDeleted": false,
+        "status": "RETAINED_DATA_REQUIRES_FOLLOWUP",
+        "retentionPolicy": "ARCHIVED classes still exist. No automatic purge or database deletion is performed. The environment owner must approve a long-term retention/purge policy."
+      },
+      "complete": true,
+      "executionComplete": true,
+      "finishedAt": "2026-11-30T13:06:05.526Z",
+      "procedureSha256": "1abad4a61338edc7304732aed08e89e2819533b535aed35c5683f4b53580e233"
+    },
+    {
+      "path": "test\\selenium\\reports\\coverage-audit-capacity-20261130\\summary.json",
+      "runId": "2026-11-30T13-01-55-932Z",
+      "counts": {
+        "PASSED": 0,
+        "FAILED": 1,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "cleanupDisposition": {
+        "deleted": 315,
+        "retained": 0,
+        "remaining": 0,
+        "allFixturesDeleted": true,
+        "status": "ALL_DELETED",
+        "retentionPolicy": "ARCHIVED classes still exist. No automatic purge or database deletion is performed. The environment owner must approve a long-term retention/purge policy."
+      },
+      "complete": true,
+      "executionComplete": true,
+      "finishedAt": "2026-11-30T13:07:21.542Z",
+      "procedureSha256": "e58ce86a2b9491f484593e3617353e785a94086d98d337f1be99bac757ce84e7"
+    },
+    {
+      "path": "test\\selenium\\reports\\coverage-audit-form-20261130\\summary.json",
+      "runId": "2026-11-30T13-03-04-910Z",
+      "counts": {
+        "PASSED": 1,
+        "FAILED": 2,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "cleanupDisposition": {
+        "deleted": 13,
+        "retained": 0,
+        "remaining": 0,
+        "allFixturesDeleted": true,
+        "status": "ALL_DELETED",
+        "retentionPolicy": "ARCHIVED classes still exist. No automatic purge or database deletion is performed. The environment owner must approve a long-term retention/purge policy."
+      },
+      "complete": true,
+      "executionComplete": true,
+      "finishedAt": "2026-11-30T13:03:45.851Z",
+      "procedureSha256": "dc9cd28b498f0592209d25bb5ad3d310b0b45d96990711ee680e9bebee598629"
+    },
+    {
+      "path": "test\\selenium\\reports\\coverage-audit-grading-final-20261130\\summary.json",
+      "runId": "2026-11-30T13-14-30-884Z",
+      "counts": {
+        "PASSED": 1,
+        "FAILED": 2,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "cleanupDisposition": {
+        "deleted": 15,
+        "retained": 1,
+        "remaining": 0,
+        "allFixturesDeleted": false,
+        "status": "RETAINED_DATA_REQUIRES_FOLLOWUP",
+        "retentionPolicy": "ARCHIVED classes still exist. No automatic purge or database deletion is performed. The environment owner must approve a long-term retention/purge policy."
+      },
+      "complete": true,
+      "executionComplete": true,
+      "finishedAt": "2026-11-30T13:16:19.748Z",
+      "procedureSha256": "6eab5659f583b174a66500c047816937323bfb6912109bb7072fac84dd65312f"
+    },
+    {
+      "path": "test\\selenium\\reports\\coverage-audit-retest-20261130\\summary.json",
+      "runId": "2026-11-30T13-00-36-116Z",
+      "counts": {
+        "PASSED": 0,
+        "FAILED": 4,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "cleanupDisposition": {
+        "deleted": 13,
+        "retained": 1,
+        "remaining": 0,
+        "allFixturesDeleted": false,
+        "status": "RETAINED_DATA_REQUIRES_FOLLOWUP",
+        "retentionPolicy": "ARCHIVED classes still exist. No automatic purge or database deletion is performed. The environment owner must approve a long-term retention/purge policy."
+      },
+      "complete": true,
+      "executionComplete": true,
+      "finishedAt": "2026-11-30T13:02:15.206Z",
+      "procedureSha256": "7d3fbb553fbcd7197016d552fd84203a232a3308c60525e9e6904f16275d84d8"
+    }
+  ],
+  "latestAuditResults": {
+    "FAILED": 9,
+    "PASSED": 3
+  },
+  "semantics": "No percentage inferred from counts; see per-UC review and measured NFR evidence.",
+  "manualUnitCases": "Empty step lists are allowed for source-linked unit tests and do not alone mean missing tests."
+}

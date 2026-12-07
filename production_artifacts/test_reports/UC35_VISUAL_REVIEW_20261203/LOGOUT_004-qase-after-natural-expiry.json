@@ -1,0 +1,31 @@
+{
+  "id": 4847,
+  "description": "Kiểm tra ứng dụng từ chối phiên đã hết hạn thực tế do máy chủ cấp và tự động chuyển người dùng về màn hình Đăng nhập khi thao tác tiếp.\nBổ sung procedure ngày04/12/2026: SRS-UC002, DEC-LOGOUT-REFRESH; code test/selenium/cases/01-auth-profile/uc002/auth.cases.js::LOGOUT_004. Đã có code chuẩn bị refresh bị thu hồi rồi chờ access token thật hết hạn; CHƯA CHẠY procedure mới, CHƯA XÁC MINH ĐẠT. Giữ mọi kết quả BLOCKED lịch sử. API chỉ chuẩn bị refresh không còn khả năng gia hạn và đọc kiểm tra chéo; bước mở URL bảo vệ/điều hướng kiểm qua UI. Không sửa JWT, clock, LocalStorage hoặc sản phẩm. Phạm vi không phải kiểm refresh token hết hạn tự nhiên sau7ngày.",
+  "preconditions": "Tài khoản fixture riêng, đăng nhập qua UI và xác minh đúng identity. Access token thật do server cấp, còn hiệu lực ban đầu; đọc exp để chờ hết hạn tự nhiên. API thu hồi đúng refresh token của phiên browser, giữ nguyên storage. Giới hạn chờ fixture65phút; nếu TTL dài hơn ghi BLOCKED có lý do, không giả expiry.",
+  "steps": [
+    {
+      "hash": "f9a541e68a614c7ab7136098722f91f5cc7b1676",
+      "position": 1,
+      "action": "Đăng nhập qua UI; lấy exp của access token thật; API thu hồi refresh token của đúng phiên browser và kiểm không còn gia hạn.",
+      "expected_result": "Đúng identity, token chưa hết hạn ban đầu; refresh bị từ chối; storage browser giữ nguyên. Artifact chỉ ghi timestamp/status/boolean, không ghi token hoặc mật khẩu."
+    },
+    {
+      "hash": "9d2631926c6bf6cca4b225e9904a716ad1cd2913",
+      "position": 2,
+      "action": "Rời ứng dụng sang about:blank để ngăn request nền gia hạn; chờ đến exp thực tế rồi kiểm trực tiếp cùng access token với /users/me.",
+      "expected_result": "Không đổi clock hoặc JWT; server từ chối chính token đã hết hạn bằng401/403. Ghi exp, thời điểm quan sát và mã phản hồi; không dùng xóa storage thay cho expiry."
+    },
+    {
+      "hash": "d7d9537800f4458a71a045f20b9ef018541ebeb2",
+      "position": 3,
+      "action": "Mở lại URL bảo vệ /admin/dashboard trong cùng browser sau expiry.",
+      "expected_result": "Ứng dụng tự chuyển về/login khi access hết hạn và refresh không còn dùng được; không còn access token trong browser."
+    },
+    {
+      "hash": "a5464f532e1c06db5e1ccf66fbd6078124646afc",
+      "position": 4,
+      "action": "Đối soát môi trường, procedure hash, bằng chứng rồi cleanup fixture sở hữu.",
+      "expected_result": "Kết quả mới liên kết Qase ID4847 và phiên bản thực thi; không sửa kết quả cũ. Nêu rõ refresh bị thu hồi bằng API, không tuyên bố refresh hết hạn tự nhiên."
+    }
+  ]
+}

@@ -1,0 +1,846 @@
+{
+  "controls": [
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Thêm tài khoản mới",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Tất cả\n21",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Student\n6",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Teacher\n2",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Admin\n2",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Trạng thái",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Hoạt động",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Khóa",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "Tìm tên, email, SĐT...",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "text",
+      "value": "sel1796046340755031cf2"
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": true,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "SELECT",
+      "text": "10\n20\n50\n100",
+      "type": "select-one",
+      "value": "10"
+    },
+    {
+      "disabled": true,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": true,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "1",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "2",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "3",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "button",
+      "value": ""
+    }
+  ],
+  "requestBodies": [
+    {
+      "at": "2026-11-30T13:46:00.495Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/users/me"
+    },
+    {
+      "at": "2026-11-30T13:46:00.822Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/admin/users?page=1&limit=1&role=STUDENT"
+    },
+    {
+      "at": "2026-11-30T13:46:00.822Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/admin/users?page=1&limit=1&role=TEACHER"
+    },
+    {
+      "at": "2026-11-30T13:46:00.823Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes?page=1&limit=1"
+    },
+    {
+      "at": "2026-11-30T13:46:00.823Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/reports/overview"
+    },
+    {
+      "at": "2026-11-30T13:46:00.823Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/reports/classes?limit=6"
+    },
+    {
+      "at": "2026-11-30T13:46:08.617Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/admin/users?page=1&limit=10"
+    },
+    {
+      "at": "2026-11-30T13:46:09.858Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/admin/users?page=1&limit=10&q=sel1796046340755031cf2"
+    }
+  ],
+  "requests": [
+    {
+      "at": "2026-11-30T13:46:00.496Z",
+      "durationMs": 666,
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "query": "",
+      "response": {
+        "accessToken": "[REDACTED]",
+        "message": "Đăng nhập thành công.",
+        "refreshToken": "[REDACTED]",
+        "user": {
+          "email": "sel1796046340755031cf2-uiadmin-f8de0ace84@example.invalid",
+          "fullName": "Selenium UiAdmin fideaaceie",
+          "id": 7098,
+          "role": "ADMIN"
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:46:00.710Z",
+      "durationMs": 215,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1796046340755031cf2-uiadmin-f8de0ace84@example.invalid",
+        "fullName": "Selenium UiAdmin fideaaceie",
+        "id": 7098,
+        "role": "ADMIN",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:46:01.110Z",
+      "durationMs": 288,
+      "method": "GET",
+      "path": "/api/v1/admin/users",
+      "query": "?page=1&limit=1&role=TEACHER",
+      "response": {
+        "data": [
+          {
+            "email": "tran.anh.thang@gmail.com",
+            "fullName": "Trần Anh Thắng",
+            "id": 2,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 1,
+          "page": 1,
+          "total": 36
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:46:01.148Z",
+      "durationMs": 325,
+      "method": "GET",
+      "path": "/api/v1/admin/users",
+      "query": "?page=1&limit=1&role=STUDENT",
+      "response": {
+        "data": [
+          {
+            "email": "nguyen.dieu.mai@gmail.com",
+            "fullName": "Nguyễn Diệu Mai",
+            "id": 3,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 1,
+          "page": 1,
+          "total": 56
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:46:01.158Z",
+      "durationMs": 335,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=1",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-794",
+            "id": 794,
+            "name": "SEL1796046340755031cf2-Foreign-bf14d9",
+            "status": "ACTIVE",
+            "teacherId": 7093
+          }
+        ],
+        "pagination": {
+          "limit": 1,
+          "page": 1,
+          "total": 279
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:46:01.267Z",
+      "durationMs": 444,
+      "method": "GET",
+      "path": "/api/v1/reports/classes",
+      "query": "?limit=6",
+      "response": {
+        "data": [
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 794,
+            "className": "SEL1796046340755031cf2-Foreign-bf14d9",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 793,
+            "className": "SEL1796046340755031cf2-Main-b577c9",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 790,
+            "className": "SEL1796046189435dc7431-UIClass-1796046200647",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 789,
+            "className": "SEL1796046189435dc7431-Foreign-6c0c0c",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 2,
+            "averageScorePercent": 50,
+            "classId": 788,
+            "className": "SEL1796046189435dc7431-Main-85492b",
+            "completionRatePercent": 50,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 759,
+            "className": "SEL17960267464702d0613-Foreign-4c0ddd",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 6,
+          "page": 1,
+          "total": 24
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:46:01.289Z",
+      "durationMs": 466,
+      "method": "GET",
+      "path": "/api/v1/reports/overview",
+      "query": "",
+      "response": {
+        "assignedAssignmentCount": 26,
+        "averageScorePercent": 80.69,
+        "classCount": 24,
+        "completionRatePercent": 15.13,
+        "pendingByStatus": {
+          "AI_GRADED": 1,
+          "FAILED": 7,
+          "PENDING": 13
+        },
+        "pendingGradingCount": 21
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:46:09.088Z",
+      "durationMs": 472,
+      "method": "GET",
+      "path": "/api/v1/admin/users",
+      "query": "?page=1&limit=10",
+      "response": {
+        "data": [
+          {
+            "email": "hoang.thanh.ngan@hotung9108.me",
+            "fullName": "Hoàng Thanh Ngân",
+            "id": 1,
+            "role": "ADMIN",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "tran.anh.thang@gmail.com",
+            "fullName": "Trần Anh Thắng",
+            "id": 2,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "nguyen.dieu.mai@gmail.com",
+            "fullName": "Nguyễn Diệu Mai",
+            "id": 3,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "abc@abc.abc",
+            "fullName": "Nguyen Van Test",
+            "id": 4,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "vantu@gmail.com",
+            "fullName": "Nguyễn Văn Tú",
+            "id": 5,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "nisit44280@nbasweeps.com",
+            "fullName": "Ho Viet Tung",
+            "id": 6,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "teacher_test_1794664147210@englishhub.com",
+            "fullName": "Giáo viên Test Automation",
+            "id": 7,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "student_test_1794664155476@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 8,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "teacher_test_1794665152339@englishhub.com",
+            "fullName": "Giáo viên Test Automation",
+            "id": 9,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "student_test_1794665160657@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 10,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 10,
+          "page": 1,
+          "total": 124
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:46:10.226Z",
+      "durationMs": 368,
+      "method": "GET",
+      "path": "/api/v1/admin/users",
+      "query": "?page=1&limit=10&q=sel1796046340755031cf2",
+      "response": {
+        "data": [
+          {
+            "email": "sel1796046340755031cf2-teacher-394a674515@example.invalid",
+            "fullName": "Selenium teacher djeaghefbf",
+            "id": 7091,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel1796046340755031cf2-student-5359580745@example.invalid",
+            "fullName": "Selenium student fdfjfiahef",
+            "id": 7092,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel1796046340755031cf2-outsider-199835ffb6@example.invalid",
+            "fullName": "Selenium outsider bjjidfffbg",
+            "id": 7093,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel1796046340755031cf2-other-c912f37c57@example.invalid",
+            "fullName": "Selenium other cjbcfdhcfh",
+            "id": 7094,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel1796046340755031cf2-locked-9c8adaa4e0@example.invalid",
+            "fullName": "Selenium locked jciadaaeea",
+            "id": 7095,
+            "role": "STUDENT",
+            "status": "LOCKED"
+          },
+          {
+            "email": "sel1796046340755031cf2-profile-2c05dca61e@example.invalid",
+            "fullName": "Selenium profile ccafdcagbe",
+            "id": 7096,
+            "role": "ADMIN",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel1796046340755031cf2-empty-f58b819da1@example.invalid",
+            "fullName": "Selenium empty ffibibjdab",
+            "id": 7097,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel1796046340755031cf2-uiadmin-f8de0ace84@example.invalid",
+            "fullName": "Selenium UiAdmin fideaaceie",
+            "id": 7098,
+            "role": "ADMIN",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel1796046340755031cf2-filter0-2f34ddb126@example.invalid",
+            "fullName": "Selenium Filter cfdeddbbcg",
+            "id": 7099,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "sel1796046340755031cf2-filter1-ec7b4701a9@example.invalid",
+            "fullName": "Selenium Filter echbehabaj",
+            "id": 7100,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 10,
+          "page": 1,
+          "total": 21
+        }
+      },
+      "status": 200
+    }
+  ],
+  "text": "Quản lý tài khoản\nThêm tài khoản mới\nTất cả\n21\nStudent\n6\nTeacher\n2\nAdmin\n2\nTrạng thái\nHoạt động\nKhóa\nID / AVATAR\tEMAIL & SĐT\tVAI TRÒ\tTRẠNG THÁI\tTHAO TÁC\n\nTD\nSelenium teacher djeaghefbf\nGV-7091\n\t\nsel1796046340755031cf2-teacher-394a674515@example.invalid\n\tTEACHER\tHoạt động\t\n\n\nSF\nSelenium student fdfjfiahef\nHV-7092\n\t\nsel1796046340755031cf2-student-5359580745@example.invalid\n\tSTUDENT\tHoạt động\t\n\n\nOB\nSelenium outsider bjjidfffbg\nGV-7093\n\t\nsel1796046340755031cf2-outsider-199835ffb6@example.invalid\n\tTEACHER\tHoạt động\t\n\n\nOC\nSelenium other cjbcfdhcfh\nHV-7094\n\t\nsel1796046340755031cf2-other-c912f37c57@example.invalid\n\tSTUDENT\tHoạt động\t\n\n\nLJ\nSelenium locked jciadaaeea\nHV-7095\n\t\nsel1796046340755031cf2-locked-9c8adaa4e0@example.invalid\n\tSTUDENT\tBị khóa\t\n\n\nPC\nSelenium profile ccafdcagbe\nAD-7096\n\t\nsel1796046340755031cf2-profile-2c05dca61e@example.invalid\n\tADMIN\tHoạt động\t\n\n\nEF\nSelenium empty ffibibjdab\nHV-7097\n\t\nsel1796046340755031cf2-empty-f58b819da1@example.invalid\n\tSTUDENT\tHoạt động\t\n\n\nUF\nSelenium UiAdmin fideaaceie\nAD-7098\n\t\nsel1796046340755031cf2-uiadmin-f8de0ace84@example.invalid\n\tADMIN\tHoạt động\t\n\n\nFC\nSelenium Filter cfdeddbbcg\nHV-7099\n\t\nsel1796046340755031cf2-filter0-2f34ddb126@example.invalid\n\tSTUDENT\tHoạt động\t\n\n\nFE\nSelenium Filter echbehabaj\nHV-7100\n\t\nsel1796046340755031cf2-filter1-ec7b4701a9@example.invalid\n\tSTUDENT\tHoạt động\t\nHiển thị 1 - 10 trên tổng số 21 tài khoản\nSố dòng:\n10\n20\n50\n100\n1\n2\n3",
+  "url": "https://staging.hotung9108.me/admin/accounts"
+}

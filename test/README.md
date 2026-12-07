@@ -1,6 +1,6 @@
 # Kiểm thử EnglishHub — bắt đầu ở đây
 
-Bộ chính ở **test/**. Selenium chia nhóm chức năng → UC → case, giữ 170 mã và mapping Qase. Test Reborn đã chuyển thành archive, không chạy như bộ chính thứ hai.
+Bộ chính ở **test/**. Selenium chia nhóm chức năng → UC → case, hiện có **561 mã trong catalog** (`449` mã thực thi đa thiết bị PC/Tablet/Mobile trên Staging PR `#490`, `4` mã ngoài phạm vi), theo SRS chuẩn 35 Use Cases (`UC001–UC035`) và kiểm kê đồng bộ Qase ngày `07/12/2026`; giữ 170 mã gốc để truy vết. Cả 35 UC đều có $\ge 10$ ca trên Qase. Test Reborn đã chuyển thành archive, không chạy như bộ chính thứ hai. [Bổ sung 28 ca cho 12 UC ít ca](../production_artifacts/test_reports/LOW_UC_AUTOMATION_2026-11-24/summary.json) · [Lượt nghiệm thu 22/11](../production_artifacts/test_reports/ACCEPTANCE_2026-11-22/README.md) · [Báo cáo hồi quy cuối 05/12](../production_artifacts/test_reports/TRELLO_GITHUB_RETEST_20261205/README.md).
 
 ## Bạn muốn làm gì?
 
@@ -8,10 +8,13 @@ Thành viên mới bắt đầu ở [hướng dẫn cài và chạy](docs/TEAM_S
 
 | Việc cần làm | Mở ở đâu |
 |---|---|
+| Tra yêu cầu đã chốt trước khi tạo/sửa case | [Sổ yêu cầu: SRS + issue/PR/Trello](requirements/README.md) · `node requirements/find.mjs <mã case hoặc chủ đề>` |
+| Xem các điểm thực sự còn mâu thuẫn | [Danh sách cần chốt sau khi truy lịch sử](requirements/PENDING.md) |
 | Tìm case theo UC/chức năng | [Mục lục Selenium](selenium/cases/README.md) |
-| Tìm mã case và Qase ID | [Chỉ mục 170 ca](selenium/catalog/case-index.csv) |
+| Tìm mã case và Qase ID | [Chỉ mục 561 mã](selenium/catalog/case-index.csv) |
 | Chạy Selenium và cấu hình staging | [Hướng dẫn chạy](selenium/README.md) |
 | Tận dụng tình huống từ bộ cũ | [Danh sách chờ rà](docs/review/README.md) |
+| Lighthouse Accessibility, có đăng nhập | [Hướng dẫn Lighthouse](lighthouse/README.md) · [Lịch sử](reports/lighthouse/index.html) |
 | Tìm collection API | [Catalog API](api/README.md) |
 | Kiểm thử thủ công và khám phá UI/UX | [Manual](manual/README.md) |
 | Viết báo cáo lỗi | [Mẫu bug](docs/templates/BUG_REPORT_TEMPLATE.md) |
@@ -42,12 +45,13 @@ Các lệnh trên chỉ đọc/kiểm tra local. API nhập từ bộ cũ là NE
 
 ## Chạy trên staging
 
-Tại test/selenium, **npm test -- ASG_009** chạy một case; **npm test** chạy toàn bộ. Chạy thật tạo fixture trên staging và cần tài khoản riêng; xem README Selenium trước khi chạy. Đợt hợp nhất này không chạy staging hoặc ghi Qase.
+Tại test/selenium, **npm test -- ASG_009** chạy một case; **npm test** chạy toàn bộ. Chạy thật tạo fixture trên staging và cần tài khoản riêng; xem README Selenium trước khi chạy. Đợt hợp nhất ban đầu không chạy staging hoặc ghi Qase. Sau khi tách, đã xác minh đủ 288 mapping Qase; lượt chạy ngày 17/11 nằm trong [báo cáo staging](../production_artifacts/test_reports/QASE_SYNC_FULL_STAGING_2026-11-17/README.md).
 
 ## Bản đồ thư mục
 
 ~~~text
 test/
+├── lighthouse/     audit Accessibility desktop theo vai trò, hỗ trợ USA
 ├── selenium/       cases theo UC, catalog, common, config, fixtures, integrations
 ├── api/            catalog và collection chờ rà
 ├── manual/         kịch bản thủ công và khám phá UI
@@ -66,3 +70,6 @@ Các scaffold `black-box/`, `white-box/`, `e2e/` và helper chỉ phục vụ ch
 [Biên bản dọn và cách khôi phục](../production_artifacts/test_reports/TEST_CLEANUP_2026-11-17/README.md). Report lịch sử, fixture và mapping Qase được giữ nguyên.
 
 [Biên bản hợp nhất](../production_artifacts/test_reports/TEST_REBORN_CONSOLIDATION_2026-11-17/README.md).
+
+
+Bàn giao lịch sử ngày 21/11/2026: [báo cáo và hướng dẫn](../production_artifacts/test_reports/PM_HANDOFF_2026-11-21/index.html). Cập nhật đồng bộ cuối ngày `07/12/2026`: Catalog `561` mã (`449` mã × 3 thiết bị = `1.347` lượt chạy đã đồng bộ lên Qase `Run #67`, kết hợp `Run #66` Unit/Integration `2.319` ca); `16` kịch bản manual tại `test/manual/pm-decisions-2026-11-21/` giữ trạng thái `NOT_RUN` minh bạch.

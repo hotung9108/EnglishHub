@@ -1,0 +1,235 @@
+{
+  "controls": [
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Tất cả (1)",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Đang diễn ra (1)",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Đã hoàn thành (0)",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "Tìm theo tên lớp, giảng viên, mã lớp (ENG-...)",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "text",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Xem lớp học",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "SELECT",
+      "text": "6\n9\n12\n18",
+      "type": "select-one",
+      "value": "6"
+    },
+    {
+      "disabled": true,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": true,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "1",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": true,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "button",
+      "value": ""
+    },
+    {
+      "disabled": true,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "button",
+      "value": ""
+    }
+  ],
+  "requestBodies": [],
+  "requests": [
+    {
+      "at": "2026-11-30T13:43:36.207Z",
+      "durationMs": 161,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1796046189435dc7431-empty-2e3fd38903@example.invalid",
+        "fullName": "Selenium empty cedfddijad",
+        "id": 7081,
+        "role": "STUDENT",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:43:36.705Z",
+      "durationMs": 190,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?studentId=7081&page=1&limit=100",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:43:36.706Z",
+      "durationMs": 190,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-790",
+            "id": 790,
+            "name": "SEL1796046189435dc7431-UIClass-1796046200647",
+            "status": "ACTIVE",
+            "teacherId": 7075
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:43:36.729Z",
+      "durationMs": 213,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-790",
+            "id": 790,
+            "name": "SEL1796046189435dc7431-UIClass-1796046200647",
+            "status": "ACTIVE",
+            "teacherId": 7075
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:43:36.884Z",
+      "durationMs": 179,
+      "method": "GET",
+      "path": "/api/v1/classes/790/assignments",
+      "query": "?page=1&limit=50&status=PUBLISHED",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:43:36.923Z",
+      "durationMs": 218,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?studentId=7081&page=1&limit=100",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:43:36.944Z",
+      "durationMs": 215,
+      "method": "GET",
+      "path": "/api/v1/classes/790/assignments",
+      "query": "?page=1&limit=20",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 20,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    }
+  ],
+  "text": "Lớp học của tôi\nTất cả lớp học\n1\nĐang diễn ra\n1\nĐã hoàn thành\n0\nChứng chỉ hoàn thành\n0\nTất cả (1)\nĐang diễn ra (1)\nĐã hoàn thành (0)\nENG-790\nĐang diễn ra\nSEL1796046189435dc7431-UIClass-1796046200647\nGiảng viên: Giáo viên phụ trách\nBÀI TẬP\n0\nCHỜ NỘP\n0\nĐIỂM TB\n-.-\nXem lớp học\nHiển thị 1 - 1 trên tổng số 1 lớp học\nSố dòng:\n6\n9\n12\n18\n1",
+  "url": "https://staging.hotung9108.me/student/classes"
+}

@@ -26,6 +26,23 @@ test('unavailable fixture is BLOCKED with cleanup still executed',async()=>{
   let cleaned=false;const result=await run({prepare:cleanup=>{cleanup('Undo partial setup',async()=>{cleaned=true;});throw new Error('prerequisite unavailable');},run:()=>assert.fail('must not run')});assert.equal(result.status,'BLOCKED');assert.equal(cleaned,true);
 });
 test('ambiguous requirement is BLOCKED, never accepted as alternate expected',async()=>{const result=await run({run:ctx=>ctx.step('Oracle',()=>{throw new Blocked('Specification missing boundary');})});assert.equal(result.status,'BLOCKED');});
+
+test('deferred oracle preserves later checkpoints but prevents whole-case PASS',async()=>{
+  let laterChecked=false;
+  const result=await run({run:async ctx=>{
+    await ctx.step('Record unresolved parent enum',async()=>{ctx.result.pendingOracleReviews=[{issue:480,field:'submission.status',observed:'SUBMITTED'}];});
+    await ctx.step('Verify later administrator history',async()=>{laterChecked=true;});
+  }});
+  assert.equal(laterChecked,true);assert.equal(result.status,'BLOCKED');assert.match(result.reason,/#480/);
+});
+
+test('a later assertion failure remains FAILED despite a pending oracle review',async()=>{
+  const result=await run({run:async ctx=>{
+    await ctx.step('Record unresolved enum',async()=>{ctx.result.pendingOracleReviews=[{issue:480,field:'submission.status',observed:'SUBMITTED'}];});
+    await ctx.step('Verify later behaviour',async()=>assert.fail('actual playback failed'));
+  }});
+  assert.equal(result.status,'FAILED');assert.match(result.reason,/actual playback failed/);
+});
 test('an unconfirmed assumption in expected cannot be reported as acceptance PASS',async()=>{
   const output=await mkdtemp(join(tmpdir(),'unconfirmed-'));
   try{let executed=false;const result=await executeCase({...sample,expected:'Giả định quy tắc; cần xác nhận'},{run:()=>{executed=true;}},{output,buildDriver:async()=>fake()});assert.equal(result.status,'BLOCKED');assert.equal(executed,false);}finally{await rm(output,{recursive:true,force:true});}
@@ -36,7 +53,7 @@ test('cleanup failure blocks successful assertions and records error',async()=>{
 test('cleanup order is reverse registration and all tasks run despite errors',async()=>{const order=[];await run({prepare:cleanup=>{cleanup('first',()=>order.push(1));cleanup('second',()=>{order.push(2);throw new Error('failure');});cleanup('third',()=>order.push(3));},run:ctx=>ctx.step('Act',()=>true)});assert.deepEqual(order,[3,2,1]);});
 test('passwords, tokens and signed URLs are redacted recursively',()=>{const result=redact({password:'p',data:['secret-password','Bearer abc.def.ghi'],uploadUrl:'https://signed',nested:{accessToken:'token',score:0}},['secret-password']);assert.deepEqual(result,{password:'[REDACTED]',data:['[REDACTED]','Bearer [REDACTED]'],uploadUrl:'[REDACTED]',nested:{accessToken:'[REDACTED]',score:0}});});
 test('HTML report escapes app/workbook content and preserves exact counts',async()=>{const output=await mkdtemp(join(tmpdir(),'englishhub-report-'));try{const result=await report(output,{runId:'unit',total:2,results:[{...sample,status:'FAILED',log:[],durationMs:10},{...sample,id:'TC_002',status:'BLOCKED',log:[],durationMs:20}]});assert.deepEqual(result.counts,{PASSED:0,FAILED:1,BLOCKED:1,SKIPPED:0});const html=await readFile(join(output,'index.html'),'utf8');assert.ok(!html.includes('<script>alert(1)</script>'));assert.ok(html.includes('&lt;script&gt;'));}finally{await rm(output,{recursive:true,force:true});}});
-test('170 IDs retain traceability: 168 procedures and two approved exclusions',()=>{const list=JSON.parse(execFileSync(process.execPath,[fileURLToPath(new URL("../common/runner/run.js",import.meta.url)),'--list'],{encoding:'utf8'}));assert.equal(list.total,170);assert.equal(list.procedures,168);assert.equal(list.active,168);assert.equal(list.excluded,2);assert.equal(list.pendingOracleOrFixture,14);assert.equal(new Set(list.cases.map(c=>c.id)).size,170);assert.ok(list.cases.every(c=>(c.procedure||c.scopeExclusion)&&c.requirement));assert.deepEqual(list.cases.filter(c=>c.scopeExclusion).map(c=>c.id),['DO_017','GRD_012']);});
+test('expanded IDs retain all 170 original IDs and approved scope exclusions',()=>{const list=JSON.parse(execFileSync(process.execPath,[fileURLToPath(new URL("../common/runner/run.js",import.meta.url)),'--list'],{encoding:'utf8'}));assert.equal(list.parentTotal,170);assert.equal(list.procedures,list.active);assert.equal(list.active+list.excluded,list.total);assert.equal(list.excluded,4);assert.equal(list.pendingOracleOrFixture,list.cases.filter(c=>c.pendingOracleOrFixture).length);assert.equal(new Set(list.cases.map(c=>c.id)).size,list.total);assert.equal(new Set(list.cases.map(c=>c.parentId||c.id)).size,list.parentTotal+list.additionsTotal);assert.ok(list.cases.every(c=>(c.procedure||c.scopeExclusion)&&c.requirement));assert.deepEqual(list.cases.filter(c=>c.scopeExclusion).map(c=>c.id),['DO_004_MAX_AT','DO_004_MAX_ABOVE','DO_017','GRD_010_OTHER_LANGUAGE']);});
 
 test('approved scope exclusion persists a skip without browser or fixture execution',async()=>{
   const output=await mkdtemp(join(tmpdir(),'englishhub-excluded-'));

@@ -1,0 +1,258 @@
+{
+  "controls": [
+    {
+      "ariaLabel": null,
+      "className": "student-classes-tab-btn ",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Tất cả (1)",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "student-classes-tab-btn active",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Đang diễn ra (1)",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "student-classes-tab-btn ",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Đã hoàn thành (0)",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": null,
+      "className": "",
+      "href": null,
+      "placeholder": "Tìm theo tên lớp, giảng viên, mã lớp (ENG-...)",
+      "tag": "INPUT",
+      "text": "",
+      "title": "",
+      "type": "text"
+    },
+    {
+      "ariaLabel": null,
+      "className": "btn-primary-card",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Xem lớp học",
+      "title": "",
+      "type": "submit"
+    },
+    {
+      "ariaLabel": "Số mục trên mỗi trang",
+      "className": "eh-pagination-select",
+      "href": null,
+      "placeholder": null,
+      "tag": "SELECT",
+      "text": "6\n9\n12\n18",
+      "title": "",
+      "type": "select-one"
+    },
+    {
+      "ariaLabel": "Trang đầu",
+      "className": "eh-pagination-btn eh-pagination-nav-btn",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Trang đầu",
+      "type": "button"
+    },
+    {
+      "ariaLabel": "Trang trước",
+      "className": "eh-pagination-btn eh-pagination-nav-btn",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Trang trước",
+      "type": "button"
+    },
+    {
+      "ariaLabel": "Trang 1",
+      "className": "eh-pagination-btn active",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "1",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": "Trang sau",
+      "className": "eh-pagination-btn eh-pagination-nav-btn",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Trang sau",
+      "type": "button"
+    },
+    {
+      "ariaLabel": "Trang cuối",
+      "className": "eh-pagination-btn eh-pagination-nav-btn",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "",
+      "title": "Trang cuối",
+      "type": "button"
+    }
+  ],
+  "errors": [],
+  "loading": [
+    {
+      "at": "2026-11-30T13:43:34.218Z",
+      "buttons": [
+        {
+          "disabled": true,
+          "spinner": false,
+          "text": "Đang xác thực..."
+        }
+      ],
+      "route": "/login"
+    }
+  ],
+  "requests": [
+    {
+      "at": "2026-11-30T13:43:36.207Z",
+      "durationMs": 161,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1796046189435dc7431-empty-2e3fd38903@example.invalid",
+        "fullName": "Selenium empty cedfddijad",
+        "id": 7081,
+        "role": "STUDENT",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:43:36.705Z",
+      "durationMs": 190,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?studentId=7081&page=1&limit=100",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:43:36.706Z",
+      "durationMs": 190,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-790",
+            "id": 790,
+            "name": "SEL1796046189435dc7431-UIClass-1796046200647",
+            "status": "ACTIVE",
+            "teacherId": 7075
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:43:36.729Z",
+      "durationMs": 213,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-790",
+            "id": 790,
+            "name": "SEL1796046189435dc7431-UIClass-1796046200647",
+            "status": "ACTIVE",
+            "teacherId": 7075
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:43:36.884Z",
+      "durationMs": 179,
+      "method": "GET",
+      "path": "/api/v1/classes/790/assignments",
+      "query": "?page=1&limit=50&status=PUBLISHED",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:43:36.923Z",
+      "durationMs": 218,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?studentId=7081&page=1&limit=100",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:43:36.944Z",
+      "durationMs": 215,
+      "method": "GET",
+      "path": "/api/v1/classes/790/assignments",
+      "query": "?page=1&limit=20",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 20,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    }
+  ],
+  "url": "https://staging.hotung9108.me/student/classes"
+}

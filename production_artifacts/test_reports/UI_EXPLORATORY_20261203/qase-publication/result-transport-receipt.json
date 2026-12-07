@@ -1,0 +1,19 @@
+{
+  "v2": {
+    "success": true,
+    "count": 19
+  },
+  "v2ReadbackBeforeFallback": {
+    "entity": "result",
+    "total": 0,
+    "count": 0,
+    "offset": 0,
+    "order": "oldest",
+    "next_offset": null,
+    "items": []
+  },
+  "v1": {
+    "status": true
+  },
+  "note": "Dedicated result_record báo success/count19 nhưng nhiều lượt readback vẫn0; chuyển v1bulk sau khi xác nhận chưa có result. Không sửa hoặc xóa lịch sử."
+}

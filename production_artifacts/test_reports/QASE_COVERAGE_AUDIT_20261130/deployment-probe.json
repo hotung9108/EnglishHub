@@ -1,0 +1,29 @@
+{
+  "collectedAt": "2026-11-30T13:14:40.873358+00:00",
+  "scope": "Public read-only deployment fingerprint at collection time; not retroactive proof of the exact deployment used by earlier runs.",
+  "gitSha": "NOT_VERIFIED",
+  "responses": [
+    {
+      "url": "https://staging.hotung9108.me",
+      "status": 200,
+      "sha256": "d0ed38a6d48b6b39f5e70952235d496a679711cd0b63c84728b0a0780ffca7b9",
+      "headers": {
+        "Date": "Mon, 30 Nov 2026 13:14:40 GMT",
+        "Etag": "\"35c38ddc319c4d5c280949c5f3602579\"",
+        "Last-Modified": "Sun, 29 Nov 2026 13:56:10 GMT",
+        "X-Vercel-Id": "hkg1::n5dx7-1796044480975-b41761c06240"
+      },
+      "moduleAssets": [
+        "/assets/index-0EoMi4FA.js"
+      ]
+    },
+    {
+      "url": "https://api-staging.hotung9108.me/actuator/health",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://api-staging.hotung9108.me/actuator/info",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ]
+}

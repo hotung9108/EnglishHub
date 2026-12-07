@@ -1,0 +1,14 @@
+{
+  "id": 2346,
+  "skill": "WRITING",
+  "taskType": "ESSAY",
+  "orderIndex": 1,
+  "maxScore": 10,
+  "instructions": "SRS WRITING content for daily practice",
+  "aiInstruction": null,
+  "sourceAudioStorageKey": null,
+  "sourceAudioDurationSeconds": null,
+  "sourceAudioMimeType": null,
+  "sourceAudioUploadStatus": null,
+  "sourceAudioDownloadUrl": "[REDACTED]"
+}

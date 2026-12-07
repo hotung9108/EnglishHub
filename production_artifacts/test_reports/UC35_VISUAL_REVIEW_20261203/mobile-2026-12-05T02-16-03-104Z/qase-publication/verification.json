@@ -1,0 +1,84 @@
+{
+  "at": "2026-12-05T06:36:19.328Z",
+  "run": 60,
+  "cases": 10,
+  "uniqueCases": 10,
+  "attachments": 10,
+  "results": [
+    {
+      "filename": "UC35-mobile-UC008-CLS_008.zip",
+      "bytes": 561786,
+      "sha256": "bcce5789fd06d4d19390f87ed18aaffc51476a011342709b475645b6e047272c",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-UC012-ASG_010.zip",
+      "bytes": 467681,
+      "sha256": "622727c79c01991fb61ed0e91e8674734330d6bfb44dba268f6d8acae027ba34",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-UC013-UC013_EXT_PUBLISH_EMPTY_DRAFT_REJECTED.zip",
+      "bytes": 955240,
+      "sha256": "a722ca7792c6a93c6ef7c4d112b845b4ddbf1a9ed6fd9bd5a976418843de664a",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-UC007-STDT_003.zip",
+      "bytes": 535667,
+      "sha256": "147b738a664240c8dc2c71d07b1c764a72cfa01fc3dfce48246d288d63de91d9",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-UC009-MEM_009_DUPLICATE_ADD_GUARD.zip",
+      "bytes": 961836,
+      "sha256": "da599c021d9499e592edddffc10d2396377a6af4bcc2daf33733c986611f0670",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-UC014-UC014_EXT_CLOSED_ASSIGNMENT_BLOCKS_SUBMIT_API.zip",
+      "bytes": 399718,
+      "sha256": "8b706d343174de70cbcae40f7039f5bc671ef1cfa5b5a28a851d5e093b5a43f4",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-UC007-STDT_007_CODE_EDIT.zip",
+      "bytes": 441534,
+      "sha256": "447a41c41b8f115e3b7daf642f701977cf565dbe43ed5b0992c986ad213c9395",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-UC019-VIS_UC019_ALL_BLANK_BLOCKED.zip",
+      "bytes": 780159,
+      "sha256": "b2a408b35474266deec573e0d692522fc468c0620712623af79f9797e86b6084",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-UC006-VIS_UC006_PROFILE_EDIT.zip",
+      "bytes": 1259486,
+      "sha256": "8257c0db7067f9f7cfda22dae7570886fbb352f92a2283993d9781441d65f6f5",
+      "verified": true
+    },
+    {
+      "filename": "UC35-mobile-UC014-UC014_EXT_CLOSED_LIST_BADGE_SYNC.zip",
+      "bytes": 583482,
+      "sha256": "10ca2eddbdacd5f3769e1e456ca612f381a22a05a6bed8a2655517e04be9c498",
+      "verified": true
+    }
+  ],
+  "runStats": {
+    "total": 10,
+    "statuses": {
+      "passed": 8,
+      "failed": 2
+    },
+    "untested": 0,
+    "passed": 8,
+    "failed": 2,
+    "blocked": 0,
+    "skipped": 0,
+    "retest": 0,
+    "in_progress": 0,
+    "invalid": 0
+  }
+}

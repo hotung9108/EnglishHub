@@ -1,0 +1,14 @@
+{
+  "data": [
+    {
+      "id": 1160,
+      "content": "Which fruit is mentioned?",
+      "questionType": "SHORT_ANSWER",
+      "score": 10,
+      "orderIndex": 1,
+      "correctAnswer": {
+        "correctAnswer": "apple"
+      }
+    }
+  ]
+}

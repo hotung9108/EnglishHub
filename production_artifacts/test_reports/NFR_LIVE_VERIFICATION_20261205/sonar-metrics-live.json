@@ -1,0 +1,15 @@
+{
+  "collectedAt": "2026-12-05T14:11:37.663134+00:00",
+  "endpoint": "http://localhost:19000",
+  "status": "UNAVAILABLE",
+  "projects": [],
+  "reference": "https://docs.sonarsource.com/sonarqube-server/extension-guide/web-api",
+  "scope": "Read-only server analysis results; no scanner run or acceptance implied.",
+  "failure": {
+    "error": "URLError",
+    "endpoint": "/api/server/version",
+    "reason": "<urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+  },
+  "localSha": "fb6c719d27aebb1607a098c497bd2de9cf845123",
+  "revisionBinding": "Compare latestAnalysis revision and scope to candidate source manifest; do not inherit old analysis PASS."
+}

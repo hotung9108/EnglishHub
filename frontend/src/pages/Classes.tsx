@@ -154,12 +154,6 @@ export const Classes: React.FC = () => {
 
         <div className="adm-actions flex items-center gap-3">
           <Button 
-            variant="secondary"
-            onClick={() => navigate('/admin/classes/archive')}
-          >
-            {t('classArchive.title')}
-          </Button>
-          <Button 
             variant="primary"
             onClick={() => navigate('/admin/classes/create')}
           >

@@ -1,0 +1,78 @@
+{
+  "id": "DT_CLS_001",
+  "addedInCampaign": "DEEP_TESTING_6_TECHNIQUES_2026-11-30",
+  "group": "Quản lý thành viên lớp",
+  "requirement": "UC009",
+  "title": "Bảng quyết định DT: Khi lớp đầy (0 chỗ trống), modal chặn chọn thêm học viên",
+  "precondition": "Dedicated class with approved global limit 150 and 150 enrolled synthetic students",
+  "steps": "1. Tạo lớp và thêm học viên cho đến khi đầy lớp.\n2. Mở modal chọn học viên để thêm tiếp.\n3. Kiểm tra trạng thái modal.",
+  "testData": "150 enrolled synthetic students + one distinct candidate",
+  "expected": "Modal thông báo hết chỗ trống; checkbox chọn học viên bị vô hiệu hóa.",
+  "priority": "Cao",
+  "qaseSyncStatus": "SYNCHRONIZED",
+  "qaseCaseId": 8008,
+  "requirementDecisionIds": [
+    "SRS-UC009",
+    "DEC-CLASS-CAPACITY"
+  ],
+  "assertionReview": "Strict assertions revised by QASE_COVERAGE_AUDIT_20261130; execution status is separate",
+  "startedAt": "2026-11-30T13:02:06.219Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-30T13:02:06.220Z",
+      "status": "PASSED",
+      "durationMs": 716
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-30T13:02:06.938Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-30T13:02:06.939Z",
+      "status": "PASSED",
+      "durationMs": 2333
+    },
+    {
+      "phase": "Execution",
+      "description": "Full class decision: disable picker and reject the 151st student without changing roster",
+      "at": "2026-11-30T13:02:09.397Z",
+      "status": "FAILED",
+      "error": "AssertionError: Expected values to be strictly equal:\n\n201 !== 409\n",
+      "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n201 !== 409\n\n    at file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/03-classes-members/uc009/deep.cases.js:26:11\n    at async Object.step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:76:25)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/cases/03-classes-members/uc009/deep.cases.js:7:3\n    at async Object.run (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/ui/ui.js:117:7)\n    at async executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:103:5)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/cli.js:70:22",
+      "durationMs": 139240
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-30T13:04:28.828Z",
+      "status": "PASSED",
+      "durationMs": 63
+    }
+  ],
+  "screenshots": [
+    "DT_CLS_001/001-step.png",
+    "DT_CLS_001/002-failure.png",
+    "DT_CLS_001/003-final.png"
+  ],
+  "evidence": [
+    "DT_CLS_001/full-class-decision.json",
+    "DT_CLS_001/browser-network-and-loading.json",
+    "DT_CLS_001/api-responses.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "status": "FAILED",
+  "reason": "AssertionError: Expected values to be strictly equal:\n\n201 !== 409\n",
+  "failureType": "ASSERTION_MISMATCH",
+  "durationMs": 142675,
+  "finishedAt": "2026-11-30T13:04:28.894Z"
+}

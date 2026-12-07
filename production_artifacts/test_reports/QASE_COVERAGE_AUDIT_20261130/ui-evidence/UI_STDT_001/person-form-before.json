@@ -1,0 +1,417 @@
+{
+  "controls": [
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "Nguyễn Văn A...",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "text",
+      "value": "Audit Student"
+    },
+    {
+      "disabled": true,
+      "placeholder": "STU2026xxxx",
+      "readOnly": true,
+      "tag": "INPUT",
+      "text": "",
+      "type": "text",
+      "value": "STU20261128"
+    },
+    {
+      "disabled": false,
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "date",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "student@center.edu.vn",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "email",
+      "value": "sel1796046423507e079ee-ui-students-1796046435939@example.invalid"
+    },
+    {
+      "disabled": false,
+      "placeholder": "Mặc định: Student123!",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "password",
+      "value": "[REDACTED]"
+    },
+    {
+      "disabled": false,
+      "placeholder": "0912-345-678",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "text",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "0988-776-655",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "text",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Tiếp theo: Ghi danh lớp học",
+      "type": "button",
+      "value": ""
+    }
+  ],
+  "requestBodies": [
+    {
+      "at": "2026-11-30T13:47:15.371Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/users/me"
+    },
+    {
+      "at": "2026-11-30T13:47:15.804Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/admin/users?page=1&limit=1&role=STUDENT"
+    },
+    {
+      "at": "2026-11-30T13:47:15.804Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/admin/users?page=1&limit=1&role=TEACHER"
+    },
+    {
+      "at": "2026-11-30T13:47:15.804Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes?page=1&limit=1"
+    },
+    {
+      "at": "2026-11-30T13:47:15.805Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/reports/overview"
+    },
+    {
+      "at": "2026-11-30T13:47:15.805Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/reports/classes?limit=6"
+    },
+    {
+      "at": "2026-11-30T13:47:16.073Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/admin/users?page=1&limit=10&role=STUDENT"
+    },
+    {
+      "at": "2026-11-30T13:47:17.780Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes?page=1&limit=50"
+    }
+  ],
+  "requests": [
+    {
+      "at": "2026-11-30T13:47:15.371Z",
+      "durationMs": 648,
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "query": "",
+      "response": {
+        "accessToken": "[REDACTED]",
+        "message": "Đăng nhập thành công.",
+        "refreshToken": "[REDACTED]",
+        "user": {
+          "email": "sel1796046423507e079ee-uiadmin-f588d2481f@example.invalid",
+          "fullName": "Selenium UiAdmin ffiidceibf",
+          "id": 7122,
+          "role": "ADMIN"
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:15.678Z",
+      "durationMs": 307,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1796046423507e079ee-uiadmin-f588d2481f@example.invalid",
+        "fullName": "Selenium UiAdmin ffiidceibf",
+        "id": 7122,
+        "role": "ADMIN",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:16.148Z",
+      "durationMs": 344,
+      "method": "GET",
+      "path": "/api/v1/admin/users",
+      "query": "?page=1&limit=1&role=TEACHER",
+      "response": {
+        "data": [
+          {
+            "email": "tran.anh.thang@gmail.com",
+            "fullName": "Trần Anh Thắng",
+            "id": 2,
+            "role": "TEACHER",
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 1,
+          "page": 1,
+          "total": 40
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:16.161Z",
+      "durationMs": 357,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=1",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-796",
+            "id": 796,
+            "name": "SEL1796046423507e079ee-Foreign-dcd498",
+            "status": "ACTIVE",
+            "teacherId": 7117
+          }
+        ],
+        "pagination": {
+          "limit": 1,
+          "page": 1,
+          "total": 281
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:16.177Z",
+      "durationMs": 374,
+      "method": "GET",
+      "path": "/api/v1/admin/users",
+      "query": "?page=1&limit=1&role=STUDENT",
+      "response": {
+        "data": [
+          {
+            "email": "nguyen.dieu.mai@gmail.com",
+            "fullName": "Nguyễn Diệu Mai",
+            "id": 3,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 1,
+          "page": 1,
+          "total": 74
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:16.299Z",
+      "durationMs": 494,
+      "method": "GET",
+      "path": "/api/v1/reports/classes",
+      "query": "?limit=6",
+      "response": {
+        "data": [
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 796,
+            "className": "SEL1796046423507e079ee-Foreign-dcd498",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 795,
+            "className": "SEL1796046423507e079ee-Main-6d6caf",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 794,
+            "className": "SEL1796046340755031cf2-Foreign-bf14d9",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 793,
+            "className": "SEL1796046340755031cf2-Main-b577c9",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 790,
+            "className": "SEL1796046189435dc7431-UIClass-1796046200647",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          },
+          {
+            "assignedAssignmentCount": 0,
+            "averageScorePercent": 0,
+            "classId": 789,
+            "className": "SEL1796046189435dc7431-Foreign-6c0c0c",
+            "completionRatePercent": 0,
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 6,
+          "page": 1,
+          "total": 26
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:16.355Z",
+      "durationMs": 283,
+      "method": "GET",
+      "path": "/api/v1/admin/users",
+      "query": "?page=1&limit=10&role=STUDENT",
+      "response": {
+        "data": [
+          {
+            "email": "nguyen.dieu.mai@gmail.com",
+            "fullName": "Nguyễn Diệu Mai",
+            "id": 3,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "abc@abc.abc",
+            "fullName": "Nguyen Van Test",
+            "id": 4,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "vantu@gmail.com",
+            "fullName": "Nguyễn Văn Tú",
+            "id": 5,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "nisit44280@nbasweeps.com",
+            "fullName": "Ho Viet Tung",
+            "id": 6,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "student_test_1794664155476@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 8,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "student_test_1794665160657@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 10,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "student_test_1794665385145@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 12,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "student_test_1794665552064@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 14,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "student_test_1794665896669@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 17,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          },
+          {
+            "email": "student_test_1794672435570@englishhub.com",
+            "fullName": "Học viên Test Automation",
+            "id": 19,
+            "role": "STUDENT",
+            "status": "ACTIVE"
+          }
+        ],
+        "pagination": {
+          "limit": 10,
+          "page": 1,
+          "total": 74
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:16.408Z",
+      "durationMs": 604,
+      "method": "GET",
+      "path": "/api/v1/reports/overview",
+      "query": "",
+      "response": {
+        "assignedAssignmentCount": 27,
+        "averageScorePercent": 90.89,
+        "classCount": 26,
+        "completionRatePercent": 15.7,
+        "pendingByStatus": {
+          "AI_GRADED": 1,
+          "FAILED": 7,
+          "PENDING": 13
+        },
+        "pendingGradingCount": 21
+      },
+      "status": 200
+    }
+  ],
+  "text": "Thêm học viên mới\n1\nBƯỚC 1\nThông tin cá nhân\n2\nBƯỚC 2\nGhi danh lớp học\nHọ và tên học viên *\nChỉ gồm chữ cái, dấu cách, gạch nối hoặc dấu nháy đơn (2 - 50 ký tự)\nMã định danh (HV Code)\nMã học viên được hệ thống tự động sinh theo chuẩn STU2026xxxx\nNgày sinh (DOB)\nEmail *\nMật khẩu\nSĐT Học viên\nSố điện thoại Phụ huynh\nTiếp theo: Ghi danh lớp học\nXEM TRƯỚC HỌC VIÊN\nAS\nAudit Student\nSTU20261128\nEmail: sel1796046423507e079ee-ui-students-1796046435939@example.invalid\nSĐT Học viên: —",
+  "url": "https://staging.hotung9108.me/admin/students/create"
+}

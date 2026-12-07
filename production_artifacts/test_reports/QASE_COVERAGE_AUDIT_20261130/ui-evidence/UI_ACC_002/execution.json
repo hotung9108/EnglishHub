@@ -1,0 +1,82 @@
+{
+  "id": "UI_ACC_002",
+  "title": "Status filter finds matching records beyond first page",
+  "requirement": "UC004",
+  "requirementDecisionIds": [
+    "SRS-UC004"
+  ],
+  "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+  "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+  "steps": "Create >page-size dedicated users, with an older locked user → search unique run prefix → select Locked → inspect rows, totals and network → reload.",
+  "expected": "Locked filter includes every matching user in its result pages and reports matching totals.",
+  "startedAt": "2026-11-30T13:45:58.240Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-30T13:45:58.241Z",
+      "status": "PASSED",
+      "durationMs": 391
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-30T13:45:58.633Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated admin fixture",
+      "at": "2026-11-30T13:45:58.634Z",
+      "status": "PASSED",
+      "durationMs": 2266
+    },
+    {
+      "phase": "Execution",
+      "description": "Prepare multi-page dataset with a locked user outside first page",
+      "at": "2026-11-30T13:46:00.991Z",
+      "status": "PASSED",
+      "durationMs": 7427
+    },
+    {
+      "phase": "Execution",
+      "description": "Filter dedicated dataset and verify locked user is reachable",
+      "at": "2026-11-30T13:46:08.465Z",
+      "status": "FAILED",
+      "error": "AssertionError: Known matching locked account beyond page1 must be reachable in filtered result",
+      "stack": "AssertionError [ERR_ASSERTION]: Known matching locked account beyond page1 must be reachable in filtered result\n    at file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/ui-audit.js:61:436\n    at async Object.step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:76:25)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/ui-audit.js:60:2\n    at async Object.run (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/ui/ui.js:117:7)\n    at async executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:103:5)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/tools/run-ui-audit.mjs:33:16",
+      "durationMs": 2270
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-30T13:46:10.845Z",
+      "status": "PASSED",
+      "durationMs": 63
+    }
+  ],
+  "screenshots": [
+    "UI_ACC_002/001-step.png",
+    "UI_ACC_002/002-step.png",
+    "UI_ACC_002/003-failure.png",
+    "UI_ACC_002/004-final.png"
+  ],
+  "evidence": [
+    "UI_ACC_002/before-status-filter.json",
+    "UI_ACC_002/after-status-filter.json",
+    "UI_ACC_002/filter-network-delta.json",
+    "UI_ACC_002/browser-network-and-loading.json",
+    "UI_ACC_002/api-responses.json"
+  ],
+  "actualData": {
+    "role": "admin",
+    "isolation": "unique fixture per run/case"
+  },
+  "filterTarget": "sel1796046340755031cf2-filtertarget-f0d47991c6@example.invalid",
+  "status": "FAILED",
+  "reason": "AssertionError: Known matching locked account beyond page1 must be reachable in filtered result",
+  "failureType": "ASSERTION_MISMATCH",
+  "durationMs": 12669,
+  "finishedAt": "2026-11-30T13:46:10.910Z"
+}

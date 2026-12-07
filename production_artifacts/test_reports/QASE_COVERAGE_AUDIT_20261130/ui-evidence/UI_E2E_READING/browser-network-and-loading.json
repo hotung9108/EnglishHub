@@ -1,0 +1,289 @@
+{
+  "controls": [
+    {
+      "ariaLabel": null,
+      "className": "overview-back-btn",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Quay lại danh sách bài tập",
+      "title": "",
+      "type": "button"
+    },
+    {
+      "ariaLabel": null,
+      "className": "overview-cta-btn",
+      "href": null,
+      "placeholder": null,
+      "tag": "BUTTON",
+      "text": "Bài tập đã đóng (Không thể làm bài)",
+      "title": "Bài tập đã được giáo viên đóng",
+      "type": "button"
+    }
+  ],
+  "errors": [],
+  "loading": [
+    {
+      "at": "2026-11-30T13:48:42.688Z",
+      "buttons": [
+        {
+          "disabled": true,
+          "spinner": false,
+          "text": "Đang xác thực..."
+        }
+      ],
+      "route": "/login"
+    }
+  ],
+  "requests": [
+    {
+      "at": "2026-11-30T13:48:43.169Z",
+      "durationMs": 481,
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "query": "",
+      "response": {
+        "accessToken": "[REDACTED]",
+        "message": "Đăng nhập thành công.",
+        "refreshToken": "[REDACTED]",
+        "user": {
+          "email": "sel1796046423507e079ee-other-98809e90d8@example.invalid",
+          "fullName": "Selenium other jiiajejadi",
+          "id": 7118,
+          "role": "STUDENT"
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:48:43.434Z",
+      "durationMs": 265,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1796046423507e079ee-other-98809e90d8@example.invalid",
+        "fullName": "Selenium other jiiajejadi",
+        "id": 7118,
+        "role": "STUDENT",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:48:43.662Z",
+      "durationMs": 217,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-796",
+            "id": 796,
+            "name": "SEL1796046423507e079ee-Foreign-dcd498",
+            "status": "ACTIVE",
+            "teacherId": 7117
+          },
+          {
+            "code": "ENG-795",
+            "id": 795,
+            "name": "SEL1796046423507e079ee-Main-6d6caf",
+            "status": "ACTIVE",
+            "teacherId": 7115
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 2
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:48:43.883Z",
+      "durationMs": 221,
+      "method": "GET",
+      "path": "/api/v1/classes/795/assignments",
+      "query": "?page=1&limit=50&status=PUBLISHED",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:48:43.927Z",
+      "durationMs": 266,
+      "method": "GET",
+      "path": "/api/v1/classes/796/assignments",
+      "query": "?page=1&limit=50&status=PUBLISHED",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:48:43.957Z",
+      "durationMs": 295,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?studentId=7118&page=1&limit=100",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:48:44.175Z",
+      "durationMs": 218,
+      "method": "GET",
+      "path": "/api/v1/classes/795/assignments",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-12-07T13:47:00Z",
+            "id": 2265,
+            "skills": [
+              "READING"
+            ],
+            "status": "CLOSED",
+            "title": "SEL1796046423507e079ee-UI-1796046449414"
+          }
+        ],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:48:44.226Z",
+      "durationMs": 269,
+      "method": "GET",
+      "path": "/api/v1/classes/796/assignments",
+      "query": "?page=1&limit=50",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 50,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:48:44.257Z",
+      "durationMs": 300,
+      "method": "GET",
+      "path": "/api/v1/reports/students/7118/progress",
+      "query": "",
+      "response": {
+        "classId": null,
+        "scoreTimeline": [],
+        "skillAverages": [],
+        "studentId": 7118,
+        "studentName": "Selenium other jiiajejadi"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:48:44.455Z",
+      "durationMs": 199,
+      "method": "GET",
+      "path": "/api/v1/classes/795/assignments",
+      "query": "?page=1&limit=20",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-12-07T13:47:00Z",
+            "id": 2265,
+            "skills": [
+              "READING"
+            ],
+            "status": "CLOSED",
+            "title": "SEL1796046423507e079ee-UI-1796046449414"
+          }
+        ],
+        "pagination": {
+          "limit": 20,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:48:44.499Z",
+      "durationMs": 243,
+      "method": "GET",
+      "path": "/api/v1/classes/796/assignments",
+      "query": "?page=1&limit=20",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 20,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:48:44.932Z",
+      "durationMs": 221,
+      "method": "GET",
+      "path": "/api/v1/assignments/2265",
+      "query": "",
+      "response": {
+        "id": 2265,
+        "maxSubmissions": 2,
+        "modules": [
+          {
+            "id": 2343,
+            "skill": "READING"
+          }
+        ],
+        "status": "CLOSED",
+        "title": "SEL1796046423507e079ee-UI-1796046449414"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:48:44.971Z",
+      "durationMs": 259,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?assignmentId=2265&studentId=7118&page=1&limit=20",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 20,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    }
+  ],
+  "url": "https://staging.hotung9108.me/student/assignments/2265/overview"
+}

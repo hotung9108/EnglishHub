@@ -1,0 +1,72 @@
+{
+  "preparedAt": "2026-12-03T15:54:18.385021+00:00",
+  "scope": "35 UC, all documented flows; this queue only gathers evidence and does not close semantic gaps or publish acceptance",
+  "baseFunctionalCaseIds": 439,
+  "tasks": [
+    {
+      "id": "e2e-pc",
+      "device": "pc",
+      "journeys": true
+    },
+    {
+      "id": "e2e-tablet",
+      "device": "tablet",
+      "journeys": true
+    },
+    {
+      "id": "e2e-mobile",
+      "device": "mobile",
+      "journeys": true
+    },
+    {
+      "id": "pc-remaining",
+      "device": "pc",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/serial-pc-remaining-selection.json",
+      "reason": "Missing UI evidence"
+    },
+    {
+      "id": "pc-retest",
+      "device": "pc",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/serial-pc-retest-selection.json",
+      "reason": "One retest with current procedure, corrected PDF fixtures and serial resource configuration"
+    },
+    {
+      "id": "tablet-remaining",
+      "device": "tablet",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/serial-tablet-remaining-selection.json",
+      "reason": "Missing UI evidence"
+    },
+    {
+      "id": "tablet-retest",
+      "device": "tablet",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/serial-tablet-retest-selection.json",
+      "reason": "One retest with current procedure, corrected PDF fixtures and serial resource configuration"
+    },
+    {
+      "id": "mobile-remaining",
+      "device": "mobile",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/serial-mobile-remaining-selection.json",
+      "reason": "Missing UI evidence"
+    },
+    {
+      "id": "mobile-retest",
+      "device": "mobile",
+      "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/serial-mobile-retest-selection.json",
+      "reason": "One retest with current procedure, corrected PDF fixtures and serial resource configuration"
+    }
+  ],
+  "counts": {
+    "pc": {
+      "remaining": 21,
+      "retest": 60
+    },
+    "tablet": {
+      "remaining": 217,
+      "retest": 23
+    },
+    "mobile": {
+      "remaining": 232,
+      "retest": 23
+    }
+  }
+}

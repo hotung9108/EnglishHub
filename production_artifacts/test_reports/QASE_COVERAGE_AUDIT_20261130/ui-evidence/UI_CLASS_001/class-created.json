@@ -1,0 +1,15 @@
+{
+  "id": 790,
+  "code": "ENG-790",
+  "name": "SEL1796046189435dc7431-UIClass-1796046200647",
+  "level": "Trung cấp (B1-B2)",
+  "description": "Sĩ số: 20 • T2 - T4 - T6 (18:00 - 20:00)",
+  "startDate": "2026-11-30",
+  "endDate": "2026-12-30",
+  "status": "ACTIVE",
+  "teacher": {
+    "id": 7075,
+    "fullName": "Selenium teacher dchdehjabf"
+  },
+  "memberCount": 0
+}

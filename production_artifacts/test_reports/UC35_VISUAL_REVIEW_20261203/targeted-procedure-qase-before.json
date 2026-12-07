@@ -1,0 +1,153 @@
+{
+  "total": 2,
+  "entities": [
+    {
+      "id": 5207,
+      "test_case_id": 5207,
+      "position": 9,
+      "title": "[STDT_007_CODE_EDIT] Không cho phép chỉnh sửa tay Mã học viên trên biểu mẫu cập nhật",
+      "description": "Kiểm tra khi Quản trị viên mở chỉnh sửa thông tin một học viên hiện có, trường Mã học viên được bảo vệ ở trạng thái chỉ đọc/vô hiệu hóa, không thể thay đổi thủ công.",
+      "preconditions": "1. Quản trị viên đã đăng nhập thành công vào hệ thống EnglishHub.\n2. Đã có sẵn ít nhất một tài khoản Học viên đang hoạt động (ví dụ: hv.capnhat@englishhub.vn, mã STD000125).",
+      "postconditions": null,
+      "severity": 4,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 281,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "b9f60a063d6424f7c3239f1b1a0b97088953d2e6",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "Truy cập màn hình Quản lý tài khoản / Quản lý học viên và nhập Email học viên vào ô tìm kiếm.",
+          "expected_result": "Danh sách lọc và hiển thị đúng dòng thông tin của học viên cần kiểm tra.",
+          "data": "Từ khóa tìm kiếm: hv.capnhat@englishhub.vn",
+          "attachments": []
+        },
+        {
+          "hash": "d10e7f12156824b58ab6f34827eb0217d031bdbf",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "Nhấn nút 'Sửa' tại dòng học viên để mở ngăn kéo (drawer) hoặc biểu mẫu chỉnh sửa thông tin.",
+          "expected_result": "Giao diện chỉnh sửa hồ sơ học viên mở ra, hiển thị đầy đủ thông tin hiện tại kèm Mã học viên.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "85af1a363da29b9402026fae6940b77401687e08",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "Kiểm tra trạng thái của trường 'Mã học viên' và thử xóa hoặc gõ mã mới vào ô này.",
+          "expected_result": "Trường 'Mã học viên' ở trạng thái chỉ đọc (readonly) hoặc vô hiệu hóa (disabled), không cho phép thay đổi giá trị hiện có.",
+          "data": "Chuỗi thử sửa: STD888888",
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC007",
+          "internal_id": 476
+        },
+        {
+          "title": "Functional",
+          "internal_id": 1228
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-22T04:56:23+00:00",
+      "updated_at": "2026-11-26T12:17:33+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    },
+    {
+      "id": 5619,
+      "test_case_id": 5619,
+      "position": 11,
+      "title": "[MEM_009_DUPLICATE_ADD_GUARD] Ngăn thêm trùng học viên đã thuộc danh sách thành viên lớp",
+      "description": "Yêu cầu: UC009. Hệ thống từ chối trùng lặp và chỉ giữ 1 bản ghi thành viên duy nhất.",
+      "preconditions": "Lớp học đã có sẵn 1 học viên thử nghiệm",
+      "postconditions": null,
+      "severity": 3,
+      "priority": 1,
+      "type": 1,
+      "layer": 0,
+      "is_flaky": 0,
+      "behavior": 1,
+      "automation": 2,
+      "status": 0,
+      "milestone_id": null,
+      "suite_id": 283,
+      "custom_fields": [],
+      "attachments": [],
+      "steps_type": "classic",
+      "steps": [
+        {
+          "hash": "30abaef5cffdfef54df411d783696c9d1940510c",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 1,
+          "action": "1. Gửi yêu cầu thêm lại cùng studentId vào lớp.",
+          "expected_result": "Bước thực hiện hoàn tất hợp lệ.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "8435f440da5c08792bdec2bc85bc9c48135be3cd",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 2,
+          "action": "2. Xác minh API từ chối 400/409.",
+          "expected_result": "Bước thực hiện hoàn tất hợp lệ.",
+          "data": null,
+          "attachments": []
+        },
+        {
+          "hash": "b91954a7fd05c821e2cf5d84f2b1642b9586f804",
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "position": 3,
+          "action": "3. Đọc lại danh sách thành viên xác nhận không trùng.",
+          "expected_result": "Hệ thống từ chối trùng lặp và chỉ giữ 1 bản ghi thành viên duy nhất.",
+          "data": null,
+          "attachments": []
+        }
+      ],
+      "params": [],
+      "tags": [
+        {
+          "title": "UC009",
+          "internal_id": 490
+        },
+        {
+          "title": "Selenium",
+          "internal_id": 166
+        },
+        {
+          "title": "Expanded10",
+          "internal_id": 1239
+        }
+      ],
+      "member_id": 1,
+      "author_id": 470535,
+      "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+      "created_at": "2026-11-29T15:20:40+00:00",
+      "updated_at": "2026-11-29T15:20:40+00:00",
+      "updated_by": 470535,
+      "updated_by_uuid": "01a00b05-41b2-726c-819b-9b583305db34"
+    }
+  ]
+}

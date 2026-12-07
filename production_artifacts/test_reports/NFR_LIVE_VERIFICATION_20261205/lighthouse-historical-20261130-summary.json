@@ -1,0 +1,17 @@
+{
+  "runId": "coverage-audit-20261130",
+  "baseUrl": "https://staging.hotung9108.me",
+  "browsers": [
+    "chrome",
+    "edge"
+  ],
+  "totalEntries": 136,
+  "statuses": {
+    "AUDITED": 136
+  },
+  "scoredCount": 136,
+  "minScore": 79,
+  "maxScore": 100,
+  "avgScore": 94.02,
+  "below90Count": 36
+}

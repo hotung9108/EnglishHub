@@ -1,0 +1,1560 @@
+[
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/classes/795/assignments?limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 2265,
+          "title": "SEL1796046423507e079ee-UI-1796046449414",
+          "status": "DRAFT",
+          "closeAt": "2026-12-07T13:47:00Z",
+          "skills": [
+            "READING"
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 279,
+    "at": "2026-11-30T13:47:36.078Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2265",
+    "status": 200,
+    "response": {
+      "id": 2265,
+      "title": "SEL1796046423507e079ee-UI-1796046449414",
+      "status": "DRAFT",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2343,
+          "skill": "READING"
+        }
+      ]
+    },
+    "durationMs": 214,
+    "at": "2026-11-30T13:47:36.293Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2265/modules",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 2343,
+          "skill": "READING",
+          "orderIndex": 1,
+          "maxScore": 10
+        }
+      ]
+    },
+    "durationMs": 330,
+    "at": "2026-11-30T13:47:36.626Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/modules/2343",
+    "status": 200,
+    "response": {
+      "id": 2343,
+      "skill": "READING",
+      "taskType": "QUIZ",
+      "orderIndex": 1,
+      "maxScore": 10,
+      "instructions": "SRS READING content for daily practice\n\nDaily practice improves vocabulary. An apple is a fruit.",
+      "aiInstruction": null,
+      "sourceAudioStorageKey": null,
+      "sourceAudioDurationSeconds": null,
+      "sourceAudioMimeType": null,
+      "sourceAudioUploadStatus": null,
+      "sourceAudioDownloadUrl": "[REDACTED]"
+    },
+    "durationMs": 293,
+    "at": "2026-11-30T13:47:36.920Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/modules/2343/questions",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1160,
+          "content": "Which fruit is mentioned?",
+          "questionType": "SHORT_ANSWER",
+          "score": 10,
+          "orderIndex": 1,
+          "correctAnswer": {
+            "correctAnswer": "apple"
+          }
+        }
+      ]
+    },
+    "durationMs": 326,
+    "at": "2026-11-30T13:47:37.249Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2265/modules",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 2343,
+          "skill": "READING",
+          "orderIndex": 1,
+          "maxScore": 10
+        }
+      ]
+    },
+    "durationMs": 305,
+    "at": "2026-11-30T13:47:39.164Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/modules/2343/questions",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1160,
+          "content": "Which fruit is mentioned?",
+          "questionType": "SHORT_ANSWER",
+          "score": 10,
+          "orderIndex": 1,
+          "correctAnswer": {
+            "correctAnswer": "apple"
+          }
+        }
+      ]
+    },
+    "durationMs": 407,
+    "at": "2026-11-30T13:47:39.572Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2265",
+    "status": 200,
+    "response": {
+      "id": 2265,
+      "title": "SEL1796046423507e079ee-UI-1796046449414",
+      "status": "DRAFT",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2343,
+          "skill": "READING"
+        }
+      ]
+    },
+    "durationMs": 231,
+    "at": "2026-11-30T13:47:39.804Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/assignments/2265",
+    "status": 403,
+    "response": {
+      "error": "Bạn không có quyền thực hiện thao tác này."
+    },
+    "durationMs": 218,
+    "at": "2026-11-30T13:47:43.726Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2265",
+    "status": 200,
+    "response": {
+      "id": 2265,
+      "title": "SEL1796046423507e079ee-UI-1796046449414",
+      "status": "DRAFT",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2343,
+          "skill": "READING"
+        }
+      ]
+    },
+    "durationMs": 391,
+    "at": "2026-11-30T13:47:49.594Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2265",
+    "status": 200,
+    "response": {
+      "id": 2265,
+      "title": "SEL1796046423507e079ee-UI-1796046449414",
+      "status": "DRAFT",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2343,
+          "skill": "READING"
+        }
+      ]
+    },
+    "durationMs": 226,
+    "at": "2026-11-30T13:47:50.030Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2265",
+    "status": 200,
+    "response": {
+      "id": 2265,
+      "title": "SEL1796046423507e079ee-UI-1796046449414",
+      "status": "PUBLISHED",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2343,
+          "skill": "READING"
+        }
+      ]
+    },
+    "durationMs": 217,
+    "at": "2026-11-30T13:47:50.458Z"
+  },
+  {
+    "role": "empty",
+    "method": "GET",
+    "path": "/assignments/2265",
+    "status": 403,
+    "response": {
+      "error": "Bạn không có quyền thực hiện thao tác này."
+    },
+    "durationMs": 229,
+    "at": "2026-11-30T13:47:53.164Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2265&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 219,
+    "at": "2026-11-30T13:47:56.372Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2265&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1667,
+          "assignmentId": 2265,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1747,
+              "moduleId": 2343,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "IN_PROGRESS",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 420,
+    "at": "2026-11-30T13:48:00.492Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2265&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1667,
+          "assignmentId": 2265,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1747,
+              "moduleId": 2343,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "IN_PROGRESS",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 739,
+    "at": "2026-11-30T13:48:01.284Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2265&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1667,
+          "assignmentId": 2265,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1747,
+              "moduleId": 2343,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "IN_PROGRESS",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 274,
+    "at": "2026-11-30T13:48:01.855Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2265&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1667,
+          "assignmentId": 2265,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1747,
+              "moduleId": 2343,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 327,
+    "at": "2026-11-30T13:48:02.385Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2265&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1667,
+          "assignmentId": 2265,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1747,
+              "moduleId": 2343,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": 0,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 340,
+    "at": "2026-11-30T13:48:02.941Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2265&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1667,
+          "assignmentId": 2265,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:48:02.832145Z",
+          "modules": [
+            {
+              "id": 1747,
+              "moduleId": 2343,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "finalScore": 0,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 376,
+    "at": "2026-11-30T13:48:03.533Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1667",
+    "status": 200,
+    "response": {
+      "id": 1667,
+      "assignmentId": 2265,
+      "studentId": 7116,
+      "attemptNumber": 1,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:48:02.832145Z",
+      "createdAt": "2026-11-30T13:47:58.598666Z",
+      "modules": [
+        {
+          "id": 1747,
+          "moduleId": 2343,
+          "skill": "READING",
+          "taskType": "QUIZ",
+          "status": "GRADED",
+          "grading": {
+            "id": 1747,
+            "method": "AUTO",
+            "status": "COMPLETED",
+            "finalScore": 0,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": null
+          }
+        }
+      ]
+    },
+    "durationMs": 334,
+    "at": "2026-11-30T13:48:03.869Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1747/grading",
+    "status": 200,
+    "response": {
+      "id": 1747,
+      "method": "AUTO",
+      "status": "COMPLETED",
+      "finalScore": 0
+    },
+    "durationMs": 511,
+    "at": "2026-11-30T13:48:04.438Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/submission-modules/1747",
+    "status": 200,
+    "response": {
+      "id": 1747,
+      "moduleId": 2343,
+      "skill": "READING",
+      "taskType": "QUIZ",
+      "status": "GRADED",
+      "grading": {
+        "id": 1747,
+        "method": "AUTO",
+        "status": "COMPLETED",
+        "finalScore": 0,
+        "maxScoreSnapshot": 10,
+        "aiFeedback": null,
+        "finalFeedback": null
+      },
+      "questions": [
+        {
+          "id": 1160,
+          "content": "Which fruit is mentioned?",
+          "questionType": "SHORT_ANSWER",
+          "score": 10,
+          "orderIndex": 1,
+          "correctAnswer": {
+            "correctAnswer": "apple"
+          }
+        }
+      ],
+      "answers": [
+        {
+          "id": 1582,
+          "questionId": 1160,
+          "content": {
+            "text": "banana",
+            "score": 0,
+            "isCorrect": false
+          },
+          "docStorageKey": null,
+          "docMimeType": null,
+          "docUploadStatus": null,
+          "audioStorageKey": null,
+          "audioMimeType": null,
+          "audioUploadStatus": null,
+          "audioDownloadUrl": "[REDACTED]",
+          "docDownloadUrl": "[REDACTED]"
+        }
+      ]
+    },
+    "durationMs": 581,
+    "at": "2026-11-30T13:48:13.892Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1667",
+    "status": 200,
+    "response": {
+      "id": 1667,
+      "assignmentId": 2265,
+      "studentId": 7116,
+      "attemptNumber": 1,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:48:02.832145Z",
+      "createdAt": "2026-11-30T13:47:58.598666Z",
+      "modules": [
+        {
+          "id": 1747,
+          "moduleId": 2343,
+          "skill": "READING",
+          "taskType": "QUIZ",
+          "status": "GRADED",
+          "grading": {
+            "id": 1747,
+            "method": "AUTO",
+            "status": "COMPLETED",
+            "finalScore": 0,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": null
+          }
+        }
+      ]
+    },
+    "durationMs": 476,
+    "at": "2026-11-30T13:48:21.859Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2265&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1667,
+          "assignmentId": 2265,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:48:02.832145Z",
+          "modules": [
+            {
+              "id": 1747,
+              "moduleId": 2343,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "finalScore": 0,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 314,
+    "at": "2026-11-30T13:48:22.224Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1667",
+    "status": 200,
+    "response": {
+      "id": 1667,
+      "assignmentId": 2265,
+      "studentId": 7116,
+      "attemptNumber": 1,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:48:02.832145Z",
+      "createdAt": "2026-11-30T13:47:58.598666Z",
+      "modules": [
+        {
+          "id": 1747,
+          "moduleId": 2343,
+          "skill": "READING",
+          "taskType": "QUIZ",
+          "status": "GRADED",
+          "grading": {
+            "id": 1747,
+            "method": "AUTO",
+            "status": "COMPLETED",
+            "finalScore": 0,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": null
+          }
+        }
+      ]
+    },
+    "durationMs": 355,
+    "at": "2026-11-30T13:48:22.580Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submission-modules/1747",
+    "status": 200,
+    "response": {
+      "id": 1747,
+      "moduleId": 2343,
+      "skill": "READING",
+      "taskType": "QUIZ",
+      "status": "GRADED",
+      "grading": {
+        "id": 1747,
+        "method": "AUTO",
+        "status": "COMPLETED",
+        "finalScore": 0,
+        "maxScoreSnapshot": 10,
+        "aiFeedback": null,
+        "finalFeedback": null
+      },
+      "questions": [
+        {
+          "id": 1160,
+          "content": "Which fruit is mentioned?",
+          "questionType": "SHORT_ANSWER",
+          "score": 10,
+          "orderIndex": 1,
+          "correctAnswer": {
+            "correctAnswer": "apple"
+          }
+        }
+      ],
+      "answers": [
+        {
+          "id": 1582,
+          "questionId": 1160,
+          "content": {
+            "text": "banana",
+            "score": 0,
+            "isCorrect": false
+          },
+          "docStorageKey": null,
+          "docMimeType": null,
+          "docUploadStatus": null,
+          "audioStorageKey": null,
+          "audioMimeType": null,
+          "audioUploadStatus": null,
+          "audioDownloadUrl": "[REDACTED]",
+          "docDownloadUrl": "[REDACTED]"
+        }
+      ]
+    },
+    "durationMs": 356,
+    "at": "2026-11-30T13:48:22.937Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2265&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1667,
+          "assignmentId": 2265,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:48:02.832145Z",
+          "modules": [
+            {
+              "id": 1747,
+              "moduleId": 2343,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "finalScore": 0,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 1
+      }
+    },
+    "durationMs": 308,
+    "at": "2026-11-30T13:48:23.246Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2265&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1669,
+          "assignmentId": 2265,
+          "studentId": 7116,
+          "attemptNumber": 2,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1749,
+              "moduleId": 2343,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "IN_PROGRESS",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1667,
+          "assignmentId": 2265,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:48:02.832145Z",
+          "modules": [
+            {
+              "id": 1747,
+              "moduleId": 2343,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "finalScore": 0,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 368,
+    "at": "2026-11-30T13:48:28.835Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1667",
+    "status": 200,
+    "response": {
+      "id": 1667,
+      "assignmentId": 2265,
+      "studentId": 7116,
+      "attemptNumber": 1,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:48:02.832145Z",
+      "createdAt": "2026-11-30T13:47:58.598666Z",
+      "modules": [
+        {
+          "id": 1747,
+          "moduleId": 2343,
+          "skill": "READING",
+          "taskType": "QUIZ",
+          "status": "GRADED",
+          "grading": {
+            "id": 1747,
+            "method": "AUTO",
+            "status": "COMPLETED",
+            "finalScore": 0,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": null
+          }
+        }
+      ]
+    },
+    "durationMs": 270,
+    "at": "2026-11-30T13:48:29.128Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2265&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1669,
+          "assignmentId": 2265,
+          "studentId": 7116,
+          "attemptNumber": 2,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1749,
+              "moduleId": 2343,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "IN_PROGRESS",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1667,
+          "assignmentId": 2265,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:48:02.832145Z",
+          "modules": [
+            {
+              "id": 1747,
+              "moduleId": 2343,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "finalScore": 0,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 378,
+    "at": "2026-11-30T13:48:29.541Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2265&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1669,
+          "assignmentId": 2265,
+          "studentId": 7116,
+          "attemptNumber": 2,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1749,
+              "moduleId": 2343,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "IN_PROGRESS",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1667,
+          "assignmentId": 2265,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:48:02.832145Z",
+          "modules": [
+            {
+              "id": 1747,
+              "moduleId": 2343,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "finalScore": 0,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 378,
+    "at": "2026-11-30T13:48:30.220Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1669",
+    "status": 200,
+    "response": {
+      "id": 1669,
+      "assignmentId": 2265,
+      "studentId": 7116,
+      "attemptNumber": 2,
+      "status": "IN_PROGRESS",
+      "submittedAt": null,
+      "createdAt": "2026-11-30T13:48:26.739877Z",
+      "modules": [
+        {
+          "id": 1749,
+          "moduleId": 2343,
+          "skill": "READING",
+          "taskType": "QUIZ",
+          "status": "IN_PROGRESS",
+          "grading": {
+            "id": 1749,
+            "method": "AUTO",
+            "status": "PENDING",
+            "finalScore": null,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": null
+          }
+        }
+      ]
+    },
+    "durationMs": 284,
+    "at": "2026-11-30T13:48:30.505Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2265&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1669,
+          "assignmentId": 2265,
+          "studentId": 7116,
+          "attemptNumber": 2,
+          "status": "IN_PROGRESS",
+          "submittedAt": null,
+          "modules": [
+            {
+              "id": 1749,
+              "moduleId": 2343,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "SUBMITTED",
+              "grading": {
+                "finalScore": null,
+                "maxScoreSnapshot": 10,
+                "status": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1667,
+          "assignmentId": 2265,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:48:02.832145Z",
+          "modules": [
+            {
+              "id": 1747,
+              "moduleId": 2343,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "finalScore": 0,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 469,
+    "at": "2026-11-30T13:48:31.182Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1669",
+    "status": 200,
+    "response": {
+      "id": 1669,
+      "assignmentId": 2265,
+      "studentId": 7116,
+      "attemptNumber": 2,
+      "status": "IN_PROGRESS",
+      "submittedAt": null,
+      "createdAt": "2026-11-30T13:48:26.739877Z",
+      "modules": [
+        {
+          "id": 1749,
+          "moduleId": 2343,
+          "skill": "READING",
+          "taskType": "QUIZ",
+          "status": "GRADED",
+          "grading": {
+            "id": 1749,
+            "method": "AUTO",
+            "status": "COMPLETED",
+            "finalScore": 10,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": null
+          }
+        }
+      ]
+    },
+    "durationMs": 302,
+    "at": "2026-11-30T13:48:31.486Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2265&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1669,
+          "assignmentId": 2265,
+          "studentId": 7116,
+          "attemptNumber": 2,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:48:31.281337Z",
+          "modules": [
+            {
+              "id": 1749,
+              "moduleId": 2343,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "finalScore": 10,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1667,
+          "assignmentId": 2265,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:48:02.832145Z",
+          "modules": [
+            {
+              "id": 1747,
+              "moduleId": 2343,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "finalScore": 0,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 368,
+    "at": "2026-11-30T13:48:32.057Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1669",
+    "status": 200,
+    "response": {
+      "id": 1669,
+      "assignmentId": 2265,
+      "studentId": 7116,
+      "attemptNumber": 2,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:48:31.281337Z",
+      "createdAt": "2026-11-30T13:48:26.739877Z",
+      "modules": [
+        {
+          "id": 1749,
+          "moduleId": 2343,
+          "skill": "READING",
+          "taskType": "QUIZ",
+          "status": "GRADED",
+          "grading": {
+            "id": 1749,
+            "method": "AUTO",
+            "status": "COMPLETED",
+            "finalScore": 10,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": null
+          }
+        }
+      ]
+    },
+    "durationMs": 346,
+    "at": "2026-11-30T13:48:32.404Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submission-modules/1747",
+    "status": 200,
+    "response": {
+      "id": 1747,
+      "moduleId": 2343,
+      "skill": "READING",
+      "taskType": "QUIZ",
+      "status": "GRADED",
+      "grading": {
+        "id": 1747,
+        "method": "AUTO",
+        "status": "COMPLETED",
+        "finalScore": 0,
+        "maxScoreSnapshot": 10,
+        "aiFeedback": null,
+        "finalFeedback": null
+      },
+      "questions": [
+        {
+          "id": 1160,
+          "content": "Which fruit is mentioned?",
+          "questionType": "SHORT_ANSWER",
+          "score": 10,
+          "orderIndex": 1,
+          "correctAnswer": {
+            "correctAnswer": "apple"
+          }
+        }
+      ],
+      "answers": [
+        {
+          "id": 1582,
+          "questionId": 1160,
+          "content": {
+            "text": "banana",
+            "score": 0,
+            "isCorrect": false
+          },
+          "docStorageKey": null,
+          "docMimeType": null,
+          "docUploadStatus": null,
+          "audioStorageKey": null,
+          "audioMimeType": null,
+          "audioUploadStatus": null,
+          "audioDownloadUrl": "[REDACTED]",
+          "docDownloadUrl": "[REDACTED]"
+        }
+      ]
+    },
+    "durationMs": 467,
+    "at": "2026-11-30T13:48:32.873Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions/1667",
+    "status": 200,
+    "response": {
+      "id": 1667,
+      "assignmentId": 2265,
+      "studentId": 7116,
+      "attemptNumber": 1,
+      "status": "SUBMITTED",
+      "submittedAt": "2026-11-30T13:48:02.832145Z",
+      "createdAt": "2026-11-30T13:47:58.598666Z",
+      "modules": [
+        {
+          "id": 1747,
+          "moduleId": 2343,
+          "skill": "READING",
+          "taskType": "QUIZ",
+          "status": "GRADED",
+          "grading": {
+            "id": 1747,
+            "method": "AUTO",
+            "status": "COMPLETED",
+            "finalScore": 0,
+            "maxScoreSnapshot": 10,
+            "aiFeedback": null,
+            "finalFeedback": null
+          }
+        }
+      ]
+    },
+    "durationMs": 361,
+    "at": "2026-11-30T13:48:33.235Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2265&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1669,
+          "assignmentId": 2265,
+          "studentId": 7116,
+          "attemptNumber": 2,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:48:31.281337Z",
+          "modules": [
+            {
+              "id": 1749,
+              "moduleId": 2343,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "finalScore": 10,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1667,
+          "assignmentId": 2265,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:48:02.832145Z",
+          "modules": [
+            {
+              "id": 1747,
+              "moduleId": 2343,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "finalScore": 0,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 381,
+    "at": "2026-11-30T13:48:33.664Z"
+  },
+  {
+    "role": "student",
+    "method": "POST",
+    "path": "/assignments/2265/submissions",
+    "status": 400,
+    "response": {
+      "error": "Không thể bắt đầu làm bài tập này lúc này."
+    },
+    "durationMs": 528,
+    "at": "2026-11-30T13:48:37.182Z"
+  },
+  {
+    "role": "student",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2265&limit=100",
+    "status": 200,
+    "response": {
+      "data": [
+        {
+          "id": 1669,
+          "assignmentId": 2265,
+          "studentId": 7116,
+          "attemptNumber": 2,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:48:31.281337Z",
+          "modules": [
+            {
+              "id": 1749,
+              "moduleId": 2343,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "finalScore": 10,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1667,
+          "assignmentId": 2265,
+          "studentId": 7116,
+          "attemptNumber": 1,
+          "status": "SUBMITTED",
+          "submittedAt": "2026-11-30T13:48:02.832145Z",
+          "modules": [
+            {
+              "id": 1747,
+              "moduleId": 2343,
+              "skill": "READING",
+              "taskType": "QUIZ",
+              "status": "GRADED",
+              "grading": {
+                "finalScore": 0,
+                "maxScoreSnapshot": 10,
+                "status": "COMPLETED"
+              }
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 2
+      }
+    },
+    "durationMs": 301,
+    "at": "2026-11-30T13:48:37.487Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2265",
+    "status": 200,
+    "response": {
+      "id": 2265,
+      "title": "SEL1796046423507e079ee-UI-1796046449414",
+      "status": "PUBLISHED",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2343,
+          "skill": "READING"
+        }
+      ]
+    },
+    "durationMs": 240,
+    "at": "2026-11-30T13:48:41.868Z"
+  },
+  {
+    "role": "teacher",
+    "method": "GET",
+    "path": "/assignments/2265",
+    "status": 200,
+    "response": {
+      "id": 2265,
+      "title": "SEL1796046423507e079ee-UI-1796046449414",
+      "status": "CLOSED",
+      "maxSubmissions": 2,
+      "modules": [
+        {
+          "id": 2343,
+          "skill": "READING"
+        }
+      ]
+    },
+    "durationMs": 270,
+    "at": "2026-11-30T13:48:42.341Z"
+  },
+  {
+    "role": "other",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2265&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 183,
+    "at": "2026-11-30T13:48:45.654Z"
+  },
+  {
+    "role": "other",
+    "method": "POST",
+    "path": "/assignments/2265/submissions",
+    "status": 400,
+    "response": {
+      "error": "Không thể bắt đầu làm bài tập này lúc này."
+    },
+    "durationMs": 406,
+    "at": "2026-11-30T13:48:46.061Z"
+  },
+  {
+    "role": "other",
+    "method": "GET",
+    "path": "/submissions?assignmentId=2265&limit=100",
+    "status": 200,
+    "response": {
+      "data": [],
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total": 0
+      }
+    },
+    "durationMs": 154,
+    "at": "2026-11-30T13:48:46.216Z"
+  }
+]

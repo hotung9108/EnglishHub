@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-05T13:48:33.214Z",
+  "run": 62,
+  "cases": 2,
+  "uniqueCases": 2,
+  "attachments": 2,
+  "results": [
+    {
+      "filename": "UC35-pc-UC008-UI_CLASS_002.zip",
+      "bytes": 1392939,
+      "sha256": "72f989a12072464fc404d271d6d8bf5de32f72668044a68ed72c1971fb93bb29",
+      "verified": true
+    },
+    {
+      "filename": "UC35-pc-UC004-UI_NAV_001.zip",
+      "bytes": 5012700,
+      "sha256": "895148ed90a25b98a7750a4dc7afe6c5f306f8a6e61ca34288450f3f90c086ca",
+      "verified": true
+    }
+  ],
+  "runStats": {
+    "total": 2,
+    "statuses": {
+      "passed": 1,
+      "failed": 1
+    },
+    "untested": 0,
+    "passed": 1,
+    "failed": 1,
+    "blocked": 0,
+    "skipped": 0,
+    "retest": 0,
+    "in_progress": 0,
+    "invalid": 0
+  }
+}

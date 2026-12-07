@@ -1,0 +1,63 @@
+{
+  "run": 50,
+  "entity": "result",
+  "total": 4,
+  "count": 4,
+  "offset": 0,
+  "order": "newest",
+  "next_offset": null,
+  "items": [
+    {
+      "case_id": 8033,
+      "status": "blocked",
+      "comment": "Lượt UI thực tế mobile-2026-12-04T02-38-13-082Z; UI_E2E_SPEAKING; mobile; viewport {'width': 390, 'height': 844, 'mobile': False}.\nThời gian: 2026-12-04T02:44:36.978Z → 2026-12-04T02:47:04.034Z.\nKết quả procedure: BLOCKED. Actual: Blocked: ORACLE_REVIEW_480: parent enum requires contract review; inspect completed behavioural checkpoints separately..\n85 ảnh trong ZIP, kèm execution/checkpoint/state JSON; 18 trạng thái có identity. Bước log đạt 19/19; số bước đạt không đổi kết luận toàn case.\nCác checkpoint nghiệp vụ đã chạy; BLOCKED tại oracle enum cha #480, chưa kết luận toàn ca PASS.\nProcedure SHA256 83b1a41ad8a2010d4a59adc4886931bee8dcba8bf950a4019cfbecae9a900b5b. Triển khai {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-04T02:38:22.882Z'}; SHA triển khai NOT_VERIFIED. Tablet/mobile chỉ mô phỏng CSS viewport/touch Chrome, chưa phải thiết bị thật.\nMột E2E không đại diện mọi luồng UC. Đây là kết quả mới, giữ nguyên lịch sử FAIL/BLOCKED. Quan sát chính sách đáp án #481 được ghi riêng ở EAM-8034, chưa chạy đủ mọi biến thể.",
+      "attachments": [
+        {
+          "size": 5663537,
+          "mime": "application/zip",
+          "filename": "mobile-UI_E2E_SPEAKING-all-evidence.zip",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/04d39ea71de4ad8c9c7b36c4ac3b7a570bd7432d/mobile-UI_E2E_SPEAKING-all-evidence.zip"
+        }
+      ]
+    },
+    {
+      "case_id": 8032,
+      "status": "blocked",
+      "comment": "Lượt UI thực tế mobile-2026-12-04T02-38-13-082Z; UI_E2E_WRITING; mobile; viewport {'width': 390, 'height': 844, 'mobile': False}.\nThời gian: 2026-12-04T02:41:35.283Z → 2026-12-04T02:44:36.389Z.\nKết quả procedure: BLOCKED. Actual: Blocked: ORACLE_REVIEW_480: parent enum requires contract review; inspect completed behavioural checkpoints separately..\n85 ảnh trong ZIP, kèm execution/checkpoint/state JSON; 18 trạng thái có identity. Bước log đạt 19/19; số bước đạt không đổi kết luận toàn case.\nCác checkpoint nghiệp vụ đã chạy; BLOCKED tại oracle enum cha #480, chưa kết luận toàn ca PASS.\nProcedure SHA256 83b1a41ad8a2010d4a59adc4886931bee8dcba8bf950a4019cfbecae9a900b5b. Triển khai {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-04T02:38:22.882Z'}; SHA triển khai NOT_VERIFIED. Tablet/mobile chỉ mô phỏng CSS viewport/touch Chrome, chưa phải thiết bị thật.\nMột E2E không đại diện mọi luồng UC. Đây là kết quả mới, giữ nguyên lịch sử FAIL/BLOCKED. Quan sát chính sách đáp án #481 được ghi riêng ở EAM-8034, chưa chạy đủ mọi biến thể.",
+      "attachments": [
+        {
+          "size": 7033346,
+          "mime": "application/zip",
+          "filename": "mobile-UI_E2E_WRITING-all-evidence.zip",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fecb2d748bd0bc552a0406f4f36a78ae225ffd94/mobile-UI_E2E_WRITING-all-evidence.zip"
+        }
+      ]
+    },
+    {
+      "case_id": 8031,
+      "status": "blocked",
+      "comment": "Lượt UI thực tế mobile-2026-12-04T02-50-13-908Z; UI_E2E_LISTENING; mobile; viewport {'width': 390, 'height': 844, 'mobile': False}.\nThời gian: 2026-12-04T02:50:24.116Z → 2026-12-04T02:53:07.531Z.\nKết quả procedure: BLOCKED. Actual: Blocked: ORACLE_REVIEW_480: parent enum requires contract review; inspect completed behavioural checkpoints separately..\n81 ảnh trong ZIP, kèm execution/checkpoint/state JSON; 16 trạng thái có identity. Bước log đạt 19/19; số bước đạt không đổi kết luận toàn case.\nCác checkpoint nghiệp vụ đã chạy; BLOCKED tại oracle enum cha #480, chưa kết luận toàn ca PASS.\nProcedure SHA256 2a9c20e935f91db253eda612130cda6eb451b1266fdf26fdf310e4e4e94e5b9e. Triển khai {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-04T02:50:16.802Z'}; SHA triển khai NOT_VERIFIED. Tablet/mobile chỉ mô phỏng CSS viewport/touch Chrome, chưa phải thiết bị thật.\nMột E2E không đại diện mọi luồng UC. Đây là kết quả mới, giữ nguyên lịch sử FAIL/BLOCKED. Quan sát chính sách đáp án #481 được ghi riêng ở EAM-8034, chưa chạy đủ mọi biến thể.",
+      "attachments": [
+        {
+          "size": 5242620,
+          "mime": "application/zip",
+          "filename": "mobile-UI_E2E_LISTENING-all-evidence.zip",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/fb5d8c90c1337518b87bbb6b7c629842c94aef73/mobile-UI_E2E_LISTENING-all-evidence.zip"
+        }
+      ]
+    },
+    {
+      "case_id": 8030,
+      "status": "blocked",
+      "comment": "Lượt UI thực tế mobile-2026-12-04T02-38-13-082Z; UI_E2E_READING; mobile; viewport {'width': 390, 'height': 844, 'mobile': False}.\nThời gian: 2026-12-04T02:38:31.517Z → 2026-12-04T02:40:57.102Z.\nKết quả procedure: BLOCKED. Actual: Blocked: ORACLE_REVIEW_480: parent enum requires contract review; inspect completed behavioural checkpoints separately..\n91 ảnh trong ZIP, kèm execution/checkpoint/state JSON; 15 trạng thái có identity. Bước log đạt 23/23; số bước đạt không đổi kết luận toàn case.\nCác checkpoint nghiệp vụ đã chạy; BLOCKED tại oracle enum cha #480, chưa kết luận toàn ca PASS.\nProcedure SHA256 83b1a41ad8a2010d4a59adc4886931bee8dcba8bf950a4019cfbecae9a900b5b. Triển khai {'commit': 'NOT_VERIFIED', 'status': 200, 'asset': '/assets/index-0EoMi4FA.js', 'etag': 'W/\"35c38ddc319c4d5c280949c5f3602579\"', 'at': '2026-12-04T02:38:22.882Z'}; SHA triển khai NOT_VERIFIED. Tablet/mobile chỉ mô phỏng CSS viewport/touch Chrome, chưa phải thiết bị thật.\nMột E2E không đại diện mọi luồng UC. Đây là kết quả mới, giữ nguyên lịch sử FAIL/BLOCKED. Quan sát chính sách đáp án #481 được ghi riêng ở EAM-8034, chưa chạy đủ mọi biến thể.",
+      "attachments": [
+        {
+          "size": 5568546,
+          "mime": "application/zip",
+          "filename": "mobile-UI_E2E_READING-all-evidence.zip",
+          "url": "https://attachments.qase.io/public/team/55d8bdfba7f413804c2de4c7405cb96edfeb6c1b/attachment/4fea3280ee42f5014163b202d4fd21d40cd22f96/mobile-UI_E2E_READING-all-evidence.zip"
+        }
+      ]
+    }
+  ]
+}

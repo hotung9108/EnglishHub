@@ -1,0 +1,2785 @@
+{
+  "uc": "UC001",
+  "source": "pc-2026-12-03T09-25-58-021Z\\srs-branch-checklist.json",
+  "sourceSrsSha256": "75c99b9d04d11c6d0b0e786b1a46114e69862ffe956d02f507c2627ccea5acc2",
+  "reviewedCodeSha256": {
+    "cases/01-auth-profile/uc001/auth.cases.js": "8d91b3557a7c946fd55d14745efee21827a08da0f222eca113cfa7f091b242d8",
+    "common/flows/support/common/auth.js": "b3eaf786d6763a4e8f7f11252193899d19f1cf94485797b446a0386f8388df95"
+  },
+  "rows": [
+    {
+      "branchId": "UC001-MAIN-01",
+      "requirement": "1. Người dùng truy cập trang đăng nhập và nhập thông tin tài khoản, mật khẩu.",
+      "device": "pc",
+      "reviewedAssertion": "open() opens /login without token; submit() types actual credentials for each role.",
+      "mandatoryCaseIds": [
+        "LOGIN_001",
+        "LOGIN_023",
+        "LOGIN_024"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_001",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T13-06-56-223Z",
+          "execution": "pc-2026-12-03T13-06-56-223Z/LOGIN_001/execution.json",
+          "finishedAt": "2026-12-03T13:07:15.421Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:06:56.742Z"
+          },
+          "procedureSha256": "10b587bab05885a970f5921cf44fa1624a040cf6deeee735f6d6244d529555fe",
+          "screenshots": [
+            "LOGIN_001/001-step.png",
+            "LOGIN_001/002-settled-001.png",
+            "LOGIN_001/fullpage-001.png",
+            "LOGIN_001/003-step.png",
+            "LOGIN_001/004-settled-002.png",
+            "LOGIN_001/fullpage-002.png",
+            "LOGIN_001/005-step.png",
+            "LOGIN_001/006-settled-003.png",
+            "LOGIN_001/fullpage-003.png",
+            "LOGIN_001/007-step.png",
+            "LOGIN_001/008-settled-004.png",
+            "LOGIN_001/fullpage-004.png",
+            "LOGIN_001/009-step.png",
+            "LOGIN_001/010-settled-005.png",
+            "LOGIN_001/fullpage-005.png",
+            "LOGIN_001/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_023",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T16-22-34-728Z",
+          "execution": "pc-2026-12-03T16-22-34-728Z/LOGIN_023/execution.json",
+          "finishedAt": "2026-12-03T16:25:05.621Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T16:22:37.321Z"
+          },
+          "procedureSha256": "8e462d9a46312a3f8685d1d9c5602224423b54cd5d24c668d4c06d830165606a",
+          "screenshots": [
+            "LOGIN_023/001-step.png",
+            "LOGIN_023/002-settled-001.png",
+            "LOGIN_023/fullpage-001.png",
+            "LOGIN_023/003-step.png",
+            "LOGIN_023/004-settled-002.png",
+            "LOGIN_023/fullpage-002.png",
+            "LOGIN_023/005-step.png",
+            "LOGIN_023/006-settled-003.png",
+            "LOGIN_023/fullpage-003.png",
+            "LOGIN_023/007-step.png",
+            "LOGIN_023/008-settled-004.png",
+            "LOGIN_023/fullpage-004.png",
+            "LOGIN_023/009-step.png",
+            "LOGIN_023/010-settled-005.png",
+            "LOGIN_023/fullpage-005.png",
+            "LOGIN_023/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_024",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T16-22-34-728Z",
+          "execution": "pc-2026-12-03T16-22-34-728Z/LOGIN_024/execution.json",
+          "finishedAt": "2026-12-03T16:25:24.387Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T16:22:37.321Z"
+          },
+          "procedureSha256": "8e462d9a46312a3f8685d1d9c5602224423b54cd5d24c668d4c06d830165606a",
+          "screenshots": [
+            "LOGIN_024/001-step.png",
+            "LOGIN_024/002-settled-001.png",
+            "LOGIN_024/fullpage-001.png",
+            "LOGIN_024/003-step.png",
+            "LOGIN_024/004-settled-002.png",
+            "LOGIN_024/fullpage-002.png",
+            "LOGIN_024/005-step.png",
+            "LOGIN_024/006-settled-003.png",
+            "LOGIN_024/fullpage-003.png",
+            "LOGIN_024/007-step.png",
+            "LOGIN_024/008-settled-004.png",
+            "LOGIN_024/fullpage-004.png",
+            "LOGIN_024/009-step.png",
+            "LOGIN_024/010-settled-005.png",
+            "LOGIN_024/fullpage-005.png",
+            "LOGIN_024/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        }
+      ],
+      "status": "SCOPED_EXECUTION_EVIDENCE_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-MAIN-01",
+      "requirement": "1. Người dùng truy cập trang đăng nhập và nhập thông tin tài khoản, mật khẩu.",
+      "device": "tablet",
+      "reviewedAssertion": "open() opens /login without token; submit() types actual credentials for each role.",
+      "mandatoryCaseIds": [
+        "LOGIN_001",
+        "LOGIN_023",
+        "LOGIN_024"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_001",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "tablet-2026-12-03T13-09-42-258Z",
+          "execution": "tablet-2026-12-03T13-09-42-258Z/LOGIN_001/execution.json",
+          "finishedAt": "2026-12-03T13:10:03.341Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:45.262Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_001/001-step.png",
+            "LOGIN_001/002-settled-001.png",
+            "LOGIN_001/fullpage-001.png",
+            "LOGIN_001/003-step.png",
+            "LOGIN_001/004-settled-002.png",
+            "LOGIN_001/fullpage-002.png",
+            "LOGIN_001/005-step.png",
+            "LOGIN_001/006-settled-003.png",
+            "LOGIN_001/fullpage-003.png",
+            "LOGIN_001/007-step.png",
+            "LOGIN_001/008-settled-004.png",
+            "LOGIN_001/fullpage-004.png",
+            "LOGIN_001/009-step.png",
+            "LOGIN_001/010-settled-005.png",
+            "LOGIN_001/fullpage-005.png",
+            "LOGIN_001/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_023",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        },
+        {
+          "caseId": "LOGIN_024",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        }
+      ],
+      "status": "NOT_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-MAIN-01",
+      "requirement": "1. Người dùng truy cập trang đăng nhập và nhập thông tin tài khoản, mật khẩu.",
+      "device": "mobile",
+      "reviewedAssertion": "open() opens /login without token; submit() types actual credentials for each role.",
+      "mandatoryCaseIds": [
+        "LOGIN_001",
+        "LOGIN_023",
+        "LOGIN_024"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_001",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "mobile-2026-12-03T13-09-52-445Z",
+          "execution": "mobile-2026-12-03T13-09-52-445Z/LOGIN_001/execution.json",
+          "finishedAt": "2026-12-03T13:10:13.613Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:55.109Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_001/001-step.png",
+            "LOGIN_001/002-settled-001.png",
+            "LOGIN_001/fullpage-001.png",
+            "LOGIN_001/003-step.png",
+            "LOGIN_001/004-settled-002.png",
+            "LOGIN_001/fullpage-002.png",
+            "LOGIN_001/005-step.png",
+            "LOGIN_001/006-settled-003.png",
+            "LOGIN_001/fullpage-003.png",
+            "LOGIN_001/007-step.png",
+            "LOGIN_001/008-settled-004.png",
+            "LOGIN_001/fullpage-004.png",
+            "LOGIN_001/009-step.png",
+            "LOGIN_001/010-settled-005.png",
+            "LOGIN_001/fullpage-005.png",
+            "LOGIN_001/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_023",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        },
+        {
+          "caseId": "LOGIN_024",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        }
+      ],
+      "status": "NOT_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-MAIN-02",
+      "requirement": "2. Người dùng nhấn nút xác nhận đăng nhập.",
+      "device": "pc",
+      "reviewedAssertion": "submit() clicks the real login submit control.",
+      "mandatoryCaseIds": [
+        "LOGIN_001",
+        "LOGIN_023",
+        "LOGIN_024"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_001",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T13-06-56-223Z",
+          "execution": "pc-2026-12-03T13-06-56-223Z/LOGIN_001/execution.json",
+          "finishedAt": "2026-12-03T13:07:15.421Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:06:56.742Z"
+          },
+          "procedureSha256": "10b587bab05885a970f5921cf44fa1624a040cf6deeee735f6d6244d529555fe",
+          "screenshots": [
+            "LOGIN_001/001-step.png",
+            "LOGIN_001/002-settled-001.png",
+            "LOGIN_001/fullpage-001.png",
+            "LOGIN_001/003-step.png",
+            "LOGIN_001/004-settled-002.png",
+            "LOGIN_001/fullpage-002.png",
+            "LOGIN_001/005-step.png",
+            "LOGIN_001/006-settled-003.png",
+            "LOGIN_001/fullpage-003.png",
+            "LOGIN_001/007-step.png",
+            "LOGIN_001/008-settled-004.png",
+            "LOGIN_001/fullpage-004.png",
+            "LOGIN_001/009-step.png",
+            "LOGIN_001/010-settled-005.png",
+            "LOGIN_001/fullpage-005.png",
+            "LOGIN_001/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_023",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T16-22-34-728Z",
+          "execution": "pc-2026-12-03T16-22-34-728Z/LOGIN_023/execution.json",
+          "finishedAt": "2026-12-03T16:25:05.621Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T16:22:37.321Z"
+          },
+          "procedureSha256": "8e462d9a46312a3f8685d1d9c5602224423b54cd5d24c668d4c06d830165606a",
+          "screenshots": [
+            "LOGIN_023/001-step.png",
+            "LOGIN_023/002-settled-001.png",
+            "LOGIN_023/fullpage-001.png",
+            "LOGIN_023/003-step.png",
+            "LOGIN_023/004-settled-002.png",
+            "LOGIN_023/fullpage-002.png",
+            "LOGIN_023/005-step.png",
+            "LOGIN_023/006-settled-003.png",
+            "LOGIN_023/fullpage-003.png",
+            "LOGIN_023/007-step.png",
+            "LOGIN_023/008-settled-004.png",
+            "LOGIN_023/fullpage-004.png",
+            "LOGIN_023/009-step.png",
+            "LOGIN_023/010-settled-005.png",
+            "LOGIN_023/fullpage-005.png",
+            "LOGIN_023/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_024",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T16-22-34-728Z",
+          "execution": "pc-2026-12-03T16-22-34-728Z/LOGIN_024/execution.json",
+          "finishedAt": "2026-12-03T16:25:24.387Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T16:22:37.321Z"
+          },
+          "procedureSha256": "8e462d9a46312a3f8685d1d9c5602224423b54cd5d24c668d4c06d830165606a",
+          "screenshots": [
+            "LOGIN_024/001-step.png",
+            "LOGIN_024/002-settled-001.png",
+            "LOGIN_024/fullpage-001.png",
+            "LOGIN_024/003-step.png",
+            "LOGIN_024/004-settled-002.png",
+            "LOGIN_024/fullpage-002.png",
+            "LOGIN_024/005-step.png",
+            "LOGIN_024/006-settled-003.png",
+            "LOGIN_024/fullpage-003.png",
+            "LOGIN_024/007-step.png",
+            "LOGIN_024/008-settled-004.png",
+            "LOGIN_024/fullpage-004.png",
+            "LOGIN_024/009-step.png",
+            "LOGIN_024/010-settled-005.png",
+            "LOGIN_024/fullpage-005.png",
+            "LOGIN_024/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        }
+      ],
+      "status": "SCOPED_EXECUTION_EVIDENCE_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-MAIN-02",
+      "requirement": "2. Người dùng nhấn nút xác nhận đăng nhập.",
+      "device": "tablet",
+      "reviewedAssertion": "submit() clicks the real login submit control.",
+      "mandatoryCaseIds": [
+        "LOGIN_001",
+        "LOGIN_023",
+        "LOGIN_024"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_001",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "tablet-2026-12-03T13-09-42-258Z",
+          "execution": "tablet-2026-12-03T13-09-42-258Z/LOGIN_001/execution.json",
+          "finishedAt": "2026-12-03T13:10:03.341Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:45.262Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_001/001-step.png",
+            "LOGIN_001/002-settled-001.png",
+            "LOGIN_001/fullpage-001.png",
+            "LOGIN_001/003-step.png",
+            "LOGIN_001/004-settled-002.png",
+            "LOGIN_001/fullpage-002.png",
+            "LOGIN_001/005-step.png",
+            "LOGIN_001/006-settled-003.png",
+            "LOGIN_001/fullpage-003.png",
+            "LOGIN_001/007-step.png",
+            "LOGIN_001/008-settled-004.png",
+            "LOGIN_001/fullpage-004.png",
+            "LOGIN_001/009-step.png",
+            "LOGIN_001/010-settled-005.png",
+            "LOGIN_001/fullpage-005.png",
+            "LOGIN_001/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_023",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        },
+        {
+          "caseId": "LOGIN_024",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        }
+      ],
+      "status": "NOT_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-MAIN-02",
+      "requirement": "2. Người dùng nhấn nút xác nhận đăng nhập.",
+      "device": "mobile",
+      "reviewedAssertion": "submit() clicks the real login submit control.",
+      "mandatoryCaseIds": [
+        "LOGIN_001",
+        "LOGIN_023",
+        "LOGIN_024"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_001",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "mobile-2026-12-03T13-09-52-445Z",
+          "execution": "mobile-2026-12-03T13-09-52-445Z/LOGIN_001/execution.json",
+          "finishedAt": "2026-12-03T13:10:13.613Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:55.109Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_001/001-step.png",
+            "LOGIN_001/002-settled-001.png",
+            "LOGIN_001/fullpage-001.png",
+            "LOGIN_001/003-step.png",
+            "LOGIN_001/004-settled-002.png",
+            "LOGIN_001/fullpage-002.png",
+            "LOGIN_001/005-step.png",
+            "LOGIN_001/006-settled-003.png",
+            "LOGIN_001/fullpage-003.png",
+            "LOGIN_001/007-step.png",
+            "LOGIN_001/008-settled-004.png",
+            "LOGIN_001/fullpage-004.png",
+            "LOGIN_001/009-step.png",
+            "LOGIN_001/010-settled-005.png",
+            "LOGIN_001/fullpage-005.png",
+            "LOGIN_001/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_023",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        },
+        {
+          "caseId": "LOGIN_024",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        }
+      ],
+      "status": "NOT_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-MAIN-03",
+      "requirement": "3. Hệthống kiểm tra tính hợp lệcủa định dạng dữliệu đầu vào.",
+      "device": "pc",
+      "reviewedAssertion": "required() checks native validity flags, nonempty browser validation message, no submit event and no token.",
+      "mandatoryCaseIds": [
+        "LOGIN_005",
+        "LOGIN_006",
+        "LOGIN_007",
+        "LOGIN_008"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_005",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T09-52-10-108Z",
+          "execution": "pc-2026-12-03T09-52-10-108Z/LOGIN_005/execution.json",
+          "finishedAt": "2026-12-03T10:38:02.259Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T09:52:13.012Z"
+          },
+          "procedureSha256": "39b7b6c4b2a61a281d972c17eef168d2b8d482bfcd62008af8c80efa794dc77e",
+          "screenshots": [
+            "LOGIN_005/001-step.png",
+            "LOGIN_005/002-settled-001.png",
+            "LOGIN_005/fullpage-001.png",
+            "LOGIN_005/003-step.png",
+            "LOGIN_005/004-settled-002.png",
+            "LOGIN_005/fullpage-002.png",
+            "LOGIN_005/005-step.png",
+            "LOGIN_005/006-settled-003.png",
+            "LOGIN_005/fullpage-003.png",
+            "LOGIN_005/007-step.png",
+            "LOGIN_005/008-settled-004.png",
+            "LOGIN_005/fullpage-004.png",
+            "LOGIN_005/009-step.png",
+            "LOGIN_005/010-settled-005.png",
+            "LOGIN_005/fullpage-005.png",
+            "LOGIN_005/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_006",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T13-13-50-227Z",
+          "execution": "pc-2026-12-03T13-13-50-227Z/LOGIN_006/execution.json",
+          "finishedAt": "2026-12-03T13:14:14.731Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:13:53.211Z"
+          },
+          "procedureSha256": "c9e41665e9dae84235c75eb1278b76d80d638beb0cc2d1fa6834504d7329e8de",
+          "screenshots": [
+            "LOGIN_006/001-step.png",
+            "LOGIN_006/002-settled-001.png",
+            "LOGIN_006/fullpage-001.png",
+            "LOGIN_006/003-step.png",
+            "LOGIN_006/004-settled-002.png",
+            "LOGIN_006/fullpage-002.png",
+            "LOGIN_006/005-step.png",
+            "LOGIN_006/006-settled-003.png",
+            "LOGIN_006/fullpage-003.png",
+            "LOGIN_006/007-step.png",
+            "LOGIN_006/008-settled-004.png",
+            "LOGIN_006/fullpage-004.png",
+            "LOGIN_006/009-step.png",
+            "LOGIN_006/010-settled-005.png",
+            "LOGIN_006/fullpage-005.png",
+            "LOGIN_006/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_007",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T13-09-10-421Z",
+          "execution": "pc-2026-12-03T13-09-10-421Z/LOGIN_007/execution.json",
+          "finishedAt": "2026-12-03T13:09:29.360Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:12.987Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_007/001-step.png",
+            "LOGIN_007/002-settled-001.png",
+            "LOGIN_007/fullpage-001.png",
+            "LOGIN_007/003-step.png",
+            "LOGIN_007/004-settled-002.png",
+            "LOGIN_007/fullpage-002.png",
+            "LOGIN_007/005-step.png",
+            "LOGIN_007/006-settled-003.png",
+            "LOGIN_007/fullpage-003.png",
+            "LOGIN_007/007-step.png",
+            "LOGIN_007/008-settled-004.png",
+            "LOGIN_007/fullpage-004.png",
+            "LOGIN_007/009-step.png",
+            "LOGIN_007/010-settled-005.png",
+            "LOGIN_007/fullpage-005.png",
+            "LOGIN_007/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_008",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T13-09-10-421Z",
+          "execution": "pc-2026-12-03T13-09-10-421Z/LOGIN_008/execution.json",
+          "finishedAt": "2026-12-03T13:24:06.832Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:12.987Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_008/001-step.png",
+            "LOGIN_008/002-settled-001.png",
+            "LOGIN_008/fullpage-001.png",
+            "LOGIN_008/003-step.png",
+            "LOGIN_008/004-settled-002.png",
+            "LOGIN_008/fullpage-002.png",
+            "LOGIN_008/005-step.png",
+            "LOGIN_008/006-settled-003.png",
+            "LOGIN_008/fullpage-003.png",
+            "LOGIN_008/007-step.png",
+            "LOGIN_008/008-settled-004.png",
+            "LOGIN_008/fullpage-004.png",
+            "LOGIN_008/009-step.png",
+            "LOGIN_008/010-settled-005.png",
+            "LOGIN_008/fullpage-005.png",
+            "LOGIN_008/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        }
+      ],
+      "status": "SCOPED_EXECUTION_EVIDENCE_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-MAIN-03",
+      "requirement": "3. Hệthống kiểm tra tính hợp lệcủa định dạng dữliệu đầu vào.",
+      "device": "tablet",
+      "reviewedAssertion": "required() checks native validity flags, nonempty browser validation message, no submit event and no token.",
+      "mandatoryCaseIds": [
+        "LOGIN_005",
+        "LOGIN_006",
+        "LOGIN_007",
+        "LOGIN_008"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_005",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "tablet-2026-12-03T13-09-42-258Z",
+          "execution": "tablet-2026-12-03T13-09-42-258Z/LOGIN_005/execution.json",
+          "finishedAt": "2026-12-03T14:01:37.251Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:45.262Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_005/001-step.png",
+            "LOGIN_005/002-settled-001.png",
+            "LOGIN_005/fullpage-001.png",
+            "LOGIN_005/003-step.png",
+            "LOGIN_005/004-settled-002.png",
+            "LOGIN_005/fullpage-002.png",
+            "LOGIN_005/005-step.png",
+            "LOGIN_005/006-settled-003.png",
+            "LOGIN_005/fullpage-003.png",
+            "LOGIN_005/007-step.png",
+            "LOGIN_005/008-settled-004.png",
+            "LOGIN_005/fullpage-004.png",
+            "LOGIN_005/009-step.png",
+            "LOGIN_005/010-settled-005.png",
+            "LOGIN_005/fullpage-005.png",
+            "LOGIN_005/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_006",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "tablet-2026-12-03T13-09-42-258Z",
+          "execution": "tablet-2026-12-03T13-09-42-258Z/LOGIN_006/execution.json",
+          "finishedAt": "2026-12-03T14:19:02.207Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:45.262Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_006/001-step.png",
+            "LOGIN_006/002-settled-001.png",
+            "LOGIN_006/fullpage-001.png",
+            "LOGIN_006/003-step.png",
+            "LOGIN_006/004-settled-002.png",
+            "LOGIN_006/fullpage-002.png",
+            "LOGIN_006/005-step.png",
+            "LOGIN_006/006-settled-003.png",
+            "LOGIN_006/fullpage-003.png",
+            "LOGIN_006/007-step.png",
+            "LOGIN_006/008-settled-004.png",
+            "LOGIN_006/fullpage-004.png",
+            "LOGIN_006/009-step.png",
+            "LOGIN_006/010-settled-005.png",
+            "LOGIN_006/fullpage-005.png",
+            "LOGIN_006/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_007",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "tablet-2026-12-03T15-20-06-161Z",
+          "execution": "tablet-2026-12-03T15-20-06-161Z/LOGIN_007/execution.json",
+          "finishedAt": "2026-12-03T15:20:30.676Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T15:20:10.947Z"
+          },
+          "procedureSha256": "8db03481f17971acafc99f0f943ff4e5e69ef03b9af73bbb7e41faa114f700a2",
+          "screenshots": [
+            "LOGIN_007/001-step.png",
+            "LOGIN_007/002-settled-001.png",
+            "LOGIN_007/fullpage-001.png",
+            "LOGIN_007/003-step.png",
+            "LOGIN_007/004-settled-002.png",
+            "LOGIN_007/fullpage-002.png",
+            "LOGIN_007/005-step.png",
+            "LOGIN_007/006-settled-003.png",
+            "LOGIN_007/fullpage-003.png",
+            "LOGIN_007/007-step.png",
+            "LOGIN_007/008-settled-004.png",
+            "LOGIN_007/fullpage-004.png",
+            "LOGIN_007/009-step.png",
+            "LOGIN_007/010-settled-005.png",
+            "LOGIN_007/fullpage-005.png",
+            "LOGIN_007/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_008",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "tablet-2026-12-04T03-26-02-529Z",
+          "execution": "tablet-2026-12-04T03-26-02-529Z/LOGIN_008/execution.json",
+          "finishedAt": "2026-12-04T03:26:20.756Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-04T03:26:05.623Z"
+          },
+          "procedureSha256": "a234861d3ce38d97034367d77a49ec7ae551864e8b9aaaf78d71e2c29c7712d0",
+          "screenshots": [
+            "LOGIN_008/001-step.png",
+            "LOGIN_008/002-settled-001.png",
+            "LOGIN_008/fullpage-001.png",
+            "LOGIN_008/003-step.png",
+            "LOGIN_008/004-settled-002.png",
+            "LOGIN_008/fullpage-002.png",
+            "LOGIN_008/005-step.png",
+            "LOGIN_008/006-settled-003.png",
+            "LOGIN_008/fullpage-003.png",
+            "LOGIN_008/007-step.png",
+            "LOGIN_008/008-settled-004.png",
+            "LOGIN_008/fullpage-004.png",
+            "LOGIN_008/009-step.png",
+            "LOGIN_008/010-settled-005.png",
+            "LOGIN_008/fullpage-005.png",
+            "LOGIN_008/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        }
+      ],
+      "status": "SCOPED_EXECUTION_EVIDENCE_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-MAIN-03",
+      "requirement": "3. Hệthống kiểm tra tính hợp lệcủa định dạng dữliệu đầu vào.",
+      "device": "mobile",
+      "reviewedAssertion": "required() checks native validity flags, nonempty browser validation message, no submit event and no token.",
+      "mandatoryCaseIds": [
+        "LOGIN_005",
+        "LOGIN_006",
+        "LOGIN_007",
+        "LOGIN_008"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_005",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "mobile-2026-12-03T13-09-52-445Z",
+          "execution": "mobile-2026-12-03T13-09-52-445Z/LOGIN_005/execution.json",
+          "finishedAt": "2026-12-03T14:03:50.634Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:55.109Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_005/001-step.png",
+            "LOGIN_005/002-settled-001.png",
+            "LOGIN_005/fullpage-001.png",
+            "LOGIN_005/003-step.png",
+            "LOGIN_005/004-settled-002.png",
+            "LOGIN_005/fullpage-002.png",
+            "LOGIN_005/005-step.png",
+            "LOGIN_005/006-settled-003.png",
+            "LOGIN_005/fullpage-003.png",
+            "LOGIN_005/007-step.png",
+            "LOGIN_005/008-settled-004.png",
+            "LOGIN_005/fullpage-004.png",
+            "LOGIN_005/009-step.png",
+            "LOGIN_005/010-settled-005.png",
+            "LOGIN_005/fullpage-005.png",
+            "LOGIN_005/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_006",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "mobile-2026-12-03T13-09-52-445Z",
+          "execution": "mobile-2026-12-03T13-09-52-445Z/LOGIN_006/execution.json",
+          "finishedAt": "2026-12-03T14:22:09.300Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:55.109Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_006/001-step.png",
+            "LOGIN_006/002-settled-001.png",
+            "LOGIN_006/fullpage-001.png",
+            "LOGIN_006/003-step.png",
+            "LOGIN_006/004-settled-002.png",
+            "LOGIN_006/fullpage-002.png",
+            "LOGIN_006/005-step.png",
+            "LOGIN_006/006-settled-003.png",
+            "LOGIN_006/fullpage-003.png",
+            "LOGIN_006/007-step.png",
+            "LOGIN_006/008-settled-004.png",
+            "LOGIN_006/fullpage-004.png",
+            "LOGIN_006/009-step.png",
+            "LOGIN_006/010-settled-005.png",
+            "LOGIN_006/fullpage-005.png",
+            "LOGIN_006/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_007",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "mobile-2026-12-03T15-20-06-158Z",
+          "execution": "mobile-2026-12-03T15-20-06-158Z/LOGIN_007/execution.json",
+          "finishedAt": "2026-12-03T15:20:37.730Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T15:20:10.962Z"
+          },
+          "procedureSha256": "8db03481f17971acafc99f0f943ff4e5e69ef03b9af73bbb7e41faa114f700a2",
+          "screenshots": [
+            "LOGIN_007/001-step.png",
+            "LOGIN_007/002-settled-001.png",
+            "LOGIN_007/fullpage-001.png",
+            "LOGIN_007/003-step.png",
+            "LOGIN_007/004-settled-002.png",
+            "LOGIN_007/fullpage-002.png",
+            "LOGIN_007/005-step.png",
+            "LOGIN_007/006-settled-003.png",
+            "LOGIN_007/fullpage-003.png",
+            "LOGIN_007/007-step.png",
+            "LOGIN_007/008-settled-004.png",
+            "LOGIN_007/fullpage-004.png",
+            "LOGIN_007/009-step.png",
+            "LOGIN_007/010-settled-005.png",
+            "LOGIN_007/fullpage-005.png",
+            "LOGIN_007/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_008",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        }
+      ],
+      "status": "NOT_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-MAIN-04",
+      "requirement": "4. Hệthống xác thực thông tin tài khoản và kiểm tra trạng thái kích hoạt của tài khoản.",
+      "device": "pc",
+      "reviewedAssertion": "identity() verifies API acceptance, exact ID/email/role and ACTIVE; lockedRole()/rejection() checks locked fixture and refusal.",
+      "mandatoryCaseIds": [
+        "LOGIN_001",
+        "LOGIN_023",
+        "LOGIN_024",
+        "LOGIN_004",
+        "LOGIN_028_LOCKED_TEACHER",
+        "LOGIN_028_LOCKED_ADMIN"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_001",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T13-06-56-223Z",
+          "execution": "pc-2026-12-03T13-06-56-223Z/LOGIN_001/execution.json",
+          "finishedAt": "2026-12-03T13:07:15.421Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:06:56.742Z"
+          },
+          "procedureSha256": "10b587bab05885a970f5921cf44fa1624a040cf6deeee735f6d6244d529555fe",
+          "screenshots": [
+            "LOGIN_001/001-step.png",
+            "LOGIN_001/002-settled-001.png",
+            "LOGIN_001/fullpage-001.png",
+            "LOGIN_001/003-step.png",
+            "LOGIN_001/004-settled-002.png",
+            "LOGIN_001/fullpage-002.png",
+            "LOGIN_001/005-step.png",
+            "LOGIN_001/006-settled-003.png",
+            "LOGIN_001/fullpage-003.png",
+            "LOGIN_001/007-step.png",
+            "LOGIN_001/008-settled-004.png",
+            "LOGIN_001/fullpage-004.png",
+            "LOGIN_001/009-step.png",
+            "LOGIN_001/010-settled-005.png",
+            "LOGIN_001/fullpage-005.png",
+            "LOGIN_001/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_023",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T16-22-34-728Z",
+          "execution": "pc-2026-12-03T16-22-34-728Z/LOGIN_023/execution.json",
+          "finishedAt": "2026-12-03T16:25:05.621Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T16:22:37.321Z"
+          },
+          "procedureSha256": "8e462d9a46312a3f8685d1d9c5602224423b54cd5d24c668d4c06d830165606a",
+          "screenshots": [
+            "LOGIN_023/001-step.png",
+            "LOGIN_023/002-settled-001.png",
+            "LOGIN_023/fullpage-001.png",
+            "LOGIN_023/003-step.png",
+            "LOGIN_023/004-settled-002.png",
+            "LOGIN_023/fullpage-002.png",
+            "LOGIN_023/005-step.png",
+            "LOGIN_023/006-settled-003.png",
+            "LOGIN_023/fullpage-003.png",
+            "LOGIN_023/007-step.png",
+            "LOGIN_023/008-settled-004.png",
+            "LOGIN_023/fullpage-004.png",
+            "LOGIN_023/009-step.png",
+            "LOGIN_023/010-settled-005.png",
+            "LOGIN_023/fullpage-005.png",
+            "LOGIN_023/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_024",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T16-22-34-728Z",
+          "execution": "pc-2026-12-03T16-22-34-728Z/LOGIN_024/execution.json",
+          "finishedAt": "2026-12-03T16:25:24.387Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T16:22:37.321Z"
+          },
+          "procedureSha256": "8e462d9a46312a3f8685d1d9c5602224423b54cd5d24c668d4c06d830165606a",
+          "screenshots": [
+            "LOGIN_024/001-step.png",
+            "LOGIN_024/002-settled-001.png",
+            "LOGIN_024/fullpage-001.png",
+            "LOGIN_024/003-step.png",
+            "LOGIN_024/004-settled-002.png",
+            "LOGIN_024/fullpage-002.png",
+            "LOGIN_024/005-step.png",
+            "LOGIN_024/006-settled-003.png",
+            "LOGIN_024/fullpage-003.png",
+            "LOGIN_024/007-step.png",
+            "LOGIN_024/008-settled-004.png",
+            "LOGIN_024/fullpage-004.png",
+            "LOGIN_024/009-step.png",
+            "LOGIN_024/010-settled-005.png",
+            "LOGIN_024/fullpage-005.png",
+            "LOGIN_024/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_004",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T09-52-10-108Z",
+          "execution": "pc-2026-12-03T09-52-10-108Z/LOGIN_004/execution.json",
+          "finishedAt": "2026-12-03T10:26:28.305Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T09:52:13.012Z"
+          },
+          "procedureSha256": "39b7b6c4b2a61a281d972c17eef168d2b8d482bfcd62008af8c80efa794dc77e",
+          "screenshots": [
+            "LOGIN_004/001-step.png",
+            "LOGIN_004/002-settled-001.png",
+            "LOGIN_004/fullpage-001.png",
+            "LOGIN_004/003-step.png",
+            "LOGIN_004/004-settled-002.png",
+            "LOGIN_004/fullpage-002.png",
+            "LOGIN_004/005-step.png",
+            "LOGIN_004/006-settled-003.png",
+            "LOGIN_004/fullpage-003.png",
+            "LOGIN_004/007-step.png",
+            "LOGIN_004/008-settled-004.png",
+            "LOGIN_004/fullpage-004.png",
+            "LOGIN_004/009-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_028_LOCKED_TEACHER",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T16-22-34-728Z",
+          "execution": "pc-2026-12-03T16-22-34-728Z/LOGIN_028_LOCKED_TEACHER/execution.json",
+          "finishedAt": "2026-12-03T16:26:07.876Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T16:22:37.321Z"
+          },
+          "procedureSha256": "8e462d9a46312a3f8685d1d9c5602224423b54cd5d24c668d4c06d830165606a",
+          "screenshots": [
+            "LOGIN_028_LOCKED_TEACHER/001-step.png",
+            "LOGIN_028_LOCKED_TEACHER/002-settled-001.png",
+            "LOGIN_028_LOCKED_TEACHER/fullpage-001.png",
+            "LOGIN_028_LOCKED_TEACHER/003-step.png",
+            "LOGIN_028_LOCKED_TEACHER/004-settled-002.png",
+            "LOGIN_028_LOCKED_TEACHER/fullpage-002.png",
+            "LOGIN_028_LOCKED_TEACHER/005-step.png",
+            "LOGIN_028_LOCKED_TEACHER/006-settled-003.png",
+            "LOGIN_028_LOCKED_TEACHER/fullpage-003.png",
+            "LOGIN_028_LOCKED_TEACHER/007-step.png",
+            "LOGIN_028_LOCKED_TEACHER/008-settled-004.png",
+            "LOGIN_028_LOCKED_TEACHER/fullpage-004.png",
+            "LOGIN_028_LOCKED_TEACHER/009-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_028_LOCKED_ADMIN",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T16-22-34-728Z",
+          "execution": "pc-2026-12-03T16-22-34-728Z/LOGIN_028_LOCKED_ADMIN/execution.json",
+          "finishedAt": "2026-12-03T16:26:15.019Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T16:22:37.321Z"
+          },
+          "procedureSha256": "8e462d9a46312a3f8685d1d9c5602224423b54cd5d24c668d4c06d830165606a",
+          "screenshots": [
+            "LOGIN_028_LOCKED_ADMIN/001-step.png",
+            "LOGIN_028_LOCKED_ADMIN/002-settled-001.png",
+            "LOGIN_028_LOCKED_ADMIN/fullpage-001.png",
+            "LOGIN_028_LOCKED_ADMIN/003-step.png",
+            "LOGIN_028_LOCKED_ADMIN/004-settled-002.png",
+            "LOGIN_028_LOCKED_ADMIN/fullpage-002.png",
+            "LOGIN_028_LOCKED_ADMIN/005-step.png",
+            "LOGIN_028_LOCKED_ADMIN/006-settled-003.png",
+            "LOGIN_028_LOCKED_ADMIN/fullpage-003.png",
+            "LOGIN_028_LOCKED_ADMIN/007-step.png",
+            "LOGIN_028_LOCKED_ADMIN/008-settled-004.png",
+            "LOGIN_028_LOCKED_ADMIN/fullpage-004.png",
+            "LOGIN_028_LOCKED_ADMIN/009-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        }
+      ],
+      "status": "SCOPED_EXECUTION_EVIDENCE_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-MAIN-04",
+      "requirement": "4. Hệthống xác thực thông tin tài khoản và kiểm tra trạng thái kích hoạt của tài khoản.",
+      "device": "tablet",
+      "reviewedAssertion": "identity() verifies API acceptance, exact ID/email/role and ACTIVE; lockedRole()/rejection() checks locked fixture and refusal.",
+      "mandatoryCaseIds": [
+        "LOGIN_001",
+        "LOGIN_023",
+        "LOGIN_024",
+        "LOGIN_004",
+        "LOGIN_028_LOCKED_TEACHER",
+        "LOGIN_028_LOCKED_ADMIN"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_001",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "tablet-2026-12-03T13-09-42-258Z",
+          "execution": "tablet-2026-12-03T13-09-42-258Z/LOGIN_001/execution.json",
+          "finishedAt": "2026-12-03T13:10:03.341Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:45.262Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_001/001-step.png",
+            "LOGIN_001/002-settled-001.png",
+            "LOGIN_001/fullpage-001.png",
+            "LOGIN_001/003-step.png",
+            "LOGIN_001/004-settled-002.png",
+            "LOGIN_001/fullpage-002.png",
+            "LOGIN_001/005-step.png",
+            "LOGIN_001/006-settled-003.png",
+            "LOGIN_001/fullpage-003.png",
+            "LOGIN_001/007-step.png",
+            "LOGIN_001/008-settled-004.png",
+            "LOGIN_001/fullpage-004.png",
+            "LOGIN_001/009-step.png",
+            "LOGIN_001/010-settled-005.png",
+            "LOGIN_001/fullpage-005.png",
+            "LOGIN_001/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_023",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        },
+        {
+          "caseId": "LOGIN_024",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        },
+        {
+          "caseId": "LOGIN_004",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "tablet-2026-12-03T13-09-42-258Z",
+          "execution": "tablet-2026-12-03T13-09-42-258Z/LOGIN_004/execution.json",
+          "finishedAt": "2026-12-03T13:48:20.923Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:45.262Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_004/001-step.png",
+            "LOGIN_004/002-settled-001.png",
+            "LOGIN_004/fullpage-001.png",
+            "LOGIN_004/003-step.png",
+            "LOGIN_004/004-settled-002.png",
+            "LOGIN_004/fullpage-002.png",
+            "LOGIN_004/005-step.png",
+            "LOGIN_004/006-settled-003.png",
+            "LOGIN_004/fullpage-003.png",
+            "LOGIN_004/007-step.png",
+            "LOGIN_004/008-settled-004.png",
+            "LOGIN_004/fullpage-004.png",
+            "LOGIN_004/009-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_028_LOCKED_TEACHER",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        },
+        {
+          "caseId": "LOGIN_028_LOCKED_ADMIN",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        }
+      ],
+      "status": "NOT_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-MAIN-04",
+      "requirement": "4. Hệthống xác thực thông tin tài khoản và kiểm tra trạng thái kích hoạt của tài khoản.",
+      "device": "mobile",
+      "reviewedAssertion": "identity() verifies API acceptance, exact ID/email/role and ACTIVE; lockedRole()/rejection() checks locked fixture and refusal.",
+      "mandatoryCaseIds": [
+        "LOGIN_001",
+        "LOGIN_023",
+        "LOGIN_024",
+        "LOGIN_004",
+        "LOGIN_028_LOCKED_TEACHER",
+        "LOGIN_028_LOCKED_ADMIN"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_001",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "mobile-2026-12-03T13-09-52-445Z",
+          "execution": "mobile-2026-12-03T13-09-52-445Z/LOGIN_001/execution.json",
+          "finishedAt": "2026-12-03T13:10:13.613Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:55.109Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_001/001-step.png",
+            "LOGIN_001/002-settled-001.png",
+            "LOGIN_001/fullpage-001.png",
+            "LOGIN_001/003-step.png",
+            "LOGIN_001/004-settled-002.png",
+            "LOGIN_001/fullpage-002.png",
+            "LOGIN_001/005-step.png",
+            "LOGIN_001/006-settled-003.png",
+            "LOGIN_001/fullpage-003.png",
+            "LOGIN_001/007-step.png",
+            "LOGIN_001/008-settled-004.png",
+            "LOGIN_001/fullpage-004.png",
+            "LOGIN_001/009-step.png",
+            "LOGIN_001/010-settled-005.png",
+            "LOGIN_001/fullpage-005.png",
+            "LOGIN_001/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_023",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        },
+        {
+          "caseId": "LOGIN_024",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        },
+        {
+          "caseId": "LOGIN_004",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "mobile-2026-12-03T13-09-52-445Z",
+          "execution": "mobile-2026-12-03T13-09-52-445Z/LOGIN_004/execution.json",
+          "finishedAt": "2026-12-03T13:50:17.643Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:55.109Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_004/001-step.png",
+            "LOGIN_004/002-settled-001.png",
+            "LOGIN_004/fullpage-001.png",
+            "LOGIN_004/003-step.png",
+            "LOGIN_004/004-settled-002.png",
+            "LOGIN_004/fullpage-002.png",
+            "LOGIN_004/005-step.png",
+            "LOGIN_004/006-settled-003.png",
+            "LOGIN_004/fullpage-003.png",
+            "LOGIN_004/007-step.png",
+            "LOGIN_004/008-settled-004.png",
+            "LOGIN_004/fullpage-004.png",
+            "LOGIN_004/009-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_028_LOCKED_TEACHER",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        },
+        {
+          "caseId": "LOGIN_028_LOCKED_ADMIN",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        }
+      ],
+      "status": "NOT_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-MAIN-05",
+      "requirement": "5. Hệthống khởi tạo phiên làm việc, cấp quyền truy cập theo vai trò (Quản lý, Giáo viên, hoặc Học viên).",
+      "device": "pc",
+      "reviewedAssertion": "dashboard() checks token and role URL; identity() calls /users/me using the browser token and checks exact role/identity.",
+      "mandatoryCaseIds": [
+        "LOGIN_001",
+        "LOGIN_023",
+        "LOGIN_024"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_001",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T13-06-56-223Z",
+          "execution": "pc-2026-12-03T13-06-56-223Z/LOGIN_001/execution.json",
+          "finishedAt": "2026-12-03T13:07:15.421Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:06:56.742Z"
+          },
+          "procedureSha256": "10b587bab05885a970f5921cf44fa1624a040cf6deeee735f6d6244d529555fe",
+          "screenshots": [
+            "LOGIN_001/001-step.png",
+            "LOGIN_001/002-settled-001.png",
+            "LOGIN_001/fullpage-001.png",
+            "LOGIN_001/003-step.png",
+            "LOGIN_001/004-settled-002.png",
+            "LOGIN_001/fullpage-002.png",
+            "LOGIN_001/005-step.png",
+            "LOGIN_001/006-settled-003.png",
+            "LOGIN_001/fullpage-003.png",
+            "LOGIN_001/007-step.png",
+            "LOGIN_001/008-settled-004.png",
+            "LOGIN_001/fullpage-004.png",
+            "LOGIN_001/009-step.png",
+            "LOGIN_001/010-settled-005.png",
+            "LOGIN_001/fullpage-005.png",
+            "LOGIN_001/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_023",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T16-22-34-728Z",
+          "execution": "pc-2026-12-03T16-22-34-728Z/LOGIN_023/execution.json",
+          "finishedAt": "2026-12-03T16:25:05.621Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T16:22:37.321Z"
+          },
+          "procedureSha256": "8e462d9a46312a3f8685d1d9c5602224423b54cd5d24c668d4c06d830165606a",
+          "screenshots": [
+            "LOGIN_023/001-step.png",
+            "LOGIN_023/002-settled-001.png",
+            "LOGIN_023/fullpage-001.png",
+            "LOGIN_023/003-step.png",
+            "LOGIN_023/004-settled-002.png",
+            "LOGIN_023/fullpage-002.png",
+            "LOGIN_023/005-step.png",
+            "LOGIN_023/006-settled-003.png",
+            "LOGIN_023/fullpage-003.png",
+            "LOGIN_023/007-step.png",
+            "LOGIN_023/008-settled-004.png",
+            "LOGIN_023/fullpage-004.png",
+            "LOGIN_023/009-step.png",
+            "LOGIN_023/010-settled-005.png",
+            "LOGIN_023/fullpage-005.png",
+            "LOGIN_023/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_024",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T16-22-34-728Z",
+          "execution": "pc-2026-12-03T16-22-34-728Z/LOGIN_024/execution.json",
+          "finishedAt": "2026-12-03T16:25:24.387Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T16:22:37.321Z"
+          },
+          "procedureSha256": "8e462d9a46312a3f8685d1d9c5602224423b54cd5d24c668d4c06d830165606a",
+          "screenshots": [
+            "LOGIN_024/001-step.png",
+            "LOGIN_024/002-settled-001.png",
+            "LOGIN_024/fullpage-001.png",
+            "LOGIN_024/003-step.png",
+            "LOGIN_024/004-settled-002.png",
+            "LOGIN_024/fullpage-002.png",
+            "LOGIN_024/005-step.png",
+            "LOGIN_024/006-settled-003.png",
+            "LOGIN_024/fullpage-003.png",
+            "LOGIN_024/007-step.png",
+            "LOGIN_024/008-settled-004.png",
+            "LOGIN_024/fullpage-004.png",
+            "LOGIN_024/009-step.png",
+            "LOGIN_024/010-settled-005.png",
+            "LOGIN_024/fullpage-005.png",
+            "LOGIN_024/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        }
+      ],
+      "status": "SCOPED_EXECUTION_EVIDENCE_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-MAIN-05",
+      "requirement": "5. Hệthống khởi tạo phiên làm việc, cấp quyền truy cập theo vai trò (Quản lý, Giáo viên, hoặc Học viên).",
+      "device": "tablet",
+      "reviewedAssertion": "dashboard() checks token and role URL; identity() calls /users/me using the browser token and checks exact role/identity.",
+      "mandatoryCaseIds": [
+        "LOGIN_001",
+        "LOGIN_023",
+        "LOGIN_024"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_001",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "tablet-2026-12-03T13-09-42-258Z",
+          "execution": "tablet-2026-12-03T13-09-42-258Z/LOGIN_001/execution.json",
+          "finishedAt": "2026-12-03T13:10:03.341Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:45.262Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_001/001-step.png",
+            "LOGIN_001/002-settled-001.png",
+            "LOGIN_001/fullpage-001.png",
+            "LOGIN_001/003-step.png",
+            "LOGIN_001/004-settled-002.png",
+            "LOGIN_001/fullpage-002.png",
+            "LOGIN_001/005-step.png",
+            "LOGIN_001/006-settled-003.png",
+            "LOGIN_001/fullpage-003.png",
+            "LOGIN_001/007-step.png",
+            "LOGIN_001/008-settled-004.png",
+            "LOGIN_001/fullpage-004.png",
+            "LOGIN_001/009-step.png",
+            "LOGIN_001/010-settled-005.png",
+            "LOGIN_001/fullpage-005.png",
+            "LOGIN_001/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_023",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        },
+        {
+          "caseId": "LOGIN_024",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        }
+      ],
+      "status": "NOT_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-MAIN-05",
+      "requirement": "5. Hệthống khởi tạo phiên làm việc, cấp quyền truy cập theo vai trò (Quản lý, Giáo viên, hoặc Học viên).",
+      "device": "mobile",
+      "reviewedAssertion": "dashboard() checks token and role URL; identity() calls /users/me using the browser token and checks exact role/identity.",
+      "mandatoryCaseIds": [
+        "LOGIN_001",
+        "LOGIN_023",
+        "LOGIN_024"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_001",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "mobile-2026-12-03T13-09-52-445Z",
+          "execution": "mobile-2026-12-03T13-09-52-445Z/LOGIN_001/execution.json",
+          "finishedAt": "2026-12-03T13:10:13.613Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:55.109Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_001/001-step.png",
+            "LOGIN_001/002-settled-001.png",
+            "LOGIN_001/fullpage-001.png",
+            "LOGIN_001/003-step.png",
+            "LOGIN_001/004-settled-002.png",
+            "LOGIN_001/fullpage-002.png",
+            "LOGIN_001/005-step.png",
+            "LOGIN_001/006-settled-003.png",
+            "LOGIN_001/fullpage-003.png",
+            "LOGIN_001/007-step.png",
+            "LOGIN_001/008-settled-004.png",
+            "LOGIN_001/fullpage-004.png",
+            "LOGIN_001/009-step.png",
+            "LOGIN_001/010-settled-005.png",
+            "LOGIN_001/fullpage-005.png",
+            "LOGIN_001/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_023",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        },
+        {
+          "caseId": "LOGIN_024",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        }
+      ],
+      "status": "NOT_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-MAIN-06",
+      "requirement": "6. Hệthống chuyển hướng người dùng đến trang chủ/bảng điều khiển tương ứng với vai trò.",
+      "device": "pc",
+      "reviewedAssertion": "dashboard() verifies the role-specific URL and visible main/navigation.",
+      "mandatoryCaseIds": [
+        "LOGIN_001",
+        "LOGIN_023",
+        "LOGIN_024"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_001",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T13-06-56-223Z",
+          "execution": "pc-2026-12-03T13-06-56-223Z/LOGIN_001/execution.json",
+          "finishedAt": "2026-12-03T13:07:15.421Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:06:56.742Z"
+          },
+          "procedureSha256": "10b587bab05885a970f5921cf44fa1624a040cf6deeee735f6d6244d529555fe",
+          "screenshots": [
+            "LOGIN_001/001-step.png",
+            "LOGIN_001/002-settled-001.png",
+            "LOGIN_001/fullpage-001.png",
+            "LOGIN_001/003-step.png",
+            "LOGIN_001/004-settled-002.png",
+            "LOGIN_001/fullpage-002.png",
+            "LOGIN_001/005-step.png",
+            "LOGIN_001/006-settled-003.png",
+            "LOGIN_001/fullpage-003.png",
+            "LOGIN_001/007-step.png",
+            "LOGIN_001/008-settled-004.png",
+            "LOGIN_001/fullpage-004.png",
+            "LOGIN_001/009-step.png",
+            "LOGIN_001/010-settled-005.png",
+            "LOGIN_001/fullpage-005.png",
+            "LOGIN_001/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_023",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T16-22-34-728Z",
+          "execution": "pc-2026-12-03T16-22-34-728Z/LOGIN_023/execution.json",
+          "finishedAt": "2026-12-03T16:25:05.621Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T16:22:37.321Z"
+          },
+          "procedureSha256": "8e462d9a46312a3f8685d1d9c5602224423b54cd5d24c668d4c06d830165606a",
+          "screenshots": [
+            "LOGIN_023/001-step.png",
+            "LOGIN_023/002-settled-001.png",
+            "LOGIN_023/fullpage-001.png",
+            "LOGIN_023/003-step.png",
+            "LOGIN_023/004-settled-002.png",
+            "LOGIN_023/fullpage-002.png",
+            "LOGIN_023/005-step.png",
+            "LOGIN_023/006-settled-003.png",
+            "LOGIN_023/fullpage-003.png",
+            "LOGIN_023/007-step.png",
+            "LOGIN_023/008-settled-004.png",
+            "LOGIN_023/fullpage-004.png",
+            "LOGIN_023/009-step.png",
+            "LOGIN_023/010-settled-005.png",
+            "LOGIN_023/fullpage-005.png",
+            "LOGIN_023/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_024",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T16-22-34-728Z",
+          "execution": "pc-2026-12-03T16-22-34-728Z/LOGIN_024/execution.json",
+          "finishedAt": "2026-12-03T16:25:24.387Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T16:22:37.321Z"
+          },
+          "procedureSha256": "8e462d9a46312a3f8685d1d9c5602224423b54cd5d24c668d4c06d830165606a",
+          "screenshots": [
+            "LOGIN_024/001-step.png",
+            "LOGIN_024/002-settled-001.png",
+            "LOGIN_024/fullpage-001.png",
+            "LOGIN_024/003-step.png",
+            "LOGIN_024/004-settled-002.png",
+            "LOGIN_024/fullpage-002.png",
+            "LOGIN_024/005-step.png",
+            "LOGIN_024/006-settled-003.png",
+            "LOGIN_024/fullpage-003.png",
+            "LOGIN_024/007-step.png",
+            "LOGIN_024/008-settled-004.png",
+            "LOGIN_024/fullpage-004.png",
+            "LOGIN_024/009-step.png",
+            "LOGIN_024/010-settled-005.png",
+            "LOGIN_024/fullpage-005.png",
+            "LOGIN_024/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        }
+      ],
+      "status": "SCOPED_EXECUTION_EVIDENCE_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-MAIN-06",
+      "requirement": "6. Hệthống chuyển hướng người dùng đến trang chủ/bảng điều khiển tương ứng với vai trò.",
+      "device": "tablet",
+      "reviewedAssertion": "dashboard() verifies the role-specific URL and visible main/navigation.",
+      "mandatoryCaseIds": [
+        "LOGIN_001",
+        "LOGIN_023",
+        "LOGIN_024"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_001",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "tablet-2026-12-03T13-09-42-258Z",
+          "execution": "tablet-2026-12-03T13-09-42-258Z/LOGIN_001/execution.json",
+          "finishedAt": "2026-12-03T13:10:03.341Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:45.262Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_001/001-step.png",
+            "LOGIN_001/002-settled-001.png",
+            "LOGIN_001/fullpage-001.png",
+            "LOGIN_001/003-step.png",
+            "LOGIN_001/004-settled-002.png",
+            "LOGIN_001/fullpage-002.png",
+            "LOGIN_001/005-step.png",
+            "LOGIN_001/006-settled-003.png",
+            "LOGIN_001/fullpage-003.png",
+            "LOGIN_001/007-step.png",
+            "LOGIN_001/008-settled-004.png",
+            "LOGIN_001/fullpage-004.png",
+            "LOGIN_001/009-step.png",
+            "LOGIN_001/010-settled-005.png",
+            "LOGIN_001/fullpage-005.png",
+            "LOGIN_001/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_023",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        },
+        {
+          "caseId": "LOGIN_024",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        }
+      ],
+      "status": "NOT_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-MAIN-06",
+      "requirement": "6. Hệthống chuyển hướng người dùng đến trang chủ/bảng điều khiển tương ứng với vai trò.",
+      "device": "mobile",
+      "reviewedAssertion": "dashboard() verifies the role-specific URL and visible main/navigation.",
+      "mandatoryCaseIds": [
+        "LOGIN_001",
+        "LOGIN_023",
+        "LOGIN_024"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_001",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "mobile-2026-12-03T13-09-52-445Z",
+          "execution": "mobile-2026-12-03T13-09-52-445Z/LOGIN_001/execution.json",
+          "finishedAt": "2026-12-03T13:10:13.613Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:55.109Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_001/001-step.png",
+            "LOGIN_001/002-settled-001.png",
+            "LOGIN_001/fullpage-001.png",
+            "LOGIN_001/003-step.png",
+            "LOGIN_001/004-settled-002.png",
+            "LOGIN_001/fullpage-002.png",
+            "LOGIN_001/005-step.png",
+            "LOGIN_001/006-settled-003.png",
+            "LOGIN_001/fullpage-003.png",
+            "LOGIN_001/007-step.png",
+            "LOGIN_001/008-settled-004.png",
+            "LOGIN_001/fullpage-004.png",
+            "LOGIN_001/009-step.png",
+            "LOGIN_001/010-settled-005.png",
+            "LOGIN_001/fullpage-005.png",
+            "LOGIN_001/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_023",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        },
+        {
+          "caseId": "LOGIN_024",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        }
+      ],
+      "status": "NOT_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-ALTERNATIVE-01",
+      "requirement": "- Dữliệu không hợp lệhoặc sai thông tin: Hệthống hiển thịthông báo lỗi tài khoản hoặc mật khẩu không chính xác và yêu cầu người dùng nhập lại.",
+      "device": "pc",
+      "reviewedAssertion": "rejection() checks generic credential error, /login and no token; retryLogin() corrects the password on the same form and verifies actual browser identity.",
+      "mandatoryCaseIds": [
+        "LOGIN_002",
+        "LOGIN_003",
+        "LOGIN_026_STUDENT"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_002",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T09-52-10-108Z",
+          "execution": "pc-2026-12-03T09-52-10-108Z/LOGIN_002/execution.json",
+          "finishedAt": "2026-12-03T10:04:11.715Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T09:52:13.012Z"
+          },
+          "procedureSha256": "39b7b6c4b2a61a281d972c17eef168d2b8d482bfcd62008af8c80efa794dc77e",
+          "screenshots": [
+            "LOGIN_002/001-step.png",
+            "LOGIN_002/002-settled-001.png",
+            "LOGIN_002/fullpage-001.png",
+            "LOGIN_002/003-step.png",
+            "LOGIN_002/004-settled-002.png",
+            "LOGIN_002/fullpage-002.png",
+            "LOGIN_002/005-step.png",
+            "LOGIN_002/006-settled-003.png",
+            "LOGIN_002/fullpage-003.png",
+            "LOGIN_002/007-step.png",
+            "LOGIN_002/008-settled-004.png",
+            "LOGIN_002/fullpage-004.png",
+            "LOGIN_002/009-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_003",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T09-52-10-108Z",
+          "execution": "pc-2026-12-03T09-52-10-108Z/LOGIN_003/execution.json",
+          "finishedAt": "2026-12-03T10:15:50.202Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T09:52:13.012Z"
+          },
+          "procedureSha256": "39b7b6c4b2a61a281d972c17eef168d2b8d482bfcd62008af8c80efa794dc77e",
+          "screenshots": [
+            "LOGIN_003/001-step.png",
+            "LOGIN_003/002-settled-001.png",
+            "LOGIN_003/fullpage-001.png",
+            "LOGIN_003/003-step.png",
+            "LOGIN_003/004-settled-002.png",
+            "LOGIN_003/fullpage-002.png",
+            "LOGIN_003/005-step.png",
+            "LOGIN_003/006-settled-003.png",
+            "LOGIN_003/fullpage-003.png",
+            "LOGIN_003/007-step.png",
+            "LOGIN_003/008-settled-004.png",
+            "LOGIN_003/fullpage-004.png",
+            "LOGIN_003/009-step.png",
+            "LOGIN_003/010-settled-005.png",
+            "LOGIN_003/fullpage-005.png",
+            "LOGIN_003/011-step.png",
+            "LOGIN_003/012-settled-006.png",
+            "LOGIN_003/fullpage-006.png",
+            "LOGIN_003/013-step.png",
+            "LOGIN_003/014-settled-007.png",
+            "LOGIN_003/fullpage-007.png",
+            "LOGIN_003/015-step.png",
+            "LOGIN_003/016-settled-008.png",
+            "LOGIN_003/fullpage-008.png",
+            "LOGIN_003/017-step.png",
+            "LOGIN_003/018-settled-009.png",
+            "LOGIN_003/fullpage-009.png",
+            "LOGIN_003/019-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_026_STUDENT",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T16-22-34-728Z",
+          "execution": "pc-2026-12-03T16-22-34-728Z/LOGIN_026_STUDENT/execution.json",
+          "finishedAt": "2026-12-03T16:26:00.508Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T16:22:37.321Z"
+          },
+          "procedureSha256": "8e462d9a46312a3f8685d1d9c5602224423b54cd5d24c668d4c06d830165606a",
+          "screenshots": [
+            "LOGIN_026_STUDENT/001-step.png",
+            "LOGIN_026_STUDENT/002-settled-001.png",
+            "LOGIN_026_STUDENT/fullpage-001.png",
+            "LOGIN_026_STUDENT/003-step.png",
+            "LOGIN_026_STUDENT/004-settled-002.png",
+            "LOGIN_026_STUDENT/fullpage-002.png",
+            "LOGIN_026_STUDENT/005-step.png",
+            "LOGIN_026_STUDENT/006-settled-003.png",
+            "LOGIN_026_STUDENT/fullpage-003.png",
+            "LOGIN_026_STUDENT/007-step.png",
+            "LOGIN_026_STUDENT/008-settled-004.png",
+            "LOGIN_026_STUDENT/fullpage-004.png",
+            "LOGIN_026_STUDENT/009-step.png",
+            "LOGIN_026_STUDENT/010-settled-005.png",
+            "LOGIN_026_STUDENT/fullpage-005.png",
+            "LOGIN_026_STUDENT/011-step.png",
+            "LOGIN_026_STUDENT/012-settled-006.png",
+            "LOGIN_026_STUDENT/fullpage-006.png",
+            "LOGIN_026_STUDENT/013-step.png",
+            "LOGIN_026_STUDENT/014-settled-007.png",
+            "LOGIN_026_STUDENT/fullpage-007.png",
+            "LOGIN_026_STUDENT/015-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        }
+      ],
+      "status": "SCOPED_EXECUTION_EVIDENCE_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-ALTERNATIVE-01",
+      "requirement": "- Dữliệu không hợp lệhoặc sai thông tin: Hệthống hiển thịthông báo lỗi tài khoản hoặc mật khẩu không chính xác và yêu cầu người dùng nhập lại.",
+      "device": "tablet",
+      "reviewedAssertion": "rejection() checks generic credential error, /login and no token; retryLogin() corrects the password on the same form and verifies actual browser identity.",
+      "mandatoryCaseIds": [
+        "LOGIN_002",
+        "LOGIN_003",
+        "LOGIN_026_STUDENT"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_002",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "tablet-2026-12-03T13-09-42-258Z",
+          "execution": "tablet-2026-12-03T13-09-42-258Z/LOGIN_002/execution.json",
+          "finishedAt": "2026-12-03T13:22:46.527Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:45.262Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_002/001-step.png",
+            "LOGIN_002/002-settled-001.png",
+            "LOGIN_002/fullpage-001.png",
+            "LOGIN_002/003-step.png",
+            "LOGIN_002/004-settled-002.png",
+            "LOGIN_002/fullpage-002.png",
+            "LOGIN_002/005-step.png",
+            "LOGIN_002/006-settled-003.png",
+            "LOGIN_002/fullpage-003.png",
+            "LOGIN_002/007-step.png",
+            "LOGIN_002/008-settled-004.png",
+            "LOGIN_002/fullpage-004.png",
+            "LOGIN_002/009-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_003",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "tablet-2026-12-03T13-09-42-258Z",
+          "execution": "tablet-2026-12-03T13-09-42-258Z/LOGIN_003/execution.json",
+          "finishedAt": "2026-12-03T13:36:20.889Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:45.262Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_003/001-step.png",
+            "LOGIN_003/002-settled-001.png",
+            "LOGIN_003/fullpage-001.png",
+            "LOGIN_003/003-step.png",
+            "LOGIN_003/004-settled-002.png",
+            "LOGIN_003/fullpage-002.png",
+            "LOGIN_003/005-step.png",
+            "LOGIN_003/006-settled-003.png",
+            "LOGIN_003/fullpage-003.png",
+            "LOGIN_003/007-step.png",
+            "LOGIN_003/008-settled-004.png",
+            "LOGIN_003/fullpage-004.png",
+            "LOGIN_003/009-step.png",
+            "LOGIN_003/010-settled-005.png",
+            "LOGIN_003/fullpage-005.png",
+            "LOGIN_003/011-step.png",
+            "LOGIN_003/012-settled-006.png",
+            "LOGIN_003/fullpage-006.png",
+            "LOGIN_003/013-step.png",
+            "LOGIN_003/014-settled-007.png",
+            "LOGIN_003/fullpage-007.png",
+            "LOGIN_003/015-step.png",
+            "LOGIN_003/016-settled-008.png",
+            "LOGIN_003/fullpage-008.png",
+            "LOGIN_003/017-step.png",
+            "LOGIN_003/018-settled-009.png",
+            "LOGIN_003/fullpage-009.png",
+            "LOGIN_003/019-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_026_STUDENT",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        }
+      ],
+      "status": "NOT_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-ALTERNATIVE-01",
+      "requirement": "- Dữliệu không hợp lệhoặc sai thông tin: Hệthống hiển thịthông báo lỗi tài khoản hoặc mật khẩu không chính xác và yêu cầu người dùng nhập lại.",
+      "device": "mobile",
+      "reviewedAssertion": "rejection() checks generic credential error, /login and no token; retryLogin() corrects the password on the same form and verifies actual browser identity.",
+      "mandatoryCaseIds": [
+        "LOGIN_002",
+        "LOGIN_003",
+        "LOGIN_026_STUDENT"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_002",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "mobile-2026-12-03T13-09-52-445Z",
+          "execution": "mobile-2026-12-03T13-09-52-445Z/LOGIN_002/execution.json",
+          "finishedAt": "2026-12-03T13:23:01.195Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:55.109Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_002/001-step.png",
+            "LOGIN_002/002-settled-001.png",
+            "LOGIN_002/fullpage-001.png",
+            "LOGIN_002/003-step.png",
+            "LOGIN_002/004-settled-002.png",
+            "LOGIN_002/fullpage-002.png",
+            "LOGIN_002/005-step.png",
+            "LOGIN_002/006-settled-003.png",
+            "LOGIN_002/fullpage-003.png",
+            "LOGIN_002/007-step.png",
+            "LOGIN_002/008-settled-004.png",
+            "LOGIN_002/fullpage-004.png",
+            "LOGIN_002/009-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_003",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "mobile-2026-12-03T13-09-52-445Z",
+          "execution": "mobile-2026-12-03T13-09-52-445Z/LOGIN_003/execution.json",
+          "finishedAt": "2026-12-03T13:36:51.073Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:55.109Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_003/001-step.png",
+            "LOGIN_003/002-settled-001.png",
+            "LOGIN_003/fullpage-001.png",
+            "LOGIN_003/003-step.png",
+            "LOGIN_003/004-settled-002.png",
+            "LOGIN_003/fullpage-002.png",
+            "LOGIN_003/005-step.png",
+            "LOGIN_003/006-settled-003.png",
+            "LOGIN_003/fullpage-003.png",
+            "LOGIN_003/007-step.png",
+            "LOGIN_003/008-settled-004.png",
+            "LOGIN_003/fullpage-004.png",
+            "LOGIN_003/009-step.png",
+            "LOGIN_003/010-settled-005.png",
+            "LOGIN_003/fullpage-005.png",
+            "LOGIN_003/011-step.png",
+            "LOGIN_003/012-settled-006.png",
+            "LOGIN_003/fullpage-006.png",
+            "LOGIN_003/013-step.png",
+            "LOGIN_003/014-settled-007.png",
+            "LOGIN_003/fullpage-007.png",
+            "LOGIN_003/015-step.png",
+            "LOGIN_003/016-settled-008.png",
+            "LOGIN_003/fullpage-008.png",
+            "LOGIN_003/017-step.png",
+            "LOGIN_003/018-settled-009.png",
+            "LOGIN_003/fullpage-009.png",
+            "LOGIN_003/019-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_026_STUDENT",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        }
+      ],
+      "status": "NOT_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-ALTERNATIVE-02",
+      "requirement": "- Tài khoản bịkhóa: Hệthống thông báo tài khoản đang bịtạm khóa và từ chối cấp quyền truy cập.",
+      "device": "pc",
+      "reviewedAssertion": "rejection() requires a locked-account error, login URL and no authentication token for all three roles.",
+      "mandatoryCaseIds": [
+        "LOGIN_004",
+        "LOGIN_028_LOCKED_TEACHER",
+        "LOGIN_028_LOCKED_ADMIN"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_004",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T09-52-10-108Z",
+          "execution": "pc-2026-12-03T09-52-10-108Z/LOGIN_004/execution.json",
+          "finishedAt": "2026-12-03T10:26:28.305Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T09:52:13.012Z"
+          },
+          "procedureSha256": "39b7b6c4b2a61a281d972c17eef168d2b8d482bfcd62008af8c80efa794dc77e",
+          "screenshots": [
+            "LOGIN_004/001-step.png",
+            "LOGIN_004/002-settled-001.png",
+            "LOGIN_004/fullpage-001.png",
+            "LOGIN_004/003-step.png",
+            "LOGIN_004/004-settled-002.png",
+            "LOGIN_004/fullpage-002.png",
+            "LOGIN_004/005-step.png",
+            "LOGIN_004/006-settled-003.png",
+            "LOGIN_004/fullpage-003.png",
+            "LOGIN_004/007-step.png",
+            "LOGIN_004/008-settled-004.png",
+            "LOGIN_004/fullpage-004.png",
+            "LOGIN_004/009-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_028_LOCKED_TEACHER",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T16-22-34-728Z",
+          "execution": "pc-2026-12-03T16-22-34-728Z/LOGIN_028_LOCKED_TEACHER/execution.json",
+          "finishedAt": "2026-12-03T16:26:07.876Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T16:22:37.321Z"
+          },
+          "procedureSha256": "8e462d9a46312a3f8685d1d9c5602224423b54cd5d24c668d4c06d830165606a",
+          "screenshots": [
+            "LOGIN_028_LOCKED_TEACHER/001-step.png",
+            "LOGIN_028_LOCKED_TEACHER/002-settled-001.png",
+            "LOGIN_028_LOCKED_TEACHER/fullpage-001.png",
+            "LOGIN_028_LOCKED_TEACHER/003-step.png",
+            "LOGIN_028_LOCKED_TEACHER/004-settled-002.png",
+            "LOGIN_028_LOCKED_TEACHER/fullpage-002.png",
+            "LOGIN_028_LOCKED_TEACHER/005-step.png",
+            "LOGIN_028_LOCKED_TEACHER/006-settled-003.png",
+            "LOGIN_028_LOCKED_TEACHER/fullpage-003.png",
+            "LOGIN_028_LOCKED_TEACHER/007-step.png",
+            "LOGIN_028_LOCKED_TEACHER/008-settled-004.png",
+            "LOGIN_028_LOCKED_TEACHER/fullpage-004.png",
+            "LOGIN_028_LOCKED_TEACHER/009-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_028_LOCKED_ADMIN",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T16-22-34-728Z",
+          "execution": "pc-2026-12-03T16-22-34-728Z/LOGIN_028_LOCKED_ADMIN/execution.json",
+          "finishedAt": "2026-12-03T16:26:15.019Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T16:22:37.321Z"
+          },
+          "procedureSha256": "8e462d9a46312a3f8685d1d9c5602224423b54cd5d24c668d4c06d830165606a",
+          "screenshots": [
+            "LOGIN_028_LOCKED_ADMIN/001-step.png",
+            "LOGIN_028_LOCKED_ADMIN/002-settled-001.png",
+            "LOGIN_028_LOCKED_ADMIN/fullpage-001.png",
+            "LOGIN_028_LOCKED_ADMIN/003-step.png",
+            "LOGIN_028_LOCKED_ADMIN/004-settled-002.png",
+            "LOGIN_028_LOCKED_ADMIN/fullpage-002.png",
+            "LOGIN_028_LOCKED_ADMIN/005-step.png",
+            "LOGIN_028_LOCKED_ADMIN/006-settled-003.png",
+            "LOGIN_028_LOCKED_ADMIN/fullpage-003.png",
+            "LOGIN_028_LOCKED_ADMIN/007-step.png",
+            "LOGIN_028_LOCKED_ADMIN/008-settled-004.png",
+            "LOGIN_028_LOCKED_ADMIN/fullpage-004.png",
+            "LOGIN_028_LOCKED_ADMIN/009-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        }
+      ],
+      "status": "SCOPED_EXECUTION_EVIDENCE_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-ALTERNATIVE-02",
+      "requirement": "- Tài khoản bịkhóa: Hệthống thông báo tài khoản đang bịtạm khóa và từ chối cấp quyền truy cập.",
+      "device": "tablet",
+      "reviewedAssertion": "rejection() requires a locked-account error, login URL and no authentication token for all three roles.",
+      "mandatoryCaseIds": [
+        "LOGIN_004",
+        "LOGIN_028_LOCKED_TEACHER",
+        "LOGIN_028_LOCKED_ADMIN"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_004",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "tablet-2026-12-03T13-09-42-258Z",
+          "execution": "tablet-2026-12-03T13-09-42-258Z/LOGIN_004/execution.json",
+          "finishedAt": "2026-12-03T13:48:20.923Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:45.262Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_004/001-step.png",
+            "LOGIN_004/002-settled-001.png",
+            "LOGIN_004/fullpage-001.png",
+            "LOGIN_004/003-step.png",
+            "LOGIN_004/004-settled-002.png",
+            "LOGIN_004/fullpage-002.png",
+            "LOGIN_004/005-step.png",
+            "LOGIN_004/006-settled-003.png",
+            "LOGIN_004/fullpage-003.png",
+            "LOGIN_004/007-step.png",
+            "LOGIN_004/008-settled-004.png",
+            "LOGIN_004/fullpage-004.png",
+            "LOGIN_004/009-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_028_LOCKED_TEACHER",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        },
+        {
+          "caseId": "LOGIN_028_LOCKED_ADMIN",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        }
+      ],
+      "status": "NOT_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-ALTERNATIVE-02",
+      "requirement": "- Tài khoản bịkhóa: Hệthống thông báo tài khoản đang bịtạm khóa và từ chối cấp quyền truy cập.",
+      "device": "mobile",
+      "reviewedAssertion": "rejection() requires a locked-account error, login URL and no authentication token for all three roles.",
+      "mandatoryCaseIds": [
+        "LOGIN_004",
+        "LOGIN_028_LOCKED_TEACHER",
+        "LOGIN_028_LOCKED_ADMIN"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_004",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "mobile-2026-12-03T13-09-52-445Z",
+          "execution": "mobile-2026-12-03T13-09-52-445Z/LOGIN_004/execution.json",
+          "finishedAt": "2026-12-03T13:50:17.643Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:55.109Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_004/001-step.png",
+            "LOGIN_004/002-settled-001.png",
+            "LOGIN_004/fullpage-001.png",
+            "LOGIN_004/003-step.png",
+            "LOGIN_004/004-settled-002.png",
+            "LOGIN_004/fullpage-002.png",
+            "LOGIN_004/005-step.png",
+            "LOGIN_004/006-settled-003.png",
+            "LOGIN_004/fullpage-003.png",
+            "LOGIN_004/007-step.png",
+            "LOGIN_004/008-settled-004.png",
+            "LOGIN_004/fullpage-004.png",
+            "LOGIN_004/009-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_028_LOCKED_TEACHER",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        },
+        {
+          "caseId": "LOGIN_028_LOCKED_ADMIN",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        }
+      ],
+      "status": "NOT_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-POSTCONDITION-01",
+      "requirement": "Phiên đăng nhập được thiết lập thành công, người dùng ởtrạng thái đã xác thực.",
+      "device": "pc",
+      "reviewedAssertion": "authenticated-identity.json records HTTP200 and exact ACTIVE role/identity using the browser session.",
+      "mandatoryCaseIds": [
+        "LOGIN_001",
+        "LOGIN_023",
+        "LOGIN_024"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_001",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T13-06-56-223Z",
+          "execution": "pc-2026-12-03T13-06-56-223Z/LOGIN_001/execution.json",
+          "finishedAt": "2026-12-03T13:07:15.421Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:06:56.742Z"
+          },
+          "procedureSha256": "10b587bab05885a970f5921cf44fa1624a040cf6deeee735f6d6244d529555fe",
+          "screenshots": [
+            "LOGIN_001/001-step.png",
+            "LOGIN_001/002-settled-001.png",
+            "LOGIN_001/fullpage-001.png",
+            "LOGIN_001/003-step.png",
+            "LOGIN_001/004-settled-002.png",
+            "LOGIN_001/fullpage-002.png",
+            "LOGIN_001/005-step.png",
+            "LOGIN_001/006-settled-003.png",
+            "LOGIN_001/fullpage-003.png",
+            "LOGIN_001/007-step.png",
+            "LOGIN_001/008-settled-004.png",
+            "LOGIN_001/fullpage-004.png",
+            "LOGIN_001/009-step.png",
+            "LOGIN_001/010-settled-005.png",
+            "LOGIN_001/fullpage-005.png",
+            "LOGIN_001/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_023",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T16-22-34-728Z",
+          "execution": "pc-2026-12-03T16-22-34-728Z/LOGIN_023/execution.json",
+          "finishedAt": "2026-12-03T16:25:05.621Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T16:22:37.321Z"
+          },
+          "procedureSha256": "8e462d9a46312a3f8685d1d9c5602224423b54cd5d24c668d4c06d830165606a",
+          "screenshots": [
+            "LOGIN_023/001-step.png",
+            "LOGIN_023/002-settled-001.png",
+            "LOGIN_023/fullpage-001.png",
+            "LOGIN_023/003-step.png",
+            "LOGIN_023/004-settled-002.png",
+            "LOGIN_023/fullpage-002.png",
+            "LOGIN_023/005-step.png",
+            "LOGIN_023/006-settled-003.png",
+            "LOGIN_023/fullpage-003.png",
+            "LOGIN_023/007-step.png",
+            "LOGIN_023/008-settled-004.png",
+            "LOGIN_023/fullpage-004.png",
+            "LOGIN_023/009-step.png",
+            "LOGIN_023/010-settled-005.png",
+            "LOGIN_023/fullpage-005.png",
+            "LOGIN_023/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_024",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "pc-2026-12-03T16-22-34-728Z",
+          "execution": "pc-2026-12-03T16-22-34-728Z/LOGIN_024/execution.json",
+          "finishedAt": "2026-12-03T16:25:24.387Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T16:22:37.321Z"
+          },
+          "procedureSha256": "8e462d9a46312a3f8685d1d9c5602224423b54cd5d24c668d4c06d830165606a",
+          "screenshots": [
+            "LOGIN_024/001-step.png",
+            "LOGIN_024/002-settled-001.png",
+            "LOGIN_024/fullpage-001.png",
+            "LOGIN_024/003-step.png",
+            "LOGIN_024/004-settled-002.png",
+            "LOGIN_024/fullpage-002.png",
+            "LOGIN_024/005-step.png",
+            "LOGIN_024/006-settled-003.png",
+            "LOGIN_024/fullpage-003.png",
+            "LOGIN_024/007-step.png",
+            "LOGIN_024/008-settled-004.png",
+            "LOGIN_024/fullpage-004.png",
+            "LOGIN_024/009-step.png",
+            "LOGIN_024/010-settled-005.png",
+            "LOGIN_024/fullpage-005.png",
+            "LOGIN_024/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        }
+      ],
+      "status": "SCOPED_EXECUTION_EVIDENCE_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-POSTCONDITION-01",
+      "requirement": "Phiên đăng nhập được thiết lập thành công, người dùng ởtrạng thái đã xác thực.",
+      "device": "tablet",
+      "reviewedAssertion": "authenticated-identity.json records HTTP200 and exact ACTIVE role/identity using the browser session.",
+      "mandatoryCaseIds": [
+        "LOGIN_001",
+        "LOGIN_023",
+        "LOGIN_024"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_001",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "tablet-2026-12-03T13-09-42-258Z",
+          "execution": "tablet-2026-12-03T13-09-42-258Z/LOGIN_001/execution.json",
+          "finishedAt": "2026-12-03T13:10:03.341Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:45.262Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_001/001-step.png",
+            "LOGIN_001/002-settled-001.png",
+            "LOGIN_001/fullpage-001.png",
+            "LOGIN_001/003-step.png",
+            "LOGIN_001/004-settled-002.png",
+            "LOGIN_001/fullpage-002.png",
+            "LOGIN_001/005-step.png",
+            "LOGIN_001/006-settled-003.png",
+            "LOGIN_001/fullpage-003.png",
+            "LOGIN_001/007-step.png",
+            "LOGIN_001/008-settled-004.png",
+            "LOGIN_001/fullpage-004.png",
+            "LOGIN_001/009-step.png",
+            "LOGIN_001/010-settled-005.png",
+            "LOGIN_001/fullpage-005.png",
+            "LOGIN_001/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_023",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        },
+        {
+          "caseId": "LOGIN_024",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        }
+      ],
+      "status": "NOT_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    },
+    {
+      "branchId": "UC001-POSTCONDITION-01",
+      "requirement": "Phiên đăng nhập được thiết lập thành công, người dùng ởtrạng thái đã xác thực.",
+      "device": "mobile",
+      "reviewedAssertion": "authenticated-identity.json records HTTP200 and exact ACTIVE role/identity using the browser session.",
+      "mandatoryCaseIds": [
+        "LOGIN_001",
+        "LOGIN_023",
+        "LOGIN_024"
+      ],
+      "evidence": [
+        {
+          "caseId": "LOGIN_001",
+          "status": "PASSED",
+          "evidenceVerified": true,
+          "run": "mobile-2026-12-03T13-09-52-445Z",
+          "execution": "mobile-2026-12-03T13-09-52-445Z/LOGIN_001/execution.json",
+          "finishedAt": "2026-12-03T13:10:13.613Z",
+          "deployment": {
+            "commit": "NOT_VERIFIED",
+            "status": 200,
+            "asset": "/assets/index-0EoMi4FA.js",
+            "etag": "W/\"35c38ddc319c4d5c280949c5f3602579\"",
+            "at": "2026-12-03T13:09:55.109Z"
+          },
+          "procedureSha256": "d4af8732ba09e3978fa4ed56abf7620c3e29dd611e19cce22b99e0de180ea399",
+          "screenshots": [
+            "LOGIN_001/001-step.png",
+            "LOGIN_001/002-settled-001.png",
+            "LOGIN_001/fullpage-001.png",
+            "LOGIN_001/003-step.png",
+            "LOGIN_001/004-settled-002.png",
+            "LOGIN_001/fullpage-002.png",
+            "LOGIN_001/005-step.png",
+            "LOGIN_001/006-settled-003.png",
+            "LOGIN_001/fullpage-003.png",
+            "LOGIN_001/007-step.png",
+            "LOGIN_001/008-settled-004.png",
+            "LOGIN_001/fullpage-004.png",
+            "LOGIN_001/009-step.png",
+            "LOGIN_001/010-settled-005.png",
+            "LOGIN_001/fullpage-005.png",
+            "LOGIN_001/011-final.png"
+          ],
+          "reviewedSourceMatchesExecutionHashes": true,
+          "geometryVerified": true,
+          "identityReadbackVerifiedWhereApplicable": true
+        },
+        {
+          "caseId": "LOGIN_023",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        },
+        {
+          "caseId": "LOGIN_024",
+          "status": "NOT_EXECUTED",
+          "evidenceVerified": false
+        }
+      ],
+      "status": "NOT_VERIFIED",
+      "currentReleaseAcceptance": "NOT_VERIFIED",
+      "all35UseCases": "NOT_VERIFIED"
+    }
+  ],
+  "limits": [
+    "Historical execution evidence is bound to its own deployment asset, timestamp and procedure hash. Deployed commit is not verified.",
+    "This verifies explicit UC001 flow assertions and screenshot geometry, not manual visual review of every screenshot.",
+    "Post-login authorization for every resource is an additional security scope, not silently treated as a UC001 SRS flow.",
+    "Any missing role/mandatory case keeps the whole branch-device group NOT_VERIFIED."
+  ]
+}

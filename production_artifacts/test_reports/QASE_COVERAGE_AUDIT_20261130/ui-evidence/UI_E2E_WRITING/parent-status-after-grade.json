@@ -1,0 +1,27 @@
+{
+  "id": 1673,
+  "assignmentId": 2268,
+  "studentId": 7116,
+  "attemptNumber": 1,
+  "status": "SUBMITTED",
+  "submittedAt": "2026-11-30T13:50:54.01054Z",
+  "createdAt": "2026-11-30T13:50:48.498596Z",
+  "modules": [
+    {
+      "id": 1753,
+      "moduleId": 2346,
+      "skill": "WRITING",
+      "taskType": "ESSAY",
+      "status": "SUBMITTED",
+      "grading": {
+        "id": 1753,
+        "method": "TEACHER_MANUAL",
+        "status": "COMPLETED",
+        "finalScore": 7.25,
+        "maxScoreSnapshot": 10,
+        "aiFeedback": null,
+        "finalFeedback": "UI audit WRITING reviewed."
+      }
+    }
+  ]
+}

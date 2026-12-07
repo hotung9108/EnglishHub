@@ -1,0 +1,188 @@
+{
+  "id": "UI_E2E_SPEAKING",
+  "title": "UI journey SPEAKING: teacher draft/publish → student submit → teacher grade → student result/retake",
+  "requirement": "UC024",
+  "requirementDecisionIds": [
+    "DEC-ASSIGN-DRAFT-HIDDEN",
+    "DEC-ATTEMPT-CONFIG",
+    "DEC-ANSWER-CAMELCASE",
+    "DEC-GRADING-FEEDBACK"
+  ],
+  "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+  "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+  "steps": "Create draft via teacher UI → student list and direct URL denied → publish via UI → correct student sees exact assignment → outsider denied → student completes skill and submits → teacher verifies content and grades where manual → student exact result after reload → next attempt independent → cap prevents additional attempt.",
+  "expected": "Each lifecycle transition and exact cross-role data are verified. Answer exposure while retries remain is recorded separately against approved disclosure policy.",
+  "startedAt": "2026-11-30T13:51:50.263Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-30T13:51:50.263Z",
+      "status": "PASSED",
+      "durationMs": 395
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-30T13:51:50.660Z",
+      "status": "PASSED",
+      "durationMs": 0
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated teacher fixture",
+      "at": "2026-11-30T13:51:50.661Z",
+      "status": "PASSED",
+      "durationMs": 1918
+    },
+    {
+      "phase": "Execution",
+      "description": "Teacher creates SPEAKING DRAFT entirely through UI",
+      "at": "2026-11-30T13:51:52.667Z",
+      "status": "PASSED",
+      "durationMs": 9510
+    },
+    {
+      "phase": "Execution",
+      "description": "Mở form, nhập dữ liệu SPEAKING",
+      "at": "2026-11-30T13:51:52.668Z",
+      "status": "PASSED",
+      "durationMs": 2706
+    },
+    {
+      "phase": "Execution",
+      "description": "Lưu nháp, kiểm tra danh sách và API",
+      "at": "2026-11-30T13:51:55.440Z",
+      "status": "PASSED",
+      "durationMs": 5506
+    },
+    {
+      "phase": "Execution",
+      "description": "Student cannot list or read draft; check actual denial UI",
+      "at": "2026-11-30T13:52:02.219Z",
+      "status": "PASSED",
+      "durationMs": 4721
+    },
+    {
+      "phase": "Execution",
+      "description": "Teacher publishes draft through UI, student sees it and outsider cannot access",
+      "at": "2026-11-30T13:52:06.996Z",
+      "status": "PASSED",
+      "durationMs": 12705
+    },
+    {
+      "phase": "Execution",
+      "description": "Student completes actual SPEAKING controls and submits via UI",
+      "at": "2026-11-30T13:52:19.747Z",
+      "status": "PASSED",
+      "durationMs": 10026
+    },
+    {
+      "phase": "Execution",
+      "description": "Teacher verifies exact submission, publishes manual grade; student reads exact result",
+      "at": "2026-11-30T13:52:29.815Z",
+      "status": "PASSED",
+      "durationMs": 20987
+    },
+    {
+      "phase": "Execution",
+      "description": "Inspect answer exposure and new-attempt isolation while retries remain",
+      "at": "2026-11-30T13:52:50.844Z",
+      "status": "PASSED",
+      "durationMs": 15160
+    },
+    {
+      "phase": "Execution",
+      "description": "Cap reached: UI and server reject third attempt without creating data",
+      "at": "2026-11-30T13:53:06.042Z",
+      "status": "PASSED",
+      "durationMs": 4162
+    },
+    {
+      "phase": "Execution",
+      "description": "Closed assignment prevents another in-class student starting via UI and server",
+      "at": "2026-11-30T13:53:10.248Z",
+      "status": "PASSED",
+      "durationMs": 8963
+    },
+    {
+      "phase": "Execution",
+      "description": "Final consistency: published grading and submission status agree",
+      "at": "2026-11-30T13:53:19.253Z",
+      "status": "FAILED",
+      "error": "AssertionError: Parent status must agree with completed published grading\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+      "stack": "AssertionError [ERR_ASSERTION]: Parent status must agree with completed published grading\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n\n    at file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/ui-audit.js:187:11\n    at Object.step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:76:31)\n    at file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/ui-audit.js:186:13\n    at async Object.run (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/ui/ui.js:117:7)\n    at async executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:103:5)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/tools/run-ui-audit.mjs:33:16",
+      "durationMs": 0
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-30T13:53:19.356Z",
+      "status": "PASSED",
+      "durationMs": 69
+    }
+  ],
+  "screenshots": [
+    "UI_E2E_SPEAKING/001-step.png",
+    "UI_E2E_SPEAKING/002-step.png",
+    "UI_E2E_SPEAKING/003-step.png",
+    "UI_E2E_SPEAKING/004-step.png",
+    "UI_E2E_SPEAKING/005-step.png",
+    "UI_E2E_SPEAKING/006-step.png",
+    "UI_E2E_SPEAKING/007-step.png",
+    "UI_E2E_SPEAKING/008-step.png",
+    "UI_E2E_SPEAKING/009-step.png",
+    "UI_E2E_SPEAKING/010-step.png",
+    "UI_E2E_SPEAKING/011-step.png",
+    "UI_E2E_SPEAKING/012-failure.png",
+    "UI_E2E_SPEAKING/013-final.png"
+  ],
+  "evidence": [
+    "UI_E2E_SPEAKING/assignment-readback.json",
+    "UI_E2E_SPEAKING/module-readback.json",
+    "UI_E2E_SPEAKING/teacher-draft-created.json",
+    "UI_E2E_SPEAKING/draft-direct-denied.json",
+    "UI_E2E_SPEAKING/draft-readback.json",
+    "UI_E2E_SPEAKING/published.json",
+    "UI_E2E_SPEAKING/outsider-denied.json",
+    "UI_E2E_SPEAKING/student-published-overview.json",
+    "UI_E2E_SPEAKING/before-student-answer.json",
+    "UI_E2E_SPEAKING/answers-before-marking.json",
+    "UI_E2E_SPEAKING/student-audio-file-attached.json",
+    "UI_E2E_SPEAKING/submitted-readback.json",
+    "UI_E2E_SPEAKING/student-submitted.json",
+    "UI_E2E_SPEAKING/teacher-submission.json",
+    "UI_E2E_SPEAKING/teacher-submitted-content.json",
+    "UI_E2E_SPEAKING/actual-audio-playback.json",
+    "UI_E2E_SPEAKING/final-grade.json",
+    "UI_E2E_SPEAKING/student-result-after-reload.json",
+    "UI_E2E_SPEAKING/parent-status-after-grade.json",
+    "UI_E2E_SPEAKING/answer-disclosure-before-retake.json",
+    "UI_E2E_SPEAKING/retake-initial-state.json",
+    "UI_E2E_SPEAKING/two-independent-attempts.json",
+    "UI_E2E_SPEAKING/attempt-cap-ui.json",
+    "UI_E2E_SPEAKING/attempt-cap-server.json",
+    "UI_E2E_SPEAKING/teacher-closed-assignment.json",
+    "UI_E2E_SPEAKING/closed-student-ui.json",
+    "UI_E2E_SPEAKING/closed-server-denial.json",
+    "UI_E2E_SPEAKING/browser-network-and-loading.json",
+    "UI_E2E_SPEAKING/api-responses.json"
+  ],
+  "actualData": {
+    "role": "teacher",
+    "isolation": "unique fixture per run/case"
+  },
+  "journey": {
+    "assignmentId": 2269,
+    "moduleId": 2347,
+    "skill": "SPEAKING",
+    "maxSubmissions": 2,
+    "firstSubmissionId": 1675,
+    "parentStatus": "SUBMITTED"
+  },
+  "status": "FAILED",
+  "reason": "AssertionError: Parent status must agree with completed published grading\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+  "failureType": "ASSERTION_MISMATCH",
+  "durationMs": 89164,
+  "finishedAt": "2026-11-30T13:53:19.426Z"
+}

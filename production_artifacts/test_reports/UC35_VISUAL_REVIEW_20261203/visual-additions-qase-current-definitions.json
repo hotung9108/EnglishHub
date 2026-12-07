@@ -1,0 +1,590 @@
+{
+  "at": "2026-12-03T13:43:26.019Z",
+  "note": "Device profiles are recorded in each run, not automatic case parameters. Prior technical run variants remain untested and excluded from coverage.",
+  "updates": [
+    {
+      "id": 8049,
+      "response": {
+        "id": 8049
+      }
+    },
+    {
+      "id": 8050,
+      "response": {
+        "id": 8050
+      }
+    },
+    {
+      "id": 8051,
+      "response": {
+        "id": 8051
+      }
+    },
+    {
+      "id": 8052,
+      "response": {
+        "id": 8052
+      }
+    },
+    {
+      "id": 8053,
+      "response": {
+        "id": 8053
+      }
+    },
+    {
+      "id": 8054,
+      "response": {
+        "id": 8054
+      }
+    },
+    {
+      "id": 8055,
+      "response": {
+        "id": 8055
+      }
+    },
+    {
+      "id": 8056,
+      "response": {
+        "id": 8056
+      }
+    }
+  ],
+  "entity": "case",
+  "total": 8,
+  "count": 8,
+  "offset": 0,
+  "order": "newest",
+  "next_offset": null,
+  "items": [
+    {
+      "id": 8056,
+      "title": "[VIS_UC019_WARNING_1_EMPTY] UC019 — cảnh báo chính xác 1/4 câu Nghe còn trống; tiếp tục làm bài",
+      "description": "UC019; kỹ thuật: Phân lớp tương đương + Giá trị biên.\nNguồn: SRS-UC019; test/requirements/sources/final-srs-2026-11-21/text.txt.\nKhoảng trống: UC019-ALTERNATIVE.\nCode: test/selenium/cases/05-attempts-submissions/uc019/visual-review.cases.js.\nĐã thiết kế và có code. Chạy/đạt phải căn cứ run riêng theo từng cấu hình, không suy từ nhãn Automated.\nMobile/tablet là viewport cố định + touch Chrome, không phải thiết bị thật hoặc Safari. Không dùng kết quả lịch sử khác hash procedure làm PASS bản mới.",
+      "preconditions": "Student thuộc lớp; Listening PUBLISHED có audio hợp lệ và4câu; chưa có lượt nộp.",
+      "postconditions": "Giữ log, ảnh, viewport thực, thời gian, bản dựng và hash code. Dọn đúng fixture thuộc lượt, công bố dữ liệu phải archive. Giữ lịch sử FAIL/BLOCKED.",
+      "steps": [
+        {
+          "hash": "02a983e39df20a68fa6059bc736889d7078bf023",
+          "position": 1,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Chuẩn bị bài Nghe PUBLISHED có audio hợp lệ và 4 câu trả lời ngắn; đăng nhập Student thuộc lớp, mở bài qua UI.",
+          "expected_result": "Đúng bài/lớp; mở được phần Nghe và ô trả lời. Dữ liệu bài/audio chỉ là fixture, không thay thao tác đang kiểm.",
+          "data": "Tổng4câu, trả lời3, còn trống1; đáp án apple.",
+          "steps": []
+        },
+        {
+          "hash": "490587cc1b4a1146589334e05c9248ede7749060",
+          "position": 2,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Nhập đáp án apple cho 3 câu; dùng nút Câu sau để chuyển câu khi cần.",
+          "expected_result": "Từng ô nhận đúng dữ liệu; các câu còn lại để trống. Chụp các bước nhập và điều hướng.",
+          "data": null,
+          "steps": []
+        },
+        {
+          "hash": "ff056b2b3c46990f5b5ed6dc3792d635e44e612b",
+          "position": 3,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Bấm Hoàn thành & Nộp phần Nghe.",
+          "expected_result": "Hiện hộp thoại cảnh báo chính xác 1 câu chưa trả lời. Có một lượt IN_PROGRESS, chưa có submittedAt.",
+          "data": null,
+          "steps": []
+        },
+        {
+          "hash": "d1d072902d989d653b1e69a039baf3de46bdf0e7",
+          "position": 4,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Bấm Tiếp tục làm bài; quay lại lần lượt các câu đã nhập.",
+          "expected_result": "Hộp thoại đóng; tất cả câu đã nhập vẫn có giá trị apple, không chỉ kiểm ô đang chọn. Lưu bằng chứng từng giá trị.",
+          "data": null,
+          "steps": []
+        },
+        {
+          "hash": "0b612d8f13791e15d9127bf7f1985cf31252787c",
+          "position": 5,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Đọc lại danh sách lượt của đúng bài và học viên.",
+          "expected_result": "Vẫn đúng một lượt IN_PROGRESS, chưa nộp chính thức; không tạo lượt mới hoặc tự chấm chỉ vì mở rồi hủy cảnh báo.",
+          "data": null,
+          "steps": []
+        }
+      ],
+      "automation": 2,
+      "parameters": []
+    },
+    {
+      "id": 8055,
+      "title": "[VIS_UC019_WARNING_3_EMPTY] UC019 — cảnh báo chính xác 3/4 câu Nghe còn trống; tiếp tục làm bài",
+      "description": "UC019; kỹ thuật: Phân lớp tương đương + Giá trị biên.\nNguồn: SRS-UC019; test/requirements/sources/final-srs-2026-11-21/text.txt.\nKhoảng trống: UC019-ALTERNATIVE.\nCode: test/selenium/cases/05-attempts-submissions/uc019/visual-review.cases.js.\nĐã thiết kế và có code. Chạy/đạt phải căn cứ run riêng theo từng cấu hình, không suy từ nhãn Automated.\nMobile/tablet là viewport cố định + touch Chrome, không phải thiết bị thật hoặc Safari. Không dùng kết quả lịch sử khác hash procedure làm PASS bản mới.",
+      "preconditions": "Student thuộc lớp; Listening PUBLISHED có audio hợp lệ và4câu; chưa có lượt nộp.",
+      "postconditions": "Giữ log, ảnh, viewport thực, thời gian, bản dựng và hash code. Dọn đúng fixture thuộc lượt, công bố dữ liệu phải archive. Giữ lịch sử FAIL/BLOCKED.",
+      "steps": [
+        {
+          "hash": "615d56ef559657d2b1d0b3416d14afb68fb83d67",
+          "position": 1,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Chuẩn bị bài Nghe PUBLISHED có audio hợp lệ và 4 câu trả lời ngắn; đăng nhập Student thuộc lớp, mở bài qua UI.",
+          "expected_result": "Đúng bài/lớp; mở được phần Nghe và ô trả lời. Dữ liệu bài/audio chỉ là fixture, không thay thao tác đang kiểm.",
+          "data": "Tổng4câu, trả lời1, còn trống3; đáp án apple.",
+          "steps": []
+        },
+        {
+          "hash": "7300c35747d8ea427c5163c3287add97e5c767e1",
+          "position": 2,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Nhập đáp án apple cho 1 câu; dùng nút Câu sau để chuyển câu khi cần.",
+          "expected_result": "Từng ô nhận đúng dữ liệu; các câu còn lại để trống. Chụp các bước nhập và điều hướng.",
+          "data": null,
+          "steps": []
+        },
+        {
+          "hash": "2a3e0d01752983a35bad776e25a587fce293af6a",
+          "position": 3,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Bấm Hoàn thành & Nộp phần Nghe.",
+          "expected_result": "Hiện hộp thoại cảnh báo chính xác 3 câu chưa trả lời. Có một lượt IN_PROGRESS, chưa có submittedAt.",
+          "data": null,
+          "steps": []
+        },
+        {
+          "hash": "71373355b378dd914b8f461c7a66b53e0f47fbe4",
+          "position": 4,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Bấm Tiếp tục làm bài; quay lại lần lượt các câu đã nhập.",
+          "expected_result": "Hộp thoại đóng; tất cả câu đã nhập vẫn có giá trị apple, không chỉ kiểm ô đang chọn. Lưu bằng chứng từng giá trị.",
+          "data": null,
+          "steps": []
+        },
+        {
+          "hash": "9f0dafb025635fffe9f79f004a74bf959a3a3af1",
+          "position": 5,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Đọc lại danh sách lượt của đúng bài và học viên.",
+          "expected_result": "Vẫn đúng một lượt IN_PROGRESS, chưa nộp chính thức; không tạo lượt mới hoặc tự chấm chỉ vì mở rồi hủy cảnh báo.",
+          "data": null,
+          "steps": []
+        }
+      ],
+      "automation": 2,
+      "parameters": []
+    },
+    {
+      "id": 8054,
+      "title": "[VIS_UC008_STUDENT_CLOSE_DENIED] UC008 — Học viên không được đóng lớp của Quản lý",
+      "description": "UC008; kỹ thuật: Bảng quyết định.\nNguồn: SRS-UC008, SRS-UC005; test/requirements/sources/final-srs-2026-11-21/text.txt.\nKhoảng trống: UC008-PERMISSION.\nCode: test/selenium/cases/03-classes-members/uc008/visual-review.cases.js.\nĐã thiết kế và có code. Chạy/đạt phải căn cứ run riêng theo từng cấu hình, không suy từ nhãn Automated.\nMobile/tablet là viewport cố định + touch Chrome, không phải thiết bị thật hoặc Safari. Không dùng kết quả lịch sử khác hash procedure làm PASS bản mới.",
+      "preconditions": "Tài khoản kiểm thử ACTIVE; lớp đối chứng do Admin tạo, xác minh GET 200; phiên trình duyệt đúng vai trò.",
+      "postconditions": "Giữ log, ảnh, viewport thực, thời gian, bản dựng và hash code. Dọn đúng fixture thuộc lượt, công bố dữ liệu phải archive. Giữ lịch sử FAIL/BLOCKED.",
+      "steps": [
+        {
+          "hash": "3c4a604323feab41c618f826075066c631901408",
+          "position": 1,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Chuẩn bị lớp đối chứng thuộc lượt chạy bằng Admin; xác minh cùng endpoint hoạt động với quyền hợp lệ.",
+          "expected_result": "Lớp tạo thành công, GET trả 200; kiểm sửa hoặc đóng/mở đối chứng khi áp dụng. Ghi ID và dữ liệu trước thao tác.",
+          "data": "Vai trò: Học viên (student); thao tác: đóng (close); dữ liệu hợp lệ theo lớp đối chứng; chỉ dùng dữ liệu thuộc lượt chạy.",
+          "steps": []
+        },
+        {
+          "hash": "0ce21fd4d78dc8542d9e903c9a2946094ef145f1",
+          "position": 2,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Đăng nhập trên giao diện bằng Học viên; gọi /users/me bằng token của chính trình duyệt để đối chiếu danh tính.",
+          "expected_result": "Đúng ID, email và vai trò của tài khoản kiểm thử; không dùng token Admin để chứng minh phiên người dùng.",
+          "data": null,
+          "steps": []
+        },
+        {
+          "hash": "46730edc7c13a83633282905c9aade5f7f81ef60",
+          "position": 3,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Truy cập trực tiếp URL quản trị lớp: /admin/classes/create khi tạo, hoặc /admin/classes/<id> khi sửa/đóng.",
+          "expected_result": "Bị điều hướng về khu vực đúng vai trò hoặc trang từ chối; không ở lại màn quản trị. Lưu URL và ảnh.",
+          "data": null,
+          "steps": []
+        },
+        {
+          "hash": "1f74b111a466bc79f246a399f55eb947b3f7d635",
+          "position": 4,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Kiểm tra chéo yêu cầu POST /classes hoặc PUT /classes/<id> với dữ liệu hợp lệ, bằng token đúng vai trò đang kiểm.",
+          "expected_result": "HTTP 403; lưu method, dữ liệu, response đã che bí mật. Nếu phát sinh tài nguyên ngoài dự kiến, ghi nhận và dọn đúng tài nguyên thuộc lượt.",
+          "data": null,
+          "steps": []
+        },
+        {
+          "hash": "8cfeb597de9226c60f8d5e65bb67432b70ec6d4e",
+          "position": 5,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Admin đọc lại lớp đối chứng và đối chiếu ID, tên, mô tả, cấp độ, trạng thái, giáo viên và ngày đào tạo.",
+          "expected_result": "Các trường giữ nguyên. Không dùng HTTP 403 hoặc toast đơn lẻ làm bằng chứng dữ liệu không đổi.",
+          "data": null,
+          "steps": []
+        }
+      ],
+      "automation": 2,
+      "parameters": []
+    },
+    {
+      "id": 8053,
+      "title": "[VIS_UC008_STUDENT_EDIT_DENIED] UC008 — Học viên không được chỉnh sửa lớp của Quản lý",
+      "description": "UC008; kỹ thuật: Bảng quyết định.\nNguồn: SRS-UC008, SRS-UC005; test/requirements/sources/final-srs-2026-11-21/text.txt.\nKhoảng trống: UC008-PERMISSION.\nCode: test/selenium/cases/03-classes-members/uc008/visual-review.cases.js.\nĐã thiết kế và có code. Chạy/đạt phải căn cứ run riêng theo từng cấu hình, không suy từ nhãn Automated.\nMobile/tablet là viewport cố định + touch Chrome, không phải thiết bị thật hoặc Safari. Không dùng kết quả lịch sử khác hash procedure làm PASS bản mới.",
+      "preconditions": "Tài khoản kiểm thử ACTIVE; lớp đối chứng do Admin tạo, xác minh GET 200; phiên trình duyệt đúng vai trò.",
+      "postconditions": "Giữ log, ảnh, viewport thực, thời gian, bản dựng và hash code. Dọn đúng fixture thuộc lượt, công bố dữ liệu phải archive. Giữ lịch sử FAIL/BLOCKED.",
+      "steps": [
+        {
+          "hash": "fa384670827afb76bdfdc0fa870cac736dc7a2dd",
+          "position": 1,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Chuẩn bị lớp đối chứng thuộc lượt chạy bằng Admin; xác minh cùng endpoint hoạt động với quyền hợp lệ.",
+          "expected_result": "Lớp tạo thành công, GET trả 200; kiểm sửa hoặc đóng/mở đối chứng khi áp dụng. Ghi ID và dữ liệu trước thao tác.",
+          "data": "Vai trò: Học viên (student); thao tác: chỉnh sửa (edit); dữ liệu hợp lệ theo lớp đối chứng; chỉ dùng dữ liệu thuộc lượt chạy.",
+          "steps": []
+        },
+        {
+          "hash": "490cac5d83c80f635e64207643425c3ac52a454d",
+          "position": 2,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Đăng nhập trên giao diện bằng Học viên; gọi /users/me bằng token của chính trình duyệt để đối chiếu danh tính.",
+          "expected_result": "Đúng ID, email và vai trò của tài khoản kiểm thử; không dùng token Admin để chứng minh phiên người dùng.",
+          "data": null,
+          "steps": []
+        },
+        {
+          "hash": "cedd63996fca04599df9672d0d9feda553f8f02b",
+          "position": 3,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Truy cập trực tiếp URL quản trị lớp: /admin/classes/create khi tạo, hoặc /admin/classes/<id> khi sửa/đóng.",
+          "expected_result": "Bị điều hướng về khu vực đúng vai trò hoặc trang từ chối; không ở lại màn quản trị. Lưu URL và ảnh.",
+          "data": null,
+          "steps": []
+        },
+        {
+          "hash": "e9ea04a6c198652c773b11e34bb59d9640be0174",
+          "position": 4,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Kiểm tra chéo yêu cầu POST /classes hoặc PUT /classes/<id> với dữ liệu hợp lệ, bằng token đúng vai trò đang kiểm.",
+          "expected_result": "HTTP 403; lưu method, dữ liệu, response đã che bí mật. Nếu phát sinh tài nguyên ngoài dự kiến, ghi nhận và dọn đúng tài nguyên thuộc lượt.",
+          "data": null,
+          "steps": []
+        },
+        {
+          "hash": "1c24b170f6089fbc672982b748d63b3b7031ac06",
+          "position": 5,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Admin đọc lại lớp đối chứng và đối chiếu ID, tên, mô tả, cấp độ, trạng thái, giáo viên và ngày đào tạo.",
+          "expected_result": "Các trường giữ nguyên. Không dùng HTTP 403 hoặc toast đơn lẻ làm bằng chứng dữ liệu không đổi.",
+          "data": null,
+          "steps": []
+        }
+      ],
+      "automation": 2,
+      "parameters": []
+    },
+    {
+      "id": 8052,
+      "title": "[VIS_UC008_STUDENT_CREATE_DENIED] UC008 — Học viên không được tạo lớp của Quản lý",
+      "description": "UC008; kỹ thuật: Bảng quyết định.\nNguồn: SRS-UC008, SRS-UC005; test/requirements/sources/final-srs-2026-11-21/text.txt.\nKhoảng trống: UC008-PERMISSION.\nCode: test/selenium/cases/03-classes-members/uc008/visual-review.cases.js.\nĐã thiết kế và có code. Chạy/đạt phải căn cứ run riêng theo từng cấu hình, không suy từ nhãn Automated.\nMobile/tablet là viewport cố định + touch Chrome, không phải thiết bị thật hoặc Safari. Không dùng kết quả lịch sử khác hash procedure làm PASS bản mới.",
+      "preconditions": "Tài khoản kiểm thử ACTIVE; lớp đối chứng do Admin tạo, xác minh GET 200; phiên trình duyệt đúng vai trò.",
+      "postconditions": "Giữ log, ảnh, viewport thực, thời gian, bản dựng và hash code. Dọn đúng fixture thuộc lượt, công bố dữ liệu phải archive. Giữ lịch sử FAIL/BLOCKED.",
+      "steps": [
+        {
+          "hash": "e9efb030a0c1f349e2fd7969a263a6680c485541",
+          "position": 1,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Chuẩn bị lớp đối chứng thuộc lượt chạy bằng Admin; xác minh cùng endpoint hoạt động với quyền hợp lệ.",
+          "expected_result": "Lớp tạo thành công, GET trả 200; kiểm sửa hoặc đóng/mở đối chứng khi áp dụng. Ghi ID và dữ liệu trước thao tác.",
+          "data": "Vai trò: Học viên (student); thao tác: tạo (create); dữ liệu hợp lệ theo lớp đối chứng; chỉ dùng dữ liệu thuộc lượt chạy.",
+          "steps": []
+        },
+        {
+          "hash": "2fff7d68f027f14fbeca94d70bf33d6744cedaac",
+          "position": 2,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Đăng nhập trên giao diện bằng Học viên; gọi /users/me bằng token của chính trình duyệt để đối chiếu danh tính.",
+          "expected_result": "Đúng ID, email và vai trò của tài khoản kiểm thử; không dùng token Admin để chứng minh phiên người dùng.",
+          "data": null,
+          "steps": []
+        },
+        {
+          "hash": "5265f799431003767992b51d7b8d4521a2da7143",
+          "position": 3,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Truy cập trực tiếp URL quản trị lớp: /admin/classes/create khi tạo, hoặc /admin/classes/<id> khi sửa/đóng.",
+          "expected_result": "Bị điều hướng về khu vực đúng vai trò hoặc trang từ chối; không ở lại màn quản trị. Lưu URL và ảnh.",
+          "data": null,
+          "steps": []
+        },
+        {
+          "hash": "fd24aa70fc39898ceeb126b4c7e5913456849986",
+          "position": 4,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Kiểm tra chéo yêu cầu POST /classes hoặc PUT /classes/<id> với dữ liệu hợp lệ, bằng token đúng vai trò đang kiểm.",
+          "expected_result": "HTTP 403; lưu method, dữ liệu, response đã che bí mật. Nếu phát sinh tài nguyên ngoài dự kiến, ghi nhận và dọn đúng tài nguyên thuộc lượt.",
+          "data": null,
+          "steps": []
+        },
+        {
+          "hash": "327237a569e545d32859dedad42e26aa31206394",
+          "position": 5,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Admin đọc lại lớp đối chứng và đối chiếu ID, tên, mô tả, cấp độ, trạng thái, giáo viên và ngày đào tạo.",
+          "expected_result": "Các trường giữ nguyên. Không dùng HTTP 403 hoặc toast đơn lẻ làm bằng chứng dữ liệu không đổi.",
+          "data": null,
+          "steps": []
+        }
+      ],
+      "automation": 2,
+      "parameters": []
+    },
+    {
+      "id": 8051,
+      "title": "[VIS_UC008_TEACHER_CLOSE_DENIED] UC008 — Giáo viên không được đóng lớp của Quản lý",
+      "description": "UC008; kỹ thuật: Bảng quyết định.\nNguồn: SRS-UC008, SRS-UC005; test/requirements/sources/final-srs-2026-11-21/text.txt.\nKhoảng trống: UC008-PERMISSION.\nCode: test/selenium/cases/03-classes-members/uc008/visual-review.cases.js.\nĐã thiết kế và có code. Chạy/đạt phải căn cứ run riêng theo từng cấu hình, không suy từ nhãn Automated.\nMobile/tablet là viewport cố định + touch Chrome, không phải thiết bị thật hoặc Safari. Không dùng kết quả lịch sử khác hash procedure làm PASS bản mới.",
+      "preconditions": "Tài khoản kiểm thử ACTIVE; lớp đối chứng do Admin tạo, xác minh GET 200; phiên trình duyệt đúng vai trò.",
+      "postconditions": "Giữ log, ảnh, viewport thực, thời gian, bản dựng và hash code. Dọn đúng fixture thuộc lượt, công bố dữ liệu phải archive. Giữ lịch sử FAIL/BLOCKED.",
+      "steps": [
+        {
+          "hash": "388e7138d39e915a3c01c4c96b3faf6941878abd",
+          "position": 1,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Chuẩn bị lớp đối chứng thuộc lượt chạy bằng Admin; xác minh cùng endpoint hoạt động với quyền hợp lệ.",
+          "expected_result": "Lớp tạo thành công, GET trả 200; kiểm sửa hoặc đóng/mở đối chứng khi áp dụng. Ghi ID và dữ liệu trước thao tác.",
+          "data": "Vai trò: Giáo viên (teacher); thao tác: đóng (close); dữ liệu hợp lệ theo lớp đối chứng; chỉ dùng dữ liệu thuộc lượt chạy.",
+          "steps": []
+        },
+        {
+          "hash": "f47c8b642b3ffcbbece5668c17528bfee33a6f8a",
+          "position": 2,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Đăng nhập trên giao diện bằng Giáo viên; gọi /users/me bằng token của chính trình duyệt để đối chiếu danh tính.",
+          "expected_result": "Đúng ID, email và vai trò của tài khoản kiểm thử; không dùng token Admin để chứng minh phiên người dùng.",
+          "data": null,
+          "steps": []
+        },
+        {
+          "hash": "2b83469e2d3e71d8b59780c147149e488222f37a",
+          "position": 3,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Truy cập trực tiếp URL quản trị lớp: /admin/classes/create khi tạo, hoặc /admin/classes/<id> khi sửa/đóng.",
+          "expected_result": "Bị điều hướng về khu vực đúng vai trò hoặc trang từ chối; không ở lại màn quản trị. Lưu URL và ảnh.",
+          "data": null,
+          "steps": []
+        },
+        {
+          "hash": "9c22b80f68d9019d68430d2a505e71aa3edfe0cd",
+          "position": 4,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Kiểm tra chéo yêu cầu POST /classes hoặc PUT /classes/<id> với dữ liệu hợp lệ, bằng token đúng vai trò đang kiểm.",
+          "expected_result": "HTTP 403; lưu method, dữ liệu, response đã che bí mật. Nếu phát sinh tài nguyên ngoài dự kiến, ghi nhận và dọn đúng tài nguyên thuộc lượt.",
+          "data": null,
+          "steps": []
+        },
+        {
+          "hash": "0e27af008706747b8747d8782aea40d6a16d023d",
+          "position": 5,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Admin đọc lại lớp đối chứng và đối chiếu ID, tên, mô tả, cấp độ, trạng thái, giáo viên và ngày đào tạo.",
+          "expected_result": "Các trường giữ nguyên. Không dùng HTTP 403 hoặc toast đơn lẻ làm bằng chứng dữ liệu không đổi.",
+          "data": null,
+          "steps": []
+        }
+      ],
+      "automation": 2,
+      "parameters": []
+    },
+    {
+      "id": 8050,
+      "title": "[VIS_UC008_TEACHER_EDIT_DENIED] UC008 — Giáo viên không được chỉnh sửa lớp của Quản lý",
+      "description": "UC008; kỹ thuật: Bảng quyết định.\nNguồn: SRS-UC008, SRS-UC005; test/requirements/sources/final-srs-2026-11-21/text.txt.\nKhoảng trống: UC008-PERMISSION.\nCode: test/selenium/cases/03-classes-members/uc008/visual-review.cases.js.\nĐã thiết kế và có code. Chạy/đạt phải căn cứ run riêng theo từng cấu hình, không suy từ nhãn Automated.\nMobile/tablet là viewport cố định + touch Chrome, không phải thiết bị thật hoặc Safari. Không dùng kết quả lịch sử khác hash procedure làm PASS bản mới.",
+      "preconditions": "Tài khoản kiểm thử ACTIVE; lớp đối chứng do Admin tạo, xác minh GET 200; phiên trình duyệt đúng vai trò.",
+      "postconditions": "Giữ log, ảnh, viewport thực, thời gian, bản dựng và hash code. Dọn đúng fixture thuộc lượt, công bố dữ liệu phải archive. Giữ lịch sử FAIL/BLOCKED.",
+      "steps": [
+        {
+          "hash": "15f07fe478d6db64e76e56f95a5c4561d4a73ed6",
+          "position": 1,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Chuẩn bị lớp đối chứng thuộc lượt chạy bằng Admin; xác minh cùng endpoint hoạt động với quyền hợp lệ.",
+          "expected_result": "Lớp tạo thành công, GET trả 200; kiểm sửa hoặc đóng/mở đối chứng khi áp dụng. Ghi ID và dữ liệu trước thao tác.",
+          "data": "Vai trò: Giáo viên (teacher); thao tác: chỉnh sửa (edit); dữ liệu hợp lệ theo lớp đối chứng; chỉ dùng dữ liệu thuộc lượt chạy.",
+          "steps": []
+        },
+        {
+          "hash": "2f7c9ca3e180c66065d3bb9c132ea31b31ce49ae",
+          "position": 2,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Đăng nhập trên giao diện bằng Giáo viên; gọi /users/me bằng token của chính trình duyệt để đối chiếu danh tính.",
+          "expected_result": "Đúng ID, email và vai trò của tài khoản kiểm thử; không dùng token Admin để chứng minh phiên người dùng.",
+          "data": null,
+          "steps": []
+        },
+        {
+          "hash": "a3699c29f3e8c96c4d920104f2fa3b1ea66988f1",
+          "position": 3,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Truy cập trực tiếp URL quản trị lớp: /admin/classes/create khi tạo, hoặc /admin/classes/<id> khi sửa/đóng.",
+          "expected_result": "Bị điều hướng về khu vực đúng vai trò hoặc trang từ chối; không ở lại màn quản trị. Lưu URL và ảnh.",
+          "data": null,
+          "steps": []
+        },
+        {
+          "hash": "fa4793993a76b816a1e8425483148bd8ba9e18f6",
+          "position": 4,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Kiểm tra chéo yêu cầu POST /classes hoặc PUT /classes/<id> với dữ liệu hợp lệ, bằng token đúng vai trò đang kiểm.",
+          "expected_result": "HTTP 403; lưu method, dữ liệu, response đã che bí mật. Nếu phát sinh tài nguyên ngoài dự kiến, ghi nhận và dọn đúng tài nguyên thuộc lượt.",
+          "data": null,
+          "steps": []
+        },
+        {
+          "hash": "b90e381f5dd43c498d926fed6cccb45458f3dcc6",
+          "position": 5,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Admin đọc lại lớp đối chứng và đối chiếu ID, tên, mô tả, cấp độ, trạng thái, giáo viên và ngày đào tạo.",
+          "expected_result": "Các trường giữ nguyên. Không dùng HTTP 403 hoặc toast đơn lẻ làm bằng chứng dữ liệu không đổi.",
+          "data": null,
+          "steps": []
+        }
+      ],
+      "automation": 2,
+      "parameters": []
+    },
+    {
+      "id": 8049,
+      "title": "[VIS_UC008_TEACHER_CREATE_DENIED] UC008 — Giáo viên không được tạo lớp của Quản lý",
+      "description": "UC008; kỹ thuật: Bảng quyết định.\nNguồn: SRS-UC008, SRS-UC005; test/requirements/sources/final-srs-2026-11-21/text.txt.\nKhoảng trống: UC008-PERMISSION.\nCode: test/selenium/cases/03-classes-members/uc008/visual-review.cases.js.\nĐã thiết kế và có code. Chạy/đạt phải căn cứ run riêng theo từng cấu hình, không suy từ nhãn Automated.\nMobile/tablet là viewport cố định + touch Chrome, không phải thiết bị thật hoặc Safari. Không dùng kết quả lịch sử khác hash procedure làm PASS bản mới.",
+      "preconditions": "Tài khoản kiểm thử ACTIVE; lớp đối chứng do Admin tạo, xác minh GET 200; phiên trình duyệt đúng vai trò.",
+      "postconditions": "Giữ log, ảnh, viewport thực, thời gian, bản dựng và hash code. Dọn đúng fixture thuộc lượt, công bố dữ liệu phải archive. Giữ lịch sử FAIL/BLOCKED.",
+      "steps": [
+        {
+          "hash": "cb68247b004972d1af902a3d940493e3923a3daa",
+          "position": 1,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Chuẩn bị lớp đối chứng thuộc lượt chạy bằng Admin; xác minh cùng endpoint hoạt động với quyền hợp lệ.",
+          "expected_result": "Lớp tạo thành công, GET trả 200; kiểm sửa hoặc đóng/mở đối chứng khi áp dụng. Ghi ID và dữ liệu trước thao tác.",
+          "data": "Vai trò: Giáo viên (teacher); thao tác: tạo (create); dữ liệu hợp lệ theo lớp đối chứng; chỉ dùng dữ liệu thuộc lượt chạy.",
+          "steps": []
+        },
+        {
+          "hash": "5d5b012154fe0a225f63945081178cfde11f82ac",
+          "position": 2,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Đăng nhập trên giao diện bằng Giáo viên; gọi /users/me bằng token của chính trình duyệt để đối chiếu danh tính.",
+          "expected_result": "Đúng ID, email và vai trò của tài khoản kiểm thử; không dùng token Admin để chứng minh phiên người dùng.",
+          "data": null,
+          "steps": []
+        },
+        {
+          "hash": "ad08d591a9db02cd17088871605ba5208689ef0a",
+          "position": 3,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Truy cập trực tiếp URL quản trị lớp: /admin/classes/create khi tạo, hoặc /admin/classes/<id> khi sửa/đóng.",
+          "expected_result": "Bị điều hướng về khu vực đúng vai trò hoặc trang từ chối; không ở lại màn quản trị. Lưu URL và ảnh.",
+          "data": null,
+          "steps": []
+        },
+        {
+          "hash": "01724cc556f9da0a55f45f4fe5a8a110bd097345",
+          "position": 4,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Kiểm tra chéo yêu cầu POST /classes hoặc PUT /classes/<id> với dữ liệu hợp lệ, bằng token đúng vai trò đang kiểm.",
+          "expected_result": "HTTP 403; lưu method, dữ liệu, response đã che bí mật. Nếu phát sinh tài nguyên ngoài dự kiến, ghi nhận và dọn đúng tài nguyên thuộc lượt.",
+          "data": null,
+          "steps": []
+        },
+        {
+          "hash": "beb91c6ae5d5aa70b544c9c8f5ae00e922f1d78f",
+          "position": 5,
+          "shared_step_hash": null,
+          "shared_step_nested_hash": null,
+          "attachments": [],
+          "action": "Admin đọc lại lớp đối chứng và đối chiếu ID, tên, mô tả, cấp độ, trạng thái, giáo viên và ngày đào tạo.",
+          "expected_result": "Các trường giữ nguyên. Không dùng HTTP 403 hoặc toast đơn lẻ làm bằng chứng dữ liệu không đổi.",
+          "data": null,
+          "steps": []
+        }
+      ],
+      "automation": 2,
+      "parameters": []
+    }
+  ]
+}

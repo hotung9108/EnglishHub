@@ -7,11 +7,11 @@ import {
   Plus, Download, X, 
   ArrowUpRight, Award, FileText, Send, Eye,
   Sparkles, RefreshCw, BarChart3,
-  ArrowRightLeft, Trash2, UserPlus, Edit3
+  Edit3
 } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
 import { classService, type ClassSummary, type ClassDetail, type ClassMember } from '../api/services/class.service';
-import { assignmentService, type AssignmentSummary } from '../api/services/assignment.service';
+import { assignmentService } from '../api/services/assignment.service';
 import { submissionService, type SubmissionListItem } from '../api/services/submission.service';
 import { studentEvaluationService } from '../api/services/student-evaluation.service';
 import type { StudentEvaluationListItem } from '../types/student-evaluation.types';
@@ -30,45 +30,13 @@ import type {
 import {
   filterGradebookSubmissions, getGradebookDateRangeStatus, type GradebookDateRange,
 } from '../utils/gradebookDateRange.utils';
+import {
+  detectAllSkills,
+  normalizeSkillName,
+  type GradebookData,
+} from '../utils/teacherClassProgress.utils';
+import { ClassMembersTab } from '../components/teacher/class-progress/ClassMembersTab';
 import '../styles/teacher-class-details.css';
-
-interface GradebookData {
-  members: ClassMember[];
-  rawAssignments: AssignmentSummary[];
-  submissions: SubmissionListItem[] | null;
-  loadedAt: number;
-}
-
-const normalizeSkillName = (s: string): ClassSkill => {
-  const lower = s.toLowerCase();
-  if (lower.includes('speak') || lower.includes('nói') || lower.includes('recording') || lower.includes('part 1') || lower.includes('part 2')) return 'speaking';
-  if (lower.includes('read') || lower.includes('đọc') || lower.includes('passage') || lower.includes('quiz')) return 'reading';
-  if (lower.includes('listen') || lower.includes('nghe') || lower.includes('audio')) return 'listening';
-  return 'writing';
-};
-
-const detectAllSkills = (a: AssignmentSummary, subs: SubmissionListItem[]): ClassSkill[] => {
-  const skillsSet = new Set<ClassSkill>();
-  // 1. From a.skills (API backend array)
-  if (Array.isArray(a.skills) && a.skills.length > 0) {
-    for (const sk of a.skills) {
-      skillsSet.add(normalizeSkillName(sk));
-    }
-  }
-  // 2. From student submission modules of this assignment
-  for (const sub of subs) {
-    for (const mod of sub.modules || []) {
-      if (mod.skill) {
-        skillsSet.add(normalizeSkillName(mod.skill));
-      }
-    }
-  }
-  // 3. Fallback to title keywords if none detected
-  if (skillsSet.size === 0) {
-    skillsSet.add(normalizeSkillName(a.title));
-  }
-  return Array.from(skillsSet);
-};
 
 export const TeacherClassProgress: React.FC = () => {
   const { id } = useParams<{ id?: string }>();
@@ -373,12 +341,22 @@ export const TeacherClassProgress: React.FC = () => {
       let daysLeft = 0;
       let status: 'open' | 'closed' | 'upcoming' = 'open';
 
-      if (closeDate) {
+      if (a.status === 'DRAFT') {
+        status = 'upcoming';
+        if (closeDate) {
+          const diffMs = closeDate.getTime() - loadedAt;
+          daysLeft = Math.max(0, Math.ceil(diffMs / (1000 * 60 * 60 * 24)));
+        }
+      } else if (a.status === 'CLOSED') {
+        status = 'closed';
+        if (closeDate) {
+          const diffMs = closeDate.getTime() - loadedAt;
+          daysLeft = Math.max(0, Math.ceil(diffMs / (1000 * 60 * 60 * 24)));
+        }
+      } else if (closeDate) {
         const diffMs = closeDate.getTime() - loadedAt;
         daysLeft = Math.max(0, Math.ceil(diffMs / (1000 * 60 * 60 * 24)));
-        if (diffMs < 0) status = 'closed';
-        else if (a.status === 'DRAFT') status = 'upcoming';
-        else status = 'open';
+        status = diffMs < 0 ? 'closed' : 'open';
       }
 
       const detectedSkills = detectAllSkills(a, subs);
@@ -1182,8 +1160,8 @@ export const TeacherClassProgress: React.FC = () => {
                       </span>
                     )}
                   </div>
-                  <span className={`tcd-status-chip ${hw.status === 'open' ? 'ontime' : 'support'}`}>
-                    {hw.status === 'open' ? (isVi ? 'Đang mở' : 'Open') : (isVi ? 'Đã đóng' : 'Closed')}
+                  <span className={`tcd-status-chip ${hw.status === 'open' ? 'ontime' : hw.status === 'upcoming' ? 'neutral' : 'support'}`}>
+                    {hw.status === 'open' ? (isVi ? 'Đang mở' : 'Open') : hw.status === 'upcoming' ? (isVi ? 'Bản nháp' : 'Draft') : (isVi ? 'Đã đóng' : 'Closed')}
                   </span>
                 </div>
 
@@ -1325,158 +1303,29 @@ export const TeacherClassProgress: React.FC = () => {
 
       {/* 6. TAB 4: Quản lý thành viên lớp học (FE-87 / UC009) */}
       {activeTab === 'members' && (
-        <section className="tcd-card-section">
-          {/* Header & Capacity */}
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 mb-4 rounded-xl bg-surface border border-border">
-            <div className="flex items-center gap-3">
-              <div className="p-2.5 rounded-xl bg-primary/10 text-primary">
-                <Users size={22} />
-              </div>
-              <div>
-                <h3 className="m-0 text-base font-bold text-main">
-                  {isVi ? 'Danh sách học viên đang theo học' : 'Enrolled Class Members'}
-                </h3>
-                <p className="m-0 text-xs text-muted mt-0.5">
-                  {isVi ? 'Sĩ số hiện tại:' : 'Current roster:'}{' '}
-                  <strong>{enrolledMembers.length} / {maxCapacity}</strong>{' '}
-                  ({Math.max(0, maxCapacity - enrolledMembers.length)} {isVi ? 'chỗ trống' : 'vacancies'})
-                </p>
-              </div>
-            </div>
-
-            <Button
-              variant="primary"
-              icon={UserPlus}
-              onClick={() => setShowSelectStudentsModal(true)}
-              disabled={enrolledMembers.length >= maxCapacity}
-              title={enrolledMembers.length >= maxCapacity ? (isVi ? 'Lớp đã đủ sĩ số tối đa' : 'Class is at max capacity') : undefined}
-            >
-              {isVi ? 'Thêm học viên vào lớp' : 'Add Students to Class'}
-            </Button>
-          </div>
-
-          {/* Search Toolbar */}
-          <div className="tcd-toolbar">
-            <div className="tcd-search-wrap">
-              <Search size={15} className="tcd-search-icon" />
-              <input
-                type="text"
-                className="tcd-search-input"
-                placeholder={isVi ? 'Tìm kiếm học viên theo tên, mã HV hoặc email...' : 'Search student by name, ID or email...'}
-                value={memberSearchQuery}
-                onChange={(e) => {
-                  setMemberSearchQuery(e.target.value);
-                  setMemberPage(1);
-                }}
-              />
-            </div>
-            <div className="text-xs text-muted">
-              {isVi ? 'Hiển thị' : 'Showing'} {filteredEnrolledMembers.length} {isVi ? 'học viên' : 'students'}
-            </div>
-          </div>
-
-          {/* Members Table */}
-          <div className="tcd-table-wrap">
-            <table className="tcd-table">
-              <thead>
-                <tr>
-                  <th>{isVi ? 'MÃ HV' : 'STUDENT CODE'}</th>
-                  <th>{isVi ? 'HỌ VÀ TÊN' : 'FULL NAME'}</th>
-                  <th>{isVi ? 'EMAIL' : 'EMAIL'}</th>
-                  <th className="text-right">{isVi ? 'THAO TÁC' : 'ACTIONS'}</th>
-                </tr>
-              </thead>
-              <tbody>
-                {paginatedEnrolledMembers.map((m) => {
-                  const initials = m.fullName.trim().split(/\s+/).map((n) => n[0]).slice(-2).join('').toUpperCase();
-                  const code = m.studentCode || `HV-${m.studentId}`;
-
-                  return (
-                    <tr key={m.memberId}>
-                      <td className="font-mono font-semibold text-primary">{code}</td>
-                      <td>
-                        <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                          <div
-                            style={{
-                              width: '32px',
-                              height: '32px',
-                              borderRadius: '50%',
-                              backgroundColor: 'var(--primary, #1b4d3e)',
-                              color: '#fff',
-                              display: 'flex',
-                              alignItems: 'center',
-                              justifyContent: 'center',
-                              fontWeight: 700,
-                              fontSize: '12px',
-                            }}
-                          >
-                            {initials}
-                          </div>
-                          <div>
-                            <span style={{ fontWeight: 600, color: 'var(--color-main, #1e293b)' }}>{m.fullName}</span>
-                          </div>
-                        </div>
-                      </td>
-                      <td className="text-muted">{m.email || '—'}</td>
-                      <td className="text-right">
-                        <div style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}>
-                          <Button
-                            variant="secondary"
-                            size="sm"
-                            icon={ArrowRightLeft}
-                            onClick={() =>
-                              setStudentToTransfer({
-                                studentId: m.studentId,
-                                fullName: m.fullName,
-                                studentCode: m.studentCode,
-                                currentMemberId: m.memberId,
-                              })
-                            }
-                            title={isVi ? 'Chuyển học viên sang lớp khác' : 'Transfer to another class'}
-                          >
-                            {isVi ? 'Chuyển lớp' : 'Transfer'}
-                          </Button>
-                          <Button
-                            variant="secondary"
-                            size="sm"
-                            className="text-error"
-                            icon={Trash2}
-                            onClick={() => setMemberToRemove({ id: m.memberId, name: m.fullName })}
-                            title={isVi ? 'Xóa học viên khỏi lớp' : 'Remove from class'}
-                          />
-                        </div>
-                      </td>
-                    </tr>
-                  );
-                })}
-
-                {filteredEnrolledMembers.length === 0 && (
-                  <tr>
-                    <td colSpan={4} className="text-center p-6 text-muted text-sm">
-                      {isVi ? 'Không tìm thấy học viên nào phù hợp.' : 'No members found.'}
-                    </td>
-                  </tr>
-                )}
-              </tbody>
-            </table>
-
-            {filteredEnrolledMembers.length > 0 && (
-              <Pagination
-                currentPage={safeMemberPage}
-                totalPages={memberTotalPages}
-                totalItems={filteredEnrolledMembers.length}
-                itemLabel={isVi ? 'thành viên' : 'members'}
-                isVi={isVi}
-                onPageChange={setMemberPage}
-                pageSize={memberPageSize}
-                onPageSizeChange={(newSize) => {
-                  setMemberPageSize(newSize);
-                  setMemberPage(1);
-                }}
-              />
-            )}
-          </div>
-        </section>
+        <ClassMembersTab
+          isVi={isVi}
+          enrolledMembers={enrolledMembers}
+          filteredEnrolledMembers={filteredEnrolledMembers}
+          paginatedEnrolledMembers={paginatedEnrolledMembers}
+          maxCapacity={maxCapacity}
+          memberSearchQuery={memberSearchQuery}
+          safeMemberPage={safeMemberPage}
+          memberTotalPages={memberTotalPages}
+          memberPageSize={memberPageSize}
+          onSearchChange={(val) => {
+            setMemberSearchQuery(val);
+            setMemberPage(1);
+          }}
+          onOpenSelectStudents={() => setShowSelectStudentsModal(true)}
+          onTransferStudent={setStudentToTransfer}
+          onRemoveMember={setMemberToRemove}
+          onPageChange={setMemberPage}
+          onPageSizeChange={(newSize) => {
+            setMemberPageSize(newSize);
+            setMemberPage(1);
+          }}
+        />
       )}
 
       {/* 8. Student Detail Drawer (Modal) */}

@@ -4,7 +4,7 @@ import {
   ArrowLeft, FileText, ChevronLeft, ChevronRight,
   User,
   Save, Send, RefreshCw, AlertCircle, CheckCircle2, Sparkles,
-  XCircle, Plus, Trash2, Download, BookOpen, Headphones, Mic, Eye, Edit3, HelpCircle, X
+  XCircle, Plus, Trash2, Download, BookOpen, Headphones, Mic, HelpCircle, X
 } from 'lucide-react';
 import { MetricCard, FileItem, StickyActionBar, Button, EmptyState, MarkdownView, StatusBadge, LoadingState } from '../components/common';
 import { useLanguage } from '../contexts/LanguageContext';
@@ -32,26 +32,18 @@ import { moduleService } from '../api/services/module.service';
 import { questionService, extractMcqOptions, extractShortAnswerText } from '../api/services/question.service';
 import { classService } from '../api/services/class.service';
 import { resolveAudioUrl } from '../utils/audioUrl.utils';
-import { extractTranscriptText, extractAnnotationSnippet } from '../utils/annotationSnippet.utils';
+import { extractTranscriptText } from '../utils/annotationSnippet.utils';
+import {
+  getFileNameFromKey,
+  type AnnotationRequestContext,
+  type AnnotationDataContext,
+  FEEDBACK_TEMPLATE_VI,
+  FEEDBACK_TEMPLATE_EN,
+  extractSubmissionSnippet,
+} from '../utils/teacherSubmissionDetails.utils';
+import { SubmissionFeedbackEditor } from '../components/teacher/submission-details/SubmissionFeedbackEditor';
 
 const resolveStorageUrl = resolveAudioUrl;
-
-const getFileNameFromKey = (storageKey: string): string => {
-  const baseName = storageKey.split('/').pop();
-  return baseName || storageKey;
-};
-
-interface AnnotationRequestContext {
-  generation: number;
-  moduleId: number | null;
-  answerId: number | null;
-  isLoading: boolean;
-}
-
-interface AnnotationDataContext {
-  moduleId: number;
-  answerId: number | null;
-}
 
 export const TeacherSubmissionDetails: React.FC = () => {
   const toastTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -1615,30 +1607,6 @@ export const TeacherSubmissionDetails: React.FC = () => {
     return questionsList;
   }, [questionsList, questionFilter]);
 
-  const FEEDBACK_TEMPLATE_VI = `### 1. Điểm mạnh (Strengths)
-- Phát âm tương đối rõ ràng, tự tin, diễn đạt ý tương đối trôi chảy.
-- Vận dụng được một số từ vựng và cấu trúc câu phù hợp chủ đề bài học.
-
-### 2. Điểm cần khắc phục (Areas for Improvement)
-- Chú ý các lỗi ngữ pháp / phát âm đã được đánh dấu chú thích trong bài.
-- Cần phát triển thêm ý mở rộng và liên kết các câu mạch lạc hơn.
-
-### 3. Đề xuất luyện tập (Actionable Advice)
-- Luyện nói lại theo transcript và sửa các lỗi gạch chân.
-- Ôn tập lại cấu trúc ngữ pháp và từ vựng trọng tâm.`;
-
-  const FEEDBACK_TEMPLATE_EN = `### 1. Strengths
-- Clear pronunciation, confident delivery, and natural pacing.
-- Good application of topic-specific vocabulary and sentence patterns.
-
-### 2. Areas for Improvement
-- Pay close attention to grammar and pronunciation annotations highlighted in the transcript.
-- Expand explanations and use cohesive transition devices.
-
-### 3. Actionable Advice
-- Re-practice recording using the AI transcript as a reference.
-- Review key grammatical rules and practice vocabulary drills.`;
-
   const handleInsertFeedbackTemplate = () => {
     const template = isVi ? FEEDBACK_TEMPLATE_VI : FEEDBACK_TEMPLATE_EN;
     if (!feedbackText.trim()) {
@@ -1649,123 +1617,24 @@ export const TeacherSubmissionDetails: React.FC = () => {
     showToast(isVi ? 'Đã chèn mẫu nhận xét chuẩn sư phạm!' : 'Pedagogical feedback template inserted!');
   };
 
-  const renderFeedbackEditor = (rows: number = 6) => {
-    return (
-      <div className="tsd-feedback-wrap">
-        <div className="flex items-center justify-between mb-2 flex-wrap gap-2">
-          <label className="tsd-card-label m-0">
-            {t('submissionDetails.feedbackTitle')}
-          </label>
-          <div className="flex items-center gap-1.5 flex-wrap">
-            <button
-              type="button"
-              className={`tsd-feedback-guide-toggle-btn ${showFeedbackGuide ? 'active' : ''}`}
-              onClick={() => setShowFeedbackGuide((prev) => !prev)}
-              title={isVi ? 'Xem cấu trúc nhận xét gợi ý' : 'Toggle feedback guidelines'}
-            >
-              <HelpCircle size={13} />
-              <span>{isVi ? 'Hướng dẫn nhận xét' : 'Guide'}</span>
-            </button>
-            <button
-              type="button"
-              className="tsd-feedback-insert-template-btn"
-              onClick={handleInsertFeedbackTemplate}
-              title={isVi ? 'Chèn mẫu cấu trúc nhận xét chuẩn' : 'Insert feedback template'}
-            >
-              <Sparkles size={13} />
-              <span>{isVi ? 'Chèn mẫu' : 'Template'}</span>
-            </button>
-            <div className="tsd-feedback-tab-bar">
-              <button
-                type="button"
-                className={`tsd-feedback-tab-btn ${feedbackTab === 'edit' ? 'active' : ''}`}
-                onClick={() => setFeedbackTab('edit')}
-              >
-                <Edit3 size={13} />
-                <span>{isVi ? 'Soạn thảo' : 'Edit'}</span>
-              </button>
-              <button
-                type="button"
-                className={`tsd-feedback-tab-btn ${feedbackTab === 'preview' ? 'active' : ''}`}
-                onClick={() => setFeedbackTab('preview')}
-              >
-                <Eye size={13} />
-                <span>{isVi ? 'Xem trước (MD)' : 'Preview (MD)'}</span>
-              </button>
-            </div>
-          </div>
-        </div>
+  const renderFeedbackEditor = (rows: number = 6) => (
+    <SubmissionFeedbackEditor
+      title={t('submissionDetails.feedbackTitle')}
+      placeholder={t('submissionDetails.feedbackPlaceholder')}
+      isVi={isVi}
+      rows={rows}
+      feedbackText={feedbackText}
+      feedbackTab={feedbackTab}
+      showFeedbackGuide={showFeedbackGuide}
+      onFeedbackChange={handleFeedbackChange}
+      onFeedbackTabChange={setFeedbackTab}
+      onToggleGuide={() => setShowFeedbackGuide((prev) => !prev)}
+      onInsertTemplate={handleInsertFeedbackTemplate}
+    />
+  );
 
-        {showFeedbackGuide && (
-          <div className="tsd-feedback-guide-panel">
-            <div className="tsd-feedback-guide-title">
-              <BookOpen size={14} className="text-primary" />
-              <strong>{isVi ? 'Cấu trúc nhận xét chuẩn sư phạm gợi ý:' : 'Recommended Pedagogical Structure:'}</strong>
-            </div>
-            <div className="tsd-feedback-guide-grid">
-              <div className="tsd-feedback-guide-card">
-                <span className="tsd-feedback-guide-num">1</span>
-                <div>
-                  <strong>{isVi ? 'Khen ngợi & Điểm mạnh:' : 'Strengths:'}</strong>
-                  <p>{isVi ? 'Ghi nhận nỗ lực, phát âm rõ ràng, từ vựng phong phú hoặc ý tưởng sáng tạo.' : 'Highlight effort, clear pronunciation, rich vocabulary, or good ideas.'}</p>
-                </div>
-              </div>
-              <div className="tsd-feedback-guide-card">
-                <span className="tsd-feedback-guide-num">2</span>
-                <div>
-                  <strong>{isVi ? 'Điểm cần khắc phục:' : 'Areas for Improvement:'}</strong>
-                  <p>{isVi ? 'Chỉ rõ các lỗi ngữ pháp, phát âm (dựa trên transcript và chú thích AI).' : 'Specify grammar, pronunciation issues based on transcript & annotations.'}</p>
-                </div>
-              </div>
-              <div className="tsd-feedback-guide-card">
-                <span className="tsd-feedback-guide-num">3</span>
-                <div>
-                  <strong>{isVi ? 'Đề xuất luyện tập:' : 'Actionable Advice:'}</strong>
-                  <p>{isVi ? 'Đưa ra bài tập, tài liệu hoặc phương pháp cụ thể để học viên tiến bộ.' : 'Provide actionable tips, materials, or exercises for next time.'}</p>
-                </div>
-              </div>
-            </div>
-            <div className="tsd-feedback-guide-footer">
-              <span className="text-xs text-muted">
-                {isVi ? 'Hỗ trợ Markdown: **in đậm**, *in nghiêng*, - danh sách, > trích dẫn.' : 'Markdown supported: **bold**, *italic*, - list, > quote.'}
-              </span>
-              <button
-                type="button"
-                className="tsd-guide-apply-btn"
-                onClick={handleInsertFeedbackTemplate}
-              >
-                {isVi ? 'Áp dụng mẫu ngay' : 'Apply template now'}
-              </button>
-            </div>
-          </div>
-        )}
-
-        {feedbackTab === 'edit' ? (
-          <textarea
-            className="tsd-feedback-textarea"
-            placeholder={t('submissionDetails.feedbackPlaceholder')}
-            rows={rows}
-            value={feedbackText}
-            onChange={(e) => handleFeedbackChange(e.target.value)}
-          />
-        ) : (
-          <div className="tsd-feedback-preview-box">
-            <MarkdownView
-              content={feedbackText}
-              fallbackText={isVi ? 'Chưa có nhận xét để xem trước. Hãy nhập nội dung ở tab "Soạn thảo".' : 'No feedback content to preview.'}
-            />
-          </div>
-        )}
-      </div>
-    );
-  };
-
-  const extractSnippet = (start?: number, end?: number): string | null => {
-    const baseText = transcriptText || (studentAnswerText.trim().length > 0 ? studentAnswerText : null);
-    if (!baseText) return null;
-    const res = extractAnnotationSnippet(baseText, start, end, '');
-    return res.length > 0 ? res : null;
-  };
+  const extractSnippet = (start?: number, end?: number): string | null =>
+    extractSubmissionSnippet(transcriptText, studentAnswerText, start, end);
 
   const renderAnnotationsSection = () => {
     return (
@@ -2211,10 +2080,12 @@ export const TeacherSubmissionDetails: React.FC = () => {
             const label = m.skill || (isVi ? `Phần ${m.id}` : `Module ${m.id}`);
             const isDone = isModuleGraded(m);
             const maxSc = m.grading?.maxScoreSnapshot ?? (m.id === activeModule?.id ? dynamicMaxScore : 10);
-            const scoreDisplay = m.grading?.finalScore != null
-              ? ` (${m.grading.finalScore}/${maxSc})`
-              : '';
+            const norm10 = m.grading?.finalScore != null && maxSc > 0
+              ? ((m.grading.finalScore / maxSc) * 10).toFixed(1)
+              : null;
             const hasDraft = Boolean(draftModuleIds[m.id]) && !isDone;
+            const isSubmitted = m.status === 'SUBMITTED' || m.status === 'GRADED';
+
             return (
               <button
                 key={m.id}
@@ -2222,8 +2093,23 @@ export const TeacherSubmissionDetails: React.FC = () => {
                 className={`tsd-module-tab ${isSelected ? 'active' : ''} ${isDone ? 'done' : ''} ${hasDraft ? 'has-draft' : ''}`}
                 onClick={() => handleSelectModule(m.id)}
                 title={isDone ? (isVi ? 'Phần này đã có điểm' : 'Module graded') : (isVi ? 'Chưa chấm điểm' : 'Pending grading')}
+                aria-label={label}
               >
-                {label}{scoreDisplay} {isDone ? '✓' : ''}
+                <span className="tsd-module-tab-label">{label}</span>
+                {norm10 != null ? (
+                  <span className="tsd-module-tab-score-chip">
+                    <span className="tsd-module-tab-score-norm">{norm10}/10.0</span>
+                    <span className="tsd-module-tab-score-raw">({m.grading?.finalScore}/{maxSc})</span>
+                  </span>
+                ) : isSubmitted ? (
+                  <span className="tsd-module-tab-pending-chip">
+                    {isVi ? 'Chờ chấm' : 'Pending'}
+                  </span>
+                ) : (
+                  <span className="tsd-module-tab-empty-chip">
+                    {isVi ? 'Chưa có bài nộp' : 'No submission'}
+                  </span>
+                )}
                 {hasDraft && (
                   <span className="tsd-module-tab-draft-badge" aria-hidden="true">
                     {isVi ? 'Nháp' : 'Draft'}
@@ -2242,16 +2128,18 @@ export const TeacherSubmissionDetails: React.FC = () => {
             <MetricCard
               title={isVi ? 'Điểm AI đề xuất' : 'AI Suggested Score'}
               value={aiSuggestion?.suggestedScore != null
-                ? String(aiSuggestion.suggestedScore)
+                ? `${((aiSuggestion.suggestedScore / (dynamicMaxScore || 10)) * 10).toFixed(1)} / 10.0`
                 : (gradingDetail?.aiFeedback || isAnalyzingAi ? (isVi ? 'Đang phân tích' : 'Analyzing') : '--')}
-              suffix={`/ ${dynamicMaxScore}`}
+              footerText={aiSuggestion?.suggestedScore != null
+                ? `${isVi ? 'Điểm thô' : 'Raw score'}: ${aiSuggestion.suggestedScore}/${dynamicMaxScore}`
+                : undefined}
             />
           )}
           {gradingDetail?.finalScore != null && (
             <MetricCard
               title={isVi ? 'Điểm giáo viên đã chấm' : 'Teacher Score'}
-              value={String(gradingDetail.finalScore)}
-              suffix={`/ ${dynamicMaxScore}`}
+              value={`${((gradingDetail.finalScore / (dynamicMaxScore || 10)) * 10).toFixed(1)} / 10.0`}
+              footerText={`${isVi ? 'Điểm thô' : 'Raw score'}: ${gradingDetail.finalScore}/${dynamicMaxScore}`}
             />
           )}
         </div>
@@ -2437,6 +2325,11 @@ export const TeacherSubmissionDetails: React.FC = () => {
                     className="tsd-score-input"
                   />
                   <span className="tsd-score-scale">/ {dynamicMaxScore}</span>
+                  {finalScoreInput.trim() !== '' && !isNaN(Number(finalScoreInput)) && dynamicMaxScore > 0 && (
+                    <span className="tsd-score-normalized-badge text-xs font-semibold px-2 py-0.5 rounded bg-primary/10 text-primary">
+                      ~ {((Number(finalScoreInput) / dynamicMaxScore) * 10).toFixed(1)} / 10.0
+                    </span>
+                  )}
                 </div>
               </div>
 
@@ -2640,6 +2533,11 @@ export const TeacherSubmissionDetails: React.FC = () => {
                   className="tsd-score-input"
                 />
                 <span className="tsd-score-scale">/ {dynamicMaxScore}</span>
+                {finalScoreInput.trim() !== '' && !isNaN(Number(finalScoreInput)) && dynamicMaxScore > 0 && (
+                  <span className="tsd-score-normalized-badge text-xs font-semibold px-2 py-0.5 rounded bg-primary/10 text-primary">
+                    ~ {((Number(finalScoreInput) / dynamicMaxScore) * 10).toFixed(1)} / 10.0
+                  </span>
+                )}
               </div>
             </div>
 
@@ -2774,6 +2672,11 @@ export const TeacherSubmissionDetails: React.FC = () => {
                   className="tsd-score-input"
                 />
                 <span className="tsd-score-scale">/ {dynamicMaxScore}</span>
+                {finalScoreInput.trim() !== '' && !isNaN(Number(finalScoreInput)) && dynamicMaxScore > 0 && (
+                  <span className="tsd-score-normalized-badge text-xs font-semibold px-2 py-0.5 rounded bg-primary/10 text-primary">
+                    ~ {((Number(finalScoreInput) / dynamicMaxScore) * 10).toFixed(1)} / 10.0
+                  </span>
+                )}
               </div>
             </div>
 

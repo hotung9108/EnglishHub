@@ -1,0 +1,385 @@
+{
+  "baseline": "test/requirements/sources/final-srs-2026-11-21/SRS-final.pdf",
+  "decisions": [
+    "DEC-CLASS-CAPACITY",
+    "DEC-GRADE-ADJUST-AUDIT",
+    "DEC-GRADING-PRECISION"
+  ],
+  "policy": "Six techniques across applicable business rules; no requirement that all six apply to every UC. Model existence is not execution PASS.",
+  "equivalencePartitions": [
+    {
+      "domain": "class-form-capacity",
+      "requirement": "SRS-UC008",
+      "classes": [
+        {
+          "partition": "below minimum",
+          "representatives": [
+            -5,
+            0
+          ],
+          "expected": "inline error and disabled submit",
+          "cases": [
+            "EP_CLS_001"
+          ]
+        },
+        {
+          "partition": "valid",
+          "representatives": [
+            1,
+            50,
+            150
+          ],
+          "expected": "enabled submit",
+          "cases": [
+            "BVA_CLS_001"
+          ]
+        },
+        {
+          "partition": "above maximum",
+          "representatives": [
+            151,
+            999
+          ],
+          "expected": "inline error and disabled submit",
+          "cases": [
+            "EP_CLS_002"
+          ]
+        }
+      ]
+    },
+    {
+      "domain": "final-score-10",
+      "requirement": "SRS-UC024",
+      "classes": [
+        {
+          "partition": "negative",
+          "representatives": [
+            -0.1
+          ],
+          "cases": [
+            "BVA_GRD_002"
+          ]
+        },
+        {
+          "partition": "valid",
+          "representatives": [
+            0,
+            8.5,
+            10
+          ],
+          "cases": [
+            "BVA_GRD_001",
+            "CEG_JRN_001"
+          ]
+        },
+        {
+          "partition": "over maxScore",
+          "representatives": [
+            10.1
+          ],
+          "cases": [
+            "BVA_GRD_002"
+          ]
+        }
+      ]
+    }
+  ],
+  "boundaryValues": [
+    {
+      "domain": "capacity",
+      "points": [
+        0,
+        1,
+        150,
+        151
+      ],
+      "cases": [
+        "EP_CLS_001",
+        "EP_CLS_002",
+        "BVA_CLS_001"
+      ],
+      "limitation": "Valid UI values do not prove class creation or persistence; see separate class CRUD tests."
+    },
+    {
+      "domain": "score",
+      "points": [
+        -0.1,
+        0,
+        10,
+        10.1
+      ],
+      "cases": [
+        "BVA_GRD_001",
+        "BVA_GRD_002"
+      ],
+      "precision": "0.1 chosen test precision; no invented fixed score increment."
+    },
+    {
+      "domain": "document-size-bytes",
+      "points": [
+        10485760,
+        10485761
+      ],
+      "cases": [
+        "BVA_UPL_001"
+      ],
+      "scope": "Presigned URL validation, not actual binary size upload; exact/over binary storage verification is separate."
+    }
+  ],
+  "combinedEpBva": [
+    {
+      "partition": "below capacity",
+      "boundary": 0,
+      "representative": -5,
+      "case": "EP_CLS_001"
+    },
+    {
+      "partition": "valid capacity",
+      "boundary": [
+        1,
+        150
+      ],
+      "representative": 50,
+      "case": "BVA_CLS_001"
+    },
+    {
+      "partition": "above capacity",
+      "boundary": 151,
+      "representative": 999,
+      "case": "EP_CLS_002"
+    },
+    {
+      "partition": "valid score",
+      "boundary": [
+        0,
+        10
+      ],
+      "representative": 8.5,
+      "case": "BVA_GRD_001"
+    },
+    {
+      "partition": "invalid score",
+      "boundary": [
+        -0.1,
+        10.1
+      ],
+      "case": "BVA_GRD_002"
+    }
+  ],
+  "decisionTables": [
+    {
+      "id": "DT-ENROLL",
+      "requirement": "SRS-UC009",
+      "columns": [
+        "studentAlreadyEnrolled",
+        "classAt150",
+        "expected"
+      ],
+      "rules": [
+        {
+          "conditions": [
+            false,
+            false
+          ],
+          "expected": "add one and persist roster",
+          "cases": [
+            "MEM_001"
+          ]
+        },
+        {
+          "conditions": [
+            true,
+            false
+          ],
+          "expected": "reject duplicate; roster unchanged",
+          "cases": [
+            "MEM_002"
+          ]
+        },
+        {
+          "conditions": [
+            false,
+            true
+          ],
+          "expected": "disable picker; reject 151st; roster unchanged",
+          "cases": [
+            "DT_CLS_001"
+          ]
+        },
+        {
+          "conditions": [
+            true,
+            true
+          ],
+          "expected": "reject; roster unchanged",
+          "cases": [],
+          "status": "GAP_NOT_RUN"
+        }
+      ],
+      "note": "Global 150 limit is approved. Per-class configurable capacity rejection at API remains a separate source conflict; do not assert N=1 API rejection from UI description alone."
+    },
+    {
+      "id": "DT-ADJUST",
+      "requirement": "DEC-GRADE-ADJUST-AUDIT",
+      "rules": [
+        {
+          "scoreValid": true,
+          "reasonPresent": false,
+          "expected": "reject and preserve previous score",
+          "cases": [
+            "DT_GRD_001"
+          ]
+        },
+        {
+          "scoreValid": true,
+          "reasonPresent": true,
+          "expected": "save and record exact old/new score and reason",
+          "cases": [
+            "DT_GRD_001",
+            "JOURNEY_004"
+          ]
+        },
+        {
+          "scoreValid": false,
+          "reasonPresent": true,
+          "expected": "reject without changing official score",
+          "cases": [
+            "SCR_005_OUT_OF_RANGE"
+          ]
+        }
+      ]
+    }
+  ],
+  "stateTransitions": {
+    "requirement": "SRS-UC021 / SRS-UC023",
+    "states": [
+      "NO_ATTEMPT (UI, no database row)",
+      "IN_PROGRESS",
+      "SUBMITTED",
+      "GRADED"
+    ],
+    "transitions": [
+      {
+        "from": "NO_ATTEMPT",
+        "event": "POST /assignments/{id}/submissions",
+        "to": "IN_PROGRESS"
+      },
+      {
+        "from": "IN_PROGRESS",
+        "event": "submit module then parent",
+        "to": "SUBMITTED"
+      },
+      {
+        "from": "SUBMITTED",
+        "event": "teacher publishes exact grade",
+        "to": "GRADED",
+        "gradingRecordState": "COMPLETED"
+      },
+      {
+        "from": "SUBMITTED",
+        "event": "resubmit/edit module",
+        "to": "SUBMITTED",
+        "expected": "400/409; no mutation"
+      }
+    ],
+    "cases": [
+      "ST_SUB_001"
+    ],
+    "limitation": "Qase case 8003 also asks grade-before-submission; not silently claimed by the implemented negative transition."
+  },
+  "causeEffectGraph": {
+    "requirement": "SRS-UC024 / DEC-GRADE-ADJUST-AUDIT",
+    "causes": {
+      "C1": "student submitted valid uploaded media/document",
+      "C2": "teacher owns assignment",
+      "C3": "score within maxScore snapshot",
+      "C4": "reason supplied when changing official score",
+      "C5": "stored file is retrievable"
+    },
+    "effects": {
+      "E1": "official grade may be saved",
+      "E2": "student sees exact score and feedback",
+      "E3": "file/audio remains usable"
+    },
+    "relations": [
+      "E1 = C1 AND C2 AND C3 AND C4",
+      "E2 = E1 AND publication/readback succeeds",
+      "E3 = C1 AND C5"
+    ],
+    "constraints": [
+      "For first grading C4 is true by definition (adjustment reason not applicable).",
+      "C5 false must not be counted as playable/downloaded evidence.",
+      "A multi-role journey alone does not prove all causal combinations."
+    ],
+    "truthTable": [
+      {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "expected": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "cases": [
+          "CEG_JRN_001",
+          "CEG_JRN_002",
+          "JOURNEY_004"
+        ]
+      },
+      {
+        "C1": true,
+        "C2": true,
+        "C3": false,
+        "C4": true,
+        "C5": true,
+        "expected": [
+          "reject E1"
+        ],
+        "cases": [
+          "BVA_GRD_002"
+        ]
+      },
+      {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": false,
+        "C5": true,
+        "expected": [
+          "reject E1"
+        ],
+        "cases": [
+          "DT_GRD_001"
+        ]
+      },
+      {
+        "C1": true,
+        "C2": false,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "expected": [
+          "reject E1"
+        ],
+        "cases": [
+          "GRD_016"
+        ]
+      },
+      {
+        "C1": false,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": false,
+        "expected": [
+          "no successful publication"
+        ],
+        "cases": [],
+        "status": "REQUIREMENT_AND_PROCEDURE_REVIEW"
+      }
+    ]
+  }
+}

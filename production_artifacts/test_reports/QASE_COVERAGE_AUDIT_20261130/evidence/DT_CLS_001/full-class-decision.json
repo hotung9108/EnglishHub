@@ -1,0 +1,11 @@
+{
+  "before": 150,
+  "after": 151,
+  "rejected": {
+    "status": 201,
+    "data": {
+      "message": "Đã thêm học viên vào lớp.",
+      "memberId": 3453
+    }
+  }
+}

@@ -1,4 +1,5 @@
 import { httpClient } from '../core/client';
+import { apiCache } from '../core/cache';
 import { tokenStorage } from '../core/token-storage';
 import { environment } from '@/config/environment';
 import type { IHttpClient } from '../interfaces/http.interface';
@@ -134,6 +135,7 @@ export class AuthService {
 
   clearSession(): void {
     this.storage.clearTokens();
+    apiCache.invalidate();
     try {
       localStorage.removeItem(environment.auth.userKey);
     } catch {

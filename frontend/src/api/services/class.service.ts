@@ -56,6 +56,7 @@ export interface UpdateClassPayload {
   code?: string;
   level?: string;
   description?: string;
+  startDate?: string;
   endDate?: string;
   status?: ClassStatus;
   teacherId?: number;
@@ -111,6 +112,8 @@ export class ClassService {
 
   async list(params: ClassListParams = {}, options?: ApiRequestOptions): Promise<ClassListResponse> {
     const response = await this.http.get<ClassListResponse>(CLASSES_ENDPOINT, {
+      useCache: true,
+      cacheTtlMs: 30000,
       ...options,
       params: buildListParams({ page: params.page, limit: params.limit }, params.status ? { status: params.status } : {}),
     });
@@ -118,7 +121,11 @@ export class ClassService {
   }
 
   async getDetail(id: ClassId, options?: ApiRequestOptions): Promise<ClassDetail> {
-    return this.http.get<ClassDetail>(`${CLASSES_ENDPOINT}/${id}`, options);
+    return this.http.get<ClassDetail>(`${CLASSES_ENDPOINT}/${id}`, {
+      useCache: true,
+      cacheTtlMs: 30000,
+      ...options,
+    });
   }
 
   async create(payload: CreateClassPayload): Promise<CreatedClassResponse> {
@@ -134,7 +141,11 @@ export class ClassService {
   }
 
   async listMembers(id: ClassId, options?: ApiRequestOptions): Promise<ClassMember[]> {
-    const response = await this.http.get<ClassMemberListResponse>(`${CLASSES_ENDPOINT}/${id}/members`, options);
+    const response = await this.http.get<ClassMemberListResponse>(`${CLASSES_ENDPOINT}/${id}/members`, {
+      useCache: true,
+      cacheTtlMs: 30000,
+      ...options,
+    });
     return response.data ?? [];
   }
 

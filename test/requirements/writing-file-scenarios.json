@@ -1,0 +1,124 @@
+{
+  "source": "DEC-WRITING-DOCUMENT-WORDS",
+  "status": "AUTOMATED_AND_EXECUTED",
+  "scenarios": [
+    {
+      "id": "WRITING_SIZE_9999999",
+      "bytes": 9999999,
+      "expected": "ACCEPT_IF_VALID_CONTENT",
+      "automatedCaseId": "WRT_FILE_SIZE_BELOW",
+      "latestStatus": "PASSED"
+    },
+    {
+      "id": "WRITING_SIZE_10000000",
+      "bytes": 10000000,
+      "expected": "ACCEPT_IF_VALID_CONTENT",
+      "automatedCaseId": "WRT_FILE_SIZE_AT",
+      "latestStatus": "PASSED"
+    },
+    {
+      "id": "WRITING_SIZE_10000001",
+      "bytes": 10000001,
+      "expected": "REJECT",
+      "automatedCaseId": "WRT_FILE_SIZE_ABOVE",
+      "latestStatus": "FAILED"
+    },
+    {
+      "id": "WRITING_PDF_0_WORDS",
+      "format": "pdf",
+      "words": 0,
+      "expected": "REJECT",
+      "automatedCaseId": "WRT_PDF_WORDS_0",
+      "latestStatus": "FAILED"
+    },
+    {
+      "id": "WRITING_PDF_19_WORDS",
+      "format": "pdf",
+      "words": 19,
+      "expected": "REJECT",
+      "automatedCaseId": "WRT_PDF_WORDS_19",
+      "latestStatus": "FAILED"
+    },
+    {
+      "id": "WRITING_PDF_20_WORDS",
+      "format": "pdf",
+      "words": 20,
+      "expected": "REJECT",
+      "automatedCaseId": "WRT_PDF_WORDS_20",
+      "latestStatus": "FAILED"
+    },
+    {
+      "id": "WRITING_PDF_21_WORDS",
+      "format": "pdf",
+      "words": 21,
+      "expected": "ACCEPT_IF_VALID_FILE",
+      "automatedCaseId": "WRT_PDF_WORDS_21",
+      "latestStatus": "PASSED"
+    },
+    {
+      "id": "WRITING_DOCX_0_WORDS",
+      "format": "docx",
+      "words": 0,
+      "expected": "REJECT",
+      "automatedCaseId": "WRT_DOCX_WORDS_0",
+      "latestStatus": "FAILED"
+    },
+    {
+      "id": "WRITING_DOCX_19_WORDS",
+      "format": "docx",
+      "words": 19,
+      "expected": "REJECT",
+      "automatedCaseId": "WRT_DOCX_WORDS_19",
+      "latestStatus": "FAILED"
+    },
+    {
+      "id": "WRITING_DOCX_20_WORDS",
+      "format": "docx",
+      "words": 20,
+      "expected": "REJECT",
+      "automatedCaseId": "WRT_DOCX_WORDS_20",
+      "latestStatus": "FAILED"
+    },
+    {
+      "id": "WRITING_DOCX_21_WORDS",
+      "format": "docx",
+      "words": 21,
+      "expected": "ACCEPT_IF_VALID_FILE",
+      "automatedCaseId": "WRT_DOCX_WORDS_21",
+      "latestStatus": "PASSED"
+    },
+    {
+      "id": "WRITING_FORMAT_TXT",
+      "format": "txt",
+      "expected": "SUPPORTED",
+      "fixture": "valid >20-word document",
+      "automatedCaseId": "WRT_FILE_FORMAT_TXT",
+      "latestStatus": "FAILED"
+    },
+    {
+      "id": "WRITING_FORMAT_DOC",
+      "format": "doc",
+      "expected": "SUPPORTED",
+      "fixture": "valid >20-word document",
+      "automatedCaseId": "WRT_FILE_FORMAT_DOC",
+      "latestStatus": "PASSED"
+    },
+    {
+      "id": "WRITING_FORMAT_PDF",
+      "format": "pdf",
+      "expected": "SUPPORTED",
+      "fixture": "valid >20-word document",
+      "automatedCaseId": "WRT_FILE_FORMAT_PDF",
+      "latestStatus": "PASSED"
+    },
+    {
+      "id": "WRITING_FORMAT_DOCX",
+      "format": "docx",
+      "expected": "SUPPORTED",
+      "fixture": "valid >20-word document",
+      "automatedCaseId": "WRT_FILE_FORMAT_DOCX",
+      "latestStatus": "PASSED"
+    }
+  ],
+  "report": "../../production_artifacts/test_reports/FULL_CONFIRMED_2026-11-20/index.html"
+}

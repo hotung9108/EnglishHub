@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-05T06:29:35.975Z",
+  "run": 54,
+  "cases": 1,
+  "uniqueCases": 1,
+  "attachments": 1,
+  "results": [
+    {
+      "filename": "UC35-tablet-UC002-LOGOUT_004.zip",
+      "bytes": 2432110,
+      "sha256": "cf2a7018ef52be6330e17e13efeb61e0dd41c72c24022fba40ac21f67ab7f98a",
+      "verified": true
+    }
+  ],
+  "runStats": {
+    "total": 1,
+    "statuses": {
+      "passed": 1
+    },
+    "untested": 0,
+    "passed": 1,
+    "failed": 0,
+    "blocked": 0,
+    "skipped": 0,
+    "retest": 0,
+    "in_progress": 0,
+    "invalid": 0
+  }
+}

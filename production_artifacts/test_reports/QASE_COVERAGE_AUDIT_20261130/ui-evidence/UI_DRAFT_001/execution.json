@@ -1,0 +1,83 @@
+{
+  "id": "UI_DRAFT_001",
+  "title": "Draft is distinguished from closed in teacher list",
+  "requirement": "UC011",
+  "requirementDecisionIds": [
+    "SRS-UC011",
+    "DEC-ASSIGN-DRAFT-HIDDEN"
+  ],
+  "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+  "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+  "steps": "Prepare a DRAFT and CLOSED assignment → open exact cards → compare labels to persisted statuses.",
+  "expected": "Draft and closed statuses are distinguishable and accurately labelled.",
+  "startedAt": "2026-11-30T13:47:03.518Z",
+  "log": [
+    {
+      "phase": "Setup",
+      "description": "Start isolated WebDriver session",
+      "at": "2026-11-30T13:47:03.519Z",
+      "status": "PASSED",
+      "durationMs": 516
+    },
+    {
+      "phase": "Setup",
+      "description": "Prepare prerequisites and isolated fixture",
+      "at": "2026-11-30T13:47:04.036Z",
+      "status": "PASSED",
+      "durationMs": 799
+    },
+    {
+      "phase": "Execution",
+      "description": "Login as dedicated teacher fixture",
+      "at": "2026-11-30T13:47:04.836Z",
+      "status": "PASSED",
+      "durationMs": 2103
+    },
+    {
+      "phase": "Execution",
+      "description": "Compare exact draft card in class view against persisted status",
+      "at": "2026-11-30T13:47:07.016Z",
+      "status": "FAILED",
+      "error": "AssertionError: Exact draft card must have a draft label; filter option labels are not evidence",
+      "stack": "AssertionError [ERR_ASSERTION]: Exact draft card must have a draft label; filter option labels are not evidence\n    at file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/ui-audit.js:97:727\n    at async Object.step (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:76:25)\n    at async scenario.item.ctx.pool.assignment.status (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/flows/ui-audit.js:97:115)\n    at async Object.run (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/ui/ui.js:117:7)\n    at async executeCase (file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/common/runner/core.js:103:5)\n    at async file:///D:/ki7/prj1/BTL_PRJ1/EnglishHub/test/selenium/tools/run-ui-audit.mjs:33:16",
+      "durationMs": 2239
+    },
+    {
+      "phase": "Cleanup",
+      "description": "Close WebDriver session",
+      "at": "2026-11-30T13:47:09.428Z",
+      "status": "PASSED",
+      "durationMs": 39
+    }
+  ],
+  "screenshots": [
+    "UI_DRAFT_001/001-step.png",
+    "UI_DRAFT_001/002-failure.png",
+    "UI_DRAFT_001/003-final.png"
+  ],
+  "evidence": [
+    "UI_DRAFT_001/draft-row.json",
+    "UI_DRAFT_001/draft-class-row.json",
+    "UI_DRAFT_001/browser-network-and-loading.json",
+    "UI_DRAFT_001/api-responses.json"
+  ],
+  "actualData": {
+    "item": {
+      "message": "Tạo bài tập thành công.",
+      "id": 2263,
+      "moduleId": 2341,
+      "title": "SEL1796046340755031cf2-WRITING-ab35dad60a",
+      "skill": "WRITING",
+      "instructions": "SRS WRITING: describe daily practice in English.",
+      "questions": [],
+      "classId": 793,
+      "owner": "teacher",
+      "maxSubmissions": 2
+    }
+  },
+  "status": "FAILED",
+  "reason": "AssertionError: Exact draft card must have a draft label; filter option labels are not evidence",
+  "failureType": "ASSERTION_MISMATCH",
+  "durationMs": 5950,
+  "finishedAt": "2026-11-30T13:47:09.468Z"
+}

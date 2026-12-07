@@ -1,0 +1,2095 @@
+{
+  "generatedAt": "2026-11-30T14:40:10.553553+00:00",
+  "currentProcedureSha256": "3bde2d66ed1cb2dad17d8ecd062685038f3db69af26410fea901defcd636df23",
+  "cases": [
+    {
+      "id": "UI_NAV_001",
+      "title": "Dashboard account shortcut reaches account management",
+      "requirement": "UC004",
+      "requirementDecisionIds": [
+        "SRS-UC004"
+      ],
+      "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+      "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+      "steps": "Admin dashboard → click Quản lý tài khoản → inspect URL and rendered content → reload.",
+      "expected": "Account management renders at a valid account route; no NotFound.",
+      "qaseId": 8017,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8017",
+      "executionStatus": "FAILED",
+      "reason": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ '/admin/users'\n- '/admin/accounts'\n          ^\n",
+      "sourceRun": "ui-audit-2026-11-30T14-38-41-226Z",
+      "procedureSha256": "3bde2d66ed1cb2dad17d8ecd062685038f3db69af26410fea901defcd636df23",
+      "matchesCurrentProcedure": true,
+      "evidence": "ui-evidence/UI_NAV_001/execution.json",
+      "checkpoints": [
+        {
+          "description": "Login as dedicated admin fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Check other Dashboard shortcuts and KPI cards through real clicks",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Click dashboard account shortcut and inspect destination",
+          "status": "FAILED",
+          "error": "AssertionError: Expected values to be strictly equal:\n+ actual - expected\n\n+ '/admin/users'\n- '/admin/accounts'\n          ^\n"
+        }
+      ],
+      "journey": null
+    },
+    {
+      "id": "UI_ACC_001",
+      "title": "Role filter counts agree with global paginated totals",
+      "requirement": "UC004",
+      "requirementDecisionIds": [
+        "SRS-UC004"
+      ],
+      "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+      "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+      "steps": "Open Accounts with >10 records → read all role badges → compare role-scoped server totals → change role and reset.",
+      "expected": "Displayed role totals equal the complete matching dataset, independently of current page.",
+      "qaseId": 8018,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8018",
+      "executionStatus": "FAILED",
+      "reason": "AssertionError: Student total must cover all pages\n\n6 !== 56\n",
+      "sourceRun": "ui-audit-2026-11-30T13-45-40-752Z",
+      "procedureSha256": "72acbd4d3fc3b7f4b01b53beed9da91595efba6f81cd50e91e7ac7717eaf67e8",
+      "matchesCurrentProcedure": false,
+      "evidence": "ui-evidence/UI_ACC_001/execution.json",
+      "checkpoints": [
+        {
+          "description": "Login as dedicated admin fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Compare visible role counts to independent server totals",
+          "status": "FAILED",
+          "error": "AssertionError: Student total must cover all pages\n\n6 !== 56\n"
+        }
+      ],
+      "journey": null
+    },
+    {
+      "id": "UI_ACC_002",
+      "title": "Status filter finds matching records beyond first page",
+      "requirement": "UC004",
+      "requirementDecisionIds": [
+        "SRS-UC004"
+      ],
+      "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+      "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+      "steps": "Create >page-size dedicated users, with an older locked user → search unique run prefix → select Locked → inspect rows, totals and network → reload.",
+      "expected": "Locked filter includes every matching user in its result pages and reports matching totals.",
+      "qaseId": 8019,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8019",
+      "executionStatus": "FAILED",
+      "reason": "AssertionError: Known matching locked account beyond page1 must be reachable in filtered result",
+      "sourceRun": "ui-audit-2026-11-30T13-45-40-752Z",
+      "procedureSha256": "72acbd4d3fc3b7f4b01b53beed9da91595efba6f81cd50e91e7ac7717eaf67e8",
+      "matchesCurrentProcedure": false,
+      "evidence": "ui-evidence/UI_ACC_002/execution.json",
+      "checkpoints": [
+        {
+          "description": "Login as dedicated admin fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Prepare multi-page dataset with a locked user outside first page",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Filter dedicated dataset and verify locked user is reachable",
+          "status": "FAILED",
+          "error": "AssertionError: Known matching locked account beyond page1 must be reachable in filtered result"
+        }
+      ],
+      "journey": null
+    },
+    {
+      "id": "UI_CLASS_001",
+      "title": "Create class through UI and verify teacher and student visibility",
+      "requirement": "UC008",
+      "requirementDecisionIds": [
+        "SRS-UC008",
+        "DEC-CLASS-DATE-ORDER",
+        "DEC-CLASS-CODE-POLICY"
+      ],
+      "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+      "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+      "steps": "Admin creates unique class using wizard, assigns teacher, adds owned student → teacher and student open own class lists → reload.",
+      "expected": "Dates, assigned teacher and membership persist; exact class visible to both roles.",
+      "qaseId": 8020,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8020",
+      "executionStatus": "PASSED",
+      "reason": null,
+      "sourceRun": "ui-audit-2026-11-30T13-43-09-432Z",
+      "procedureSha256": "62d64c4c4c3b9b30e5bc7c403506d64535e9db28384c816818134aa4fcc6b84c",
+      "matchesCurrentProcedure": false,
+      "evidence": "ui-evidence/UI_CLASS_001/execution.json",
+      "checkpoints": [
+        {
+          "description": "Login as dedicated admin fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Create class through wizard and verify persisted dates and teacher",
+          "status": "PASSED",
+          "error": null
+        }
+      ],
+      "journey": null
+    },
+    {
+      "id": "UI_CLASS_002",
+      "title": "Class settings expose editable training dates",
+      "requirement": "UC008",
+      "requirementDecisionIds": [
+        "SRS-UC008",
+        "DEC-CLASS-DATE-ORDER"
+      ],
+      "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+      "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+      "steps": "Open owned class → settings → inspect date controls → change and save → reload and compare API.",
+      "expected": "Training dates can be edited where required and persist; invalid order is rejected.",
+      "qaseId": 8021,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8021",
+      "executionStatus": "FAILED",
+      "reason": "AssertionError: Class settings must expose start and end dates for training-period editing\n\n0 !== 2\n",
+      "sourceRun": "ui-audit-2026-11-30T13-45-40-752Z",
+      "procedureSha256": "72acbd4d3fc3b7f4b01b53beed9da91595efba6f81cd50e91e7ac7717eaf67e8",
+      "matchesCurrentProcedure": false,
+      "evidence": "ui-evidence/UI_CLASS_002/execution.json",
+      "checkpoints": [
+        {
+          "description": "Login as dedicated admin fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Inspect settings for training date controls",
+          "status": "FAILED",
+          "error": "AssertionError: Class settings must expose start and end dates for training-period editing\n\n0 !== 2\n"
+        }
+      ],
+      "journey": null
+    },
+    {
+      "id": "UI_CLASS_003",
+      "title": "Class archive and lifecycle are assessed against requirements",
+      "requirement": "UC008",
+      "requirementDecisionIds": [
+        "SRS-UC008",
+        "DEC-CLASS-LIFECYCLE"
+      ],
+      "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+      "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+      "steps": "Inspect class list filters and archive → close owned class → reload → reopen → inspect student visibility.",
+      "expected": "Close/reopen persists; archive/cancel removal remains a proposed scope change.",
+      "qaseId": 8022,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8022",
+      "executionStatus": "PASSED",
+      "reason": null,
+      "sourceRun": "ui-audit-2026-11-30T13-45-40-752Z",
+      "procedureSha256": "72acbd4d3fc3b7f4b01b53beed9da91595efba6f81cd50e91e7ac7717eaf67e8",
+      "matchesCurrentProcedure": false,
+      "evidence": "ui-evidence/UI_CLASS_003/execution.json",
+      "checkpoints": [
+        {
+          "description": "Login as dedicated admin fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Inspect list and archive, then close and reopen owned class",
+          "status": "PASSED",
+          "error": null
+        }
+      ],
+      "journey": null
+    },
+    {
+      "id": "UI_TCHR_001",
+      "title": "Teacher creation with explicit password supports login",
+      "requirement": "UC006",
+      "requirementDecisionIds": [
+        "SRS-UC006",
+        "DEC-PASSWORD-COMPLEXITY"
+      ],
+      "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+      "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+      "steps": "Create teacher via wizard with explicit password → verify saved account → login in clean session → reload.",
+      "expected": "Exact created teacher can log in; persisted role and email match.",
+      "qaseId": 8023,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8023",
+      "executionStatus": "PASSED",
+      "reason": null,
+      "sourceRun": "ui-audit-2026-11-30T14-38-41-226Z",
+      "procedureSha256": "3bde2d66ed1cb2dad17d8ecd062685038f3db69af26410fea901defcd636df23",
+      "matchesCurrentProcedure": true,
+      "evidence": "ui-evidence/UI_TCHR_001/execution.json",
+      "checkpoints": [
+        {
+          "description": "Login as dedicated admin fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Create teacher via UI and log in as exact account",
+          "status": "PASSED",
+          "error": null
+        }
+      ],
+      "journey": null
+    },
+    {
+      "id": "UI_TCHR_002",
+      "title": "Blank teacher password: observe actual provisioning and communication",
+      "requirement": "UC006",
+      "requirementDecisionIds": [
+        "SRS-UC006"
+      ],
+      "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+      "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+      "steps": "Leave password blank → inspect hint and confirmation → save → inspect response securely → test documented fallback login.",
+      "expected": "Record whether random/default password is used and whether operator is informed; do not invent provisioning policy.",
+      "qaseId": 8024,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8024",
+      "executionStatus": "BLOCKED",
+      "reason": "Blocked: Provisioning behavior captured; approval source for blank-password communication/security policy must be resolved before acceptance.",
+      "sourceRun": "ui-audit-2026-11-30T13-45-40-752Z",
+      "procedureSha256": "72acbd4d3fc3b7f4b01b53beed9da91595efba6f81cd50e91e7ac7717eaf67e8",
+      "matchesCurrentProcedure": false,
+      "evidence": "ui-evidence/UI_TCHR_002/execution.json",
+      "checkpoints": [
+        {
+          "description": "Login as dedicated admin fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Observe blank-password creation and login with UI documented default",
+          "status": "BLOCKED",
+          "error": "Blocked: Provisioning behavior captured; approval source for blank-password communication/security policy must be resolved before acceptance."
+        }
+      ],
+      "journey": null
+    },
+    {
+      "id": "UI_STDT_001",
+      "title": "Student code control and UI creation persistence",
+      "requirement": "UC007",
+      "requirementDecisionIds": [
+        "SRS-UC007",
+        "DEC-STUDENT-CODE-AUTO"
+      ],
+      "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+      "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+      "steps": "Inspect student-code field → create student through UI → verify studentCode/userCode → login and reload.",
+      "expected": "Code follows approved read-only/generated policy; recorded API values distinguished from display IDs.",
+      "qaseId": 8025,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8025",
+      "executionStatus": "FAILED",
+      "reason": "AssertionError: The input did not match the regular expression /^STD\\d{6}$/. Input:\n\n'STU20261128'\n",
+      "sourceRun": "ui-audit-2026-11-30T13-47-03-504Z",
+      "procedureSha256": "4ddc157509f58b932dc20d9c17668dd0666fbfbdf9c6db60f3b987ded8192214",
+      "matchesCurrentProcedure": false,
+      "evidence": "ui-evidence/UI_STDT_001/execution.json",
+      "checkpoints": [
+        {
+          "description": "Login as dedicated admin fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Create student and inspect persisted code",
+          "status": "FAILED",
+          "error": "AssertionError: The input did not match the regular expression /^STD\\d{6}$/. Input:\n\n'STU20261128'\n"
+        }
+      ],
+      "journey": null
+    },
+    {
+      "id": "UI_MEMBER_001",
+      "title": "Teacher sees exact member email",
+      "requirement": "UC009",
+      "requirementDecisionIds": [
+        "SRS-UC009"
+      ],
+      "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+      "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+      "steps": "Teacher opens owned class → member list → locate dedicated student → compare email with source → reload.",
+      "expected": "Dedicated student row displays exact email, not blank or another account.",
+      "qaseId": 8026,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8026",
+      "executionStatus": "FAILED",
+      "reason": "AssertionError: Exact member email must be visible",
+      "sourceRun": "ui-audit-2026-11-30T13-45-40-752Z",
+      "procedureSha256": "72acbd4d3fc3b7f4b01b53beed9da91595efba6f81cd50e91e7ac7717eaf67e8",
+      "matchesCurrentProcedure": false,
+      "evidence": "ui-evidence/UI_MEMBER_001/execution.json",
+      "checkpoints": [
+        {
+          "description": "Login as dedicated teacher fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Inspect member row and compare exact email",
+          "status": "FAILED",
+          "error": "AssertionError: Exact member email must be visible"
+        }
+      ],
+      "journey": null
+    },
+    {
+      "id": "UI_DRAFT_001",
+      "title": "Draft is distinguished from closed in teacher list",
+      "requirement": "UC011",
+      "requirementDecisionIds": [
+        "SRS-UC011",
+        "DEC-ASSIGN-DRAFT-HIDDEN"
+      ],
+      "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+      "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+      "steps": "Prepare a DRAFT and CLOSED assignment → open exact cards → compare labels to persisted statuses.",
+      "expected": "Draft and closed statuses are distinguishable and accurately labelled.",
+      "qaseId": 8027,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8027",
+      "executionStatus": "FAILED",
+      "reason": "AssertionError: Exact draft card must have a draft label; filter option labels are not evidence",
+      "sourceRun": "ui-audit-2026-11-30T13-45-40-752Z",
+      "procedureSha256": "72acbd4d3fc3b7f4b01b53beed9da91595efba6f81cd50e91e7ac7717eaf67e8",
+      "matchesCurrentProcedure": false,
+      "evidence": "ui-evidence/UI_DRAFT_001/execution.json",
+      "checkpoints": [
+        {
+          "description": "Login as dedicated teacher fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Compare exact draft card in class view against persisted status",
+          "status": "FAILED",
+          "error": "AssertionError: Exact draft card must have a draft label; filter option labels are not evidence"
+        }
+      ],
+      "journey": null
+    },
+    {
+      "id": "UI_IDENT_001",
+      "title": "Inspect class, teacher and student code controls against approved policy",
+      "requirement": "UC007",
+      "requirementDecisionIds": [
+        "DEC-STUDENT-CODE-AUTO",
+        "DEC-CLASS-CODE-POLICY",
+        "DEC-IDENTITY-EMAIL-USERCODE"
+      ],
+      "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+      "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+      "steps": "Open each create wizard without saving → record labels, readonly/disabled/default values → compare DTO, entity and migration → distinguish input from generated display ID.",
+      "expected": "Student code is generated and readonly/disabled. Class code remains permitted by PM. Teacher-code removal remains a proposal unless a persistence contract is approved.",
+      "qaseId": 8028,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8028",
+      "executionStatus": "PASSED",
+      "reason": null,
+      "sourceRun": "ui-audit-2026-11-30T13-45-40-752Z",
+      "procedureSha256": "72acbd4d3fc3b7f4b01b53beed9da91595efba6f81cd50e91e7ac7717eaf67e8",
+      "matchesCurrentProcedure": false,
+      "evidence": "ui-evidence/UI_IDENT_001/execution.json",
+      "checkpoints": [
+        {
+          "description": "Login as dedicated admin fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Inspect all three identity forms and record controls",
+          "status": "PASSED",
+          "error": null
+        }
+      ],
+      "journey": null
+    },
+    {
+      "id": "UI_WINDOW_001",
+      "title": "Assignment opening/submission dates are traced to business rules",
+      "requirement": "UC012",
+      "requirementDecisionIds": [
+        "SRS-UC012",
+        "SRS-UC022",
+        "DEC-ASSIGN-REOPEN"
+      ],
+      "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+      "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+      "steps": "Teacher opens create form → inspect open/close controls → compare retake window rule and closed-assignment behavior in E2E.",
+      "expected": "Record fields and requirement sources. Removing the window is a proposal, not an approved product defect.",
+      "qaseId": 8029,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8029",
+      "executionStatus": "BLOCKED",
+      "reason": "Blocked: Submission window is present and supported by UC022/open-close contract. Removal is a scope proposal, not a confirmed bug.",
+      "sourceRun": "ui-audit-2026-11-30T13-47-03-504Z",
+      "procedureSha256": "4ddc157509f58b932dc20d9c17668dd0666fbfbdf9c6db60f3b987ded8192214",
+      "matchesCurrentProcedure": false,
+      "evidence": "ui-evidence/UI_WINDOW_001/execution.json",
+      "checkpoints": [
+        {
+          "description": "Login as dedicated teacher fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Inspect actual submission window controls",
+          "status": "BLOCKED",
+          "error": "Blocked: Submission window is present and supported by UC022/open-close contract. Removal is a scope proposal, not a confirmed bug."
+        }
+      ],
+      "journey": null
+    },
+    {
+      "id": "UI_E2E_READING",
+      "title": "UI journey READING: teacher draft/publish → student submit → teacher grade → student result/retake",
+      "requirement": "UC027",
+      "requirementDecisionIds": [
+        "DEC-ASSIGN-DRAFT-HIDDEN",
+        "DEC-ATTEMPT-CONFIG",
+        "DEC-ANSWER-CAMELCASE",
+        "DEC-GRADING-FEEDBACK"
+      ],
+      "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+      "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+      "steps": "Create draft via teacher UI → student list and direct URL denied → publish via UI → correct student sees exact assignment → outsider denied → student completes skill and submits → teacher verifies content and grades where manual → student exact result after reload → next attempt independent → cap prevents additional attempt.",
+      "expected": "Each lifecycle transition and exact cross-role data are verified. Answer exposure while retries remain is recorded separately against approved disclosure policy.",
+      "qaseId": 8030,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8030",
+      "executionStatus": "FAILED",
+      "reason": "AssertionError: Parent status must agree with completed published grading\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+      "sourceRun": "ui-audit-2026-11-30T13-47-03-504Z",
+      "procedureSha256": "4ddc157509f58b932dc20d9c17668dd0666fbfbdf9c6db60f3b987ded8192214",
+      "matchesCurrentProcedure": false,
+      "evidence": "ui-evidence/UI_E2E_READING/execution.json",
+      "checkpoints": [
+        {
+          "description": "Login as dedicated teacher fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Teacher creates READING DRAFT entirely through UI",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Mở form, nhập dữ liệu READING",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Lưu nháp, kiểm tra danh sách và API",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Student cannot list or read draft; check actual denial UI",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Teacher publishes draft through UI, student sees it and outsider cannot access",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Student completes actual READING controls and submits via UI",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Teacher verifies exact submission, publishes manual grade; student reads exact result",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Inspect answer exposure and new-attempt isolation while retries remain",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Cap reached: UI and server reject third attempt without creating data",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Closed assignment prevents another in-class student starting via UI and server",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Final consistency: published grading and submission status agree",
+          "status": "FAILED",
+          "error": "AssertionError: Parent status must agree with completed published grading\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n"
+        }
+      ],
+      "journey": {
+        "assignmentId": 2265,
+        "moduleId": 2343,
+        "skill": "READING",
+        "maxSubmissions": 2,
+        "firstSubmissionId": 1667,
+        "parentStatus": "SUBMITTED"
+      }
+    },
+    {
+      "id": "UI_E2E_LISTENING",
+      "title": "UI journey LISTENING: teacher draft/publish → student submit → teacher grade → student result/retake",
+      "requirement": "UC028",
+      "requirementDecisionIds": [
+        "DEC-ASSIGN-DRAFT-HIDDEN",
+        "DEC-ATTEMPT-CONFIG",
+        "DEC-ANSWER-CAMELCASE",
+        "DEC-GRADING-FEEDBACK"
+      ],
+      "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+      "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+      "steps": "Create draft via teacher UI → student list and direct URL denied → publish via UI → correct student sees exact assignment → outsider denied → student completes skill and submits → teacher verifies content and grades where manual → student exact result after reload → next attempt independent → cap prevents additional attempt.",
+      "expected": "Each lifecycle transition and exact cross-role data are verified. Answer exposure while retries remain is recorded separately against approved disclosure policy.",
+      "qaseId": 8031,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8031",
+      "executionStatus": "FAILED",
+      "reason": "AssertionError: Parent status must agree with completed published grading\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+      "sourceRun": "ui-audit-2026-11-30T13-47-03-504Z",
+      "procedureSha256": "4ddc157509f58b932dc20d9c17668dd0666fbfbdf9c6db60f3b987ded8192214",
+      "matchesCurrentProcedure": false,
+      "evidence": "ui-evidence/UI_E2E_LISTENING/execution.json",
+      "checkpoints": [
+        {
+          "description": "Login as dedicated teacher fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Teacher creates LISTENING DRAFT entirely through UI",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Mở form, nhập dữ liệu LISTENING",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Lưu nháp, kiểm tra danh sách và API",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Student cannot list or read draft; check actual denial UI",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Teacher publishes draft through UI, student sees it and outsider cannot access",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Student completes actual LISTENING controls and submits via UI",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Teacher verifies exact submission, publishes manual grade; student reads exact result",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Inspect answer exposure and new-attempt isolation while retries remain",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Cap reached: UI and server reject third attempt without creating data",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Closed assignment prevents another in-class student starting via UI and server",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Final consistency: published grading and submission status agree",
+          "status": "FAILED",
+          "error": "AssertionError: Parent status must agree with completed published grading\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n"
+        }
+      ],
+      "journey": {
+        "assignmentId": 2267,
+        "moduleId": 2345,
+        "skill": "LISTENING",
+        "maxSubmissions": 2,
+        "firstSubmissionId": 1671,
+        "parentStatus": "SUBMITTED"
+      }
+    },
+    {
+      "id": "UI_E2E_WRITING",
+      "title": "UI journey WRITING: teacher draft/publish → student submit → teacher grade → student result/retake",
+      "requirement": "UC024",
+      "requirementDecisionIds": [
+        "DEC-ASSIGN-DRAFT-HIDDEN",
+        "DEC-ATTEMPT-CONFIG",
+        "DEC-ANSWER-CAMELCASE",
+        "DEC-GRADING-FEEDBACK"
+      ],
+      "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+      "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+      "steps": "Create draft via teacher UI → student list and direct URL denied → publish via UI → correct student sees exact assignment → outsider denied → student completes skill and submits → teacher verifies content and grades where manual → student exact result after reload → next attempt independent → cap prevents additional attempt.",
+      "expected": "Each lifecycle transition and exact cross-role data are verified. Answer exposure while retries remain is recorded separately against approved disclosure policy.",
+      "qaseId": 8032,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8032",
+      "executionStatus": "FAILED",
+      "reason": "AssertionError: Parent status must agree with completed published grading\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+      "sourceRun": "ui-audit-2026-11-30T13-47-03-504Z",
+      "procedureSha256": "4ddc157509f58b932dc20d9c17668dd0666fbfbdf9c6db60f3b987ded8192214",
+      "matchesCurrentProcedure": false,
+      "evidence": "ui-evidence/UI_E2E_WRITING/execution.json",
+      "checkpoints": [
+        {
+          "description": "Login as dedicated teacher fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Teacher creates WRITING DRAFT entirely through UI",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Mở form, nhập dữ liệu WRITING",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Lưu nháp, kiểm tra danh sách và API",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Student cannot list or read draft; check actual denial UI",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Teacher publishes draft through UI, student sees it and outsider cannot access",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Student completes actual WRITING controls and submits via UI",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Teacher verifies exact submission, publishes manual grade; student reads exact result",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Inspect answer exposure and new-attempt isolation while retries remain",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Cap reached: UI and server reject third attempt without creating data",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Closed assignment prevents another in-class student starting via UI and server",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Final consistency: published grading and submission status agree",
+          "status": "FAILED",
+          "error": "AssertionError: Parent status must agree with completed published grading\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n"
+        }
+      ],
+      "journey": {
+        "assignmentId": 2268,
+        "moduleId": 2346,
+        "skill": "WRITING",
+        "maxSubmissions": 2,
+        "firstSubmissionId": 1673,
+        "parentStatus": "SUBMITTED"
+      }
+    },
+    {
+      "id": "UI_E2E_SPEAKING",
+      "title": "UI journey SPEAKING: teacher draft/publish → student submit → teacher grade → student result/retake",
+      "requirement": "UC024",
+      "requirementDecisionIds": [
+        "DEC-ASSIGN-DRAFT-HIDDEN",
+        "DEC-ATTEMPT-CONFIG",
+        "DEC-ANSWER-CAMELCASE",
+        "DEC-GRADING-FEEDBACK"
+      ],
+      "precondition": "Staging; dedicated synthetic users and owned fixtures; Chrome 1366×768.",
+      "testData": "Unique run prefix; credentials supplied by environment and redacted.",
+      "steps": "Create draft via teacher UI → student list and direct URL denied → publish via UI → correct student sees exact assignment → outsider denied → student completes skill and submits → teacher verifies content and grades where manual → student exact result after reload → next attempt independent → cap prevents additional attempt.",
+      "expected": "Each lifecycle transition and exact cross-role data are verified. Answer exposure while retries remain is recorded separately against approved disclosure policy.",
+      "qaseId": 8033,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8033",
+      "executionStatus": "FAILED",
+      "reason": "AssertionError: Parent status must agree with completed published grading\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n",
+      "sourceRun": "ui-audit-2026-11-30T13-47-03-504Z",
+      "procedureSha256": "4ddc157509f58b932dc20d9c17668dd0666fbfbdf9c6db60f3b987ded8192214",
+      "matchesCurrentProcedure": false,
+      "evidence": "ui-evidence/UI_E2E_SPEAKING/execution.json",
+      "checkpoints": [
+        {
+          "description": "Login as dedicated teacher fixture",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Teacher creates SPEAKING DRAFT entirely through UI",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Mở form, nhập dữ liệu SPEAKING",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Lưu nháp, kiểm tra danh sách và API",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Student cannot list or read draft; check actual denial UI",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Teacher publishes draft through UI, student sees it and outsider cannot access",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Student completes actual SPEAKING controls and submits via UI",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Teacher verifies exact submission, publishes manual grade; student reads exact result",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Inspect answer exposure and new-attempt isolation while retries remain",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Cap reached: UI and server reject third attempt without creating data",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Closed assignment prevents another in-class student starting via UI and server",
+          "status": "PASSED",
+          "error": null
+        },
+        {
+          "description": "Final consistency: published grading and submission status agree",
+          "status": "FAILED",
+          "error": "AssertionError: Parent status must agree with completed published grading\n+ actual - expected\n\n+ 'SUBMITTED'\n- 'GRADED'\n"
+        }
+      ],
+      "journey": {
+        "assignmentId": 2269,
+        "moduleId": 2347,
+        "skill": "SPEAKING",
+        "maxSubmissions": 2,
+        "firstSubmissionId": 1675,
+        "parentStatus": "SUBMITTED"
+      }
+    }
+  ],
+  "hashes": [
+    {
+      "path": "ui-evidence/UI_NAV_001/dashboard-shortcut-3.json",
+      "sha256": "dbfef3c42512bad7cf099ae1bf9e3c8a0f4c87362e58a4d633347ac1820f97c7"
+    },
+    {
+      "path": "ui-evidence/UI_NAV_001/001-step.png",
+      "sha256": "b8ae988f69790c105d7588367c027132077a719de6125c7ccad3c218a527bef0"
+    },
+    {
+      "path": "ui-evidence/UI_NAV_001/dashboard-kpi-3.json",
+      "sha256": "aebb4eb0b05ae11e68a52cc12e18ba97394121ea67acfe816383de95b1e585fc"
+    },
+    {
+      "path": "ui-evidence/UI_NAV_001/dashboard-shortcut-0.json",
+      "sha256": "1250f44875ecfd6c22fd713e0cead85149978ef77314182cd63643f1ffeee624"
+    },
+    {
+      "path": "ui-evidence/UI_NAV_001/dashboard-shortcut-1.json",
+      "sha256": "bc4370062e0becd08aab7d0c8bb05081c7bb1eddb3b599f386aec1c2e560d152"
+    },
+    {
+      "path": "ui-evidence/UI_NAV_001/dashboard-kpi-0.json",
+      "sha256": "9d864f291aa04aace63eb706d438ee5eaef20f9d4466281ee2d0a0f8ba0803b5"
+    },
+    {
+      "path": "ui-evidence/UI_NAV_001/shortcut-destination.json",
+      "sha256": "42df9b78dc9a67c6b6ccac8ec945db58a4c0e9fc36782c81294df349b1d5d9db"
+    },
+    {
+      "path": "ui-evidence/UI_NAV_001/browser-network-and-loading.json",
+      "sha256": "e6ef03f497bb5174b18ec949e304f64774e69ecb2fa1bb7169aa6e236e5fb6c3"
+    },
+    {
+      "path": "ui-evidence/UI_NAV_001/dashboard-kpi-2.json",
+      "sha256": "45f969a47ef8e45c9e635ff63b9438e1eb4a49f2dc1ef9cd7092ea21ffee50b6"
+    },
+    {
+      "path": "ui-evidence/UI_NAV_001/003-failure.png",
+      "sha256": "40cad2079a8ffa76049d7302511b34bdcba0f5e6e71a6e8ed1e456a29f33a25c"
+    },
+    {
+      "path": "ui-evidence/UI_NAV_001/dashboard-shortcut-2.json",
+      "sha256": "4d406292b9e5988a802fc7714ec7996a44dc41a48b458b248c445fffec975217"
+    },
+    {
+      "path": "ui-evidence/UI_NAV_001/execution.json",
+      "sha256": "63a0fc201bfe6dbeb445f28c374869b17cb46bf6bc09148b2d6db26f89cb9806"
+    },
+    {
+      "path": "ui-evidence/UI_NAV_001/dashboard-kpi-1.json",
+      "sha256": "a927cc720d73611e76b902fd9ca9d30137417d4e6992c77daed5d2c2101c559b"
+    },
+    {
+      "path": "ui-evidence/UI_NAV_001/002-step.png",
+      "sha256": "3e7b93ebaa254c50628df48f13d5db9c3123d24d3408e11cbc68d3778633139e"
+    },
+    {
+      "path": "ui-evidence/UI_NAV_001/004-final.png",
+      "sha256": "40cad2079a8ffa76049d7302511b34bdcba0f5e6e71a6e8ed1e456a29f33a25c"
+    },
+    {
+      "path": "ui-evidence/UI_NAV_001/other-dashboard-shortcuts.json",
+      "sha256": "2bf7631f062ad2b182593cb91a28c151ec338eff07e1690677571df865654728"
+    },
+    {
+      "path": "ui-evidence/UI_NAV_001/provenance.json",
+      "sha256": "0d34ab3427c194b0afa00b50d4243eda8114616fb3e5e4909019dd7b256d2d02"
+    },
+    {
+      "path": "ui-evidence/UI_ACC_001/003-final.png",
+      "sha256": "f4e266bfe93f439d7f8ea09a2b6d93cf96b42b55718a465786a5c61a4776ba2d"
+    },
+    {
+      "path": "ui-evidence/UI_ACC_001/001-step.png",
+      "sha256": "66ad1ca95972c580d1b60d9884fa8588d3e5151f95b03cf7295e0994e4246a99"
+    },
+    {
+      "path": "ui-evidence/UI_ACC_001/api-responses.json",
+      "sha256": "998548f6b60fee6a32111ee2a8f93a20c861a4e37e4b1f6c4775002acad064db"
+    },
+    {
+      "path": "ui-evidence/UI_ACC_001/execution.json",
+      "sha256": "4feba956f91b2793ad5db3b5542b6bb91ff1e80f197f3418a9674f1d36bac025"
+    },
+    {
+      "path": "ui-evidence/UI_ACC_001/role-counts.json",
+      "sha256": "8c21dcddd73b577070c4ad8378cef40decec5dd8b5f2cfdf1b8c2194790cbfeb"
+    },
+    {
+      "path": "ui-evidence/UI_ACC_001/role-count-oracle.json",
+      "sha256": "a822c43e96b69fa30872a1efdf0eaf4760e9e37250fe7ca8fc87dbd8d64b51cf"
+    },
+    {
+      "path": "ui-evidence/UI_ACC_001/002-failure.png",
+      "sha256": "f4e266bfe93f439d7f8ea09a2b6d93cf96b42b55718a465786a5c61a4776ba2d"
+    },
+    {
+      "path": "ui-evidence/UI_ACC_001/browser-network-and-loading.json",
+      "sha256": "d408df905d1aa5923015270d6404a6f348212a6322af45a631d06a06d0463b01"
+    },
+    {
+      "path": "ui-evidence/UI_ACC_001/provenance.json",
+      "sha256": "eb9823da3ddd07abb20d80bbd81efb00671b83b7323e1bfcab0c0ed8285f3aad"
+    },
+    {
+      "path": "ui-evidence/UI_ACC_002/001-step.png",
+      "sha256": "3690de67647967f8698df72b694e32ba974860bddd92143775ac3dd27c6f287d"
+    },
+    {
+      "path": "ui-evidence/UI_ACC_002/api-responses.json",
+      "sha256": "12bebbb3bf8daa8e7f031c3a570c60941ca32c6e351b56d962218fe102fc1c8a"
+    },
+    {
+      "path": "ui-evidence/UI_ACC_002/003-failure.png",
+      "sha256": "ee1c5660c1bc4203c17b0125b40a5773210a5f67edd180a5371e825f5eaeffb7"
+    },
+    {
+      "path": "ui-evidence/UI_ACC_002/execution.json",
+      "sha256": "c9300549410261de356b410eb110c68efe1a8ba73d056cd551310533817c963c"
+    },
+    {
+      "path": "ui-evidence/UI_ACC_002/filter-network-delta.json",
+      "sha256": "a081a93b8d80ba055d3e5b0fa1ceaf5d3f6cdc03b47516a22b53e47586a14cb1"
+    },
+    {
+      "path": "ui-evidence/UI_ACC_002/after-status-filter.json",
+      "sha256": "62e90a365e6c552ba6392f685b66750d30e318ff48725e7a690d6fed4dc1e104"
+    },
+    {
+      "path": "ui-evidence/UI_ACC_002/002-step.png",
+      "sha256": "082f75ad1225ab24d416014982e7cc19cb076b8eccc26a0e9d0077818a404412"
+    },
+    {
+      "path": "ui-evidence/UI_ACC_002/before-status-filter.json",
+      "sha256": "b85b83a2984ad3189ff8e854d679cc86ced60b925d40a819a19a4586ba2367da"
+    },
+    {
+      "path": "ui-evidence/UI_ACC_002/004-final.png",
+      "sha256": "ee1c5660c1bc4203c17b0125b40a5773210a5f67edd180a5371e825f5eaeffb7"
+    },
+    {
+      "path": "ui-evidence/UI_ACC_002/browser-network-and-loading.json",
+      "sha256": "11b0baf833f7e7cce858c71545f3a5860177c94c6b22278cd90c1cd504016d5f"
+    },
+    {
+      "path": "ui-evidence/UI_ACC_002/provenance.json",
+      "sha256": "eb9823da3ddd07abb20d80bbd81efb00671b83b7323e1bfcab0c0ed8285f3aad"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_001/003-final.png",
+      "sha256": "fb7c8e5e16fa3854c7ce2f7fde844cd3e51a9629ec96a9598c9305d035c4460d"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_001/member-picker.json",
+      "sha256": "4cafe895e3cca7327d3451a7e56b15b790ad0b9356fe5303a9fe9e4384fe0aa1"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_001/001-step.png",
+      "sha256": "829f01fb0bb354d113c3940865289c93ebf2421f5095030df3a2cca74735ce14"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_001/new-class-details.json",
+      "sha256": "c2a23daf3ace0bfd10fa4644e4105c62f60c5ea6eab615b7ac5356ae88ddd7e2"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_001/api-responses.json",
+      "sha256": "066bee9b7720842cf913f87a58f7105efe4fa2451dce9c92633b1f51fb18129d"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_001/browser-network-and-loading.json",
+      "sha256": "54b72899b26c9cb8148a52ec34e0f42b14677fa3ddb15bad3349a6858e950146"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_001/execution.json",
+      "sha256": "c82181e9f783c8370474163b43077cc367a120caf1420bc2b3a21a234d25aad6"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_001/empty-class-visible.json",
+      "sha256": "27bde1b735073dcc8944fb0812d955d4b4b476bb36dead07a4a8a8a3d247ce6e"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_001/002-step.png",
+      "sha256": "66eddb75280864c89bd46c7f15f3e6fcd64fff69c51c7734b28825d2f4a91433"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_001/class-confirmation.json",
+      "sha256": "f0ce7c9124ba493a30e7187c4e32b10bb6ae3d8ea82066ddce659c3fcc847336"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_001/class-created.json",
+      "sha256": "aadae3fb51455ef221741872b8587b87765dde19ae0b3a5579f21646c6406c13"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_001/teacher-class-visible.json",
+      "sha256": "e569bd2fdd4e6bf9020948b1549cd8180e5989d9e8afbe4dc344c2dedbe36084"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_001/provenance.json",
+      "sha256": "40a527ab34f62a4bdb53b69ecd2eac4883f9df3f740f203b7ebc695bbf3031e4"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_002/003-final.png",
+      "sha256": "51de8335145e5076faf62023024b4adcd0e75e98d378520f829808072a113798"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_002/001-step.png",
+      "sha256": "4a8927920819bb44861242e49e9aa8755cd2bf7d26f8faa10450afb19f67e9c1"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_002/class-settings.json",
+      "sha256": "06f953a83b8bdacb68ace607af6e0adef9763e1118044e479add81b90dc85374"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_002/execution.json",
+      "sha256": "c8d31120fb5e9823e216b46877117e656c3231b3a9ca98e10dc072688e01ad47"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_002/002-failure.png",
+      "sha256": "a803aca009504e3c30ef09660249f8717a7b216acd9ee0f7293d48c8dcf1ec14"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_002/browser-network-and-loading.json",
+      "sha256": "a52a8840285e5dc778f57586243956fd858d2fddf15898b56666fd2a46accb66"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_002/provenance.json",
+      "sha256": "eb9823da3ddd07abb20d80bbd81efb00671b83b7323e1bfcab0c0ed8285f3aad"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_003/class-filters.json",
+      "sha256": "5b0f540b0558d8b63460a5581af1fdc8bb7b7a5cc354741a0518e1432c9bcfed"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_003/003-final.png",
+      "sha256": "a3bb6f242327876734c65f7cd38fa9e2dd27dbccc66866c3a4b6ab5183da0fbf"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_003/001-step.png",
+      "sha256": "058a052643fed6f98556e93fea84e43accbb76e9d4d14e1b1f6eecc6784badae"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_003/api-responses.json",
+      "sha256": "40e35e5df05e37cad113d37addd092f45eb2081c748c7f928d701bed4b933f00"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_003/class-archive.json",
+      "sha256": "d681ec5eef4038dc6533a7f32bb976d17afa58a11a2dd332f410abff1c2ffd4a"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_003/execution.json",
+      "sha256": "b6b31f2b73e8dbc6dc4bce21429331816ae3706acc96dde6fafee897224c97ab"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_003/class-reopened.json",
+      "sha256": "d8d9cf9e14b214f47f461fed72f8d67e3788bbb74d61e9adfd7d2345d059ffdc"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_003/002-step.png",
+      "sha256": "a3bb6f242327876734c65f7cd38fa9e2dd27dbccc66866c3a4b6ab5183da0fbf"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_003/class-completed.json",
+      "sha256": "71e10445b3993b10e7f4546e4d36ea1c6e28fd95089e03cdc4a9c6dc71586b17"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_003/browser-network-and-loading.json",
+      "sha256": "04b9f8a5b201942f40c2b2504f4e5d319af42e1ac3ce302b2fd779882a91c8a1"
+    },
+    {
+      "path": "ui-evidence/UI_CLASS_003/provenance.json",
+      "sha256": "eb9823da3ddd07abb20d80bbd81efb00671b83b7323e1bfcab0c0ed8285f3aad"
+    },
+    {
+      "path": "ui-evidence/UI_TCHR_001/003-final.png",
+      "sha256": "334b45ffcf4b3bff4df7343b62067a819cc2d47b2bab424c4ca7b50e7e753231"
+    },
+    {
+      "path": "ui-evidence/UI_TCHR_001/person-form-before.json",
+      "sha256": "66bcde53abfa6ee12d0cef4b830552642f2afaa07a49dfb58a8db7bd3ec2414a"
+    },
+    {
+      "path": "ui-evidence/UI_TCHR_001/001-step.png",
+      "sha256": "9a84b91d0c5b69820b06f461d1fdf0a3c52891b41b6c62c3ba1a1899c4bb2b1a"
+    },
+    {
+      "path": "ui-evidence/UI_TCHR_001/new-account-login-after-reload.json",
+      "sha256": "3626a0e2fe18c1929f4b16650c609cc8ab8c609b2f241fac8ecac61c874ad8fc"
+    },
+    {
+      "path": "ui-evidence/UI_TCHR_001/created-person-detail.json",
+      "sha256": "a69e66625cdf3b8bb3f77b2ff1a6fb29b1887f854bfd9a4100395ea6e92989a3"
+    },
+    {
+      "path": "ui-evidence/UI_TCHR_001/api-responses.json",
+      "sha256": "911744fdb188fe031e361541700cd25560e611d74e428b819d3a5de95af1b46a"
+    },
+    {
+      "path": "ui-evidence/UI_TCHR_001/created-person-readback.json",
+      "sha256": "b18ae9af3d95abeed3d8259c0143a78f757e4f59c3dabad9e08b096db91fde50"
+    },
+    {
+      "path": "ui-evidence/UI_TCHR_001/execution.json",
+      "sha256": "455ae5f59e5f280ee2d1f7434972ef4ca46df834f4730031cb02a09940c6c440"
+    },
+    {
+      "path": "ui-evidence/UI_TCHR_001/002-step.png",
+      "sha256": "334b45ffcf4b3bff4df7343b62067a819cc2d47b2bab424c4ca7b50e7e753231"
+    },
+    {
+      "path": "ui-evidence/UI_TCHR_001/person-confirmation.json",
+      "sha256": "bfb6007c05a702b88b592a706dac093fa548b313ea0112170d65fae93ea7ff58"
+    },
+    {
+      "path": "ui-evidence/UI_TCHR_001/person-after-create-network.json",
+      "sha256": "09ed4912d40c23fd31062da073724e789bfd4075c84c6425e6ff8b291cfc8486"
+    },
+    {
+      "path": "ui-evidence/UI_TCHR_001/browser-network-and-loading.json",
+      "sha256": "197f5403ec4f295f31a7dbcf47a6530c23f859849db38e29f7043728510d4725"
+    },
+    {
+      "path": "ui-evidence/UI_TCHR_001/provenance.json",
+      "sha256": "0d34ab3427c194b0afa00b50d4243eda8114616fb3e5e4909019dd7b256d2d02"
+    },
+    {
+      "path": "ui-evidence/UI_TCHR_002/003-final.png",
+      "sha256": "98980e04ebaf6ec679318ebcb32ac5b2e527774eba2499d44f5060e8576c832d"
+    },
+    {
+      "path": "ui-evidence/UI_TCHR_002/person-form-before.json",
+      "sha256": "8317127a4c05297bf758c250e77d0685171e584c605a6c1a01acbbd877893bbf"
+    },
+    {
+      "path": "ui-evidence/UI_TCHR_002/001-step.png",
+      "sha256": "66ad1ca95972c580d1b60d9884fa8588d3e5151f95b03cf7295e0994e4246a99"
+    },
+    {
+      "path": "ui-evidence/UI_TCHR_002/new-account-login-after-reload.json",
+      "sha256": "286be1e333923e069b3efdb2bec3a86663632d3e7c031723a1c9ed93ed6c7925"
+    },
+    {
+      "path": "ui-evidence/UI_TCHR_002/created-person-detail.json",
+      "sha256": "0e6d152274d1d3e947c35de3f8b450ef32b1fdc7ab53c74b789fe81038bec592"
+    },
+    {
+      "path": "ui-evidence/UI_TCHR_002/api-responses.json",
+      "sha256": "367d2b8a232c02be019b68b04cfddc9728284514845d8c6d202c5833cd5ec238"
+    },
+    {
+      "path": "ui-evidence/UI_TCHR_002/created-person-readback.json",
+      "sha256": "cb122bd67921c57643e013c735bf9913b752ac33d4d16c2a9e2f8c3290652a04"
+    },
+    {
+      "path": "ui-evidence/UI_TCHR_002/execution.json",
+      "sha256": "3490a96cbacc96596817f6c7699e4a0d9d30628f09f2f925f9d34dc8684d77b6"
+    },
+    {
+      "path": "ui-evidence/UI_TCHR_002/002-failure.png",
+      "sha256": "98980e04ebaf6ec679318ebcb32ac5b2e527774eba2499d44f5060e8576c832d"
+    },
+    {
+      "path": "ui-evidence/UI_TCHR_002/person-confirmation.json",
+      "sha256": "a6ca46333f8526091a4336a2839844435484e1db4f9d529a9685be1d6b9c6556"
+    },
+    {
+      "path": "ui-evidence/UI_TCHR_002/browser-network-and-loading.json",
+      "sha256": "709e6c93db12bbbab3f211f06b360e795eefd8df41ed4e9ea41abb36b6b0e2b3"
+    },
+    {
+      "path": "ui-evidence/UI_TCHR_002/provenance.json",
+      "sha256": "eb9823da3ddd07abb20d80bbd81efb00671b83b7323e1bfcab0c0ed8285f3aad"
+    },
+    {
+      "path": "ui-evidence/UI_STDT_001/003-final.png",
+      "sha256": "ba3ddf49bd69666fc0172f1c33f42fbeb3b819514c74f8b95e11a5bf1d114987"
+    },
+    {
+      "path": "ui-evidence/UI_STDT_001/person-form-before.json",
+      "sha256": "9830bb46e28c4a05e438c34535d41d467ca7afb4456ce78187d23af96632cefd"
+    },
+    {
+      "path": "ui-evidence/UI_STDT_001/001-step.png",
+      "sha256": "3deb33f967751ffc927e57637a621593cd9bac041eeb63432e5691566d8037ff"
+    },
+    {
+      "path": "ui-evidence/UI_STDT_001/new-account-login-after-reload.json",
+      "sha256": "24ec5709d70e658870a3d4daffc9fe40b0f75ccc135751a9ed6ffcd7c2ccab16"
+    },
+    {
+      "path": "ui-evidence/UI_STDT_001/created-person-detail.json",
+      "sha256": "be2403ccb9b50bff7da6f94f92c92ba83c72e5026adb790f220aab1480e8fe80"
+    },
+    {
+      "path": "ui-evidence/UI_STDT_001/api-responses.json",
+      "sha256": "8d3dcf9ce22059a2264ade9a9a04f907146310bc2ef2e9e4c7f158984c50bbde"
+    },
+    {
+      "path": "ui-evidence/UI_STDT_001/created-person-readback.json",
+      "sha256": "d420c40ced17b71515eeb58776b8fd4d6e28b4bcf0d2a43105e94176094d121c"
+    },
+    {
+      "path": "ui-evidence/UI_STDT_001/student-code-storage.json",
+      "sha256": "f15f72c8b5fa3591a838243155afd51868e40db8508d7224da44016660d6950e"
+    },
+    {
+      "path": "ui-evidence/UI_STDT_001/execution.json",
+      "sha256": "a33a91d90e529b3e056d633c45e1c5710233d76b38ab37550abffd063ff3169b"
+    },
+    {
+      "path": "ui-evidence/UI_STDT_001/002-failure.png",
+      "sha256": "ba3ddf49bd69666fc0172f1c33f42fbeb3b819514c74f8b95e11a5bf1d114987"
+    },
+    {
+      "path": "ui-evidence/UI_STDT_001/person-confirmation.json",
+      "sha256": "5a53b7a22915c9de617c041fa7e0a7c3c7d879276c7f85ee3089dcc314f6343d"
+    },
+    {
+      "path": "ui-evidence/UI_STDT_001/browser-network-and-loading.json",
+      "sha256": "8e6ba8980792f2ea881ebda13477927602f47251792147b37b19e8e5fd4cb022"
+    },
+    {
+      "path": "ui-evidence/UI_STDT_001/provenance.json",
+      "sha256": "bdef12112ce0c3b3067dd710ae58a71ea4837a107d1706f91c9f96cd15177d54"
+    },
+    {
+      "path": "ui-evidence/UI_MEMBER_001/003-final.png",
+      "sha256": "932ab3870a6e82d0b7a72fa19840b6cd5523c72f15df713c7c44c99b56532554"
+    },
+    {
+      "path": "ui-evidence/UI_MEMBER_001/001-step.png",
+      "sha256": "1ab2ce76e13ddf309f3b96e1d7949549bafb5aeca581973ab5c9890c8e47c361"
+    },
+    {
+      "path": "ui-evidence/UI_MEMBER_001/teacher-member-list.json",
+      "sha256": "a887a0e42c3bae25d1903884c70d703ff1c2d69493da4413c2765b1f392e302f"
+    },
+    {
+      "path": "ui-evidence/UI_MEMBER_001/execution.json",
+      "sha256": "0fd210657c6c1dc1ecb010a29f07b46dec387625623566efd4a0321ceb2f58d0"
+    },
+    {
+      "path": "ui-evidence/UI_MEMBER_001/002-failure.png",
+      "sha256": "932ab3870a6e82d0b7a72fa19840b6cd5523c72f15df713c7c44c99b56532554"
+    },
+    {
+      "path": "ui-evidence/UI_MEMBER_001/browser-network-and-loading.json",
+      "sha256": "6db0009bbc1d1d9375a7f8fb2214e6183d33e73126f50db5c088959af04218d3"
+    },
+    {
+      "path": "ui-evidence/UI_MEMBER_001/provenance.json",
+      "sha256": "eb9823da3ddd07abb20d80bbd81efb00671b83b7323e1bfcab0c0ed8285f3aad"
+    },
+    {
+      "path": "ui-evidence/UI_DRAFT_001/003-final.png",
+      "sha256": "149ff414737bd282faed053c087e8130d986a42fbc9e3354e8ddda001527ee50"
+    },
+    {
+      "path": "ui-evidence/UI_DRAFT_001/001-step.png",
+      "sha256": "925dc13d66f27bede48f2aecad2ec7e700575217b7fab4a96f4dd27bfdb2f6e7"
+    },
+    {
+      "path": "ui-evidence/UI_DRAFT_001/api-responses.json",
+      "sha256": "a20042994e3a1fea4612dc392ead330dcbba73d4a385f04748bcab572c1bfd3b"
+    },
+    {
+      "path": "ui-evidence/UI_DRAFT_001/draft-class-row.json",
+      "sha256": "1c0421c9d744a40c07363868e48de2db51022a6126a9ec52be8c230de9bc51e0"
+    },
+    {
+      "path": "ui-evidence/UI_DRAFT_001/execution.json",
+      "sha256": "0c9a33908d9767e1dabbdc026d9fdea401dad6c1d687e07832f6b40159dcea44"
+    },
+    {
+      "path": "ui-evidence/UI_DRAFT_001/draft-row.json",
+      "sha256": "bf2877a99c91dd0e5a6c0ff91d5fa25d0cee5a1785a16fe691102896746eb1eb"
+    },
+    {
+      "path": "ui-evidence/UI_DRAFT_001/002-failure.png",
+      "sha256": "45604160ed5f0da489de6309908904e8d3e848bed1a7916082f4dbf7050e4f83"
+    },
+    {
+      "path": "ui-evidence/UI_DRAFT_001/browser-network-and-loading.json",
+      "sha256": "dc303d55c217976581a3ffacf5e5366da9095429d5e61fad684ddf26451ff96e"
+    },
+    {
+      "path": "ui-evidence/UI_DRAFT_001/provenance.json",
+      "sha256": "eb9823da3ddd07abb20d80bbd81efb00671b83b7323e1bfcab0c0ed8285f3aad"
+    },
+    {
+      "path": "ui-evidence/UI_IDENT_001/003-final.png",
+      "sha256": "7fbf04c666a5d77eec8e4139a643249bb6ed21ea1f454625a4ac756f476c8056"
+    },
+    {
+      "path": "ui-evidence/UI_IDENT_001/001-step.png",
+      "sha256": "2bb7d6dfe2ca3aa0249b56ba2d6079fb9475bb7c7845a13e44fffb0675313152"
+    },
+    {
+      "path": "ui-evidence/UI_IDENT_001/identity-teachers.json",
+      "sha256": "898faa8987b0aaaf2942aaae621c373cb404e838c8979239684bbc821bb2a1e9"
+    },
+    {
+      "path": "ui-evidence/UI_IDENT_001/student-code-policy.json",
+      "sha256": "d0902f4686831b2c18f7e2587e98b1edf1bcc414cacf16fd0568a65ef007485a"
+    },
+    {
+      "path": "ui-evidence/UI_IDENT_001/identity-classes.json",
+      "sha256": "e2cdf6efce0cce4fb15d6b51a411e46343d7492c4cc8392f2e5f5ece0d829f84"
+    },
+    {
+      "path": "ui-evidence/UI_IDENT_001/execution.json",
+      "sha256": "a26bdf1c7ae9451686f442ecfc0566f0ec7b9540f60da7dc5d0b9e788ce094e8"
+    },
+    {
+      "path": "ui-evidence/UI_IDENT_001/002-step.png",
+      "sha256": "7104072fdf5faf1faa00ecb5401ffeac413a96410a3da6102e8dcfbf8253063e"
+    },
+    {
+      "path": "ui-evidence/UI_IDENT_001/identity-students.json",
+      "sha256": "52de9e168be2d4247d4a499e2ea9705969be622b45d65e04dd4e35d420da0358"
+    },
+    {
+      "path": "ui-evidence/UI_IDENT_001/browser-network-and-loading.json",
+      "sha256": "632bc3fb1901bd54d9b08eec372b56a4cd4dc7edcef9c9d5a04c402001e4780f"
+    },
+    {
+      "path": "ui-evidence/UI_IDENT_001/provenance.json",
+      "sha256": "eb9823da3ddd07abb20d80bbd81efb00671b83b7323e1bfcab0c0ed8285f3aad"
+    },
+    {
+      "path": "ui-evidence/UI_WINDOW_001/003-final.png",
+      "sha256": "88a5f7703466b9e3d9c5fbcee0cbc0eb8ddc6dea5b52d0efcfd821e9f0d69df4"
+    },
+    {
+      "path": "ui-evidence/UI_WINDOW_001/001-step.png",
+      "sha256": "ea69c36b744ed717e76e5dfb0cd6c0c4d3981addad15301b8595e8468504708b"
+    },
+    {
+      "path": "ui-evidence/UI_WINDOW_001/execution.json",
+      "sha256": "a896e880edcc4805e613a4474f7a802e163dd7130488e7d5b4a8201909004399"
+    },
+    {
+      "path": "ui-evidence/UI_WINDOW_001/submission-window.json",
+      "sha256": "54c4bb6778f3a4be35d24d67663e7ff4016116c0f78b79ee7279e578c7b05775"
+    },
+    {
+      "path": "ui-evidence/UI_WINDOW_001/002-failure.png",
+      "sha256": "88a5f7703466b9e3d9c5fbcee0cbc0eb8ddc6dea5b52d0efcfd821e9f0d69df4"
+    },
+    {
+      "path": "ui-evidence/UI_WINDOW_001/browser-network-and-loading.json",
+      "sha256": "62dd7a5965d63d694b9f723579eb6869ca806e34ea99aa747dcb9194a145a696"
+    },
+    {
+      "path": "ui-evidence/UI_WINDOW_001/provenance.json",
+      "sha256": "bdef12112ce0c3b3067dd710ae58a71ea4837a107d1706f91c9f96cd15177d54"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/before-student-answer.json",
+      "sha256": "619aa51c73b81d85863de1887fb6369881e5e02542e1fe17590a446b98a67e43"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/answers-before-marking.json",
+      "sha256": "d07030db3e0115792e0f22f975094902cda4ff41a7f5c6c91299449cd65d8f4d"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/005-step.png",
+      "sha256": "53fbd09775c35e81ff3a818b7a0ad2c4e57f016b1e8ae082ee13024d9877a8ad"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/013-final.png",
+      "sha256": "32ab5bbc5948127e97f76633a09acdc6db9889c7ba3263569c4aa7e1168b2159"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/submitted-readback.json",
+      "sha256": "b3f42aa51dc165c3d1b0d595ef8f7013a9818ee6ab88f7eed360da2f34af3a0a"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/draft-readback.json",
+      "sha256": "5a0bd31e2c04be582fd7fa8cc376b76f010817a118603fb9c91c9fd79e7758c5"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/browser-network-and-loading.json",
+      "sha256": "ee1bcf979b945e901a484c568d0fb9db2e5f76e0bbd2a532da2d86fe693b26c4"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/closed-server-denial.json",
+      "sha256": "1c9d066e16a562b46b87f97511a1680518c1adc4821b8204cc36e852453c18f9"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/012-failure.png",
+      "sha256": "32ab5bbc5948127e97f76633a09acdc6db9889c7ba3263569c4aa7e1168b2159"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/two-independent-attempts.json",
+      "sha256": "382ca2b18b11687d8853f32a0ec92a0babe045254f87fee588c0d54c7aee66b3"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/attempt-cap-ui.json",
+      "sha256": "c98e6e6edc61d7546bd3634f9a542f255c4fef45942e0aba77720d84e3d33f91"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/closed-student-ui.json",
+      "sha256": "42d4b78e1d05efcb56c6ad519024bbe9dea2379418e0968e6aa1bb51cfdbaaf7"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/teacher-draft-created.json",
+      "sha256": "5f2cfd8b452c91e0f9f0899f49e08ac4555cc80ff2ce58295b97cfa19884d516"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/api-responses.json",
+      "sha256": "b77eb5fe1d3b47424a5c3cd8661581f15874b044411da5aadcf914ffd65d14b1"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/parent-status-after-grade.json",
+      "sha256": "b3f42aa51dc165c3d1b0d595ef8f7013a9818ee6ab88f7eed360da2f34af3a0a"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/006-step.png",
+      "sha256": "d7e2abb592392dd7496fc4f563973458929ca3f27a52abca657a01364ddf37a0"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/outsider-denied.json",
+      "sha256": "42e67680e5fb11344eec70f35f0a634b748ccbb6720ef1ea060cca4819b07a41"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/student-submitted.json",
+      "sha256": "09d4389005fe267f7b0dacaa4249d8ae120b5a15596ca3d39dbcdf220c6007aa"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/teacher-submission.json",
+      "sha256": "bfd474ec6b213a97547f0cb44426e580deb82ef081e77b7dc23bd3da69ba6dba"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/011-step.png",
+      "sha256": "32ab5bbc5948127e97f76633a09acdc6db9889c7ba3263569c4aa7e1168b2159"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/student-result-after-reload.json",
+      "sha256": "90fb4d80a2da3f71f65363110a957fcb7b0911d11437119f4eecf95397b6e4a5"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/002-step.png",
+      "sha256": "8f47853ea00ec85f56fbd96a19b7abc52d001a8a795bc85cb1ad5fdbf32e5f23"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/003-step.png",
+      "sha256": "c18e32c0a45dac0ccf2f35878159618fdca658514fd31a684c8453e76c6bc882"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/draft-direct-denied.json",
+      "sha256": "a9edbcf40fa63ca023ad67cc04a8f40bda2d80fa3909215ff4b0d5ac53653f21"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/001-step.png",
+      "sha256": "fefc1ca6ddf204a1e24d75ffc79f87adbc9c1eaf3db8c1feaa67d37177290e7b"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/010-step.png",
+      "sha256": "b8ed50b13aa095292d359e7f894aec510d0dccd138ae80a431ee7387a435faaa"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/assignment-readback.json",
+      "sha256": "96cdeffc7ae3c304ff3e5b6c09b4189a33ef397b57441b30abfbbe58bd04ee13"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/teacher-closed-assignment.json",
+      "sha256": "a0494ae6ad66598c662ed551dfafa7910543c7c935824fe584746b2bfbd9daad"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/004-step.png",
+      "sha256": "c18e32c0a45dac0ccf2f35878159618fdca658514fd31a684c8453e76c6bc882"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/007-step.png",
+      "sha256": "c4f1713352f3b51aea8b753364e081515964bf1b3791bff14f76d2ae614af6a4"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/retake-initial-state.json",
+      "sha256": "fbcf7cc32a7421fd8fe54a3e793e9a9dcf311cffa520261606e9bee2771ad943"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/answer-disclosure-before-retake.json",
+      "sha256": "4aa977034066662ce824de24b51faf3e2c71996fcb73f388b6886bad9b456b1f"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/008-step.png",
+      "sha256": "7ace33d8ee6fd9c5e79b683df77eb56dda4738744792969d9c4d1f9fe500e9c7"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/questions-readback.json",
+      "sha256": "69e2cc97944f11e763a136c70ddc0c158ca3c6271761d727e3b2fd7b44a6da98"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/attempt-cap-server.json",
+      "sha256": "1c9d066e16a562b46b87f97511a1680518c1adc4821b8204cc36e852453c18f9"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/student-published-overview.json",
+      "sha256": "0b2cfc23675d4796b9dbf0a09d68f07a010ada0afeca5dfd6849d48ffb3ea830"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/teacher-submitted-content.json",
+      "sha256": "11beeeafd1ecf8701958dbe2b53a01343de0d3ffd9e89c3eb405c9e150aaf8eb"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/execution.json",
+      "sha256": "b2add856c281022e3ccedc8de61d72f534e3c843653c14b2e9b653cf56c4ea36"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/published.json",
+      "sha256": "8786548bbc3309cd36a683af8a847698718eee5e92c103bbc2e223d225a8f4db"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/009-step.png",
+      "sha256": "460397318d68924e2ac38907fa6d24f38f759953f55eaa7391e6f159db71c368"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/module-readback.json",
+      "sha256": "298c888075847b8caf4f0b8ba1b97a45da4425ef439b48eae560260b926c86f8"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_READING/provenance.json",
+      "sha256": "bdef12112ce0c3b3067dd710ae58a71ea4837a107d1706f91c9f96cd15177d54"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/before-student-answer.json",
+      "sha256": "3ade556905924eaeec45dc84bc3344d7154080bb783392770b0c05c1c454d0c8"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/answers-before-marking.json",
+      "sha256": "4172388c1a5b018dd9483c5fb9a575d175412eedf965dc3f659d52f49e103b59"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/005-step.png",
+      "sha256": "8ed65a6342c4eff53d048ae7f08af9f5818e4918170ba595a64abceb0a3f34d0"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/013-final.png",
+      "sha256": "1d851004b7088bab93f2033f371e57c1547fc83f8d33e82d1618de5e5736ce21"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/submitted-readback.json",
+      "sha256": "0f179ae6d03ef56dc971a0ef716be299f55fe8635b1a1dbd30d3d8a0f2143022"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/draft-readback.json",
+      "sha256": "5a0bd31e2c04be582fd7fa8cc376b76f010817a118603fb9c91c9fd79e7758c5"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/browser-network-and-loading.json",
+      "sha256": "fff31e1a196656b840fad2eb55d3b2f22a7c50416b87607ddc6c66e383adb12a"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/closed-server-denial.json",
+      "sha256": "1c9d066e16a562b46b87f97511a1680518c1adc4821b8204cc36e852453c18f9"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/012-failure.png",
+      "sha256": "1d851004b7088bab93f2033f371e57c1547fc83f8d33e82d1618de5e5736ce21"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/two-independent-attempts.json",
+      "sha256": "1f309cadef5e523ef79e26f038fd2586fe1540646ad1e7631a01e5af86d69a23"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/attempt-cap-ui.json",
+      "sha256": "d9aedc6095ba233f868b9f7e9d69484889d6212318a2d4d9967e349531cb989d"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/closed-student-ui.json",
+      "sha256": "31d2942ba193a4b83529bd918d6652411780993704b0140becdbb1a4b8188117"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/teacher-draft-created.json",
+      "sha256": "cee4b6a58129692e5fd40786252fdfd96283adf8504955bd3a8b7424979d6f1e"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/api-responses.json",
+      "sha256": "3e043c020bc3a7f923f363e01256dd05e127ba46d5531409934d2e42cab602bb"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/parent-status-after-grade.json",
+      "sha256": "0f179ae6d03ef56dc971a0ef716be299f55fe8635b1a1dbd30d3d8a0f2143022"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/006-step.png",
+      "sha256": "bbc897c56c1ee61fabcb9d2fc0d38f35b4af49c14fe82ee10ad51d9ac332faa1"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/outsider-denied.json",
+      "sha256": "c1836234855353273a27ec088361b18822191ebf6bc861bf5be3a7f98db2ebba"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/student-submitted.json",
+      "sha256": "f7f2449ec9e7f1ecfbbee1afb083612cc4fba655bdb2e299b6877ba4360a6728"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/teacher-submission.json",
+      "sha256": "d9aa1c7c8b477a34c40903725882caf46bd3d8df42ea760bf55108894a352221"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/011-step.png",
+      "sha256": "1d851004b7088bab93f2033f371e57c1547fc83f8d33e82d1618de5e5736ce21"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/student-result-after-reload.json",
+      "sha256": "81d57846d11f9d6d9fb895f6b4dbdd2cddfdcb7a877d00d6c1c1a95128445bff"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/002-step.png",
+      "sha256": "bdf533311f3c9024a5227d0a2a531e54cd2dd097673fd6237cb17c78a5f29100"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/003-step.png",
+      "sha256": "40631ab894ec20d406f432eb3feeac51a6c31408224f4d299b23f71f7e1e5477"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/listening-playback.json",
+      "sha256": "9446d34cce3ff485a62d7e1936c64f5632d2de04ad3f650e2576845a320b3080"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/draft-direct-denied.json",
+      "sha256": "591c86ef56a849c29e1ae56fcc0c5c98b02270ffcbdb34f6758df6d35d0e6132"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/001-step.png",
+      "sha256": "544d3cf67be53941fdc69dd4a631149a6fa906e864d8f452b2168b9dcffbb462"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/010-step.png",
+      "sha256": "f97abd280d17b71fd3fc46a2825614e594218b1c4539c578b3e5cd5233455039"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/assignment-readback.json",
+      "sha256": "4e4ddf0bf8ab9085a0c63affca6328b36e646a222d1237681235a07bb48531aa"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/teacher-closed-assignment.json",
+      "sha256": "d9586f6614a69af19f2845d4499168dc849e50a9114fbd6092d6cf9e50483edb"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/004-step.png",
+      "sha256": "40631ab894ec20d406f432eb3feeac51a6c31408224f4d299b23f71f7e1e5477"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/007-step.png",
+      "sha256": "7b1566f7a6e2d558d6de69a259df1a5016c411397127d93a878c0fe38e343a39"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/retake-initial-state.json",
+      "sha256": "040b82aab78dd2b8bbe400daf1991454154d3b3801aae2628a76d926a1204cb1"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/answer-disclosure-before-retake.json",
+      "sha256": "0bc877cda4ca40f7a7283eee0975076f320467022c7e12f62687fb1bd4d0aeaa"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/008-step.png",
+      "sha256": "533a44910ef103792ee35a60218be5453aba8f09f5a989e8e2ed5e33ff954b80"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/questions-readback.json",
+      "sha256": "666667885980b19ebfc6e091c054ae3f4c35dd5a1c40fa83fd32047db6f23590"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/attempt-cap-server.json",
+      "sha256": "1c9d066e16a562b46b87f97511a1680518c1adc4821b8204cc36e852453c18f9"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/student-published-overview.json",
+      "sha256": "7baf81992d5c2736683ea9b48b2bee996d6ff82462fffdf35578223dae271d89"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/teacher-submitted-content.json",
+      "sha256": "38013f7e87f355466ef3d7871d624324fb9a5445243b11d9745c033d050312d3"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/execution.json",
+      "sha256": "fba5d9818dcf4f13b250974bdb242d5539a70089e21cf8461fe389c9a339216b"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/published.json",
+      "sha256": "19d019b7fc30fec2712273137a28b29b86d7ff6ca65177187ceb4c02dc5b42e1"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/009-step.png",
+      "sha256": "5d780ef3f2eb39d640628ee888bdc17fd0124bd14684daa75642f69791b69a23"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/module-readback.json",
+      "sha256": "6683089083d9d0ccc7fc351433f848b091c604cc274b91f616705224ad837a23"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_LISTENING/provenance.json",
+      "sha256": "bdef12112ce0c3b3067dd710ae58a71ea4837a107d1706f91c9f96cd15177d54"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/before-student-answer.json",
+      "sha256": "81ec9ae944fc30f45de6c67da1daf15e871aa6e225a9f47ad1f6074123ccbc4e"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/answers-before-marking.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/005-step.png",
+      "sha256": "f99b09c916110a75465af3adb4964fd32eb82830fdc982fef2435a8b1487da6e"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/013-final.png",
+      "sha256": "5ea909a4fe1050a9e8072098727539e2b8c053891eb0657c8616eec49907c4f2"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/submitted-readback.json",
+      "sha256": "55fd7a8b45be6a289a980859fb311388dc0eb29d9c13c48dadeae3c8c6f07bab"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/draft-readback.json",
+      "sha256": "5a0bd31e2c04be582fd7fa8cc376b76f010817a118603fb9c91c9fd79e7758c5"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/browser-network-and-loading.json",
+      "sha256": "acbd7cdd6434ad500b09f64479bec59683d188ab056c2607c816900199ab34bb"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/ui-upload-download-integrity.json",
+      "sha256": "1bba1ce4c4018e343f6acef99ef3fcc3c50efb49b372dac98be335d1baebdea7"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/012-failure.png",
+      "sha256": "5ea909a4fe1050a9e8072098727539e2b8c053891eb0657c8616eec49907c4f2"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/closed-server-denial.json",
+      "sha256": "1c9d066e16a562b46b87f97511a1680518c1adc4821b8204cc36e852453c18f9"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/two-independent-attempts.json",
+      "sha256": "124ac54a2b5d248ec46e692315f8de1a6f28776b8e1617299d8aacda2f34732c"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/attempt-cap-ui.json",
+      "sha256": "1bfb35ed6ed40037b146f6899f5c4c93a02624a71083161b9ed45953eeaa1a6b"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/closed-student-ui.json",
+      "sha256": "81c44792f2eb68264963796499e44c9480736a030b85a99888edb3b43bfad448"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/teacher-draft-created.json",
+      "sha256": "cfb63bbb1efaabd437bea4681f253080b25d5e9c801e4349ac06bf7c646b5e5f"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/api-responses.json",
+      "sha256": "85e52de7d890374d7f29cde0754396a34a716331c1c6ec536d051b1bc8493253"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/parent-status-after-grade.json",
+      "sha256": "49acafab0c68613359ef428a82e27585ff2fc4855a4d0789c431e2fee2d6bcab"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/006-step.png",
+      "sha256": "37b1190ac7c3aae708cb794ab80fb81b4fe262fa4f54d8eaec7529dd10560575"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/outsider-denied.json",
+      "sha256": "1068b467513d77a6b7e2ec179a483fbcd22060aee881f2abf6060d0a1850c712"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/student-submitted.json",
+      "sha256": "e1feefa7d0b77ca207ff606ca4cb51b26c8f7ba60bb0ec1d1262c266df57a0f3"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/teacher-submission.json",
+      "sha256": "486c5cb041c67611b4e027747361d5cc79d494f864b8024122fb89fd80d767ee"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/011-step.png",
+      "sha256": "5ea909a4fe1050a9e8072098727539e2b8c053891eb0657c8616eec49907c4f2"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/student-result-after-reload.json",
+      "sha256": "3c8b122a234f65e04e6e06d954f3998e159db6b41f7205956bb0b34a86cf133c"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/002-step.png",
+      "sha256": "97ca2b16bb58614a23df03c517d2188b1b050a897651a7b0b7499c179c7f50cd"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/003-step.png",
+      "sha256": "541418fe565a6b0652cd565d46c5356955d3ee433151bb0c63b7bf155eedc740"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/final-grade.json",
+      "sha256": "311957244f4c70af6cc259710d6e642bffc9956b2590d45e3f3432c4c7f2ceaa"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/draft-direct-denied.json",
+      "sha256": "a9b9b58bb0e60fcd4735949f36181b56a7b2baa951e7dd12c23d55e3090dd9ed"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/001-step.png",
+      "sha256": "8b021182b28396b912543780eedf6a7457a500b7ea2524317bb56e7438d6fa99"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/010-step.png",
+      "sha256": "dd9c83b17470e5fab5635758aa397417c4e8631bfc772c2915e3c9169ef86e70"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/assignment-readback.json",
+      "sha256": "1b8849e0c17900953cc8408ee1c063cb63f96831f21021c18eadf598db68445f"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/teacher-closed-assignment.json",
+      "sha256": "9ca2164a67ea195e92074a27b17b3dc8bd7929097ce2acdfe2bea67d2f9a61d5"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/004-step.png",
+      "sha256": "541418fe565a6b0652cd565d46c5356955d3ee433151bb0c63b7bf155eedc740"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/007-step.png",
+      "sha256": "77db3fb80260bcf4bbcbf2d94beec9c02d6974ae74e101674c56b95551f6f2a7"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/retake-initial-state.json",
+      "sha256": "83f1bdd88c5666805bb388b799e73a650a8f2913fb8cac2fbf0e8894be925c03"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/answer-disclosure-before-retake.json",
+      "sha256": "5dde7b5ccf5972951d881a4c9136a5ea8aaa92aab04c4e6e7baa207cb99b1f51"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/008-step.png",
+      "sha256": "8098eb603b7136031adc5ae7507d5e554627093982cb86811920df365d0618ef"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/attempt-cap-server.json",
+      "sha256": "1c9d066e16a562b46b87f97511a1680518c1adc4821b8204cc36e852453c18f9"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/student-published-overview.json",
+      "sha256": "c1f29f18778e411f0311cf86781eec2b6d0f40a6ab0f6714edef657a69dfcd3c"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/teacher-submitted-content.json",
+      "sha256": "e8b5530f90de203ed03622e459357c1390d96be092d028e4948ad5d0076297ae"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/execution.json",
+      "sha256": "e84cb200ba4e7757d691ed47770f03f4712e527358afb1246d95b65865cc212a"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/published.json",
+      "sha256": "0bcd863b3dde0de2d45f9d0bf5ec62b9eefae33a970582f542c41c9c6378d4ec"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/009-step.png",
+      "sha256": "eb51b3783b99a1ed61825906d863a0c02eccbd8ccc035fead45d29d2cb2907db"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/writing-file-attached.json",
+      "sha256": "3fe714cc0106ee7406ba9bd7b5bb56be419f9befbcd6c39d8c8e0511ca36f92c"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/module-readback.json",
+      "sha256": "e7a7d0d0666a7041d415e767d83afbfb0ada2ef1c34fa9454982a740c860a490"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_WRITING/provenance.json",
+      "sha256": "bdef12112ce0c3b3067dd710ae58a71ea4837a107d1706f91c9f96cd15177d54"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/before-student-answer.json",
+      "sha256": "d679d9446605626a89c0d3be8fb731300b81e3acf4771f738feebcac585e8122"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/answers-before-marking.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/actual-audio-playback.json",
+      "sha256": "4e460fa699c54b4bfbaa04d0ceaf9ba7aec89cff0631120360148f20787bedf2"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/005-step.png",
+      "sha256": "29efd67ecb5dd6aa8646180be5ce7f140cf9834b96068d04a9448d8652b91b9d"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/013-final.png",
+      "sha256": "d044b5310632e098c4f8afad9fde92577f38d55d7d2fba74250a1ca8d3d79349"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/submitted-readback.json",
+      "sha256": "db4c4cab03fc0ffb9e2e87064783dda219f062bd0dc71bf467132a9c9e36c88b"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/draft-readback.json",
+      "sha256": "5a0bd31e2c04be582fd7fa8cc376b76f010817a118603fb9c91c9fd79e7758c5"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/browser-network-and-loading.json",
+      "sha256": "8376c3be950541e2552c4eea89913887d41f7ccfe230d8e2719ada1a63a1e608"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/closed-server-denial.json",
+      "sha256": "1c9d066e16a562b46b87f97511a1680518c1adc4821b8204cc36e852453c18f9"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/012-failure.png",
+      "sha256": "d044b5310632e098c4f8afad9fde92577f38d55d7d2fba74250a1ca8d3d79349"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/two-independent-attempts.json",
+      "sha256": "f8c85660c95b71b5ef08f3ce46ffa8bb3f3f10ade7ba7a9e0cd7cff97438a644"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/attempt-cap-ui.json",
+      "sha256": "8cf9b3c70a2803f92463598c7a34a0de38982fe2c7f0d89bf5bfe850b9426fcb"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/closed-student-ui.json",
+      "sha256": "4a66b4dc9f95bcc4116747a4bdfc67a83c309e5dfc4caffa17eda5e3300a5a33"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/teacher-draft-created.json",
+      "sha256": "9b524ad4f9c04b67537e760cbca2b48afb05dbdad3b76c539edae80326c1f0d9"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/api-responses.json",
+      "sha256": "e763d60690dc60cf210fc1ac992d55d488caf403b88cad2cb18b8a0bf4be28aa"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/parent-status-after-grade.json",
+      "sha256": "0dad2a587e613eedbfae67b57b094fb4f97f58bdd604f3225620bd1e1435c31d"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/006-step.png",
+      "sha256": "4edf62a1b766558195c0f7d3208c9908e942117137cfeb0c1e756aa1e5bf0898"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/outsider-denied.json",
+      "sha256": "c01668996d45b79f3985fd92e4a8adfc98e3ea99dbac171790f4c72fbb3db207"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/student-submitted.json",
+      "sha256": "96f0fc2147cbcf5b7a1b796d0fbdf3fb68d2db84fb95fe29d874df22328be15c"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/teacher-submission.json",
+      "sha256": "40b10eea9ad45943fd6e409a9157e4e23f8fb24c5bc8e9f54a2ebe6006e0407d"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/011-step.png",
+      "sha256": "d044b5310632e098c4f8afad9fde92577f38d55d7d2fba74250a1ca8d3d79349"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/student-result-after-reload.json",
+      "sha256": "98399422e4462d0525005a50c9decfbaa74b2c094477f6a366d05b33f368a14e"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/002-step.png",
+      "sha256": "326d614f565992cb91ebd217cba9e7632c6ba6d3e63fcadb00c94bf710ccfcf5"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/003-step.png",
+      "sha256": "c0c399209ec8081ef57ef2ae8529fcff48d0cb06e88d09e1245f0d1679b1f981"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/final-grade.json",
+      "sha256": "c30e0d71e5a7c57f092490bad229c8b07ecbc5c852eac35313c1991bfb583d93"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/draft-direct-denied.json",
+      "sha256": "53af53272159e83ac1b994e7f98064d80f1fcd7f2567e5a9e1976ca76be8828d"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/001-step.png",
+      "sha256": "1076fcda911b211f7f1ef809ac922239bfd772455bbbb3706dbccc08da7d9098"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/010-step.png",
+      "sha256": "16447c13d4c2b0224d9fad207cfed39e8ba4c53af59dc5469202704b7608183e"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/assignment-readback.json",
+      "sha256": "32d13d0689b0fbd05d7ba76cc96001b0e334bfe86d32c6838dc819712aa69999"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/teacher-closed-assignment.json",
+      "sha256": "1add1a41e092380dd91f90ed8190c92109b964dbc5823a514d2fbf31ef9837f8"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/004-step.png",
+      "sha256": "c0c399209ec8081ef57ef2ae8529fcff48d0cb06e88d09e1245f0d1679b1f981"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/007-step.png",
+      "sha256": "18407d8e0dc1b03f0afaf58ccc124188a972146428601bea129d677ce3dad6d4"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/retake-initial-state.json",
+      "sha256": "9de2a8d1d0470c5066e5173c69d71b6403c46e62bec372eae3c3ee1bf935c630"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/answer-disclosure-before-retake.json",
+      "sha256": "0a713ab6726fb81a0b7f9c2be81ba7e8b480bed02e1a9b306dd4d485cc55218d"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/008-step.png",
+      "sha256": "52f80ca891a88c274010c70275d6ce920c32b72c72dda4ceb9eb25368587759e"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/student-audio-file-attached.json",
+      "sha256": "b13d2554ff864bd4874bca98f39072fc058436d2959904096cff8c19126678d8"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/attempt-cap-server.json",
+      "sha256": "1c9d066e16a562b46b87f97511a1680518c1adc4821b8204cc36e852453c18f9"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/student-published-overview.json",
+      "sha256": "29ccc9118ead987621ae47cd51b619626c4791241f78599f2db34d0f2a8b8575"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/teacher-submitted-content.json",
+      "sha256": "819d01f79e4b4d254dc003016ecd7c87a083590a5c30ee1fd5e1d632ec8c8ddb"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/execution.json",
+      "sha256": "2caa5106211c81974b5f923ed292c6fb83e776db15e14d4ad2b8fc3c1ae517fa"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/published.json",
+      "sha256": "1d029acb7b5cd4cf3e5510a53ff5983d7f19e9481f821b81b34365d81da516da"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/009-step.png",
+      "sha256": "b38cc57ac2af9053aa6cddf1a8bf68b76a13a009e3da1b33569508957d53d0c3"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/module-readback.json",
+      "sha256": "2c62c9dfdd90e17e810927ccbc75a9cf9734e606889881e88abc5a0af323ac31"
+    },
+    {
+      "path": "ui-evidence/UI_E2E_SPEAKING/provenance.json",
+      "sha256": "bdef12112ce0c3b3067dd710ae58a71ea4837a107d1706f91c9f96cd15177d54"
+    }
+  ]
+}

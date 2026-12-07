@@ -13,7 +13,17 @@
     "test:env:check": "node scripts/check-env.js",
     "selenium:dev": "cross-env TEST_ENV=dev npm --prefix selenium test",
     "selenium:staging": "npm --prefix selenium test",
-    "selenium:login": "npm --prefix selenium test -- LOGIN_001 LOGIN_002 LOGIN_003"
+    "selenium:login": "npm --prefix selenium test -- LOGIN_001 LOGIN_002 LOGIN_003",
+    "lighthouse:install": "npm --prefix lighthouse ci",
+    "lighthouse:list": "node lighthouse/run.mjs --list",
+    "lighthouse:check": "node --test lighthouse/tests/*.test.mjs",
+    "lighthouse:staging": "node lighthouse/run.mjs",
+    "lighthouse:public": "node lighthouse/run.mjs --public",
+    "lighthouse:usa02-flow": "node lighthouse/timespan-usa02.mjs",
+    "audit:qase": "python selenium/tools/audit-qase-coverage.py",
+    "audit:nfr": "python scripts/audit-nfr-coverage.py",
+    "audit:sonar": "python scripts/collect-sonar-metrics.py",
+    "audit:finalize": "python selenium/tools/finalize-coverage-audit.py"
   },
   "dependencies": {
     "axios": "^1.6.5",

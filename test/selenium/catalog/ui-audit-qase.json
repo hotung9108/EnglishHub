@@ -1,0 +1,109 @@
+{
+  "project": "EAM",
+  "suiteId": 321,
+  "createdAt": "2026-11-30T13:46:23.364Z",
+  "cases": [
+    {
+      "id": "UI_NAV_001",
+      "qaseId": 8017,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8017"
+    },
+    {
+      "id": "UI_ACC_001",
+      "qaseId": 8018,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8018"
+    },
+    {
+      "id": "UI_ACC_002",
+      "qaseId": 8019,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8019"
+    },
+    {
+      "id": "UI_CLASS_001",
+      "qaseId": 8020,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8020"
+    },
+    {
+      "id": "UI_CLASS_002",
+      "qaseId": 8021,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8021"
+    },
+    {
+      "id": "UI_CLASS_003",
+      "qaseId": 8022,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8022"
+    },
+    {
+      "id": "UI_TCHR_001",
+      "qaseId": 8023,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8023"
+    },
+    {
+      "id": "UI_TCHR_002",
+      "qaseId": 8024,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8024"
+    },
+    {
+      "id": "UI_STDT_001",
+      "qaseId": 8025,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8025"
+    },
+    {
+      "id": "UI_MEMBER_001",
+      "qaseId": 8026,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8026"
+    },
+    {
+      "id": "UI_DRAFT_001",
+      "qaseId": 8027,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8027"
+    },
+    {
+      "id": "UI_IDENT_001",
+      "qaseId": 8028,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8028"
+    },
+    {
+      "id": "UI_WINDOW_001",
+      "qaseId": 8029,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8029"
+    },
+    {
+      "id": "UI_E2E_READING",
+      "qaseId": 8030,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8030"
+    },
+    {
+      "id": "UI_E2E_LISTENING",
+      "qaseId": 8031,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8031"
+    },
+    {
+      "id": "UI_E2E_WRITING",
+      "qaseId": 8032,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8032"
+    },
+    {
+      "id": "UI_E2E_SPEAKING",
+      "qaseId": 8033,
+      "suiteId": 321,
+      "url": "https://app.qase.io/case/EAM-8033"
+    }
+  ]
+}

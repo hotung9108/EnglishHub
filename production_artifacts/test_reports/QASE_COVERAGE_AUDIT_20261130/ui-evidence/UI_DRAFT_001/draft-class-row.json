@@ -1,0 +1,273 @@
+{
+  "controls": [
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Xuất CSV",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Giao bài tập",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "date",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": "",
+      "readOnly": false,
+      "tag": "INPUT",
+      "text": "",
+      "type": "date",
+      "value": ""
+    },
+    {
+      "disabled": true,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Xóa bộ lọc ngày",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Sổ điểm & Học viên\n2",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Danh sách Bài tập\n1",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Đánh giá 4 kỹ năng",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Quản lý thành viên\n2",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Giao bài tập mới",
+      "type": "submit",
+      "value": ""
+    },
+    {
+      "disabled": false,
+      "placeholder": null,
+      "readOnly": null,
+      "tag": "BUTTON",
+      "text": "Chấm bài & Quản lý",
+      "type": "submit",
+      "value": ""
+    }
+  ],
+  "requestBodies": [
+    {
+      "at": "2026-11-30T13:47:07.115Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/users/me"
+    },
+    {
+      "at": "2026-11-30T13:47:07.561Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes?page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:47:07.908Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/793"
+    },
+    {
+      "at": "2026-11-30T13:47:07.908Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/793/members"
+    },
+    {
+      "at": "2026-11-30T13:47:07.908Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/classes/793/assignments?page=1&limit=100"
+    },
+    {
+      "at": "2026-11-30T13:47:07.909Z",
+      "body": null,
+      "method": "GET",
+      "url": "https://api-staging.hotung9108.me/api/v1/submissions?classId=793&page=1&limit=100"
+    }
+  ],
+  "requests": [
+    {
+      "at": "2026-11-30T13:47:07.250Z",
+      "durationMs": 135,
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "query": "",
+      "response": {
+        "email": "sel1796046340755031cf2-teacher-394a674515@example.invalid",
+        "fullName": "Selenium teacher djeaghefbf",
+        "id": 7091,
+        "role": "TEACHER",
+        "status": "ACTIVE"
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:07.909Z",
+      "durationMs": 347,
+      "method": "GET",
+      "path": "/api/v1/classes",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "code": "ENG-793",
+            "id": 793,
+            "name": "SEL1796046340755031cf2-Main-b577c9",
+            "status": "ACTIVE",
+            "teacherId": 7091
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:08.170Z",
+      "durationMs": 262,
+      "method": "GET",
+      "path": "/api/v1/classes/793/assignments",
+      "query": "?page=1&limit=100",
+      "response": {
+        "data": [
+          {
+            "closeAt": "2026-12-07T13:47:04.036Z",
+            "id": 2263,
+            "skills": [
+              "WRITING"
+            ],
+            "status": "DRAFT",
+            "title": "SEL1796046340755031cf2-WRITING-ab35dad60a"
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 1
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:08.218Z",
+      "durationMs": 310,
+      "method": "GET",
+      "path": "/api/v1/classes/793/members",
+      "query": "",
+      "response": {
+        "data": [
+          {
+            "fullName": "Selenium student fdfjfiahef",
+            "memberId": 3477,
+            "studentCode": null,
+            "studentId": 7092
+          },
+          {
+            "fullName": "Selenium other cjbcfdhcfh",
+            "memberId": 3478,
+            "studentCode": null,
+            "studentId": 7094
+          }
+        ]
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:08.248Z",
+      "durationMs": 340,
+      "method": "GET",
+      "path": "/api/v1/classes/793",
+      "query": "",
+      "response": {
+        "code": "ENG-793",
+        "description": null,
+        "endDate": "2027-11-30",
+        "id": 793,
+        "level": "B1",
+        "memberCount": 2,
+        "name": "SEL1796046340755031cf2-Main-b577c9",
+        "startDate": "2026-11-23",
+        "status": "ACTIVE",
+        "teacher": {
+          "fullName": "Selenium teacher djeaghefbf",
+          "id": 7091
+        }
+      },
+      "status": 200
+    },
+    {
+      "at": "2026-11-30T13:47:08.248Z",
+      "durationMs": 340,
+      "method": "GET",
+      "path": "/api/v1/submissions",
+      "query": "?classId=793&page=1&limit=100",
+      "response": {
+        "data": [],
+        "pagination": {
+          "limit": 100,
+          "page": 1,
+          "total": 0
+        }
+      },
+      "status": 200
+    }
+  ],
+  "text": "Lớp học của tôi\nSEL1796046340755031cf2-Main-b577c9\nTiến độ học tập\nĐang hoạt động\nSEL1796046340755031cf2-Main-b577c9\n2 học viên\nB1\n23/11/2026 - 30/11/2027\nSelenium teacher djeaghefbf\nXuất CSV\nGiao bài tập\nKhoảng ngày nộp bài\nTừ ngày\nĐến ngày\nXóa bộ lọc ngày\nTổng số học viên\n2\nhọc viên\n1 bài tập đã giao\nTỷ lệ hoàn thành\n0%\n0 / 2 lượt nộp bài\nĐiểm trung bình lớp\n0.0\n/ 10\n0 bài đã chấm điểm\nCần theo dõi & hỗ trợ\n2\nhọc viên\nĐiểm TB < 6.0 hoặc nộp < 60%\nSổ điểm & Học viên\n2\nDanh sách Bài tập\n1\nĐánh giá 4 kỹ năng\nQuản lý thành viên\n2\nBài tập đã giao cho lớp\nGiao bài tập mới\nWriting\nĐã đóng\nSEL1796046340755031cf2-WRITING-ab35dad60a\n7/12/2026\nĐã nộp: 0/2\n0%\nChờ chấm: 0\nChưa chấm\nChấm bài & Quản lý",
+  "url": "https://staging.hotung9108.me/teacher/classes/793"
+}

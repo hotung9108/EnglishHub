@@ -1,0 +1,4870 @@
+{
+  "states": 540,
+  "flagged": 1,
+  "results": [
+    {
+      "path": "mobile-2026-12-03T16-17-16-597Z/UI_E2E_LISTENING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 8953,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-03T16-17-16-597Z/UI_E2E_LISTENING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 8954,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-03T16-17-16-597Z/UI_E2E_READING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 8953,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-03T16-17-16-597Z/UI_E2E_READING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 8954,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-03T16-17-16-597Z/UI_E2E_SPEAKING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 8953,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-03T16-17-16-597Z/UI_E2E_SPEAKING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 8954,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-03T16-17-16-597Z/UI_E2E_WRITING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 8953,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-03T16-17-16-597Z/UI_E2E_WRITING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 8954,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_READING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 9139,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_READING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 9140,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_READING/named-state-003.json",
+      "label": "publish-control-before-scroll",
+      "identity": {
+        "id": 9139,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_READING/named-state-004.json",
+      "label": "published",
+      "identity": {
+        "id": 9139,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_READING/named-state-005.json",
+      "label": "outsider-denied",
+      "identity": {
+        "id": 9145,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_READING/named-state-006.json",
+      "label": "student-published-overview",
+      "identity": {
+        "id": 9140,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_READING/named-state-007.json",
+      "label": "before-student-answer",
+      "identity": {
+        "id": 9140,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_READING/named-state-008.json",
+      "label": "student-submitted",
+      "identity": {
+        "id": 9140,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_READING/named-state-009.json",
+      "label": "teacher-submission",
+      "identity": {
+        "id": 9139,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_READING/named-state-010.json",
+      "label": "teacher-auto-grade-reviewed",
+      "identity": {
+        "id": 9139,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_READING/named-state-011.json",
+      "label": "student-result-after-reload",
+      "identity": {
+        "id": 9140,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_READING/named-state-012.json",
+      "label": "retake-initial-state",
+      "identity": {
+        "id": 9140,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_READING/named-state-013.json",
+      "label": "attempt-cap-ui",
+      "identity": {
+        "id": 9140,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_READING/named-state-014.json",
+      "label": "teacher-closed-assignment",
+      "identity": {
+        "id": 9139,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_READING/named-state-015.json",
+      "label": "closed-student-ui",
+      "identity": {
+        "id": 9142,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_SPEAKING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 9139,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_SPEAKING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 9140,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_SPEAKING/named-state-003.json",
+      "label": "publish-control-before-scroll",
+      "identity": {
+        "id": 9139,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_SPEAKING/named-state-004.json",
+      "label": "published",
+      "identity": {
+        "id": 9139,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_SPEAKING/named-state-005.json",
+      "label": "outsider-denied",
+      "identity": {
+        "id": 9145,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_SPEAKING/named-state-006.json",
+      "label": "student-published-overview",
+      "identity": {
+        "id": 9140,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_SPEAKING/named-state-007.json",
+      "label": "before-student-answer",
+      "identity": {
+        "id": 9140,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_SPEAKING/named-state-008.json",
+      "label": "student-audio-file-attached",
+      "identity": {
+        "id": 9140,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_SPEAKING/named-state-009.json",
+      "label": "student-submitted",
+      "identity": {
+        "id": 9140,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_SPEAKING/named-state-010.json",
+      "label": "teacher-submission",
+      "identity": {
+        "id": 9139,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_SPEAKING/named-state-011.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9139,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_SPEAKING/named-state-012.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9139,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_SPEAKING/named-state-013.json",
+      "label": "teacher-grade-published",
+      "identity": {
+        "id": 9139,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_SPEAKING/named-state-014.json",
+      "label": "student-result-after-reload",
+      "identity": {
+        "id": 9140,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_SPEAKING/named-state-015.json",
+      "label": "retake-initial-state",
+      "identity": {
+        "id": 9140,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_SPEAKING/named-state-016.json",
+      "label": "attempt-cap-ui",
+      "identity": {
+        "id": 9140,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_SPEAKING/named-state-017.json",
+      "label": "teacher-closed-assignment",
+      "identity": {
+        "id": 9139,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_SPEAKING/named-state-018.json",
+      "label": "closed-student-ui",
+      "identity": {
+        "id": 9142,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_WRITING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 9139,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_WRITING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 9140,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_WRITING/named-state-003.json",
+      "label": "publish-control-before-scroll",
+      "identity": {
+        "id": 9139,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_WRITING/named-state-004.json",
+      "label": "published",
+      "identity": {
+        "id": 9139,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_WRITING/named-state-005.json",
+      "label": "outsider-denied",
+      "identity": {
+        "id": 9145,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_WRITING/named-state-006.json",
+      "label": "student-published-overview",
+      "identity": {
+        "id": 9140,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_WRITING/named-state-007.json",
+      "label": "before-student-answer",
+      "identity": {
+        "id": 9140,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_WRITING/named-state-008.json",
+      "label": "writing-file-attached",
+      "identity": {
+        "id": 9140,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_WRITING/named-state-009.json",
+      "label": "student-submitted",
+      "identity": {
+        "id": 9140,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_WRITING/named-state-010.json",
+      "label": "teacher-submission",
+      "identity": {
+        "id": 9139,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_WRITING/named-state-011.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9139,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_WRITING/named-state-012.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9139,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_WRITING/named-state-013.json",
+      "label": "teacher-grade-published",
+      "identity": {
+        "id": 9139,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_WRITING/named-state-014.json",
+      "label": "student-result-after-reload",
+      "identity": {
+        "id": 9140,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_WRITING/named-state-015.json",
+      "label": "retake-initial-state",
+      "identity": {
+        "id": 9140,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_WRITING/named-state-016.json",
+      "label": "attempt-cap-ui",
+      "identity": {
+        "id": 9140,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_WRITING/named-state-017.json",
+      "label": "teacher-closed-assignment",
+      "identity": {
+        "id": 9139,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-38-13-082Z/UI_E2E_WRITING/named-state-018.json",
+      "label": "closed-student-ui",
+      "identity": {
+        "id": 9142,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-50-13-908Z/UI_E2E_LISTENING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 9147,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-50-13-908Z/UI_E2E_LISTENING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 9148,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-50-13-908Z/UI_E2E_LISTENING/named-state-003.json",
+      "label": "publish-control-before-scroll",
+      "identity": {
+        "id": 9147,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-50-13-908Z/UI_E2E_LISTENING/named-state-004.json",
+      "label": "published",
+      "identity": {
+        "id": 9147,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-50-13-908Z/UI_E2E_LISTENING/named-state-005.json",
+      "label": "outsider-denied",
+      "identity": {
+        "id": 9153,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-50-13-908Z/UI_E2E_LISTENING/named-state-006.json",
+      "label": "student-published-overview",
+      "identity": {
+        "id": 9148,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-50-13-908Z/UI_E2E_LISTENING/named-state-007.json",
+      "label": "before-student-answer",
+      "identity": {
+        "id": 9148,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-50-13-908Z/UI_E2E_LISTENING/named-state-008.json",
+      "label": "listening-playback",
+      "identity": {
+        "id": 9148,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-50-13-908Z/UI_E2E_LISTENING/named-state-009.json",
+      "label": "student-submitted",
+      "identity": {
+        "id": 9148,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-50-13-908Z/UI_E2E_LISTENING/named-state-010.json",
+      "label": "teacher-submission",
+      "identity": {
+        "id": 9147,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-50-13-908Z/UI_E2E_LISTENING/named-state-011.json",
+      "label": "teacher-auto-grade-reviewed",
+      "identity": {
+        "id": 9147,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-50-13-908Z/UI_E2E_LISTENING/named-state-012.json",
+      "label": "student-result-after-reload",
+      "identity": {
+        "id": 9148,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-50-13-908Z/UI_E2E_LISTENING/named-state-013.json",
+      "label": "retake-initial-state",
+      "identity": {
+        "id": 9148,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-50-13-908Z/UI_E2E_LISTENING/named-state-014.json",
+      "label": "attempt-cap-ui",
+      "identity": {
+        "id": 9148,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-50-13-908Z/UI_E2E_LISTENING/named-state-015.json",
+      "label": "teacher-closed-assignment",
+      "identity": {
+        "id": 9147,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-04T02-50-13-908Z/UI_E2E_LISTENING/named-state-016.json",
+      "label": "closed-student-ui",
+      "identity": {
+        "id": 9150,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-16-03-104Z/MEM_009_DUPLICATE_ADD_GUARD/named-state-001.json",
+      "label": "duplicate-member-not-selectable",
+      "identity": {
+        "id": 9401,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-16-03-104Z/UC013_EXT_PUBLISH_EMPTY_DRAFT_REJECTED/named-state-001.json",
+      "label": "empty-draft-ui-publish-denied",
+      "identity": {
+        "id": 9394,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-16-03-104Z/VIS_UC006_PROFILE_EDIT/named-state-001.json",
+      "label": "teacher-profile-edited-before-save",
+      "identity": {
+        "id": 9401,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-16-03-104Z/VIS_UC006_PROFILE_EDIT/named-state-002.json",
+      "label": "teacher-profile-saved",
+      "identity": {
+        "id": 9401,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-16-03-104Z/VIS_UC006_PROFILE_EDIT/named-state-003.json",
+      "label": "teacher-profile-after-reload",
+      "identity": {
+        "id": 9401,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_LISTENING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 9422,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_LISTENING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 9423,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_LISTENING/named-state-003.json",
+      "label": "publish-control-before-scroll",
+      "identity": {
+        "id": 9422,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_LISTENING/named-state-004.json",
+      "label": "published",
+      "identity": {
+        "id": 9422,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_LISTENING/named-state-005.json",
+      "label": "outsider-denied",
+      "identity": {
+        "id": 9428,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_LISTENING/named-state-006.json",
+      "label": "student-published-overview",
+      "identity": {
+        "id": 9423,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_LISTENING/named-state-007.json",
+      "label": "before-student-answer",
+      "identity": {
+        "id": 9423,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_LISTENING/named-state-008.json",
+      "label": "listening-playback",
+      "identity": {
+        "id": 9423,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_LISTENING/named-state-009.json",
+      "label": "student-submitted",
+      "identity": {
+        "id": 9423,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_LISTENING/named-state-010.json",
+      "label": "teacher-submission",
+      "identity": {
+        "id": 9422,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_LISTENING/named-state-011.json",
+      "label": "teacher-auto-grade-reviewed",
+      "identity": {
+        "id": 9422,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_LISTENING/named-state-012.json",
+      "label": "student-result-after-reload",
+      "identity": {
+        "id": 9423,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_LISTENING/named-state-013.json",
+      "label": "retake-initial-state",
+      "identity": {
+        "id": 9423,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_LISTENING/named-state-014.json",
+      "label": "attempt-cap-ui",
+      "identity": {
+        "id": 9423,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_LISTENING/named-state-015.json",
+      "label": "teacher-closed-assignment",
+      "identity": {
+        "id": 9422,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_LISTENING/named-state-016.json",
+      "label": "closed-student-ui",
+      "identity": {
+        "id": 9425,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_READING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 9422,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_READING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 9423,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_READING/named-state-003.json",
+      "label": "publish-control-before-scroll",
+      "identity": {
+        "id": 9422,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_READING/named-state-004.json",
+      "label": "published",
+      "identity": {
+        "id": 9422,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_READING/named-state-005.json",
+      "label": "outsider-denied",
+      "identity": {
+        "id": 9428,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_READING/named-state-006.json",
+      "label": "student-published-overview",
+      "identity": {
+        "id": 9423,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_READING/named-state-007.json",
+      "label": "before-student-answer",
+      "identity": {
+        "id": 9423,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_READING/named-state-008.json",
+      "label": "student-submitted",
+      "identity": {
+        "id": 9423,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_READING/named-state-009.json",
+      "label": "teacher-submission",
+      "identity": {
+        "id": 9422,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_READING/named-state-010.json",
+      "label": "teacher-auto-grade-reviewed",
+      "identity": {
+        "id": 9422,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_READING/named-state-011.json",
+      "label": "student-result-after-reload",
+      "identity": {
+        "id": 9423,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_READING/named-state-012.json",
+      "label": "retake-initial-state",
+      "identity": {
+        "id": 9423,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_READING/named-state-013.json",
+      "label": "attempt-cap-ui",
+      "identity": {
+        "id": 9423,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_READING/named-state-014.json",
+      "label": "teacher-closed-assignment",
+      "identity": {
+        "id": 9422,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_READING/named-state-015.json",
+      "label": "closed-student-ui",
+      "identity": {
+        "id": 9425,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_SPEAKING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 9422,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_SPEAKING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 9423,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_SPEAKING/named-state-003.json",
+      "label": "publish-control-before-scroll",
+      "identity": {
+        "id": 9422,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_SPEAKING/named-state-004.json",
+      "label": "published",
+      "identity": {
+        "id": 9422,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_SPEAKING/named-state-005.json",
+      "label": "outsider-denied",
+      "identity": {
+        "id": 9428,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_SPEAKING/named-state-006.json",
+      "label": "student-published-overview",
+      "identity": {
+        "id": 9423,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_SPEAKING/named-state-007.json",
+      "label": "before-student-answer",
+      "identity": {
+        "id": 9423,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T02-55-01-976Z/UI_E2E_SPEAKING/named-state-008.json",
+      "label": "student-audio-file-attached",
+      "identity": {
+        "id": 9423,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T03-11-27-449Z/UI_ACC_001/named-state-001.json",
+      "label": "role-counts",
+      "identity": {
+        "id": 9479,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T03-11-27-449Z/UI_ACC_002/named-state-001.json",
+      "label": "before-status-filter",
+      "identity": {
+        "id": 9479,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T03-11-27-449Z/UI_ACC_002/named-state-002.json",
+      "label": "after-status-filter",
+      "identity": {
+        "id": 9479,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T03-11-27-449Z/UI_ACC_002/named-state-003.json",
+      "label": "status-reload",
+      "identity": {
+        "id": 9479,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T03-11-27-449Z/UI_CLASS_002/named-state-001.json",
+      "label": "class-settings",
+      "identity": {
+        "id": 9479,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T03-11-27-449Z/UI_DRAFT_001/named-state-001.json",
+      "label": "draft-class-row",
+      "identity": {
+        "id": 9472,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T03-11-27-449Z/UI_MEMBER_001/named-state-001.json",
+      "label": "teacher-member-list",
+      "identity": {
+        "id": 9472,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T03-11-27-449Z/UI_NAV_001/named-state-001.json",
+      "label": "dashboard-shortcut-0",
+      "identity": {
+        "id": 9479,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/BVA_GRD_001/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/BVA_GRD_001/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/BVA_GRD_001/named-state-003.json",
+      "label": "student-exact-result-after-reload",
+      "identity": {
+        "id": 9850,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/CEG_JRN_001/named-state-001.json",
+      "label": "native-audio-playing",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/CEG_JRN_001/named-state-002.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/CEG_JRN_001/named-state-003.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/CEG_JRN_001/named-state-004.json",
+      "label": "student-exact-result-after-reload",
+      "identity": {
+        "id": 9850,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/CEG_JRN_001/named-state-005.json",
+      "label": "native-audio-playing",
+      "identity": {
+        "id": 9850,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/CEG_JRN_002/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/CEG_JRN_002/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/CEG_JRN_002/named-state-003.json",
+      "label": "student-exact-result-after-reload",
+      "identity": {
+        "id": 9850,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/DT_GRD_001/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/DT_GRD_001/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/DT_GRD_001/named-state-003.json",
+      "label": "student-exact-result-after-reload",
+      "identity": {
+        "id": 9850,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/GRD_007/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/GRD_007/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/GRD_017_SPEAKING/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/GRD_017_SPEAKING/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/JOURNEY_004/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/JOURNEY_004/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/JOURNEY_004/named-state-003.json",
+      "label": "student-exact-result-after-reload",
+      "identity": {
+        "id": 9850,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/JOURNEY_004/named-state-004.json",
+      "label": "administrator-grade-history",
+      "identity": {
+        "id": 9856,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/JOURNEY_004/named-state-005.json",
+      "label": "administrator-grade-history-after-reload",
+      "identity": {
+        "id": 9856,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/ST_SUB_001/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/ST_SUB_001/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/ST_SUB_001/named-state-003.json",
+      "label": "student-exact-result-after-reload",
+      "identity": {
+        "id": 9850,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/UC025_EXT_MANUAL_GRADING_WITHOUT_AI/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/UC025_EXT_MANUAL_GRADING_WITHOUT_AI/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/UC026_EXT_MANUAL_SPEAKING_WITHOUT_AI/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/UC026_EXT_MANUAL_SPEAKING_WITHOUT_AI/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/UC026_EXT_TEACHER_GRADES_SPEAKING_MANUALLY_BEFORE_AI/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/UC026_EXT_TEACHER_GRADES_SPEAKING_MANUALLY_BEFORE_AI/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/UC030_EXT_DECIMAL_SCORE_ADJUSTMENT/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/UC030_EXT_DECIMAL_SCORE_ADJUSTMENT/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/UC030_EXT_STUDENT_SEES_UPDATED_SCORE/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T04-12-49-625Z/UC030_EXT_STUDENT_SEES_UPDATED_SCORE/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9849,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T05-41-43-163Z/ASG_017/named-state-001.json",
+      "label": "publish-control-before-scroll",
+      "identity": {
+        "id": 10201,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T05-41-43-163Z/ASG_018/named-state-001.json",
+      "label": "publish-control-before-scroll",
+      "identity": {
+        "id": 10201,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "mobile-2026-12-05T05-41-43-163Z/ASG_025_CANCEL_PUBLISH/named-state-001.json",
+      "label": "publish-control-before-scroll",
+      "identity": {
+        "id": 10201,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_LISTENING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 8937,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_LISTENING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_LISTENING/named-state-003.json",
+      "label": "published",
+      "identity": {
+        "id": 8937,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_LISTENING/named-state-004.json",
+      "label": "outsider-denied",
+      "identity": {
+        "id": 8943,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_LISTENING/named-state-005.json",
+      "label": "student-published-overview",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_LISTENING/named-state-006.json",
+      "label": "before-student-answer",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_LISTENING/named-state-007.json",
+      "label": "listening-playback",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_LISTENING/named-state-008.json",
+      "label": "student-submitted",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_LISTENING/named-state-009.json",
+      "label": "teacher-submission",
+      "identity": {
+        "id": 8937,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_LISTENING/named-state-010.json",
+      "label": "teacher-auto-grade-reviewed",
+      "identity": {
+        "id": 8937,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_LISTENING/named-state-011.json",
+      "label": "student-result-after-reload",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_LISTENING/named-state-012.json",
+      "label": "retake-initial-state",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_LISTENING/named-state-013.json",
+      "label": "attempt-cap-ui",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_LISTENING/named-state-014.json",
+      "label": "teacher-closed-assignment",
+      "identity": {
+        "id": 8937,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_LISTENING/named-state-015.json",
+      "label": "closed-student-ui",
+      "identity": {
+        "id": 8940,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_READING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 8937,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_READING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_READING/named-state-003.json",
+      "label": "published",
+      "identity": {
+        "id": 8937,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_READING/named-state-004.json",
+      "label": "outsider-denied",
+      "identity": {
+        "id": 8943,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_READING/named-state-005.json",
+      "label": "student-published-overview",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_READING/named-state-006.json",
+      "label": "before-student-answer",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_READING/named-state-007.json",
+      "label": "student-submitted",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_READING/named-state-008.json",
+      "label": "teacher-submission",
+      "identity": {
+        "id": 8937,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_READING/named-state-009.json",
+      "label": "teacher-auto-grade-reviewed",
+      "identity": {
+        "id": 8937,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_READING/named-state-010.json",
+      "label": "student-result-after-reload",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_READING/named-state-011.json",
+      "label": "retake-initial-state",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_READING/named-state-012.json",
+      "label": "attempt-cap-ui",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_READING/named-state-013.json",
+      "label": "teacher-closed-assignment",
+      "identity": {
+        "id": 8937,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_READING/named-state-014.json",
+      "label": "closed-student-ui",
+      "identity": {
+        "id": 8940,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_SPEAKING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 8937,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_SPEAKING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_SPEAKING/named-state-003.json",
+      "label": "published",
+      "identity": {
+        "id": 8937,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_SPEAKING/named-state-004.json",
+      "label": "outsider-denied",
+      "identity": {
+        "id": 8943,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_SPEAKING/named-state-005.json",
+      "label": "student-published-overview",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_SPEAKING/named-state-006.json",
+      "label": "before-student-answer",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_SPEAKING/named-state-007.json",
+      "label": "student-audio-file-attached",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_SPEAKING/named-state-008.json",
+      "label": "student-submitted",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_SPEAKING/named-state-009.json",
+      "label": "teacher-submission",
+      "identity": {
+        "id": 8937,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_SPEAKING/named-state-010.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 8937,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_SPEAKING/named-state-011.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 8937,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_SPEAKING/named-state-012.json",
+      "label": "teacher-grade-published",
+      "identity": {
+        "id": 8937,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_SPEAKING/named-state-013.json",
+      "label": "student-result-after-reload",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_SPEAKING/named-state-014.json",
+      "label": "retake-initial-state",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_SPEAKING/named-state-015.json",
+      "label": "attempt-cap-ui",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_SPEAKING/named-state-016.json",
+      "label": "teacher-closed-assignment",
+      "identity": {
+        "id": 8937,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_SPEAKING/named-state-017.json",
+      "label": "closed-student-ui",
+      "identity": {
+        "id": 8940,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_WRITING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 8937,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_WRITING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_WRITING/named-state-003.json",
+      "label": "published",
+      "identity": {
+        "id": 8937,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_WRITING/named-state-004.json",
+      "label": "outsider-denied",
+      "identity": {
+        "id": 8943,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_WRITING/named-state-005.json",
+      "label": "student-published-overview",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_WRITING/named-state-006.json",
+      "label": "before-student-answer",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_WRITING/named-state-007.json",
+      "label": "writing-file-attached",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_WRITING/named-state-008.json",
+      "label": "student-submitted",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_WRITING/named-state-009.json",
+      "label": "teacher-submission",
+      "identity": {
+        "id": 8937,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_WRITING/named-state-010.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 8937,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_WRITING/named-state-011.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 8937,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_WRITING/named-state-012.json",
+      "label": "teacher-grade-published",
+      "identity": {
+        "id": 8937,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_WRITING/named-state-013.json",
+      "label": "student-result-after-reload",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_WRITING/named-state-014.json",
+      "label": "retake-initial-state",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_WRITING/named-state-015.json",
+      "label": "attempt-cap-ui",
+      "identity": {
+        "id": 8938,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_WRITING/named-state-016.json",
+      "label": "teacher-closed-assignment",
+      "identity": {
+        "id": 8937,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T15-57-36-962Z/UI_E2E_WRITING/named-state-017.json",
+      "label": "closed-student-ui",
+      "identity": {
+        "id": 8940,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T16-26-47-260Z/CEG_JRN_001/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 8977,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-03T16-26-47-260Z/CEG_JRN_001/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 8977,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T02-53-22-575Z/ASG_018/named-state-001.json",
+      "label": "publish-control-before-scroll",
+      "identity": {
+        "id": 9155,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T02-53-22-575Z/ASG_025_CANCEL_PUBLISH/named-state-001.json",
+      "label": "publish-control-before-scroll",
+      "identity": {
+        "id": 9155,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T02-53-22-575Z/BVA_GRD_001/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9155,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T02-53-22-575Z/BVA_GRD_001/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9155,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T02-53-22-575Z/CEG_JRN_002/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9155,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T02-53-22-575Z/CEG_JRN_002/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9155,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T02-53-22-575Z/DT_GRD_001/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9155,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T02-53-22-575Z/DT_GRD_001/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9155,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T02-53-22-575Z/JOURNEY_004/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9155,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T02-53-22-575Z/JOURNEY_004/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9155,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T02-53-22-575Z/UC026_AUTO_TEACHER_OVERRIDES_AI/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9155,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T02-53-22-575Z/UC026_AUTO_TEACHER_OVERRIDES_AI/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9155,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T03-08-35-302Z/CEG_JRN_001/named-state-001.json",
+      "label": "native-audio-playing",
+      "identity": {
+        "id": 9170,
+        "role": "teacher"
+      },
+      "issues": [
+        "STATE_REFERENCE_IDENTITY_MISMATCH",
+        "STATE_REFERENCE_URL_MISMATCH"
+      ]
+    },
+    {
+      "path": "pc-2026-12-04T03-08-35-302Z/CEG_JRN_001/named-state-002.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9170,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T03-08-35-302Z/CEG_JRN_001/named-state-003.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9170,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T03-08-35-302Z/CEG_JRN_001/named-state-004.json",
+      "label": "student-exact-result-after-reload",
+      "identity": {
+        "id": 9171,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T03-08-35-302Z/CEG_JRN_001/named-state-005.json",
+      "label": "native-audio-playing",
+      "identity": {
+        "id": 9171,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T03-08-35-302Z/JOURNEY_004/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9170,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T03-08-35-302Z/JOURNEY_004/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9170,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T03-08-35-302Z/JOURNEY_004/named-state-003.json",
+      "label": "student-exact-result-after-reload",
+      "identity": {
+        "id": 9171,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T03-08-35-302Z/UC013_EXT_PUBLISH_EMPTY_DRAFT_REJECTED/named-state-001.json",
+      "label": "empty-draft-ui-publish-denied",
+      "identity": {
+        "id": 9170,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/BVA_GRD_001/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9361,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/BVA_GRD_001/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9361,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/BVA_GRD_001/named-state-003.json",
+      "label": "student-exact-result-after-reload",
+      "identity": {
+        "id": 9362,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/CEG_JRN_001/named-state-001.json",
+      "label": "native-audio-playing",
+      "identity": {
+        "id": 9361,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/CEG_JRN_001/named-state-002.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9361,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/CEG_JRN_001/named-state-003.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9361,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/CEG_JRN_001/named-state-004.json",
+      "label": "student-exact-result-after-reload",
+      "identity": {
+        "id": 9362,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/CEG_JRN_001/named-state-005.json",
+      "label": "native-audio-playing",
+      "identity": {
+        "id": 9362,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/CEG_JRN_002/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9361,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/CEG_JRN_002/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9361,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/CEG_JRN_002/named-state-003.json",
+      "label": "student-exact-result-after-reload",
+      "identity": {
+        "id": 9362,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/DT_GRD_001/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9361,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/DT_GRD_001/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9361,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/DT_GRD_001/named-state-003.json",
+      "label": "student-exact-result-after-reload",
+      "identity": {
+        "id": 9362,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/JOURNEY_004/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9361,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/JOURNEY_004/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9361,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/JOURNEY_004/named-state-003.json",
+      "label": "student-exact-result-after-reload",
+      "identity": {
+        "id": 9362,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/JOURNEY_004/named-state-004.json",
+      "label": "administrator-grade-history",
+      "identity": {
+        "id": 9368,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/JOURNEY_004/named-state-005.json",
+      "label": "administrator-grade-history-after-reload",
+      "identity": {
+        "id": 9368,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/ST_SUB_001/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9361,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/ST_SUB_001/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9361,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/ST_SUB_001/named-state-003.json",
+      "label": "student-exact-result-after-reload",
+      "identity": {
+        "id": 9362,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/UC013_EXT_PUBLISH_EMPTY_DRAFT_REJECTED/named-state-001.json",
+      "label": "empty-draft-ui-publish-denied",
+      "identity": {
+        "id": 9361,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/VIS_UC006_PROFILE_EDIT/named-state-001.json",
+      "label": "teacher-profile-edited-before-save",
+      "identity": {
+        "id": 9368,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/VIS_UC006_PROFILE_EDIT/named-state-002.json",
+      "label": "teacher-profile-saved",
+      "identity": {
+        "id": 9368,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-39-27-744Z/VIS_UC006_PROFILE_EDIT/named-state-003.json",
+      "label": "teacher-profile-after-reload",
+      "identity": {
+        "id": 9368,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-04T08-54-55-386Z/MEM_009_DUPLICATE_ADD_GUARD/named-state-001.json",
+      "label": "duplicate-member-not-selectable",
+      "identity": {
+        "id": 9380,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_LISTENING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_LISTENING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_LISTENING/named-state-003.json",
+      "label": "publish-control-before-scroll",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_LISTENING/named-state-004.json",
+      "label": "published",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_LISTENING/named-state-005.json",
+      "label": "outsider-denied",
+      "identity": {
+        "id": 9412,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_LISTENING/named-state-006.json",
+      "label": "student-published-overview",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_LISTENING/named-state-007.json",
+      "label": "before-student-answer",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_LISTENING/named-state-008.json",
+      "label": "listening-playback",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_LISTENING/named-state-009.json",
+      "label": "student-submitted",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_LISTENING/named-state-010.json",
+      "label": "teacher-submission",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_LISTENING/named-state-011.json",
+      "label": "teacher-auto-grade-reviewed",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_LISTENING/named-state-012.json",
+      "label": "student-result-after-reload",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_LISTENING/named-state-013.json",
+      "label": "retake-initial-state",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_LISTENING/named-state-014.json",
+      "label": "attempt-cap-ui",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_LISTENING/named-state-015.json",
+      "label": "teacher-closed-assignment",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_LISTENING/named-state-016.json",
+      "label": "closed-student-ui",
+      "identity": {
+        "id": 9409,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_READING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_READING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_READING/named-state-003.json",
+      "label": "publish-control-before-scroll",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_READING/named-state-004.json",
+      "label": "published",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_READING/named-state-005.json",
+      "label": "outsider-denied",
+      "identity": {
+        "id": 9412,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_READING/named-state-006.json",
+      "label": "student-published-overview",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_READING/named-state-007.json",
+      "label": "before-student-answer",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_READING/named-state-008.json",
+      "label": "student-submitted",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_READING/named-state-009.json",
+      "label": "teacher-submission",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_READING/named-state-010.json",
+      "label": "teacher-auto-grade-reviewed",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_READING/named-state-011.json",
+      "label": "student-result-after-reload",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_READING/named-state-012.json",
+      "label": "retake-initial-state",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_READING/named-state-013.json",
+      "label": "attempt-cap-ui",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_READING/named-state-014.json",
+      "label": "teacher-closed-assignment",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_READING/named-state-015.json",
+      "label": "closed-student-ui",
+      "identity": {
+        "id": 9409,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_SPEAKING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_SPEAKING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_SPEAKING/named-state-003.json",
+      "label": "publish-control-before-scroll",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_SPEAKING/named-state-004.json",
+      "label": "published",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_SPEAKING/named-state-005.json",
+      "label": "outsider-denied",
+      "identity": {
+        "id": 9412,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_SPEAKING/named-state-006.json",
+      "label": "student-published-overview",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_SPEAKING/named-state-007.json",
+      "label": "before-student-answer",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_SPEAKING/named-state-008.json",
+      "label": "student-audio-file-attached",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_SPEAKING/named-state-009.json",
+      "label": "student-submitted",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_SPEAKING/named-state-010.json",
+      "label": "teacher-submission",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_SPEAKING/named-state-011.json",
+      "label": "native-audio-playing",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_SPEAKING/named-state-012.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_SPEAKING/named-state-013.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_SPEAKING/named-state-014.json",
+      "label": "teacher-grade-published",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_SPEAKING/named-state-015.json",
+      "label": "student-result-after-reload",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_SPEAKING/named-state-016.json",
+      "label": "retake-initial-state",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_SPEAKING/named-state-017.json",
+      "label": "attempt-cap-ui",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_SPEAKING/named-state-018.json",
+      "label": "teacher-closed-assignment",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_SPEAKING/named-state-019.json",
+      "label": "closed-student-ui",
+      "identity": {
+        "id": 9409,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_WRITING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_WRITING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_WRITING/named-state-003.json",
+      "label": "publish-control-before-scroll",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_WRITING/named-state-004.json",
+      "label": "published",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_WRITING/named-state-005.json",
+      "label": "outsider-denied",
+      "identity": {
+        "id": 9412,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_WRITING/named-state-006.json",
+      "label": "student-published-overview",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_WRITING/named-state-007.json",
+      "label": "before-student-answer",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_WRITING/named-state-008.json",
+      "label": "writing-file-attached",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_WRITING/named-state-009.json",
+      "label": "student-submitted",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_WRITING/named-state-010.json",
+      "label": "teacher-submission",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_WRITING/named-state-011.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_WRITING/named-state-012.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_WRITING/named-state-013.json",
+      "label": "teacher-grade-published",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_WRITING/named-state-014.json",
+      "label": "student-result-after-reload",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_WRITING/named-state-015.json",
+      "label": "retake-initial-state",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_WRITING/named-state-016.json",
+      "label": "attempt-cap-ui",
+      "identity": {
+        "id": 9407,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_WRITING/named-state-017.json",
+      "label": "teacher-closed-assignment",
+      "identity": {
+        "id": 9406,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T02-21-22-631Z/UI_E2E_WRITING/named-state-018.json",
+      "label": "closed-student-ui",
+      "identity": {
+        "id": 9409,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T03-05-09-663Z/UI_ACC_001/named-state-001.json",
+      "label": "role-counts",
+      "identity": {
+        "id": 9437,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T03-05-09-663Z/UI_ACC_002/named-state-001.json",
+      "label": "before-status-filter",
+      "identity": {
+        "id": 9437,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T03-05-09-663Z/UI_ACC_002/named-state-002.json",
+      "label": "after-status-filter",
+      "identity": {
+        "id": 9437,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T03-05-09-663Z/UI_ACC_002/named-state-003.json",
+      "label": "status-reload",
+      "identity": {
+        "id": 9437,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T03-05-09-663Z/UI_CLASS_002/named-state-001.json",
+      "label": "class-settings",
+      "identity": {
+        "id": 9437,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T03-05-09-663Z/UI_DRAFT_001/named-state-001.json",
+      "label": "draft-class-row",
+      "identity": {
+        "id": 9430,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T03-05-09-663Z/UI_MEMBER_001/named-state-001.json",
+      "label": "teacher-member-list",
+      "identity": {
+        "id": 9430,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "pc-2026-12-05T03-05-09-663Z/UI_NAV_001/named-state-001.json",
+      "label": "dashboard-shortcut-0",
+      "identity": {
+        "id": 9437,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_LISTENING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 8945,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_LISTENING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_LISTENING/named-state-003.json",
+      "label": "published",
+      "identity": {
+        "id": 8945,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_LISTENING/named-state-004.json",
+      "label": "outsider-denied",
+      "identity": {
+        "id": 8951,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_LISTENING/named-state-005.json",
+      "label": "student-published-overview",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_LISTENING/named-state-006.json",
+      "label": "before-student-answer",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_LISTENING/named-state-007.json",
+      "label": "listening-playback",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_LISTENING/named-state-008.json",
+      "label": "student-submitted",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_LISTENING/named-state-009.json",
+      "label": "teacher-submission",
+      "identity": {
+        "id": 8945,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_LISTENING/named-state-010.json",
+      "label": "teacher-auto-grade-reviewed",
+      "identity": {
+        "id": 8945,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_LISTENING/named-state-011.json",
+      "label": "student-result-after-reload",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_LISTENING/named-state-012.json",
+      "label": "retake-initial-state",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_LISTENING/named-state-013.json",
+      "label": "attempt-cap-ui",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_LISTENING/named-state-014.json",
+      "label": "teacher-closed-assignment",
+      "identity": {
+        "id": 8945,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_LISTENING/named-state-015.json",
+      "label": "closed-student-ui",
+      "identity": {
+        "id": 8948,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_READING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 8945,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_READING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_READING/named-state-003.json",
+      "label": "published",
+      "identity": {
+        "id": 8945,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_READING/named-state-004.json",
+      "label": "outsider-denied",
+      "identity": {
+        "id": 8951,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_READING/named-state-005.json",
+      "label": "student-published-overview",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_READING/named-state-006.json",
+      "label": "before-student-answer",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_READING/named-state-007.json",
+      "label": "student-submitted",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_READING/named-state-008.json",
+      "label": "teacher-submission",
+      "identity": {
+        "id": 8945,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_READING/named-state-009.json",
+      "label": "teacher-auto-grade-reviewed",
+      "identity": {
+        "id": 8945,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_READING/named-state-010.json",
+      "label": "student-result-after-reload",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_READING/named-state-011.json",
+      "label": "retake-initial-state",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_READING/named-state-012.json",
+      "label": "attempt-cap-ui",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_READING/named-state-013.json",
+      "label": "teacher-closed-assignment",
+      "identity": {
+        "id": 8945,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_READING/named-state-014.json",
+      "label": "closed-student-ui",
+      "identity": {
+        "id": 8948,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_SPEAKING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 8945,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_SPEAKING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_SPEAKING/named-state-003.json",
+      "label": "published",
+      "identity": {
+        "id": 8945,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_SPEAKING/named-state-004.json",
+      "label": "outsider-denied",
+      "identity": {
+        "id": 8951,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_SPEAKING/named-state-005.json",
+      "label": "student-published-overview",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_SPEAKING/named-state-006.json",
+      "label": "before-student-answer",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_SPEAKING/named-state-007.json",
+      "label": "student-audio-file-attached",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_SPEAKING/named-state-008.json",
+      "label": "student-submitted",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_SPEAKING/named-state-009.json",
+      "label": "teacher-submission",
+      "identity": {
+        "id": 8945,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_SPEAKING/named-state-010.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 8945,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_SPEAKING/named-state-011.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 8945,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_SPEAKING/named-state-012.json",
+      "label": "teacher-grade-published",
+      "identity": {
+        "id": 8945,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_SPEAKING/named-state-013.json",
+      "label": "student-result-after-reload",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_SPEAKING/named-state-014.json",
+      "label": "retake-initial-state",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_SPEAKING/named-state-015.json",
+      "label": "attempt-cap-ui",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_SPEAKING/named-state-016.json",
+      "label": "teacher-closed-assignment",
+      "identity": {
+        "id": 8945,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_SPEAKING/named-state-017.json",
+      "label": "closed-student-ui",
+      "identity": {
+        "id": 8948,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_WRITING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 8945,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_WRITING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_WRITING/named-state-003.json",
+      "label": "published",
+      "identity": {
+        "id": 8945,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_WRITING/named-state-004.json",
+      "label": "outsider-denied",
+      "identity": {
+        "id": 8951,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_WRITING/named-state-005.json",
+      "label": "student-published-overview",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_WRITING/named-state-006.json",
+      "label": "before-student-answer",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_WRITING/named-state-007.json",
+      "label": "writing-file-attached",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_WRITING/named-state-008.json",
+      "label": "student-submitted",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_WRITING/named-state-009.json",
+      "label": "teacher-submission",
+      "identity": {
+        "id": 8945,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_WRITING/named-state-010.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 8945,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_WRITING/named-state-011.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 8945,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_WRITING/named-state-012.json",
+      "label": "teacher-grade-published",
+      "identity": {
+        "id": 8945,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_WRITING/named-state-013.json",
+      "label": "student-result-after-reload",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_WRITING/named-state-014.json",
+      "label": "retake-initial-state",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_WRITING/named-state-015.json",
+      "label": "attempt-cap-ui",
+      "identity": {
+        "id": 8946,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_WRITING/named-state-016.json",
+      "label": "teacher-closed-assignment",
+      "identity": {
+        "id": 8945,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-03T16-07-14-104Z/UI_E2E_WRITING/named-state-017.json",
+      "label": "closed-student-ui",
+      "identity": {
+        "id": 8948,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-04T03-26-02-529Z/GRD_007/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9186,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-04T03-26-02-529Z/GRD_007/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9186,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-04T03-26-02-529Z/GRD_017_SPEAKING/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9186,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-04T03-26-02-529Z/GRD_017_SPEAKING/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9186,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-04T03-26-02-529Z/UC013_EXT_PUBLISH_EMPTY_DRAFT_REJECTED/named-state-001.json",
+      "label": "empty-draft-ui-publish-denied",
+      "identity": {
+        "id": 9186,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-04T03-26-02-529Z/UC025_EXT_MANUAL_GRADING_WITHOUT_AI/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9186,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-04T03-26-02-529Z/UC025_EXT_MANUAL_GRADING_WITHOUT_AI/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9186,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-04T03-26-02-529Z/UC025_EXT_TEACHER_OVERRIDE_AI_WRITING/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9186,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-04T03-26-02-529Z/UC025_EXT_TEACHER_OVERRIDE_AI_WRITING/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9186,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-04T03-26-02-529Z/UC030_EXT_STUDENT_SEES_UPDATED_SCORE/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9186,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-04T03-26-02-529Z/UC030_EXT_STUDENT_SEES_UPDATED_SCORE/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9186,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-04T08-59-28-949Z/MEM_009_DUPLICATE_ADD_GUARD/named-state-001.json",
+      "label": "duplicate-member-not-selectable",
+      "identity": {
+        "id": 9389,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-04T08-59-28-949Z/VIS_UC006_PROFILE_EDIT/named-state-001.json",
+      "label": "teacher-profile-edited-before-save",
+      "identity": {
+        "id": 9389,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-04T08-59-28-949Z/VIS_UC006_PROFILE_EDIT/named-state-002.json",
+      "label": "teacher-profile-saved",
+      "identity": {
+        "id": 9389,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-04T08-59-28-949Z/VIS_UC006_PROFILE_EDIT/named-state-003.json",
+      "label": "teacher-profile-after-reload",
+      "identity": {
+        "id": 9389,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_LISTENING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_LISTENING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_LISTENING/named-state-003.json",
+      "label": "publish-control-before-scroll",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_LISTENING/named-state-004.json",
+      "label": "published",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_LISTENING/named-state-005.json",
+      "label": "outsider-denied",
+      "identity": {
+        "id": 9420,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_LISTENING/named-state-006.json",
+      "label": "student-published-overview",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_LISTENING/named-state-007.json",
+      "label": "before-student-answer",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_LISTENING/named-state-008.json",
+      "label": "listening-playback",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_LISTENING/named-state-009.json",
+      "label": "student-submitted",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_LISTENING/named-state-010.json",
+      "label": "teacher-submission",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_LISTENING/named-state-011.json",
+      "label": "teacher-auto-grade-reviewed",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_LISTENING/named-state-012.json",
+      "label": "student-result-after-reload",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_LISTENING/named-state-013.json",
+      "label": "retake-initial-state",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_LISTENING/named-state-014.json",
+      "label": "attempt-cap-ui",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_LISTENING/named-state-015.json",
+      "label": "teacher-closed-assignment",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_LISTENING/named-state-016.json",
+      "label": "closed-student-ui",
+      "identity": {
+        "id": 9417,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_READING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_READING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_READING/named-state-003.json",
+      "label": "publish-control-before-scroll",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_READING/named-state-004.json",
+      "label": "published",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_READING/named-state-005.json",
+      "label": "outsider-denied",
+      "identity": {
+        "id": 9420,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_READING/named-state-006.json",
+      "label": "student-published-overview",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_READING/named-state-007.json",
+      "label": "before-student-answer",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_READING/named-state-008.json",
+      "label": "student-submitted",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_READING/named-state-009.json",
+      "label": "teacher-submission",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_READING/named-state-010.json",
+      "label": "teacher-auto-grade-reviewed",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_READING/named-state-011.json",
+      "label": "student-result-after-reload",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_READING/named-state-012.json",
+      "label": "retake-initial-state",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_READING/named-state-013.json",
+      "label": "attempt-cap-ui",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_READING/named-state-014.json",
+      "label": "teacher-closed-assignment",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_READING/named-state-015.json",
+      "label": "closed-student-ui",
+      "identity": {
+        "id": 9417,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_SPEAKING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_SPEAKING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_SPEAKING/named-state-003.json",
+      "label": "publish-control-before-scroll",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_SPEAKING/named-state-004.json",
+      "label": "published",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_SPEAKING/named-state-005.json",
+      "label": "outsider-denied",
+      "identity": {
+        "id": 9420,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_SPEAKING/named-state-006.json",
+      "label": "student-published-overview",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_SPEAKING/named-state-007.json",
+      "label": "before-student-answer",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_SPEAKING/named-state-008.json",
+      "label": "student-audio-file-attached",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_SPEAKING/named-state-009.json",
+      "label": "student-submitted",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_SPEAKING/named-state-010.json",
+      "label": "teacher-submission",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_SPEAKING/named-state-011.json",
+      "label": "native-audio-playing",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_SPEAKING/named-state-012.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_SPEAKING/named-state-013.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_SPEAKING/named-state-014.json",
+      "label": "teacher-grade-published",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_SPEAKING/named-state-015.json",
+      "label": "student-result-after-reload",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_SPEAKING/named-state-016.json",
+      "label": "retake-initial-state",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_SPEAKING/named-state-017.json",
+      "label": "attempt-cap-ui",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_SPEAKING/named-state-018.json",
+      "label": "teacher-closed-assignment",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_SPEAKING/named-state-019.json",
+      "label": "closed-student-ui",
+      "identity": {
+        "id": 9417,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_WRITING/named-state-001.json",
+      "label": "teacher-draft-created",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_WRITING/named-state-002.json",
+      "label": "draft-direct-denied",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_WRITING/named-state-003.json",
+      "label": "publish-control-before-scroll",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_WRITING/named-state-004.json",
+      "label": "published",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_WRITING/named-state-005.json",
+      "label": "outsider-denied",
+      "identity": {
+        "id": 9420,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_WRITING/named-state-006.json",
+      "label": "student-published-overview",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_WRITING/named-state-007.json",
+      "label": "before-student-answer",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_WRITING/named-state-008.json",
+      "label": "writing-file-attached",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_WRITING/named-state-009.json",
+      "label": "student-submitted",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_WRITING/named-state-010.json",
+      "label": "teacher-submission",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_WRITING/named-state-011.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_WRITING/named-state-012.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_WRITING/named-state-013.json",
+      "label": "teacher-grade-published",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_WRITING/named-state-014.json",
+      "label": "student-result-after-reload",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_WRITING/named-state-015.json",
+      "label": "retake-initial-state",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_WRITING/named-state-016.json",
+      "label": "attempt-cap-ui",
+      "identity": {
+        "id": 9415,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_WRITING/named-state-017.json",
+      "label": "teacher-closed-assignment",
+      "identity": {
+        "id": 9414,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T02-38-47-455Z/UI_E2E_WRITING/named-state-018.json",
+      "label": "closed-student-ui",
+      "identity": {
+        "id": 9417,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-08-18-622Z/UI_ACC_001/named-state-001.json",
+      "label": "role-counts",
+      "identity": {
+        "id": 9458,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-08-18-622Z/UI_ACC_002/named-state-001.json",
+      "label": "before-status-filter",
+      "identity": {
+        "id": 9458,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-08-18-622Z/UI_ACC_002/named-state-002.json",
+      "label": "after-status-filter",
+      "identity": {
+        "id": 9458,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-08-18-622Z/UI_ACC_002/named-state-003.json",
+      "label": "status-reload",
+      "identity": {
+        "id": 9458,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-08-18-622Z/UI_CLASS_002/named-state-001.json",
+      "label": "class-settings",
+      "identity": {
+        "id": 9458,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-08-18-622Z/UI_DRAFT_001/named-state-001.json",
+      "label": "draft-class-row",
+      "identity": {
+        "id": 9451,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-08-18-622Z/UI_MEMBER_001/named-state-001.json",
+      "label": "teacher-member-list",
+      "identity": {
+        "id": 9451,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-08-18-622Z/UI_NAV_001/named-state-001.json",
+      "label": "dashboard-shortcut-0",
+      "identity": {
+        "id": 9458,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-19-38-283Z/BVA_GRD_001/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9652,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-19-38-283Z/BVA_GRD_001/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9652,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-19-38-283Z/BVA_GRD_001/named-state-003.json",
+      "label": "student-exact-result-after-reload",
+      "identity": {
+        "id": 9653,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-19-38-283Z/CEG_JRN_001/named-state-001.json",
+      "label": "native-audio-playing",
+      "identity": {
+        "id": 9652,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-19-38-283Z/CEG_JRN_001/named-state-002.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9652,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-19-38-283Z/CEG_JRN_001/named-state-003.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9652,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-19-38-283Z/CEG_JRN_001/named-state-004.json",
+      "label": "student-exact-result-after-reload",
+      "identity": {
+        "id": 9653,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-19-38-283Z/CEG_JRN_001/named-state-005.json",
+      "label": "native-audio-playing",
+      "identity": {
+        "id": 9653,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-19-38-283Z/CEG_JRN_002/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9652,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-19-38-283Z/CEG_JRN_002/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9652,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-19-38-283Z/CEG_JRN_002/named-state-003.json",
+      "label": "student-exact-result-after-reload",
+      "identity": {
+        "id": 9653,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-19-38-283Z/DT_GRD_001/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9652,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-19-38-283Z/DT_GRD_001/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9652,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-19-38-283Z/DT_GRD_001/named-state-003.json",
+      "label": "student-exact-result-after-reload",
+      "identity": {
+        "id": 9653,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-19-38-283Z/JOURNEY_004/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9652,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-19-38-283Z/JOURNEY_004/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9652,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-19-38-283Z/JOURNEY_004/named-state-003.json",
+      "label": "student-exact-result-after-reload",
+      "identity": {
+        "id": 9653,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-19-38-283Z/JOURNEY_004/named-state-004.json",
+      "label": "administrator-grade-history",
+      "identity": {
+        "id": 9659,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-19-38-283Z/JOURNEY_004/named-state-005.json",
+      "label": "administrator-grade-history-after-reload",
+      "identity": {
+        "id": 9659,
+        "role": "admin"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-19-38-283Z/ST_SUB_001/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9652,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-19-38-283Z/ST_SUB_001/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9652,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-19-38-283Z/ST_SUB_001/named-state-003.json",
+      "label": "student-exact-result-after-reload",
+      "identity": {
+        "id": 9653,
+        "role": "student"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-19-38-283Z/UC026_EXT_TEACHER_GRADES_SPEAKING_MANUALLY_BEFORE_AI/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9652,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-19-38-283Z/UC026_EXT_TEACHER_GRADES_SPEAKING_MANUALLY_BEFORE_AI/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9652,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-54-39-029Z/ASG_017/named-state-001.json",
+      "label": "publish-control-before-scroll",
+      "identity": {
+        "id": 9688,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-54-39-029Z/ASG_018/named-state-001.json",
+      "label": "publish-control-before-scroll",
+      "identity": {
+        "id": 9688,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-54-39-029Z/ASG_025_CANCEL_PUBLISH/named-state-001.json",
+      "label": "publish-control-before-scroll",
+      "identity": {
+        "id": 9688,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-54-39-029Z/UC026_AUTO_TEACHER_OVERRIDES_AI/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9688,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-54-39-029Z/UC026_AUTO_TEACHER_OVERRIDES_AI/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9688,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-54-39-029Z/UC030_EXT_DECIMAL_SCORE_ADJUSTMENT/named-state-001.json",
+      "label": "teacher-grading-inputs-before-publish",
+      "identity": {
+        "id": 9688,
+        "role": "teacher"
+      },
+      "issues": []
+    },
+    {
+      "path": "tablet-2026-12-05T03-54-39-029Z/UC030_EXT_DECIMAL_SCORE_ADJUSTMENT/named-state-002.json",
+      "label": "teacher-grading-saved",
+      "identity": {
+        "id": 9688,
+        "role": "teacher"
+      },
+      "issues": []
+    }
+  ],
+  "limits": "A reference mismatch may be a historical repeated-label overwrite; retain both raw screenshots and metadata, do not silently repair history. File/identity consistency does not replace visual review or functional assertions."
+}

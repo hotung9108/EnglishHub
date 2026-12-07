@@ -1,0 +1,25 @@
+{
+  "before": [
+    {
+      "count": 111,
+      "label": "Tất cả"
+    },
+    {
+      "count": 6,
+      "label": "Student"
+    },
+    {
+      "count": 3,
+      "label": "Teacher"
+    },
+    {
+      "count": 1,
+      "label": "Admin"
+    }
+  ],
+  "totals": {
+    "STUDENT": 56,
+    "TEACHER": 36,
+    "ADMIN": 19
+  }
+}

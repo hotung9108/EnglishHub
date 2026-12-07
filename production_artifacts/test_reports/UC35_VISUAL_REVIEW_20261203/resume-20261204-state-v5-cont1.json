@@ -1,0 +1,295 @@
+{
+  "plan": "resume-20261204-plan-v5-cont1.json",
+  "startedAt": "2026-12-05T02:16:01.178974+00:00",
+  "status": "DEFERRED_MEMORY",
+  "tasks": [
+    {
+      "task": {
+        "id": "mobile-verified-fixes-and-q7",
+        "device": "mobile",
+        "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-mobile-fixes-selection.json"
+      },
+      "startedAt": "2026-12-05T02:16:02.186562+00:00",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-mobile-verified-fixes-and-q7-20261205-021602.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-mobile-verified-fixes-and-q7-20261205-021602.stderr.log",
+      "status": "EXECUTION_RECORDED",
+      "pid": 32764,
+      "lastProcessPollAt": "2026-12-05T02:21:09.735010+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "mobile-2026-12-05T02-16-03-104Z",
+      "counts": {
+        "PASSED": 8,
+        "FAILED": 2,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "results": 10,
+      "total": 10,
+      "cleanupErrors": []
+    },
+    {
+      "task": {
+        "id": "e2e-journeys-pc",
+        "device": "pc",
+        "journeys": true,
+        "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-e2e-journeys-selection.json"
+      },
+      "startedAt": "2026-12-05T02:21:18.514257+00:00",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-e2e-journeys-pc-20261205-022118.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-e2e-journeys-pc-20261205-022118.stderr.log",
+      "status": "EXECUTION_RECORDED",
+      "pid": 45476,
+      "lastProcessPollAt": "2026-12-05T02:38:35.869510+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "pc-2026-12-05T02-21-22-631Z",
+      "counts": {
+        "PASSED": 4,
+        "FAILED": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "results": 4,
+      "total": 4,
+      "cleanupErrors": []
+    },
+    {
+      "task": {
+        "id": "e2e-journeys-tablet",
+        "device": "tablet",
+        "journeys": true,
+        "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-e2e-journeys-selection.json"
+      },
+      "startedAt": "2026-12-05T02:38:43.993456+00:00",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-e2e-journeys-tablet-20261205-023843.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-e2e-journeys-tablet-20261205-023843.stderr.log",
+      "status": "EXECUTION_RECORDED",
+      "pid": 48628,
+      "lastProcessPollAt": "2026-12-05T02:54:51.522478+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "tablet-2026-12-05T02-38-47-455Z",
+      "counts": {
+        "PASSED": 4,
+        "FAILED": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "results": 4,
+      "total": 4,
+      "cleanupErrors": []
+    },
+    {
+      "task": {
+        "id": "e2e-journeys-mobile",
+        "device": "mobile",
+        "journeys": true,
+        "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-e2e-journeys-selection.json"
+      },
+      "startedAt": "2026-12-05T02:54:59.206491+00:00",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-e2e-journeys-mobile-20261205-025459.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-e2e-journeys-mobile-20261205-025459.stderr.log",
+      "status": "EXECUTION_RECORDED",
+      "pid": 6648,
+      "lastProcessPollAt": "2026-12-05T03:04:57.337523+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "mobile-2026-12-05T02-55-01-976Z",
+      "counts": {
+        "PASSED": 2,
+        "FAILED": 2,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "results": 4,
+      "total": 4,
+      "cleanupErrors": []
+    },
+    {
+      "task": {
+        "id": "pr490-uiaudit-pc",
+        "device": "pc",
+        "uiAudit": true,
+        "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-pr490-uiaudit-selection.json"
+      },
+      "startedAt": "2026-12-05T03:05:06.206803+00:00",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-pr490-uiaudit-pc-20261205-030506.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-pr490-uiaudit-pc-20261205-030506.stderr.log",
+      "status": "EXECUTION_RECORDED",
+      "pid": 17076,
+      "lastProcessPollAt": "2026-12-05T03:08:08.792022+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "pc-2026-12-05T03-05-09-663Z",
+      "counts": {
+        "PASSED": 3,
+        "FAILED": 3,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "results": 6,
+      "total": 6,
+      "cleanupErrors": []
+    },
+    {
+      "task": {
+        "id": "pr490-uiaudit-tablet",
+        "device": "tablet",
+        "uiAudit": true,
+        "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-pr490-uiaudit-selection.json"
+      },
+      "startedAt": "2026-12-05T03:08:15.756587+00:00",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-pr490-uiaudit-tablet-20261205-030815.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-pr490-uiaudit-tablet-20261205-030815.stderr.log",
+      "status": "EXECUTION_RECORDED",
+      "pid": 38812,
+      "lastProcessPollAt": "2026-12-05T03:11:16.927499+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "tablet-2026-12-05T03-08-18-622Z",
+      "counts": {
+        "PASSED": 3,
+        "FAILED": 3,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "results": 6,
+      "total": 6,
+      "cleanupErrors": []
+    },
+    {
+      "task": {
+        "id": "pr490-uiaudit-mobile",
+        "device": "mobile",
+        "uiAudit": true,
+        "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-pr490-uiaudit-selection.json"
+      },
+      "startedAt": "2026-12-05T03:11:24.329075+00:00",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-pr490-uiaudit-mobile-20261205-031124.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-pr490-uiaudit-mobile-20261205-031124.stderr.log",
+      "status": "EXECUTION_RECORDED",
+      "pid": 40876,
+      "lastProcessPollAt": "2026-12-05T03:14:09.501637+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "mobile-2026-12-05T03-11-27-449Z",
+      "counts": {
+        "PASSED": 3,
+        "FAILED": 3,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "results": 6,
+      "total": 6,
+      "cleanupErrors": []
+    },
+    {
+      "task": {
+        "id": "pr490-cap-pc",
+        "device": "pc",
+        "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-pr490-pc-cap-selection.json"
+      },
+      "startedAt": "2026-12-05T03:14:16.371144+00:00",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-pr490-cap-pc-20261205-031416.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-pr490-cap-pc-20261205-031416.stderr.log",
+      "status": "EXECUTION_RECORDED",
+      "pid": 34956,
+      "lastProcessPollAt": "2026-12-05T03:19:29.126442+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "pc-2026-12-05T03-14-18-235Z",
+      "counts": {
+        "PASSED": 1,
+        "FAILED": 1,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "results": 2,
+      "total": 2,
+      "cleanupErrors": []
+    },
+    {
+      "task": {
+        "id": "tablet-unexecuted-after-partial-run",
+        "device": "tablet",
+        "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-tablet-unexecuted-selection.json"
+      },
+      "startedAt": "2026-12-05T03:19:36.220014+00:00",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-tablet-unexecuted-after-partial-run-20261205-031936.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-tablet-unexecuted-after-partial-run-20261205-031936.stderr.log",
+      "status": "EXECUTION_RECORDED",
+      "pid": 42628,
+      "lastProcessPollAt": "2026-12-05T03:53:53.525670+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "tablet-2026-12-05T03-19-38-283Z",
+      "counts": {
+        "PASSED": 93,
+        "FAILED": 13,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "results": 106,
+      "total": 106,
+      "cleanupErrors": []
+    },
+    {
+      "task": {
+        "id": "tablet-planned-retest-remaining",
+        "device": "tablet",
+        "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v4-tablet-retest-selection.json"
+      },
+      "startedAt": "2026-12-05T03:54:36.850594+00:00",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-tablet-planned-retest-remaining-20261205-035436.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-tablet-planned-retest-remaining-20261205-035436.stderr.log",
+      "status": "EXECUTION_RECORDED",
+      "pid": 40312,
+      "lastProcessPollAt": "2026-12-05T04:12:42.675417+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "tablet-2026-12-05T03-54-39-029Z",
+      "counts": {
+        "PASSED": 8,
+        "FAILED": 14,
+        "BLOCKED": 0,
+        "SKIPPED": 0
+      },
+      "results": 22,
+      "total": 22,
+      "cleanupErrors": []
+    },
+    {
+      "task": {
+        "id": "mobile-remaining-deduped",
+        "device": "mobile",
+        "selection": "production_artifacts/test_reports/UC35_VISUAL_REVIEW_20261203/resume-v5-mobile-remaining-selection.json"
+      },
+      "startedAt": "2026-12-05T04:12:48.799773+00:00",
+      "stdout": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-mobile-remaining-deduped-20261205-041248.stdout.log",
+      "stderr": "D:\\ki7\\prj1\\BTL_PRJ1\\EnglishHub\\production_artifacts\\test_reports\\UC35_VISUAL_REVIEW_20261203\\jobs\\resume-mobile-remaining-deduped-20261205-041248.stderr.log",
+      "status": "EXECUTION_RECORDED",
+      "pid": 29652,
+      "lastProcessPollAt": "2026-12-05T05:39:29.410172+00:00",
+      "processAlive": false,
+      "exitCode": 0,
+      "run": "mobile-2026-12-05T04-12-49-625Z",
+      "counts": {
+        "PASSED": 196,
+        "FAILED": 28,
+        "BLOCKED": 1,
+        "SKIPPED": 0
+      },
+      "results": 225,
+      "total": 225,
+      "cleanupErrors": []
+    }
+  ],
+  "availableMemory": {
+    "physicalMiB": 659,
+    "commitMiB": 5659,
+    "cFreeMiB": 4135,
+    "effectiveCommitMiB": 9538
+  },
+  "endedAt": "2026-12-05T05:40:24.559106+00:00"
+}

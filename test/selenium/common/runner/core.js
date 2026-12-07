@@ -23,12 +23,13 @@ export async function report(output, run) {
   await writeFile(join(output, 'summary.json'), JSON.stringify(body, null, 2));
   const details = run.results.map(r => `<details data-case-id="${escape(r.id)}"><summary class="${r.status}">${escape(r.id)} — ${r.status} — ${escape(r.title)} (${r.durationMs} ms)</summary>
     <p>${escape(r.requirement)} · Excel row ${r.row}</p>
+    ${r.parentId ? `<p>Ca gốc: <strong>${escape(r.parentId)}</strong> · Tình huống riêng: ${escape(JSON.stringify(r.variant))}. Có kết quả, ảnh và cleanup riêng.</p>` : ''}
     <p>Thực thi: ${escape(r.startedAt || 'Chưa chạy')} · Nguồn: ${escape(r.sourceRun || run.runId)} · Code: ${escape((r.sourceProcedureSha256 || run.procedureSha256 || '').slice(0, 12))}</p>
     ${run.outdatedCaseIds?.includes(r.id)?'<p class="BLOCKED"><strong>Kết quả lịch sử: bộ chạy đã thay đổi sau lần thực thi này. Cần chạy lại ca trước khi kết luận theo code hiện tại.</strong></p>':''}
     ${(run.currentScopeExclusions?.find(t => t.id === r.id) || r.scopeExclusion) ? `<p class="SKIPPED">Phạm vi đã chốt: ${escape((run.currentScopeExclusions?.find(t => t.id === r.id) || r.scopeExclusion).reason)} Kết quả lịch sử (nếu có) vẫn được giữ nguyên.</p>` : ''}
     <b>Precondition</b><pre>${escape(r.precondition)}</pre>
     <b>Test data (reference / actual)</b><pre>${escape(r.testData)}\n${escape(JSON.stringify(r.actualData, null, 2))}</pre>
-    <b>Excel steps</b><pre>${escape(r.steps)}</pre><b>Expected</b><pre>${escape(r.expected)}</pre>
+    <b>Các bước theo catalog</b><pre>${escape(r.steps)}</pre><b>Expected</b><pre>${escape(r.expected)}</pre>
     <b>Actual / reason</b><pre>${escape(r.reason || 'All implemented assertions completed.')}</pre>
     <b>Execution log</b><pre>${escape(JSON.stringify(r.log, null, 2))}</pre>
     ${(r.screenshots || []).map(s => `<a class="evidence-image" href="${escape(s)}" aria-label="Xem ảnh ${escape(r.id)}"><img loading="lazy" src="${escape(s)}" alt="${escape(r.id)} evidence"></a>`).join('')}
@@ -41,7 +42,7 @@ export async function report(output, run) {
     ${run.outdatedCaseIds?.length?`<p class="BLOCKED"><strong>${run.outdatedCaseIds.length} ca có kết quả từ phiên bản code khác.</strong> Trạng thái bên dưới giữ nguyên lịch sử, chưa xác minh theo bộ chạy hiện tại.</p>`:''}
     <p>Run status: ${escape(run.status||'RUNNING')} · Cleanup errors: ${run.cleanupErrors?.length??'pending'} · Archived fixture classes retained by API: ${run.retainedFixtures?.length??0}. <a href="cleanup.json">Cleanup details</a> · <a href="fixture-journal.json">Fixture journal</a></p>
     <p>FAILED: assertion or execution mismatch, requires triage. BLOCKED: prerequisite/spec/evidence unavailable. SKIPPED: excluded or not implemented. No failure is converted into a pass.</p>
-    <p>Bấm ảnh để xem ngay tại đây; Esc để đóng, ← → để chuyển ảnh trong ca, bấm ảnh lớn để phóng to. Log và ảnh gốc mở ở tab riêng.</p>${details}${viewerMarkup}</html>`);
+    <p>Bấm ảnh để xem ngay tại đây; Esc để đóng, ← → để chuyển ảnh trong ca, bấm ảnh lớn để phóng to. Log và ảnh gốc mở ở tab riêng.</p>${details}${run.historicalParentResults?.length?`<h2>Kết quả ca gộp trước khi tách</h2><p>${run.historicalParentResults.length} kết quả lịch sử được giữ riêng, không tính vào số ca con đã chạy. <a href="historical-parent-results.json">Xem trạng thái và bằng chứng gốc</a></p>`:''}${viewerMarkup}</html>`);
   return body;
 }
 
@@ -101,6 +102,7 @@ export async function executeCase(test, scenario, env) {
     phase = 'Execution';
     await scenario.run(ctx, fixture);
     assert.ok(result.log.some(e => e.phase === 'Execution'), 'Scenario must record executed steps');
+    if(result.pendingOracleReviews?.length)throw new Blocked('Required oracle review remains after behavioural checkpoints: '+result.pendingOracleReviews.map(r=>'#'+r.issue+' '+r.field+'='+r.observed).join('; '));
     result.status = 'PASSED';
   } catch (error) { result.status = classify(error, phase); result.reason = safeError(error);
     result.failureType=result.status==='BLOCKED'?'PREREQUISITE_OR_ORACLE':error.code==='ERR_ASSERTION'?'ASSERTION_MISMATCH':/Timeout|NoSuchElement/.test(error.name)?'UI_WAIT_MISMATCH':'AUTOMATION_OR_RUNTIME_ERROR';

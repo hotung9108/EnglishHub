@@ -1,0 +1,57 @@
+{
+  "id": 31,
+  "position": 80,
+  "title": "[TC_UC06_31] Cập nhật thông tin giáo viên",
+  "description": "Use Case: UC06<br/>Chức năng: Quản lý giáo viên<br/>",
+  "preconditions": "Hệ thống EnglishHub đang hoạt động ổn định; dữ liệu người dùng và lớp học mẫu đã được khởi tạo.",
+  "severity": 4,
+  "priority": 2,
+  "type": 1,
+  "layer": 1,
+  "is_flaky": 0,
+  "is_muted": false,
+  "behavior": 2,
+  "automation": 0,
+  "isManual": true,
+  "isToBeAutomated": false,
+  "status": 0,
+  "suite_id": 198,
+  "steps_type": "classic",
+  "steps": [
+    {
+      "hash": "9687ebc8f46a4bff0b7e2de7ecba41a407704101",
+      "position": 1,
+      "action": "Chọn giáo viên",
+      "expected_result": "Trường dữ liệu على form ghi nhận chính xác giá trị vừa nhập/chọn, sẵn sàng cho thao tác gửi biểu mẫu."
+    },
+    {
+      "hash": "ff9a124182cb66889de4bd9bad737d9bb9477c6e",
+      "position": 2,
+      "action": "Sửa thông tin",
+      "expected_result": "Hệ thống thực thi bước thao tác thành công và chuyển sang trạng thái tiếp theo đúng quy trình nghiệp vụ."
+    },
+    {
+      "hash": "3b71b7ef28f21ea79fe522fbba5b18b65359977b",
+      "position": 3,
+      "action": "Lưu",
+      "expected_result": "Thông tin giáo viên được cập nhật đúng"
+    }
+  ],
+  "member_id": 1,
+  "author_id": 470535,
+  "author_uuid": "01a00b05-41b2-726c-819b-9b583305db34",
+  "tags": [
+    {
+      "title": "UC06",
+      "internal_id": 10
+    },
+    {
+      "title": "Positive",
+      "internal_id": 3
+    }
+  ],
+  "created": "2026-09-15T01:42:12.000000Z",
+  "updated": "2026-11-06T16:28:47.000000Z",
+  "created_at": "2026-09-15T01:42:12+00:00",
+  "updated_at": "2026-11-06T16:28:47+00:00"
+}
