@@ -110,7 +110,7 @@ jobs:
 
       # context trỏ vào thư mục ai-service/ nơi có Dockerfile
       - name: Build and push Docker image
-        uses: docker/build-push-action@v5
+        uses: docker/build-push-action@v7
         with:
           context: ./ai-service
           push: true
