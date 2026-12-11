@@ -249,7 +249,7 @@ jobs:
           ./test/scripts/smoke-test-audio-stream.sh https://api-staging.hotung9108.me
 
       - name: Setup Node for Selenium E2E [QA-36]
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 22
 
