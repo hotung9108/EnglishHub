@@ -68,6 +68,6 @@ jacocoTestReport {
 
 dependencyManagement {
 	imports {
-		mavenBom 'software.amazon.awssdk:bom:2.55.4'
+		mavenBom 'software.amazon.awssdk:bom:2.60.1'
 	}
 }
